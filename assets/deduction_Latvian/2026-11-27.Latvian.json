@@ -1,0 +1,61 @@
+{
+  "title": "Pilsēta apgriezās kājām gaisā",
+  "intro": "Ielejā, ko pārņēma samaitātība, viena uzticīga dvēsele stāvēja pret straumi. Uzdevumam aicināt nepaklausīgu kopienu atgriezties pie šķīstības, šī figūra saskārās ar izsmieklu, draudiem un galīgu iznīcību, kas nāca no debesīm.",
+  "clues": [
+    "Es tiku sūtīts kā vēstnesis kopienai, kas pārkāpa visas robežas.",
+    "Es brīdināju savu tautu par amoralitāti, ko neviena tauta pirms viņiem nebija pastrādājusi.",
+    "Es piedāvāju vadību šķīstībā, bet mani ļaudis mani izsmēja un tā vietā pieprasīja sodu.",
+    "Es lūdzu Allāham palīdzību pret saviem korumpētajiem ļaudīm, kad viņi draudēja mani izraidīt.",
+    "Eņģeļi ieradās pie manis viesu izskatā, un es baidījos par viņiem savu ļaužu dēļ.",
+    "Man pavēlēja naktī doties prom kopā ar saviem sekotājiem, un uz tiem, kas bija palikuši, lija cepta māla akmeņi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Pravietis Šuaibs",
+        "Pravietis Lūts",
+        "Pravietis Idriss",
+        "Pravietis Salihs",
+        "Pravietis Huds"
+      ],
+      "answer": "Pravietis Lūts"
+    },
+    "trial": {
+      "label": "Kāds bija manas tautas noziegums?",
+      "options": [
+        "Allāha kamieļa cīpslas savaldīšana",
+        "Izdarot apkaunojošu amoralitāti, kas iepriekš nebija zināma nevienai tautai",
+        "Augstu torņu celšana aiz augstprātības",
+        "Zelta teļa pielūgšana viņu vadītāja prombūtnes laikā",
+        "Ieturējuma mērs un svars tirdzniecībā"
+      ],
+      "answer": "Izdarot apkaunojošu amoralitāti, kas iepriekš nebija zināma nevienai tautai"
+    },
+    "location": {
+      "label": "Kas tika sūtīts pret pārkāpējiem?",
+      "options": [
+        "Plūdi, kas pārklāja kalnu virsotnes",
+        "Cepta māla akmeņi, ko iezīmējis tavs Kungs",
+        "Varens sprādziens, kas viņus satvēra saullēktā",
+        "Putni nes akmeņus pret armiju ar ziloņiem",
+        "Siseņu, utu un varžu bars"
+      ],
+      "answer": "Cepta māla akmeņi, ko iezīmējis tavs Kungs"
+    },
+    "outcome": {
+      "label": "Kāds bija mans galarezultāts?",
+      "options": [
+        "Es tiku dzīvs pacelts debesīs",
+        "Mani aprija liela zivs, tad man piedeva",
+        "Mani iemet ugunī, kas kļuva vēsa un droša",
+        "Es tiku izglābts kopā ar saviem sekotājiem, izņemot savu dzīvesbiedru, kurš tika atstāts",
+        "Es daudzus gadus gulēju alā"
+      ],
+      "answer": "Es tiku izglābts kopā ar saviem sekotājiem, izņemot savu dzīvesbiedru, kurš tika atstāts"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

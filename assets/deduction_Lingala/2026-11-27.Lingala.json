@@ -1,0 +1,61 @@
+{
+  "title": "Engumba Ebalukaki na nse",
+  "intro": "Na lobwaku moko oyo etondi na kanyaka, molimo moko ya sembo atɛlɛmaki ye moko liboso ya mai. Lokola bapesaki ye mokumba ya kobenga lisanga ya bato oyo bazalaki koboya kozonga na bopeto, moto oyo akutanaki na kotyola, kobangisa, mpe kobebisama ya nsuka oyo ezalaki kokita uta na lola.",
+  "clues": [
+    "Natindamaki lokola momemi-nsango na lisangá moko oyo ebukaki ndelo nyonso.",
+    "Nakebisaki bato na ngai na ntina na etamboli ya mbindo oyo ekólo moko te liboso na bango esalaki.",
+    "Napesaki litambwisi na bopeto, kasi bato na ngai bazalaki kotyola ngai mpe kosɛnga etumbu na esika na yango.",
+    "Nabondelaki Allah mpo na lisalisi mpo na bato na ngai ya kanyaka ntango bazalaki kobangisa ngai ete bakobengana ngai.",
+    "Baanzelu bayaki epai na ngai na lolenge ya bapaya, mpe nabangaki mpo na bango mpo na bato na ngai.",
+    "Napesaki mitindo ete nalongwa na butu elongo na balandi na ngai, mpe mabanga ya mabele ya lima oyo batumbaki ebɛtaki mbula likoló ya baoyo batikalaki nsima."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nazali Nani?",
+      "options": [
+        "Mosakoli Shuayb",
+        "Mosakoli Luta",
+        "Mosakoli Idris",
+        "Mosakoli Salih",
+        "Mosakoli Hud"
+      ],
+      "answer": "Mosakoli Luta"
+    },
+    "trial": {
+      "label": "Crime Ya Batu Na Ngai Ezalaki Nini?",
+      "options": [
+        "Kokanga kamela ya mwasi ya Allah",
+        "Kosala pite ya soni oyo ekolo moko te eyebanaki liboso",
+        "Kotonga bandako milai mpo na lolendo",
+        "Kosambela mwana ya ngɔmbɛ ya wolo soki mokambi na bango azali te",
+        "Kokanga mesure mpe kilo na mombongo"
+      ],
+      "answer": "Kosala pite ya soni oyo ekolo moko te eyebanaki liboso"
+    },
+    "location": {
+      "label": "Nini Etindamaki Contre Ba Congresseurs?",
+      "options": [
+        "Mpela oyo ezipaki bansɔngɛ ya bangomba",
+        "Mabanga ya mabele ya lima oyo batumbaki oyo Nkolo na yo azali kotya elembo",
+        "Mopɛpɛ makasi oyo ekangaki bango ntango moi ebimaki",
+        "Bandɛkɛ oyo ezali komema mabanga mpo na kobundisa limpinga oyo ezali na bangando",
+        "Etonga ya mayoyo, ba nsɛlɛlɛ mpe ba grenouilles"
+      ],
+      "answer": "Mabanga ya mabele ya lima oyo batumbaki oyo Nkolo na yo azali kotya elembo"
+    },
+    "outcome": {
+      "label": "Litomba na ngai ya nsuka ezalaki nini?",
+      "options": [
+        "Nasekwamaki na bomoi tii na likoló",
+        "Namelamaki na mbisi moko monene na nsima balimbisaki ngai",
+        "Babwakaki ngai na mɔtɔ oyo ekómaki malili mpe na likama te",
+        "Nabikisamaki elongo na balandi na ngai longola se molongani na ngai oyo atikaki nsima",
+        "Nalalaki na libulu moko na boumeli ya bambula mingi"
+      ],
+      "answer": "Nabikisamaki elongo na balandi na ngai longola se molongani na ngai oyo atikaki nsima"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Hope Dzakafanotaura Zvichaitika Mugumo",
+  "intro": "Fungidzira uchiratidzwa nyeredzi dzichikotama dzichiratidza ruremekedzo, asi wozosangana negodo kubva kune vari pedyo newe. Achikandwa murima ndokuendeswa kunyika iri kure, munhu uyu akasimuka kubva muutapwa kuti ape zano rudzi kuburikidza nemakore ekudya zvakawanda nenzara.",
+  "clues": [
+    "Ndakakomborerwa naIshe wangu nedudziro yezviroto nezviitiko.",
+    "Ndakaitirwa godo nevanun'una vangu, avo vaindirongera zvakaipa nekuda kwegodo.",
+    "Ndakakandwa pasi petsime uye gare gare ndakatengeswa nemutengo mudiki kune vafambi vaipfuura.",
+    "Ndakaramba muedzo mumba matenzi wangu muIjipita, ndikasarudza jeri pane kusateerera Mwari.",
+    "Ndakadudzira hope dzevamwe vaviri vaiva mujeri, uye gare gare ndakadudzira hope dzemombe nomwe dzakakora dzakadyiwa nemombe nomwe dzakaonda.",
+    "Ndakaiswa mukutarisira matura evhu uye pakupedzisira ndakabatanazve nemhuri yangu iyo yakakotama ichitenda."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Muporofita Hud",
+        "Muporofita Shu'ayb (Jethro)",
+        "Muporofita Yusuf (Josefa)",
+        "Muprofita Ayyub (Jobho)",
+        "Muporofita Lut (Roti)"
+      ],
+      "answer": "Muporofita Yusuf (Josefa)"
+    },
+    "trial": {
+      "label": "Ndakasangana Nemuedzo Upi?",
+      "options": [
+        "Akatengeswa nehama ndokukandwa mutsime",
+        "Akarambidzwa mvura kuna ngamera hadzi inoshamisa",
+        "Ndakavaka areka pakati pekunyombwa nevanhu vangu",
+        "Akakandwa mumoto unopfuta asina kukuvara",
+        "Yakamedzwa nehove huru mugungwa"
+      ],
+      "answer": "Akatengeswa nehama ndokukandwa mutsime"
+    },
+    "location": {
+      "label": "Chii Chinokosha Chinoratidza Nyaya Yangu?",
+      "options": [
+        "Moto unopfuta wakagadzirirwa kuurayiwa",
+        "Areka huru pamusoro pemvura yemafashamo",
+        "Gwenzi raipfuta paGomo reSinai",
+        "Dzimba dzakagadzirwa mumakomo paAl-Hijr",
+        "Tsime rakadzika murenje"
+      ],
+      "answer": "Tsime rakadzika murenje"
+    },
+    "outcome": {
+      "label": "Nyaya Yangu Yapera Sei?",
+      "options": [
+        "Ndakaponeswa kubva pamoto wakazotonhora uye wakanyarara",
+        "Kuporeswa mushure mekutambura kwenguva refu uye kurasikirwa",
+        "Akaparadzwa nemhepo ine simba nekuda kwekuramba",
+        "Akachengeteswa matura ekuIjipiti uye akabatanazve nemhuri yake",
+        "Akanunurwa nemugungwa Farao achinyura"
+      ],
+      "answer": "Akachengeteswa matura ekuIjipiti uye akabatanazve nemhuri yake"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

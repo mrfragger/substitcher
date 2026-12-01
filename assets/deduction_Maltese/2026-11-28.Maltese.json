@@ -1,0 +1,61 @@
+{
+  "title": "Is-Siġill Lil hinn mill-Għar",
+  "intro": "Immaġina ruħ fdata f’belt ta’ idoli, magħrufa għall-onestà tagħha ħafna qabel ma ġiet ir-rivelazzjoni. Irtira lejn għar waħdu, imbagħad vjaġġ bil-lejl ta’ ħarba li kien se jsawwar mill-ġdid l-istorja. Tista’ ssemmi dan il-qaddej ta’ Alla?",
+  "clues": [
+    "Kont magħruf fost il-poplu tiegħi bħala l-wieħed ta’ min jafdah qabel ma ġietni r-rivelazzjoni.",
+    "Irtirajt f'għar għall-qima meta niżlu fuqi l-ewwel kliem ta' rivelazzjoni.",
+    "Iffaċċjajt bojkott, tgħajjir u niket fil-belt tiegħi iżda bqajt insejjaħ lil Alla wieħed.",
+    "Ittieħedt bil-lejl mill-moskea sagra għall-aktar moskea 'l bogħod u lil hinn.",
+    "Ħriġt mid-dar bil-lejl mas-sieħbi, u stkennejt f'għar waqt li dawk li kienu qed jiġru warajja bdew ifittxuni.",
+    "Dħalt f'belt ġdida fejn Alla stabbilixxa komunità għalija u temm il-missjoni tiegħi bħala ħniena għad-dinjiet."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "Profeta Isa",
+        "il-Profeta Muhammad",
+        "Profeta Nuh",
+        "Profeta Ibrahim",
+        "Il-Profeta Musa"
+      ],
+      "answer": "il-Profeta Muhammad"
+    },
+    "trial": {
+      "label": "Prova/Avveniment",
+      "options": [
+        "Hijrah għal Medina u t-twaqqif tal-komunità",
+        "Nibla’ mill-ħuta l-kbira",
+        "Jiftaħ il-baħar biex jaħrab mill-Fargħun",
+        "Il-bini tal-Arka biex jgħix wara d-Dilluvju",
+        "Mitfugħ fin-nar talli kiser l-idoli"
+      ],
+      "answer": "Hijrah għal Medina u t-twaqqif tal-komunità"
+    },
+    "location": {
+      "label": "Element Ewlieni",
+      "options": [
+        "In-nar jaħraq imħejji mill-idolatri",
+        "L-Arka mibnija taħt istruzzjoni divina",
+        "L-Għar ta’ Thawr fil-vjaġġ tal-migrazzjoni",
+        "Il-Muntanja Sinaj fejn ġiet irċevuta t-Torah",
+        "Żaqq tal-baliena fil-fond tal-baħar"
+      ],
+      "answer": "L-Għar ta’ Thawr fil-vjaġġ tal-migrazzjoni"
+    },
+    "outcome": {
+      "label": "Riżultat",
+      "options": [
+        "Id-Dilluvju għarraq lil dawk li ma jemmnux u dawk li jemmnu ġew salvati",
+        "In-nar sar kiesaħ u paċifiku bil-kmand ta’ Alla",
+        "Il-baliena ħelset lill-priġunier tagħha wara l-indiema u l-glorifikazzjoni",
+        "Il-baħar għarraq lill-Fargħun u l-armata tiegħu",
+        "Twaqqfet komunità sigura u l-Islam infirex bħala ħniena għad-dinja."
+      ],
+      "answer": "Twaqqfet komunità sigura u l-Islam infirex bħala ħniena għad-dinja."
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

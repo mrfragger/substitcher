@@ -1,0 +1,61 @@
+{
+  "title": "Machaypa hawanpi kaq Sello",
+  "intro": "Piensariy huk confianapaq alma idolokunapa llaqtapi, manaraq revelacion hamuchkaptin unayña honrado kasqanwan riqsisqa. Sapallan machayman kutiy, chaymantataq tuta ayqekuy puriy, chaymi historiata mosoqmanta ruwanman. ¿Atiwaqchu kay Allahpa kamachinpa sutinta sutichayta?",
+  "clues": [
+    "Llaqtaykuna ukhupi reqsisqa karqani confianapaq hina manaraq revelacion hamuwashaqtin.",
+    "Yupaychanaypaqmi huk machayman kutirirqani, revelacionpa punta kaq rimayninkuna ñuqaman uraykamuptin.",
+    "Llaqtaypi boicotwan, burlakuywan, llakikuywanmi tuparqani chaywanpas huk Diosllatam qayarqani.",
+    "Tutan apawaqku sagrado mezquitamanta aswan karu mezquitaman, chaymanta aswan karumanpas.",
+    "Tutan wasiymanta lloqsirqani compañeroywan, huk machaypi pakakuspa qatiq runakuna maskhashaqtinku.",
+    "Huk musuq llaqtaman yaykurqani maypim Allah huk ayllu llaqtata hatarichiwarqa hinaspam misionniyta tukurqani kay pachakunaman khuyapayakuy hina."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Pitaq kani?",
+      "options": [
+        "Profeta Isa",
+        "Profeta Muhammad sutiyuq runa",
+        "Profeta Nuh",
+        "Profeta Ibrahim sutiyuq runa",
+        "Profeta Musa"
+      ],
+      "answer": "Profeta Muhammad sutiyuq runa"
+    },
+    "trial": {
+      "label": "Prueba/Evento nisqa",
+      "options": [
+        "Hijrah Madinah llaqtaman hinaspa llaqta sayarichiy",
+        "Hatun challwawan millp’usqa kay",
+        "Faraonmanta ayqekunankupaq lamar qochata t’aqaspa",
+        "Millp’uq Parapi mana wañunanpaq Arcata ruway",
+        "Idolokunata p’akisqankumanta ninaman wikch’usqa kay"
+      ],
+      "answer": "Hijrah Madinah llaqtaman hinaspa llaqta sayarichiy"
+    },
+    "location": {
+      "label": "Elemento Clave nisqa",
+      "options": [
+        "Idolo yupaychaqkunapa wakichisqan nina rawray",
+        "Diospa yachachisqanman hina ruwasqa Arca",
+        "Thawr machayqa migracion puriypi",
+        "Sinaí orqo maypichus Torá nisqa qelqa chaskisqa karqan",
+        "Lamar quchapa ukunpi ballenapa wiksan"
+      ],
+      "answer": "Thawr machayqa migracion puriypi"
+    },
+    "outcome": {
+      "label": "Tukusqa",
+      "options": [
+        "Mana iñiqkunata unu hunt’aykusqanmi unupi chinkachirqan, iñiqkunapas qespichisqa karqanku",
+        "Ninaqa Allahpa kamachisqanmi q’oñi, thak kapurqan",
+        "Chay ballenaqa presochasqantan kacharipurqan pesapakuspa hatunchasqa kasqan qhepaman",
+        "Lamar qochaqa Faraontawan ejercitontawan unuwan chinkachirqan",
+        "Huk waqaychasqa ayllu llaqtam kamasqa karqan, islamtaq khuyapayakuy hina pachankunaman mast'arikurqan"
+      ],
+      "answer": "Huk waqaychasqa ayllu llaqtam kamasqa karqan, islamtaq khuyapayakuy hina pachankunaman mast'arikurqan"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

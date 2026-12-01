@@ -1,0 +1,61 @@
+{
+  "title": "Unelma, joka ennusti kohtalon",
+  "intro": "Kuvittele näkeväsi näyn tähdistä, jotka kumartavat kunnioittavasti, vain kohdatakseen lähimpien kateutta. Pimeyteen heitettynä ja kaukaiseen maahan vietynä tämä hahmo nousi vankeudesta neuvomaan kansakuntaa runsauden ja nälänhädän vuosien läpi.",
+  "clues": [
+    "Herrani siunasi minua unien ja tapahtumien tulkinnalla.",
+    "Omat veljeni kadehtivat minua ja punoivat mustasukkaisuudessa juonitteluja minua vastaan.",
+    "Minut heitettiin kaivon syvyyksiin ja myytiin myöhemmin mitättömään hintaan ohikulkijoille.",
+    "Vastustin kiusausta isäntäni talossa Egyptissä ja valitsin vankilan mieluummin kuin tottelemattomuuden Allahille.",
+    "Tulkitsin kahden vankitoverin unet ja myöhemmin unen seitsemästä lihavasta lehmästä, jotka seitsemän laihaa lehmää söi.",
+    "Minut asetettiin maan varastojen hoitajaksi, ja lopulta tapasin perheeni, joka kumartui kiitollisuudesta."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Profeetta Hud",
+        "Profeetta Shu'ayb (Jetro)",
+        "Profeetta Yusuf (Joosef)",
+        "Profeetta Ayyub (Job)",
+        "Profeetta Lut (Lot)"
+      ],
+      "answer": "Profeetta Yusuf (Joosef)"
+    },
+    "trial": {
+      "label": "Minkä koettelemuksen kohtasin?",
+      "options": [
+        "Veljesten pettämä ja kaivoon heitetty",
+        "Ihmeelliselle naaraskamelille evättiin vesi",
+        "Rakensin arkin kansani pilkan keskellä",
+        "Heitetty vahingoittumattomana roihuavaan tuleen",
+        "Suuri kala nielaisi meressä"
+      ],
+      "answer": "Veljesten pettämä ja kaivoon heitetty"
+    },
+    "location": {
+      "label": "Mikä keskeinen elementti leimaa tarinaani?",
+      "options": [
+        "Liekehtivä tuli valmiina teloitukseen",
+        "Suuri arkki tulvavesillä",
+        "Palava pensas Siinainvuorella",
+        "Veistettyjä vuoristoasuntoja Al-Hijrissä",
+        "Syvä kaivo erämaassa"
+      ],
+      "answer": "Syvä kaivo erämaassa"
+    },
+    "outcome": {
+      "label": "Miten tarinani päättyi?",
+      "options": [
+        "Pelastettu tulipalosta, joka muuttui viileäksi ja rauhalliseksi",
+        "Paraneminen pitkän kärsimyksen ja menetyksen jälkeen",
+        "Tuhottu rajussa tuulessa uhmakkuudesta",
+        "Uskottu Egyptin varastohuoneiden haltuun ja yhdistetty perheen kanssa",
+        "Toimitettiin meren läpi faaraon hukkuessa"
+      ],
+      "answer": "Uskottu Egyptin varastohuoneiden haltuun ja yhdistetty perheen kanssa"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Hääl hällist",
+  "intro": "Kujutage ette vastsündinut, kes räägib selgelt armastavate käte vahel, kaitseb süütust ja kuulutab pühendumist Allahile. Savist linnu vormimisest palve ja heategevuse üleskutseni – see Allahi teener kannab märke, mis jätavad pealtvaatajad aukartust tundma. Astuge edasi ja paljastage nende imede taga peituv identiteet.",
+  "clues": [
+    "Ma sündisin ilma isata Allahi käsul, märgiks inimkonnale.",
+    "Ma rääkisin imikuna hällis, kuulutades end ilmutuse saanud Allahi teenriks.",
+    "Mulle õpetati Raamatut ja tarkust ning Toorat ja Evangeeliumi.",
+    "Allahi loal tervendasin pimedaid ja pidalitõbiseid ning äratasin üles surnuid.",
+    "Vormisin savist linnukuju ja Allahi loal said neist linnud.",
+    "Ma kuulutasin rõõmusõnumit sõnumitoojast nimega Ahmad, kes tuleb pärast mind."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Jalut (Koliat)",
+        "Prohvet Dhul-Kifl",
+        "Prohvet Salih",
+        "Prohvet Isa (Jeesus)",
+        "Prohvet Al-Yasa (Eliisa)"
+      ],
+      "answer": "Prohvet Isa (Jeesus)"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Suur kala neelas alla",
+        "Ehitas laeva, et veeuputus üle elada",
+        "Rääkis hällis ja tegi imesid Allahi loal",
+        "Visati tulle, mis oli jahe ja ohutu",
+        "Mere lahutas personaliga"
+      ],
+      "answer": "Rääkis hällis ja tegi imesid Allahi loal"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Põlev põõsas",
+        "Savilinnud ellu äratatud",
+        "Laegas",
+        "Kuldvasikas",
+        "Sai, mis muutus maoks"
+      ],
+      "answer": "Savilinnud ellu äratatud"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Hävis võimas maavärin",
+        "Hävitas äikesetorm",
+        "Uppus suures üleujutuses",
+        "Maa neelas uhkuse pärast alla",
+        "Ülendatud Allahi ette, mitte tapetud ega risti löödud"
+      ],
+      "answer": "Ülendatud Allahi ette, mitte tapetud ega risti löödud"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

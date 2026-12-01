@@ -1,0 +1,61 @@
+{
+  "title": "Te Moemoeā i Tohu i te Ao Tūroa",
+  "intro": "Whakaarohia te kitenga i tētahi whakakitenga o ngā whetū e piko ana me te whakaute, ā, ka tūtaki ki te hae o te hunga tata. Ka makaia ki te pōuri, ka haria ki tētahi whenua tawhiti, ka ara ake tēnei tangata i te herehere hei tohutohu i tētahi iwi i roto i ngā tau o te nui me te matekai.",
+  "clues": [
+    "I manaakitia ahau e tōku Ariki ki te whakamārama i ngā moemoeā me ngā kaupapa.",
+    "I hae ahau ki ōku teina, i whakatakoto kupu mōku i te he.",
+    "I maka ahau ki roto i te hohonutanga o te puna, ā, i muri mai ka hokona atu ahau mō te utu iti ki ngā kaihaerere e haereere ana.",
+    "I ātete ahau i te whakamatautauranga i roto i te whare o tōku ariki i Ihipa, i whiriwhiri i te whare herehere i te kore e whakarongo ki a Allah.",
+    "Nāku i whakamārama ngā moemoeā a ngā hoa herehere tokorua, ā, muri iho ko te moemoeā mō ngā kau momona e whitu i kainga e ngā kau hiroki e whitu.",
+    "I whakatūria ahau hei kaitiaki mō ngā whare taonga o te whenua, ā, i te mutunga ka tūtaki anō ahau ki tōku whānau, ka piko iho i runga i te whakawhetai."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Poropiti a Hūta",
+        "Poropiti Shu'ayb (Ietoro)",
+        "Poropiti a Hohepa (Yusup)",
+        "Poropiti a Ayyub (Hōpa)",
+        "Poropiti a Ruta (Rota)"
+      ],
+      "answer": "Poropiti a Hohepa (Yusup)"
+    },
+    "trial": {
+      "label": "He aha te whakamātautau i pā ki ahau?",
+      "options": [
+        "I tinihangatia e ngā tuakana, ā, i makaia ki roto i te puna",
+        "I whakakahoretia te wai ki tētahi kamera uha whakamiharo",
+        "I hanga e ahau he āka i waenganui i te tawai a taku iwi",
+        "Ka maka ki roto i te ahi mura, kāore he whara",
+        "I horomia e te ika nui i te moana"
+      ],
+      "answer": "I tinihangatia e ngā tuakana, ā, i makaia ki roto i te puna"
+    },
+    "location": {
+      "label": "He aha te mea matua e tohu ana i taku kōrero?",
+      "options": [
+        "He ahi mura kua rite mō te whakamate",
+        "He āka nui i runga i ngā wai waipuke",
+        "He rakau e mura ana i Maunga Hinai",
+        "Ngā whare maunga whakairo i Al-Hijr",
+        "He puna hohonu i te koraha"
+      ],
+      "answer": "He puna hohonu i te koraha"
+    },
+    "outcome": {
+      "label": "I pēhea te mutunga o taku kōrero?",
+      "options": [
+        "I whakaorangia i te ahi i huri hei mātao, hei rangimārie",
+        "I whiwhi i te whakaoranga i muri i te mamae roa me te mate",
+        "I whakangaromia e te hau kaha mō te whakakeke",
+        "I tukua ki te tiaki i ngā whare taonga o Ihipa, ā, i huihui anō ki te whānau",
+        "I whakaorangia i te moana i te wa i toremi ai a Parao"
+      ],
+      "answer": "I tukua ki te tiaki i ngā whare taonga o Ihipa, ā, i huihui anō ki te whānau"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

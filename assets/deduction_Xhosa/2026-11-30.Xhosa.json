@@ -1,0 +1,61 @@
+{
+  "title": "Ilizwi elivela kwiCradle",
+  "intro": "Khawubone usana olusandul’ ukuzalwa luthetha ngokucacileyo lubanjwe ngezandla zothando, lukhusela ubumsulwa kwaye luvakalisa ukuzinikela ku-Allah. Ukususela ekubumbeni udongwe lube yintaka ukuya ekubizeni umthandazo kunye nobubele, lo mkhonzi ka-Allah uphethe imiqondiso eshiya ababukeli bemangalisiwe. Yiya phambili kwaye utyhile ubuwena obungasemva kwezi zimanga.",
+  "clues": [
+    "Ndazalwa ndingenatata ngomyalelo ka-Allah, njengophawu ebantwini.",
+    "Ndathetha ndiselusana ndisesesibelekweni, ndizibiza ngokuba ndingumkhonzi ka-Allah ondityhilelweyo.",
+    "Ndafundiswa iNcwadi nobulumko kunye neTorah kunye neVangeli.",
+    "Ndiphilise iimfama kunye neqhenqa kwaye ndavusa abafileyo ngemvume ka-Allah.",
+    "Ndabumba udongwe lwaba yimo yeentaka, zaza zaba ziintaka ngemvume ka-Allah.",
+    "Ndavakalisa iindaba ezimnandi zomthunywa oza kuza emva kwam ogama linguAhmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "UJalut (uGoliyati)",
+        "Umprofeti uDhul-Kifl",
+        "Umprofeti uSalih",
+        "Umprofeti uIsa (uYesu)",
+        "Umprofeti u-Al-Yasa (uElisha)"
+      ],
+      "answer": "Umprofeti uIsa (uYesu)"
+    },
+    "trial": {
+      "label": "Uvavanyo/Isiganeko",
+      "options": [
+        "Waginywa yintlanzi enkulu",
+        "Wakha umkhombe ukuze asinde kumkhukula",
+        "Wathetha ebuntwaneni waza wenza imimangaliso ngemvume ka-Allah",
+        "Yaphoswa emlilweni owenziwe waphola kwaye wakhuseleka",
+        "Wahlula ulwandle ngentonga"
+      ],
+      "answer": "Wathetha ebuntwaneni waza wenza imimangaliso ngemvume ka-Allah"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "Isihlahla Esitshayo",
+        "Iintaka zodongwe ziyavuswa",
+        "Ityeya",
+        "Ithole Legolide",
+        "Intonga eyaba yinyoka"
+      ],
+      "answer": "Iintaka zodongwe ziyavuswa"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "Itshatyalaliswe yinyikima enkulu",
+        "Itshatyalaliswe kukuqhuma okukhulu",
+        "Nditshonile kwisikhukula esikhulu",
+        "Uginywe ngumhlaba ngenxa yekratshi",
+        "Wavuselwa kuAllah, akabulawanga okanye akabethelelwanga emnqamlezweni"
+      ],
+      "answer": "Wavuselwa kuAllah, akabulawanga okanye akabethelelwanga emnqamlezweni"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Vox e Cunis",
+  "intro": "Finge infantem recens natum clare loquentem, dum bracchiis amantibus tenetur, innocentiam defendens et devotionem erga Deum proclamans. A formatione argillae in formam avis ad invocationem preces et caritatem, hic servus Dei signa portat quae spectatores stupore afficiunt. Progredi et identitatem post haec miracula detege.",
+  "clues": [
+    "Sine patre natus sum iussu Dei, ut signum esset generi humano.",
+    "Infans in cunis locutus sum, me servum Allah cui revelatio data est proclamans.",
+    "Liber et sapientia et Torah et Evangelium mihi edoctus est.",
+    "Caecum et leprosum sanavi et mortuos suscitavi, Allah permittente.",
+    "Argillam in formam avium formavi, et illae, Dei permissu, aves factae sunt.",
+    "Nuntium laetum nuntiavi de nuntio post me venturo, nomine Ahmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Jalut (Goliath)",
+        "Propheta Dhul-Kifl",
+        "Propheta Salih",
+        "Propheta Isaiae (Iesus)",
+        "Propheta Al-Yasa (Eliseus)"
+      ],
+      "answer": "Propheta Isaiae (Iesus)"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "A magno pisce deglutitus est",
+        "Arcam aedificavit ut diluvium superviveret",
+        "In cunis locutus est et miracula permisit Allah",
+        "In ignem coniectus, refrigeratus et tutus factus",
+        "Mare baculo divisit"
+      ],
+      "answer": "In cunis locutus est et miracula permisit Allah"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Rubus Ardens",
+        "Aves fictiles ad vitam revocatae",
+        "Arca",
+        "Vitulus Aureus",
+        "Baculus qui in serpentem factus est"
+      ],
+      "answer": "Aves fictiles ad vitam revocatae"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "Magno terrae motu deletus",
+        "Tonitruali fragore deleta",
+        "In magno diluvio submersi",
+        "A terra propter superbiam absorptus",
+        "Ad Allah elevatus, nec occisus nec crucifixus"
+      ],
+      "answer": "Ad Allah elevatus, nec occisus nec crucifixus"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

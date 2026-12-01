@@ -1,0 +1,61 @@
+{
+  "title": "Dagg bi am Feeñu",
+  "intro": "Ci biir ndaje bu bari nit, di bàyyi xel ci ñi am doole ak ñi am kàttan, mu am ku kenn gisul ku ñëw ci anam wu tekkaaral, yàkkamti ñu fàttaliku ko. Bu ñu njëkkee bàyyi xel ci ruuh bii, dina nekk sabab bi Yàlla jubbanti, muy sargal njub ci kaw daraja.",
+  "clues": [
+    "Maa ngi ñëw ak xol bu féex, ngir setal sama bopp, ba noppi am njariñ ci fàttaliku bi.",
+    "Ma jegesi ci jamono ji Yonent bi doon waxtaan ak njiiti Quraysh yu mag, di yaakaar yoon.",
+    "Mënu ma gis ak samay bët, waaye maa ngi wut gis-gis ak sama xol.",
+    "Ñu daal di gëna xëcc sama kanam, ba noppi ma wëlbatiku ci saa si, te du ndax bañeel waaye ndax dafa doon xatal sama xel.",
+    "Allah dafa wàcce ay aaya yuy ŋàññi sama kanam ak sargal sama ñëw bu dëggu.",
+    "Man maay Abdullaah ibn Ummu Maktum, àndaba bu gumba gi ñëwam tax ñu wàcc Suuratu Abasa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Man Kan laa?",
+      "options": [
+        "Hamza ibn abdul muttaalib",
+        "Waraqah ben Nawfal",
+        "Abdallaah ibn Umm Maktum, sahaba bu bët bi",
+        "Abu Jahl ben Hisam",
+        "Mus'ab ibn Umayr"
+      ],
+      "answer": "Abdallaah ibn Umm Maktum, sahaba bu bët bi"
+    },
+    "trial": {
+      "label": "Luy sama àtte/xew-xew?",
+      "options": [
+        "Ma laaj ñu xaaj weer wi ngir firnde",
+        "Jën wu mag wann nama ndax bàyyi sama askan",
+        "Dama ñëwoon ngir setal Yàlla, fekk Yonent bi nekkoon ci njiiti Quraysh",
+        "Dañu ma wax ma tekki géntu buur bi ci kaso bi",
+        "Dañu ma digal ma saraxe sama benn doom"
+      ],
+      "answer": "Dama ñëwoon ngir setal Yàlla, fekk Yonent bi nekkoon ci njiiti Quraysh"
+    },
+    "location": {
+      "label": "Mbir mu am solo ci sama jaar-jaar",
+      "options": [
+        "Le palais de verre à miroir à Saba",
+        "Safara biñ waajal kiy dagg yàlla yi",
+        "Teen bi ñu tasee benn chemise ak deret ju dul dëgg",
+        "Ark biñ tabax ngir mucc ci mbënd mi",
+        "Assemblée njiiti Quraysh ñu ngi koy woo ci Islaam"
+      ],
+      "answer": "Assemblée njiiti Quraysh ñu ngi koy woo ci Islaam"
+    },
+    "outcome": {
+      "label": "Luñu ma wax?",
+      "options": [
+        "Yalla taxa suuf si wann ma ak sama alal ngir sama mbey",
+        "Allah daf ma xëcc man ak sama larme ci géej gi xaajaloo",
+        "Yallah def man ak sama askan ay maymu ndax jàmm bisu noflaay bi",
+        "Yalla wàcce na Suuratu Abasa ngir sargal ma, Yonent bi dalal nama ci ganaw",
+        "Yalla yonne picc yu am xeer yu ban ngir yaxx sama larme"
+      ],
+      "answer": "Yalla wàcce na Suuratu Abasa ngir sargal ma, Yonent bi dalal nama ci ganaw"
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

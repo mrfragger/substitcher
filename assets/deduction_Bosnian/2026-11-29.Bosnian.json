@@ -1,0 +1,61 @@
+{
+  "title": "San koji je predvidio sudbinu",
+  "intro": "Zamislite da dobijete viziju zvijezda koje se klanjaju u strahopoštovanju, samo da biste se suočili sa zavišću onih najbližih. Bačena u tamu i odnesena u daleku zemlju, ova figura se uzdigla iz ropstva da savjetuje naciju kroz godine obilja i gladi.",
+  "clues": [
+    "Moj Gospod me je blagoslovio tumačenjem snova i događaja.",
+    "Zavidjela su mi rođena braća, koja su iz ljubomore kovala zavjeru protiv mene.",
+    "Bačen sam u dubine bunara, a kasnije prodan za bijednu cijenu prolaznicima.",
+    "Odupro sam se iskušenju u kući svog gospodara u Egiptu, birajući zatvor umjesto neposlušnosti Allahu.",
+    "Protumačio sam snove dvojice zatvorskih drugova, a kasnije i san o sedam debelih krava koje je pojelo sedam mršavih.",
+    "Bio sam zadužen za skladišta zemlje i konačno sam se ponovo ujedinio sa svojom porodicom koja mi je u zahvalnosti pala ničice."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko sam ja?",
+      "options": [
+        "Poslanik Hud",
+        "Poslanik Šu'ajb (Džetro)",
+        "Poslanik Jusuf (Josif)",
+        "Poslanik Ajjub (Job)",
+        "Poslanik Lut (Lot)"
+      ],
+      "answer": "Poslanik Jusuf (Josif)"
+    },
+    "trial": {
+      "label": "S kojim sam se iskušenjem suočio/suočila?",
+      "options": [
+        "Izdani od braće i bačeni u bunar",
+        "Uskraćena voda čudesnoj devi",
+        "Sagradio sam arku usred ruganja mog naroda",
+        "Bačen u plamteću vatru neozlijeđen",
+        "Progutala ga je velika riba u moru"
+      ],
+      "answer": "Izdani od braće i bačeni u bunar"
+    },
+    "location": {
+      "label": "Koji ključni element obilježava moju priču?",
+      "options": [
+        "Plamteća vatra pripremljena za pogubljenje",
+        "Velika arka na poplavnim vodama",
+        "Gorući grm na gori Sinaj",
+        "Rezbarene planinske nastambe u Al-Hijru",
+        "Dubok bunar u divljini"
+      ],
+      "answer": "Dubok bunar u divljini"
+    },
+    "outcome": {
+      "label": "Kako se završila moja priča?",
+      "options": [
+        "Spašen od požara koji je postao hladan i miran",
+        "Dobio iscjeljenje nakon duge patnje i gubitka",
+        "Uništen silovitim vjetrom zbog prkosa",
+        "Povjerene su mu egipatske riznice i ponovo se ujedinio s porodicom",
+        "Izbavljen kroz more dok se faraon utapao"
+      ],
+      "answer": "Povjerene su mu egipatske riznice i ponovo se ujedinio s porodicom"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

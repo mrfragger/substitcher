@@ -1,0 +1,61 @@
+{
+  "title": "Te Hīni i Tua atu i te Ana",
+  "intro": "Whakaarohia tētahi wairua whakawhirinaki i roto i tētahi tāone o ngā whakapakoko, i mōhiotia mō tōna pono i mua noa atu i te taenga mai o te whakakitenga. Hoki atu ki tētahi ana mokemoke, kātahi ka haere i tētahi haerenga mawhiti i te pō ka huri i te hītori. Ka taea e koe te whakahua i tēnei pononga a Allah?",
+  "clues": [
+    "I mua i te taenga mai o te whakakitenga ki ahau, i mōhiotia ahau e tōku iwi he tangata pono.",
+    "I hoki ahau ki tētahi ana mō te karakia i te taenga mai o ngā kupu tuatahi o te whakakitenga ki ahau.",
+    "I tūtaki ahau ki te whakahē, ki te tawai me te pouri i roto i tōku tāone, heoi i haere tonu taku karanga ki te Atua kotahi.",
+    "I haria ahau i te pō i te whare mōkihi tapu ki te whare mōkihi tawhiti rawa atu, ā, ki tua atu hoki.",
+    "I wehe atu māua ko taku hoa i tōku kāinga i te pō, i roto i tētahi ana e piri ana i te mea e rapu ana ngā kaiwhai.",
+    "I tomo ahau ki tētahi tāone hou, ā, i reira ka whakatūria e Allah tētahi hapori mōku, ā, ka oti i a ia taku misioni hei tohu aroha ki ngā ao katoa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Poropiti a Ihaia",
+        "Poropiti Muhammad",
+        "Poropiti a Noa",
+        "Poropiti Ihāperama",
+        "Poropiti a Mohi"
+      ],
+      "answer": "Poropiti Muhammad"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te Hijrah ki Madinah me te whakatūnga o te hapori",
+        "Te horomia e te ika nui",
+        "Te wehe i te moana hei mawhiti atu i a Parao",
+        "Te hanga i te Āraka hei oranga mō te Waipuke",
+        "Te maka ki te ahi mō te wawahi i ngā whakapakoko"
+      ],
+      "answer": "Te Hijrah ki Madinah me te whakatūnga o te hapori"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "Te ahi mura i whakaritea e te hunga karakia whakapakoko",
+        "Te Āka i hangaia i raro i te tohutohu a te Atua",
+        "Te Ana o Thawr i te haerenga hekenga",
+        "Maunga Hinai te wāhi i riro mai ai te Torah",
+        "Te puku o te tohorā i te hohonutanga o te moana"
+      ],
+      "answer": "Te Ana o Thawr i te haerenga hekenga"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I toremi te hunga whakaponokore i te Waipuke, ā, i ora te hunga whakapono",
+        "Nā te whakahau a Allah i mātao ai te ahi, ā, i marino ai.",
+        "I tukuna e te tohorā tana herehere i muri i te ripeneta me te whakakororia",
+        "I toremi a Parao me tana ope taua i te moana",
+        "I whakatūria he hapori haumaru, ā, i horapa te Ihirama hei tohu aroha ki ngā ao katoa"
+      ],
+      "answer": "I whakatūria he hapori haumaru, ā, i horapa te Ihirama hei tohu aroha ki ngā ao katoa"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

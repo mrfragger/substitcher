@@ -1,0 +1,61 @@
+{
+  "title": "Y Ddinas Wedi'i Throi Wyneb i Waered",
+  "intro": "Mewn dyffryn llawn llygredd, safodd un enaid ffyddlon ar ei ben ei hun yn erbyn y llanw. Wedi'i dasgu o alw cymuned herfeiddiol yn ôl i burdeb, wynebodd y ffigur hwn wawd, bygythiadau, a dinistr eithaf yn disgyn o'r awyr.",
+  "clues": [
+    "Cefais fy anfon fel negesydd at gymuned a oedd yn torri pob terfyn.",
+    "Rhybuddiais fy mhobl am anfoesoldeb nad oedd unrhyw genedl o'u blaenau wedi'i gyflawni.",
+    "Cynigiais arweiniad mewn purdeb, ond gwnaeth fy mhobl fy ngwatwar a mynnu cosb yn lle hynny.",
+    "Gweddïais ar Allah am gymorth yn erbyn fy mhobl llygredig pan oeddent yn bygwth fy ngyrru allan.",
+    "Daeth angylion ataf ar ffurf gwesteion, ac roeddwn i'n ofni amdanyn nhw oherwydd fy mhobl.",
+    "Gorchmynnwyd i mi adael gyda'r nos gyda fy nilynwyr, a glawiodd cerrig o glai wedi'i bobi ar y rhai a adawyd ar ôl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Pwy ydw i?",
+      "options": [
+        "Proffwyd Shuayb",
+        "Proffwyd Lut",
+        "Y Proffwyd Idris",
+        "Proffwyd Salih",
+        "Proffwyd Hud"
+      ],
+      "answer": "Proffwyd Lut"
+    },
+    "trial": {
+      "label": "Beth oedd trosedd fy mhobl?",
+      "options": [
+        "Torri llinynnau camel benywaidd Allah",
+        "Cyflawni anfoesoldeb cywilyddus nad oedd yn hysbys i unrhyw genedl o'r blaen",
+        "Adeiladu tyrau uchel allan o haerllugrwydd",
+        "Addoli'r llo aur yn absenoldeb eu harweinydd",
+        "Mesur a phwysau di-rwystr mewn masnach"
+      ],
+      "answer": "Cyflawni anfoesoldeb cywilyddus nad oedd yn hysbys i unrhyw genedl o'r blaen"
+    },
+    "location": {
+      "label": "Beth Anfonwyd yn Erbyn y Troseddwyr?",
+      "options": [
+        "Llifogydd a orchuddiodd gopaon y mynyddoedd",
+        "Cerrig o glai wedi'u pobi wedi'u marcio gan eich Arglwydd",
+        "Chwyth nerthol a'u gafaelodd ar godiad haul",
+        "Adar yn cario cerrig yn erbyn byddin gydag eliffantod",
+        "Haid o locustiaid, llau a brogaod"
+      ],
+      "answer": "Cerrig o glai wedi'u pobi wedi'u marcio gan eich Arglwydd"
+    },
+    "outcome": {
+      "label": "Beth Oedd Fy Nghanlyniad Terfynol?",
+      "options": [
+        "Cefais fy nghodi'n fyw i'r nefoedd",
+        "Cefais fy llyncu gan bysgodyn mawr yna cael fy maddau",
+        "Cefais fy nhaflu i dân a ddaeth yn oer ac yn ddiogel",
+        "Cefais fy achub gyda fy nilynwyr ac eithrio fy mhriod a adawyd ar ôl",
+        "Cysgais mewn ogof am flynyddoedd lawer"
+      ],
+      "answer": "Cefais fy achub gyda fy nilynwyr ac eithrio fy mhriod a adawyd ar ôl"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

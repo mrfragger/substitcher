@@ -1,0 +1,61 @@
+{
+  "title": "Ikidodo kiri hirya y'Isenga",
+  "intro": "Ibaze umutima wizigirwa uri mu gisagara c’ibigirwamana, uzwi ko ari ubugororotsi kera cane imbere y’uko ihishurirwa riza. Gusubira inyuma mu mwobo w’irungu, hanyuma urugendo rw’ijoro rwo guhunga rwohindura amateka. Woba ushobora kwita izina ry’uwo musuku wa Allah?",
+  "clues": [
+    "Namenyekanye mu bantu banje nk’uwo kwizigirwa imbere y’uko ihishurirwa nza kuri jewe.",
+    "Nasubiye inyuma mu mwobo kugira ngo nsenge igihe amajambo ya mbere y’ihishurirwa yanmanukirako.",
+    "Narahuye n’uguhagarika, gutwengwa n’intuntu mu gisagara canje yamara ndabandanya guhamagara Imana imwe.",
+    "Najanwa mw’ijoro kuva ku musigiti mweranda gushika ku musigiti uri kure cane no kure cane.",
+    "Nava i muhira mw’ijoro ndi kumwe n’uwo twari kumwe, twihisha mu mwobo mu gihe abakurikirana bariko bararondera.",
+    "Naciye ninjira mu gisagara gishasha aho Allah yashinze umuryango, ndaheza n’ubutumwa bwanje nk’imbabazi ku masi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Jewe ndi nde?",
+      "options": [
+        "Umuhanuzi Yesaya",
+        "Umuhanuzi Muhamadi",
+        "Umuhanuzi Nuh",
+        "Umuhanuzi Ibrahimu",
+        "Umuhanuzi Musa"
+      ],
+      "answer": "Umuhanuzi Muhamadi"
+    },
+    "trial": {
+      "label": "Igerageza/Ivyabaye",
+      "options": [
+        "Hijrah i Madina no gushinga umuryango .",
+        "Kumirwa n'ifi nini .",
+        "Guca ibice ikiyaga kugira ngo bacike Farawoni .",
+        "Kubaka Ubwato kugira ngo barokoke Umwuzure",
+        "Gutabwa mu muriro kubera gumena ibigirwamana ."
+      ],
+      "answer": "Hijrah i Madina no gushinga umuryango ."
+    },
+    "location": {
+      "label": "Ikintu nyamukuru",
+      "options": [
+        "Umuriro waka ururumba wateguwe n’abasenga ibigirwamana .",
+        "Ubwato bwakozwe bishingiye ku buyobozi bw’Imana .",
+        "Isenga rya Thawr ku rugendo rwo kwimuka",
+        "Umusozi wa Sinayi aho Torah yakiriwe .",
+        "Inda y'ikiyaga kiri mu binogo vy'ikiyaga"
+      ],
+      "answer": "Isenga rya Thawr ku rugendo rwo kwimuka"
+    },
+    "outcome": {
+      "label": "Ingaruka",
+      "options": [
+        "Umwuzure wararoze abahakana maze abizera bararokoka .",
+        "Umuriro warakonje kandi ugira amahoro ku itegeko rya Allah",
+        "Ico gikoko citwa baleine cararekuye umunyagihugu waco inyuma yo kwihana no guhimbazwa .",
+        "Ikiyaga cararoze Farawo n'ingabo ziwe .",
+        "Umuryango utekanye warashinzwe kandi ubuyisilamu burakwiragira nk'imbabazi ku isi ."
+      ],
+      "answer": "Umuryango utekanye warashinzwe kandi ubuyisilamu burakwiragira nk'imbabazi ku isi ."
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

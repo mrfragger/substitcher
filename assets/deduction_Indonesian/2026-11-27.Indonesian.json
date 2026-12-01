@@ -1,0 +1,61 @@
+{
+  "title": "Kota yang Terbalik",
+  "intro": "Di lembah yang dipenuhi korupsi, satu jiwa yang setia berdiri sendirian melawan arus. Ditugaskan untuk memanggil komunitas yang membangkang kembali kepada kesucian, sosok ini menghadapi ejekan, ancaman, dan kehancuran yang akan datang dari langit.",
+  "clues": [
+    "Aku diutus sebagai pembawa pesan kepada sebuah komunitas yang melampaui segala batasan.",
+    "Aku memperingatkan umatku tentang suatu perbuatan amoral yang belum pernah dilakukan oleh bangsa mana pun sebelum mereka.",
+    "Aku menawarkan bimbingan dalam kesucian, tetapi kaumku mengejekku dan menuntut hukuman sebagai gantinya.",
+    "Aku berdoa kepada Allah memohon pertolongan melawan orang-orangku yang korup ketika mereka mengancam akan mengusirku.",
+    "Malaikat-malaikat datang kepadaku dalam wujud tamu, dan aku takut akan keselamatan mereka karena bangsaku.",
+    "Aku diperintahkan untuk pergi di malam hari bersama para pengikutku, dan batu-batu dari tanah liat yang dibakar menghujani mereka yang tertinggal."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Siapakah Saya?",
+      "options": [
+        "Nabi Syu'ab",
+        "Nabi Lut",
+        "Nabi Idris",
+        "Nabi Salih",
+        "Nabi Hud"
+      ],
+      "answer": "Nabi Lut"
+    },
+    "trial": {
+      "label": "Apa Kejahatan Kaumku?",
+      "options": [
+        "Melumpuhkan unta betina Allah",
+        "Melakukan perbuatan amoral yang memalukan dan belum pernah dikenal oleh bangsa mana pun sebelumnya.",
+        "Membangun menara-menara tinggi karena kesombongan.",
+        "Menyembah anak lembu emas saat pemimpin mereka tidak ada.",
+        "Menahan ukuran dan berat dalam perdagangan"
+      ],
+      "answer": "Melakukan perbuatan amoral yang memalukan dan belum pernah dikenal oleh bangsa mana pun sebelumnya."
+    },
+    "location": {
+      "label": "Apa yang Dikirimkan Terhadap Para Pelanggar?",
+      "options": [
+        "Banjir yang menutupi puncak-puncak gunung",
+        "Batu-batu dari tanah liat yang dibakar yang ditandai oleh Tuhanmu",
+        "Ledakan dahsyat yang menerjang mereka saat matahari terbit.",
+        "Burung-burung membawa batu melawan pasukan yang dilengkapi gajah.",
+        "Sekumpulan belalang, kutu, dan katak"
+      ],
+      "answer": "Batu-batu dari tanah liat yang dibakar yang ditandai oleh Tuhanmu"
+    },
+    "outcome": {
+      "label": "Apa hasil akhir yang saya peroleh?",
+      "options": [
+        "Aku diangkat hidup-hidup ke surga",
+        "Aku ditelan oleh ikan besar lalu diampuni",
+        "Aku dilemparkan ke dalam api yang kemudian menjadi dingin dan aman.",
+        "Aku diselamatkan bersama para pengikutku kecuali pasanganku yang tertinggal.",
+        "Aku tidur di dalam gua selama bertahun-tahun."
+      ],
+      "answer": "Aku diselamatkan bersama para pengikutku kecuali pasanganku yang tertinggal."
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Umuzi Uphendukezelwe Phansi",
+  "intro": "Esigodini esasigcwele inkohlakalo, umphefumulo owodwa othembekile wema wodwa umelene nolwandle. Enomsebenzi wokubiza umphakathi ophikisayo ukuba ubuyele ebumsulweni, lo muntu wabhekana nokuhlekwa usulu, izinsongo, kanye nokubhujiswa kokugcina kwehla kuvela esibhakabhakeni.",
+  "clues": [
+    "Ngathunyelwa njengesithunywa emphakathini oweqa yonke imingcele.",
+    "Ngaxwayisa abantu bakithi ngokuziphatha okubi okungekho sizwe ngaphambi kwabo esake sakwenza.",
+    "Nganikeza isiqondiso ngobumsulwa, kodwa abantu bami bangihleka usulu futhi bafuna isijeziso esikhundleni salokho.",
+    "Ngathandaza ku-Allah ngicela usizo kubantu bami abakhohlakele lapho bengisongela ngokungixosha.",
+    "Izingelosi zeza kimi zisesimweni sezivakashi, futhi ngangizesaba ngenxa yabantu bakithi.",
+    "Ngayalwa ukuba ngihambe ebusuku nabalandeli bami, futhi amatshe obumba olubhakiwe athela phezu kwalabo abasele ngemuva."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ngingubani mina?",
+      "options": [
+        "Umprofethi uShuayb",
+        "Umprofethi uLut",
+        "Umprofethi u-Idris",
+        "Umprofethi uSalih",
+        "Umprofethi uHud"
+      ],
+      "answer": "Umprofethi uLut"
+    },
+    "trial": {
+      "label": "Yayiyini Icala Labantu Bami?",
+      "options": [
+        "Ukuhlikihla ikamela lensikazi lika-Allah",
+        "Ukwenza ukuziphatha okubi okuhlazisayo okungaziwa yinoma yisiphi isizwe ngaphambili",
+        "Ukwakha imibhoshongo ephakeme ngokuzikhukhumeza",
+        "Ukukhulekela ithole legolide engekho umholi wabo",
+        "Isilinganiso sokubamba kanye nesisindo ekuhwebeni"
+      ],
+      "answer": "Ukwenza ukuziphatha okubi okuhlazisayo okungaziwa yinoma yisiphi isizwe ngaphambili"
+    },
+    "location": {
+      "label": "Yini Eyathunyelwa Kulabo Abaphula Imithetho?",
+      "options": [
+        "Isikhukhula esamboza iziqongo zezintaba",
+        "Amatshe obumba olubhakiwe aphawulwe yiNkosi yakho",
+        "Ukuqhuma okukhulu okwababamba ekuphumeni kwelanga",
+        "Izinyoni ezithwele amatshe zihlasela ibutho elinezindlovu",
+        "Iqulu lezinkumbi, izintwala namaxoxo"
+      ],
+      "answer": "Amatshe obumba olubhakiwe aphawulwe yiNkosi yakho"
+    },
+    "outcome": {
+      "label": "Uyini Umphumela Wami Wokugcina?",
+      "options": [
+        "Ngavuselwa ezulwini ngiphila",
+        "Ngagwinywa yinhlanzi enkulu ngabe sengithethelelwa",
+        "Ngaphonswa emlilweni owaba pholile futhi waphephile",
+        "Ngasindiswa nabalandeli bami ngaphandle komlingani wami owayesele ngemuva",
+        "Ngilale emhumeni iminyaka eminingi"
+      ],
+      "answer": "Ngasindiswa nabalandeli bami ngaphandle komlingani wami owasala ngemuva"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

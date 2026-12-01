@@ -1,0 +1,61 @@
+{
+  "title": "Ny Tombo-kase any Ambonin'ny Lava-bato",
+  "intro": "Alaivo sary an-tsaina ny olona iray azo itokisana ao amin'ny tanànan'ny sampy, fantatra amin'ny fahamarinany ela be talohan'ny nahatongavan'ny fanambarana. Miala any amin'ny lava-bato manirery, avy eo dia manao dia an-tongotra amin'ny alina izay hanova ny tantara. Azonao lazaina ve ny anaran'ity mpanompon'i Allah ity?",
+  "clues": [
+    "Fantatra teo amin'ny vahoakako ho olona mendri-pitokisana aho talohan'ny nahatongavan'ny fanambarana tamiko.",
+    "Nisintona tany amin'ny lava-bato aho mba hivavaka rehefa nidina tamiko ny teny voalohany nambara.",
+    "Niatrika ankivy, fanesoana ary alahelo tao an-tanànako aho nefa mbola nanohy niantso an'Andriamanitra tokana ihany.",
+    "Nentina tamin'ny alina avy tao amin'ny moskea masina nankany amin'ny moskea lavitra indrindra sy tany ambadika aho.",
+    "Niala tao an-trano aho tamin'ny alina niaraka tamin'ny namako, niafina tao anaty lava-bato raha mbola nitady anay ireo mpanenjika.",
+    "Niditra tanàna vaovao aho izay nanorenan'i Allah vondrom-piarahamonina ho ahy ary nahavita ny iraka nampanaovina ahy ho famindram-po ho an'izao tontolo izao."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Mpaminany Isa",
+        "Mpaminany Muhammad",
+        "Mpaminany Noa",
+        "Mpaminany Ibrahim",
+        "Mpaminany Musa"
+      ],
+      "answer": "Mpaminany Muhammad"
+    },
+    "trial": {
+      "label": "Fitsapana/Hetsika",
+      "options": [
+        "Ny Hijrah nankany Madinah sy ny fananganana ny vondrom-piarahamonina",
+        "Voatelina tamin'ilay trondro lehibe",
+        "Nanasaraka ny ranomasina mba handosirana an'i Farao",
+        "Fanamboarana ny Sambofiara mba ho tafavoaka velona tamin'ny Safodrano",
+        "Atsipy ao anaty afo noho ny famotehana ny sampy"
+      ],
+      "answer": "Ny Hijrah nankany Madinah sy ny fananganana ny vondrom-piarahamonina"
+    },
+    "location": {
+      "label": "Singa fototra",
+      "options": [
+        "Ny afo mirehitra izay nomanin'ireo mpanompo sampy",
+        "Ny Fiara izay naorina araka ny toromarik'Andriamanitra",
+        "Lava-bato Thawr nandritra ny dian'ny fifindra-monina",
+        "Tendrombohitra Sinay izay nandraisana ny Torah",
+        "Kibon'ny trozona any amin'ny halalin'ny ranomasina"
+      ],
+      "answer": "Lava-bato Thawr nandritra ny dian'ny fifindra-monina"
+    },
+    "outcome": {
+      "label": "vokatra",
+      "options": [
+        "Nandetika ireo tsy mpino ny Safodrano ary voavonjy ireo mpino",
+        "Nangatsiaka sy nilamina ny afo noho ny didin'i Allah",
+        "Nafahan'ilay trozona ny babony rehefa avy nibebaka sy nanome voninahitra azy",
+        "Nandena an'i Farao sy ny tafiny ny ranomasina",
+        "Niorina ny vondrom-piarahamonina azo antoka ary niely ho famindram-po ho an'izao tontolo izao ny finoana silamo"
+      ],
+      "answer": "Niorina ny vondrom-piarahamonina azo antoka ary niely ho famindram-po ho an'izao tontolo izao ny finoana silamo"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

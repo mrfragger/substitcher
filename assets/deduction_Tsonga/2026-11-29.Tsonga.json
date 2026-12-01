@@ -1,0 +1,61 @@
+{
+  "title": "Norho Lowu Voneke Vumundzuku",
+  "intro": "Anakanya u kuma xivono xa tinyeleti ti nkhinsama hi xichavo, ntsena u langutana ni mavondzo lama humaka eka lava nga ekusuhi swinene. Lahleriwa emunyameni ivi a yisiwa etikweni ra le kule, xifaniso lexi xi pfukile evuhlongeni leswaku xi ya tsundzuxa tiko eka malembe ya ku tala ni ndlala.",
+  "clues": [
+    "Ndzi katekisiwile hi Hosi ya mina hi nhlamuselo ya milorho na swiendlakalo.",
+    "A ndzi vondzokeriwa hi vamakwerhu va mina, lava a va ndzi endla makungu hikwalaho ka mavondzo.",
+    "Ndzi lahleriwe evuentweni bya xihlovo ivi endzhakunyana ndzi xavisiwe hi nxavo lowu nga nyawuriki eka vafambi lava hundzaka.",
+    "Ndzi lwisane ni ndzingo endlwini ya n’wini wa mina eEgipta, ndzi hlawula ku khotsiwa ku tlula ku nga yingisi Allah.",
+    "Ndzi hlamusele milorho ya vanghana vambirhi va le khotsweni, naswona endzhakunyana ndzi hlamusele norho wa tihomu ta nkombo leti noneke leti dyiweke hi tin’wana ta nkombo leti nga riki na mafurha.",
+    "Ndzi vekiwile ku va mulanguteri wa tindlu ta vuhlayiselo bya misava naswona eku heteleleni ndzi hlanganisiwe ni ndyangu wa mina lowu nkhinsameke wu nkhensa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Xana Ndzi mani?",
+      "options": [
+        "Muprofeta Hud",
+        "Muprofeta Shu’ayb (Yetro) .",
+        "Muprofeta Yusuf (Yosefa) .",
+        "Muprofeta Ayyab (Yobo) .",
+        "Muprofeta Luti (Lota) ."
+      ],
+      "answer": "Muprofeta Yusuf (Yosefa) ."
+    },
+    "trial": {
+      "label": "Hi Rihi Ndzingo lowu Ndzi Languteke na wona?",
+      "options": [
+        "U xengiwe hi vamakwerhu ivi a hoxiwa exihlobyeni",
+        "Ku ariwa mati eka kamela ya xisati ya singita",
+        "U ake ngalava exikarhi ka ku hlekuriwa hi vanhu va mina",
+        "Ku lahleriwa endzilweni lowu pfurhaka a nga vavisekanga",
+        "Ku mitiwa hi nhlampfi leyikulu elwandle"
+      ],
+      "answer": "U xengiwe hi vamakwerhu ivi a hoxiwa exihlobyeni"
+    },
+    "location": {
+      "label": "Hi Xihi Xiphemu Xa Nkoka Lexi Fungha Xitori Xa Mina?",
+      "options": [
+        "Ndzilo lowu pfurhaka lowu lunghiseleriweke ku dlayiwa",
+        "Areka leyikulu ehenhla ka mati ya ndhambi",
+        "Xihlahla lexi pfurhaka eNtshaveni ya Sinayi",
+        "Vutshamo bya le tintshaveni lebyi vatliweke eAl-Hijr",
+        "Xihlovo lexi dzikeke emananga"
+      ],
+      "answer": "Xihlovo lexi dzikeke emananga"
+    },
+    "outcome": {
+      "label": "Xana Xitori Xa Mina Xi Hete Njhani?",
+      "options": [
+        "Ku ponisiwa eka ndzilo lowu hundzukeke wo kufumela ni ku rhula",
+        "Ku nyikiwe ku horisiwa endzhaku ko xaniseka nkarhi wo leha ni ku lahlekeriwa",
+        "Ku lovisiwa hi moya wa matimba hikwalaho ko kaneta",
+        "U tshembisiwe tindlu ta vuhlayiselo ta le Egipta naswona u tlhele a hlangana ni ndyangu",
+        "U kutsuriwile hi lwandle loko Faro a ri karhi a nwela"
+      ],
+      "answer": "U tshembisiwe tindlu ta vuhlayiselo ta le Egipta naswona u tlhele a hlangana ni ndyangu"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

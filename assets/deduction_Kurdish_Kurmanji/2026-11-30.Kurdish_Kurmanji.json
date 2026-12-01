@@ -1,0 +1,61 @@
+{
+  "title": "Dengê Ji Dewrêşê",
+  "intro": "Xeyal bikin ku zarokekî nûbûyî bi zelalî diaxive dema ku di nav destên evîndar de ye, bêgunehiyê diparêze û dilsoziya xwe ji Xwedê re radigihîne. Ji şekildana axê bo şiklê çûkê bigire heya bangkirina ji bo nimêj û xêrxwaziyê, ev bendeyê Xwedê nîşanên ku temaşevanan matmayî dihêlin hildigire. Pêşde gav bavêjin û nasnameya li pişt van ecêban eşkere bikin.",
+  "clues": [
+    "Ez bi fermana Xwedê, wek nîşanek ji mirovahiyê re, bê bav ji dayik bûm.",
+    "Min wek pitikek di guldesteyê de axivî, min xwe wek bendeyê Xwedê yê ku wehya wî hatiye dayîn îlan kir.",
+    "Pirtûk û hîkmet û Tewrat û Încîl ji min re hîn bûn.",
+    "Min bi destûra Xwedê kor û bizam qenc kirin û mirî jî sax kirin.",
+    "Min ji axê şiklê çûkan çêkir û ew bi destûra Xwedê bûn çûk.",
+    "Min mizgîniya peyamberekî bi navê Ehmed ragihand ku wê piştî min were."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Calut (Golyat)",
+        "Pêxemberê Zul-Kifl",
+        "Pêxember Salih",
+        "Pêxember Îsa (Îsa)",
+        "Pêxember El-Yesa (El-Îleyşa)"
+      ],
+      "answer": "Pêxember Îsa (Îsa)"
+    },
+    "trial": {
+      "label": "Ceribandin/Bûyer",
+      "options": [
+        "Ji aliyê masiyek mezin ve hat daqurtandin",
+        "Ji bo ku ji lehiyê xilas bibin keştîyek ava kirin",
+        "Di dergûşê de axivî û bi destûra Xwedê mûcîze kir",
+        "Hat avêtin nav agirê ku sar û ewle bûye",
+        "Bi gopalekî derya ji hev veqetand"
+      ],
+      "answer": "Di dergûşê de axivî û bi destûra Xwedê mûcîze kir"
+    },
+    "location": {
+      "label": "Hêmana Sereke",
+      "options": [
+        "Dara Dişewite",
+        "Çûkên axê hatin vejandin",
+        "Keşti",
+        "Golika Zêrîn",
+        "Dara ku bû mar"
+      ],
+      "answer": "Çûkên axê hatin vejandin"
+    },
+    "outcome": {
+      "label": "Netîce",
+      "options": [
+        "Bi erdhejeke bihêz wêran bûye",
+        "Bi teqîneke tund ve wêran bûye",
+        "Di lehiya mezin de xeniqîn",
+        "Ji bo serbilindiyê ji aliyê erdê ve hat daqurtandin",
+        "Ji Xwedê re hatibe rakirin, ne hatibe kuştin û ne jî hatibe çarmîxkirin"
+      ],
+      "answer": "Ji Xwedê re hatibe rakirin, ne hatibe kuştin û ne jî hatibe çarmîxkirin"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

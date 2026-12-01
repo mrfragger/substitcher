@@ -1,0 +1,61 @@
+{
+  "title": "La voce dalla culla",
+  "intro": "Immaginate un neonato che parla con chiarezza tra braccia amorevoli, difendendo la propria innocenza e proclamando devozione ad Allah. Dal modellare l'argilla a forma di uccello all'incitare alla preghiera e alla carità, questo servo di Allah porta segni che lasciano gli osservatori a bocca aperta. Avvicinatevi e scoprite l'identità che si cela dietro queste meraviglie.",
+  "clues": [
+    "Sono nato senza padre per volere di Allah, come segno per l'umanità.",
+    "Parlai come un neonato nella culla, dichiarandomi servo di Allah a cui era stata data la rivelazione.",
+    "Mi è stato insegnato il Libro, la saggezza, la Torah e il Vangelo.",
+    "Ho guarito i ciechi e i lebbrosi e ho risuscitato i morti con il permesso di Allah.",
+    "Ho modellato l'argilla dandogli la forma di uccelli ed essi sono diventati uccelli con il permesso di Allah.",
+    "Ho annunciato la lieta novella dell'arrivo di un messaggero dopo di me, di nome Ahmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "Jalut (Golia)",
+        "Profeta Dhul-Kifl",
+        "Profeta Salih",
+        "Il profeta Isa (Gesù)",
+        "Profeta Al-Yasa (Eliseo)"
+      ],
+      "answer": "Il profeta Isa (Gesù)"
+    },
+    "trial": {
+      "label": "Prova/Evento",
+      "options": [
+        "Fu inghiottito da un grande pesce",
+        "Costruirono un'arca per sopravvivere al diluvio",
+        "Ha parlato nella culla e ha compiuto miracoli con il permesso di Allah.",
+        "Fu gettato in un fuoco reso freddo e sicuro",
+        "Dividere il mare con un bastone"
+      ],
+      "answer": "Ha parlato nella culla e ha compiuto miracoli con il permesso di Allah."
+    },
+    "location": {
+      "label": "Elemento chiave",
+      "options": [
+        "Il roveto ardente",
+        "Uccelli di argilla che prendono vita",
+        "L'Arca",
+        "Il vitello d'oro",
+        "Il bastone che si trasformò in serpente"
+      ],
+      "answer": "Uccelli di argilla che prendono vita"
+    },
+    "outcome": {
+      "label": "Risultato",
+      "options": [
+        "Distrutto da un potente terremoto",
+        "Distrutto da un'esplosione fragorosa",
+        "Annegato nel grande diluvio",
+        "Inghiottito dalla terra per orgoglio",
+        "Elevato ad Allah, né ucciso né crocifisso"
+      ],
+      "answer": "Elevato ad Allah, né ucciso né crocifisso"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

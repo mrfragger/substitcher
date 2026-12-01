@@ -1,0 +1,61 @@
+{
+  "title": "La cità la s’è girada",
+  "intro": "In d’una vall piena de corruziun, un’anema fedel la s’è fermada da sola cuntra la marea. Incaricà de ciamà una comunità sfidant indrè a la pureza, chesta figüra g’haveva de afruntà burla, minacc e distruziun final che vegniva giò del ciel.",
+  "clues": [
+    "Sun stà mandà cuma messagger a una comunità che g’ha traversà tüt i cunfin.",
+    "Ho avvertì el me popul de un’immoralità che nissuna naziun prima de luur g’haveva commess.",
+    "Ufrivi una guida in de la pureza, ma el me popul m’ha ciapà in gir e inveci dumandava una puniziun.",
+    "Ho pregad Allah per aiut contra el me popul currutt quand che g’han minacià de caciàm fœura.",
+    "I angel vegniven da mi in forma de ospit, e mi g’ho pagüra per luur per via del me popul.",
+    "Me l’è stait comandad de partì de nott cunt i me seguitur, e i sass de argila cotta piovevan sü quei che l’eran restà."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sun mi?",
+      "options": [
+        "El prufeta Shuayb",
+        "El profeta Lut",
+        "Profeta Idris",
+        "Profeta Salih",
+        "Profeta Hud"
+      ],
+      "answer": "El profeta Lut"
+    },
+    "trial": {
+      "label": "Che l’è stà el crimin del me popul?",
+      "options": [
+        "Mussà el camel de Allah",
+        "Commett vergognosa immoralità scognusüda de nissuna naziun prima",
+        "Costruir torr volt per arroganza",
+        "Adorà el vitell d’or en assenza del luur capo",
+        "Misura de ritenziun e pes in del cumers"
+      ],
+      "answer": "Commett vergognosa immoralità scognusüda de nissuna naziun prima"
+    },
+    "location": {
+      "label": "Cossa l’è stà mandà cuntra i trasgresur?",
+      "options": [
+        "Un'inondaziun che g'ha quatà sü i cimi di montagn",
+        "Piedre de argila cotta segnada del to Signor",
+        "Una forte esplusiun che i g’ha ciapà a l’alba",
+        "Uxei che purtan sass cuntra un esercit cun elefant",
+        "Un sciam de locust, pidocc e ran"
+      ],
+      "answer": "Piedre de argila cotta segnada del to Signor"
+    },
+    "outcome": {
+      "label": "Chel l’è stà el me risultà final?",
+      "options": [
+        "Sun stà levà sü vif in del ciel",
+        "Sun stà inglutì de un grand pess e poeu sun stà perdonad",
+        "Sun stà butà in del fœuch che l’è diventà frècc e sicür",
+        "Sun stà salvà cunt i me seguitur, però minga el me coniug che l’è stà lassà drée",
+        "G’ho durmiü in d’una caverna per tanti an"
+      ],
+      "answer": "Sun stà salvà cunt i me seguitur, però minga el me coniug che l’è stà lassà drée"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

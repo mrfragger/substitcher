@@ -1,0 +1,61 @@
+{
+  "title": "Rösten från vaggan",
+  "intro": "Föreställ dig en nyfödd som talar med klarhet medan den hålls i kärleksfulla armar, försvarar oskuld och förkunnar hängivenhet till Allah. Från att forma lera till en fågels form till att mana till bön och välgörenhet, bär denna Allahs tjänare tecken som häpnar åskådarna. Stig fram och avslöja identiteten bakom dessa underverk.",
+  "clues": [
+    "Jag föddes utan en far på Allahs befallning, som ett tecken för mänskligheten.",
+    "Jag talade som ett spädbarn i vaggan och förklarade mig själv vara Allahs tjänare, given uppenbarelse.",
+    "Jag lärdes Boken och visdomen och Toran och evangeliet.",
+    "Jag botade blinda och spetälska och uppväckte döda med Allahs tillåtelse.",
+    "Jag formade lera till fåglar och de blev fåglar med Allahs tillåtelse.",
+    "Jag förkunnade glada nyheter om en budbärare som skulle komma efter mig vid namn Ahmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Jalut (Goliath)",
+        "Profeten Dhul-Kifl",
+        "Profeten Salih",
+        "Profeten Isa (Jesus)",
+        "Profeten Al-Yasa (Elisha)"
+      ],
+      "answer": "Profeten Isa (Jesus)"
+    },
+    "trial": {
+      "label": "Test/Evenemang",
+      "options": [
+        "Blev uppslukad av en stor fisk",
+        "Byggde en ark för att överleva syndafloden",
+        "Talade i vaggan och utförde mirakel med Allahs tillåtelse",
+        "Kastades i en eld som gjordes sval och säker",
+        "Delade havet med en stav"
+      ],
+      "answer": "Talade i vaggan och utförde mirakel med Allahs tillåtelse"
+    },
+    "location": {
+      "label": "Nyckelelement",
+      "options": [
+        "Den brinnande busken",
+        "Lerfåglar väcks till liv",
+        "Arken",
+        "Guldkalven",
+        "Staven som blev en orm"
+      ],
+      "answer": "Lerfåglar väcks till liv"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Förstördes av en kraftig jordbävning",
+        "Förstördes av en dånande explosion",
+        "Drunknade i den stora översvämningen",
+        "Slukad av jorden för stolthet",
+        "Uppväckt till Allah, varken dödad eller korsfäst"
+      ],
+      "answer": "Uppväckt till Allah, varken dödad eller korsfäst"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Qyteti u kthye përmbys",
+  "intro": "Në një luginë të zhytur në korrupsion, një shpirt besnik qëndroi i vetëm kundër valës. I ngarkuar me detyrën për t'i bërë thirrje një komuniteti sfidues të kthehej në pastërti, kjo figurë u përball me tallje, kërcënime dhe shkatërrim përfundimtar që zbriste nga qielli.",
+  "clues": [
+    "Unë u dërgova si lajmëtar në një komunitet që i tejkalonte të gjitha kufijtë.",
+    "E paralajmërova popullin tim për një imoralitet që asnjë komb para tyre nuk e kishte kryer.",
+    "Unë ofrova udhëzime në pastërti, por populli im më tallte dhe kërkonte ndëshkim në vend të kësaj.",
+    "Iu luta Allahut për ndihmë kundër popullit tim të korruptuar kur ata kërcënuan të më dëbonin.",
+    "Engjëjt erdhën tek unë në formën e mysafirëve dhe unë kisha frikë për ta për shkak të popullit tim.",
+    "Më urdhëruan të largohesha natën me ndjekësit e mi, dhe gurë prej balte të pjekur ranë si shi mbi ata që mbetën pas."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kush jam unë?",
+      "options": [
+        "Profeti Shuajb",
+        "Profeti Lut",
+        "Profeti Idris",
+        "Profeti Salih",
+        "Profeti Hud"
+      ],
+      "answer": "Profeti Lut"
+    },
+    "trial": {
+      "label": "Cili ishte krimi i popullit tim?",
+      "options": [
+        "Prerja e devesë së Allahut",
+        "Kryerja e imoralitetit të turpshëm të panjohur për asnjë komb më parë",
+        "Ndërtimi i kullave të larta nga arroganca",
+        "Adhurimi i viçit të artë në mungesë të udhëheqësit të tyre",
+        "Masa dhe pesha e mbajtur në burim në tregti"
+      ],
+      "answer": "Kryerja e imoralitetit të turpshëm të panjohur për asnjë komb më parë"
+    },
+    "location": {
+      "label": "Çfarë u dërgua kundër shkelësve?",
+      "options": [
+        "Një përmbytje që mbuloi majat e maleve",
+        "Gurë prej balte të pjekur të shënuar nga Zoti yt",
+        "Një shpërthim i fuqishëm që i përfshiu ata në lindjen e diellit",
+        "Zogj që mbajnë gurë kundër një ushtrie me elefantë",
+        "Një tufë karkalecash, morrash dhe bretkosash"
+      ],
+      "answer": "Gurë prej balte të pjekur të shënuar nga Zoti yt"
+    },
+    "outcome": {
+      "label": "Cili Ishte Rezultati Im Përfundimtar?",
+      "options": [
+        "U ngrita i gjallë në qiell",
+        "Më gëlltiti një peshk i madh dhe pastaj më fali",
+        "U hodha në zjarr që u bë i freskët dhe i sigurt",
+        "Unë u shpëtova me ndjekësit e mi përveç bashkëshortit tim që mbeti pas",
+        "Kam fjetur në një shpellë për shumë vite"
+      ],
+      "answer": "Unë u shpëtova me ndjekësit e mi përveç bashkëshortit tim që mbeti pas"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

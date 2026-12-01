@@ -1,0 +1,61 @@
+{
+  "title": "Sekano se se kwa Morago ga Logaga",
+  "intro": "Akanya ka mowa o o ikanyegang mo motseng wa medingwana, o o neng o itsege ka botshepegi bogologolo pele ga tshenolo e tla. Boela morago kwa logageng lo lo jewang ke bodutu, morago ga moo loeto lwa bosigo lwa go tshaba lo lo neng lo tla bopa hisitori sesha. A o ka bitsa motlhanka yono wa ga Allah?",
+  "clues": [
+    "Ke ne ke itsege mo bathong ba me jaaka yo o ikanyegang pele ga tshenolo e tla mo go nna.",
+    "Ke ne ka boela morago kwa logageng go ya go obamela fa mafoko a ntlha a tshenolo a ne a fologela mo go nna.",
+    "Ke ne ka lebana le go kganelwa, go sotlwa le go hutsafala mo toropong ya gaetsho mme le fa go ntse jalo ke ne ka tswelela go bitsa Modimo o le mongwe fela.",
+    "Ke ne ke tsewa bosigo go tswa kwa mosque o o boitshepo go ya kwa mosque o o kgakala thata le go feta.",
+    "Ke ne ke tswa mo legaeng la me bosigo le molekane wa me, re iphitlha mo logageng fa batho ba ba neng ba ntshetse morago ba ntse ba phuruphutsha.",
+    "Ke ne ka tsena mo motseng o mosha kwa Allah a neng a ntlhomela setšhaba gone mme ka wetsa thomo ya me jaaka kutlwelobotlhoko mo mafatsheng."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Moporofeti Isa",
+        "Moporofeti Muhammad",
+        "Moporofeti Nuh",
+        "Moporofeti Ibrahime",
+        "Moporofeti Musa"
+      ],
+      "answer": "Moporofeti Muhammad"
+    },
+    "trial": {
+      "label": "Teko/Tiragalo",
+      "options": [
+        "Hijrah go ya Madinah le go tlhongwa ga setšhaba",
+        "Go mediwa ke tlhapi e kgolo",
+        "Go kgaoganya lewatle go falola Faro",
+        "Go Aga Areka gore e kgone go falola Morwalela",
+        "Go latlhelwa mo molelong ka ntlha ya go thuba medingwana"
+      ],
+      "answer": "Hijrah go ya Madinah le go tlhongwa ga setšhaba"
+    },
+    "location": {
+      "label": "Elemente ya Botlhokwa",
+      "options": [
+        "Molelo o o tukang o o baakantsweng ke baobamedi ba medingwana",
+        "Areka e e neng ya agiwa ka taelo ya Modimo",
+        "Logaga lwa Thawr mo loetong lwa go fuduga",
+        "Thaba ya Sinai kwa Tora e neng ya amogelwa gone",
+        "Mpa ya leruarua kwa botennyeng jwa lewatle"
+      ],
+      "answer": "Logaga lwa Thawr mo loetong lwa go fuduga"
+    },
+    "outcome": {
+      "label": "Botso",
+      "options": [
+        "Morwalela o ne wa nwetsa ba ba sa dumeleng mme badumedi ba pholosiwa .",
+        "Molelo o ne wa tsidifala le go nna le kagiso ka taelo ya ga Allah",
+        "Leruarua le ne la golola motshwarwa wa lone morago ga go ikwatlhaya le go galalediwa",
+        "Lewatle le ne la nwetsa Faro le masole a gagwe",
+        "Go ne ga tlhongwa setšhaba se se sireletsegileng mme Boiselamo jwa anama jaaka kutlwelobotlhoko mo mafatsheng"
+      ],
+      "answer": "Go ne ga tlhongwa setšhaba se se sireletsegileng mme Boiselamo jwa anama jaaka kutlwelobotlhoko mo mafatsheng"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

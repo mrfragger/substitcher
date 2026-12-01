@@ -1,0 +1,61 @@
+{
+  "title": "Errebelazioa Irabazi Zuen Etenaldia",
+  "intro": "Jendetza handiko jendetza batean, non arreta boteretsu eta eragin handikoengan zentratzen zen, bilatzaile ikusezin bat iritsi zen isilean, oroitzapenaren irrikan. Hasieran baztertua izan arren, arima hau zuzenketa jainkotiar baten arrazoia bihurtuko zen, zintzotasuna estatusaren gainetik goraipatuz.",
+  "clues": [
+    "Aurrera egin nuen gogotsu, purifikatu eta oroigarritik etekina ateratzeko asmoz.",
+    "Mezularia Quraysh-eko buruzagi ospetsuekin harremanetan zegoen bitartean hurbildu nintzen, gidaritza jasotzeko itxaropenarekin.",
+    "Ezin dut begiekin ikusi, baina bihotzarekin bilatu dut ikuspegia.",
+    "Une hartan, gaitzespenik egin zidaten eta aldendu egin ninduten, ez gorrotoagatik, distrakzioagatik baizik.",
+    "Ala-k kopeta zimurtu hori gaitzesteko eta nire etorrera zintzoa ohoratzeko bertsoak agertu zituen.",
+    "Abdullah ibn Umm Maktum naiz, Abasa Sura agerrarazi zuen itsu laguna."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Waraqah ibn Nawfal",
+        "Abdullah ibn Umm Maktum, Lagun Itsua",
+        "Abu Jahl ibn Hisham",
+        "Mus'ab ibn Umayr"
+      ],
+      "answer": "Abdullah ibn Umm Maktum, Lagun Itsua"
+    },
+    "trial": {
+      "label": "Zein izan zen nire epaiketa/gertaera?",
+      "options": [
+        "Ilargiaren zatiketa eskatu nuen froga gisa",
+        "Arrain handi batek irentsi ninduen nire herria uzteagatik",
+        "Profeta Quraysh buruzagiekin lanean ari zen bitartean, purifikazioa bila etorri nintzen.",
+        "Espetxean erregearen ametsa interpretatzeko eskatu zidaten",
+        "Nire seme bakarra sakrifikatzeko agindu zidaten"
+      ],
+      "answer": "Profeta Quraysh buruzagiekin lanean ari zen bitartean, purifikazioa bila etorri nintzen."
+    },
+    "location": {
+      "label": "Nire istorioaren elementu nagusia",
+      "options": [
+        "Sabako ispiluzko beirazko jauregia",
+        "Idoloen hauslearentzat prestatutako sua",
+        "Alkandora bat odol faltsuz zikindu zen putzua",
+        "Uholdeari aurre egiteko eraikitako Arka",
+        "Quraysh buruzagien batzarra Islamera deitua"
+      ],
+      "answer": "Quraysh buruzagien batzarra Islamera deitua"
+    },
+    "outcome": {
+      "label": "Zer dekretatu zen nire inguruan?",
+      "options": [
+        "Ala-k lurrak ni eta nire altxorra irentsiarazi zituen nire harrotasunagatik",
+        "Ala-k ni eta nire armada itsaso zatituan ito zituen",
+        "Ala-k ni eta nire herria tximino bihurtu ninduen Sabbata hausteagatik",
+        "Ala-k Abasa sura errebelatu zuen ni ohoratuz eta Profetak ondoren ongietorria eman zidan.",
+        "Ala-k buztinezko harriekin txoriak bidali zituen nire armada suntsitzeko"
+      ],
+      "answer": "Ala-k Abasa sura errebelatu zuen ni ohoratuz eta Profetak ondoren ongietorria eman zidan."
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

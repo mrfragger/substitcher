@@ -1,0 +1,61 @@
+{
+  "title": "Taqdirni bashorat qilgan tush",
+  "intro": "Tasavvur qiling-a, yulduzlar hurmat bilan egilib, eng yaqinlarining hasadiga duch kelishadi. Zulmatga tashlanib, uzoq yurtga olib ketilgan bu shaxs asirlikdan ko'tarilib, yillar davomida mo'l-ko'lchilik va ocharchilik davrida xalqqa maslahat berish uchun ko'tarildi.",
+  "clues": [
+    "Menga Rabbim tushlar va voqealarning ta'birini berishni ato etdi.",
+    "Rashk tufayli menga qarshi fitna uyushtirgan o'z akalarim ham menga hasad qilishardi.",
+    "Meni quduq tubiga tashlashdi va keyinroq o'tib ketayotgan yo'lovchilarga arzimas narxga sotishdi.",
+    "Men Misrda xo'jayinimning uyida vasvasaga qarshi turdim, Allohga itoatsizlik qilishdan ko'ra zindonni afzal ko'rdim.",
+    "Men ikki qamoqxonadoshimning tushlarini, keyinroq esa yettita semiz sigirning yettita ozg'in sigir yeb qo'ygani haqidagi tushni ta'birladim.",
+    "Men yer omborlariga mas'ul etib tayinlandim va nihoyat minnatdorchilik bilan sajda qilgan oilam bilan yana birlashdim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Payg'ambar Hud",
+        "Payg'ambar Shu'ayb (Yetro)",
+        "Yusuf payg'ambar (Yusuf)",
+        "Payg'ambar Ayyub (Ayyub)",
+        "Lut payg'ambar (alayhissalom)"
+      ],
+      "answer": "Yusuf payg'ambar (Yusuf)"
+    },
+    "trial": {
+      "label": "Qanday sinovga duch keldim?",
+      "options": [
+        "Aka-ukalar tomonidan xiyonat qilinib, quduqqa tashlangan",
+        "Mo''jizaviy tuyaga suv bermadi",
+        "Xalqimning masxaralari orasida kema qurdim",
+        "Sog'-salomat yonayotgan olovga tashlandi",
+        "Dengizda ulkan baliq yutib yubordi"
+      ],
+      "answer": "Aka-ukalar tomonidan xiyonat qilinib, quduqqa tashlangan"
+    },
+    "location": {
+      "label": "Mening hikoyamni qaysi asosiy element belgilaydi?",
+      "options": [
+        "Qatl qilish uchun tayyorlangan alangali olov",
+        "To'fon suvlari ustidagi ulkan kema",
+        "Sinay tog'idagi yonayotgan buta",
+        "Al-Hijrdagi o'ymakor tog' uylari",
+        "Cho'lda chuqur quduq"
+      ],
+      "answer": "Cho'lda chuqur quduq"
+    },
+    "outcome": {
+      "label": "Mening hikoyam qanday yakunlandi?",
+      "options": [
+        "Sovuq va osoyishta olovdan qutqarildi",
+        "Uzoq azob-uqubatlar va yo'qotishlardan keyin shifo berildi",
+        "Qarshilik uchun kuchli shamol bilan vayron qilingan",
+        "Misr omborlari ishonib topshirildi va oilasi bilan qayta birlashdi",
+        "Fir'avn cho'kib ketgan paytda dengiz orqali yetkazib berildi"
+      ],
+      "answer": "Misr omborlari ishonib topshirildi va oilasi bilan qayta birlashdi"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

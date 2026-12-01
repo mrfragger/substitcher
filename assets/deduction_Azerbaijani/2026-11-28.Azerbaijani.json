@@ -1,0 +1,61 @@
+{
+  "title": "Mağaranın Arxasındakı Möhür",
+  "intro": "Vəhy gəlməzdən çox əvvəl dürüstlüyü ilə tanınan bütlər şəhərində etibarlı bir ruh təsəvvür edin. Tənha bir mağaraya çəkilin, sonra tarixi yenidən formalaşdıracaq bir gecə qaçış səyahətinə çıxın. Allahın bu qulunun adını çəkə bilərsinizmi?",
+  "clues": [
+    "Mənə vəhy gəlməzdən əvvəl qövmüm arasında etibarlı biri kimi tanınırdım.",
+    "İlk vəhy kəlamları mənə nazil olanda ibadət etmək üçün bir mağaraya çəkildim.",
+    "Şəhərimdə boykot, istehza və kədərlə üzləşdim, amma yenə də tək Tanrıya yalvarmağa davam etdim.",
+    "Gecələr məni müqəddəs məsciddən ən uzaq məscidə və ondan da uzaqlara apardılar.",
+    "Gecələr yoldaşımla birlikdə evdən çıxdım, təqibçilər axtararkən mağarada sığındım.",
+    "Mən yeni bir şəhərə daxil oldum və orada Allah mənim üçün bir icma yaratdı və aləmlərə rəhmət olaraq vəzifəmi yerinə yetirdi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "İsa peyğəmbər",
+        "Məhəmməd peyğəmbər",
+        "Nuh peyğəmbər",
+        "İbrahim peyğəmbər",
+        "Musa peyğəmbər"
+      ],
+      "answer": "Məhəmməd peyğəmbər"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Mədinəyə hicrət və icmanın qurulması",
+        "Böyük balığın udması",
+        "Firondan qaçmaq üçün dənizi iki yerə bölmək",
+        "Daşqından sağ çıxmaq üçün gəminin tikilməsi",
+        "Bütləri sındırdığına görə oda atılmaq"
+      ],
+      "answer": "Mədinəyə hicrət və icmanın qurulması"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Bütpərəstlərin hazırladığı alovlu od",
+        "İlahi göstərişlə tikilmiş gəmi",
+        "Miqrasiya səyahətində Səvr mağarası",
+        "Tövratın qəbul edildiyi Sina dağı",
+        "Dənizin dərinliklərindəki balinanın qarnı"
+      ],
+      "answer": "Miqrasiya səyahətində Səvr mağarası"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Tufan kafirləri boğdu və möminlər xilas oldular",
+        "Allahın əmri ilə atəş sərin və dinc oldu.",
+        "Balina tövbə edib izzətləndikdən sonra əsirini azad etdi",
+        "Dəniz Fironu və ordusunu boğdu",
+        "Təhlükəsiz bir icma quruldu və İslam aləmlərə rəhmət olaraq yayıldı"
+      ],
+      "answer": "Təhlükəsiz bir icma quruldu və İslam aləmlərə rəhmət olaraq yayıldı"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

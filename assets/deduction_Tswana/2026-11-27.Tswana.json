@@ -1,0 +1,61 @@
+{
+  "title": "Motse o ne wa fetoga",
+  "intro": "Mo mokgatšheng o o neng o tletse ka bonweenwee, moya o le mongwe o o ikanyegang o ne o eme o le esi kgatlhanong le lekhubu la lewatle. E re ka motho yono a ne a newa tiro ya go bitsa setšhaba se se neng se sa dumalane le seabe gore se boele mo bophepa, o ne a lebana le go sotlwa, go tshosediwa le go senngwa kwa bofelong go tswa kwa loaping.",
+  "clues": [
+    "Ke ne ka romelwa jaaka morongwa kwa setšhabeng se se neng se tlola melelwane yotlhe.",
+    "Ke ne ka tlhagisa batho ba gaetsho ka ga boitsholo jo bo sa siamang jo go neng go se na morafe ope o o neng o le teng pele ga bone o o kileng wa bo dira.",
+    "Ke ne ke neela kaelo ka bophepa, mme batho ba me ba ne ba ntshotla mme ba batla gore ke otlhaiwe boemong jwa seo.",
+    "Ke ne ka rapela Allah gore a nthuse kgatlhanong le batho ba me ba ba bodileng fa ba ne ba ntshosetsa ka go nteleka.",
+    "Baengele ba ne ba tla kwa go nna ka sebopego sa baeng, mme ke ne ka ba tshaba ka ntlha ya batho ba gaetsho.",
+    "Ke ne ka laelwa go tsamaya bosigo le balatedi ba me, mme matlapa a letsopa le le bakilweng a ne a nela ba ba neng ba tlogetswe."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Moporofeti Shuayb",
+        "Moporofeti Lute",
+        "Moporofeti Idris",
+        "Moporofeti Salih",
+        "Moporofeti Hud"
+      ],
+      "answer": "Moporofeti Lute"
+    },
+    "trial": {
+      "label": "Molato Wa Batho Bame E Ne E Le Eng?",
+      "options": [
+        "Go kgaola kamela e namagadi ya ga Allah",
+        "Go dira boitsholo jo bo sa siamang jo bo tlhabisang ditlhong jo bo neng bo sa itsiwe ke morafe ope pele ga .",
+        "Go aga ditora tse di kwa godimo ka ntlha ya boikgogomoso",
+        "Go obamela namane ya gauta moeteledipele wa bone a seyo",
+        "Tekanyo ya go tshwarwa le bokete mo kgwebisanong"
+      ],
+      "answer": "Go dira boitsholo jo bo sa siamang jo bo tlhabisang ditlhong jo bo neng bo sa itsiwe ke morafe ope pele ga ."
+    },
+    "location": {
+      "label": "Ke Eng se se Rometsweng Kgatlhanong le Batlodi?",
+      "options": [
+        "Morwalela o o neng wa khurumetsa ditlhoa tsa dithaba",
+        "Matlapa a letsopa le le bakilweng a a tshwailweng ke Morena wa gago",
+        "Go thunya go go maatla go go neng ga ba tshwara fa letsatsi le tlhaba",
+        "Dinonyane di tshotse matlapa kgatlhanong le mophato o o nang le ditlou",
+        "Motlhape wa ditsie, dinta le digwagwa"
+      ],
+      "answer": "Matlapa a letsopa le le bakilweng a a tshwailweng ke Morena wa gago"
+    },
+    "outcome": {
+      "label": "Phelelo ya Me ya Bofelo E Ne E Le Eng?",
+      "options": [
+        "Ke ne ka tsosiwa ke tshela kwa magodimong",
+        "Ke ne ka mediwa ke tlhapi e kgolo mme ka itshwarelwa",
+        "Ke ne ka latlhelwa mo molelong o o neng wa tsidifala e bile o babalesegile",
+        "Ke pholositswe ke na le balatedi bame ntle le molekane wa me yo o neng a sala kwa morago .",
+        "Ke robetse mo logageng dingwaga di le dintsi"
+      ],
+      "answer": "Ke pholositswe ke na le balatedi bame ntle le molekane wa me yo o neng a setse kwa morago ."
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

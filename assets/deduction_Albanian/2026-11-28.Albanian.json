@@ -1,0 +1,61 @@
+{
+  "title": "Foka Përtej Shpellës",
+  "intro": "Imagjinoni një shpirt të besuar në një qytet idhujsh, të njohur për ndershmëri shumë kohë para se të vinte shpallja. Tërhiquni në një shpellë të vetmuar, pastaj një udhëtim nate arratisjeje që do të riformësonte historinë. A mund ta emërtoni këtë shërbëtor të Allahut?",
+  "clues": [
+    "Unë isha i njohur midis popullit tim si personi i besueshëm përpara se të më vinte shpallja.",
+    "U tërhoqa në një shpellë për adhurim kur fjalët e para të zbulesës zbritën mbi mua.",
+    "U përballa me bojkot, tallje dhe pikëllim në qytetin tim, por vazhdova t'i thërrisja një Zoti të vetëm.",
+    "Natën më çuan nga xhamia e shenjtë në xhaminë më të largët dhe më tej.",
+    "Dola nga shtëpia natën me shokun tim, duke u strehuar në një shpellë ndërsa ndjekësit më kërkonin.",
+    "Hyra në një qytet të ri ku Allahu krijoi për mua një bashkësi dhe e përfundoi misionin tim si mëshirë për botët."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kush jam unë?",
+      "options": [
+        "Profeti Isa",
+        "Profeti Muhamed",
+        "Profeti Nuh",
+        "Profeti Ibrahim",
+        "Profeti Musa"
+      ],
+      "answer": "Profeti Muhamed"
+    },
+    "trial": {
+      "label": "Provë/Ngjarje",
+      "options": [
+        "Hixhreti për në Medinë dhe themelimi i komunitetit",
+        "Duke u gëlltitur nga peshku i madh",
+        "Duke ndarë detin për t'i shpëtuar Faraonit",
+        "Ndërtimi i Arkës për të mbijetuar Përmbytjen",
+        "Të hidhesh në zjarr për thyerjen e idhujve"
+      ],
+      "answer": "Hixhreti për në Medinë dhe themelimi i komunitetit"
+    },
+    "location": {
+      "label": "Elementi kyç",
+      "options": [
+        "Zjarri flakërues i përgatitur nga idhujtarët",
+        "Arka u ndërtua sipas udhëzimit hyjnor",
+        "Shpella e Thawrit në udhëtimin e migrimit",
+        "Mali Sinai ku u pranua Tora",
+        "Barku i balenës në thellësitë e detit"
+      ],
+      "answer": "Shpella e Thawrit në udhëtimin e migrimit"
+    },
+    "outcome": {
+      "label": "Rezultati",
+      "options": [
+        "Përmbytja i përmbyti jobesimtarët dhe besimtarët u shpëtuan",
+        "Zjarri u bë i freskët dhe i qetë me urdhrin e Allahut",
+        "Balena e liroi robin e saj pas pendimit dhe lavdisë",
+        "Deti e mbyti Faraonin dhe ushtrinë e tij",
+        "U themelua një bashkësi e sigurt dhe Islami u përhap si mëshirë për botët"
+      ],
+      "answer": "U themelua një bashkësi e sigurt dhe Islami u përhap si mëshirë për botët"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

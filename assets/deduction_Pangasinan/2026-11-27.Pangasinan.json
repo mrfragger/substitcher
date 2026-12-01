@@ -1,0 +1,61 @@
+{
+  "title": "Say Syudad so Inmawet",
+  "intro": "Diad sakey a lawak ya napno na karawalan, sakey a matoor a kamarerwa so inmalagey a bukor sumpad daluyon. Lapud sikatoy niganggan ya tawagen so sakey a komunidad ya onsusumpa pian ompawil ed kalinisan, sayan pigura et nipaarap ed panagludlurey, panamagyaw, tan sankagrabian a kadederal a manlalapud tawen.",
+  "clues": [
+    "Nibaki ak bilang mensahero ed sakey a komunidad ya linmampas ed amin a ketegan.",
+    "Pinasakbayan ko ray totook nipaakar ed inmoralidad ya ag nin balot agawaan na bansan akauna nen sikara.",
+    "Angiter ak na panangigiya ed kalinisan, balet saray totook so nanludlurey ed siak tan kinerew da so dusa imbes.",
+    "Nampikasi ak ed si Allah ya tulongan to ak sumpad saray kurakot a totook nen tinaktakot da ak ya paekalen da ak.",
+    "Linmad siak iray anghil a singa ra bisita, tan tinmakot ak ed sikara lapud saray totook.",
+    "Ingganggan da ak ya ontaynan ed labi a kaiba iray patumbok ko, tan saray bato ya inluton pitek so inuran ed saramay atilak."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Siopa ak?",
+      "options": [
+        "Propeta Shuayb",
+        "Propeta Lut",
+        "Propeta Idris",
+        "Propeta Salih",
+        "Propeta Hud"
+      ],
+      "answer": "Propeta Lut"
+    },
+    "trial": {
+      "label": "Antoy Krimen Na Saray Totook?",
+      "options": [
+        "Say pangipaltog ed ulpo na kabatyan a kamelyo nen Allah",
+        "Manggagawa na makapabaing ya imoralidad ya ag-amta na anggan dinan a bansa nensaman",
+        "Manpapaalagey na atagey iran tori lapud inkatangsit",
+        "Dadayewen da so balitok a kilaw a baka no anggapo so lider da",
+        "Say pangipuera ed sukat tan belat ed panaglako"
+      ],
+      "answer": "Manggagawa na makapabaing ya imoralidad ya ag-amta na anggan dinan a bansa nensaman"
+    },
+    "location": {
+      "label": "Antoy Imbaki Sumpad Saray Nansumlang?",
+      "options": [
+        "Sakey a delap ya amaknol ed saray toktok na palandey",
+        "Saray bato ya inluton pitek ya tinandaan na Katawan mo",
+        "Sakey a mabiskeg ya insabog ya akasabi ed sikara nen binmetag so banwa",
+        "Saray manok ya mangaawit na bato sumpad armada ya walay elepante",
+        "Sakey a pulok na duron, kuto tan palaka"
+      ],
+      "answer": "Saray bato ya inluton pitek ya tinandaan na Katawan mo"
+    },
+    "outcome": {
+      "label": "Antoy Kasumpalan Ko?",
+      "options": [
+        "Inmatagey ak a mabilay ed tawen",
+        "Inakmon ak na baleg a sira insan ak pinerdona",
+        "Nibantak ak ed apoy ya nagmaliw ya ambetel tan maligen",
+        "Nisalba ak kaiba iray patumbok ko likud ed asawak ya atilak",
+        "Dakel a taon ak ya naugip ed ungib"
+      ],
+      "answer": "Nisalba ak kaiba iray patumbok ko likud ed asawak ya atilak"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

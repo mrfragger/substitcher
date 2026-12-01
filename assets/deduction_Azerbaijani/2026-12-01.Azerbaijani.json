@@ -1,0 +1,61 @@
+{
+  "title": "Vəhy gətirən fasilə",
+  "intro": "Diqqətin güclü və nüfuzlu şəxslərə yönəldiyi izdihamlı bir toplantıda, görünməyən bir axtaran sakitcə xatirə həsrəti ilə gəldi. Əvvəlcə diqqətdən kənarda qalan bu ruh, səmimiyyəti statusdan üstün tutan ilahi bir düzəlişə səbəb olacaqdı.",
+  "clues": [
+    "Mən təmizlənmək və öyüd-nəsihətdən faydalanmaq üçün səmimi qəlbdən irəli çıxdım.",
+    "Mən də Peyğəmbərin (s) Qureyşin tanınmış başçıları ilə söhbəti zamanı yaxınlaşdım və rəhbərlik ümidi ilə ona yaxınlaşdım.",
+    "Gözlərimlə görə bilmirəm, amma ürəyimlə dərrakə axtardım.",
+    "O anda nifrətdən deyil, diqqətimi yayındırdığım üçün qaşqabaqlı və üz döndərildim.",
+    "Allah mənim bu qaşqabağını sallayan və səmimi gəlişimi şərəfləndirən ayələr nazil etdi.",
+    "Mən Əbəsə surəsinin nazil olmasına səbəb olan kor səhabə Abdullah ibn Ümmü Məktumam."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Həmzə ibn Əbdül Müttəlib",
+        "Vəraqa ibn Nofəl",
+        "Abdullah ibn Ümmü Məktum, kor səhabə",
+        "Əbu Cəhl ibn Hişam",
+        "Mus'ab ibn Umeyr"
+      ],
+      "answer": "Abdullah ibn Ümmü Məktum, kor səhabə"
+    },
+    "trial": {
+      "label": "Mənim Sınaq/Hadisəm Nə Oldu?",
+      "options": [
+        "Mən sübut olaraq ayın bölünməsini tələb etdim",
+        "Xalqımı tərk etdiyim üçün böyük bir balıq tərəfindən uduldum",
+        "Mən Peyğəmbər Qureyş başçıları ilə məşğul ikən təmizlənmək üçün gəldim.",
+        "Məndən həbsxanada padşahın yuxusunu yozmağımı istədilər",
+        "Mənə yeganə övladımı qurban vermək əmri verildi"
+      ],
+      "answer": "Mən Peyğəmbər Qureyş başçıları ilə məşğul olarkən təmizlənmək üçün gəldim."
+    },
+    "location": {
+      "label": "Hekayəmin Əsas Elementi",
+      "options": [
+        "Səbadakı güzgü şüşə sarayı",
+        "Bütləri qıran üçün hazırlanmış od",
+        "Köynəyinin yalançı qanla ləkələndiyi quyu",
+        "Daşqından sağ çıxmaq üçün tikilmiş gəmi",
+        "Qureyş başçılarının İslama dəvət olunması"
+      ],
+      "answer": "Qureyş başçılarının İslama dəvət olunması"
+    },
+    "outcome": {
+      "label": "Mənim haqqımda nə qərar verildi?",
+      "options": [
+        "Allah məni və xəzinəmi qürurum üçün yerə uddurdu",
+        "Allah məni və ordumuzu iki yerə bölünmüş dənizdə boğdu",
+        "Allah məni və qövmü şənbə gününü pozduğumuz üçün meymunlara çevirdi",
+        "Allah məni şərəfləndirən Əbəsə surəsini nazil etdi və Peyğəmbər də məni bundan sonra qarşıladı.",
+        "Allah ordumu məhv etmək üçün gil daşları olan quşlar göndərdi"
+      ],
+      "answer": "Allah məni şərəfləndirən Əbəsə surəsini nazil etdi və Peyğəmbər də məni bundan sonra qarşıladı."
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

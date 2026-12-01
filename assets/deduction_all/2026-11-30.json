@@ -1,0 +1,61 @@
+{
+  "title": "The Voice from the Cradle",
+  "intro": "Picture a newborn speaking with clarity while held in loving arms, defending innocence and proclaiming devotion to Allah. From shaping clay into the form of a bird to calling toward prayer and charity, this servant of Allah carries signs that leave onlookers in awe. Step forward and uncover the identity behind these wonders.",
+  "clues": [
+    "I was born without a father by the command of Allah, as a sign to humanity.",
+    "I spoke as an infant in the cradle, declaring myself a servant of Allah given revelation.",
+    "I was taught the Book and wisdom and the Torah and the Gospel.",
+    "I healed the blind and the leper and raised the dead by Allah's permission.",
+    "I fashioned clay into the shape of birds and they became birds by Allah's permission.",
+    "I announced glad tidings of a messenger to come after me named Ahmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Who Am I?",
+      "options": [
+        "Jalut (Goliath)",
+        "Prophet Dhul-Kifl",
+        "Prophet Salih",
+        "Prophet Isa (Jesus)",
+        "Prophet Al-Yasa (Elisha)"
+      ],
+      "answer": "Prophet Isa (Jesus)"
+    },
+    "trial": {
+      "label": "Trial/Event",
+      "options": [
+        "Was swallowed by a great fish",
+        "Built an ark to survive the flood",
+        "Spoke in the cradle and performed miracles by Allah's permission",
+        "Was thrown into a fire made cool and safe",
+        "Parted the sea with a staff"
+      ],
+      "answer": "Spoke in the cradle and performed miracles by Allah's permission"
+    },
+    "location": {
+      "label": "Key Element",
+      "options": [
+        "The Burning Bush",
+        "Clay birds brought to life",
+        "The Ark",
+        "The Golden Calf",
+        "The Staff that became a serpent"
+      ],
+      "answer": "Clay birds brought to life"
+    },
+    "outcome": {
+      "label": "Outcome",
+      "options": [
+        "Destroyed by a mighty earthquake",
+        "Destroyed by a thunderous blast",
+        "Drowned in the great flood",
+        "Swallowed by the earth for pride",
+        "Raised to Allah, neither killed nor crucified"
+      ],
+      "answer": "Raised to Allah, neither killed nor crucified"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

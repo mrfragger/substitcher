@@ -1,0 +1,61 @@
+{
+  "title": "Ääni kehdosta",
+  "intro": "Kuvittele vastasyntynyt, joka puhuu selkeästi rakastavissa käsivarsissaan puolustaen viattomuutta ja julistaen omistautumista Allahille. Saven muokkaamisesta linnun muotoon rukoukseen ja hyväntekeväisyyteen, tämä Allahin palvelija kantaa merkkejä, jotka jättävät katsojat kunnioitukseen. Astu eteenpäin ja paljasta näiden ihmeiden takana oleva identiteetti.",
+  "clues": [
+    "Synnyin ilman isää Allahin käskystä, merkkinä ihmiskunnalle.",
+    "Puhuin vauvana kehdossa ja julistin itseni Allahin palvelijaksi, jolle olin saanut ilmestyksen.",
+    "Minulle opetettiin Raamattua ja viisautta sekä Tooraa ja Evankeliumia.",
+    "Paransin sokeita ja spitaalisia ja herätin kuolleita Allahin luvalla.",
+    "Muovailin savesta lintujen muotoja, ja Allahin sallimuksella niistä tuli lintuja.",
+    "Ilmoitin ilosanoman sanansaattajasta, jonka nimi oli Ahmad, ja joka oli tulossa perässäni."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Jalut (Goljat)",
+        "Profeetta Dhul-Kifl",
+        "Profeetta Salih",
+        "Profeetta Isa (Jeesus)",
+        "Profeetta Al-Yasa (Elisa)"
+      ],
+      "answer": "Profeetta Isa (Jeesus)"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Suuri kala nielaisi",
+        "Rakensi arkin selviytyäkseen vedenpaisumuksesta",
+        "Puhui kehdossa ja teki ihmeitä Allahin luvalla",
+        "Heitettiin viileäksi ja turvalliseksi tehdyksi tuleen",
+        "Meren halkaisi sauvalla"
+      ],
+      "answer": "Puhui kehdossa ja teki ihmeitä Allahin luvalla"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Palava pensas",
+        "Savilinnut heräsivät eloon",
+        "Arkki",
+        "Kultainen vasikka",
+        "Sauva, josta tuli käärme"
+      ],
+      "answer": "Savilinnut heräsivät eloon"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Tuhoutui voimakkaan maanjäristyksen seurauksena",
+        "Tuhoutui ukkosen jyrinässä",
+        "Hukkui suureen tulvaan",
+        "Maa nielaisi ylpeyden vuoksi",
+        "Ylöstetty Allahin luo, ei tapettu eikä ristiinnaulittu"
+      ],
+      "answer": "Ylöstetty Allahin luo, ei tapettu eikä ristiinnaulittu"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

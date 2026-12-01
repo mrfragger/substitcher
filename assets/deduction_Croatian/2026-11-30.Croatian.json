@@ -1,0 +1,61 @@
+{
+  "title": "Glas iz kolijevke",
+  "intro": "Zamislite novorođenče koje govori jasno dok ga drže u naručju punom ljubavi, brani nevinost i proglašava odanost Allahu. Od oblikovanja gline u oblik ptice do pozivanja na molitvu i milostinju, ovaj Allahov sluga nosi znakove koji ostavljaju promatrače u strahopoštovanju. Iskoračite i otkrijte identitet iza ovih čuda.",
+  "clues": [
+    "Rođen sam bez oca po Allahovoj naredbi, kao znak čovječanstvu.",
+    "Govorio sam kao dojenče u kolijevci, proglašavajući se robom Allaha kojem je data objava.",
+    "Bio sam poučen Knjizi i mudrosti, Tori i Evanđelju.",
+    "Iscjeljivao sam slijepe i gubave i uskrisivao mrtve Allahovim dopuštenjem.",
+    "Oblikovao sam glinu u oblik ptica i one su postale ptice Allahovim dopuštenjem.",
+    "Objavio sam radosnu vijest o poslaniku koji će doći za mnom po imenu Ahmed."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tko sam ja?",
+      "options": [
+        "Džalut (Golijat)",
+        "Poslanik Zul-Kifl",
+        "Poslanik Salih",
+        "Poslanik Isa (Isus)",
+        "Poslanik Al-Yasa (Eliša)"
+      ],
+      "answer": "Poslanik Isa (Isus)"
+    },
+    "trial": {
+      "label": "Suđenje/Događaj",
+      "options": [
+        "Progutala ga je velika riba",
+        "Izgradio je arku kako bi preživio potop",
+        "Govorio u kolijevci i činio čuda s Allahovim dopuštenjem",
+        "Bačen je u vatru koja je ohlađena i sigurna",
+        "Razdvojio je more štapom"
+      ],
+      "answer": "Govorio u kolijevci i činio čuda s Allahovim dopuštenjem"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Gorući grm",
+        "Glinene ptice oživljene",
+        "Kovčeg",
+        "Zlatno tele",
+        "Štap koji se pretvorio u zmiju"
+      ],
+      "answer": "Glinene ptice oživljene"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Uništeno snažnim potresom",
+        "Uništeno gromoglasnom eksplozijom",
+        "Utopljen u velikoj poplavi",
+        "Progutana zemljom zbog ponosa",
+        "Uzdignut Allahu, niti ubijen niti razapet"
+      ],
+      "answer": "Uzdignut Allahu, niti ubijen niti razapet"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

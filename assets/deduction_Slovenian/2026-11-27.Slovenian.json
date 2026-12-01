@@ -1,0 +1,61 @@
+{
+  "title": "Mesto obrnjeno na glavo",
+  "intro": "V dolini, prežeti s korupcijo, je ena zvesta duša sama stala proti toku. Z nalogo, da kljubovalno skupnost pokliče nazaj k čistosti, se je ta lik soočil s posmehom, grožnjami in končnim uničenjem, ki se je spuščalo z neba.",
+  "clues": [
+    "Poslan sem bil kot sel skupnosti, ki je prestopila vse meje.",
+    "Svoje ljudstvo sem opozoril na nemoralnost, ki je ni zagrešil noben narod pred njimi.",
+    "Ponudil sem smernice v čistosti, toda moje ljudstvo se mi je posmehovalo in zahtevalo kazen.",
+    "Molil sem k Alahu za pomoč proti mojemu pokvarjenemu ljudstvu, ko so mi grozili z izgonom.",
+    "Angeli so prišli k meni v podobi gostov in bal sem se zanje zaradi svojega ljudstva.",
+    "Ukazano mi je bilo, naj ponoči odidem s svojimi sledilci, in na tiste, ki so ostali, je deževalo kamenje žgane gline."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Prerok Šuajb",
+        "Prerok Lut",
+        "Prerok Idris",
+        "Prerok Salih",
+        "Prerok Hud"
+      ],
+      "answer": "Prerok Lut"
+    },
+    "trial": {
+      "label": "Kaj je bil zločin mojega ljudstva?",
+      "options": [
+        "Prerezanje zadnje lože Alahove kamele",
+        "Storil je sramotno nemoralo, ki je še ni poznal noben narod",
+        "Gradnja visokih stolpov iz arogance",
+        "Čaščenje zlatega teleta v odsotnosti svojega vodje",
+        "Zadržanje mere in teže v trgovini"
+      ],
+      "answer": "Storil je sramotno nemoralo, ki je še ni poznal noben narod"
+    },
+    "location": {
+      "label": "Kaj je bilo poslano proti prestopnikom?",
+      "options": [
+        "Poplava, ki je prekrila gorske vrhove",
+        "Kamni iz žgane gline, ki jih je zaznamoval tvoj Gospod",
+        "Močan sunek, ki jih je zajel ob sončnem vzhodu",
+        "Ptice nosijo kamenje proti vojski s sloni",
+        "Roj kobilic, uši in žab"
+      ],
+      "answer": "Kamni iz žgane gline, ki jih je zaznamoval tvoj Gospod"
+    },
+    "outcome": {
+      "label": "Kakšen je bil moj končni izid?",
+      "options": [
+        "Živega so me dvignili v nebesa",
+        "Požrla me je velika riba, nato pa mi je bilo odpuščeno",
+        "Vrgli so me v ogenj, ki je postal hladen in varen",
+        "Rešen sem bil s svojimi sledilci, razen mojega zakonca, ki je ostal zadaj",
+        "Dolga leta sem spal v jami"
+      ],
+      "answer": "Rešen sem bil s svojimi sledilci, razen mojega zakonca, ki je ostal zadaj"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

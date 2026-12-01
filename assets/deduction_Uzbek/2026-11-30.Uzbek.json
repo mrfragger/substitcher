@@ -1,0 +1,61 @@
+{
+  "title": "Beshikdan kelgan ovoz",
+  "intro": "Yangi tug'ilgan chaqaloqning mehrli qo'llarda ushlab, begunohlikni himoya qilib, Allohga sadoqatini e'lon qilib, aniq gapirayotganini tasavvur qiling. Loydan qush shakliga keltirishdan tortib, ibodat va xayr-ehsonga chaqirishgacha, bu Allohning xizmatkori tomoshabinlarni hayratda qoldiradigan belgilarga ega. Oldinga qadam qo'ying va bu mo''jizalar ortidagi shaxsni kashf eting.",
+  "clues": [
+    "Men Allohning amri bilan, insoniyatga oyat-ibrat bo'lsin deb, otasiz tug'ildim.",
+    "Men beshikda go'dakligimda gapirdim, o'zimni Allohning vahiysi berilgan bandasi deb e'lon qildim.",
+    "Menga kitob, hikmat, Tavrot va Injil o'rgatildi.",
+    "Men Allohning izni bilan ko'rlarni va moxovlarni davoladim va o'liklarni tiriltirdim.",
+    "Men loydan qushlar shaklini yasab, ular Allohning izni bilan qushlarga aylanishdi.",
+    "Mendan keyin Ahmad ismli bir elchi kelishi haqida xushxabar berdim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Jalut (Goliath)",
+        "Payg'ambar Zul-Kifl",
+        "Payg'ambar Solih",
+        "Payg'ambar Iso (Iso)",
+        "Payg'ambar Al-Yasa (Elishay)"
+      ],
+      "answer": "Payg'ambar Iso (Iso)"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Katta baliq tomonidan yutib yuborildi",
+        "To'fondan omon qolish uchun kema qurdi",
+        "Allohning izni bilan beshikda gapirgan va mo''jizalar ko'rsatgan",
+        "Salqin va xavfsiz qilib olovga tashlandi",
+        "Dengizni tayoq bilan ikkiga bo'ldi"
+      ],
+      "answer": "Allohning izni bilan beshikda gapirgan va mo''jizalar ko'rsatgan"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Yonayotgan buta",
+        "Loy qushlari jonlandi",
+        "Kema",
+        "Oltin buzoq",
+        "Ilonga aylangan tayoq"
+      ],
+      "answer": "Loy qushlari jonlandi"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Kuchli zilzila natijasida vayron bo'lgan",
+        "Momaqaldiroqli portlash bilan vayron qilingan",
+        "Buyuk toshqin paytida cho'kib ketdi",
+        "Mag'rurlik uchun yer tomonidan yutib yuborilgan",
+        "Allohga ko'tarildi, o'ldirilmadi va xochga mixlanmadi"
+      ],
+      "answer": "Allohga ko'tarildi, o'ldirilmadi va xochga mixlanmadi"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

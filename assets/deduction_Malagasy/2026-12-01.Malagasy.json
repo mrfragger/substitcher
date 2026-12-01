@@ -1,0 +1,61 @@
+{
+  "title": "Ny fahatapahana izay nahazoana fanambarana",
+  "intro": "Tao anatin'ny vahoaka be olona izay nifantoka tamin'ireo mahery sy manan-kery, dia nisy mpitady tsy hita maso tonga mangina, naniry ny ho tsaroana. Tsy noraharahaina tamin'ny voalohany, ity fanahy ity no ho antony nanaovana fanitsiana masina izay nanome voninahitra ny fahatsoram-po mihoatra noho ny toerana ambony.",
+  "clues": [
+    "Nandroso tamim-pahamatorana aho, nitady ny ho voadio sy handray soa avy amin'ny fampahatsiahivana.",
+    "Nanatona aho raha mbola niresaka tamin'ireo mpitarika malaza tao amin'ny Quraysh ny irak'Andriamanitra, nanantena fitarihana.",
+    "Tsy mahita amin'ny masoko aho, fa ny foko no nikatsaka fahalalana.",
+    "Nisy tsy nijery ahy sady nolavina tamin'izay fotoana izay, tsy noho ny fankahalana fa noho ny fanelingelenana.",
+    "Nambaran'i Allah ireo andininy izay nananatra izany fiketronana izany sy nanome voninahitra ny fahatongavako tamim-pahatsorana.",
+    "Izaho no Abdullah ibn Umm Maktum, ilay jamba namako izay nahatonga ny famoahana ny Sorah Abasa rehefa tonga izy."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Waraqah ibn Nawfal",
+        "Abdullah ibn Omm Maktum, ilay mpanaradia jamba",
+        "Abu Jahl ibn Hisham",
+        "Mus'ab ibn Umayr"
+      ],
+      "answer": "Abdullah ibn Omm Maktum, ilay mpanaradia jamba"
+    },
+    "trial": {
+      "label": "Inona no fitsapana/zava-nitranga tamiko?",
+      "options": [
+        "Nangataka ny fiparitahan'ny volana ho porofo aho",
+        "Natelin'ny trondro lehibe aho noho ny nandaozako ny oloko",
+        "Tonga nitady fanadiovana aho raha mbola sahirana niaraka tamin'ireo lehiben'ny Quraysh ny Mpaminany.",
+        "Nasaina nanazava ny nofin'ny mpanjaka tao am-ponja aho",
+        "Nasaina nanao sorona ny zanako tokana aho"
+      ],
+      "answer": "Tonga nitady fanadiovana aho raha mbola sahirana niaraka tamin'ireo lehiben'ny Quraysh ny Mpaminany."
+    },
+    "location": {
+      "label": "Singa fototra amin'ny tantarako",
+      "options": [
+        "Ny lapan'ny fitaratra fitaratra ao Saba",
+        "Ny afo voaomana ho an'ny mpandrava ny sampy",
+        "Ny lavadrano izay nisy lobaka voaloton'ny ra sandoka",
+        "Ny sambofiara namboarina mba ho tafavoaka velona tamin'ny safodrano",
+        "Ny fivorian'ireo lehiben'ny Quraysh izay nantsoina hanaraka ny finoana silamo"
+      ],
+      "answer": "Ny fivorian'ireo lehiben'ny Quraysh izay nantsoina hanaraka ny finoana silamo"
+    },
+    "outcome": {
+      "label": "Inona no efa nodidiana tamiko?",
+      "options": [
+        "Nataon'Andriamanitra nitelina ahy sy ny harenako ny tany noho ny avonavonako",
+        "Nandetika ahy sy ny miaramilako tao anaty ranomasina nizara roa Andriamanitra",
+        "Nataon'Andriamanitra ho rajako aho sy ny vahoakako noho ny fandikana ny Sabata",
+        "Nambaran'Andriamanitra ny Sora Abasa ho fanomezam-boninahitra ahy ary nandray ahy tsara ny Mpaminany taorian'izay",
+        "Nandefa vorona nitondra vato tanimanga Andriamanitra mba handrava ny tafiko."
+      ],
+      "answer": "Nambaran'Andriamanitra ny Sora Abasa ho fanomezam-boninahitra ahy ary nandray ahy tsara ny Mpaminany taorian'izay"
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

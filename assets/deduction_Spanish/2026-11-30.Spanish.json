@@ -1,0 +1,61 @@
+{
+  "title": "La voz de la cuna",
+  "intro": "Imagina a un recién nacido hablando con claridad mientras lo sostienen con amor, defendiendo su inocencia y proclamando su devoción a Alá. Desde moldear arcilla para crear la forma de un pájaro hasta invitar a la oración y la caridad, este siervo de Alá porta señales que asombran a quienes lo contemplan. Da un paso adelante y descubre la identidad detrás de estas maravillas.",
+  "clues": [
+    "Nací sin padre por mandato de Alá, como señal para la humanidad.",
+    "Hablé siendo un bebé en la cuna, declarándome siervo de Alá, a quien se le había revelado la verdad.",
+    "Me enseñaron el Libro, la sabiduría, la Torá y el Evangelio.",
+    "Curé a los ciegos y a los leprosos, y resucité a los muertos con el permiso de Alá.",
+    "Moldeé arcilla dándoles forma de pájaros, y se convirtieron en pájaros con el permiso de Alá.",
+    "Anuncié la buena noticia de que un mensajero llamado Ahmad vendría después de mí."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "Jalut (Goliat)",
+        "Profeta Dhul-Kifl",
+        "Profeta Salih",
+        "Profeta Isa (Jesús)",
+        "Profeta Al-Yasa (Elisha)"
+      ],
+      "answer": "Profeta Isa (Jesús)"
+    },
+    "trial": {
+      "label": "Prueba/Evento",
+      "options": [
+        "Fue engullido por un gran pez.",
+        "Construyeron un arca para sobrevivir al diluvio.",
+        "Habló desde la cuna y realizó milagros con el permiso de Alá.",
+        "Fue arrojado a un fuego que se enfrió y se volvió seguro.",
+        "Separó el mar con un bastón"
+      ],
+      "answer": "Habló desde la cuna y realizó milagros con el permiso de Alá."
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "La zarza ardiente",
+        "Pájaros de arcilla que cobran vida",
+        "El Arca",
+        "El becerro de oro",
+        "El bastón que se convirtió en serpiente"
+      ],
+      "answer": "Pájaros de arcilla que cobran vida"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Destruido por un poderoso terremoto.",
+        "Destruido por una explosión atronadora",
+        "Ahogado en la gran inundación",
+        "Engullido por la tierra por orgullo",
+        "Elevado a Alá, ni asesinado ni crucificado."
+      ],
+      "answer": "Elevado a Alá, ni asesinado ni crucificado."
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

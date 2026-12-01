@@ -1,0 +1,61 @@
+{
+  "title": "Sapnis, kas paredzēja likteni",
+  "intro": "Iedomājieties, ka redzat vīziju ar zvaigznēm, kas godbijīgi paklanās, taču sastapsiet skaudību no tuvākajiem. Iemesta tumsā un aizvesta uz tālu zemi, šī figūra piecēlās no gūsta, lai dotu padomu tautai gan pārticības, gan bada gados.",
+  "clues": [
+    "Mans Kungs mani svētīja ar sapņu un notikumu interpretāciju.",
+    "Mani apskauda mani paša brāļi, kuri greizsirdības dēļ kaldināja pret mani sazvērestību.",
+    "Mani iemeta akas dziļumos un vēlāk par niecīgu cenu pārdeva garāmbraucējiem.",
+    "Es pretojos kārdinājumam sava saimnieka mājā Ēģiptē, izvēloties cietumu, nevis nepaklausību Allāham.",
+    "Es iztulkoju divu cietuma biedru sapņus un vēlāk sapni par septiņām resnām govīm, kuras apēda septiņas liesas govis.",
+    "Mani iecēla par zemes glabātuvju pārvaldnieku, un es beidzot atkal satiku savu ģimeni, kas pateicībā noliecās pie zemes."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Pravietis Huds",
+        "Pravietis Šuaibs (Džetro)",
+        "Pravietis Jusufs (Jāzeps)",
+        "Pravietis Ajūbs (Ījabs)",
+        "Pravietis Lūts (Lots)"
+      ],
+      "answer": "Pravietis Jusufs (Jāzeps)"
+    },
+    "trial": {
+      "label": "Ar kādu pārbaudījumu es saskāros?",
+      "options": [
+        "Brāļi nodeva un iemet akā",
+        "Brīnumainajai kamielim liegta ūdens",
+        "Uzcēla šķirstu, manas tautas izsmiekla vidū",
+        "Iemests liesmojošā ugunī neskarts",
+        "Jūrā lielu zivi norījis"
+      ],
+      "answer": "Brāļi nodeva un iemet akā"
+    },
+    "location": {
+      "label": "Kāds galvenais elements raksturo manu stāstu?",
+      "options": [
+        "Ugunsgrēks, kas gatavs nāvessoda izpildei",
+        "Liels šķirsts plūdu ūdeņos",
+        "Degošs krūms pie Sinaja kalna",
+        "Cirsts kalnu mājoklis Al-Hidžrā",
+        "Dziļa aka tuksnesī"
+      ],
+      "answer": "Dziļa aka tuksnesī"
+    },
+    "outcome": {
+      "label": "Kā noslēdzās mans stāsts?",
+      "options": [
+        "Izglābts no ugunsgrēka, kas kļuva vēss un mierīgs",
+        "Dāvāta dziedināšana pēc ilgām ciešanām un zaudējuma",
+        "Iznīcināts spēcīga vēja dēļ nepakļāvības dēļ",
+        "Uzticēts Ēģiptes glabātuvēm un atkalapvienots ar ģimeni",
+        "Iznests caur jūru, kamēr faraons noslīka"
+      ],
+      "answer": "Uzticēts Ēģiptes glabātuvēm un atkalapvienots ar ģimeni"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

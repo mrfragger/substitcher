@@ -1,0 +1,61 @@
+{
+  "title": "Doroba Ri Hundzukile",
+  "intro": "Enkoveni lowu taleke hi ku onhaka, moya-xiviri wun’we wo tshembeka a wu yime wu ri woxe wu lwisana ni magandlati. Leswi a a nyikiwe ntirho wo vitana vaaki lava kanetaka leswaku va tlhelela eku tengekeni, xifaniso lexi xi langutane ni ku hlekuriwa, minxungeto ni ku lovisiwa loku heleleke loku xikaka ku suka exibakabakeni.",
+  "clues": [
+    "Ndzi rhumeriwe tanihi murhumiwa eka vaaki lava tlulaka mindzilakano hinkwayo.",
+    "Ndzi tsundzuxe vanhu va mina hi ku tikhoma loko biha loku ku nga riki na tiko leri nga si vaka emahlweni ka vona.",
+    "Ndzi nyikele nkongomiso hi ku basa, kambe vanhu va mina va ndzi hlekula naswona ematshan’weni ya sweswo va lava ku xupuriwa.",
+    "Ndzi khongele eka Allah leswaku a ndzi pfuna eka vanhu va mina lava nga ni vukanganyisi loko va ndzi xungeta hi ku ndzi hlongola.",
+    "Tintsumi ti tile eka mina hi xivumbeko xa vaendzi, naswona a ndzi ti chava hikwalaho ka vanhu va mina.",
+    "Ndzi lerisiwe ku famba nivusiku ni valandzeri va mina, kutani maribye ya vumba lebyi bakiweke ma nele ehenhla ka lava va saleke."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Xana Ndzi mani?",
+      "options": [
+        "Muprofeta Shuayb",
+        "Muprofeta Lut",
+        "Muprofeta Idris",
+        "Muprofeta Salih",
+        "Muprofeta Hud"
+      ],
+      "answer": "Muprofeta Lut"
+    },
+    "trial": {
+      "label": "Xana Vugevenga Bya Vanhu Va Mina A Ku Ri Yini?",
+      "options": [
+        "Ku rhurhumela ka kamela ya xisati ya Allah",
+        "Ku endla mahanyelo yo biha lama khomisaka tingana lama nga tiviwiki hi tiko rihi na rihi khale",
+        "Ku aka swihondzo leswi tlakukeke hikwalaho ka ku tikukumuxa",
+        "Ku gandzela rhole ra nsuku loko murhangeri wa vona a nga ri kona",
+        "Ku khoma mpimo na ntiko eka mabindzu"
+      ],
+      "answer": "Ku endla mahanyelo yo biha lama khomisaka tingana lama nga tiviwiki hi tiko rihi na rihi khale"
+    },
+    "location": {
+      "label": "I Yini Lexi Rhumeriweke Eka Vadyohi?",
+      "options": [
+        "Ndhambi leyi funengeteke tinhlohlorhi ta tintshava",
+        "Maribye ya vumba lebyi bakiweke lama funghiweke hi Hosi ya wena",
+        "Ku buluka lokukulu loku va khomeke loko dyambu ri huma",
+        "Tinyenyana leti rhwaleke maribye ti lwisana ni vuthu leri nga ni tindlopfu",
+        "Ntlawa wa tinjiya, tinjiya na tinjiya"
+      ],
+      "answer": "Maribye ya vumba lebyi bakiweke lama funghiweke hi Hosi ya wena"
+    },
+    "outcome": {
+      "label": "Xana Vuyelo Bya Mina Byo Hetelela A Ku Ri Yihi?",
+      "options": [
+        "Ndzi pfuxeriwe ematilweni ndzi ha hanya",
+        "Ndzi mitiwe hi nhlampfi leyikulu kutani ndzi rivaleriwa",
+        "Ndzi hoxiwe endzilweni lowu veke ku kufumela naswona wu hlayisekeke",
+        "Ndzi ponisiwile na valandzeri va mina handle ka munghana wa mina wa vukati loyi a nga sala endzhaku",
+        "Ndzi etlele ebakweni ku ringana malembe yo tala"
+      ],
+      "answer": "Ndzi ponisiwile na valandzeri va mina handle ka munghana wa mina wa vukati loyi a nga sala endzhaku"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

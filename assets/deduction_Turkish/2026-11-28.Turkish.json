@@ -1,0 +1,61 @@
+{
+  "title": "Mağaranın Ötesindeki Fok",
+  "intro": "Putperest bir şehirde, vahiy gelmeden çok önce dürüstlüğüyle tanınan güvenilir bir kulu hayal edin. Issız bir mağaraya çekiliyor, ardından tarihi yeniden şekillendirecek bir gece kaçış yolculuğuna çıkıyor. Bu Allah kulunun adını söyleyebilir misiniz?",
+  "clues": [
+    "Bana vahiy gelmeden önce halkım arasında güvenilir kişi olarak tanınıyordum.",
+    "İlahi vahiy sözleri bana indiğinde, ibadet etmek için bir mağaraya çekildim.",
+    "Şehrimde boykot, alay ve üzüntüyle karşılaştım, yine de tek bir Tanrı'ya dua etmeye devam ettim.",
+    "Geceleyin kutsal camiden en uzak camiye ve daha da ötesine götürüldüm.",
+    "Geceleyin arkadaşımla birlikte evden ayrıldım ve takipçilerimiz beni ararken bir mağaraya sığındım.",
+    "Allah'ın benim için bir topluluk kurduğu yeni bir şehre girdim ve âlemlere rahmet olarak görevimi tamamladım."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Peygamber İsa",
+        "Peygamber Muhammed",
+        "Peygamber Nuh",
+        "Peygamber İbrahim",
+        "Peygamber Musa"
+      ],
+      "answer": "Peygamber Muhammed"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "Medine'ye Hicret ve Cemaatin Kuruluşu",
+        "Büyük balık tarafından yutulmak",
+        "Firavundan kaçmak için denizi ikiye ayırmak",
+        "Tufandan kurtulmak için Nuh'un Gemisi'ni inşa etmek",
+        "Putları kırdığı için ateşe atılmak"
+      ],
+      "answer": "Medine'ye Hicret ve Cemaatin Kuruluşu"
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Putperestlerin hazırladığı alevli ateş",
+        "Nuh'un Gemisi, ilahi talimatla inşa edilmiştir.",
+        "Göç yolculuğundaki Thawr Mağarası",
+        "Tora'nın alındığı Sina Dağı",
+        "Denizin derinliklerinde balinanın karnı"
+      ],
+      "answer": "Göç yolculuğundaki Thawr Mağarası"
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Tufan, inkârcıları boğdu, müminler ise kurtuldu.",
+        "Allah'ın emriyle ateş serinledi ve huzur buldu.",
+        "Balina, tövbe edip yüceldikten sonra esirini serbest bıraktı.",
+        "Deniz, Firavunu ve ordusunu boğdu.",
+        "Güvenli bir toplum kuruldu ve İslam, âlemlere bir rahmet olarak yayıldı."
+      ],
+      "answer": "Güvenli bir toplum kuruldu ve İslam, âlemlere bir rahmet olarak yayıldı."
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

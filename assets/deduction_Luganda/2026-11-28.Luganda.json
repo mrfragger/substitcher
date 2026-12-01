@@ -1,0 +1,61 @@
+{
+  "title": "Envumbo Eri Emitala w’Empuku",
+  "intro": "Teebereza emmeeme eyesigika mu kibuga eky’ebifaananyi, ekimanyiddwa olw’obwesimbu edda ng’okubikkulirwa tekunnabaawo. Ddayo mu mpuku eri yokka, olwo olugendo lw’ekiro olw’okutoloka olwandizzeemu okukola ebyafaayo. Omuddu wa Allah ono osobola okumutuuma erinnya?",
+  "clues": [
+    "Nali mmanyiddwa mu bantu bange ng’oyo eyeesigika nga okubikkulirwa tekunnajja gye ndi.",
+    "Nadda emabega mu mpuku okusinza ebigambo eby’okubikkulirwa ebyasooka bwe byankka.",
+    "Nayolekagana n’okugoba, okusekererwa n’ennaku mu kibuga kyange kyokka ne ngenda mu maaso n’okukoowoola Katonda omu.",
+    "Natwalibwa ekiro okuva ku muzikiti omutukuvu okutuuka ku muzikiti ogusinga ewala n’okusingawo.",
+    "Nnava mu maka gange ekiro ne munnange, nga nneekwese mu mpuku ng’abamuyigga banoonya.",
+    "Nayingira ekibuga ekipya Allah mwe yanteekawo ekibiina era n’amaliriza omulimu gwange ng’okusaasira eri ensi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nze Ani?",
+      "options": [
+        "Nabbi Isa",
+        "Nabbi Muhammad",
+        "Nabbi Nuh",
+        "Nabbi Ibrahim",
+        "Nabbi Musa"
+      ],
+      "answer": "Nabbi Muhammad"
+    },
+    "trial": {
+      "label": "Okugezesebwa/Ekibaddewo",
+      "options": [
+        "Hijrah okutuuka e Madinah n’okutandikawo ekitundu",
+        "Okumira ebyennyanja ebinene",
+        "Okwawula ennyanja okudduka Falaawo",
+        "Okuzimba Essanduuko okusobola okuwona Amataba",
+        "Okusuulibwa mu muliro olw’okumenya ebifaananyi"
+      ],
+      "answer": "Hijrah okutuuka e Madinah n’okutandikawo ekitundu"
+    },
+    "location": {
+      "label": "Ekintu Ekikulu",
+      "options": [
+        "Omuliro ogwaka ogwategekebwa abasinza ebifaananyi",
+        "Essanduuko eyazimbibwa wansi w’okuyigirizibwa kwa Katonda",
+        "Empuku ya Thawr ku lugendo lw'okusenguka",
+        "Olusozi Sinai awaafunibwa Tawreeti",
+        "Olubuto lw’ennyanja ekika kya whale mu buziba bw’ennyanja"
+      ],
+      "answer": "Empuku ya Thawr ku lugendo lw'okusenguka"
+    },
+    "outcome": {
+      "label": "Ebivudemu",
+      "options": [
+        "Amataba gabbira abatakkiriza era abakkiriza ne balokolebwa",
+        "Omuliro gwafuuka gunnyogovu era ogw’emirembe olw’ekiragiro kya Allah",
+        "Whale yasumulula omuwambe waayo oluvannyuma lw’okwenenya n’okugulumizibwa",
+        "Ennyanja yabbira Falaawo n’eggye lye",
+        "Ekitundu eky’obukuumi kyatandikibwawo era Obusiraamu ne busaasaana ng’okusaasira eri ensi"
+      ],
+      "answer": "Ekitundu eky’obukuumi kyatandikibwawo era Obusiraamu ne busaasaana ng’okusaasira eri ensi"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

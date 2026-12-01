@@ -1,0 +1,61 @@
+{
+  "title": "Kua hurihia te tāone",
+  "intro": "I roto i tētahi awaawa kua kapi i te pirau, kotahi te wairua pono i tū ko ia anake i te aroaro o te tai. I raro i te kawenga ki te karanga i tētahi hapori whakakeke kia hoki ki te parakore, i tūtaki tēnei tangata ki ngā tawai, ngā whakawehi, me te whakangaromanga mutunga kore e heke iho ana i te rangi.",
+  "clues": [
+    "I tonoa ahau hei karere ki tētahi iwi i takahi i ngā rohe katoa.",
+    "I whakatūpato ahau i taku iwi mō ngā mahi hē kāore anō kia mahia e tētahi iwi i mua i a rātou.",
+    "I tuku ahau i te arataki i runga i te tapu, heoi tawai mai ana taku iwi ki ahau, i tono kia whiua.",
+    "I inoi ahau ki a Allah kia āwhina mai i taku iwi pirau i te wā i whakawehi ai rātou ki te pei i ahau.",
+    "I haere mai ngā anahera ki ahau i roto i te āhua o ngā manuhiri, ā, i wehi ahau mō rātou nā te mea kei pāngia ahau e tōku iwi.",
+    "I whakahaua ahau kia haere i te pō me aku akonga, ā, ka uaina iho ngā kōhatu paru tunua ki runga i te hunga i mahue."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Poropiti Shuayb",
+        "Poropiti Ruta",
+        "Poropiti Idris",
+        "Poropiti Salih",
+        "Poropiti a Hūta"
+      ],
+      "answer": "Poropiti Ruta"
+    },
+    "trial": {
+      "label": "He aha te hara o tōku iwi?",
+      "options": [
+        "Te whakawhāiti i te kāmera uha a Allah",
+        "Te mahi i ngā mahi whakarihariha kāore i mōhiotia e tētahi iwi i mua",
+        "Te hanga pourewa teitei i runga i te whakapehapeha",
+        "Te karakia ki te kuao kau koura i te ngaro o tō rātou rangatira",
+        "Te pupuri i te mehua me te taumaha i roto i te hokohoko"
+      ],
+      "answer": "Te mahi i ngā mahi whakarihariha kāore i mōhiotia e tētahi iwi i mua"
+    },
+    "location": {
+      "label": "He aha i tukuna mai mō te hunga hara?",
+      "options": [
+        "He waipuke i taupokina ngā tihi o ngā maunga",
+        "Ngā kōhatu paru tunua kua tohua e tō Ariki",
+        "He pahūtanga nui i hopu i a rātou i te whitinga o te rā",
+        "Ngā manu e amo ana i ngā kōhatu ki te ope taua me ngā arewhana",
+        "He kahui mawhitiwhiti, kutu me ngā poroka"
+      ],
+      "answer": "Ngā kōhatu paru tunua kua tohua e tō Ariki"
+    },
+    "outcome": {
+      "label": "He aha te hua whakamutunga i puta mai i ahau?",
+      "options": [
+        "I whakaarahia ora ahau ki te rangi",
+        "I horomia ahau e te ika nui, kātahi ka murua taku hara",
+        "I maka ahau ki roto i te ahi i whakamatao, i haumaru hoki",
+        "I whakaorangia ahau me aku akonga engari ko taku hoa rangatira i mahue iho.",
+        "I moe ahau i roto i te ana mō ngā tau maha"
+      ],
+      "answer": "I whakaorangia ahau me aku akonga engari ko taku hoa rangatira i mahue iho."
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

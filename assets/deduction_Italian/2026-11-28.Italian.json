@@ -1,0 +1,61 @@
+{
+  "title": "La foca oltre la grotta",
+  "intro": "Immaginate un'anima fidata in una città di idoli, nota per la sua onestà ben prima della rivelazione. Si ritira in una grotta solitaria, poi intraprende un viaggio notturno di fuga che avrebbe cambiato il corso della storia. Sapreste dare un nome a questo servo di Allah?",
+  "clues": [
+    "Prima che la rivelazione mi giungesse, ero conosciuto tra il mio popolo come una persona degna di fiducia.",
+    "Mi ritirai in una grotta per pregare quando le prime parole della rivelazione scesero su di me.",
+    "Nella mia città ho affrontato boicottaggi, scherni e dolore, eppure ho continuato a rivolgermi a un solo Dio.",
+    "Sono stato portato di notte dalla moschea sacra alla moschea più lontana e oltre.",
+    "Ho lasciato la mia casa di notte con il mio compagno, rifugiandomi in una grotta mentre gli inseguitori mi cercavano.",
+    "Sono entrato in una nuova città dove Allah ha creato per me una comunità e ha portato a compimento la mia missione come misericordia per il mondo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "Profeta Isa",
+        "Profeta Maometto",
+        "Profeta Nuh",
+        "Profeta Ibrahim",
+        "Profeta Mosè"
+      ],
+      "answer": "Profeta Maometto"
+    },
+    "trial": {
+      "label": "Prova/Evento",
+      "options": [
+        "Egira a Medina e fondazione della comunità",
+        "Essere inghiottito dal grande pesce",
+        "Dividere il mare per sfuggire al faraone",
+        "Costruire l'Arca per sopravvivere al Diluvio",
+        "Essere gettati nel fuoco per aver distrutto gli idoli"
+      ],
+      "answer": "Egira a Medina e fondazione della comunità"
+    },
+    "location": {
+      "label": "Elemento chiave",
+      "options": [
+        "Il fuoco ardente preparato dagli idolatri",
+        "L'Arca costruita su istruzione divina",
+        "La grotta di Thawr nel viaggio della migrazione",
+        "Monte Sinai, dove fu ricevuta la Torah",
+        "Il ventre della balena nelle profondità del mare"
+      ],
+      "answer": "La grotta di Thawr nel viaggio della migrazione"
+    },
+    "outcome": {
+      "label": "Risultato",
+      "options": [
+        "Il diluvio annegò i miscredenti e i credenti furono salvati",
+        "Il fuoco si è raffreddato e placato per comando di Allah.",
+        "La balena ha liberato il suo prigioniero dopo il pentimento e la glorificazione.",
+        "Il mare sommerse il faraone e il suo esercito",
+        "Fu fondata una comunità sicura e l'Islam si diffuse come misericordia per il mondo"
+      ],
+      "answer": "Fu fondata una comunità sicura e l'Islam si diffuse come una misericordia per il mondo"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

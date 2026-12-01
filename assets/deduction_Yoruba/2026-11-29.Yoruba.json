@@ -1,0 +1,61 @@
+{
+  "title": "Àlá tí ó sọ àsọtẹ́lẹ̀ nípa àyànmọ́",
+  "intro": "Fojú inú wo bí o ṣe rí ìran àwọn ìràwọ̀ tí wọ́n tẹrí ba fún ìbẹ̀rù, tí wọ́n sì dojú kọ owú láti ọ̀dọ̀ àwọn tí ó sún mọ́ ọn jùlọ. Wọ́n jù ú sínú òkùnkùn tí wọ́n sì gbé e lọ sí ilẹ̀ jíjìnnà, ẹni yìí dìde láti ìgbèkùn láti gba orílẹ̀-èdè kan ní ìmọ̀ràn nípasẹ̀ ọ̀pọ̀ ọdún oúnjẹ àti ìyàn.",
+  "clues": [
+    "Olúwa mi bùkún mi pẹ̀lú ìtumọ̀ àlá àti ìṣẹ̀lẹ̀.",
+    "Àwọn arákùnrin mi ló jowú mi, àwọn tí wọ́n dìtẹ̀ sí mi nítorí owú.",
+    "Wọ́n jù mí sínú kànga kan, lẹ́yìn náà wọ́n tà mí fún àwọn arìnrìn-àjò tí ń kọjá lọ ní owó díẹ̀.",
+    "Mo tako idanwo ni ile oluwa mi ni Egipti, mo yan tubu ju aigbọran si Allah lọ.",
+    "Mo túmọ̀ àlá àwọn ẹlẹgbẹ́ mi méjì ní ọgbà ẹ̀wọ̀n, lẹ́yìn náà ni mo tún túmọ̀ àlá àwọn màlúù méje tó sanra tí àwọn méje tó rù jẹ.",
+    "Wọ́n fi mí sí ipò àkóso ilé ìkópamọ́ ilẹ̀ náà, mo sì tún padà wá pẹ̀lú ìdílé mi tí wọ́n wólẹ̀ fún ọpẹ́."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Wòlíì Húdì",
+        "Wòlíì Ṣúáíbù (Jẹ́tírọ́)",
+        "Wòlíì Yósù (Jósẹ́fù)",
+        "Wòlíì Ayyub (Jóòbù)",
+        "Wòlíì Lọ́ọ̀tì (Lọ́ọ̀tì)"
+      ],
+      "answer": "Wòlíì Yósù (Jósẹ́fù)"
+    },
+    "trial": {
+      "label": "Ìdánwò Wo Ni Mo Dójúkọ?",
+      "options": [
+        "Àwọn ará fi í sílẹ̀, wọ́n sì jù ú sínú kànga kan",
+        "Wọ́n kọ̀ láti fún abo ràkúnmí ìyanu kan ní omi",
+        "Kọ́ ọkọ̀ kan láàárín àwọn ènìyàn mi tí wọ́n ń fi ṣe ẹlẹ́yà",
+        "A jù wọ́n sínú iná tí ń jó láìsí ìpalára",
+        "Ẹja ńlá kan nínú òkun gbé mì"
+      ],
+      "answer": "Àwọn ará fi í sílẹ̀, wọ́n sì jù ú sínú kànga kan"
+    },
+    "location": {
+      "label": "Kí ni kókó pàtàkì tó fi ìtàn mi hàn?",
+      "options": [
+        "Iná tí ń jó tí a múra sílẹ̀ fún pípa",
+        "Ọkọ̀ ńlá kan lórí omi ìkún omi",
+        "Igbó kan tó ń jó ní Òkè Sínáì",
+        "Àwọn ilé òkè gíga tí a gbẹ́ ní Al-Hijr",
+        "Kànga jíjìn kan ní aginjù"
+      ],
+      "answer": "Kànga jíjìn kan ní aginjù"
+    },
+    "outcome": {
+      "label": "Báwo ni ìtàn mi ṣe parí?",
+      "options": [
+        "A gbà á lọ́wọ́ iná tó tutù tí ó sì ní àlàáfíà",
+        "A fun ni iwosan lẹhin ijiya ati pipadanu pipẹ",
+        "A pa á run pẹ̀lú afẹ́fẹ́ líle nítorí ìtakora",
+        "Wọ́n fi àwọn ilé ìṣúra Íjíbítì lé e lọ́wọ́, wọ́n sì tún padà wà pẹ̀lú ìdílé rẹ̀",
+        "Wọ́n gbà á là àárin òkun nígbà tí Fáráò rì sínú omi"
+      ],
+      "answer": "Wọ́n fi àwọn ilé ìṣúra Íjíbítì lé e lọ́wọ́, wọ́n sì tún padà wà pẹ̀lú ìdílé rẹ̀"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

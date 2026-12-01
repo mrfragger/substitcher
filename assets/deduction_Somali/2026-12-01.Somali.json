@@ -1,0 +1,61 @@
+{
+  "title": "Joojinta Kasbatay Muujintii",
+  "intro": "Isu imaatin dad badan isugu yimaadeen oo diiradda lagu saarayay awoodda iyo saameynta, qof aan la arki karin ayaa si aamusnaan ah u yimid, isagoo u xiisaynaya xasuus. Markii hore la iska indho tiray, naftani waxay noqon doontaa sababta sixitaanka rabbaaniga ah ee sharafta leh ee ka sarreeya heerka.",
+  "clues": [
+    "Si dhab ah ayaan u soo baxay, anigoo raadinaya inaan daahir noqdo oo aan ka faa'iidaysto xasuusinta.",
+    "Waxaan u dhawaaday iyadoo Rasuulku uu la macaamilayay hoggaamiyeyaasha caanka ah ee Quraysh, anigoo rajeynaya hanuun.",
+    "Indhahayga kuma arki karo, laakiin waxaan qalbigayga ku raadiyay aragti.",
+    "Waan niyad jabay oo waan ka jeestay daqiiqaddaas, ma ahayn nacayb laakiin waan mashquuliyay.",
+    "Ilaahay wuxuu soo dejiyay aayado canaananaya wejigaas iyo maamuuska imaatinka daacadda ah.",
+    "Waxaan ahay Cabdullaahi ibnu Ummu Maktum, saaxiibkii indha la'aa ee imaatinkiisii ​​sababay in la muujiyo Suurada Abasa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Xamza ibnu Cabdul Mudhalib",
+        "Waraqah ibnu Nawfal",
+        "Cabdullaahi ibnu Ummu Maktuum oo ahaa saxaabi indhoole",
+        "Abuu Jahl ibnu Hishaam",
+        "Muscab ibnu Cumayr"
+      ],
+      "answer": "Cabdullaahi ibnu Ummu Maktuum oo ahaa saxaabi indhoole"
+    },
+    "trial": {
+      "label": "Maxay ahayd Maxkamadeynteydii/Dhacdadii?",
+      "options": [
+        "Waxaan dalbaday kala-goynta dayaxa caddayn ahaan",
+        "Kalluun weyn ayaa i liqay markii aan ka tagay dadkaygii.",
+        "Waxaan u imid inaan daahiriyo anigoo nebigu ku mashquulsanaa madaxdii Quraysh.",
+        "Waxaa la i weydiiyay inaan fasiro riyada boqorka ee xabsiga dhexdiisa.",
+        "Waxaa la i amray inaan allabari u bixiyo ilmahayga keliya"
+      ],
+      "answer": "Waxaan u imid inaan daahiriyo anigoo nebigu ku mashquulsanaa madaxdii Quraysh."
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah ee Sheekadayda",
+      "options": [
+        "Qasriga muraayadda muraayadda leh ee Saba",
+        "Dabkii loo diyaariyey jabiyaha sanamyada",
+        "Ceelkii shaadhku ku wasakhaysan yahay dhiig been ah",
+        "Doontii la dhisay si ay uga badbaado daadka",
+        "Shirkii madaxdii Quraysh oo loogu yeerayo Islaamka"
+      ],
+      "answer": "Shirkii madaxdii Quraysh oo loogu yeerayo Islaamka"
+    },
+    "outcome": {
+      "label": "Maxaa la igu xukumay?",
+      "options": [
+        "Ilaahay wuxuu dhulka igu liqay aniga iyo khasnadaydiiba kibirkayga awgiis",
+        "Ilaahay baa aniga iyo ciidankaygiiba ku qarqiyay badda kala qaybsan",
+        "Ilaahay baa aniga iyo dadkaygaba daanyeer ka dhigay inaan jebino Sabtida awgeed.",
+        "Alle wuxuu soo dejiyay Suurada Abasa isagoo i sharfay, Nabiguna wuu i soo dhaweeyay ka dib",
+        "Ilaahay wuxuu shimbiraha u soo diray dhagaxyo dhoobo ah si ay u burburiyaan ciidankayga"
+      ],
+      "answer": "Alle wuxuu soo dejiyay Suurada Abasa isagoo i sharfay, Nabiguna wuu i soo dhaweeyay ka dib"
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

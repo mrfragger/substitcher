@@ -1,0 +1,61 @@
+{
+  "title": "El sueño que predijo el destino",
+  "intro": "Imagina tener una visión de estrellas inclinándose con reverencia, solo para enfrentarte a la envidia de tus seres queridos. Arrojado a la oscuridad y llevado a una tierra lejana, esta figura resurgió del cautiverio para aconsejar a una nación a través de años de abundancia y hambruna.",
+  "clues": [
+    "Mi Señor me bendijo con la interpretación de sueños y acontecimientos.",
+    "Mis propios hermanos me envidiaban y conspiraban contra mí por celos.",
+    "Me arrojaron a las profundidades de un pozo y luego me vendieron por un precio irrisorio a unos viajeros de paso.",
+    "Resistí la tentación en la casa de mi amo en Egipto, prefiriendo la prisión a la desobediencia a Alá.",
+    "Interpreté los sueños de dos compañeros de prisión, y más tarde el sueño de siete vacas gordas devoradas por siete vacas flacas.",
+    "Me pusieron a cargo de los almacenes de la finca y finalmente me reuní con mi familia, que se postró en señal de gratitud."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "Profeta Hud",
+        "Profeta Shu'ayb (Jetro)",
+        "Profeta Yusuf (José)",
+        "Profeta Ayyub (Job)",
+        "Profeta Lut (Lot)"
+      ],
+      "answer": "Profeta Yusuf (José)"
+    },
+    "trial": {
+      "label": "¿A qué juicio me enfrenté?",
+      "options": [
+        "Traicionado por sus hermanos y arrojado a un pozo.",
+        "Le negaron agua a una camella milagrosa.",
+        "Construí un arca en medio de las burlas de mi pueblo.",
+        "Arrojado ileso a un fuego voraz",
+        "Engullido por un gran pez en el mar."
+      ],
+      "answer": "Traicionado por sus hermanos y arrojado a un pozo."
+    },
+    "location": {
+      "label": "¿Qué elemento clave define mi historia?",
+      "options": [
+        "Un fuego abrasador se preparaba para la ejecución.",
+        "Una gran arca sobre aguas de inundación",
+        "Una zarza ardiente en el Monte Sinaí",
+        "Viviendas talladas en la montaña en Al-Hijr",
+        "Un pozo profundo en la naturaleza salvaje."
+      ],
+      "answer": "Un pozo profundo en la naturaleza salvaje."
+    },
+    "outcome": {
+      "label": "¿Cómo concluyó mi historia?",
+      "options": [
+        "Salvados del fuego que se volvió frío y pacífico.",
+        "Se le concedió la sanación tras un largo sufrimiento y una pérdida.",
+        "Destruido por un viento violento como acto de rebeldía.",
+        "Se le confiaron los almacenes de Egipto y se reunió con su familia.",
+        "Entregado a través del mar mientras el faraón se ahogaba"
+      ],
+      "answer": "Se le confiaron los almacenes de Egipto y se reunió con su familia."
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

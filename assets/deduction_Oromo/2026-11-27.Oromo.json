@@ -1,0 +1,61 @@
+{
+  "title": "Magaalaan Gargaltee",
+  "intro": "Gammoojjii malaammaltummaadhaan guutame keessatti lubbuun amanamtuu tokko kophaa ishee dambalii bishaanii dura dhaabbattee turte. Hawaasa mormituu gara qulqullummaatti akka deebi'u waamuun kan itti kenname lakkoofsi kun qoosaa, doorsisa fi badiisa dhumaa samii irraa bu'u isa mudate.",
+  "clues": [
+    "Hawaasa daangaa hunda darbutti ergamaa ta'ee ergame.",
+    "Sabni sabni isaan dura hin hojjenne tokko saba koo akeekkachiiseera.",
+    "Qulqullinaan qajeelfama nan dhiheesse, garuu sabni koo natti qoosuudhaan bakka isaa adabbii gaafate.",
+    "Namoota kiyya malaammaltoota yeroo na ari’an na doorsisan Rabbiin gargaarsa akka naaf godhu kadhadhe.",
+    "Ergamoonni bifa keessummootaan natti dhufan, sababa saba kootiinis isaaniif sodaadhe.",
+    "Halkan hordoftoota koo wajjin akkan deemu ajajamee, dhagaan suphee bishaanitti makame warra duubatti hafan irratti roobe."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ani Eenyu?",
+      "options": [
+        "Nabi Shuayb",
+        "Nabi Luut",
+        "Nabi Idriis",
+        "Nabi Saalih",
+        "Nabi Hud"
+      ],
+      "answer": "Nabi Luut"
+    },
+    "trial": {
+      "label": "Yakki Ummata Koo Maal Ture?",
+      "options": [
+        "Gaala dubaraa Rabbii hamstringing",
+        "Safuu jallaa qaanii kan kanaan dura sabni kamiyyuu hin beekne raawwachuu",
+        "Of tuulummaa irraa kan ka'e masaraawwan olka'oo ijaaruu",
+        "Bakka hogganaan isaanii hin jirretti re'ee warqee waaqeffachuu",
+        "Daldala keessatti safartuu fi ulfaatina ofirraa ittisuu"
+      ],
+      "answer": "Safuu jallaa qaanii kan kanaan dura sabni kamiyyuu hin beekne raawwachuu"
+    },
+    "location": {
+      "label": "Maal Dabartoota Irratti Ergame?",
+      "options": [
+        "Lolaan fiixee gaaraa uwwise",
+        "Dhagaa suphee daakuu Rabbii keetiin mallatteesse",
+        "Dhohinsa cimaa yeroo aduun baatu isaan qabate",
+        "Simbirroonni dhagaa baatanii waraana saree waliin jiru irratti",
+        "Tuuta awwaannisaa, qamalee fi saree"
+      ],
+      "answer": "Dhagaa suphee daakuu Rabbii keetiin mallatteesse"
+    },
+    "outcome": {
+      "label": "Bu'aan Koo Xumuraa Maal Ture?",
+      "options": [
+        "Ani lubbuudhaan gara samiitti kaafame",
+        "Qurxummii guddaa tokkoon liqimfame sana booda dhiifama naaf godhame",
+        "Ibidda qabbanaa'aa fi nageenya qabutti na darbatame",
+        "Haadha manaa koo kan duubatti hafte malee hordoftoota koo waliin fayye",
+        "Waggoota dheeraaf holqa keessa ciiseen ture"
+      ],
+      "answer": "Haadha manaa koo kan duubatti hafte malee hordoftoota koo waliin fayye"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

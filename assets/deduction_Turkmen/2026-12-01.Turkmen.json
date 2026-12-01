@@ -1,0 +1,61 @@
+{
+  "title": "Açyklanmaga sebäp bolan bökdençlik",
+  "intro": "Üns güýçli we täsirli adamlara gönükdirilen köp adamly ýygnanyşykda, görünmeýän bir gözlegçi ýatlama arzuwy bilen sessizje geldi. Ilki başda gözden düşürilen bu jan, dogruçyllygy derejä garanda hormatlaýan ylahy düzedişiň sebäbine öwrülerdi.",
+  "clues": [
+    "Men yhlas bilen öňe çykdym, arassalanmak we ýatlatmadan peýda görmek üçin.",
+    "Men Resul Kuraýşyň tanymal ýolbaşçylary bilen gepleşip ýörkä, ýol görkezmegini umyt edip, ýakynlaşdym.",
+    "Gözlerim bilen görüp bilmeýärin, ýöne ýüregim bilen düşünje gözledim.",
+    "Şol pursatda ýigrençden däl-de, ünsümi sowup, maňa gaharlandy we menden ýüz öwürdiler.",
+    "Allatagala meniň şol gamgynlygymy ýazgarýan we meniň yhlasly gelmegimi hormatlaýan aýatlary nazyl etdi.",
+    "Men Abdullah ibn Ümm Maktum, gelmegi bilen Abasa süresiniň inmegine sebäp bolan kör ýoldaş."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kim?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Waraka ibn Nowfal",
+        "Kör ýoldaş Abdullah ibn Umm Maktum",
+        "Abu Jehl ibn Hişam",
+        "Mus'ab ibn Umeýr"
+      ],
+      "answer": "Kör ýoldaş Abdullah ibn Umm Maktum"
+    },
+    "trial": {
+      "label": "Meniň synagym/wakam näme boldy?",
+      "options": [
+        "Men subutnama hökmünde Aýyň bölünmegini talap etdim",
+        "Halkymy terk edenim üçin uly balyk meni ýuwutdy",
+        "Men Pygamber Kuraýş baştutanlary bilen meşgul bolanda, tämizlenmek üçin geldim.",
+        "Menden patyşanyň türmede gören düýşüni ýorup bermegimi haýyş etdiler",
+        "Maňa ýekeje çagamy gurban etmek tabşyryldy"
+      ],
+      "answer": "Men Pygamber Kuraýş baştutanlary bilen meşgul bolanda, tämizlenmek üçin geldim."
+    },
+    "location": {
+      "label": "Meniň hekaýamyň esasy elementi",
+      "options": [
+        "Sabadaky aýnaly aýna köşgi",
+        "Butlary döwýän üçin taýýarlanan ot",
+        "Köýnegiň ýalan gan bilen boýalan guýysy",
+        "Suw joşmasyndan aman galmak üçin gurlan gämi",
+        "Kuraýş baştutanlarynyň ýygnagynyň yslama çagyrylmagy"
+      ],
+      "answer": "Kuraýş baştutanlarynyň ýygnagynyň yslama çagyrylmagy"
+    },
+    "outcome": {
+      "label": "Meniň barada näme karar berildi?",
+      "options": [
+        "Allatagala meniň tekepbirligim üçin meni we hazynamy ýere ýuwutdy",
+        "Alla meni we goşunymy bölünen deňizde gark etdi",
+        "Alla meni we meniň halkymy Sabat günini bozanlygymyz üçin maýmynlara öwürdi",
+        "Allatagala maňa hormat goýup, \"Abasa\" süresini nazil etdi we şondan soň Pygamber meni garşylady.",
+        "Allatagala meniň goşunymy ýok etmek üçin toýun daşlary bilen guşlary iberdi"
+      ],
+      "answer": "Allatagala maňa hormat goýup, \"Abasa\" süresini nazil etdi we şondan soň Pygamber meni garşylady."
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

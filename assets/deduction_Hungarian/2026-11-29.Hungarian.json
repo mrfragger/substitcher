@@ -1,0 +1,61 @@
+{
+  "title": "Az álom, amely megjósolta a sorsot",
+  "intro": "Képzeld el, hogy egy csillagokat látsz, akik tisztelettel meghajolnak, hogy aztán a legközelebb állók irigységével szembesüljenek. Sötétségbe taszítva és egy távoli földre hurcolva, ez az alak fogságból emelkedett fel, hogy tanácsot adjon egy nemzetnek a bőség és az éhínség éveiben.",
+  "clues": [
+    "Az Úr megáldott az álmok és események megfejtésével.",
+    "Saját testvéreim irigyeltek, és féltékenységből áskálódtak ellenem.",
+    "Egy kút mélyére vetettek, majd később jelentéktelen áron eladtak az arra járó utazóknak.",
+    "Ellenálltam a kísértésnek uram házában Egyiptomban, a börtönt választottam az Allah iránti engedetlenség helyett.",
+    "Két rabtársam álmát fejtegettem meg, később pedig azt az álmot, amelyben hét kövér tehén esett meg hét sovány tehén által.",
+    "Engem bíztak meg a föld tárházainak felügyeletével, és végül újra találkozhattam a családommal, akik hálájukkal leborultak előttem."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Hud próféta",
+        "Suajb próféta (Jetró)",
+        "Juszuf (József) próféta",
+        "Ayyub (Jób) próféta",
+        "Lót próféta"
+      ],
+      "answer": "Juszuf (József) próféta"
+    },
+    "trial": {
+      "label": "Milyen megpróbáltatással kellett szembenéznem?",
+      "options": [
+        "Testvérek elárulták és kútba vetették",
+        "Megtagadták a vizet egy csodálatos nőstény tevének",
+        "Bárkát építettem népem gúnyolódása közepette",
+        "Sértetlenül a lángoló tűzbe vetve",
+        "Egy nagy hal nyelte le a tengerben"
+      ],
+      "answer": "Testvérek elárulták és kútba vetették"
+    },
+    "location": {
+      "label": "Milyen kulcsfontosságú elem jellemzi a történetemet?",
+      "options": [
+        "Lángoló tűz, kivégzésre készítve elő",
+        "Egy hatalmas bárka az özönvízen",
+        "Égő csipkebokor a Sínai-hegyen",
+        "Faragott hegyi lakások Al-Hijrben",
+        "Egy mély kút a vadonban"
+      ],
+      "answer": "Egy mély kút a vadonban"
+    },
+    "outcome": {
+      "label": "Hogyan végződött a történetem?",
+      "options": [
+        "Megmentve a hűvös és békés tűzvésztől",
+        "Hosszú szenvedés és veszteség után gyógyulást kapott",
+        "Dacból heves szél pusztította el",
+        "Egyiptom tárházait rábízták, és újra találkoztak a családdal",
+        "Átment a tengeren, miközben a fáraó megfulladt"
+      ],
+      "answer": "Egyiptom tárházait rábízták, és újra találkoztak a családdal"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "A cidade de cabeça para baixo",
+  "intro": "Num vale mergulhado na corrupção, uma alma fiel ergueu-se sozinha contra a maré. Encarregada de reconduzir uma comunidade rebelde à pureza, essa figura enfrentou zombaria, ameaças e a destruição iminente que descia dos céus.",
+  "clues": [
+    "Fui enviado como mensageiro a uma comunidade que transgredia todos os limites.",
+    "Alertei meu povo sobre uma imoralidade que nenhuma nação antes deles havia cometido.",
+    "Ofereci orientação sobre pureza, mas meu povo zombou de mim e exigiu punição.",
+    "Rezei a Alá pedindo ajuda contra meu povo corrupto quando eles ameaçaram me expulsar.",
+    "Anjos vieram a mim na forma de hóspedes, e eu temi por eles por causa do meu povo.",
+    "Recebi ordens para partir à noite com meus seguidores, e pedras de barro cozido caíram sobre os que ficaram para trás."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "Profeta Shuayb",
+        "Profeta Ló",
+        "Profeta Idris",
+        "Profeta Salih",
+        "Profeta Hud"
+      ],
+      "answer": "Profeta Ló"
+    },
+    "trial": {
+      "label": "Qual foi o crime do meu povo?",
+      "options": [
+        "Cortar os músculos da camela de Alá",
+        "Cometendo uma imoralidade vergonhosa, desconhecida antes em qualquer nação.",
+        "Construindo torres imponentes por arrogância",
+        "Adorando o bezerro de ouro na ausência de seu líder.",
+        "Medidas e pesos retidos no comércio"
+      ],
+      "answer": "Cometendo uma imoralidade vergonhosa, desconhecida antes em qualquer nação."
+    },
+    "location": {
+      "label": "O que foi enviado contra os transgressores?",
+      "options": [
+        "Uma inundação que cobriu os picos das montanhas",
+        "Pedras de barro cozido marcadas pelo vosso Senhor",
+        "Uma explosão poderosa que os atingiu ao amanhecer.",
+        "Pássaros carregando pedras contra um exército com elefantes",
+        "Um enxame de gafanhotos, piolhos e rãs."
+      ],
+      "answer": "Pedras de barro cozido marcadas pelo vosso Senhor"
+    },
+    "outcome": {
+      "label": "Qual foi o meu resultado final?",
+      "options": [
+        "Fui elevado vivo aos céus.",
+        "Fui engolido por um grande peixe e depois perdoado.",
+        "Fui atirado em um fogo que se tornou frio e seguro.",
+        "Fui salvo junto com meus seguidores, exceto meu cônjuge, que ficou para trás.",
+        "Dormi em uma caverna por muitos anos."
+      ],
+      "answer": "Fui salvo junto com meus seguidores, exceto meu cônjuge, que ficou para trás."
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

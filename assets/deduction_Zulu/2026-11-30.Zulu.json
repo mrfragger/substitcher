@@ -1,0 +1,61 @@
+{
+  "title": "Izwi Elivela Esikhungweni",
+  "intro": "Cabanga ngosana olusanda kuzalwa lukhuluma ngokucacile lubanjwe ngezandla zothando, luvikela ubumsulwa futhi lumemezela ukuzinikela ku-Allah. Kusukela ekubumbeni ubumba lube yisimo senyoni kuya ekubizeni umthandazo kanye nokusiza, le nceku ka-Allah iphethe izimpawu ezishiya ababukeli bemangele. Sukuma phambili bese wembula ukuthi ungubani ngemuva kwalezi zimangaliso.",
+  "clues": [
+    "Ngazalwa ngingenababa ngomyalo ka-Allah, njengesibonakaliso kubantu.",
+    "Ngakhuluma ngiseyingane encane ngisesengumntwana, ngizibiza ngokuthi ngiyinceku ka-Allah eyambulwe.",
+    "Ngafundiswa iNcwadi nokuhlakanipha kanye neTorah kanye neVangeli.",
+    "Ngaphulukisa izimpumputhe nonochoko futhi ngavusa abafileyo ngemvume ka-Allah.",
+    "Ngabumba ubumba lwaba yisimo sezinyoni futhi zaba yizinyoni ngemvume ka-Allah.",
+    "Ngamemezela izindaba ezinhle zokuthi kuzofika isithunywa emva kwami ​​esibizwa ngokuthi u-Ahmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ngingubani mina?",
+      "options": [
+        "UJalut (uGoliyati)",
+        "Umprofethi uDhul-Kifl",
+        "Umprofethi uSalih",
+        "Umprofethi u-Isa (uJesu)",
+        "Umprofethi u-Al-Yasa (u-Elisha)"
+      ],
+      "answer": "Umprofethi u-Isa (uJesu)"
+    },
+    "trial": {
+      "label": "Isivivinyo/Umcimbi",
+      "options": [
+        "Wagwinywa yinhlanzi enkulu",
+        "Wakha umkhumbi ukuze asinde kuzamcolo",
+        "Wakhuluma esesesiswini futhi wenza izimangaliso ngemvume ka-Allah",
+        "Waphonswa emlilweni owenziwe waba pholile futhi waphephile",
+        "Wahlukanisa ulwandle ngentonga"
+      ],
+      "answer": "Wakhuluma esesesiswini futhi wenza izimangaliso ngemvume ka-Allah"
+    },
+    "location": {
+      "label": "Isici Esiyinhloko",
+      "options": [
+        "Isihlahla Esivuthayo",
+        "Izinyoni zobumba ziyavuswa",
+        "UMphongolo",
+        "Ithole Legolide",
+        "Intonga eyaba yinyoka"
+      ],
+      "answer": "Izinyoni zobumba ziyavuswa"
+    },
+    "outcome": {
+      "label": "Umphumela",
+      "options": [
+        "Wabhujiswa ukuzamazama komhlaba okukhulu",
+        "Kubhujiswe ukuqhuma okukhulu",
+        "Ngicwile kuzamcolo omkhulu",
+        "Kugwinywe umhlaba ngenxa yokuziqhenya",
+        "Wavuselwa ku-Allah, akabulawanga futhi akabethelwanga esiphambanweni"
+      ],
+      "answer": "Wavuselwa ku-Allah, akabulawanga futhi akabethelwanga esiphambanweni"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

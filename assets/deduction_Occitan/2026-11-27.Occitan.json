@@ -1,0 +1,61 @@
+{
+  "title": "La vila revirada",
+  "intro": "Dins una val trempada de corrupcion, una anma fidèla se teniá sola contra la marèa. Encargat de cridar una comunautat desfisanta de retorn a la puretat, aquela figura afrontèt l'escarni, las menaças e la destruccion finala davalant del cèl.",
+  "clues": [
+    "Foguèri mandat coma messatgièr a una comunautat que despassèt totes los limits.",
+    "Avertiguèri mon pòble d'una immoralitat que cap de nacion abans eles aviá comesa.",
+    "Ofrissiái d'orientacion en puretat, mas mon pòble se trufèt de ieu e demandèt de castig a la plaça.",
+    "Preguèri Allah per l'ajuda contra mon pòble corromput quand menacèron de m'expulsar.",
+    "Los angels venguèron a ieu jos la forma d'invitats, e ai paur per eles a causa de mon pòble.",
+    "Me foguèt comandat de partir de nuèch amb mos seguidors, e de pèiras d'argila fornada ploguèron sus los daissats enrè."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui soi ieu?",
+      "options": [
+        "Profèta Shuayb",
+        "Lo profèta Lut",
+        "Lo profèta Idris",
+        "Profèta Salih",
+        "Profèta Hud"
+      ],
+      "answer": "Lo profèta Lut"
+    },
+    "trial": {
+      "label": "Qual Èra Lo Crime De Mon Pòble?",
+      "options": [
+        "Isquiotibialant la camèla d'Allah",
+        "Cometre d'immoralitat vergonhosa desconeguda per cap de nacion abans",
+        "Bastir de torres elevadas per arrogància",
+        "Adorar lo vedèl d'aur en abséncia de lor cap",
+        "Mesura e pes de retencion dins lo comèrci"
+      ],
+      "answer": "Cometre d'immoralitat vergonhosa desconeguda per cap de nacion abans"
+    },
+    "location": {
+      "label": "Qué foguèt mandat contra los transgressors?",
+      "options": [
+        "Una inondacion que cobriguèt las cimas de las montanhas",
+        "Pèiras d'argila hornada marcadas per vòstre Senhor",
+        "Un esclat poderós que los sasiguèt al levar del solelh",
+        "D'aucèls que pòrtan de pèiras contra una armada amb d'elefants",
+        "Un escampilh de langostas, de pòls e de granhòtas"
+      ],
+      "answer": "Pèiras d'argila hornada marcadas per vòstre Senhor"
+    },
+    "outcome": {
+      "label": "Quin foguèt mon resultat final?",
+      "options": [
+        "Foguèri levat viu als cèls",
+        "Foguèri engolit per un grand peis puèi perdonat",
+        "Foguèri getat dins un fuòc que venguèt fresc e segur",
+        "Foguèri salvat amb mos seguidors levat mon espós que foguèt daissat enrè",
+        "Ai dormit dins una cauna pendent fòrça ans"
+      ],
+      "answer": "Foguèri salvat amb mos seguidors levat mon espós que foguèt daissat enrè"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Isixeko Sijikelwe Phantsi",
+  "intro": "Kwintlambo eyayizele bubuqhetseba, umphefumlo omnye othembekileyo wema wodwa nxamnye nolwandle. Enikwe umsebenzi wokubiza uluntu oluvukelayo ukuba lubuyele ebungcweleni, lo mntu wajongana nokugculelwa, izoyikiso, kunye nentshabalalo yokugqibela eyayivela esibhakabhakeni.",
+  "clues": [
+    "Ndathunywa njengomthunywa kuluntu olwalugqitha yonke imida.",
+    "Ndibalumkisile abantu bam ngokuziphatha okubi okungekho hlanga lungazange lukwenze ngaphambi kwabo.",
+    "Ndanikela ulwalathiso ngobumsulwa, kodwa abantu bam bandigculela baza bafuna isohlwayo endaweni yoko.",
+    "Ndathandaza kuAllah ukuba andincede kubantu bam abonakeleyo xa babesongela ngokundigxotha.",
+    "Iingelosi zeza kum zifana neendwendwe, kwaye ndandizoyika ngenxa yabantu bam.",
+    "Ndayalelwa ukuba ndihambe ebusuku nabalandeli bam, kwaye amatye odongwe olutshisiweyo athululela abo bashiyekileyo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "Umprofeti uShuayb",
+        "Umprofeti uLut",
+        "Umprofeti uIdris",
+        "Umprofeti uSalih",
+        "Umprofeti uHud"
+      ],
+      "answer": "Umprofeti uLut"
+    },
+    "trial": {
+      "label": "Yayiyintoni Ityala Labantu Bam?",
+      "options": [
+        "Ukutyumza inkamela yenkamela ka-Allah",
+        "Ukwenza ukuziphatha okubi okuhlazisayo okungaziwa nanguwuphi na uhlanga ngaphambili",
+        "Ukwakha iinqaba eziphakamileyo ngokuzikhukhumeza",
+        "Ukunqula ithole legolide kungekho nkokeli yabo",
+        "Umlinganiselo wokubamba kunye nobunzima kurhwebo"
+      ],
+      "answer": "Ukwenza ukuziphatha okubi okuhlazisayo okungaziwa nanguwuphi na uhlanga ngaphambili"
+    },
+    "location": {
+      "label": "Yintoni Eyathunyelwa Kubo Baphuli-mthetho?",
+      "options": [
+        "Umkhukula owagubungela iincopho zeentaba",
+        "Amatye odongwe olubhakiweyo aphawulwe yiNkosi yakho",
+        "Ukuqhuma okukhulu okwababamba ekuphumeni kwelanga",
+        "Iintaka zithwele amatye zihlasela umkhosi oneendlovu",
+        "Igquba leenkumbi, iintwala namasele"
+      ],
+      "answer": "Amatye odongwe olubhakiweyo aphawulwe yiNkosi yakho"
+    },
+    "outcome": {
+      "label": "Yayiyintoni isiphumo sam sokugqibela?",
+      "options": [
+        "Ndavuselwa ezulwini ndiphila",
+        "Ndaginywa yintlanzi enkulu emva koko ndaxolelwa",
+        "Ndaphoswa emlilweni owaba pholileyo kwaye ukhuselekile",
+        "Ndisindiswe kunye nabalandeli bam ngaphandle kweqabane lam elalishiywe ngasemva",
+        "Ndilale emqolombeni iminyaka emininzi"
+      ],
+      "answer": "Ndisindiswe kunye nabalandeli bam ngaphandle kweqabane lam elalishiywe ngasemva"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

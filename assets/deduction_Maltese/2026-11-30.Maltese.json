@@ -1,0 +1,61 @@
+{
+  "title": "Il-Vuċi mill-Benniena",
+  "intro": "Immaġina tarbija tat-twelid titkellem b’ċarezza waqt li tinżamm f’dirgħajn mimlija mħabba, tiddefendi l-innoċenza u tipproklama d-devozzjoni lejn Alla. Milli jsawwar it-tafal fil-forma ta’ għasfur sas-sejħa għat-talb u l-karità, dan il-qaddej ta’ Alla jġorr sinjali li jħallu lil dawk li jkunu qed jarawh mistagħġbin. Agħmel pass ’il quddiem u skopri l-identità wara dawn l-għeġubijiet.",
+  "clues": [
+    "Jiena twilidt mingħajr missier bil-kmand ta' Alla, bħala sinjal għall-umanità.",
+    "Tkellimt bħala tarbija fil-benniena, u ddikjarajt lili nnifsi bħala qaddej ta’ Alla li ngħatajt rivelazzjoni.",
+    "Għallimt il-Ktieb u l-għerf u t-Torah u l-Evanġelju.",
+    "Jiena fejjaqt l-għomja u l-lebbrużi u rxoxtajt il-mejtin bil-permess ta' Alla.",
+    "Jiena għamilt it-tafal fil-forma ta' għasafar u saru għasafar bil-permess ta' Alla.",
+    "Ħabbart l-aħbar it-tajba ta’ messaġġier li għandu jiġi warajja jismu Ahmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "Jalut (Golija)",
+        "Il-Profeta Dhul-Kifl",
+        "Il-Profeta Salih",
+        "Profeta Isa (Ġesù)",
+        "Il-Profeta Al-Yasa (Eliżew)"
+      ],
+      "answer": "Profeta Isa (Ġesù)"
+    },
+    "trial": {
+      "label": "Prova/Avveniment",
+      "options": [
+        "Inbela’ minn ħuta kbira",
+        "Bnew arka biex jgħixu d-dilluvju",
+        "Tkellem fil-benniena u wettaq mirakli bil-permess ta’ Alla",
+        "Intfa’ fin-nar li sar frisk u sigur",
+        "Fetħet il-baħar b'bastun"
+      ],
+      "answer": "Tkellem fil-benniena u wettaq mirakli bil-permess ta’ Alla"
+    },
+    "location": {
+      "label": "Element Ewlieni",
+      "options": [
+        "L-Għollieq Jaħraq",
+        "Għasafar tat-tafal mogħtija l-ħajja",
+        "L-Arka",
+        "L-Għoġol tad-Deheb",
+        "Il-Bastun li sar serp"
+      ],
+      "answer": "Għasafar tat-tafal mogħtija l-ħajja"
+    },
+    "outcome": {
+      "label": "Riżultat",
+      "options": [
+        "Meqrud minn terremot qawwi",
+        "Meqrud minn splużjoni qawwija",
+        "Għerqet fid-dilluvju kbir",
+        "Mibela’ mill-art għall-kburija",
+        "Imtella’ lil Alla, la maqtul u lanqas imsallab"
+      ],
+      "answer": "Imtella’ lil Alla, la maqtul u lanqas imsallab"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

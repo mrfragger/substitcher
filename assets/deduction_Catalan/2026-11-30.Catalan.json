@@ -1,0 +1,61 @@
+{
+  "title": "La veu del bressol",
+  "intro": "Imagineu-vos un nadó que parla amb claredat mentre està abraçat per amor, defensant la innocència i proclamant la devoció a Al·là. Des de donar forma a l'argila en forma d'ocell fins a cridar a l'oració i la caritat, aquest servent d'Al·là porta signes que deixen els espectadors meravellats. Feu un pas endavant i descobriu la identitat que hi ha darrere d'aquestes meravelles.",
+  "clues": [
+    "Vaig néixer sense pare per ordre d'Al·là, com a senyal per a la humanitat.",
+    "Vaig parlar com un nadó al bressol, declarant-me un servent d'Al·là a qui se li va donar la revelació.",
+    "Em van ensenyar el Llibre, la saviesa, la Torà i l'Evangeli.",
+    "Vaig curar cecs i leprosos i vaig ressuscitar morts amb el permís d'Al·là.",
+    "Vaig modelar argila amb forma d'ocells i es van convertir en ocells amb el permís d'Al·là.",
+    "Vaig anunciar la bona nova d'un missatger que vindria després de mi anomenat Ahmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui sóc jo?",
+      "options": [
+        "Jalut (Goliat)",
+        "Profeta Dhul-Kifl",
+        "Profeta Salih",
+        "Profeta Isa (Jesús)",
+        "Profeta Al-Yasa (Eliseu)"
+      ],
+      "answer": "Profeta Isa (Jesús)"
+    },
+    "trial": {
+      "label": "Prova/Esdeveniment",
+      "options": [
+        "Va ser engolit per un gran peix",
+        "Va construir una arca per sobreviure al diluvi",
+        "Va parlar al bressol i va fer miracles amb el permís d'Al·là",
+        "Va ser llançat al foc, fet fresc i segur",
+        "Va obrir el mar amb un bastó"
+      ],
+      "answer": "Va parlar al bressol i va fer miracles amb el permís d'Al·là"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "L'Arbust Ardent",
+        "Ocells de fang que cobren vida",
+        "L'Arca",
+        "El vedell d'or",
+        "El bastó que es va convertir en una serp"
+      ],
+      "answer": "Ocells de fang que cobren vida"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Destruït per un fort terratrèmol",
+        "Destruït per una explosió tronadora",
+        "Ofegat en la gran inundació",
+        "Engolit per la terra per orgull",
+        "Elevat a Al·là, ni mort ni crucificat"
+      ],
+      "answer": "Elevat a Al·là, ni mort ni crucificat"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Kaderi Önceden Bildiren Rüya",
+  "intro": "Yıldızların saygıyla eğildiğini gösteren bir vizyon aldığınızı, ancak en yakınlarınızdan kıskançlıkla karşılaştığınızı hayal edin. Karanlığa atılıp uzak bir diyara götürülen bu figür, esaretten kurtularak bolluk ve kıtlık yıllarında bir ulusa öğüt verdi.",
+  "clues": [
+    "Rabbim bana rüyaları ve olayları yorumlama yeteneği bahşetti.",
+    "Kendi kardeşlerim bile beni kıskanıyordu ve bu kıskançlıktan dolayı bana karşı planlar kuruyorlardı.",
+    "Bir kuyunun derinliklerine atıldım ve daha sonra oradan geçen yolculara çok düşük bir fiyata satıldım.",
+    "Mısır'da efendimin evinde ayartmaya direndim ve Allah'a itaatsizlik etmektense hapse girmeyi tercih ettim.",
+    "Hapishanede birlikte olduğum iki arkadaşımın rüyalarını, daha sonra da yedi şişman ineğin yedi zayıf ineği yediği rüyayı yorumladım.",
+    "Arazideki depoların sorumluluğu bana verildi ve sonunda minnetle diz çöken ailemle yeniden bir araya geldim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Peygamber Hud",
+        "Peygamber Şuayb (Yetro)",
+        "Peygamber Yusuf (Joseph)",
+        "Peygamber Eyüp (Job)",
+        "Peygamber Lut (Lot)"
+      ],
+      "answer": "Peygamber Yusuf (Joseph)"
+    },
+    "trial": {
+      "label": "Hangi yargılama süreciyle karşı karşıya kaldım?",
+      "options": [
+        "Kardeşleri tarafından ihanete uğradı ve bir kuyuya atıldı.",
+        "Mucizevi bir dişi deveye su verilmedi.",
+        "Halkımın alaylarına rağmen bir gemi inşa ettim.",
+        "Alev alev yanan bir ateşin içine atıldı, zarar görmedi.",
+        "Denizde büyük bir balık tarafından yutuldu."
+      ],
+      "answer": "Kardeşleri tarafından ihanete uğradı ve bir kuyuya atıldı."
+    },
+    "location": {
+      "label": "Hikayemi Ayırt Eden En Önemli Unsur Nedir?",
+      "options": [
+        "İnfaz için hazırlanmış alev alev yanan bir ateş",
+        "Sel suları üzerindeki büyük bir gemi",
+        "Sina Dağı'nda yanan bir çalı",
+        "El-Hijr'deki oyma dağ evleri.",
+        "Vahşi doğada derin bir kuyu"
+      ],
+      "answer": "Vahşi doğada derin bir kuyu"
+    },
+    "outcome": {
+      "label": "Hikayem Nasıl Sonlandı?",
+      "options": [
+        "Yangın tehlikesinden kurtarıldı, olay sakinleşti ve huzur buldu.",
+        "Uzun süren acı ve kayıpların ardından şifa buldu.",
+        "İsyankarlık nedeniyle şiddetli bir rüzgarla yerle bir edildi.",
+        "Mısır'ın depolarının sorumluluğu kendisine emanet edildi ve ailesiyle yeniden bir araya geldi.",
+        "Firavun boğulurken deniz yoluyla teslim edildi."
+      ],
+      "answer": "Mısır'ın depolarının sorumluluğu kendisine emanet edildi ve ailesiyle yeniden bir araya geldi."
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

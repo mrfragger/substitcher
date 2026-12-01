@@ -1,0 +1,61 @@
+{
+  "title": "Èdìdì Lẹ́yìn Ihò Àpáta",
+  "intro": "Fojú inú wo ọkàn tí a gbẹ́kẹ̀lé ní ìlú àwọn òrìṣà kan, tí a mọ̀ fún òtítọ́ kí ìfihàn tó dé. Súnmọ́ ihò àpáta kan, lẹ́yìn náà ìrìn àjò àsálà alẹ́ kan tí yóò tún ìtàn ṣe. Ṣé o lè dárúkọ ìránṣẹ́ Allah yìí?",
+  "clues": [
+    "Wọ́n mọ̀ mí láàrín àwọn ènìyàn mi gẹ́gẹ́ bí ẹni tí a lè fọkàn tán kí ìfihàn tó dé bá mi.",
+    "Mo sá lọ sí ihò àpáta kan fún ìjọsìn nígbà tí ọ̀rọ̀ ìṣípayá àkọ́kọ́ sọ̀kalẹ̀ sí mi.",
+    "Mo dojúkọ ìkógun, ẹ̀gàn àti ìbànújẹ́ ní ìlú mi, síbẹ̀ mo tẹ̀síwájú láti máa pe Ọlọ́run kan ṣoṣo.",
+    "Wọ́n gbé mi láti mọ́sálásí mímọ́ lọ sí mọ́sálásí tó jìnnà jùlọ àti lẹ́yìn náà ní alẹ́.",
+    "Mo fi ilé mi sílẹ̀ ní òru pẹ̀lú alábàákẹ́gbẹ́ mi, mo sá pamọ́ sínú ihò àpáta kan nígbà tí àwọn olùlépa mi ń wá a kiri.",
+    "Mo wọ ìlú tuntun kan níbi tí Allah ti dá àwùjọ kan sílẹ̀ fún mi, mo sì parí iṣẹ́ mi gẹ́gẹ́ bí àánú fún gbogbo ayé."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Wòlíì Ísà",
+        "Wòlíì Muhammad",
+        "Wòlíì Nóà",
+        "Wòlíì Ibrahim",
+        "Wòlíì Mósà"
+      ],
+      "answer": "Wòlíì Muhammad"
+    },
+    "trial": {
+      "label": "Ìdánwò/Ìṣẹ̀lẹ̀",
+      "options": [
+        "Hijrah sí Madinah àti ìdásílẹ̀ àwùjọ náà",
+        "Jíjẹ́ tí ẹja ńlá gbé mì",
+        "Pípín òkun níyà láti sá fún Fáráò",
+        "Kíkọ́ Ọkọ̀ láti la Ìkún Omi náà já",
+        "Jíjẹ́ tí a jù sínú iná fún fífọ́ àwọn ère"
+      ],
+      "answer": "Hijrah sí Madinah àti ìdásílẹ̀ àwùjọ náà"
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Iná tí àwọn abọ̀rìṣà pèsè sílẹ̀",
+        "Àpótí tí a kọ́ lábẹ́ ìtọ́ni Ọlọ́run",
+        "Ihò Thawr lórí ìrìnàjò ìrìnàjò",
+        "Òkè Sinai níbi tí wọ́n ti gba Torah",
+        "Ikùn ẹja ńlá ní ibú omi òkun"
+      ],
+      "answer": "Ihò Thawr lórí ìrìnàjò ìrìnàjò"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "Ìkún omi rì àwọn aláìgbàgbọ́, a sì gbà àwọn onígbàgbọ́ là",
+        "Iná náà di tútù àti àlàáfíà nípasẹ̀ àṣẹ Allāhu.",
+        "Ẹja ńlá náà tú àwọn òǹdè rẹ̀ sílẹ̀ lẹ́yìn ìrònúpìwàdà àti ògo",
+        "Òkun rì Farao àti àwọn ọmọ ogun rẹ̀",
+        "A da agbegbe ti o ni aabo kalẹ, Islam si tan kaakiri gẹgẹbi aanu si gbogbo aye."
+      ],
+      "answer": "A da agbegbe ti o ni aabo kalẹ, Islam si tan kaakiri gẹgẹbi aanu si gbogbo aye."
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

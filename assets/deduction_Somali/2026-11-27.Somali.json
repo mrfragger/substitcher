@@ -1,0 +1,61 @@
+{
+  "title": "Magaaladu way rogmatay",
+  "intro": "Dooxo ay ku badan tahay musuqmaasuq, hal qof oo aamin ah ayaa kaligiis istaagay iyadoo ka soo horjeeda mowjadda. Iyadoo loo xilsaaray inuu bulsho caasi ah dib ugu soo celiyo daahirnimada, qofkan wuxuu la kulmay jeesjees, hanjabaado, iyo burbur kama dambays ah oo cirka ka soo degaya.",
+  "clues": [
+    "Waxaa la ii soo diray farriin bulsho xad kasta ku xadgudubtay.",
+    "Waxaan dadkayga uga digay anshax xumo aysan jirin ummad ka horreysay.",
+    "Waxaan bixiyay hagitaan daahirnimo ah, laakiin dadkaygu way i jeesjeeseen oo waxay dalbadeen ciqaab.",
+    "Waxaan Alle ka baryay inuu iga caawiyo dadkayga musuqmaasuqa ah markii ay igu hanjabeen inay i eryi doonaan.",
+    "Malaa'ig ayaa ii timid iyagoo marti ah, aniguna waxaan u baqay dadkayga awgood.",
+    "Waxaa la i faray inaan habeenkii la baxo aniga iyo kuwa ila socda, dhagaxyo dhoobo la dubay ayaa ku da'ay kuwii ka haray."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Nabi Shucayb",
+        "Nabi Luut",
+        "Nabi Idriis",
+        "Nabi Saalix",
+        "Nabi Huud"
+      ],
+      "answer": "Nabi Luut"
+    },
+    "trial": {
+      "label": "Waa maxay Dembiga Dadkayga?",
+      "options": [
+        "Hasha Alle oo la qalo",
+        "Samaynta anshax xumo ceeb ah oo aan hore loo aqoon ummad kasta oo hore u taqaan",
+        "Dhisidda munaarado dhaadheer oo kibir ah awgeed",
+        "Caabudidda weysha dahabka ah iyadoo uusan hoggaamiyahooda joogin",
+        "Cabbirka iyo miisaanka haynta ganacsiga"
+      ],
+      "answer": "Samaynta anshax xumo ceeb ah oo aan hore loo aqoon ummad kasta oo hore u taqaan"
+    },
+    "location": {
+      "label": "Maxaa loo diray kuwa xadgudba?",
+      "options": [
+        "Daad daboolay buuraha dushooda",
+        "Dhagaxyo dhoobo ah oo uu Rabbi kuu calaamadeeyay",
+        "Qarax xooggan oo qabsaday qorrax soo baxa",
+        "Shimbiro dhagaxyo ku sita ciidan wata maroodi",
+        "Ayax, injir iyo rahyo badan"
+      ],
+      "answer": "Dhagaxyo dhoobo ah oo uu Rabbi kuu calaamadeeyay"
+    },
+    "outcome": {
+      "label": "Maxay ahayd natiijadaydii ugu dambaysay?",
+      "options": [
+        "Waxaa la ii soo sara kiciyey anigoo nool oo samada jooga",
+        "Kalluun weyn ayaa i liqay ka dibna waan cafiyay",
+        "Waxaa laygu tuuray dab qabow oo ammaan noqday",
+        "Waxaa la i badbaadiyay aniga iyo kuwa raacsan marka laga reebo xaaskayga oo laga tagay",
+        "Sannado badan ayaan god ku seexan jiray"
+      ],
+      "answer": "Waxaa la i badbaadiyay aniga iyo kuwa raacsan marka laga reebo xaaskayga oo laga tagay"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

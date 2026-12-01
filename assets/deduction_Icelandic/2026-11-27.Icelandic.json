@@ -1,0 +1,61 @@
+{
+  "title": "Borgin snerist á hvolf",
+  "intro": "Í dal sem var djúpt sokkinn í spillingu stóð ein trúföst sál ein gegn straumnum. Þessi persóna, sem fékk það verkefni að kalla þrjóskufullt samfélag aftur til hreinleika, stóð frammi fyrir háði, hótunum og algjörri tortímingu sem steig niður af himni.",
+  "clues": [
+    "Ég var sendur sem sendiboði til samfélags sem fór yfir öll mörk.",
+    "Ég varaði fólk mitt við siðleysi sem engin þjóð á undan þeim hafði framið.",
+    "Ég bauð upp á leiðsögn í hreinleika, en fólk mitt hæddist að mér og krafðist refsingar í staðinn.",
+    "Ég bað Allah um hjálp gegn spilltu fólki mínu þegar það hótaði að reka mig burt.",
+    "Englar komu til mín í gestamynd og ég óttaðist um þá vegna fólks míns.",
+    "Mér var skipað að fara um nóttina með fylgdarmönnum mínum og steinar úr bökuðum leir rignuðu yfir þá sem eftir voru."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hver er ég?",
+      "options": [
+        "Spámaðurinn Shuayb",
+        "Spámaðurinn Lút",
+        "Spámaðurinn Idris",
+        "Spámaðurinn Salih",
+        "Spámaðurinn Hud"
+      ],
+      "answer": "Spámaðurinn Lút"
+    },
+    "trial": {
+      "label": "Hver var glæpur fólks míns?",
+      "options": [
+        "Að skera af úlfalda Allahs hamstra",
+        "Að fremja skammarlegt siðleysi sem engin þjóð þekkti áður",
+        "Að byggja háa turna af hroka",
+        "Að tilbiðja gullkálfinn í fjarveru leiðtoga síns",
+        "Staðgreiðslumæling og þyngd í viðskiptum"
+      ],
+      "answer": "Að fremja skammarlegt siðleysi sem engin þjóð þekkti áður"
+    },
+    "location": {
+      "label": "Hvað var sent gegn brotsmönnum?",
+      "options": [
+        "Flóð sem huldi fjallstindana",
+        "Steinar úr bökuðum leir, merktir af Drottni þínum",
+        "Öflugur vindur sem greip þá við sólarupprás",
+        "Fuglar bera steina gegn her með fílum",
+        "Svermur af engisprettum, lúsum og froskum"
+      ],
+      "answer": "Steinar úr bökuðum leir, merktir af Drottni þínum"
+    },
+    "outcome": {
+      "label": "Hver var lokaniðurstaða mín?",
+      "options": [
+        "Ég var reistur upp lifandi til himins",
+        "Ég var gleypt af stórum fiski og svo fyrirgefið",
+        "Mér var kastað í eld sem varð svalur og öruggur",
+        "Ég var frelsaður með fylgjendum mínum nema maka mínum sem var skilinn eftir",
+        "Ég svaf í helli í mörg ár"
+      ],
+      "answer": "Ég var frelsaður með fylgjendum mínum nema maka mínum sem var skilinn eftir"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Umujyi wahindutse umuyoboro",
+  "intro": "Mu kibaya cyuzuyemo ruswa, umuntu umwe wizerwa yahagaze wenyine arwanya amazi. Ashinzwe guhamagarira umuryango w’abagome kugaruka ku buziranenge, uyu muntu yahuye n’agashinyaguro, iterabwoba, n’irimbuka rikomeye rimanuka riturutse mu ijuru.",
+  "clues": [
+    "Natumwe nk'intumwa ku muryango warenze imipaka yose.",
+    "Naburiye abantu banjye ku byerekeye ubusambanyi butigeze bubaho mbere yabo.",
+    "Natanze ubuyobozi mu buziranenge, ariko abantu banjye baransekeje bansaba ibihano.",
+    "Nasenze Imana ngo infashe ku bantu banjye banduye ubwo bankangishaga kunyirukana.",
+    "Abamarayika baje aho ndi mu ishusho y'abashyitsi, kandi narabatinye kubera ubwoko bwanjye.",
+    "Nategetswe kugenda nijoro hamwe n'abayoboke banjye, maze amabuye y'ibumba ryatetse agwa ku bari basigaye."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndi nde?",
+      "options": [
+        "Intumwa Shuayb",
+        "Umuhanuzi Lut",
+        "Umuhanuzi Idris",
+        "Intumwa Salih",
+        "Umuhanuzi Hud"
+      ],
+      "answer": "Umuhanuzi Lut"
+    },
+    "trial": {
+      "label": "Ni ikihe cyaha cy'ubwoko bwanjye?",
+      "options": [
+        "Gutera ingamiya y'ingore ya Allah amenyo",
+        "Gukora ubusambanyi buteye isoni butigeze bukorwa n'igihugu icyo ari cyo cyose mbere",
+        "Kubaka iminara miremire kubera ubwibone",
+        "Gusenga inyana ya zahabu umuyobozi wabo adahari",
+        "Igipimo n'uburemere byo gufatira mu bucuruzi"
+      ],
+      "answer": "Gukora ubusambanyi buteye isoni butigeze bumenyekana n'igihugu icyo ari cyo cyose mbere"
+    },
+    "location": {
+      "label": "Ni iki cyoherejwe ku banyabyaha?",
+      "options": [
+        "Umwuzure watwikiriye impinga z'imisozi",
+        "Amabuye y'ibumba ryatetse yashyizweho ikimenyetso n'Umwami wawe",
+        "Ijwi rikomeye ryabafashe izuba rirashe",
+        "Inyoni zitwaye amabuye zijya ku ngabo zirimo inzovu",
+        "Itsinda ry'inzige, inda n'ibikeri"
+      ],
+      "answer": "Amabuye y'ibumba ryatetse yashyizweho ikimenyetso n'Umwami wawe"
+    },
+    "outcome": {
+      "label": "Umusaruro wanjye wa nyuma wari uwuhe?",
+      "options": [
+        "Nazuwe mu ijuru ndi muzima",
+        "Namizwe n'ifi nini hanyuma mbabarira",
+        "Najugunywe mu muriro wabaye nk'aho urimo gukonja kandi utekanye",
+        "Nakijijwe n'abankurikira uretse uwo twashakanye wari wasigaye inyuma",
+        "Naraye mu buvumo imyaka myinshi"
+      ],
+      "answer": "Nakijijwe n'abankurikira uretse uwo twashakanye wari wasigaye inyuma"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Shahar ag'dar-to'ntar bo'lib ketdi",
+  "intro": "Buzuqlikka botgan vodiyda bir sodiq qalb oqimga qarshi yolg'iz turdi. Itoatsiz jamoani poklikka qaytarish vazifasi yuklatilgan bu shaxs masxara, tahdidlar va osmondan tushayotgan halokatga duch keldi.",
+  "clues": [
+    "Men barcha chegaralarni buzgan bir jamoaga elchi qilib yuborildim.",
+    "Men xalqimni ulardan oldin hech bir millat qilmagan axloqsizlik haqida ogohlantirdim.",
+    "Men poklikda hidoyatni taklif qildim, ammo qavmim meni masxara qildi va buning o'rniga jazo talab qildi.",
+    "Meni quvib chiqarish bilan tahdid qilgan buzg'unchi qavmga qarshi Allohdan yordam so'radim.",
+    "Farishtalar menga mehmonlar qiyofasida kelishdi va men qavmim tufayli ular uchun qo'rqdim.",
+    "Menga kechasi izdoshlarim bilan ketish buyurildi va orqada qolganlarning ustiga pishgan loydan toshlar yog'di."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Payg'ambar Shuayb",
+        "Lut payg'ambar",
+        "Idris payg'ambar",
+        "Payg'ambar Solih",
+        "Payg'ambar Hud"
+      ],
+      "answer": "Lut payg'ambar"
+    },
+    "trial": {
+      "label": "Mening xalqimning jinoyati nima edi?",
+      "options": [
+        "Allohning tuyasining sonlarini kesish",
+        "Ilgari hech bir millatga noma'lum bo'lgan sharmandali axloqsizlikni sodir etish",
+        "Mag'rurlikdan baland minoralar qurish",
+        "Rahbari yo'qligida oltin buzoqqa sig'inish",
+        "Savdoda ushlab qolish o'lchovi va vazni"
+      ],
+      "answer": "Ilgari hech bir millatga noma'lum bo'lgan sharmandali axloqsizlikni sodir etish"
+    },
+    "location": {
+      "label": "Zolimlarga qarshi nima yuborilgan?",
+      "options": [
+        "Tog' cho'qqilarini qoplagan toshqin",
+        "Parvardigoringiz tomonidan belgilangan pishgan loydan yasalgan toshlar",
+        "Quyosh chiqishi bilan ularni kuchli bir portlash qamrab oldi",
+        "Fillar qo'shiniga tosh ko'tarib borayotgan qushlar",
+        "Chigirtkalar, bitlar va qurbaqalar to'dasi"
+      ],
+      "answer": "Parvardigoringiz tomonidan belgilangan pishgan loydan yasalgan toshlar"
+    },
+    "outcome": {
+      "label": "Mening yakuniy natijam qanday bo'ldi?",
+      "options": [
+        "Men tiriklayin osmonga ko'tarildim",
+        "Meni katta baliq yutib yubordi, keyin esa kechirildi",
+        "Meni olovga tashlashdi, u salqin va xavfsiz bo'lib qoldi",
+        "Men izdoshlarim bilan najot topdim, faqat ortda qolgan turmush o'rtog'imdan tashqari",
+        "Men ko'p yillar davomida g'orda uxladim"
+      ],
+      "answer": "Men izdoshlarim bilan najot topdim, faqat ortda qolgan turmush o'rtog'imdan tashqari"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Kobazuloaren atzean dagoen zigilua",
+  "intro": "Imajinatu idoloen hiri bateko arima fidagarri bat, errebelazioa iritsi baino askoz lehenago zintzotasunagatik ezaguna. Erretiratu kobazulo bakarti batera, eta gero historia birmoldatuko lukeen ihesaldi gaueko bidaia bat. Izendatu al dezakezu Alaren zerbitzari hau?",
+  "clues": [
+    "Errebelazioa etorri baino lehen, nire herriaren artean fidagarria nintzela ezagutzen nuen.",
+    "Errebelazio-hitzak lehen aldiz iritsi zitzaizkidanean, kobazulo batera erretiratu nintzen gurtzara.",
+    "Boikota, iseka eta atsekabea jasan nituen nire hirian, baina Jainko bakarrari dei egiten jarraitu nuen.",
+    "Gauez eraman ninduten meskita sakratutik urruneneko meskitara eta haratago.",
+    "Gauez irten nintzen etxetik nire lagunarekin, kobazulo batean babestuz jazarleek bilatzen zuten bitartean.",
+    "Hiri berri batera sartu nintzen, non Alak-ek komunitate bat ezarri zidan niretzat eta munduentzako erruki gisa nire misioa burutu zuen."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Isa profeta",
+        "Mahoma profeta",
+        "Nuh profeta",
+        "Ibrahim profeta",
+        "Musa profeta"
+      ],
+      "answer": "Mahoma profeta"
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Hijrah Medinara eta komunitatearen sorrera",
+        "Arrain handi batek irentsita",
+        "Faraoiari ihes egiteko itsasoa zatitzen",
+        "Uholdeari aurre egiteko Arka eraikitzea",
+        "Idoloak hausteagatik sutara botatzea"
+      ],
+      "answer": "Hijrah Medinara eta komunitatearen sorrera"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Idoloatrak prestatutako su bizia",
+        "Jainkozko agindupean eraikitako Arka",
+        "Thawr kobazuloa migrazio bidaian",
+        "Sinai mendia, non Tora jaso zen",
+        "Itsasoaren sakonean balearen sabela"
+      ],
+      "answer": "Thawr kobazuloa migrazio bidaian"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Uholdeak sinestun ez zirenak ito zituen eta sinestunak salbatu ziren",
+        "Sua fresko eta baketsu bihurtu zen Alaren aginduz",
+        "Balea bere gatibua askatu zuen damutu eta aintza eman ondoren",
+        "Itsasoak ito zituen Faraoia eta bere armada",
+        "Komunitate seguru bat sortu zen eta Islama munduari erruki gisa zabaldu zen"
+      ],
+      "answer": "Komunitate seguru bat sortu zen eta Islama munduari erruki gisa zabaldu zen"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

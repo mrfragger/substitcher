@@ -1,0 +1,61 @@
+{
+  "title": "Hatimin da ke Bayan Kogon",
+  "intro": "Ka yi tunanin wani amintaccen rai a cikin birnin gumaka, wanda aka san shi da gaskiya tun kafin wahayi ya zo. Ka koma kogo mai kaɗaici, sannan tafiyar dare ta tserewa wadda za ta sake fasalta tarihi. Za ka iya ba wa wannan bawan Allah suna?",
+  "clues": [
+    "An san ni a cikin mutanena a matsayin amintacce kafin wahayi ya zo mini.",
+    "Na koma wani kogo don yin ibada lokacin da kalmomin farko na wahayi suka sauka a kaina.",
+    "Na fuskanci kauracewa, izgili da baƙin ciki a birnina duk da haka na ci gaba da kiran Allah ɗaya.",
+    "An ɗauke ni da daddare daga masallaci mai tsarki zuwa masallaci mafi nisa da kuma bayansa.",
+    "Na bar gidana da daddare tare da abokin tafiyata, ina mafaka a cikin kogo yayin da masu bin sa ke nema.",
+    "Na shiga wani sabon birni inda Allah ya kafa min al'umma kuma na kammala aikina a matsayin rahama ga talikai."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wanene Ni?",
+      "options": [
+        "Annabi Isa",
+        "Annabi Muhammadu",
+        "Annabi Nuhu",
+        "Annabi Ibrahim",
+        "Annabi Musa"
+      ],
+      "answer": "Annabi Muhammadu"
+    },
+    "trial": {
+      "label": "Gwaji/Taron",
+      "options": [
+        "Hijira zuwa Madina da kuma kafa al'umma",
+        "Babban kifi ya haɗiye shi",
+        "Raba teku don tserewa daga Fir'auna",
+        "Gina Jirgin Ruwa don tsira daga Ambaliyar Ruwa",
+        "Ana jefa shi cikin wuta saboda karya gumaka"
+      ],
+      "answer": "Hijira zuwa Madina da kuma kafa al'umma"
+    },
+    "location": {
+      "label": "Babban Sinadari",
+      "options": [
+        "Wutar da masu bautar gumaka suka shirya",
+        "An gina Jirgin a ƙarƙashin umarnin Allah",
+        "Kogon Thawr a kan tafiyar hijira",
+        "Dutsen Sinai inda aka karɓi Attaura",
+        "Cikin kifin whale a cikin zurfin teku"
+      ],
+      "answer": "Kogon Thawr a kan tafiyar hijira"
+    },
+    "outcome": {
+      "label": "Sakamako",
+      "options": [
+        "Ruwan Ambaliyar ya nutsar da kafirai kuma aka ceci muminai",
+        "Wutar ta yi sanyi da kwanciyar hankali bisa ga umarnin Allah",
+        "Kifin ya saki fursunan da ya kama bayan tuba da ɗaukaka",
+        "Teku ya nutsar da Fir'auna da rundunarsa",
+        "An kafa al'umma mai aminci kuma Musulunci ya yaɗu a matsayin rahama ga talikai"
+      ],
+      "answer": "An kafa al'umma mai aminci kuma Musulunci ya yaɗu a matsayin rahama ga talikai"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

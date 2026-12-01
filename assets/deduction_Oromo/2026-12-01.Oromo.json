@@ -1,0 +1,61 @@
+{
+  "title": "Addaan Cituu Mul'ata Argame",
+  "intro": "Walgahii namaan guutame xiyyeeffannaan warra humna qabaniifi dhiibbaa qaban irratti xiyyeeffate keessatti, namni hin mul’anne tokko yaadannoo hawwee callisee dhufe. Jalqaba irratti yoo bira darbame, lubbuun kun sababa sirreeffama waaqummaa sadarkaa caalaa ikhlaasa kabaju ta’a.",
+  "clues": [
+    "Qulqullaa’uu fi yaadachiisa sana irraa fayyadamoo ta’uu barbaadeen cimsee fuulduratti ba’e.",
+    "Ergamaan kun hooggantoota Qureeyshii bebbeekamoo wajjin osoo bobba’anii qajeelfama abdachuun itti dhiyaadhe.",
+    "Ija kootiin arguu hin danda'u, garuu onnee kootiin hubannoo barbaade.",
+    "Jibba irraa kan ka’e osoo hin taane yaada koo jeequu irraa kan ka’e yeroo sanatti fuula koo rurrukutee irraa garagale.",
+    "Rabbiin aayatawwan fuula qoonqa sana ceepha’anii fi dhufaatii koo iklaasa kabajuun buuse.",
+    "Ani Abdullah ibn Umm Maktum, hiriyyaa jaamaa dhufaatiin isaa suuraa Abasaa akka bu’u godhe."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ani Eenyu?",
+      "options": [
+        "Hamzaa ibnu Abdul Muttalib",
+        "Waraqaa ibnu Nawfaal jedhamu",
+        "Abdallaah ibnu Ummu Maktum, sahaabaa jaamaa",
+        "Abuu Jahl ibnu Hishaam",
+        "Mus'ab ibnu Umayr"
+      ],
+      "answer": "Abdallaah ibnu Ummu Maktum, sahaabaa jaamaa"
+    },
+    "trial": {
+      "label": "Qormaanni/Taatee Koo Maal Ture?",
+      "options": [
+        "Akka ragaatti ji'i akka gargar ba'u gaafadhe",
+        "Saba koo dhiisee waanan deemeef qurxummii guddaan liqimfame",
+        "Nabiyyiin abbootii Gadaa Qureeyshiin qabamee osoo jiruu qulqullaa'aa barbaadeen dhufe",
+        "Abjuu mootichaa mana hidhaa keessatti arge akkan hiiku na gaafatan",
+        "Mucaa koo tokkicha akkan wareeguuf ajajame"
+      ],
+      "answer": "Qulqulleessuu barbaadeen dhufe osoo Nabiyyiin angafoota Qureeyshiin qabamee jiruu"
+    },
+    "location": {
+      "label": "Qaama Ijoo Seenaa Koo",
+      "options": [
+        "Masaraa geejjibaa daawwitii qabu kan Saba",
+        "Ibiddi waaqa tolfamaa cabsuuf qophaa'e",
+        "Boolla bishaanii shamizii tokko dhiiga sobaan itti faalamee ture",
+        "Taabotni lolaa jalaa bahuuf ijaarame",
+        "Walgahiin angafoota Qureeyshii gara Islaamummaatti waamamaa jiru"
+      ],
+      "answer": "Walgahiin angafoota Qureeyshii gara Islaamummaatti waamamaa jiru"
+    },
+    "outcome": {
+      "label": "Waa'ee Koo Maal Labsame?",
+      "options": [
+        "Rabbiin of tuulummaa kootiif dachii naaf qabeenya koo akka liqimsitu godhe",
+        "Rabbiin anaa fi waraana koo galaana qoqqoodame keessatti liqimse",
+        "Rabbiin ana fi saba kiyya sanbata cabseef hantuutatti jijjiire",
+        "Rabbiin suuraa Abasaa na kabajuun buusee Nabiyyiin booda na simate",
+        "Rabbiin waraana koo balleessuuf simbirroota dhagaa suphee qaban erge"
+      ],
+      "answer": "Rabbiin suuraa Abasaa na kabajuun buusee Nabiyyiin booda na simatan"
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

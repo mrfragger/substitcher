@@ -31,6 +31,7 @@ class FontDatabase {
      'IBMPlexSans Japanese': FontMetadata(fontName: 'IBMPlexSans Japanese', mainCategory: FontCategory.free, subCategories: [FontCategory.foreign], studio: null),
      'IBMPlexSans Japanese Furigana': FontMetadata(fontName: 'IBMPlexSans Japanese Furigana', mainCategory: FontCategory.free, subCategories: [FontCategory.foreign], studio: null),
      'IBMPlexSans Korean': FontMetadata(fontName: 'IBMPlexSans Korean', mainCategory: FontCategory.free, subCategories: [FontCategory.foreign], studio: null),
+     'Iskoola Pota Sinhalese': FontMetadata(fontName: 'Iskoola Pota Sinhalese', mainCategory: FontCategory.free, subCategories: [FontCategory.foreign], studio: null),
      'KaloSans Chinese (Simplified)': FontMetadata(fontName: 'KaloSans Chinese (Simplified)', mainCategory: FontCategory.free, subCategories: [FontCategory.foreign], studio: null),
      'Lato': FontMetadata(fontName: 'Lato', mainCategory: FontCategory.free, subCategories: [FontCategory.foreign], studio: null),
      'Mengshen-Handwritten Chinese': FontMetadata(fontName: 'Mengshen-Handwritten Chinese', mainCategory: FontCategory.free, subCategories: [FontCategory.foreign], studio: null),

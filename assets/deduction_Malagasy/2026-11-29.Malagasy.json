@@ -1,0 +1,61 @@
+{
+  "title": "Ny Nofy Izay Naminany ny Lahatra",
+  "intro": "Alaivo sary an-tsaina hoe nahita kintana niankohoka tamim-panajana ianao, nefa niatrika fialonana avy amin'ireo akaiky anao indrindra. Natsipy tany amin'ny haizina ary nentina tany an-tany lavitra, ity olona ity dia nitsangana avy tany amin'ny fahababoana mba hanoro hevitra firenena iray nandritra ny taona maro feno harena sy mosary.",
+  "clues": [
+    "Notahian'ny Tompoko aho tamin'ny fandikana ny nofy sy ny zava-mitranga.",
+    "Nialona ahy ny rahalahiko, izay niray tetika tamiko noho ny fialonana.",
+    "Natsipy tao anaty lavadrano lalina aho ary avy eo namidy tamin'ny vidiny kely dia kely tamin'ireo mpandeha sendra.",
+    "Nanohitra ny fakam-panahy tao an-tranon'ny tompoko tany Ejipta aho, naleoko nigadra toy izay tsy nankatò an'i Allah.",
+    "Nohazavaiko ny nofin'ireo mpiara-migadra roa lahy, ary taty aoriana ny nofin'ny ombivavy fito matavy nohanin'ny ombivavy fito mahia.",
+    "Notendrena hiandraikitra ny trano fitehirizana ny tany aho ary tamin'ny farany dia nihaona indray tamin'ny fianakaviako izay niankohoka tamim-pankasitrahana."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Mpaminany Hoda",
+        "Mpaminany Shu'ayb (Jethro)",
+        "Mpaminany Yusuf (Josefa)",
+        "Mpaminany Ayyub (Joba)",
+        "Mpaminany Luta (Lota)"
+      ],
+      "answer": "Mpaminany Yusuf (Josefa)"
+    },
+    "trial": {
+      "label": "Fitsapana inona no natrehiko?",
+      "options": [
+        "Namadika azy ireo ny rahalahy ary natsipy tao anaty lavadrano",
+        "Ramevavavy mahagaga iray no tsy nahazo rano",
+        "Nanangana sambo fiara teo afovoan'ny fanesoan'ny oloko aho",
+        "Natsipy tao anaty afo mirehitra tsy naninona",
+        "Natelina trondro lehibe iray tao an-dranomasina"
+      ],
+      "answer": "Namadika azy ireo ny rahalahy ary natsipy tao anaty lavadrano"
+    },
+    "location": {
+      "label": "Inona no singa fototra manamarika ny tantarako?",
+      "options": [
+        "Afo mirehitra voaomana hovonoina",
+        "Sambo lehibe teo ambonin'ny rano tondraka",
+        "Kirihitra mirehitra eo amin'ny Tendrombohitra Sinay",
+        "Trano voasokitra an-tendrombohitra ao Al-Hijr",
+        "Lavaka lalina any an'efitra"
+      ],
+      "answer": "Lavaka lalina any an'efitra"
+    },
+    "outcome": {
+      "label": "Ahoana no niafaran'ny tantarako?",
+      "options": [
+        "Voavonjy tamin'ny afo izay nivadika ho mangatsiaka sy milamina",
+        "Nomena fanasitranana taorian'ny fijaliana sy fahaverezana lava",
+        "Noravana tamin'ny rivotra mahery noho ny fihantsiana",
+        "Napetraka niandraikitra ny trano fitehirizam-bokatra tany Ejipta ary nihaona indray tamin'ny fianakaviana",
+        "Nafahana namaky ny ranomasina raha maty an-drano i Farao"
+      ],
+      "answer": "Napetraka niandraikitra ny trano fitehirizam-bokatra tany Ejipta ary nihaona indray tamin'ny fianakaviana"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

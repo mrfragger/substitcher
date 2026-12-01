@@ -1,0 +1,61 @@
+{
+  "title": "Die Stadt steht Kopf",
+  "intro": "In einem von Korruption durchdrungenen Tal trotzte eine treue Seele dem Strom. Auserwählt, eine widerspenstige Gemeinschaft zur Reinheit zurückzuführen, sah sich diese Gestalt Spott, Bedrohungen und dem endgültigen Untergang durch den Himmel ausgesetzt.",
+  "clues": [
+    "Ich wurde als Bote zu einer Gemeinschaft gesandt, die alle Grenzen überschritten hatte.",
+    "Ich warnte mein Volk vor einer Unmoral, die vor ihnen keine Nation begangen hatte.",
+    "Ich gab Ratschläge zur Reinheit, aber mein Volk verspottete mich und forderte stattdessen Bestrafung.",
+    "Ich betete zu Allah um Hilfe gegen meine korrupten Leute, als sie drohten, mich zu vertreiben.",
+    "Engel kamen in Gestalt von Gästen zu mir, und ich fürchtete um sie wegen meines Volkes.",
+    "Mir wurde befohlen, nachts mit meinen Anhängern fortzugehen, und Steine ​​aus gebranntem Lehm regneten auf die Zurückgebliebenen herab."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Prophet Shuayb",
+        "Prophet Lut",
+        "Prophet Idris",
+        "Prophet Salih",
+        "Prophet Hud"
+      ],
+      "answer": "Prophet Lut"
+    },
+    "trial": {
+      "label": "Was war das Verbrechen meines Volkes?",
+      "options": [
+        "Allahs Kamelstute mit Sehnen durchtrennt",
+        "eine schändliche Unmoral begehen, die keiner Nation zuvor bekannt war",
+        "Aus Arroganz hoch aufragende Türme errichten",
+        "Sie verehrten das goldene Kalb in Abwesenheit ihres Anführers",
+        "Zurückbehaltungsmaß und Gewicht im Handel"
+      ],
+      "answer": "eine schändliche Unmoral begehen, die keiner Nation zuvor bekannt war"
+    },
+    "location": {
+      "label": "Was wurde gegen die Übertreter verhängt?",
+      "options": [
+        "Eine Flut, die die Berggipfel bedeckte",
+        "Steine ​​aus gebranntem Ton, vom Herrn gekennzeichnet",
+        "Ein gewaltiger Sturm, der sie bei Sonnenaufgang erfasste.",
+        "Vögel, die Steine ​​tragen, gegen ein Heer mit Elefanten",
+        "Ein Schwarm Heuschrecken, Läuse und Frösche"
+      ],
+      "answer": "Steine ​​aus gebranntem Ton, vom Herrn gekennzeichnet"
+    },
+    "outcome": {
+      "label": "Was war mein Endergebnis?",
+      "options": [
+        "Ich wurde lebendig in den Himmel erhoben.",
+        "Ich wurde von einem riesigen Fisch verschluckt, dann wurde mir vergeben.",
+        "Ich wurde in ein Feuer geworfen, das kalt und sicher wurde.",
+        "Ich und meine Anhänger wurden gerettet, nur mein Ehepartner blieb zurück.",
+        "Ich habe viele Jahre in einer Höhle geschlafen."
+      ],
+      "answer": "Ich und meine Anhänger wurden gerettet, nur mein Ehepartner blieb zurück."
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

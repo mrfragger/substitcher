@@ -1,0 +1,61 @@
+{
+  "title": "An Cur Isteach a Thuill Nochtadh",
+  "intro": "I slua mór daoine inar dhírigh aird ar na daoine cumhachtacha agus tioncharacha, tháinig cuardaitheoir dofheicthe go ciúin, ag tnúth le cuimhneachán. Gan aird ar bith a thabhairt air ar dtús, bheadh ​​an t-anam seo ina chúis le ceartú diaga a thug onóir don mhacántacht thar stádas.",
+  "clues": [
+    "Tháinig mé chun cinn go dáiríre, ag iarraidh go ndéanfaí mé a íonú agus leas a bhaint as an meabhrúchán.",
+    "Tháinig mé chuige agus an Teachtaire i mbun cainte le ceannairí suntasacha de chuid Quraysh, ag súil le treoir.",
+    "Ní fheicim le mo shúile, ach lorg mé léargas le mo chroí.",
+    "Cuireadh drochmheas orm agus chas siad mo shiúl uaim an nóiméad sin, ní as fuath ach as seachrán.",
+    "Nocht Allah véarsaí ag cáineadh an mhagaidh sin agus ag onóir mo theachta ó chroí.",
+    "Is mise Abdullah ibn Umm Maktum, an compánach dall ar tháinig sé chun Surah Abasa a nochtadh."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Waraqah ibn Nawfal",
+        "Abdullah ibn Umm Maktum, an Compánach Dall",
+        "Abu Jahl ibn Hisham",
+        "Mus'ab ibn Umayr"
+      ],
+      "answer": "Abdullah ibn Umm Maktum, an Compánach Dall"
+    },
+    "trial": {
+      "label": "Cén Triail/Imeacht a bhí agam?",
+      "options": [
+        "D'éiligh mé scoilteadh na gealaí mar chruthúnas",
+        "Shlog iasc mór mé as mo mhuintir a fhágáil",
+        "Tháinig mé ag lorg íonúcháin agus an Fáidh gnóthach le ceannairí Quraysh",
+        "Iarradh orm aisling an rí a léirmhíniú sa phríosún",
+        "Ordaíodh dom mo leanbh amháin a íobairt"
+      ],
+      "answer": "Tháinig mé ag lorg íonúcháin agus an Fáidh gnóthach le ceannairí Quraysh"
+    },
+    "location": {
+      "label": "Príomhghné de mo Scéal",
+      "options": [
+        "Pálás na gloine scáthánaithe i Saba",
+        "An tine atá ullmhaithe do bhriseoir na n-íodal",
+        "An tobar inar dhaitear léine le fuil bhréagach",
+        "An Áirc a tógadh chun maireachtáil ón tuile",
+        "Tionól cheannairí Quraysh á nglaoch chun an Ioslaim"
+      ],
+      "answer": "Tionól cheannairí Quraysh á nglaoch chun an Ioslaim"
+    },
+    "outcome": {
+      "label": "Cad a Forordaíodh fúmsa?",
+      "options": [
+        "Thug Allah faoi deara go slogadh an domhain mé féin agus mo chuid stór ar son mo bhród.",
+        "Bháigh Allah mé féin agus m’arm sa bhfarraige roinnte",
+        "Rinne Allah apaí díom féin agus mo mhuintir as briseadh na Sabóide",
+        "D’fhoilsigh Allah Surah Abasa ag onóir dom agus chuir an Fáidh fáilte romham ina dhiaidh sin.",
+        "Chuir Allah éin le clocha cré chun mo arm a scrios"
+      ],
+      "answer": "D’fhoilsigh Allah Surah Abasa ag onóir dom agus chuir an Fáidh fáilte romham ina dhiaidh sin."
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

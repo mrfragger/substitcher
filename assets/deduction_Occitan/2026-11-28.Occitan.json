@@ -1,0 +1,61 @@
+{
+  "title": "Lo focau al delà de la cauna",
+  "intro": "Imaginatz una anma de fisança dins una vila d'idòlas, coneguda per son onestitat fòrça abans que la revelacion venguèsse. Retiratz-vos dins una cauna solitària, puèi un viatge nocturn d'escapament que remodelariá l'istòria. Podètz nomenar aquel servicial d'Allah?",
+  "clues": [
+    "Èri conegut entre mon pòble coma lo de fisança abans que la revelacion me venguèsse.",
+    "Me retirèri dins una cauna per l'adoracion quand los primièrs mots de revelacion davalèron sus ieu.",
+    "Afrontèri lo boicòt, la trufariá e lo dòl dins ma vila e contunhèri d'apelar un Dieu.",
+    "Me menèron de nuèch de la mosquèa sacrada a la mosquèa mai luènha e mai enlà.",
+    "Quitèri mon ostal de nuèch amb mon companh, m'abrigant dins una cauna del temps que los perseguidors cercavan.",
+    "Dintrèri dins una vila novèla ont Allah establiguèt per ieu una comunautat e completèri ma mission coma una pietat pels monds."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui soi ieu?",
+      "options": [
+        "Profèta Isa",
+        "Lo profèta Maomet",
+        "Profèta Nuh",
+        "Lo profèta Ibrahim",
+        "Lo profèta Musa"
+      ],
+      "answer": "Lo profèta Maomet"
+    },
+    "trial": {
+      "label": "Ensag/Eveniment",
+      "options": [
+        "Hijrah a Medina e establiment de la comunautat",
+        "Èsser engolit pel grand peis",
+        "Despartir la mar per escapar al faraon",
+        "Bastir l'Arca per subreviure al Diluvi",
+        "Èsser getat dins lo fuòc per trencar d'idòlas"
+      ],
+      "answer": "Hijrah a Medina e establiment de la comunautat"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Lo fuòc ardent preparat per li idolatra",
+        "L'Arca bastida jos instruccion divina",
+        "Caverna de Thawr en el viaje de la migracion",
+        "Lo mont Sinai ont foguèt recebuda la Torah",
+        "Ventre de la balena dins las prigondors de la mar"
+      ],
+      "answer": "Caverna de Thawr en el viaje de la migracion"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Lo Deluvi afoguèt los descresents e los cresents foguèron salvats",
+        "Lo fuòc venguèt fresc e pacific per l'òrdre d'Allah",
+        "La balena liberèt son captiu après repentiment e glorificacion",
+        "La mar afoguèt lo faraon e son armada",
+        "Una comunautat segura foguèt fondada e l'islam s'espandiguèt coma una pietat pels monds"
+      ],
+      "answer": "Una comunautat segura foguèt fondada e l'islam s'espandiguèt coma una pietat pels monds"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

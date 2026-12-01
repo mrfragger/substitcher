@@ -1,0 +1,61 @@
+{
+  "title": "Sapnas, kuris pranašavo likimą",
+  "intro": "Įsivaizduokite, kad jums regima žvaigždės, pagarbiai nusilenkiančios, tačiau artimiausi žmonės jas pavydi. Numesta į tamsą ir nugabenta į tolimą šalį, ši figūra pakilo iš nelaisvės, kad patartų tautai per pertekliaus ir bado metus.",
+  "clues": [
+    "Viešpats mane palaimino sapnų ir įvykių aiškinimu.",
+    "Man pavydėjo mano paties broliai, kurie iš pavydo rezgė prieš mane sąmokslą.",
+    "Buvau įmestas į šulinio gelmes ir vėliau už menką kainą parduotas praeinantiems keliautojams.",
+    "Aš priešinausi pagundai savo šeimininko namuose Egipte, pasirinkdamas kalėjimą, o ne nepaklusnumą Alachui.",
+    "Aš išaiškinau dviejų kalėjimo draugų sapnus, o vėliau ir sapną apie septynias riebias karves, kurias suėdė septynios liesos.",
+    "Man buvo pavesta prižiūrėti žemės sandėlius ir pagaliau vėl susitikau su savo šeima, kuri dėkingai nusilenkė."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Pranašas Hudas",
+        "Pranašas Šuaibas (Džetras)",
+        "Pranašas Jusufas (Juozapas)",
+        "Pranašas Ayyubas (Jobas)",
+        "Pranašas Lutas (Lotas)"
+      ],
+      "answer": "Pranašas Jusufas (Juozapas)"
+    },
+    "trial": {
+      "label": "Su kokiu išbandymu susidūriau?",
+      "options": [
+        "Brolių išduotas ir įmestas į šulinį",
+        "Stebuklingajai kupranugarei nebuvo leista duoti vandens",
+        "Pastačiau arką, mano tautos pajuokos apimtas",
+        "Įmestas į liepsnojančią ugnį nesužeistas",
+        "Prarijo didelė žuvis jūroje"
+      ],
+      "answer": "Brolių išduotas ir įmestas į šulinį"
+    },
+    "location": {
+      "label": "Koks pagrindinis elementas apibūdina mano istoriją?",
+      "options": [
+        "Liepsnojanti ugnis, paruošta egzekucijai",
+        "Didžioji arka ant potvynio vandenų",
+        "Degantis krūmas prie Sinajaus kalno",
+        "Raižyti kalnų būstai Al-Hijr",
+        "Gilus šulinys dykumoje"
+      ],
+      "answer": "Gilus šulinys dykumoje"
+    },
+    "outcome": {
+      "label": "Kaip baigėsi mano istorija?",
+      "options": [
+        "Išgelbėtas nuo gaisro, kuris tapo vėsus ir ramus",
+        "Suteiktas išgijimas po ilgų kančių ir netekčių",
+        "Sunaikintas smarkaus vėjo už nepaklusnumą",
+        "Patikėti Egipto sandėliai ir vėl susitikti su šeima",
+        "Išgabentas per jūrą, kol faraonas nuskendo"
+      ],
+      "answer": "Patikėti Egipto sandėliai ir vėl sujungti su šeima"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

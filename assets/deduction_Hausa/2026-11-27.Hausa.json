@@ -1,0 +1,61 @@
+{
+  "title": "Birnin ya juye",
+  "intro": "A cikin wani kwari mai cike da cin hanci da rashawa, wani mutum mai aminci ya tsaya shi kaɗai a kan ruwan. An ba shi aikin dawo da al'umma mai tawaye zuwa ga tsarki, wannan mutum ya fuskanci izgili, barazana, da halaka ta ƙarshe da ke saukowa daga sama.",
+  "clues": [
+    "An aiko ni a matsayin manzo zuwa ga al'umma wadda ta ketare dukkan iyaka.",
+    "Na yi wa mutanena gargaɗi game da wani mummunan aiki da babu wata al'umma da ta taɓa aikata shi a gabansu.",
+    "Na bayar da jagora cikin tsarki, amma mutanena sun yi mini ba'a suka nemi hukunci maimakon haka.",
+    "Na yi addu'ar Allah ya taimake ni a kan mutanen da suka lalata min rayuwata lokacin da suka yi barazanar korar ni.",
+    "Mala'iku sun zo wurina a cikin siffar baƙi, kuma na ji tsoro saboda su saboda mutanena.",
+    "An umarce ni da in tafi da dare tare da mabiyana, sai duwatsun yumbu da aka gasa suka yi ruwan sama ga waɗanda aka bari a baya."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wanene Ni?",
+      "options": [
+        "Annabi Shu'aib",
+        "Annabi Lutu",
+        "Annabi Idris",
+        "Annabi Salihu",
+        "Annabi Hud"
+      ],
+      "answer": "Annabi Lutu"
+    },
+    "trial": {
+      "label": "Menene Laifin Mutanena?",
+      "options": [
+        "Raƙumar raƙumar Allah",
+        "Yin lalata mara kunya wadda kowace al'umma ba ta sani ba a da",
+        "Gina hasumiyai masu tsayi saboda girman kai",
+        "Suna bauta wa ɗan maraƙin zinariya ba tare da shugabansu ba",
+        "Riƙe ma'auni da nauyi a cikin ciniki"
+      ],
+      "answer": "Yin lalata mara kunya wadda kowace al'umma ba ta sani ba a da"
+    },
+    "location": {
+      "label": "Me aka aika a kan masu laifi?",
+      "options": [
+        "Ambaliyar ruwa da ta mamaye saman tsaunuka",
+        "Duwatsu na yumbu da aka gasa wanda Ubangijinka ya yi wa alama",
+        "Wata babbar ƙara da ta kama su a lokacin fitowar rana",
+        "Tsuntsaye suna ɗauke da duwatsu a kan rundunar sojoji tare da giwaye",
+        "Tarin fara, ƙwarƙwara da kwaɗi"
+      ],
+      "answer": "Duwatsu na yumbu da aka gasa wanda Ubangijinka ya yi wa alama"
+    },
+    "outcome": {
+      "label": "Menene Sakamakona na Ƙarshe?",
+      "options": [
+        "An tashe ni da rai zuwa sama",
+        "Wani babban kifi ya haɗiye ni sannan ya yafe min",
+        "An jefa ni cikin wuta wadda ta yi sanyi kuma ta yi aminci",
+        "An cece ni tare da mabiyana sai matata wacce aka bari a baya",
+        "Na yi barci a cikin kogo tsawon shekaru da yawa"
+      ],
+      "answer": "An cece ni tare da mabiyana sai matata wacce aka bari a baya"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

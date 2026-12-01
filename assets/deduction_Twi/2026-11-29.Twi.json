@@ -1,0 +1,61 @@
+{
+  "title": "Dae a Ɛkaa Nkrabea Ho Nkɔmhyɛ",
+  "intro": "Fa no sɛ wubenya anisoadehu bi a ɛkyerɛ nsoromma a wɔkotow wɔ obu mu, na wohyia ahoɔyaw a efi wɔn a wɔbɛn wɔn paa no hɔ. Wɔde saa onipa yi kɔɔ sum mu na wɔde no kɔɔ akyirikyiri asase bi so, na ɔsɔre fii nnommumfa mu sɛ ɔrebɛtu ɔman bi fo wɔ mfe pii a adɔe ne ɔkɔm mu.",
+  "clues": [
+    "M’Awurade hyiraa me wɔ daeɛ ne nsɛm a ɛsisiiɛ nkyerɛaseɛ mu.",
+    "M’ankasa me nuanom, na wɔn anibere nti na wɔbɔɔ pɔw tiaa me no, na wɔn ani bere me.",
+    "Wɔtow me guu abura bi mu bun mu na akyiri yi wɔtɔn me gyee bo ketewaa bi maa akwantufo a wɔretwam.",
+    "Meko tiaa sɔhwɛ wɔ me wura fie wɔ Misraim, na mepaw afiase sen Allah asoɔden.",
+    "Mekyerɛɛ afiase ahokafo baanu adaeso ase, na akyiri yi mekyerɛɛ anantwi srade ason a wɔn a wɔn ho yɛ den baason dii wɔn ho dae ase.",
+    "Wɔde me sii asase no so adekoradan ahorow so na awiei koraa no wɔsan ne m’abusua a wɔkotow de kyerɛɛ aseda no boom."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Meyɛ Henanom?",
+      "options": [
+        "Odiyifo Hud",
+        "Ɔkɔmhyɛni Shu'ayb (Jethro) .",
+        "Ɔkɔmhyɛni Yusuf (Yosef) .",
+        "Ɔkɔmhyɛni Ayyuub (Hiob) .",
+        "Odiyifo Lut (Lot) ."
+      ],
+      "answer": "Ɔkɔmhyɛni Yusuf (Yosef) ."
+    },
+    "trial": {
+      "label": "Sɔhwɛ Bɛn na Mihyiae?",
+      "options": [
+        "Anuanom yii no mae na wɔtow guu abura mu",
+        "Wɔpoo nsu maa yoma babea bi a ɔyɛɛ anwonwade",
+        "Mekyekyeree adaka wɔ me nkurɔfo ho fɛwdi mu",
+        "Wɔtow gu ogya a ɛredɛw mu a hwee anyɛ no",
+        "Mpataa kɛse bi a ɔwɔ po mu amene no"
+      ],
+      "answer": "Anuanom yii no mae na wɔtow guu abura mu"
+    },
+    "location": {
+      "label": "Ade Titiriw Bɛn na Ɛhyɛ M’asɛm no Agyirae?",
+      "options": [
+        "Ogya a ɛredɛw a wɔasiesie ama kum",
+        "Adaka kɛse bi a ɛwɔ nsuyiri so",
+        "Kwae bi a ɛredɛw wɔ Bepɔw Sinai so",
+        "Mmepɔw so atrae a wɔasen wɔ Al-Hijr",
+        "Abura bi a emu dɔ wɔ sare so"
+      ],
+      "answer": "Abura bi a emu dɔ wɔ sare so"
+    },
+    "outcome": {
+      "label": "Ɔkwan Bɛn so na M’asɛm no baa Awiei?",
+      "options": [
+        "Wogyee no fii ogya a ɛdanee onwini ne asomdwoe mu",
+        "Wɔmaa ayaresa wɔ amanehunu ne adehwere bere tenten akyi",
+        "Wɔde mframa a ano yɛ den sɛee no esiane asɔretia nti",
+        "Wɔde Misraim adekoradan ahorow hyɛɛ wɔn nsa na wɔsan ne abusua boom",
+        "Wogyee no faa po no mu bere a Farao memee no"
+      ],
+      "answer": "Wɔde Misraim adekoradan ahorow hyɛɛ wɔn nsa na wɔne abusua no san boom"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

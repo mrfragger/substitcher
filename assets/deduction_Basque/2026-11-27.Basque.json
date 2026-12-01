@@ -1,0 +1,61 @@
+{
+  "title": "Hiria hankaz gora jarrita",
+  "intro": "Ustelkeriaz betetako haran batean, arima leial bat bakarrik zegoen korrontearen aurka. Komunitate desafiatzaile bat garbitasunera itzultzeko ardura zuen pertsonaia honek iseka, mehatxu eta zerutik jaisten zen suntsipen osoa jasan zituen.",
+  "clues": [
+    "Muga guztiak hautsi zituen komunitate batera mezulari gisa bidali ninduten.",
+    "Nire herria ohartarazi nuen haien aurretik inongo naziok egin ez zuen immoralitate baten inguruan.",
+    "Garbitasunean gidaritza eskaini nuen, baina nire herriak iseka egin zidan eta zigorra eskatu zuen horren ordez.",
+    "Ala-ri otoitz egin nion nire herri ustelen aurka laguntzeko, kanporatu egingo nindutela mehatxatu zutenean.",
+    "Aingeruak gonbidatu moduan etorri zitzaizkidan, eta beldur nintzen haiengatik nire herriagatik.",
+    "Gauez nire jarraitzaileekin alde egiteko agindu zidaten, eta buztin egosizko harriak atzean geratu zirenen gainera erori ziren."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Shuayb profeta",
+        "Lut profeta",
+        "Idris profeta",
+        "Salih profeta",
+        "Hud profeta"
+      ],
+      "answer": "Lut profeta"
+    },
+    "trial": {
+      "label": "Zein izan zen nire herriaren krimena?",
+      "options": [
+        "Ala-ren gamelu emearen hankartea moztea",
+        "Inongo naziok lehenago ezagutu ez zuen immoralitate lotsagarria egitea",
+        "Harrokeriaz dorre altuak eraikitzen",
+        "Urrezko zekorra gurtzea haien buruzagia ez dagoenean",
+        "Neurria eta pisua merkataritzan atxikitzea"
+      ],
+      "answer": "Inongo naziok lehenago ezagutu ez zuen immoralitate lotsagarria egitea"
+    },
+    "location": {
+      "label": "Zer bidali zen gaiztagileen aurka?",
+      "options": [
+        "Mendi tontorrak estali zituen uholde batek",
+        "Zure Jaunak markatutako buztin egosizko harriak",
+        "Egunsentian harrapatu zituen eztanda indartsu batek",
+        "Txoriak harriak eramaten elefanteak dituen armada baten aurka",
+        "Matxinsalto, zorri eta igel multzo bat"
+      ],
+      "answer": "Zure Jaunak markatutako buztin egosizko harriak"
+    },
+    "outcome": {
+      "label": "Zein izan zen nire azken emaitza?",
+      "options": [
+        "Bizirik altxatu nintzen zeruetara",
+        "Arrain handi batek irentsi ninduen eta gero barkatu egin zidan",
+        "Su fresko eta seguru bihurtu zen sutara bota ninduten",
+        "Nire jarraitzaileekin batera salbatu nintzen, atzean geratu zen nire ezkontidea izan ezik.",
+        "Urte askotan lo egin nuen kobazulo batean"
+      ],
+      "answer": "Nire jarraitzaileekin batera salbatu nintzen, atzean geratu zen nire ezkontidea izan ezik."
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

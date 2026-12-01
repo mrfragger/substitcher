@@ -1,0 +1,61 @@
+{
+  "title": "Vahiy Getiren Kesinti",
+  "intro": "Güçlü ve etkili kişilerin dikkat çektiği kalabalık bir toplantıda, görünmeyen bir arayışçı sessizce geldi, hatırlanmayı özlüyordu. İlk başta göz ardı edilen bu ruh, samimiyeti statünün önüne koyan ilahi bir düzeltmenin sebebi olacaktı.",
+  "clues": [
+    "Arınmak ve bu hatırlatmadan faydalanmak için içtenlikle öne çıktım.",
+    "Peygamberimiz Kureyş'in önde gelen liderleriyle meşgulken, ondan yol gösterme umuduyla yanına yaklaştım.",
+    "Gözlerimle göremiyorum, ama kalbimle anlayış aradım.",
+    "O anda bana kaşlarını çattılar ve yüzlerini çevirdiler; bu nefretten değil, dikkat dağınıklığından kaynaklanıyordu.",
+    "Allah, bu kaş çatmayı kınayan ve samimi gelişimimi onurlandıran ayetler indirdi.",
+    "Ben Abdullah ibn Umm Maktum, gelişiyle Abasa Suresi'nin nazil olduğu kör sahabeyim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Varakah ibn Nevfal",
+        "Kör Sahabe Abdullah ibn Ümmü Mektum",
+        "Ebu Cehl ibn Hişam",
+        "Mus'ab ibn Umayr"
+      ],
+      "answer": "Kör Sahabe Abdullah ibn Ümmü Mektum"
+    },
+    "trial": {
+      "label": "Benim yargılanma/olay sürecim neydi?",
+      "options": [
+        "Ayın ikiye bölünmesini kanıt olarak talep ettim.",
+        "Halkımı terk ettiğim için büyük bir balık tarafından yutuldum.",
+        "Peygamberimiz Kureyş reisleriyle meşgulken ben arınma arayışıyla geldim.",
+        "Benden kralın hapishanedeki rüyasını yorumlamam istendi.",
+        "Tek çocuğumu kurban etmem emredildi."
+      ],
+      "answer": "Peygamberimiz Kureyş reisleriyle meşgulken ben arınma arayışıyla geldim."
+    },
+    "location": {
+      "label": "Hikayemin Temel Unsuru",
+      "options": [
+        "Saba'daki aynalı cam saray",
+        "Putları yıkmak için hazırlanan ateş",
+        "Gömleğin sahte kanla lekelendiği kuyu",
+        "Nuh tufanından kurtulmak için inşa edilen Nuh'un Gemisi",
+        "Kureyş reislerinin İslam'a çağrıldığı toplantı."
+      ],
+      "answer": "Kureyş reislerinin İslam'a çağrıldığı toplantı."
+    },
+    "outcome": {
+      "label": "Benim Hakkımda Ne Hüküm Verildi?",
+      "options": [
+        "Allah, gururum yüzünden beni ve hazinemi yerin yutmasına sebep oldu.",
+        "Allah beni ve ordumu bölünmüş denizde boğdu.",
+        "Allah, Şabat'ı ihlal ettiğim için beni ve halkımı maymuna dönüştürdü.",
+        "Allah, beni şereflendirmek için Abasa Suresi'ni indirdi ve Peygamberimiz de bundan sonra beni kabul etti.",
+        "Allah, ordumu yok etmek için topraktan taşlar taşıyan kuşlar gönderdi."
+      ],
+      "answer": "Allah, beni şereflendirmek için Abasa Suresi'ni indirdi ve Peygamberimiz de bundan sonra beni kabul etti."
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

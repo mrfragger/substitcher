@@ -1,0 +1,61 @@
+{
+  "title": "An Séala Thar an Uaimh",
+  "intro": "Samhlaigh anam iontaofa i gcathair na n-íol, ar a dtugtar macántacht i bhfad sular tháinig an nochtadh. Téigh ar ais go uaimh uaigneach, ansin turas oíche éalaithe a athmhúnlódh an stair. An féidir leat ainm an tseirbhíseach seo de chuid Allah a ainmniú?",
+  "clues": [
+    "Bhí aithne orm i measc mo mhuintire mar an duine iontaofa sular tháinig an foilsiú chugam.",
+    "Chuaigh mé siar go dtí uaimh le haghaidh adhartha nuair a tháinig na chéad fhocail nochta orm.",
+    "Bhí mé i ngleic le baghcat, magadh agus brón i mo chathair ach lean mé orm ag glaoch ar aon Dia amháin.",
+    "Tugadh mé san oíche ón mosc naofa go dtí an mosc is faide i gcéin agus níos faide anonn.",
+    "D’fhág mé mo theach san oíche le mo chompánach, ag fanacht i bpluais agus na tóraithe ag cuardach.",
+    "Chuaigh mé isteach i gcathair nua inar bhunaigh Allah pobal dom agus inar chríochnaigh sé mo mhisean mar thrócaire don domhan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Fáidh Íosa",
+        "Fáidh Muhammad",
+        "Fáidh Nuh",
+        "Fáidh Ibrahim",
+        "an Fáidh Músa"
+      ],
+      "answer": "Fáidh Muhammad"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Hijrah go Madinah agus bunú an phobail",
+        "Á shlogadh ag an iasc mór",
+        "Ag scoilteadh na farraige chun éalú ó Pharao",
+        "Ag Tógáil na hÁirce chun maireachtáil ón Tuile",
+        "A bheith caite isteach sa tine as íodail a bhriseadh"
+      ],
+      "answer": "Hijrah go Madinah agus bunú an phobail"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "An tine lasrach ullmhaithe ag na h-iodal-adhróirí",
+        "An Áirc a tógadh faoi threoir Dé",
+        "Uaimh Thawr ar thuras imirce",
+        "Sliabh Shíonáí áit ar glacadh leis an Torah",
+        "Bolg an mhíolta móra i ndoimhneacht na farraige"
+      ],
+      "answer": "Uaimh Thawr ar thuras imirce"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Bháigh an Tuile na neamhchreidmhigh agus sábháladh na creidmhigh",
+        "Fuair ​​an tine fionnuar agus síochánta de réir ordú Allah",
+        "Scaoil an míol mór a bhraighdean saor tar éis aithrí agus glóire",
+        "Báigh an fharraige an Pharao agus a arm",
+        "Bunaíodh pobal slán agus scaip an tIoslam mar thrócaire don domhan"
+      ],
+      "answer": "Bunaíodh pobal slán agus scaip an tIoslam mar thrócaire don domhan"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

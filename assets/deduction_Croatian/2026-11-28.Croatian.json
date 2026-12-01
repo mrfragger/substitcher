@@ -1,0 +1,61 @@
+{
+  "title": "Pečat iza pećine",
+  "intro": "Zamislite pouzdanu dušu u gradu idola, poznatu po iskrenosti mnogo prije nego što je došla objava. Povlačenje u usamljenu špilju, a zatim noćno putovanje bijega koje će preoblikovati povijest. Možete li imenovati ovog Allahovog slugu?",
+  "clues": [
+    "Bio sam poznat među svojim narodom kao pouzdan prije nego što mi je došla objava.",
+    "Povukao sam se u pećinu na bogoslužje kada su me zadesile prve riječi otkrivenja.",
+    "Suočio sam se s bojkotom, ismijavanjem i tugom u svom gradu, ali sam nastavio prizivati ​​jednog Boga.",
+    "Noću su me odveli od svete džamije do najudaljenije džamije i dalje.",
+    "Noću sam napustio dom sa svojim pratiocem, sklonivši se u pećinu dok su me progonitelji tražili.",
+    "Ušao sam u novi grad gdje mi je Allah uspostavio zajednicu i ispunio moju misiju kao milost svjetovima."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tko sam ja?",
+      "options": [
+        "Poslanik Isa",
+        "Poslanik Muhamed",
+        "Poslanik Nuh",
+        "Poslanik Ibrahim",
+        "Poslanik Musa"
+      ],
+      "answer": "Poslanik Muhamed"
+    },
+    "trial": {
+      "label": "Suđenje/Događaj",
+      "options": [
+        "Hidžra u Medinu i osnivanje zajednice",
+        "Biti progutan od strane velike ribe",
+        "Razdvajanje mora kako bi se pobjeglo faraonu",
+        "Izgradnja Arke za preživljavanje Potopa",
+        "Bacanje u vatru zbog razbijanja idola"
+      ],
+      "answer": "Hidžra u Medinu i osnivanje zajednice"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Plamteća vatra koju su pripremili idolopoklonici",
+        "Kovčeg izgrađen po božanskim uputama",
+        "Špilja Thawr na putu migracije",
+        "Gora Sinaj gdje je primljena Tora",
+        "Trbuh kita u dubinama mora"
+      ],
+      "answer": "Špilja Thawr na putu migracije"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Potop je potopio nevjernike, a vjernici su spašeni",
+        "Vatra je postala hladna i mirna Allahovom naredbom",
+        "Kit je pustio svog zarobljenika nakon pokajanja i slavljenja",
+        "More je potopilo faraona i njegovu vojsku",
+        "Osnovana je sigurna zajednica i islam se proširio kao milost svjetovima."
+      ],
+      "answer": "Osnovana je sigurna zajednica i islam se proširio kao milost svjetovima."
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

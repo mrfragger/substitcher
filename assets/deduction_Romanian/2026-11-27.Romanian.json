@@ -1,0 +1,61 @@
+{
+  "title": "Orașul întors cu susul în jos",
+  "intro": "Într-o vale cufundată în corupție, un suflet credincios a stat singur împotriva curentului. Însarcinat să cheme o comunitate sfidătoare înapoi la puritate, acest personaj s-a confruntat cu batjocura, amenințările și distrugerea finală coborâtă din cer.",
+  "clues": [
+    "Am fost trimis ca mesager către o comunitate care a încălcat toate limitele.",
+    "Mi-am avertizat poporul despre o imoralitate pe care nicio națiune înaintea lor nu o mai comisese.",
+    "Am oferit îndrumare în puritate, dar poporul meu m-a batjocorit și a cerut în schimb pedeapsă.",
+    "M-am rugat la Allah să mă ajute împotriva poporului meu corupt când au amenințat că mă vor expulza.",
+    "Îngeri au venit la mine sub formă de oaspeți și m-am temut pentru ei din cauza poporului meu.",
+    "Mi s-a ordonat să plec noaptea împreună cu adepții mei, iar pietre de lut ars au plouat peste cei rămași în urmă."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cine sunt eu?",
+      "options": [
+        "Profetul Șuayb",
+        "Profetul Lut",
+        "Profetul Idris",
+        "Profetul Salih",
+        "Profetul Hud"
+      ],
+      "answer": "Profetul Lut"
+    },
+    "trial": {
+      "label": "Care a fost crima poporului meu?",
+      "options": [
+        "Tăierea hamstring-ului cămilei lui Allah",
+        "Comitând o imoralitate rușinoasă necunoscută vreunei națiuni înainte",
+        "Construind turnuri înalte din aroganță",
+        "Venerarea vițelului de aur în absența conducătorului lor",
+        "Măsura și greutatea reținute în comerț"
+      ],
+      "answer": "Comitând o imoralitate rușinoasă necunoscută vreunei națiuni înainte"
+    },
+    "location": {
+      "label": "Ce a fost trimis împotriva celor fărădelegi?",
+      "options": [
+        "O inundație care a acoperit vârfurile munților",
+        "Pietre de lut ars marcate de Domnul tău",
+        "O explozie puternică i-a cuprins la răsăritul soarelui",
+        "Păsări care cărează pietre împotriva unei armate cu elefanți",
+        "Un roi de lăcuste, păduchi și broaște"
+      ],
+      "answer": "Pietre de lut ars marcate de Domnul tău"
+    },
+    "outcome": {
+      "label": "Care a fost rezultatul meu final?",
+      "options": [
+        "Am fost înălțat viu la ceruri",
+        "Am fost înghițit de un pește mare, apoi iertat",
+        "Am fost aruncat în foc care a devenit răcoros și sigur",
+        "Am fost salvat împreună cu adepții mei, cu excepția soțului meu, care a rămas în urmă.",
+        "Am dormit într-o peșteră mulți ani"
+      ],
+      "answer": "Am fost salvat împreună cu adepții mei, cu excepția soțului meu, care a rămas în urmă."
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

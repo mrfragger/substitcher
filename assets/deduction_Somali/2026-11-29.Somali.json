@@ -1,0 +1,61 @@
+{
+  "title": "Riyadii Saadaalisay Qaddarka",
+  "intro": "Bal qiyaas inaad aragto muuqaal xiddigo u sujuudaya si xushmad leh, oo kaliya ay la kulmaan xaasidnimo ka timid kuwa ugu dhow. Waxaa lagu tuuray gudcur oo loo qaaday dhul fog, qofkani wuxuu ka soo kacay maxaabiisnimo si uu ula taliyo qaran sannado badan oo barwaaqo iyo macaluul ah.",
+  "clues": [
+    "Rabbigey wuxuu igu barakeeyay fasiraadda riyooyinka iyo dhacdooyinka.",
+    "Waxaa iga hinaasay walaalahay, kuwaas oo ii maleegay xaasidnimo awgeed.",
+    "Waxaa laygu tuuray ceel qoto dheer ka dibna waxaa laygu iibiyay qiimo jaban oo loogu talagalay dadka safarka ah ee halkaa maraya.",
+    "Waxaan iska caabiyay jirrabaadda guriga sayidkayga ee Masar, anigoo xabsiga ka doortay caasinimada Alle.",
+    "Waxaan fasiray riyooyinkii laba qof oo xabsiga la socday, ka dibna waxaan fasiray riyadii toddoba sac oo buuran oo ay cuneen toddoba sac oo caato ah.",
+    "Waxaa la ii xilsaaray mas'uuliyadda bakhaarrada dhulka, ugu dambayntiina waxaan dib ula midoobay qoyskaygii oo sujuuday iyagoo mahadnaqaya."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Nabi Huud",
+        "Nabi Shucayb (Jetro)",
+        "Nabi Yuusuf (Yuusuf)",
+        "Nabi Ayuub (Ayuub)",
+        "Nabi Luud (Luud)"
+      ],
+      "answer": "Nabi Yuusuf (Yuusuf)"
+    },
+    "trial": {
+      "label": "Maxkamad noocee ah ayaan la kulmay?",
+      "options": [
+        "Walaalo ayaa khiyaanay oo ceel lagu tuuray",
+        "Biyo u diiday geel mucjiso ah",
+        "Dooni ayaan dhisay iyadoo dadkaygu ay jeesjeesayaan",
+        "Dab lagu tuuray dab ololaya oo aan waxba gaarin",
+        "Waxaa liqay kalluun weyn oo badda ku jira"
+      ],
+      "answer": "Walaalo ayaa khiyaanay oo ceel lagu tuuray"
+    },
+    "location": {
+      "label": "Waa maxay Qaybta Muhiimka ah ee Calaamadeysa Sheekadayda?",
+      "options": [
+        "Dab ololaya oo loo diyaariyay dil",
+        "Doon weyn oo dul saaran biyaha daadadka",
+        "Geed gubanaya oo ku yaal Buur Siinay",
+        "Guryo buuro ah oo la xardhay oo ku yaal Al-Hijr",
+        "Ceel qoto dheer oo ku yaal cidlada"
+      ],
+      "answer": "Ceel qoto dheer oo ku yaal cidlada"
+    },
+    "outcome": {
+      "label": "Sidee ayay sheekadaydu ku soo gabagabowday?",
+      "options": [
+        "Laga badbaadiyay dab qabow oo nabad ah",
+        "Waxaa la siiyay bogsiin kadib xanuun iyo khasaaro dheer",
+        "Caasinimo awgeed waxaa lagu burburiyay dabayl xoog leh",
+        "Waxaa lagu aaminay bakhaarada Masar, waxaana dib ula midoobay qoyskooda.",
+        "Badda ayaa laga soo bixiyay intii Fircoon qarqiyay"
+      ],
+      "answer": "Waxaa lagu aaminay bakhaarada Masar, waxaana dib ula midoobay qoyskooda."
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

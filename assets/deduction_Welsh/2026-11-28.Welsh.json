@@ -1,0 +1,61 @@
+{
+  "title": "Y Sêl Tu Hwnt i'r Ogof",
+  "intro": "Dychmygwch enaid dibynadwy mewn dinas eilunod, yn adnabyddus am ei onestrwydd ymhell cyn i ddatguddiad ddod. Enciliwch i ogof unig, yna taith ddianc nosol a fyddai'n ail-lunio hanes. Allwch chi enwi'r gwas hwn i Allah?",
+  "clues": [
+    "Roeddwn i'n adnabyddus ymhlith fy mhobl fel yr un dibynadwy cyn i ddatguddiad ddod ataf.",
+    "Enciliais i ogof i addoli pan ddisgynnodd geiriau cyntaf y datguddiad arnaf.",
+    "Wynebais boicot, gwatwar a galar yn fy ninas, ond parhaais i alw ar un Duw.",
+    "Cefais fy nghludo yn y nos o'r mosg sanctaidd i'r mosg pellaf a thu hwnt.",
+    "Gadewais fy nghartref gyda'r nos gyda fy nghydymaith, gan gysgodi mewn ogof tra roedd yr erlidwyr yn chwilio.",
+    "Es i mewn i ddinas newydd lle sefydlodd Allah gymuned i mi a chwblhaodd fy nghenhadaeth fel trugaredd i'r byd."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Pwy ydw i?",
+      "options": [
+        "Proffwyd Isa",
+        "Proffwyd Muhammad",
+        "Proffwyd Nuh",
+        "Proffwyd Ibrahim",
+        "Proffwyd Musa"
+      ],
+      "answer": "Proffwyd Muhammad"
+    },
+    "trial": {
+      "label": "Treial/Digwyddiad",
+      "options": [
+        "Hijrah i Madinah a sefydlu'r gymuned",
+        "Cael eich llyncu gan y pysgodyn mawr",
+        "Hollti'r môr i ddianc rhag Pharo",
+        "Adeiladu'r Arch i oroesi'r Dilyw",
+        "Cael eich taflu i'r tân am dorri eilunod"
+      ],
+      "answer": "Hijrah i Madinah a sefydlu'r gymuned"
+    },
+    "location": {
+      "label": "Elfen Allweddol",
+      "options": [
+        "Y tân llosg a baratowyd gan yr eilunaddolwyr",
+        "Yr Arch a adeiladwyd o dan gyfarwyddyd dwyfol",
+        "Ogof Thawr ar daith ymfudo",
+        "Mynydd Sinai lle derbyniwyd y Torah",
+        "Bol y morfil ym mhrif ddyfnderoedd y môr"
+      ],
+      "answer": "Ogof Thawr ar daith ymfudo"
+    },
+    "outcome": {
+      "label": "Canlyniad",
+      "options": [
+        "Boddwyd yr anghredinwyr gan y Dilyw ac achubwyd y credinwyr",
+        "Daeth y tân yn oer ac yn heddychlon trwy orchymyn Allah",
+        "Rhyddhaodd y morfil ei gaeth ar ôl edifeirwch a gogoniant",
+        "Boddwyd y môr gan Pharo a'i fyddin",
+        "Sefydlwyd cymuned ddiogel a lledaenodd Islam fel trugaredd i'r byd"
+      ],
+      "answer": "Sefydlwyd cymuned ddiogel a lledaenodd Islam fel trugaredd i'r byd"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

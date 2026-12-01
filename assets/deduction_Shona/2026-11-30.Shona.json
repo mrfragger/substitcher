@@ -1,0 +1,61 @@
+{
+  "title": "Izwi Rinobva kuCradle",
+  "intro": "Fungidzira mwana achangoberekwa achitaura zvakajeka akabata maoko ake nerudo, achidzivirira kusava nemhosva uye achizivisa kuzvipira kuna Allah. Kubva pakuumba ivhu kuita chimiro cheshiri kusvika pakudana kuna Mwari nerudo, muranda uyu waAllah ane zviratidzo zvinosiya vaoni vachishamisika. Enda mberi uzive zviri shure kwezvishamiso izvi.",
+  "clues": [
+    "Ndakazvarwa ndisina baba nemurairo waAllah, sechiratidzo kuvanhu.",
+    "Ndakataura ndiri mucheche ndiri mudumbu, ndichizviti ndiri muranda waAllah wandakapihwa.",
+    "Ndakadzidziswa Bhuku neuchenjeri, Torah neEvhangeri.",
+    "Ndakaporesa mapofu nemaperembudzi ndikamutsa vakafa nemvumo yaAllah.",
+    "Ndakaumba ivhu kuita chimiro cheshiri uye dzakava shiri nemvumo yaAllah.",
+    "Ndakazivisa mashoko akanaka emutumwa aizouya mushure mangu anonzi Ahmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Jaluti (Goliati)",
+        "Muporofita Dhul-Kifl",
+        "Muprofita Salih",
+        "Muporofita Isa (Jesu)",
+        "Muprofita Al-Yasa (Erisha)"
+      ],
+      "answer": "Muporofita Isa (Jesu)"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Yakamedzwa nehove huru",
+        "Akavaka areka kuti apone mafashamo",
+        "Akataura ari mudumbu uye akaita zvishamiso nemvumo yaAllah",
+        "Yakakandwa mumoto wakaitwa kuti utonhore uye wakachengeteka",
+        "Akaparadzanisa gungwa netsvimbo"
+      ],
+      "answer": "Akataura ari mudumbu uye akaita zvishamiso nemvumo yaAllah"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Gwenzi Rinopfuta",
+        "Shiri dzevhu dzinomutswa",
+        "Areka",
+        "Mhuru Yegoridhe",
+        "Tsvimbo yakazova nyoka"
+      ],
+      "answer": "Shiri dzevhu dzinomutswa"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Akaparadzwa nekudengenyeka kwenyika kukuru",
+        "Yakaparadzwa nekuputika kukuru",
+        "Kunyura mumafashamo makuru",
+        "Yakamedzwa nenyika nekuda kwekuzvikudza",
+        "Akamutswa kuna Allah, haana kuurayiwa kana kurovererwa pamuchinjikwa"
+      ],
+      "answer": "Akamutswa kuna Allah, haana kuurayiwa kana kurovererwa pamuchinjikwa"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

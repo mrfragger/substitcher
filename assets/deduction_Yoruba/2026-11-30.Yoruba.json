@@ -1,0 +1,61 @@
+{
+  "title": "Ohùn láti inú Àpótí Ọmọdé",
+  "intro": "Fojú inú wo ọmọ tuntun kan tó ń sọ̀rọ̀ kedere nígbà tó wà ní apá ìfẹ́, tó ń gbèjà àìlẹ́ṣẹ̀ àti tó ń kéde ìfọkànsìn sí Allah. Láti ṣíṣe amọ̀ sí ìrísí ẹyẹ títí dé pípe sí àdúrà àti àánú, ìránṣẹ́ Allah yìí ní àwọn àmì tó ń mú kí àwọn tó ń wòran bẹ̀rù. Gbé ìgbésẹ̀ síwájú kí o sì ṣàwárí ẹni tó wà lẹ́yìn àwọn iṣẹ́ ìyanu wọ̀nyí.",
+  "clues": [
+    "A bí mi láìsí baba nípasẹ̀ àṣẹ Allah, gẹ́gẹ́ bí àmì fún aráyé.",
+    "Mo sọ̀rọ̀ gẹ́gẹ́ bí ọmọ ọwọ́ ní ìtọ́jú ọmọ, mo sì kéde ara mi gẹ́gẹ́ bí ìránṣẹ́ Allāhu tí a fi ìṣípayá rẹ̀ hàn.",
+    "Wọ́n kọ́ mi ní Ìwé àti ọgbọ́n àti Tórà àti Ìhìnrere.",
+    "Mo wo àwọn afọ́jú àti àwọn adẹ́tẹ̀ sàn, mo sì jí àwọn òkú dìde nípasẹ̀ àṣẹ Allāhu.",
+    "Mo fi amọ̀ ṣe àwòrán ẹyẹ, wọ́n sì di ẹyẹ pẹ̀lú àṣẹ Allāhu.",
+    "Mo kéde ìròyìn ayọ̀ pé ìránṣẹ́ kan yóò wá lẹ́yìn mi tí orúkọ rẹ̀ ń jẹ́ Ahmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Jalut (Goliath)",
+        "Wòlíì Dhul-Kifl",
+        "Wòlíì Sálíh",
+        "Wòlíì Isa (Jesu)",
+        "Wòlíì Al-Yasa (Eliṣa)"
+      ],
+      "answer": "Wòlíì Isa (Jesu)"
+    },
+    "trial": {
+      "label": "Ìdánwò/Ìṣẹ̀lẹ̀",
+      "options": [
+        "Ẹja ńlá kan gbé e mì",
+        "Kọ ọkọ̀ ojú omi kan láti la ìkún omi já",
+        "Ó sọ̀rọ̀ nígbà tí ó wà ní ọmọ kékeré, ó sì ṣe iṣẹ́ ìyanu pẹ̀lú àṣẹ Allāhu",
+        "Wọ́n jù ú sínú iná tí ó mú kí ó tutu tí ó sì ní ààbò",
+        "Ó fi ọ̀pá kan pín òkun níyà"
+      ],
+      "answer": "Ó sọ̀rọ̀ nígbà tí ó wà ní ọmọ kékeré, ó sì ṣe iṣẹ́ ìyanu pẹ̀lú àṣẹ Allāhu"
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Igbó Tí Ń jóná",
+        "Àwọn ẹyẹ amọ̀ tí a mú wá sí ìyè",
+        "Àpótí náà",
+        "Ọmọ màlúù wúrà náà",
+        "Ọ̀pá tí ó di ejò"
+      ],
+      "answer": "Àwọn ẹyẹ amọ̀ tí a mú wá sí ìyè"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "Ìsẹ̀lẹ̀ ńlá kan pa á run",
+        "Afẹ́fẹ́ ààrá pa á run",
+        "Ìkún omi ńlá rì sínú omi",
+        "Ilẹ̀ gbé mì fún ìgbéraga",
+        "A gbé e ga sí ọ̀dọ̀ Allah, a kò pa á, a kò sì kàn án mọ́ agbelebu"
+      ],
+      "answer": "A gbé e ga sí ọ̀dọ̀ Allah, a kò pa á, a kò sì kàn án mọ́ agbelebu"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

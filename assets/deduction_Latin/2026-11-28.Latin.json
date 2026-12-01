@@ -1,0 +1,61 @@
+{
+  "title": "Sigillum Ultra Speluncam",
+  "intro": "Animam fidam in urbe idolorum finge, probitate notam diu antequam revelatio advenit. Ad speluncam solitariam te recipies, deinde iter nocturnum effugii quod historiam reformaret. Potesne nomen huius servi Dei?",
+  "clues": [
+    "Notus eram apud populum meum ut fidelis antequam revelatio ad me venit.",
+    "In speluncam adorandi causa me recepi, cum prima verba revelationis in me descenderunt.",
+    "Boicottationem, derisum et luctum in urbe mea passus sum, attamen unum Deum invocare perrexi.",
+    "Nocte a sacra meschita ad ultimam meschitam et ultra ductus sum.",
+    "Nocte domo mea cum socio meo reliqui, in spelunca me perfugiens dum persecutores quaerentes.",
+    "Novam urbem ingressus sum ubi Allah mihi communitatem constituit et munus meum ut misericordiam erga mundos perfecit."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Propheta Isaias",
+        "Propheta Muhammadus",
+        "Propheta Nuh",
+        "Propheta Ibrahim",
+        "Propheta Musa"
+      ],
+      "answer": "Propheta Muhammadus"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "Hijra ad Medinam et communitatis constitutio",
+        "A magno pisce deglutitus",
+        "Mare divisum ad Pharaonem effugendum",
+        "Arca aedificanda ut Diluvium supervivat",
+        "In ignem conici propter idola confracta"
+      ],
+      "answer": "Hijra ad Medinam et communitatis conditio"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Ignis ardens ab idololatris paratus",
+        "Arca sub divina instructione constructa",
+        "Antrum Thawr in itinere migrationis",
+        "Mons Sinai ubi Torah accepta est",
+        "Venter balaenae in profundo maris"
+      ],
+      "answer": "Antrum Thawr in itinere migrationis"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "Diluvium infideles submersit et fideles salvi facti sunt",
+        "Ignis iussu Dei frigidus et pacificus factus est.",
+        "Balaena captivum suum post paenitentiam et glorificationem dimisit",
+        "Mare Pharaonem eiusque exercitum submersit",
+        "Communitas secura condita est et Islam quasi misericordia in orbes diffusus est."
+      ],
+      "answer": "Communitas secura condita est et Islam quasi misericordia in orbes diffusus est."
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

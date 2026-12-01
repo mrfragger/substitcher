@@ -1,0 +1,61 @@
+{
+  "title": "Eddoboozi okuva mu Kitanda",
+  "intro": "Kuba akafaananyi ng’omwana omuwere ayogera mu ngeri entegeerekeka ng’akutte mu mikono egy’okwagala, ng’alwanirira obutaliiko musango era ng’alangirira okwewaayo eri Allah. Okuva ku kubumba ebbumba mu ngeri y’ekinyonyi okutuuka ku kukoowoola eri eswala n’okugaba, omuddu wa Allah ono atambuza obubonero obuleka abalabi nga bawuniikirira. Mugende mu maaso ozuule ekituufu ekiri emabega w’ebyewuunyo bino.",
+  "clues": [
+    "Nazaalibwa nga sirina kitaawe ku kiragiro kya Allah, ng’akabonero eri obuntu.",
+    "Nnayogera ng’omwana omuwere mu kitanda, nga nneerangirira nti ndi muddu wa Allah eyaweebwa okubikkulirwa.",
+    "Nasomesebwa Ekitabo n’amagezi ne Tawreeti n’Enjiri.",
+    "Nawonya abazibe b’amaaso n’omugenge era ne nzuukiza abafu nga Allah akkiriza.",
+    "Ebbumba nabukola ekifaananyi ky’ebinyonyi ne bifuuka ebinyonyi nga Allah yakkiriza.",
+    "Nalangirira amawulire amalungi ag’omubaka okujja erinnya lyange ayitibwa Ahmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nze Ani?",
+      "options": [
+        "Jaluti (Goliyaasi) .",
+        "Nabbi Dhul-Kifl",
+        "Nabbi Salih",
+        "Nabbi Isa (Yesu) .",
+        "Nabbi Al-Yasa (Elisa) ."
+      ],
+      "answer": "Nabbi Isa (Yesu) ."
+    },
+    "trial": {
+      "label": "Okugezesebwa/Ekibaddewo",
+      "options": [
+        "Yamira ekyennyanja ekinene",
+        "Yazimba eryato okusobola okuwona amataba",
+        "Yayogedde mu kitanda era n’akola ebyamagero nga Allah yamukkirizza",
+        "Yasuulibwa mu muliro n’akolebwa nga nnyogovu era nga tewali bulabe",
+        "Yayawulamu ennyanja n’omuggo"
+      ],
+      "answer": "Yayogedde mu kikondo era n’akola ebyamagero nga Allah yamukkirizza"
+    },
+    "location": {
+      "label": "Ekintu Ekikulu",
+      "options": [
+        "Ekisaka Ekyokya",
+        "Ebinyonyi eby’ebbumba byaleetebwa mu bulamu",
+        "Essanduuko",
+        "Ennyana ya Zaabu",
+        "Omuggo ogwafuuka omusota"
+      ],
+      "answer": "Ebinyonyi eby’ebbumba byaleetebwa mu bulamu"
+    },
+    "outcome": {
+      "label": "Ebivudemu",
+      "options": [
+        "Yazikirizibwa musisi ow’amaanyi",
+        "Yasaanawo olw’okubwatuka kw’okubwatuka kw’okubwatuka",
+        "Yabbira mu mataba amanene",
+        "Okumira ensi olw’amalala",
+        "Yazuukizibwa eri Allah, wadde okuttibwa wadde okukomererwa"
+      ],
+      "answer": "Yazuukizibwa eri Allah, wadde okuttibwa wadde okukomererwa"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

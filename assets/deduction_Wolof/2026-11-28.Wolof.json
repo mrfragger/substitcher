@@ -1,0 +1,61 @@
+{
+  "title": "Seal bi ci ginaaw grotte bi",
+  "intro": "Xalaatal benn ruuh buñu wóolu ci dëkku yàlla yu baaxul, ñu xamee ko ci njub bu yàgg balaa feeñu bi di ñëw. Dellu ci grotte bu wéet, ginaaw ga tukkib daw ci guddi gi nara soppi taarix. Ndax mën nga tudd jaamub Yàlla bii?",
+  "clues": [
+    "Xamoon nañu ma ci samay xeet ni ku wóor balaa feeñu bi di ñëw ci man.",
+    "Ma dellu ci lëmu doj ngir jaamu Yàlla, bi kàddu yu njëkk yi wàcce ci man.",
+    "Dama jànkoonte ak boycott, ñaawal ak naqar ci sama dëkk waaye wéy di woote benn Yàlla.",
+    "Guddi gi ñu yóbbu ma ci Jumaa ju sell ji, yóbbu ma ci Jumaa ji gëna sori ak feneen.",
+    "Guddi gi ma génn ci sama kër ak sama àndadoo, nu nekk ci lëmu doj, fekk ñi ma topp di seet.",
+    "Ma dugg ci dëkk bu bees, foofu la Yàlla tabaxal ma askan, ma matalee sama wareef di yërmaande àdduna yi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Man Kan laa?",
+      "options": [
+        "Yonent-Yàlla Isa",
+        "Boroom bi Mohamed",
+        "Yonent-Yàlla Nuh",
+        "Yonent-Yàlla Ibraahim",
+        "Boroom bi Musa"
+      ],
+      "answer": "Boroom bi Mohamed"
+    },
+    "trial": {
+      "label": "Jàngat/Xew-xew",
+      "options": [
+        "Hijrah dem Madinah ak taxawal mboolo mi",
+        "Jën wu mag wi wann ko",
+        "Xaajale géej gi ngir rëcci Firawna",
+        "Tabax gaal gi ngir mucc ci Mbënd mi",
+        "ñu sànni leen ci safara ndax dañu dagg xër yi"
+      ],
+      "answer": "Hijra Madinah ak taxawal mboolo mi"
+    },
+    "location": {
+      "label": "Ëlëm bu am solo",
+      "options": [
+        "Safara ju tàkk ji jaamukat yi waajaloon",
+        "Ark bi ñu tabax ci ndigalu Yàlla",
+        "Grotte de Thawr sur le voyage de migration",
+        "Tundu Sinai, foofu lañu jëlee Torah",
+        "Biir bu baleine bi ci biir géej gi"
+      ],
+      "answer": "Grotte de Thawr sur le voyage de migration"
+    },
+    "outcome": {
+      "label": "Njureef",
+      "options": [
+        "Mbënd mi xëcc na weddi yi te gëm yi mucc nañu",
+        "Safara ga seddal na jàmm ci ndigalu Yàlla",
+        "Baleine bi dafa bàyyi ñi mu jàpp ginaaw bimu tuubee ba noppi sargal ko",
+        "Geej gi móol na Firawna ak ay soldaaram.",
+        "Ñu taxawal askan wu wóor, Islam tasaaroo nekk yërmaande ci àdduna bi"
+      ],
+      "answer": "Ñu taxawal askan wu wóor, Islam tasaaroo nekk yërmaande ci àdduna bi"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

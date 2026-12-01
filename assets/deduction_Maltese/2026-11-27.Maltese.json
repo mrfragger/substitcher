@@ -1,0 +1,61 @@
+{
+  "title": "Il-Belt Maqluba Ta’ Taħt Fuq",
+  "intro": "F’wied mimli korruzzjoni, ruħ waħda fidila kienet waħedha kontra l-kurrent. Inkarigata li ssejjaħ komunità ribelluża lura għall-purità, din il-figura ffaċċjat tmaqdir, theddid, u qerda aħħarija niżla mis-sema.",
+  "clues": [
+    "Intbgħatt bħala messaġġier lil komunità li qabżet il-limiti kollha.",
+    "Jiena wissejt lill-poplu tiegħi dwar immoralità li l-ebda nazzjon ma kien għamel qabilhom.",
+    "Offrejt gwida fis-safa, imma n-nies tiegħi żebilħuni u talbu kastig minflok.",
+    "Tlabt lil Alla għall-għajnuna kontra l-poplu korrott tiegħi meta heddew li jkeċċuni.",
+    "L-anġli ġew għandi fil-forma ta’ mistednin, u jien bżajt għalihom minħabba l-poplu tiegħi.",
+    "Ġejt ordnat nitlaq bil-lejl mas-segwaċi tiegħi, u ġebel tat-tafal moħmi niżel fuq dawk li tħallew warajhom."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "Il-Profeta Shuayb",
+        "Profeta Lut",
+        "Il-Profeta Idris",
+        "Il-Profeta Salih",
+        "Profeta Hud"
+      ],
+      "answer": "Profeta Lut"
+    },
+    "trial": {
+      "label": "X'kien il-kriminalità tal-poplu tiegħi?",
+      "options": [
+        "Qtugħ tal-hamstrings tal-ġemela ta' Alla",
+        "Nwettqu immoralità tal-mistħija li ma kienet magħrufa għal ebda nazzjon qabel",
+        "Nibnu torrijiet għoljin mill-arroganza",
+        "Jaduraw l-għoġol tad-deheb fin-nuqqas tal-mexxej tagħhom",
+        "Kejl u piż miżmum fil-kummerċ"
+      ],
+      "answer": "Nwettqu immoralità tal-mistħija li ma kienet magħrufa għal ebda nazzjon qabel"
+    },
+    "location": {
+      "label": "X’Intbagħat Kontra l-Ksur?",
+      "options": [
+        "Għargħar li għatta l-qċaċet tal-muntanji",
+        "Ġebel tat-tafal moħmi mmarkat mill-Mulej tiegħek",
+        "Splużjoni qawwija li qabdithom max-xemx tiżreġ",
+        "Għasafar iġorru l-ġebel kontra armata bl-iljunfanti",
+        "Qatgħa ta’ ġurati, qamel u żrinġijiet"
+      ],
+      "answer": "Ġebel tat-tafal moħmi mmarkat mill-Mulej tiegħek"
+    },
+    "outcome": {
+      "label": "X'kien ir-Riżultat Finali Tiegħi?",
+      "options": [
+        "Jien ġejt imqajjem ħaj fis-smewwiet",
+        "Belgħetni ħuta kbira u mbagħad inħafirt",
+        "Intfajt fin-nar li sar frisk u sigur",
+        "Jiena ġejt salvat mas-segwaċi tiegħi ħlief marti li baqgħet warajja",
+        "Irqadt f'għar għal ħafna snin"
+      ],
+      "answer": "Jiena ġejt salvat mas-segwaċi tiegħi ħlief marti li baqgħet warajja"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

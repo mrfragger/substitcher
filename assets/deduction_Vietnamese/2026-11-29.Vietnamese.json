@@ -1,0 +1,61 @@
+{
+  "title": "Giấc mơ báo trước số phận",
+  "intro": "Hãy tưởng tượng bạn nhận được một khải thị về những vì sao cúi đầu kính cẩn, nhưng lại phải đối mặt với sự ghen tị từ những người thân cận nhất. Bị đày vào bóng tối và đưa đến một vùng đất xa xôi, nhân vật này đã trỗi dậy từ cảnh giam cầm để hướng dẫn một quốc gia vượt qua những năm tháng thịnh vượng và đói kém.",
+  "clues": [
+    "Tôi đã được Chúa ban phước lành nhờ khả năng giải thích giấc mơ và các sự kiện.",
+    "Tôi bị chính các anh trai mình ganh tị, và họ đã âm mưu hãm hại tôi vì lòng đố kỵ.",
+    "Tôi bị ném xuống đáy giếng và sau đó bị bán với giá rẻ mạt cho những người lữ khách qua đường.",
+    "Tôi đã cưỡng lại cám dỗ trong nhà chủ tôi ở Ai Cập, chọn vào tù thay vì bất tuân lệnh Allah.",
+    "Tôi đã giải mã giấc mơ của hai người bạn tù, và sau đó là giấc mơ về bảy con bò béo bị bảy con bò gầy ăn thịt.",
+    "Tôi được giao phụ trách các kho chứa hàng của vùng đất này và cuối cùng đã được đoàn tụ với gia đình, những người đã quỳ xuống bày tỏ lòng biết ơn."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tôi là ai?",
+      "options": [
+        "Tiên tri Hud",
+        "Tiên tri Shu'ayb (Jethro)",
+        "Tiên tri Yusuf (Joseph)",
+        "Tiên tri Ayyub (Job)",
+        "Tiên tri Lut (Lot)"
+      ],
+      "answer": "Tiên tri Yusuf (Joseph)"
+    },
+    "trial": {
+      "label": "Tôi đã phải đối mặt với thử thách nào?",
+      "options": [
+        "Bị anh em phản bội và bị ném xuống giếng.",
+        "Từ chối cung cấp nước cho một con lạc đà cái kỳ diệu",
+        "Tôi đã đóng một con thuyền cứu sinh giữa sự chế giễu của người dân mình.",
+        "Bị ném vào ngọn lửa đang cháy mà không hề hấn gì",
+        "Bị một con cá lớn nuốt chửng dưới biển."
+      ],
+      "answer": "Bị anh em phản bội và bị ném xuống giếng."
+    },
+    "location": {
+      "label": "Yếu tố then chốt nào đánh dấu câu chuyện của tôi?",
+      "options": [
+        "Một ngọn lửa bùng cháy chuẩn bị cho cuộc hành quyết",
+        "Một con thuyền lớn trên dòng nước lũ",
+        "Một bụi cây bốc cháy trên núi Sinai",
+        "Những khu nhà ở trên núi được chạm khắc tại Al-Hijr",
+        "Một giếng sâu trong vùng hoang dã"
+      ],
+      "answer": "Một giếng sâu trong vùng hoang dã"
+    },
+    "outcome": {
+      "label": "Câu chuyện của tôi kết thúc như thế nào?",
+      "options": [
+        "Được cứu thoát khỏi đám cháy, nơi mọi thứ trở nên mát mẻ và yên bình.",
+        "Được chữa lành sau quãng thời gian dài đau khổ và mất mát.",
+        "Bị phá hủy bởi cơn gió dữ dội vì sự thách thức.",
+        "Được giao phó quản lý kho dự trữ của Ai Cập và đoàn tụ với gia đình.",
+        "Được cứu sống qua đường biển trong khi Pharaoh đang chết đuối."
+      ],
+      "answer": "Được giao phó quản lý kho dự trữ của Ai Cập và đoàn tụ với gia đình."
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

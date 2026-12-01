@@ -1,0 +1,61 @@
+{
+  "title": "An Guth ón gCliabhán",
+  "intro": "Samhlaigh nuabheirthe ag labhairt go soiléir agus é i ngéaga grámhara, ag cosaint neamhchiontachta agus ag fógairt dílseachta d'Allah. Ó chré a mhúnlú i bhfoirm éin go glaoch chun paidir agus carthanachta, iompraíonn seirbhíseach Allah seo comharthaí a fhágann iontas ar lucht féachana. Téigh ar aghaidh agus nocht an fhéiniúlacht atá taobh thiar de na míorúiltí seo.",
+  "clues": [
+    "Rugadh mé gan athair ar ordú Allah, mar chomhartha don chine daonna.",
+    "Labhair mé mar naíonán sa chliabhán, ag dearbhú gur seirbhíseach de chuid Allah mé féin a fuair foilsiú.",
+    "Múineadh an Leabhar agus an eagna agus an Tóra agus an Soiscéal dom.",
+    "Shláin mé na daill agus na lobhair agus thóg mé na mairbh le cead Allah.",
+    "Rinne mé cré i gcruth éan agus rinneadh éin díobh le cead Allah.",
+    "D’fhógair mé dea-scéal faoi theachtaire darbh ainm Ahmad atá le teacht i mo dhiaidh."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Jalut (Goliath)",
+        "Fáidh Dhul-Kifl",
+        "Fáidh Salih",
+        "An Fáidh Íosa (Íosa)",
+        "An Fáidh Al-Yasa (Elisha)"
+      ],
+      "answer": "An Fáidh Íosa (Íosa)"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Slogadh é ag iasc mór",
+        "Thóg sé áirc chun maireachtáil ón tuile",
+        "Labhair sa chliabhán agus rinne míorúiltí le cead Allah",
+        "Caitheadh ​​isteach i dtine a rinneadh fionnuar agus sábháilte",
+        "Roinneadh an fharraige le bata"
+      ],
+      "answer": "Labhair sa chliabhán agus rinne míorúiltí le cead Allah"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "An Tor Dóite",
+        "Éin chré tugtha chun beatha",
+        "An Áirc",
+        "An Lao Órga",
+        "An Foireann a d’éirigh ina nathair"
+      ],
+      "answer": "Éin chré tugtha chun beatha"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Scriosta ag crith talún ollmhór",
+        "Scriosta ag pléascadh toirneach",
+        "Báite sa tuile mhór",
+        "Slogtha ag an talamh le haghaidh bróid",
+        "Ardaithe chuig Allah, níor maraíodh ná níor céasadh é"
+      ],
+      "answer": "Ardaithe chuig Allah, níor maraíodh ná níor céasadh é"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

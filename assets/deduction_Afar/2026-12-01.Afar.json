@@ -1,0 +1,61 @@
+{
+  "title": "maybalaalaqa geyteh tan garuq",
+  "intro": "caylaleela kee raat cabta maritteh hangi elle yeceen qoxxitle koboxul, ambulle wayta num kassitih maxhaxak, tibbal gufe. Qimbol tunbulleem, ta rooci sabab akkele qibaadah massos too massakaxxa le numma caddok.",
+  "clues": [
+    "Anu fooca fan emeete, saytunnoysaanam kee kassiisit xoqoysimaanam faxak.",
+    "Anu farmoyti Qurayshik yamixxige mirocti luk angaaraw luk suge wak, miracsenta niyaata.",
+    "Anu inni intit ablem maduuda, takkay Anu inni sorkocobaxak cedu faxa.",
+    "Anu foocal gacca exceh sugeeh, woo uddur, naqabuk hinnay hangissok iroh uduure.",
+    "Yalli oobeh ayaatitte too foocal kee yok baguuk yamaate kunnabna.",
+    "Anu qabdallah ibnu ummu maktum kinniyo, inti maleelah yan sacaabaay kay gufneh sabab suurat abasa nagayna."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Anu miyyaay?",
+      "options": [
+        "Camza ibnu qabdul muttalib",
+        "Waraqah ibnu nowfaal",
+        "Qabdallah ibnu ummuktum inti inti male le sacaabaay.",
+        "Abujahli ibnu cishaam",
+        "Musqab ibnu Umayr"
+      ],
+      "answer": "Qabdallah ibnu ummuktum inti inti male le sacaabaay."
+    },
+    "trial": {
+      "label": "Yi gibbati/tekkooka macak sugteeh?",
+      "options": [
+        "Anu alsa baxsimtam sumaqtah essere",
+        "Anu inni ummatta cabeemih kaxxa kullumti yok unxuqe.",
+        "Anu farmoyti Quraysh saqolti luk suge wak saytunnos gorrisak emeete",
+        "Anu casbit yan amoyti soono afeytissuh yoo esseren.",
+        "Anu inni dubuk yan baxa fida kah abam amriseh suge"
+      ],
+      "answer": "Anu farmoyti Quraysh saqolti luk suge wak saytunnos gorrisak emeete"
+    },
+    "location": {
+      "label": "Yi aydaaduk lafale liyyitte",
+      "options": [
+        "Sabah addal tan mereyyah daala",
+        "Gira sanamitte yaggileenim gulgulusen",
+        "kamis dirab qabalat elle urte qeeli",
+        "Doonik weeqi cattiimak xissiime",
+        "Kurayshi abbobtih kobox islaaminnal seecimak geytiman."
+      ],
+      "answer": "Kurayshi abbobtih kobox islaam diinil seeciman"
+    },
+    "outcome": {
+      "label": "Yoo wagittaamal amrisen macaay?",
+      "options": [
+        "Yalli baaxo yoo kee yi gadda yi kaxxiinih yanxuqeh abe.",
+        "Yalli yoo kee yi qande kurruume baddi addat kak oonuse.",
+        "Yalli yoo kee yi-mara sabbattih yaggileenimih taagah damaaqe abe.",
+        "Yalli suurat abaasa yoo konnabnak oobiseeh tohuuk widiril farmoyti yoo oggoleh",
+        "Yalli kimbir yi qande edde baysoonuh kallay xaahih ruube."
+      ],
+      "answer": "Yalli suurat abasa yoo konnabnak oobiseeh tohuuk widiril farmoyti yoo oggoleh"
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

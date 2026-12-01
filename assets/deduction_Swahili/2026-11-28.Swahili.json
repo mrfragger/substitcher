@@ -1,0 +1,61 @@
+{
+  "title": "Muhuri Zaidi ya Pango",
+  "intro": "Hebu fikiria nafsi inayoaminika katika mji wa sanamu, inayojulikana kwa uaminifu muda mrefu kabla ya ufunuo kufika. Kimbilia kwenye pango la upweke, kisha safari ya usiku ya kutoroka ambayo ingebadilisha historia. Je, unaweza kumtaja mtumishi huyu wa Mwenyezi Mungu?",
+  "clues": [
+    "Nilijulikana miongoni mwa watu wangu kama mtu mwaminifu kabla ya ufunuo kunijia.",
+    "Nilijificha kwenye pango kwa ajili ya ibada wakati maneno ya kwanza ya ufunuo yaliponijia.",
+    "Nilikabiliwa na mgomo, kejeli na huzuni katika jiji langu lakini niliendelea kumwita Mungu mmoja.",
+    "Nilichukuliwa usiku kutoka msikiti mtakatifu hadi msikiti wa mbali zaidi na zaidi.",
+    "Niliondoka nyumbani kwangu usiku na mwenzangu, tukijificha pangoni huku wafuatiliaji wakitafuta.",
+    "Niliingia katika mji mpya ambapo Mwenyezi Mungu aliniwekea jumuiya na akakamilisha kazi yangu kama rehema kwa walimwengu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Nabii Isa",
+        "Mtume Muhammad",
+        "Nabii Nuh",
+        "Nabii Ibrahimu",
+        "Nabii Musa"
+      ],
+      "answer": "Mtume Muhammad"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Hijrah hadi Madina na kuanzishwa kwa jumuiya",
+        "Kumezwa na samaki mkubwa",
+        "Kugawanya bahari ili kumtoroka Farao",
+        "Kujenga Safina ili Kuokoka Gharika",
+        "Kutupwa motoni kwa kuvunja sanamu"
+      ],
+      "answer": "Hijrah hadi Madina na kuanzishwa kwa jumuiya"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Moto unaowaka ulioandaliwa na waabudu masanamu",
+        "Sanduku la Agano Lilijengwa kwa Maagizo ya Mungu",
+        "Pango la Thawr katika safari ya uhamiaji",
+        "Mlima Sinai ambapo Torati ilipokelewa",
+        "Tumbo la nyangumi katika vilindi vya bahari"
+      ],
+      "answer": "Pango la Thawr katika safari ya uhamiaji"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Mafuriko yaliwazamisha makafiri na waumini wakaokolewa",
+        "Moto ukawa baridi na utulivu kwa amri ya Mwenyezi Mungu",
+        "Nyangumi aliachilia mateka wake baada ya toba na utukufu",
+        "Bahari ilimzamisha Farao na jeshi lake",
+        "Jumuiya salama ilianzishwa na Uislamu ukaenea kama rehema kwa walimwengu"
+      ],
+      "answer": "Jumuiya salama ilianzishwa na Uislamu ukaenea kama rehema kwa walimwengu"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "An Chathair Bun os Cionn",
+  "intro": "I ngleann atá tumtha i ndroch-éilliú, sheas anam dílis amháin ina aonar in aghaidh na taoide. Bhí sé de chúram air pobal easumhal a thabhairt ar ais chuig íonacht, ach bhí an figiúr seo os comhair magadh, bagairtí, agus scrios deiridh a tháinig anuas ón spéir.",
+  "clues": [
+    "Cuireadh mé mar theachtaire chuig pobal a sháraigh gach teorainn.",
+    "Thug mé rabhadh do mo mhuintir faoi mhímhoráltacht nár dhein aon náisiún rompu.",
+    "Thairg mé treoir i nglanacht, ach rinne mo mhuintir magadh fúm agus d’éiligh siad pionós ina ionad.",
+    "Ghuigh mé ar Allah le haghaidh cabhrach i gcoinne mo mhuintire truaillithe nuair a bhagair siad mé a dhíbirt.",
+    "Tháinig aingil chugam i bhfoirm aíonna, agus bhí eagla orm rompu mar gheall ar mo mhuintir.",
+    "Tugadh ordú dom imeacht san oíche le mo lucht leanúna, agus thit clocha cré bácáilte ar na daoine a fágadh ina ndiaidh."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Fáidh Shuayb",
+        "Fáidh Lút",
+        "An Fáidh Idris",
+        "Fáidh Salih",
+        "Fáidh Hud"
+      ],
+      "answer": "Fáidh Lút"
+    },
+    "trial": {
+      "label": "Cad a bhí i gcoir mo mhuintire?",
+      "options": [
+        "Ag gearradh bacainn ar chamall baineann Allah",
+        "Ag déanamh mímhoráltachta náireach nach raibh ar eolas ag aon náisiún roimhe seo",
+        "Ag tógáil túir arda as uabhar",
+        "Ag adhradh an lao órga in éagmais a gceannaire",
+        "Tomhas agus meáchan a choinneáil siar sa trádáil"
+      ],
+      "answer": "Ag déanamh mímhoráltachta náireach nach raibh ar eolas ag aon náisiún roimhe seo"
+    },
+    "location": {
+      "label": "Cad a Seoladh i gcoinne na gCiontóirí?",
+      "options": [
+        "Tuile a chlúdaigh bairr na sléibhte",
+        "Clocha cré bácáilte marcáilte ag do Thiarna",
+        "Pléasc mór a ghabh iad ag éirí na gréine",
+        "Éin ag iompar clocha i gcoinne arm le heilifintí",
+        "Sraith lócaistí, míolta agus froganna"
+      ],
+      "answer": "Clocha cré bácáilte marcáilte ag do Thiarna"
+    },
+    "outcome": {
+      "label": "Cad a bhí i mo Thoradh Deiridh?",
+      "options": [
+        "Tógadh mé beo go dtí na flaithis",
+        "Shlogadh mé ag iasc mór agus ansin maitheadh ​​dom",
+        "Caitheadh ​​isteach i dtine mé a d’éirigh fionnuar agus sábháilte",
+        "Sábháladh mé le mo leanúna seachas mo chéile a fágadh ina diaidh",
+        "Chodail mé i bpluais ar feadh blianta fada"
+      ],
+      "answer": "Sábháladh mé le mo leanúna seachas mo chéile a fágadh ina diaidh"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

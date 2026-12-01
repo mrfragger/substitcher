@@ -1,0 +1,61 @@
+{
+  "title": "A Voz do Berço",
+  "intro": "Imagine um recém-nascido falando com clareza enquanto é segurado em braços amorosos, defendendo sua inocência e proclamando devoção a Alá. Desde moldar o barro na forma de um pássaro até convocar para a oração e a caridade, este servo de Alá carrega sinais que deixam os observadores maravilhados. Avance e descubra a identidade por trás dessas maravilhas.",
+  "clues": [
+    "Nasci sem pai por ordem de Alá, como um sinal para a humanidade.",
+    "Eu falava como um bebê no berço, declarando-me servo de Alá, a quem foi concedida a revelação.",
+    "Fui ensinado sobre o Livro, a sabedoria, a Torá e o Evangelho.",
+    "Curei cegos e leprosos e ressuscitei mortos com a permissão de Alá.",
+    "Modelei o barro em forma de pássaros e eles se tornaram pássaros com a permissão de Alá.",
+    "Anunciei a boa nova de um mensageiro que viria depois de mim, chamado Ahmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "Jalut (Golias)",
+        "Profeta Dhul-Kifl",
+        "Profeta Salih",
+        "Profeta Isa (Jesus)",
+        "Profeta Al-Yasa (Elisha)"
+      ],
+      "answer": "Profeta Isa (Jesus)"
+    },
+    "trial": {
+      "label": "Teste/Evento",
+      "options": [
+        "Foi engolido por um peixe enorme.",
+        "Construíram uma arca para sobreviver ao dilúvio.",
+        "Falou no berço e realizou milagres com a permissão de Alá.",
+        "Foi jogado em um fogo que foi resfriado e mantido em segurança.",
+        "Separou o mar com um cajado"
+      ],
+      "answer": "Falou no berço e realizou milagres com a permissão de Alá."
+    },
+    "location": {
+      "label": "Elemento chave",
+      "options": [
+        "A Sarça Ardente",
+        "Pássaros de barro ganham vida",
+        "A Arca",
+        "O Bezerro de Ouro",
+        "O cajado que se transformou em serpente"
+      ],
+      "answer": "Pássaros de barro ganham vida"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Destruída por um poderoso terremoto",
+        "Destruído por uma explosão estrondosa",
+        "Afogado na grande enchente",
+        "Engolido pela terra por orgulho",
+        "Elevado a Alá, não morto nem crucificado."
+      ],
+      "answer": "Elevado a Alá, não morto nem crucificado."
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

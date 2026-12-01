@@ -1,0 +1,61 @@
+{
+  "title": "Der Traum, der das Schicksal voraussagte",
+  "intro": "Stell dir vor, du siehst Sterne, die sich ehrfürchtig verneigen, und wirst von deinen Nächsten mit Neid überschüttet. In Dunkelheit verbannt und in ein fernes Land verschleppt, erhebt sich diese Gestalt aus der Gefangenschaft, um ein Volk durch Jahre des Überflusses und der Hungersnot zu beraten.",
+  "clues": [
+    "Ich wurde von meinem Herrn mit der Gabe der Traumdeutung und der Deutung von Ereignissen gesegnet.",
+    "Ich wurde von meinen eigenen Brüdern beneidet, die aus Eifersucht gegen mich intrigierten.",
+    "Ich wurde in die Tiefen eines Brunnens geworfen und später für einen Spottpreis an vorbeiziehende Reisende verkauft.",
+    "Ich widerstand der Versuchung im Haus meines Herrn in Ägypten und zog das Gefängnis dem Ungehorsam gegenüber Allah vor.",
+    "Ich deutete die Träume zweier Gefängnisgenossen und später den Traum von sieben fetten Kühen, die von sieben mageren gefressen wurden.",
+    "Ich wurde mit der Verwaltung der Vorratsspeicher des Landes betraut und schließlich mit meiner Familie wiedervereint, die sich in Dankbarkeit vor mir niederwarf."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Prophet Hud",
+        "Prophet Shu'ayb (Jethro)",
+        "Prophet Yusuf (Joseph)",
+        "Prophet Ayyub (Hiob)",
+        "Prophet Lut (Lot)"
+      ],
+      "answer": "Prophet Yusuf (Joseph)"
+    },
+    "trial": {
+      "label": "Welchem ​​Prozess musste ich mich stellen?",
+      "options": [
+        "Von ihren Brüdern verraten und in einen Brunnen geworfen",
+        "Einer wundersamen Kamelstute wurde Wasser verweigert",
+        "Ich baute eine Arche, trotz des Spottes meines Volkes.",
+        "Unversehrt in ein loderndes Feuer geworfen",
+        "Verschluckt von einem großen Fisch im Meer"
+      ],
+      "answer": "Von ihren Brüdern verraten und in einen Brunnen geworfen"
+    },
+    "location": {
+      "label": "Welches Schlüsselelement kennzeichnet meine Geschichte?",
+      "options": [
+        "Ein loderndes Feuer, vorbereitet zur Hinrichtung",
+        "Eine große Arche auf den Fluten",
+        "Ein brennender Dornbusch am Berg Sinai",
+        "In den Fels gehauene Bergwohnungen in Al-Hijr",
+        "Ein tiefer Brunnen in der Wildnis"
+      ],
+      "answer": "Ein tiefer Brunnen in der Wildnis"
+    },
+    "outcome": {
+      "label": "Wie endete meine Geschichte?",
+      "options": [
+        "Gerettet vor einem Feuer, das kühl und friedlich wurde",
+        "Nach langem Leid und Verlust wurde Heilung gewährt.",
+        "Durch einen heftigen Wind aus Trotz zerstört",
+        "Ihm wurden die ägyptischen Lagerhäuser anvertraut und er wurde mit seiner Familie wiedervereint.",
+        "Über das Meer geliefert, während der Pharao ertrank"
+      ],
+      "answer": "Ihm wurden die ägyptischen Lagerhäuser anvertraut und er wurde mit seiner Familie wiedervereint."
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

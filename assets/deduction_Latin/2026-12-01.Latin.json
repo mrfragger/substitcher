@@ -1,0 +1,61 @@
+{
+  "title": "Interruptio Quae Revelationem Pecunia Dedit",
+  "intro": "In frequenti conventu, ubi attentio in potentes et potentes versabatur, quaerens invisibilis tacite advenit, memoriae desiderium habens. Primo neglecta, haec anima causa futura erat correctionis divinae quae sinceritatem prae dignitate honorabat.",
+  "clues": [
+    "Serio processi, purificari et ex admonitione fructum capere cupens.",
+    "Accessi dum Nuntius cum ducibus praeclaris Quraysharum versabatur, consilium sperans.",
+    "Oculis meis videre non possum, sed corde perspicaciam quaesivi.",
+    "Invisus sum et aversus est eo momento, non ex odio sed ex distractione.",
+    "Allah versibus revelavit quae illam contumeliam reprehendunt et sincerum meum adventum honorant.",
+    "Ego sum Abdullah ibn Umm Maktum, comes caecus cuius adventus Surah Abasa revelari effecit."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Waraqah ibn Nawfal",
+        "Abdullah ibn Umm Maktum, Socius Caecus",
+        "Abu Jahl ibn Hisham",
+        "Mus'ab ibn Umayr"
+      ],
+      "answer": "Abdullah ibn Umm Maktum, Socius Caecus"
+    },
+    "trial": {
+      "label": "Quod erat iudicium/eventum meum?",
+      "options": [
+        "Lunae dissolutionem ut probationem postulavi",
+        "A magno pisce devoratus sum quod populum meum reliquit",
+        "Purificationem petens veni dum Propheta cum principibus Quraysh occupatus erat.",
+        "Rogatus sum ut somnium regis in carcere interpretarer",
+        "Iussi sum unicum meum filium sacrificare"
+      ],
+      "answer": "Purificationem petens veni dum Propheta cum principibus Quraysh occupatus erat."
+    },
+    "location": {
+      "label": "Elementum Clave Fabulae Meae",
+      "options": [
+        "Palatium vitri specularis Sabae",
+        "Ignis paratus idolorum frangenti",
+        "Puteus ubi tunica falso sanguine maculata est",
+        "Arca constructa ad diluvium supervivendum",
+        "Conventus principum Qurayshitarum ad Islam vocatus"
+      ],
+      "answer": "Conventus principum Qurayshitarum ad Islam vocatus"
+    },
+    "outcome": {
+      "label": "Quid de me decretum est?",
+      "options": [
+        "Deus effecit ut terra me deglutiret et thesaurum meum propter superbiam meam.",
+        "Deus me et exercitum meum in mari diviso submersit.",
+        "Deus me et populum meum in simias convertit propter Sabbatum violandum.",
+        "Deus revelavit Surah Abasa me honorans et Propheta me postea excepit.",
+        "Deus aves cum lapidibus fictilibus misit ad exercitum meum delendum."
+      ],
+      "answer": "Deus revelavit Surah Abasa me honorans et Propheta me postea excepit."
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

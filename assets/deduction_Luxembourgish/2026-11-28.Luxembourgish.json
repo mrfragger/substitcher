@@ -1,0 +1,61 @@
+{
+  "title": "De Siegel hannert der Höhl",
+  "intro": "Stellt Iech eng vertrauenswierdeg Séil an enger Stad vun den Idolen vir, bekannt fir hir Éierlechkeet laang ier d'Offenbarung koum. Zréck an eng einsam Höhl, dann eng Nuetsrees vun der Flucht, déi d'Geschicht nei gestalte géif. Kënnt Dir dësen Dénger vun Allah nennen?",
+  "clues": [
+    "Ech war ënner menge Leit als de Vertrauenswürdege bekannt, ier d'Offenbarung zu mir koum.",
+    "Ech hunn mech an eng Hiel zréckgezunn fir ze bieden, wéi déi éischt Wierder vun der Offenbarung op mech erofkomm sinn.",
+    "Ech hunn a menger Stad mat Boykott, Spott a Trauer konfrontéiert, awer hunn weiderhin ee Gott geruff.",
+    "Ech gouf an der Nuecht vun der helleger Moschee an déi wäitst Moschee a weider bruecht.",
+    "Ech hunn mäin Haus an der Nuecht mat mengem Begleeder verlooss a mech an enger Hiel verstoppt, während d'Verfolleger gesicht hunn.",
+    "Ech sinn an eng nei Stad komm, wou Allah fir mech eng Gemeinschaft gegrënnt huet a meng Missioun als Barmhäerzegkeet fir d'Welten ofgeschloss huet."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "Prophet Isa",
+        "Prophet Mohammed",
+        "Prophet Nuh",
+        "Prophet Ibrahim",
+        "Prophet Musa"
+      ],
+      "answer": "Prophet Mohammed"
+    },
+    "trial": {
+      "label": "Prozess/Evenement",
+      "options": [
+        "Hijra op Medina an d'Grënnung vun der Gemeinschaft",
+        "Vum grousse Fësch verschléckt ginn",
+        "D'Mier opmaachen fir de Pharao ze entkommen",
+        "D'Ark bauen fir d'Iwwerschwemmung ze iwwerliewen",
+        "An d'Feier gehäit ginn, well se Gëtzendéieren zerstéiert hunn"
+      ],
+      "answer": "Hijra op Medina an d'Grënnung vun der Gemeinschaft"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "Dat flammend Feier, dat vun den Ofgottdénger virbereet gouf",
+        "D'Ark, déi ënner göttlecher Instruktioun gebaut gouf",
+        "D'Höhl vun Thawr op der Migratiounsrees",
+        "Bierg Sinai, wou d'Tora empfaange gouf",
+        "De Bauch vum Wal an den Déiften vum Mier"
+      ],
+      "answer": "D'Höhl vun Thawr op der Migratiounsrees"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "D'Iwwerschwemmung huet déi Ongleeweg erdronk an déi Gleeweg goufe gerett",
+        "D'Feier ass op dem Kommando vum Allah kill a friddlech ginn",
+        "De Wal huet säi Gefaangenen no der Reue a Verherrlechung fräigelooss",
+        "De Mier huet de Pharao a seng Arméi erdronk",
+        "Eng sécher Gemeinschaft gouf gegrënnt an den Islam huet sech als Barmhäerzegkeet fir d'Welt verbreet"
+      ],
+      "answer": "Eng sécher Gemeinschaft gouf gegrënnt an den Islam huet sech als Barmhäerzegkeet fir d'Welt verbreet"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

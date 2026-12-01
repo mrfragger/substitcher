@@ -1,0 +1,61 @@
+{
+  "title": "A cidade patas arriba",
+  "intro": "Nun val asolagado pola corrupción, unha alma fiel mantívose soa contra a corrente. Coa tarefa de chamar a unha comunidade desafiante de volta á pureza, esta figura enfrontouse a burlas, ameazas e a destrución final que descendía do ceo.",
+  "clues": [
+    "Fun enviado como mensaxeiro a unha comunidade que transgrediu todos os límites.",
+    "Advertin ao meu pobo sobre unha inmoralidade que ningunha nación antes deles cometera.",
+    "Ofrecín guía en pureza, pero o meu pobo burlouse de min e esixiu castigo no seu lugar.",
+    "Receille axuda a Alá contra o meu pobo corrupto cando ameazaron con expulsarme.",
+    "Os anxos viñeron a min en forma de hóspedes, e temín por eles por mor do meu pobo.",
+    "Ordenáronme que marchase de noite cos meus seguidores, e pedras de arxila cocida choveron sobre os que quedaron atrás."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quen son eu?",
+      "options": [
+        "Profeta Shuayb",
+        "Profeta Lut",
+        "Profeta Idris",
+        "Profeta Salih",
+        "Profeta Hud"
+      ],
+      "answer": "Profeta Lut"
+    },
+    "trial": {
+      "label": "Cal foi o crime do meu pobo?",
+      "options": [
+        "Cortarlle as tenreiras á cameloa de Alá",
+        "Cometendo unha inmoralidade vergoñenta descoñecida para ningunha nación antes",
+        "Construíndo torres elevadas por arrogancia",
+        "Adorando o becerro de ouro en ausencia do seu líder",
+        "Retención de medidas e pesos no comercio"
+      ],
+      "answer": "Cometendo unha inmoralidade vergoñenta descoñecida para ningunha nación antes"
+    },
+    "location": {
+      "label": "Que foi enviado contra os transgresores?",
+      "options": [
+        "Unha inundación que cubriu os cumios das montañas",
+        "Pedras de arxila cocida marcadas polo teu Señor",
+        "Unha poderosa explosión que os colleu ao amencer",
+        "Aves que transportan pedras contra un exército con elefantes",
+        "Un enxame de lagostas, piollos e ras"
+      ],
+      "answer": "Pedras de arxila cocida marcadas polo teu Señor"
+    },
+    "outcome": {
+      "label": "Cal foi o meu resultado final?",
+      "options": [
+        "Fun elevado vivo aos ceos",
+        "Fun tragado por un gran peixe e logo perdoado",
+        "Fun lanzado ao lume que se volveu fresco e seguro",
+        "Fun salvado cos meus seguidores agás o meu esposo, que quedou atrás",
+        "Durmín nunha cova durante moitos anos"
+      ],
+      "answer": "Fun salvado cos meus seguidores agás o meu esposo, que quedou atrás"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

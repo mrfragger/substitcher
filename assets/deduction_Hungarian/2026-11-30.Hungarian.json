@@ -1,0 +1,61 @@
+{
+  "title": "A bölcső hangja",
+  "intro": "Képzelj el egy újszülöttet, aki szerető karokban tartva tisztán beszél, az ártatlanságát védi és Allah iránti odaadást hirdet. Az agyag madárrá formálásától kezdve az imára és alamizsnára való felhíváson át Allah szolgája olyan jeleket hordoz, amelyek áhítattal töltik el a szemlélőket. Lépj előre, és fedezd fel e csodák mögött rejlő személyazonosságot.",
+  "clues": [
+    "Allah parancsára apa nélkül születtem, jelül az emberiségnek.",
+    "Csecsemőként a bölcsőben szóltam, Allah kinyilatkoztatásban részesült szolgájának kijelentve magam.",
+    "Tanították nekem a Könyvet és a bölcsességet, a Tórát és az Evangéliumot.",
+    "Allah engedélyével vakokat és leprásokat gyógyítottam, és halottakat támasztottam fel.",
+    "Madárformát formáltam agyagból, és Allah engedelmével madarakká váltak.",
+    "Örömhírt hirdettem egy Ahmad nevű hírnökről, aki utánam jön."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Jalut (Góliát)",
+        "Dhul-Kifl próféta",
+        "Szálih próféta",
+        "Isa próféta (Jézus)",
+        "Al-Jásza (Elizeus) próféta"
+      ],
+      "answer": "Isa próféta (Jézus)"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Egy hatalmas hal nyelte el",
+        "Bárkát építettek, hogy túléljék az özönvizet",
+        "Allah engedélyével beszélt a bölcsőben és csodákat művelt",
+        "Hűvös és biztonságos tűzbe dobták",
+        "Egy bottal kettéválasztotta a tengert"
+      ],
+      "answer": "Allah engedélyével beszélt a bölcsőben és csodákat művelt"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "Az égő csipkebokor",
+        "Agyagmadarak keltek életre",
+        "A bárka",
+        "Az aranyborjú",
+        "A kígyóvá változott bot"
+      ],
+      "answer": "Agyagmadarak keltek életre"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Egy hatalmas földrengés pusztította el",
+        "Egy mennydörgő robbanás pusztította el",
+        "Megfulladt a nagy árvízben",
+        "Elnyelte a föld a büszkeségért",
+        "Allah elé emelték, nem ölték meg és nem feszítették keresztre"
+      ],
+      "answer": "Allah elé emelték, nem ölték meg és nem feszítették keresztre"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "La città capovolta",
+  "intro": "In una valle intrisa di corruzione, un'anima fedele si erse solitaria controcorrente. Incaricata di ricondurre alla purezza una comunità ribelle, questa figura dovette affrontare scherni, minacce e la distruzione finale che si abbatteva dal cielo.",
+  "clues": [
+    "Sono stato inviato come messaggero presso una comunità che ha oltrepassato ogni limite.",
+    "Ho messo in guardia il mio popolo da un'immoralità che nessuna nazione prima di loro aveva commesso.",
+    "Ho offerto una guida sulla purezza, ma il mio popolo mi ha deriso e ha chiesto punizione.",
+    "Ho pregato Allah di aiutarmi contro i miei corrotti quando hanno minacciato di espellermi.",
+    "Gli angeli mi sono venuti a trovare sotto forma di ospiti, e ho temuto per loro a causa del mio popolo.",
+    "Mi fu ordinato di partire di notte con i miei seguaci, e pietre di argilla cotta piovvero su coloro che rimasero indietro."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "Profeta Shuayb",
+        "Profeta Lutero",
+        "Il profeta Idris",
+        "Profeta Salih",
+        "Profeta Hud"
+      ],
+      "answer": "Profeta Lutero"
+    },
+    "trial": {
+      "label": "Qual è stato il crimine del mio popolo?",
+      "options": [
+        "Intrappolare la cammella di Allah",
+        "Commettendo un'immoralità vergognosa sconosciuta a qualsiasi nazione prima",
+        "Costruire torri imponenti per arroganza",
+        "Adorare il vitello d'oro in assenza del loro capo",
+        "Ritenuta d'acconto e peso nel commercio"
+      ],
+      "answer": "Commettendo un'immoralità vergognosa sconosciuta a qualsiasi nazione prima"
+    },
+    "location": {
+      "label": "Che cosa fu inviato contro i trasgressori?",
+      "options": [
+        "Un'alluvione che ha sommerso le cime delle montagne",
+        "Pietre di argilla cotta contrassegnate dal tuo Signore",
+        "Una potente esplosione che li colse all'alba",
+        "Uccelli che trasportano pietre contro un esercito con elefanti",
+        "Uno sciame di locuste, pidocchi e rane"
+      ],
+      "answer": "Pietre di argilla cotta contrassegnate dal tuo Signore"
+    },
+    "outcome": {
+      "label": "Qual è stato il risultato finale?",
+      "options": [
+        "Sono stato riportato in vita fino al cielo",
+        "Sono stato inghiottito da un grande pesce e poi perdonato",
+        "Sono stato gettato nel fuoco che poi si è raffreddato e reso sicuro",
+        "Mi sono salvato insieme ai miei seguaci, tranne mia moglie che è rimasta indietro.",
+        "Ho dormito in una grotta per molti anni"
+      ],
+      "answer": "Mi sono salvato insieme ai miei seguaci, tranne mia moglie che è rimasta indietro."
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

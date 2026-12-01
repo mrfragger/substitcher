@@ -1,0 +1,61 @@
+{
+  "title": "Y Toriad a Enillodd y Datguddiad",
+  "intro": "Mewn cynulliad torfol lle'r oedd y sylw'n canolbwyntio ar y rhai pwerus a dylanwadol, cyrhaeddodd ceisiwr anweledig yn dawel, yn hiraethu am gof. Wedi'i anwybyddu ar y dechrau, byddai'r enaid hwn yn dod yn rheswm dros gywiriad dwyfol a oedd yn anrhydeddu didwylledd dros statws.",
+  "clues": [
+    "Deuthum ymlaen o ddifrif, gan geisio cael fy mhuro ac elwa o'r atgoffa.",
+    "Nesais tra roedd y Negesydd yn ymwneud ag arweinwyr amlwg y Quraysh, gan obeithio am arweiniad.",
+    "Ni allaf weld â'm llygaid, ond ceisiais fewnwelediad â'm calon.",
+    "Cefais fy ngwrthod a'm troi oddi wrthyf ar y foment honno, nid allan o gasineb ond oherwydd tynnu sylw.",
+    "Datgelodd Allah adnodau yn ceryddu'r gwgu hwnnw ac yn anrhydeddu fy nyfodiad diffuant.",
+    "Abdullah ibn Umm Maktum ydw i, y cydymaith dall y gwnaeth ei ddyfodiad beri i Surah Abasa gael ei datgelu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Pwy ydw i?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Waraqah ibn Nawfal",
+        "Abdullah ibn Umm Maktum, y Cydymaith Dall",
+        "Abu Jahl ibn Hisham",
+        "Mus'ab ibn Umayr"
+      ],
+      "answer": "Abdullah ibn Umm Maktum, y Cydymaith Dall"
+    },
+    "trial": {
+      "label": "Beth Oedd Fy Nhreial/Digwyddiad?",
+      "options": [
+        "Gofynnais am hollti'r lleuad fel prawf",
+        "Cefais fy llyncu gan bysgodyn mawr am adael fy mhobl",
+        "Deuthum i geisio puro tra roedd y Proffwyd yn brysur gyda phenaethiaid Quraysh",
+        "Gofynnwyd i mi ddehongli breuddwyd y brenin yn y carchar",
+        "Gorchmynnwyd i mi aberthu fy unig blentyn"
+      ],
+      "answer": "Deuthum i geisio puro tra roedd y Proffwyd yn brysur gyda phenaethiaid Quraysh"
+    },
+    "location": {
+      "label": "Elfen Allweddol Fy Stori",
+      "options": [
+        "Palas y gwydr drych yn Saba",
+        "Y tân a baratowyd ar gyfer torri eilunod",
+        "Y ffynnon lle cafodd crys ei staenio â gwaed ffug",
+        "Yr Arch a adeiladwyd i oroesi'r llifogydd",
+        "Galwad i gynulliad penaethiaid Quraysh i Islam"
+      ],
+      "answer": "Galwad i gynulliad penaethiaid Quraysh i Islam"
+    },
+    "outcome": {
+      "label": "Beth a Orchmynnwyd Amdanaf?",
+      "options": [
+        "Achosodd Allah i'r ddaear fy llyncu i a'm trysor er mwyn fy balchder",
+        "Boddodd Allah fi a fy myddin yn y môr wedi'i rannu",
+        "Trodd Allah fi a'm pobl yn epaod am dorri'r Saboth",
+        "Datgelodd Allah Surah Abasa yn fy anrhydeddu a chroesawodd y Proffwyd fi wedi hynny.",
+        "Anfonodd Allah adar gyda cherrig clai i ddinistrio fy myddin"
+      ],
+      "answer": "Datgelodd Allah Surah Abasa yn fy anrhydeddu a chroesawodd y Proffwyd fi wedi hynny."
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

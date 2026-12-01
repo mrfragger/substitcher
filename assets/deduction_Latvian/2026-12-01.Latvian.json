@@ -1,0 +1,61 @@
+{
+  "title": "Pārtraukums, kas izraisīja atklāsmi",
+  "intro": "Pārpildītā pulcēšanās reizē, kur uzmanība bija pievērsta varenajiem un ietekmīgajiem, klusi ieradās neredzams meklētājs, ilgojoties pēc piemiņas. Sākumā nepamanīta, šī dvēsele kļuva par iemeslu dievišķai labošanai, kas godināja sirsnību pār statusu.",
+  "clues": [
+    "Es dedzīgi vērsos pie Viņa, cenšoties attīrīties un gūt labumu no atgādinājuma.",
+    "Es tuvojos, kamēr Vēstnesis sarunājās ar ievērojamiem Kuraišu līderiem, cerot uz vadību.",
+    "Es nevaru redzēt ar acīm, bet es meklēju ieskatu ar sirdi.",
+    "Tajā brīdī mani nosodīja un no manis novērsās nevis naida, bet gan uzmanības novēršanas dēļ.",
+    "Allāhs atklāja pantus, nosodot šo saraukto pieri un godinot manu patieso atnākšanu.",
+    "Es esmu Abdullahs ibn Umms Maktums, aklais biedrs, kura ierašanās lika atklāties Surah Abasai."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Varakā ibn Navfāls",
+        "Abdulla ibn Umm Maktum, aklais kompanjons",
+        "Abu Džahls ibn Hišams",
+        "Mus'ab ibn Umayr"
+      ],
+      "answer": "Abdulla ibn Umm Maktum, aklais kompanjons"
+    },
+    "trial": {
+      "label": "Kāds bija mans izmēģinājums/notikums?",
+      "options": [
+        "Es pieprasīju Mēness sadalīšanu kā pierādījumu",
+        "Mani aprija liela zivs, jo es atstāju manu tautu.",
+        "Es nācu meklēt šķīstīšanos, kamēr Pravietis bija aizņemts ar Kuraišu vadoņiem",
+        "Man cietumā lūdza iztulkot ķēniņa sapni.",
+        "Man pavēlēja upurēt savu vienīgo bērnu"
+      ],
+      "answer": "Es nācu meklēt šķīstīšanos, kamēr Pravietis bija aizņemts ar Kuraišu vadoņiem"
+    },
+    "location": {
+      "label": "Mana stāsta galvenais elements",
+      "options": [
+        "Spoguļstikla pils Sabā",
+        "Uguns, kas sagatavota elku salauzējiem",
+        "Aka, kur krekls bija notraipīts ar viltus asinīm",
+        "Arks, kas tika uzbūvēts, lai pārdzīvotu plūdus",
+        "Kuraišu vadoņu sapulce tiek aicināta uz islāmu"
+      ],
+      "answer": "Kuraišu vadoņu sapulce tiek aicināta uz islāmu"
+    },
+    "outcome": {
+      "label": "Kas par mani tika noteikts?",
+      "options": [
+        "Allāhs lika zemei ​​norīt mani un manu dārgumu mana lepnuma dēļ",
+        "Allāhs noslīcināja mani un manu armiju sadalītajā jūrā",
+        "Allāhs mani un manus ļaudis pārvērta par pērtiķiem par sabata pārkāpšanu",
+        "Allahs atklāja Surah Abasu, godinot mani, un Pravietis mani pēc tam sagaidīja",
+        "Allāhs sūtīja putnus ar māla akmeņiem, lai iznīcinātu manu armiju"
+      ],
+      "answer": "Allahs atklāja Surah Abasu, godinot mani, un Pravietis mani pēc tam sagaidīja"
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

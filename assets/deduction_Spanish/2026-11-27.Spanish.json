@@ -1,0 +1,61 @@
+{
+  "title": "La ciudad se puso patas arriba",
+  "intro": "En un valle sumido en la corrupción, un alma fiel se mantuvo firme contra la corriente. Encargado de reconducir a una comunidad rebelde hacia la pureza, este personaje se enfrentó a burlas, amenazas y la destrucción final que descendía del cielo.",
+  "clues": [
+    "Me enviaron como mensajero a una comunidad que transgredía todos los límites.",
+    "Advertí a mi pueblo sobre una inmoralidad que ninguna nación anterior había cometido.",
+    "Ofrecí orientación en materia de pureza, pero mi gente se burló de mí y exigió castigo en su lugar.",
+    "Le rogué a Alá que me ayudara contra mi gente corrupta cuando amenazaron con expulsarme.",
+    "Los ángeles vinieron a mí en forma de huéspedes, y temí por ellos a causa de mi pueblo.",
+    "Se me ordenó partir de noche con mis seguidores, y sobre los que me quedé atrás llovieron piedras de barro cocido."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "Profeta Shuayb",
+        "Profeta Lut",
+        "Profeta Idris",
+        "Profeta Salih",
+        "Profeta Hud"
+      ],
+      "answer": "Profeta Lut"
+    },
+    "trial": {
+      "label": "¿Cuál fue el crimen de mi pueblo?",
+      "options": [
+        "Poniendo los tendones de la camella de Alá",
+        "Cometer una inmoralidad vergonzosa desconocida para cualquier nación anterior",
+        "Construir torres altísimas por arrogancia",
+        "Adorar al becerro de oro en ausencia de su líder.",
+        "Retención de medidas y pesos en el comercio"
+      ],
+      "answer": "Cometer una inmoralidad vergonzosa desconocida para cualquier nación anterior"
+    },
+    "location": {
+      "label": "¿Qué se envió contra los transgresores?",
+      "options": [
+        "Una inundación que cubrió las cimas de las montañas.",
+        "Piedras de arcilla cocida marcadas por tu Señor",
+        "Una poderosa ráfaga los sorprendió al amanecer.",
+        "Pájaros que transportan piedras contra un ejército de elefantes.",
+        "Un enjambre de langostas, piojos y ranas"
+      ],
+      "answer": "Piedras de arcilla cocida marcadas por tu Señor"
+    },
+    "outcome": {
+      "label": "¿Cuál fue mi resultado final?",
+      "options": [
+        "Me crié vivo hasta los cielos",
+        "Fui tragado por un gran pez y luego perdonado.",
+        "Me arrojaron a un fuego que luego se enfrió y me hizo sentir seguro.",
+        "Me salvé con mis seguidores, excepto mi cónyuge, que se quedó atrás.",
+        "Dormí en una cueva durante muchos años."
+      ],
+      "answer": "Me salvé con mis seguidores, excepto mi cónyuge, que se quedó atrás."
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Inzozi Zahanuye Ibizaza",
+  "intro": "Tekereza ubonye inyenyeri zipfukamye mu cyubahiro, hanyuma ugahura n'ishyari riturutse ku bantu ba hafi. Bajugunywe mu mwijima bajyanwa mu gihugu cya kure, uyu muntu yavuye mu bucakara kugira ngo agire inama igihugu mu myaka myinshi y'uburumbuke n'inzara.",
+  "clues": [
+    "Nahawe umugisha n'Umwami wanjye wo gusobanura inzozi n'ibyabaye.",
+    "Nagiriwe ishyari n'abavandimwe banjye, bangiriye inama kubera ishyari.",
+    "Najugunywe mu iriba ryinshi, nyuma nza kugurishwa ku giciro gito cyane ku bagenzi banyuragaho.",
+    "Narwanyije ibishuko mu nzu ya shebuja mu Misiri, mpitamo gufungwa aho kutumvira Imana.",
+    "Nasobanuye inzozi z'abagenzi babiri bari muri gereza, hanyuma nsobanura inzozi z'inka ndwi zibyibushye zariwe n'izindi ndwi zinanutse.",
+    "Nashyizwe mu buyobozi bw'ububiko bw'ubutaka maze amaherezo nongera guhura n'umuryango wanjye wapfukamye ushimira Imana."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndi nde?",
+      "options": [
+        "Umuhanuzi Hud",
+        "Intumwa Shu'ayb (Yetiro)",
+        "Intumwa Yusufu (Yozefu)",
+        "Intumwa Ayyub (Yobu)",
+        "Intumwa Luti (Loti)"
+      ],
+      "answer": "Intumwa Yusufu (Yozefu)"
+    },
+    "trial": {
+      "label": "Ni ikigeragezo nahuye nacyo?",
+      "options": [
+        "Yagambaniwe n'abavandimwe maze ajugunywa mu iriba",
+        "Yangiwe amazi ingamiya y'ingore y'igitangaza",
+        "Nubatse ubwato hagati y'agashinyaguro k'abantu banjye",
+        "Yajugunywe mu muriro ugurumana adakomeretse",
+        "Yamizwe n'ifi nini mu nyanja"
+      ],
+      "answer": "Yagambaniwe n'abavandimwe maze ajugunywa mu iriba"
+    },
+    "location": {
+      "label": "Ni ikihe kintu cy'ingenzi kiranga inkuru yanjye?",
+      "options": [
+        "Umuriro ugurumana witeguye kwicwa",
+        "Ubwato bunini ku mazi y'umwuzure",
+        "Igihuru cyakaga ku musozi wa Sinayi",
+        "Inzu zo mu misozi zikozwe mu mabuye muri Al-Hijr",
+        "Iriba rinini mu butayu"
+      ],
+      "answer": "Iriba rinini mu butayu"
+    },
+    "outcome": {
+      "label": "Inkuru yanjye yarangiye ite?",
+      "options": [
+        "Narokowe umuriro wahindutse ukonje kandi utuje",
+        "Yemerewe gukira nyuma y'imibabaro myinshi n'igihombo",
+        "Yashenywe n'umuyaga ukomeye kubera kwigomeka",
+        "Yahawe ububiko bw'ibikoresho byo mu Misiri kandi yongera kubonana n'umuryango we",
+        "Yarokowe anyuze mu nyanja mu gihe Farawo yarohamye"
+      ],
+      "answer": "Yahawe ububiko bw'ibikoresho byo mu Misiri kandi yongera guhura n'umuryango we"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

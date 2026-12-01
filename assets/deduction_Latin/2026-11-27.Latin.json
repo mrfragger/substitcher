@@ -1,0 +1,61 @@
+{
+  "title": "Urbs Inversa",
+  "intro": "In valle corruptione perfusa, una anima fidelis sola contra fluctum stetit. Munere dato ut communitatem contumaciam ad puritatem reduceret, haec persona ludibrio, minis, et ultimam destructionem e caelo delatam passa est.",
+  "clues": [
+    "Missus sum nuntius ad communitatem quae omnes fines transgressa est.",
+    "Monui populum meum de fornicatione quam nulla gens ante eos commisit.",
+    "Ducem in puritate obtuli, sed populus meus me derisit et poenam loco eius postulavit.",
+    "Allah preces meas contra populum meum corruptum imploravi, cum minarentur me expellere.",
+    "Angeli ad me venerunt in forma hospitum, et propter populum meum pro eis timui.",
+    "Iussi sum cum comitibus meis nocte discedere, et lapides ex argilla cocta super relictos pluerunt."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Propheta Shuayb",
+        "Propheta Lut",
+        "Idris propheta",
+        "Propheta Salih",
+        "Propheta Hud"
+      ],
+      "answer": "Propheta Lut"
+    },
+    "trial": {
+      "label": "Quod erat scelus populi mei?",
+      "options": [
+        "Camelam Allah intercludere",
+        "Turpem fornicationem committens, cuiquam antea genti ignotam",
+        "Turres excelsas ex arrogantia aedificantes",
+        "Adorantes vitulum aureum absente duce suo",
+        "Retinendo mensuram et pondus in commercio"
+      ],
+      "answer": "Turpem fornicationem committens, cuiquam antea genti ignotam"
+    },
+    "location": {
+      "label": "Quid missus est contra transgressores?",
+      "options": [
+        "Diluvium quod cacumina montium obtexit",
+        "Lapides ex argilla cocta a Domino tuo notati",
+        "Ingens flatus qui eos ortu solis cepit",
+        "Aves lapides portantes contra exercitum cum elephantis",
+        "Examen locustarum, pediculorum et ranarum"
+      ],
+      "answer": "Lapides ex argilla cocta a Domino tuo notati"
+    },
+    "outcome": {
+      "label": "Quid fuit meus exitus ultimus?",
+      "options": [
+        "Vivus ad caelum evectus sum",
+        "A magno pisce devoratus sum, deinde veniam dedi",
+        "In ignem coniectus sum, qui frigidus et tutus factus est",
+        "Servatus sum cum sectatoribus meis excepto coniuge meo qui relictus est.",
+        "In spelunca multis annis dormivi"
+      ],
+      "answer": "Servatus sum cum sectatoribus meis excepto coniuge meo qui relictus est."
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

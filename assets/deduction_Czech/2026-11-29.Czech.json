@@ -1,0 +1,61 @@
+{
+  "title": "Sen, který předpověděl osud",
+  "intro": "Představte si, že máte vidění hvězd, které se s úctou klanějí, jen abyste se setkali se závistí od svých nejbližších. Tato postava, uvržená do temnoty a odnesená do vzdálené země, povstala ze zajetí, aby radila národu v letech hojnosti i hladomoru.",
+  "clues": [
+    "Můj Pán mi dal požehnání výkladem snů a událostí.",
+    "Záviděli mi moji vlastní bratři a ze žárlivosti proti mně kovali pikle.",
+    "Byl jsem vhozen do hlubin studny a později prodán za mizernou cenu kolemjdoucím poutníkům.",
+    "V domě svého pána v Egyptě jsem odolal pokušení a dal jsem přednost vězení před neposlušností Alláha.",
+    "Vyložil jsem sny dvou vězeňských společníků a později sen o sedmi tučných kravách, které sežralo sedm hubených.",
+    "Byl jsem pověřen správou zásobáren v zemi a konečně jsem se znovu setkal se svou rodinou, která se vděčně poklonila."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Prorok Hud",
+        "Prorok Šu'ajb (Jetro)",
+        "Prorok Jusuf (Josef)",
+        "Prorok Ayyub (Job)",
+        "Prorok Lut (Lot)"
+      ],
+      "answer": "Prorok Jusuf (Josef)"
+    },
+    "trial": {
+      "label": "Jaké zkoušce jsem čelil?",
+      "options": [
+        "Zrazen bratry a vhozen do studny",
+        "Zázračné velbloudi odepřena voda",
+        "Postavil jsem archu uprostřed posměchu mého lidu",
+        "Vhozen do planoucího ohně bez úhony",
+        "Spolknuta velkou rybou v moři"
+      ],
+      "answer": "Zrazen bratry a vhozen do studny"
+    },
+    "location": {
+      "label": "Jaký klíčový prvek charakterizuje můj příběh?",
+      "options": [
+        "Planoucí oheň připravený k popravě",
+        "Velká archa na potopených vodách",
+        "Hořící keř na hoře Sinaj",
+        "Vyřezávaná horská obydlí v Al-Hidžr",
+        "Hluboká studna v divočině"
+      ],
+      "answer": "Hluboká studna v divočině"
+    },
+    "outcome": {
+      "label": "Jak skončil můj příběh?",
+      "options": [
+        "Zachráněn před ohněm, který se ochladil a zklidnil",
+        "Uzdravení po dlouhém utrpení a ztrátě",
+        "Zničen prudkým větrem pro vzdor",
+        "Svěřeny egyptské zásobárny a znovu se setkaly s rodinou",
+        "Doručen přes moře, zatímco se faraon topil"
+      ],
+      "answer": "Svěřeny egyptské zásobárny a znovu se setkaly s rodinou"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

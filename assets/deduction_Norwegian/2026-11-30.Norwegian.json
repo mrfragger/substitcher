@@ -1,0 +1,61 @@
+{
+  "title": "Stemmen fra vuggen",
+  "intro": "Se for deg en nyfødt som snakker klart mens den holdes i kjærlige armer, forsvarer uskyld og forkynner hengivenhet til Allah. Fra å forme leire til en fugl til å kalle til bønn og veldedighet, bærer denne Allahs tjener tegn som forbauser tilskuerne. Gå frem og avdekk identiteten bak disse underverkene.",
+  "clues": [
+    "Jeg ble født uten far etter Allahs befaling, som et tegn til menneskeheten.",
+    "Jeg talte som et spedbarn i vuggen og erklærte meg selv som Allahs tjener gitt åpenbaring.",
+    "Jeg ble lært opp i boken og visdommen og Toraen og evangeliet.",
+    "Jeg helbredet blinde og spedalske og oppreiste døde med Allahs tillatelse.",
+    "Jeg formet leire til fugler, og de ble fugler med Allahs tillatelse.",
+    "Jeg forkynte et gladbudskap om et sendebud som skal komme etter meg, ved navn Ahmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Jalut (Goliath)",
+        "Profeten Dhul-Kifl",
+        "Profeten Salih",
+        "Profeten Isa (Jesus)",
+        "Profeten Al-Yasa (Elisja)"
+      ],
+      "answer": "Profeten Isa (Jesus)"
+    },
+    "trial": {
+      "label": "Prøve/arrangement",
+      "options": [
+        "Ble slukt av en stor fisk",
+        "Bygget en ark for å overleve flommen",
+        "Talte i vuggen og utførte mirakler med Allahs tillatelse",
+        "Ble kastet i en ild som ble kjølig og trygg",
+        "Delte havet med en stav"
+      ],
+      "answer": "Talte i vuggen og utførte mirakler med Allahs tillatelse"
+    },
+    "location": {
+      "label": "Nøkkelelement",
+      "options": [
+        "Den brennende busken",
+        "Leirfugler brakt til liv",
+        "Arken",
+        "Den gylne kalven",
+        "Staven som ble til en slange"
+      ],
+      "answer": "Leirfugler brakt til liv"
+    },
+    "outcome": {
+      "label": "Utfall",
+      "options": [
+        "Ødelagt av et kraftig jordskjelv",
+        "Ødelagt av et kraftig eksplosjon",
+        "Druknet i den store flommen",
+        "Svelget av jorden for stolthet",
+        "Oppreist til Allah, verken drept eller korsfestet"
+      ],
+      "answer": "Oppreist til Allah, verken drept eller korsfestet"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

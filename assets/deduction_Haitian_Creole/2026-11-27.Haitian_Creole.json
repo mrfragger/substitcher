@@ -1,0 +1,61 @@
+{
+  "title": "Vil la te vire tèt anba",
+  "intro": "Nan yon vale ki plen koripsyon, yon sèl moun fidèl te kanpe pou kont li kont kouran an. Yo te ba li misyon pou l fè yon kominote rebèl retounen nan pite, figi sa a te fè fas ak mokri, menas, ak destriksyon final ki t ap desann soti nan syèl la.",
+  "clues": [
+    "Yo te voye m kòm yon mesaje nan yon kominote ki te depase tout limit.",
+    "Mwen te avèti pèp mwen an kont yon bagay imoralite pa t janm fè anvan yo.",
+    "Mwen te ofri konsèy nan pite, men pèp mwen an te pase m' nan rizib epi yo te mande pinisyon pito.",
+    "Mwen te priye Allah pou l ede m kont pèp kòwonpi m nan lè yo te menase pou yo mete m deyò.",
+    "Zanj yo te vin jwenn mwen sou fòm envite, epi mwen te pè pou yo poutèt pèp mwen an.",
+    "Yo te bay lòd pou m pati nan mitan lannwit avèk disip mwen yo, epi wòch ajil kuit te tonbe sou moun ki te rete yo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki moun mwen ye?",
+      "options": [
+        "Pwofèt Shuayb",
+        "Pwofèt Lout",
+        "Pwofèt Idris",
+        "Pwofèt Salih",
+        "Pwofèt Hud"
+      ],
+      "answer": "Pwofèt Lout"
+    },
+    "trial": {
+      "label": "Ki krim pèp mwen an te fè?",
+      "options": [
+        "Koupe jarèt chamo Allah la",
+        "Komèt yon imoralite wont okenn nasyon pa t konnen anvan",
+        "Bati gwo fò tou won ak awogans",
+        "Adore ti bèf an lò a san lidè a",
+        "Kenbe mezi ak pwa nan komès"
+      ],
+      "answer": "Komèt yon imoralite wont okenn nasyon pa t konnen anvan"
+    },
+    "location": {
+      "label": "Kisa yo te voye kont pechè yo?",
+      "options": [
+        "Yon inondasyon ki te kouvri tèt mòn yo",
+        "Wòch ajil kwit make pa Senyè ou la",
+        "Yon gwo eksplozyon ki te pran yo nan solèy leve",
+        "Zwazo k ap pote wòch kont yon lame ak elefan",
+        "Yon foul krikèt, pou ak krapo"
+      ],
+      "answer": "Wòch ajil kwit make pa Senyè ou la"
+    },
+    "outcome": {
+      "label": "Ki sa ki te rezilta final mwen an?",
+      "options": [
+        "Mwen te leve vivan nan syèl la",
+        "Yon gwo pwason te vale m, epi apre sa mwen te padone m.",
+        "Yo te jete m nan dife ki te vin fre epi an sekirite",
+        "Mwen te sove ak disip mwen yo eksepte mari mwen ki te rete dèyè.",
+        "Mwen te dòmi nan yon gwòt pandan plizyè ane"
+      ],
+      "answer": "Mwen te sove ak disip mwen yo eksepte mari mwen ki te rete dèyè."
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

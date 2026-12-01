@@ -1,0 +1,61 @@
+{
+  "title": "Keskeytys, joka ansaitsi ilmestyksen",
+  "intro": "Täyteen kokoontuneeseen joukkoon, jossa huomio keskittyi vaikutusvaltaisiin ja vaikutusvaltaisiin, saapui hiljaa näkymätön etsijä, joka kaipasi muistoa. Aluksi unohdettu sielu tulisi jumalallisen ojennuksen syyksi, joka asetti vilpittömyyden arvoisemmaksi kuin statuksen.",
+  "clues": [
+    "Lähestyin toiveikkaasti pyrkien puhdistumaan ja hyötymään muistutuksesta.",
+    "Lähestyin samaan aikaan kun Lähettiläs oli tekemisissä merkittävien quraishilaisten johtajien kanssa toivoen opastusta.",
+    "En näe silmilläni, mutta etsin ymmärrystä sydämelläni.",
+    "Minua paheksuttiin ja minusta käännettiin pois sillä hetkellä, ei vihasta vaan hämmennyksen vuoksi.",
+    "Allah paljasti jakeita, jotka nuhtelivat tuota kulmakarvojen hylkäämistä ja kunnioittivat vilpitöntä tulemistani.",
+    "Olen Abdullah ibn Umm Maktum, sokea seuralainen, jonka saapuminen paljasti suura Abasan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Waraqah ibn Nawfal",
+        "Abdullah ibn Umm Maktum, sokea seuralainen",
+        "Abu Jahl ibn Hisham",
+        "Mus'ab ibn Umayr"
+      ],
+      "answer": "Abdullah ibn Umm Maktum, sokea seuralainen"
+    },
+    "trial": {
+      "label": "Mikä oli oikeudenkäyntini/tapahtumani?",
+      "options": [
+        "Vaadin kuun halkeamista todisteeksi",
+        "Suuri kala nielaisi minut, koska jätin kansani",
+        "Tulin etsimään puhdistusta samaan aikaan kun profeetta oli kiireinen quraishilaisten päälliköiden kanssa",
+        "Minua pyydettiin tulkitsemaan kuninkaan unta vankilassa",
+        "Minut käskettiin uhraamaan ainoa lapseni"
+      ],
+      "answer": "Tulin etsimään puhdistusta samaan aikaan kun profeetta oli kiireinen quraishilaisten päälliköiden kanssa"
+    },
+    "location": {
+      "label": "Tarinani keskeinen osa",
+      "options": [
+        "Peililasista tehty palatsi Sabassa",
+        "Tuli valmisteltiin epäjumalien murskaajalle",
+        "Kaivo, jossa paita tahrattiin valeverellä",
+        "Arkki rakennettiin selviämään vedenpaisumuksesta",
+        "Quraishilaisten päälliköiden kokous kutsuttiin islamiin"
+      ],
+      "answer": "Quraishilaisten päälliköiden kokous kutsuttiin islamiin"
+    },
+    "outcome": {
+      "label": "Mitä minusta säädettiin?",
+      "options": [
+        "Allah nieli minut ja aarteeni ylpeyteni tähden",
+        "Allah hukutti minut ja armeijani jakautuneeseen mereen",
+        "Allah muutti minut ja kansani apinoiksi, koska rikoimme sapatin.",
+        "Allah paljasti suuran Abasan kunnioittaen minua ja Profeetta toivotti minut sen jälkeen tervetulleeksi",
+        "Allah lähetti lintuja savikivillä tuhoamaan armeijani"
+      ],
+      "answer": "Allah paljasti suuran Abasan kunnioittaen minua ja Profeetta toivotti minut sen jälkeen tervetulleeksi"
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

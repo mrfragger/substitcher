@@ -1,0 +1,61 @@
+{
+  "title": "O selo alén da cova",
+  "intro": "Imaxina unha alma de confianza nunha cidade de ídolos, coñecida pola súa honestidade moito antes de que chegase a revelación. Retírate a unha cova solitaria e logo unha viaxe nocturna de escape que remodelaría a historia. Podes nomear este servo de Alá?",
+  "clues": [
+    "Era coñecido entre o meu pobo como o digno de confianza antes de que me chegase a revelación.",
+    "Retireime a unha cova para adorar cando recibín as primeiras palabras da revelación.",
+    "Enfronteime a boicots, burlas e dor na miña cidade, pero seguín invocando a un só Deus.",
+    "Leváronme de noite desde a mesquita sagrada á mesquita máis afastada e máis alá.",
+    "Saín da miña casa pola noite co meu compañeiro, refuxiándome nunha cova mentres os perseguidores me buscaban.",
+    "Entrei nunha nova cidade onde Alá estableceu para min unha comunidade e completou a miña misión como misericordia para os mundos."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quen son eu?",
+      "options": [
+        "Profeta Isa",
+        "Profeta Mahoma",
+        "Profeta Nuh",
+        "Profeta Ibrahim",
+        "Profeta Moisés"
+      ],
+      "answer": "Profeta Mahoma"
+    },
+    "trial": {
+      "label": "Proba/Evento",
+      "options": [
+        "Héxira a Medina e establecemento da comunidade",
+        "Ser tragado polo gran peixe",
+        "Abrindo o mar para escapar do faraón",
+        "Construíndo a Arca para sobrevivir ao Diluvio",
+        "Ser botado ao lume por romper ídolos"
+      ],
+      "answer": "Héxira a Medina e establecemento da comunidade"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "O lume abrasador preparado polos idólatras",
+        "A Arca construída baixo instrución divina",
+        "Cova de Thawr na viaxe da migración",
+        "Monte Sinaí onde se recibiu a Torá",
+        "Barriga da balea nas profundidades do mar"
+      ],
+      "answer": "Cova de Thawr na viaxe da migración"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "O Diluvio afogou os incrédulos e os crentes salváronse",
+        "O lume arrefriouse e pacificou por orde de Alá",
+        "A balea liberou o seu cativo despois do arrepentimento e a glorificación",
+        "O mar afogou o faraón e o seu exército",
+        "Fundouse unha comunidade segura e o islam estendeuse como unha misericordia para os mundos"
+      ],
+      "answer": "Fundouse unha comunidade segura e o islam estendeuse como unha misericordia para os mundos"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Te Whakakorenga i Whiwhi Whakakitenga",
+  "intro": "I roto i tētahi huihuinga nui, i aro nui ai te aro ki te hunga whai mana, ka tae puku mai tētahi kai-rapu kāore i kitea, e hiahia ana kia maumaharatia. I te tīmatanga, i warewarehia tēnei wairua, ā, ka waiho hei take mō tētahi whakatikatika atua i whakanuia ai te pono i runga ake i te mana.",
+  "clues": [
+    "I haere mai ahau me te ngākau pono, e rapu ana kia purea ahau, kia whai hua hoki i te whakamaharatanga.",
+    "I whakatata atu ahau i a te Karere e kōrero tahi ana me ngā rangatira rongonui o te Quraysh, me te tumanako ka whiwhi ahau i te aratohu.",
+    "Kāore e taea e ōku kanohi te titiro, engari i rapua e ahau te matauranga e tōku ngākau.",
+    "I whakahēngia ahau, i panaia atu hoki i taua wā, ehara i te mea nā te mauahara engari nā te mea he mea hei whakararuraru i ahau.",
+    "I whakakitea mai e Allah ētahi whiti hei riri i taua pōuriuri, hei whakahonore hoki i taku haerenga pono mai.",
+    "Ko Abdullah ibn Umm Maktum ahau, te hoa matapo, nō tōna taenga mai i whakakitea ai a Surah Abasa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Waraqah ibn Nawfal",
+        "Abdullah ibn Umm Maktum, te hoa matapo",
+        "Āpu Jahl ibn Hisham",
+        "Mus'ab ibn Umayr"
+      ],
+      "answer": "Abdullah ibn Umm Maktum, te hoa matapo"
+    },
+    "trial": {
+      "label": "He aha taku Whakamātautau/Takahanga i puta?",
+      "options": [
+        "I tono ahau kia wehea te marama hei taunakitanga",
+        "I horomia ahau e te ika nui mō te whakarere i tōku iwi",
+        "I haere mai ahau ki te rapu purenga i te wā e noho puku ana te Poropiti me ngā rangatira o te Quraysh.",
+        "I tonoa ahau kia whakamārama i te moemoeā a te kingi i roto i te whare herehere",
+        "I whakahaua ahau kia patua taku tamaiti kotahi"
+      ],
+      "answer": "I haere mai ahau ki te rapu purenga i te wā e noho puku ana te Poropiti me ngā rangatira o te Quraysh."
+    },
+    "location": {
+      "label": "Te Huānga Matua o taku Kōrero",
+      "options": [
+        "Te whare karāhe whakaata i Saba",
+        "Te ahi i whakaritea mō te kaiwhakangaro i ngā whakapakoko",
+        "Te puna i poke ai te hāte i te toto rūpahu",
+        "I hangaia te Āraka hei oranga mō te waipuke",
+        "Te karangatanga o te huihuinga o ngā rangatira o te Quraysh ki te Ihirama"
+      ],
+      "answer": "Te karangatanga o te huihuinga o ngā rangatira o te Quraysh ki te Ihirama"
+    },
+    "outcome": {
+      "label": "He aha te mea i whakaritea mōku?",
+      "options": [
+        "Nā te Atua ahau i horomia ai me aku taonga e te whenua, hei utu mō tōku whakapehapeha",
+        "I toremi a Atua i ahau me taku ope taua ki te moana wehewehe",
+        "I meinga ahau me tōku iwi e te Atua hei makimaki mō te takahi i te Hāpati",
+        "I whakakitea mai e Allah a Surah Abasa hei whakahonore i ahau, ā, i manaaki mai te Poropiti i ahau i muri mai",
+        "I tonoa mai e te Atua he manu me ngā kōhatu paru hei whakangaro i taku ope taua"
+      ],
+      "answer": "I whakakitea mai e Allah a Surah Abasa hei whakahonore i ahau, ā, i manaaki mai te Poropiti i ahau i muri mai"
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

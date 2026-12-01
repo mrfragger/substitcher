@@ -1,0 +1,61 @@
+{
+  "title": "Pečat onkraj jame",
+  "intro": "Predstavljajte si zaupanja vredno dušo v mestu malikov, znano po svoji poštenosti že dolgo pred razodetjem. Umik v osamljeno jamo, nato nočno potovanje pobega, ki bo spremenilo zgodovino. Ali lahko poimenujete tega Alahovega služabnika?",
+  "clues": [
+    "Med svojim ljudstvom sem bil znan kot zaupanja vreden, še preden sem prejel razodetje.",
+    "Umaknil sem se v jamo k čaščenju, ko so me zadele prve besede razodetja.",
+    "V svojem mestu sem se soočal z bojkotom, posmehom in žalostjo, a sem kljub temu še naprej klical k enemu Bogu.",
+    "Ponoči so me odpeljali iz svete mošeje v najbolj oddaljeno mošejo in še dlje.",
+    "Ponoči sem s tovarišem zapustil dom in se skril v jamo, medtem ko so me zasledovalci iskali.",
+    "Vstopil sem v novo mesto, kjer mi je Alah ustanovil skupnost in dokončal moje poslanstvo kot usmiljenje svetov."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Prerok Isa",
+        "Prerok Mohamed",
+        "Prerok Nuh",
+        "Prerok Ibrahim",
+        "Prerok Musa"
+      ],
+      "answer": "Prerok Mohamed"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "Hidžra v Medino in ustanovitev skupnosti",
+        "Biti pogoltnjen s strani velike ribe",
+        "Razdelitev morja, da bi pobegnil faraonu",
+        "Gradnja barke za preživetje potopa",
+        "Biti vržen v ogenj zaradi razbijanja malikov"
+      ],
+      "answer": "Hidžra v Medino in ustanovitev skupnosti"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Plameneči ogenj, ki so ga pripravili malikovalci",
+        "Skrinja, zgrajena po božjem navodilu",
+        "Jama Thawr na poti migracije",
+        "Gora Sinaj, kjer je bila sprejeta Tora",
+        "Trebuh kita v globinah morja"
+      ],
+      "answer": "Jama Thawr na poti migracije"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Potop je utopil nevernike, verniki pa so bili rešeni",
+        "Ogenj se je po Alahovem ukazu ohladil in umiril.",
+        "Kit je po kesanju in poveličevanju izpustil svojega ujetnika",
+        "Morje je utopilo faraona in njegovo vojsko",
+        "Ustanovljena je bila varna skupnost in islam se je širil kot milost po svetu."
+      ],
+      "answer": "Ustanovljena je bila varna skupnost in islam se je širil kot milost po svetu."
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

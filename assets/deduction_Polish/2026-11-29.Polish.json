@@ -1,0 +1,61 @@
+{
+  "title": "Sen, który przepowiedział przeznaczenie",
+  "intro": "Wyobraź sobie wizję gwiazd kłaniających się z szacunkiem, by następnie stawić czoła zazdrości najbliższych. Wrzucona w ciemność i przeniesiona do odległej krainy, ta postać wyłania się z niewoli, by doradzać narodowi w latach dobrobytu i głodu.",
+  "clues": [
+    "Mój Pan pobłogosławił mnie umiejętnością interpretowania snów i wydarzeń.",
+    "Moi bracia zazdrościli mi i knuli przeciwko mnie spiski z zazdrości.",
+    "Wrzucono mnie w głąb studni, a następnie sprzedano za śmiesznie niską cenę przejeżdżającym podróżnym.",
+    "Oparłem się pokusie w domu mojego pana w Egipcie, wybierając więzienie zamiast nieposłuszeństwa wobec Allaha.",
+    "Zinterpretowałem sny dwóch współwięźniów, a później sen o siedmiu tłustych krowach zjedzonych przez siedem chudych.",
+    "Zostałem postawiony na czele magazynów ziemi i w końcu spotkałem się z rodziną, która z wdzięcznością oddała mi pokłon."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Prorok Hud",
+        "Prorok Szuajb (Jetro)",
+        "Prorok Jusuf (Józef)",
+        "Prorok Ajjub (Hiob)",
+        "Prorok Lut (Lot)"
+      ],
+      "answer": "Prorok Jusuf (Józef)"
+    },
+    "trial": {
+      "label": "Jaką próbę przeszedłem?",
+      "options": [
+        "Zdradzony przez braci i wrzucony do studni",
+        "Odmówiono wody cudownej wielbłądzicy",
+        "Zbudowałem arkę pośród szyderstw mojego ludu",
+        "Wrzucony do płonącego ognia bez szwanku",
+        "Połknięty przez wielką rybę w morzu"
+      ],
+      "answer": "Zdradzony przez braci i wrzucony do studni"
+    },
+    "location": {
+      "label": "Jaki kluczowy element charakteryzuje moją historię?",
+      "options": [
+        "Płonący ogień przygotowany do egzekucji",
+        "Wielka arka na wodach potopu",
+        "Płonący krzew na Górze Synaj",
+        "Rzeźbione górskie domy w Al-Hijr",
+        "Głęboka studnia na pustkowiu"
+      ],
+      "answer": "Głęboka studnia na pustkowiu"
+    },
+    "outcome": {
+      "label": "Jak zakończyła się moja historia?",
+      "options": [
+        "Ocalony od pożaru, który zamienił się w spokój i chłód",
+        "Uzdrowienie po długim cierpieniu i stracie",
+        "Zniszczony przez gwałtowny wiatr za bunt",
+        "Powierzono mu egipskie magazyny i ponownie zjednoczono z rodziną",
+        "Dostarczony przez morze, podczas gdy faraon tonął"
+      ],
+      "answer": "Powierzono mu egipskie magazyny i ponownie zjednoczono z rodziną"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

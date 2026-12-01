@@ -1,0 +1,61 @@
+{
+  "title": "Pertraukimas, pelnęs apreiškimą",
+  "intro": "Į sausakimšą susibūrimą, kuriame dėmesys buvo sutelktas į galinguosius ir įtakinguosius, tyliai atvyko nematomas ieškotojas, trokšdamas prisiminimo. Iš pradžių nepastebėta, ši siela tapo dieviškos pataisos, kuri nuoširdumą vertino labiau nei statusą, priežastimi.",
+  "clues": [
+    "Aš nuoširdžiai ėjau pirmyn, norėdamas apsivalyti ir pasinaudoti priminimu.",
+    "Priėjau, kai Pasiuntinys bendravo su žymiais Kuraišų lyderiais, tikėdamasis patarimo.",
+    "Aš negaliu matyti akimis, bet ieškojau įžvalgos širdimi.",
+    "Tą akimirką į mane buvo smerkiama ir nuo manęs nusisukama ne iš neapykantos, o iš išsiblaškymo.",
+    "Alachas apreiškė eilutes, barančias tą niurzgėjimą ir pagerbiantis mano nuoširdų atėjimą.",
+    "Aš esu Abdullah ibn Umm Maktumas, aklasis palydovas, kurio atvykimas atskleidė Surah Abasą."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Varaka ibn Naufalas",
+        "Abdullah ibn Umm Maktum, aklas kompanionas",
+        "Abu Džahl ibn Hišamas",
+        "Mus'ab ibn Umayr"
+      ],
+      "answer": "Abdullah ibn Umm Maktum, aklas kompanionas"
+    },
+    "trial": {
+      "label": "Koks buvo mano bandymas / įvykis?",
+      "options": [
+        "Aš reikalavau mėnulio padalijimo kaip įrodymo",
+        "Mane prarijo didelė žuvis, nes palikau savo žmones",
+        "Atėjau ieškoti apsivalymo, kai Pranašas buvo užsiėmęs su Kurajų vadais",
+        "Kalėjime manęs paprašė išaiškinti karaliaus sapną",
+        "Man buvo įsakyta paaukoti savo vienintelį vaiką"
+      ],
+      "answer": "Atėjau ieškoti apsivalymo, kai Pranašas buvo užsiėmęs su Kurajų vadais"
+    },
+    "location": {
+      "label": "Svarbiausias mano istorijos elementas",
+      "options": [
+        "Veidrodinio stiklo rūmai Saboje",
+        "Ugnis paruošta stabų daužytojams",
+        "Šulinys, kuriame marškiniai buvo ištepti netikru krauju",
+        "Arka, pastatyta taip, kad išgyventų tvaną",
+        "Kuraišų vadų susirinkimas kviečiamas į islamą"
+      ],
+      "answer": "Kuraišų vadų susirinkimas kviečiamas į islamą"
+    },
+    "outcome": {
+      "label": "Kas buvo nuspręsta apie mane?",
+      "options": [
+        "Dėl mano pasididžiavimo Alachas prarijo mane ir mano lobį",
+        "Alachas paskandino mane ir mano armiją padalintoje jūroje",
+        "Alachas pavertė mane ir mano žmones beždžionėmis už tai, kad laužė Sabatą",
+        "Alachas atskleidė Surą Abasą, pagerbdamas mane, ir po to Pranašas mane pasveikino",
+        "Alachas siuntė paukščius su molio akmenimis, kad sunaikintų mano armiją"
+      ],
+      "answer": "Alachas atskleidė Surą Abasą, pagerbdamas mane, ir po to Pranašas mane pasveikino"
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Kaupunki kääntyi ylösalaisin",
+  "intro": "Turmeluksen kyllästämässä laaksossa yksi uskollinen sielu seisoi yksin vuorovettä vastaan. Tehtävänään kutsua uhmakas yhteisö takaisin puhtauteen, tämä hahmo kohtasi pilkkaa, uhkauksia ja lopullista tuhoa taivaalta.",
+  "clues": [
+    "Minut lähetettiin sanansaattajaksi yhteisöön, joka ylitti kaikki rajat.",
+    "Varoitin kansaani moraalittomuudesta, jota yksikään kansa ennen heitä ei ollut tehnyt.",
+    "Tarjosin opastusta puhtauteen, mutta kansani pilkkasi minua ja vaati rangaistusta.",
+    "Rukoilin Allahilta apua turmeltunutta kansaani vastaan, kun he uhkasivat karkottaa minut.",
+    "Enkelit tulivat luokseni vieraiden muodossa, ja pelkäsin heidän puolestaan ​​kansani takia.",
+    "Minut käskettiin lähtemään yöllä seuraajieni kanssa, ja poltetusta savesta tehtyjä kiviä satoi jäljelle jääneiden päälle."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Profeetta Shuayb",
+        "Profeetta Lut",
+        "Profeetta Idris",
+        "Profeetta Salih",
+        "Profeetta Hud"
+      ],
+      "answer": "Profeetta Lut"
+    },
+    "trial": {
+      "label": "Mikä oli kansani rikos?",
+      "options": [
+        "Allahin naaraskamelin takareisien katkaiseminen",
+        "Harjoittaen häpeällistä moraalittomuutta, jota mikään kansakunta ei ole aiemmin tuntenut",
+        "Ylpeyden vuoksi rakentaen korkeita torneja",
+        "Kultaisen vasikan palvominen johtajansa poissa ollessa",
+        "Ennakonpidätysmäärä ja painoarvo kaupassa"
+      ],
+      "answer": "Harjoittaen häpeällistä moraalittomuutta, jota mikään kansakunta ei ole aiemmin tuntenut"
+    },
+    "location": {
+      "label": "Mitä lähetettiin rikkojia vastaan?",
+      "options": [
+        "Tulva, joka peitti vuorenhuiput",
+        "Herrasi merkitsemät paistetut savikivet",
+        "Mahtava räjähdys, joka valtasi heidät auringonnousun aikaan",
+        "Linnut kantavat kiviä norsuarmeijaa vastaan",
+        "Parvi heinäsirkkoja, täitä ja sammakoita"
+      ],
+      "answer": "Herrasi merkitsemät paistetut savikivet"
+    },
+    "outcome": {
+      "label": "Mikä oli lopputulokseni?",
+      "options": [
+        "Minut herätettiin elävältä taivaisiin",
+        "Suuri kala nielaisi minut ja sitten sain anteeksi",
+        "Minut heitettiin tuleen, josta tuli viileä ja turvallinen",
+        "Minut pelastettiin seuraajieni kanssa paitsi puolisoni, joka jäi jäljelle",
+        "Nukuin luolassa monta vuotta"
+      ],
+      "answer": "Minut pelastettiin seuraajieni kanssa paitsi puolisoni, joka jäi jäljelle"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

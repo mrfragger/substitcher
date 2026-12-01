@@ -1,0 +1,61 @@
+{
+  "title": "La vuss de la cuna",
+  "intro": "Figürate un neonato che parla cun chiareza mentre l’è tegnü in di bras amorevul, defendend l’innocenza e proclamand la devoziun a Allah. De la forma de la argila in forma de un uxell a la ciamada a la orezion e a la caritaa, qest servitor de Allah ‘l g’ha dei segn qe i lassen in awe i spetator. Avanza e descüvri l’identità deré a chesti meravigli.",
+  "clues": [
+    "Son nassuu senza pà per el comand de Allah, cuma segn per l’umanità.",
+    "Ho parlad come un neonad ind la culla, declarand-m un servidor de Allah dad la rivelazion.",
+    "Me sun insegnà el Liber e la savieza e la Torah e el Vangel.",
+    "Ho guarid i orb e i leprosi e ho resuscitad i mort cunt el permess de Allah.",
+    "Ho modelad la argila a la forma de uxei e luur sun diventà ucei cunt el permess de Allah.",
+    "Ho annunciad la bona notizia de un messagger qe al vegniva despœ de mi, qe al se ciamava Ahmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sun mi?",
+      "options": [
+        "Jalut (Goliat)",
+        "El prufeta Zul-Kifl",
+        "Profeta Salih",
+        "Profeta Isa (Gesù)",
+        "Profeta Al-Yasa (Eliseo)"
+      ],
+      "answer": "Profeta Isa (Gesù)"
+    },
+    "trial": {
+      "label": "Prova/Event",
+      "options": [
+        "L’è stada inglutida da un grand pess",
+        "Costruì un'arca per suravif al diluvio",
+        "Parlava in de la cuna e faseva miracul cunt el permess de Allah",
+        "L’è stà butà denter de un fœuch renduu frècc e sicür",
+        "Separava el mar cunt un bastun"
+      ],
+      "answer": "Parlava in de la cuna e faseva miracul cunt el permess de Allah"
+    },
+    "location": {
+      "label": "Element chiave",
+      "options": [
+        "El busc brüsant",
+        "Ucei de argila purtà a la vita",
+        "L'Arca",
+        "El vitell d'or",
+        "El Baston che l’è diventà un serpent"
+      ],
+      "answer": "Ucei de argila purtà a la vita"
+    },
+    "outcome": {
+      "label": "Resultad",
+      "options": [
+        "Distrut da un fort terremot",
+        "Distrutt de un esplusiun de tron",
+        "Affogato nel gran diluvio",
+        "Inglutì de la terra per l'orgœuj",
+        "Rialzà a Allah, né copà né crocifiss"
+      ],
+      "answer": "Rialzà a Allah, né copà né crocifiss"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

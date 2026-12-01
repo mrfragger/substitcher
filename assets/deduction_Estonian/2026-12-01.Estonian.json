@@ -1,0 +1,61 @@
+{
+  "title": "Katkestus, mis teenis ilmutuse",
+  "intro": "Rahvarohkesse kogunemisse, kus tähelepanu oli suunatud võimsatele ja mõjukatele, saabus vaikselt nähtamatu otsija, igatsedes mälestust. Alguses tähelepanuta jäetud hing sai jumaliku noomituse põhjuseks, mis austas siirust staatuse asemel.",
+  "clues": [
+    "Läksin tõsiselt esile, otsides puhastust ja meeldetuletusest kasu.",
+    "Lähenesin ajal, mil Sõnumitooja suhtles Qurayshi silmapaistvate juhtidega, lootes juhatust saada.",
+    "Ma ei näe oma silmadega, aga ma otsisin südamega taipamist.",
+    "Mind pandi sel hetkel pahaks ja minust pöörati ära, mitte vihkamisest, vaid tähelepanu hajutamisest.",
+    "Allah ilmutas salme, mis noomivad seda kulmukortsutamist ja austavad minu siirast tulekut.",
+    "Mina olen Abdullah ibn Umm Maktum, pime kaaslane, kelle saabumisel ilmus suura Abasa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Waraqah ibn Nawfal",
+        "Abdullah ibn Umm Maktum, pime kaaslane",
+        "Abu Jahl ibn Hisham",
+        "Mus'ab ibn Umayr"
+      ],
+      "answer": "Abdullah ibn Umm Maktum, pime kaaslane"
+    },
+    "trial": {
+      "label": "Mis oli minu prooviversioon/sündmus?",
+      "options": [
+        "Nõudsin tõendina kuu jagunemist",
+        "Suur kala neelas mind alla, kuna ma oma rahva maha jätsin",
+        "Ma tulin puhastust otsima ajal, mil prohvet oli hõivatud Qurayshi pealikega",
+        "Mul paluti vanglas kuninga unenägu tõlgendada",
+        "Mul kästi ohverdada oma ainus laps"
+      ],
+      "answer": "Ma tulin puhastust otsima ajal, mil prohvet oli hõivatud Qurayshi pealikega"
+    },
+    "location": {
+      "label": "Minu loo põhielement",
+      "options": [
+        "Peegelklaasist palee Sabas",
+        "Tuli, mis valmistati ette ebajumalate purustajaks",
+        "Kaev, kus särk oli valeverega määritud",
+        "Laev ehitati üleujutuse üleelamiseks",
+        "Kuraiši pealike kogu kutsutakse islamisse"
+      ],
+      "answer": "Kuraiši pealike kogu kutsutakse islamisse"
+    },
+    "outcome": {
+      "label": "Mis minu kohta määrati?",
+      "options": [
+        "Allah pani maa minu ja mu aarde minu uhkuse pärast neelama",
+        "Allah uputas mind ja mu armee jagatud merre",
+        "Allah muutis mind ja mu rahva ahvideks hingamispäeva rikkumise pärast",
+        "Allah ilmutas mulle suura Abasat ja prohvet tervitas mind seejärel.",
+        "Allah saatis savikividega linde mu armeed hävitama"
+      ],
+      "answer": "Allah ilmutas mulle suura Abasat ja prohvet tervitas mind seejärel."
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

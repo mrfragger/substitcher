@@ -1,0 +1,61 @@
+{
+  "title": "Il-Ħolma li Bassret id-Destin",
+  "intro": "Immaġina li tirċievi viżjoni ta’ stilel imutu b’rispett, biss biex jiffaċċjaw l-għira ta’ dawk l-eqreb. Mitfugħa fid-dlam u meħuda lejn art imbiegħda, din il-figura qamet mill-jasar biex tagħti pariri lil nazzjon matul snin ta’ abbundanza u ġuħ.",
+  "clues": [
+    "Ġejt imbierek mill-Mulej tiegħi bl-interpretazzjoni tal-ħolm u l-ġrajjiet.",
+    "Kont għira għalija minn ħuti stess, li kkonfoffaw kontrija minħabba l-għira.",
+    "Ġejt mitfugħ fil-fond ta’ bir u iktar tard inbiegħ għal prezz miżer lil vjaġġaturi li jgħaddu minn hemm.",
+    "Irreżistejt it-tentazzjoni fid-dar ta’ sidi fl-Eġittu, billi għażilt il-ħabs minflok id-diżubbidjenza lejn Alla.",
+    "Interpretajt il-ħolm ta’ żewġ sħabi tal-ħabs, u aktar tard il-ħolma ta’ seba’ baqar ħomor mikulin minn seba’ baqar dgħif.",
+    "Ġejt inkarigat mill-imħażen tal-art u fl-aħħar ingħaqadt mal-familja tiegħi li nxteħtu fl-art bi gratitudni."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "Profeta Hud",
+        "Il-Profeta Shu'ayb (Jethro)",
+        "Profeta Yusuf (Ġużeppi)",
+        "Il-Profeta Ayyub (Ġob)",
+        "Il-Profeta Lut (Lot)"
+      ],
+      "answer": "Profeta Yusuf (Ġużeppi)"
+    },
+    "trial": {
+      "label": "Liema Prova Iffaċċjajt?",
+      "options": [
+        "Ittradut minn aħwa u mitfugħ f’bir",
+        "Miċħud l-ilma lil ġemela mirakoluża",
+        "Bnejt arka fost it-twaqqigħ għaċ-ċajt mill-poplu tiegħi",
+        "Mitfugħ f'nar qawwi bla ħsara",
+        "Mibela’ minn ħuta kbira fil-baħar"
+      ],
+      "answer": "Ittradut minn aħwa u mitfugħ f’bir"
+    },
+    "location": {
+      "label": "Liema Element Ewlieni Jimmarka l-Istorja Tiegħi?",
+      "options": [
+        "Nar jaħraq imħejji għall-eżekuzzjoni",
+        "Arka kbira fuq l-ilmijiet tad-dilluvju",
+        "Siġra taqbad ħdejn il-Muntanja Sinaj",
+        "Djar imnaqqxa fil-muntanji f'Al-Hijr",
+        "Bir fond fid-deżert"
+      ],
+      "answer": "Bir fond fid-deżert"
+    },
+    "outcome": {
+      "label": "Kif Intemmet l-Istorja Tiegħi?",
+      "options": [
+        "Salvat minn nar li sar frisk u paċifiku",
+        "Ingħata fejqan wara tbatija u telf twil",
+        "Meqrud b'riħ vjolenti għad-diffikultà",
+        "Fdat bil-maħżen tal-Eġittu u magħqud mill-ġdid mal-familja",
+        "Meħlus mill-baħar waqt li l-Fargħun għereq"
+      ],
+      "answer": "Fdat bil-maħżen tal-Eġittu u magħqud mill-ġdid mal-familja"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

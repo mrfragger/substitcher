@@ -1,0 +1,61 @@
+{
+  "title": "qarkaytoh xongolo",
+  "intro": "Qusubih yooboke awki kacni mogoyut yabbixe wak qaduk yaabak, currik sinna kalalak kee Yallah diini yaybeleeleqeh tanim taswiir. Kallayto kimmir weelol weeloysaanamak xabba haanam salat kee sadaqah fan seeco fan, ta Yallih taama abeyna wagiita marah bohoy cabtah tan astooti quuka. Fooca fanah maaqatta beyaanam kee too qaxmaqaaneh derret tan kinnaane qaddoosaanama.",
+  "clues": [
+    "Obokem abba maleh Yallih amril seehadayti baxih asta kinni.",
+    "Anu qarkaytoh addat yan alaaqah innal yaabeeh, Yalli yeceeh yan wayuh taama abeena kinniyom innih baxxaqisak.",
+    "Anu kitab kee wale kee Tawraat kee Injil barseh suge.",
+    "Anu inti maleelaa kee baraasi dayliseeh, raboyti ugse Yallih idinil.",
+    "Anu kallayto kimmir weelol bicseeh, oson Yallih idinil kimmir yekken.",
+    "Anu Acmad xiqsita yok lakal yamaatu waa farmoyti rufto le xaagu aysixxige."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Anu miyyaay?",
+      "options": [
+        "Jaalut (Goliyaat)",
+        "Nabiyyi Zul-Kifl",
+        "Nabi Saalih",
+        "farmoyti qiisa (qiisa)",
+        "farmoyti Al-yasa (Ilaasha)"
+      ],
+      "answer": "farmoyti qiisa (qiisa)"
+    },
+    "trial": {
+      "label": "Gibbatu/Tekkooka",
+      "options": [
+        "Kaxxa kullumti yanxuqeh suge",
+        "Weeqi catoonuh doonik xisen",
+        "Yallih idinil qarayil yaabeh muqjiza abe.",
+        "Girat qideenih xabca kee amaan le",
+        "Baddi adoytit lih baxsime"
+      ],
+      "answer": "Yallih idinil qarayil yaabeh muqjiza abe."
+    },
+    "location": {
+      "label": "Lafa le liyyitte",
+      "options": [
+        "cararta garbo",
+        "Kallayti kimmir rooci bahte",
+        "Doonik",
+        "dahab ruga",
+        "Baaxoh abeesa tekke taama abeynit"
+      ],
+      "answer": "Kallayti kimmir rooci bahte"
+    },
+    "outcome": {
+      "label": "Xalu",
+      "options": [
+        "Kaxxa ardi angoyyit finqite",
+        "Cankaxi bakaq finqiteh",
+        "Kaxxa weeqi addat culte.",
+        "Kaxxiina ardi yanxuqeh",
+        "Yalla fan ugteyyo, maqidinnon korosul marablin."
+      ],
+      "answer": "Yalla fan ugtey, maqidinnon korosul marablin."
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Jiji Liligeuzwa Kichwa",
+  "intro": "Katika bonde lililojaa ufisadi, mtu mmoja mwaminifu alisimama peke yake dhidi ya wimbi. Akiwa na jukumu la kuita jamii yenye ukaidi irudi kwenye usafi, mtu huyu alikabiliwa na kejeli, vitisho, na uharibifu wa mwisho ukishuka kutoka angani.",
+  "clues": [
+    "Nilitumwa kama mjumbe kwa jamii iliyovuka mipaka yote.",
+    "Niliwaonya watu wangu kuhusu uasherati ambao hakuna taifa lolote lililowahi kuufanya kabla yao.",
+    "Nilitoa mwongozo kwa usafi, lakini watu wangu walinidhihaki na kudai adhabu badala yake.",
+    "Nilimwomba Mwenyezi Mungu msaada dhidi ya watu wangu mafisadi walipotishia kunifukuza.",
+    "Malaika walinijia katika umbo la wageni, nami niliwaogopa kwa sababu ya watu wangu.",
+    "Niliamriwa niondoke usiku na wafuasi wangu, na mawe ya udongo uliookwa yaliwanyeshea wale waliobaki."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Nabii Shuayb",
+        "Nabii Lut",
+        "Nabii Idris",
+        "Nabii Salih",
+        "Nabii Hud"
+      ],
+      "answer": "Nabii Lut"
+    },
+    "trial": {
+      "label": "Uhalifu wa Watu Wangu Ulikuwa Upi?",
+      "options": [
+        "Kumkata ngamia jike wa Mwenyezi Mungu",
+        "Kufanya uasherati wa aibu ambao haukujulikana na taifa lolote hapo awali",
+        "Kujenga minara mirefu kwa kiburi",
+        "Kuabudu ndama wa dhahabu bila kiongozi wao",
+        "Kipimo na uzito wa zuio katika biashara"
+      ],
+      "answer": "Kufanya uasherati wa aibu ambao haukujulikana na taifa lolote hapo awali"
+    },
+    "location": {
+      "label": "Ni Nini Kilichotumwa Dhidi ya Wahalifu?",
+      "options": [
+        "Mafuriko yaliyofunika vilele vya milima",
+        "Mawe ya udongo uliookwa yaliyotiwa alama na Mola wako Mlezi",
+        "Mlipuko mkubwa uliowapata wakati wa mapambazuko",
+        "Ndege wakibeba mawe dhidi ya jeshi lenye tembo",
+        "Kundi la nzige, chawa na vyura"
+      ],
+      "answer": "Mawe ya udongo uliookwa yaliyotiwa alama na Mola wako Mlezi"
+    },
+    "outcome": {
+      "label": "Matokeo Yangu ya Mwisho Yalikuwa Yapi?",
+      "options": [
+        "Nilifufuliwa hai hadi mbinguni",
+        "Nilimezwa na samaki mkubwa kisha nikasamehewa",
+        "Nilitupwa kwenye moto ambao ukawa baridi na salama",
+        "Niliokolewa pamoja na wafuasi wangu isipokuwa mwenzi wangu ambaye aliachwa nyuma",
+        "Nililala pangoni kwa miaka mingi"
+      ],
+      "answer": "Niliokolewa pamoja na wafuasi wangu isipokuwa mwenzi wangu ambaye aliachwa nyuma"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

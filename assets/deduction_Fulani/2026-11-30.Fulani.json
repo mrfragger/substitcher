@@ -1,0 +1,61 @@
+{
+  "title": "Daande ummoraade e Ɓiɗɗo",
+  "intro": "Natal ɓiɗɗo jibinaaɗo ina haala e laaɓal tawa ina jogii juuɗe giɗli, ina fadi laaɓal ina anndina dewal Alla. Gila e mbaydi loopal e mbaadi ndiwri haa e noddaango feewde e juulde e sadak, oo maccuɗo Alla ina jogii maandeeji ɗi accata yiyooɓe ɓee e kulol. Jaaɓru yeeso e udditde sifaa gonɗo caggal ɗeen kaawniiɗe.",
+  "clues": [
+    "Jibinaami mi alaa baaba e yamiroore Alla, ko maande wonande neɗɗaagu.",
+    "Mi haali ko no cukalel e nder 6icfcfo, mi anndini hoore am ko mi maccucfo Alla rokkaama wahyu.",
+    "Mi jannginaama deftere e hikma e Tawreeta e Linjiila.",
+    "Mi sellinii wumɓe e lewlewɓe mi wuurtinii maayɓe e yamiroore Alla.",
+    "Mi fawii loopal e mbaadi colli, ɗi ngonti colli e yamiroore Alla.",
+    "Mi anndinii kabaaru belɗo nulaaɗo garoowo caggal am ina wiyee Ahmadu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hol ko ngonmi?",
+      "options": [
+        "Jalut (Goliyat)",
+        "Annabi Zul-Kifl",
+        "Annabi Saalihu",
+        "Annabi Isa (Iisaa)",
+        "Annabi Al-Yasa (Elisa)"
+      ],
+      "answer": "Annabi Isa (Iisaa)"
+    },
+    "trial": {
+      "label": "Ñaawoore/Kewu",
+      "options": [
+        "Waɗii liɗɗi mawɗi",
+        "Mahi laana ngam daɗde e ilam",
+        "Haali e nder becce, waɗi kaawisaaji e yamiroore Alla",
+        "Werlaama e nder yiite waɗaaɗo cooyɗo e kisal",
+        "Fecci maayo ngoo e sawru"
+      ],
+      "answer": "Haali e nder becce, waɗi kaawisaaji e yamiroore Alla"
+    },
+    "location": {
+      "label": "Elemen keyɗo",
+      "options": [
+        "Buus ɓuuɓɗo",
+        "Colli loope ngaddi nguurndam",
+        "Laana kaa",
+        "Nagge kaŋŋe",
+        "Kaɓirgal ngal wonti mboddi"
+      ],
+      "answer": "Colli loope ngaddi nguurndam"
+    },
+    "outcome": {
+      "label": "Keeɓal",
+      "options": [
+        "Halki ɗum ko yerɓo leydi mawngo",
+        "Halki ɗum ko ɓuuɓol ɓuuɓngol",
+        "Njokkii e ilam mawɗam",
+        "Muuɗi leydi ngam mawnikinaare",
+        "Umminaama e Alla, waraaka, duppaaka leggal bardugal"
+      ],
+      "answer": "Umminaama e Alla, waraaka, duppaaka leggal bardugal"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

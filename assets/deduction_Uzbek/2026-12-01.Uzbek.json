@@ -1,0 +1,61 @@
+{
+  "title": "Vahiyga sabab bo'lgan uzilish",
+  "intro": "Diqqat qudratli va ta'sirchan shaxslarga qaratilgan gavjum yig'ilishda, ko'rinmas izlovchi xotirjamlik bilan yetib keldi, xotirjamlikni orzu qilardi. Avvaliga e'tibordan chetda qolgan bu ruh, maqomdan ko'ra samimiylikni ulug'laydigan ilohiy tuzatishga sabab bo'lardi.",
+  "clues": [
+    "Men poklanish va eslatmadan foyda olish uchun astoydil oldinga chiqdim.",
+    "Men Rasululloh Qurayshning taniqli rahbarlari bilan suhbatlashayotgan paytda yaqinlashdim, yo'l-yo'riq umidida.",
+    "Ko'zlarim bilan ko'ra olmayapman, lekin qalbim bilan idrok izladim.",
+    "O'sha paytda men nafratdan emas, balki chalg'itishdan qovog'imga botgan va yuz o'girgan edim.",
+    "Alloh mening bu qovog'imni so'kib, mening samimiy kelishimga sharaf keltiruvchi oyatlarni nozil qildi.",
+    "Men Abdulloh ibn Ummu Maktumman, Abasa surasining nozil bo'lishiga sabab bo'lgan ko'r sahoba."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Varaqa ibn Navfal",
+        "Abdulloh ibn Ummu Maktum, ko‘r sahoba",
+        "Abu Jahl ibn Hishom",
+        "Mus'ab ibn Umayr"
+      ],
+      "answer": "Abdulloh ibn Ummu Maktum, ko‘r sahoba"
+    },
+    "trial": {
+      "label": "Mening sinovim/hodisam nima edi?",
+      "options": [
+        "Men dalil sifatida oyning ikkiga bo'linishini talab qildim",
+        "Xalqimni tark etganim uchun katta baliq meni yutib yubordi",
+        "Men Payg'ambar Quraysh boshliqlari bilan band bo'lgan paytda poklanish uchun keldim.",
+        "Mendan qamoqdagi shohning tushini ta'birlashimni so'rashdi",
+        "Menga yolg'iz farzandimni qurbon qilish buyurilgan edi"
+      ],
+      "answer": "Men Payg'ambar Quraysh boshliqlari bilan band bo'lgan paytda poklanish uchun keldim."
+    },
+    "location": {
+      "label": "Mening hikoyamning asosiy elementi",
+      "options": [
+        "Sabadagi oynali oynalar saroyi",
+        "Butlarni buzuvchi uchun olov tayyorlandi",
+        "Ko'ylak soxta qonga bo'yalgan quduq",
+        "To'fondan omon qolish uchun qurilgan kema",
+        "Quraysh boshliqlarining Islomga chaqirilishi"
+      ],
+      "answer": "Quraysh boshliqlarining Islomga chaqirilishi"
+    },
+    "outcome": {
+      "label": "Men haqimda nima qaror qilindi?",
+      "options": [
+        "Alloh meni va xazinalarni mag'rurligim uchun yerni yutib yubordi",
+        "Alloh meni va qo'shinimni ikkiga bo'lingan dengizga cho'ktirdi",
+        "Alloh meni va qavmimni shanbani buzganimiz uchun maymunlarga aylantirdi",
+        "Alloh menga Abasa surasini nozil qildi va shundan keyin Payg'ambar meni kutib oldi.",
+        "Alloh mening qo'shinimni yo'q qilish uchun loydan toshlar bilan qushlarni yubordi"
+      ],
+      "answer": "Alloh menga Abasa surasini nozil qildi va shundan keyin Payg'ambar meni kutib oldi."
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

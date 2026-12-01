@@ -1,0 +1,61 @@
+{
+  "title": "Pečeť za jeskyní",
+  "intro": "Představte si důvěryhodnou duši ve městě idolů, známou pro svou poctivost dávno předtím, než přišlo zjevení. Ústup do osamělé jeskyně a pak noční úniková cesta, která změní dějiny. Můžete jmenovat tohoto Alláhova služebníka?",
+  "clues": [
+    "Než ke mně přišlo zjevení, byl jsem mezi svým lidem známý jako důvěryhodný.",
+    "Uchýlil jsem se do jeskyně k uctívání, když na mě sestoupila první slova zjevení.",
+    "Ve svém městě jsem čelil bojkotu, posměchu a zármutku, přesto jsem nadále vzýval jednoho Boha.",
+    "V noci mě odvedli z posvátné mešity do nejvzdálenější mešity a ještě dál.",
+    "V noci jsem se svým společníkem opustil domov a ukryl se v jeskyni, zatímco mě pronásledovatelé hledali.",
+    "Vstoupil jsem do nového města, kde mi Alláh založil komunitu a dokončil mé poslání milosrdenství světům."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Prorok Ísa",
+        "Prorok Mohamed",
+        "Prorok Nuh",
+        "Prorok Ibráhím",
+        "Prorok Músa"
+      ],
+      "answer": "Prorok Mohamed"
+    },
+    "trial": {
+      "label": "Zkušební verze/událost",
+      "options": [
+        "Hidžra do Medíny a založení komunity",
+        "Být spolknut velkou rybou",
+        "Rozdělujíc moře, aby unikli faraonovi",
+        "Stavba archy pro přežití potopy",
+        "Být vhozen do ohně za rozbití modl"
+      ],
+      "answer": "Hidžra do Medíny a založení komunity"
+    },
+    "location": {
+      "label": "Klíčový prvek",
+      "options": [
+        "Planoucí oheň připravený modláři",
+        "Archa postavená na Boží pokyn",
+        "Jeskyně Thawr na cestě migrace",
+        "Hora Sinaj, kde byla přijata Tóra",
+        "Břicho velryby v hlubinách moře"
+      ],
+      "answer": "Jeskyně Thawr na cestě migrace"
+    },
+    "outcome": {
+      "label": "Výsledek",
+      "options": [
+        "Potopa utopila nevěřící a věřící byli zachráněni",
+        "Oheň se na Alláhův příkaz ochladil a utišil",
+        "Velryba propustila svého zajatce po pokání a oslavě",
+        "Moře utopilo faraona a jeho armádu",
+        "Byla založena bezpečná komunita a islám se šířil jako milosrdenství světům"
+      ],
+      "answer": "Byla založena bezpečná komunita a islám se šířil jako milosrdenství světům"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

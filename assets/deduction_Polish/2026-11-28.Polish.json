@@ -1,0 +1,61 @@
+{
+  "title": "Foka za jaskinią",
+  "intro": "Wyobraź sobie zaufaną duszę w mieście bożków, znaną z uczciwości na długo przed objawieniem. Schronienie w samotnej jaskini, a następnie nocna ucieczka, która zmieni historię. Czy potrafisz nazwać tego sługę Allaha?",
+  "clues": [
+    "Zanim doznałem objawienia, uchodziłem za godnego zaufania wśród swego ludu.",
+    "Udałem się do jaskini, aby oddać cześć Bogu, gdy nagle doznałem pierwszych słów objawienia.",
+    "W moim mieście spotkałam się z bojkotem, drwinami i żalem, ale nadal modliłam się do jedynego Boga.",
+    "Nocą zabrano mnie ze świętego meczetu do najdalszego meczetu i jeszcze dalej.",
+    "Wyszedłem z domu nocą z moim towarzyszem i schroniłem się w jaskini, podczas gdy pościg nas przeszukiwał.",
+    "Wkroczyłem do nowego miasta, w którym Allah ustanowił dla mnie wspólnotę i wypełnił moją misję jako miłosierdzie dla światów."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Prorok Isa",
+        "Prorok Mahomet",
+        "Prorok Noh",
+        "Prorok Ibrahim",
+        "Prorok Musa"
+      ],
+      "answer": "Prorok Mahomet"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Hidżra do Medyny i założenie wspólnoty",
+        "Połknięty przez wielką rybę",
+        "Rozstąpienie się morza, aby uciec przed faraonem",
+        "Budowa Arki, która przetrwała Potop",
+        "Wrzucenie w ogień za niszczenie bożków"
+      ],
+      "answer": "Hidżra do Medyny i założenie wspólnoty"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Płonący ogień przygotowany przez bałwochwalców",
+        "Arka zbudowana według boskiego polecenia",
+        "Jaskinia Thawr w podróży migracji",
+        "Góra Synaj, gdzie otrzymano Torę",
+        "Brzuch wieloryba w głębinach morskich"
+      ],
+      "answer": "Jaskinia Thawr w podróży migracji"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Potop zatopił niewiernych, a wierzący zostali uratowani",
+        "Ogień stał się chłodny i spokojny na rozkaz Allaha",
+        "Wieloryb uwolnił swojego jeńca po pokucie i uwielbieniu",
+        "Morze zatopiło faraona i jego armię",
+        "Powstała bezpieczna społeczność, a islam rozprzestrzenił się jako miłosierdzie dla świata"
+      ],
+      "answer": "Powstała bezpieczna społeczność, a islam rozprzestrzenił się jako miłosierdzie dla świata"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

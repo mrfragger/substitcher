@@ -1,0 +1,61 @@
+{
+  "title": "Hlas z kolébky",
+  "intro": "Představte si novorozeně, které v milující náručí mluví jasně, brání nevinnost a hlásá oddanost Alláhovi. Od tvarování hlíny do podoby ptáka až po volání k modlitbě a charitě, tento Alláhův služebník nese znamení, která zanechávají přihlížející v úžasu. Vykročte vpřed a odhalte identitu těchto zázraků.",
+  "clues": [
+    "Narodil jsem se bez otce na Alláhův příkaz, jako znamení pro lidstvo.",
+    "Mluvil jsem jako nemluvně v kolébce a prohlašoval jsem se za služebníka Alláha, kterému bylo dané zjevení.",
+    "Byl jsem učen Knize a moudrosti, Tóře a evangeliu.",
+    "S Alláhovým dovolením jsem uzdravoval slepé a malomocné a křísil mrtvé.",
+    "Z hlíny jsem vytvaroval ptáky a oni se s Alláhovým dovolením stali ptáky.",
+    "Oznámil jsem radostnou zvěst o posla jménem Ahmad, který má přijít za mnou."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Džalut (Goliáš)",
+        "Prorok Zul-Kifl",
+        "Prorok Sálih",
+        "Prorok Ísa (Ježíš)",
+        "Prorok Al-Yása (Eliša)"
+      ],
+      "answer": "Prorok Ísa (Ježíš)"
+    },
+    "trial": {
+      "label": "Zkušební verze/událost",
+      "options": [
+        "Byl spolknut velkou rybou",
+        "Postavili archu, aby přežili potopu",
+        "Mluvil v kolébce a s Alláhovým svolením konal zázraky",
+        "Byl vhozen do ohně, ochladil a udělal bezpečným",
+        "Rozdělil moře holí"
+      ],
+      "answer": "Mluvil v kolébce a s Alláhovým svolením konal zázraky"
+    },
+    "location": {
+      "label": "Klíčový prvek",
+      "options": [
+        "Hořící keř",
+        "Hliněné ptáky přivedené k životu",
+        "Archa",
+        "Zlaté tele",
+        "Hůl, která se stala hadem"
+      ],
+      "answer": "Hliněné ptáky přivedené k životu"
+    },
+    "outcome": {
+      "label": "Výsledek",
+      "options": [
+        "Zničeno silným zemětřesením",
+        "Zničeno hromovým výbuchem",
+        "Utopený ve velké povodni",
+        "Pohlceni zemí pro hrdost",
+        "Vzkříšen k Alláhovi, ani zabit, ani ukřižován"
+      ],
+      "answer": "Vzkříšen k Alláhovi, ani zabit, ani ukřižován"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

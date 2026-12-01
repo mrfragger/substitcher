@@ -1,0 +1,61 @@
+{
+  "title": "Iphupho Elabikezela Ikusasa",
+  "intro": "Cabanga nje uthola umbono wezinkanyezi zikhothama ngenhlonipho, kodwa ubhekene nomona ovela kulabo abaseduze. Lapho ephonswa ebumnyameni futhi eyiswa ezweni elikude, lo muntu wavuka ekuthunjweni ukuze acebise isizwe ngeminyaka yenala nendlala.",
+  "clues": [
+    "Ngabusiswa yiNkosi yami ngencazelo yamaphupho nemicimbi.",
+    "Nganginomona ngabafowethu, ababengiceba ngenxa yomona.",
+    "Ngaphonswa ekujuleni komthombo futhi kamuva ngathengiswa ngentengo encane kubahambi abadlulayo.",
+    "Ngamelana nesilingo endlini yenkosi yami eGibhithe, ngakhetha ijele kunokungalaleli uNkulunkulu.",
+    "Ngachaza amaphupho abantu ababili ababesejele, kamuva ngachaza iphupho lezinkomo eziyisikhombisa ezikhuluphele ezidliwe yizinkomo eziyisikhombisa ezityebile.",
+    "Ngabekwa ukuba ngiphathe izimpahla zokugcina impahla futhi ekugcineni ngahlangana nomndeni wami owakhothama ngokubonga."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ngingubani mina?",
+      "options": [
+        "Umprofethi uHud",
+        "Umprofethi uShu'ayb (uJethro)",
+        "Umprofethi uYusuf (uJosefa)",
+        "Umprofethi u-Ayyub (uJobe)",
+        "Umprofethi uLut (uLoti)"
+      ],
+      "answer": "Umprofethi uYusuf (uJosefa)"
+    },
+    "trial": {
+      "label": "Ngibhekene Naluphi Uvivinyo?",
+      "options": [
+        "Wakhashelwa abazalwane futhi waphonswa emthonjeni",
+        "Ukunqatshelwa amanzi ekameleni eliyisimangaliso",
+        "Ngakha umkhumbi phakathi kokugconwa ngabantu bami",
+        "Waphonswa emlilweni ovuthayo engalimalanga",
+        "Kugwinywe yinhlanzi enkulu olwandle"
+      ],
+      "answer": "Wakhashelwa abazalwane futhi waphonswa emthonjeni"
+    },
+    "location": {
+      "label": "Yisiphi Isici Esiyinhloko Esiphawula Indaba Yami?",
+      "options": [
+        "Umlilo ovuthayo olungiselelwe ukubulawa",
+        "Umkhumbi omkhulu phezu kwamanzi kazamcolo",
+        "Isihlahla esivuthayo eNtabeni iSinayi",
+        "Izindlu zasezintabeni eziqoshiwe e-Al-Hijr",
+        "Umthombo ojulile ehlane"
+      ],
+      "answer": "Umthombo ojulile ehlane"
+    },
+    "outcome": {
+      "label": "Indaba Yami Yaphetha Kanjani?",
+      "options": [
+        "Ngisindiswe emlilweni owaba nokuthula futhi wapholile",
+        "Kunikezwe ukuphulukiswa ngemva kokuhlupheka isikhathi eside nokulahlekelwa",
+        "Wabhujiswa ngomoya onamandla ngenxa yokungalaleli",
+        "Waphathiswa izimpahla zokugcina impahla zaseGibhithe futhi wahlangana nomndeni wakhe",
+        "Wasindiswa olwandle ngesikhathi uFaro eminza"
+      ],
+      "answer": "Waphathiswa izimpahla zokugcina impahla zaseGibhithe futhi wahlangana nomndeni wakhe"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Ukatizaji Uliopata Ufunuo",
+  "intro": "Katika mkusanyiko uliojaa watu ambapo umakini ulilenga wenye nguvu na ushawishi, mtafutaji asiyeonekana alifika kimya kimya, akitamani ukumbusho. Ikiwa mwanzoni hakuzingatiwa, roho hii ingekuwa sababu ya marekebisho ya kimungu ambayo yangeheshimu uaminifu kuliko hadhi.",
+  "clues": [
+    "Nilijitokeza kwa bidii, nikitafuta kutakaswa na kunufaika na ukumbusho huo.",
+    "Nilimkaribia Mtume alipokuwa akishughulika na viongozi mashuhuri wa Quraysh, nikitarajia mwongozo.",
+    "Siwezi kuona kwa macho yangu, lakini nilitafuta ufahamu kwa moyo wangu.",
+    "Nilikasirika na kugeuzwa wakati huo, si kwa sababu ya chuki bali kwa sababu ya kuvurugika mawazo.",
+    "Mwenyezi Mungu alifunua mistari inayokemea kwamba nimekunja uso na kuheshimu kuja kwangu kwa dhati.",
+    "Mimi ni Abdullah ibn Umm Maktum, sahaba kipofu ambaye kufika kwake kulisababisha Surah Abasa kufichuliwa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Waraqah ibn Nawfal",
+        "Abdullah ibn Umm Maktum, Sahaba Kipofu",
+        "Abu Jahl ibn Hisham",
+        "Mus'ab ibn Umayr"
+      ],
+      "answer": "Abdullah ibn Umm Maktum, Sahaba Kipofu"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio Langu Lilikuwa Nini?",
+      "options": [
+        "Nilidai kupasuka kwa mwezi kama uthibitisho",
+        "Nilimezwa na samaki mkubwa kwa kuwaacha watu wangu",
+        "Nilikuja kutafuta utakaso wakati Mtume alikuwa akishughulika na wakuu wa Quraysh",
+        "Niliulizwa kutafsiri ndoto ya mfalme gerezani",
+        "Niliamriwa kumtoa kafara mtoto wangu wa pekee"
+      ],
+      "answer": "Nilikuja kutafuta utakaso wakati Mtume alikuwa akishughulika na wakuu wa Quraysh"
+    },
+    "location": {
+      "label": "Kipengele Muhimu cha Hadithi Yangu",
+      "options": [
+        "Jumba la kioo lenye kioo huko Saba",
+        "Moto ulioandaliwa kwa ajili ya mvunjaji wa sanamu",
+        "Kisima ambapo shati lilikuwa limepakwa damu bandia",
+        "Safina iliyojengwa ili kuokoka gharika",
+        "Mkutano wa wakuu wa Quraysh wakiitwa kwenye Uislamu"
+      ],
+      "answer": "Mkutano wa wakuu wa Quraysh wakiitwa kwenye Uislamu"
+    },
+    "outcome": {
+      "label": "Ni Nini Kilichoamriwa Kuhusu Mimi?",
+      "options": [
+        "Mwenyezi Mungu alisababisha ardhi inimeze mimi na hazina yangu kwa ajili ya fahari yangu",
+        "Mwenyezi Mungu alinizamisha mimi na jeshi langu katika bahari iliyogawanyika",
+        "Mwenyezi Mungu alinigeuza mimi na watu wangu kuwa nyani kwa kuvunja Sabato",
+        "Mwenyezi Mungu aliteremsha Surah Abasa akiniheshimu na Mtume akanikaribisha baada ya hapo.",
+        "Mwenyezi Mungu alituma ndege na mawe ya udongo ili kuharibu jeshi langu"
+      ],
+      "answer": "Mwenyezi Mungu aliteremsha Surah Abasa akiniheshimu na Mtume akanikaribisha baada ya hapo"
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

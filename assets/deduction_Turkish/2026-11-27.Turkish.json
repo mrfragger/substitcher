@@ -1,0 +1,61 @@
+{
+  "title": "Şehir Altüst Oldu",
+  "intro": "Yozlaşmanın kol gezdiği bir vadide, sadık bir ruh tek başına akıntıya karşı durdu. Asi bir topluluğu yeniden saflığa döndürmekle görevlendirilen bu kişi, alaylara, tehditlere ve gökyüzünden inen nihai yıkıma maruz kaldı.",
+  "clues": [
+    "Ben, tüm sınırları aşan bir topluluğa elçi olarak gönderildim.",
+    "Halkımı, onlardan önce hiçbir milletin işlemediği bir ahlaksızlık konusunda uyardım.",
+    "Ben temizlik konusunda rehberlik teklif ettim, ama halkım benimle alay etti ve bunun yerine cezalandırılmamı istedi.",
+    "Yolsuzluk yapan halkım beni kovmakla tehdit edince Allah'tan yardım diledim.",
+    "Melekler bana misafir kılığında geldiler ve halkım yüzünden onlar için endişelendim.",
+    "Bana ve adamlarıma geceleyin ayrılmam emredildi ve geride kalanların üzerine pişmiş kilden taşlar yağdı."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Peygamber Şuayb",
+        "Peygamber Lut",
+        "Peygamber İdris",
+        "Peygamber Salih",
+        "Peygamber Hud"
+      ],
+      "answer": "Peygamber Lut"
+    },
+    "trial": {
+      "label": "Halkımın suçu neydi?",
+      "options": [
+        "Allah'ın dişi devesinin bacaklarını sakatlamak",
+        "Daha önce hiçbir ulusun yapmadığı utanç verici bir ahlaksızlık işlemek",
+        "Kibir yüzünden yüksek kuleler inşa etmek",
+        "Liderlerinin yokluğunda altın buzağıya tapınmak",
+        "Ticarette vergi ve ağırlık sınırlaması"
+      ],
+      "answer": "Daha önce hiçbir ulusun yapmadığı utanç verici bir ahlaksızlık işlemek"
+    },
+    "location": {
+      "label": "Suçlulara Karşı Ne Gönderildi?",
+      "options": [
+        "Dağların zirvelerini kaplayan bir sel",
+        "Rabbin tarafından işaretlenmiş pişmiş kilden taşlar.",
+        "Gün doğarken onları yakalayan müthiş bir patlama.",
+        "Fil ordusuna karşı taş taşıyan kuşlar",
+        "Çekirge, bit ve kurbağalardan oluşan bir sürü."
+      ],
+      "answer": "Rabbin tarafından işaretlenmiş pişmiş kilden taşlar."
+    },
+    "outcome": {
+      "label": "Nihai sonucum ne oldu?",
+      "options": [
+        "Ben diri diri göklere yükseltildim.",
+        "Büyük bir balık tarafından yutuldum, sonra da affedildim.",
+        "Soğuyup güvenli hale gelen bir ateşin içine atıldım.",
+        "Eşim hariç, ben ve takipçilerim kurtulduk; eşim geride kaldı.",
+        "Uzun yıllar bir mağarada uyudum."
+      ],
+      "answer": "Eşim hariç, ben ve takipçilerim kurtulduk; eşim geride kaldı."
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

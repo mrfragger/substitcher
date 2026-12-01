@@ -1,0 +1,61 @@
+{
+  "title": "Tiếng nói từ chiếc nôi",
+  "intro": "Hãy hình dung một em bé sơ sinh đang nói chuyện rõ ràng trong vòng tay yêu thương, bảo vệ sự ngây thơ và tuyên xưng lòng sùng kính đối với Allah. Từ việc nặn đất sét thành hình chim đến việc kêu gọi cầu nguyện và làm từ thiện, người tôi tớ của Allah này mang những dấu hiệu khiến người xem phải kinh ngạc. Hãy bước tới và khám phá danh tính đằng sau những điều kỳ diệu này.",
+  "clues": [
+    "Tôi sinh ra không có cha theo lệnh của Allah, như một dấu hiệu cho nhân loại.",
+    "Tôi đã nói khi còn là một đứa trẻ sơ sinh nằm trong nôi, tự xưng mình là tôi tớ của Allah được mặc khải.",
+    "Tôi được dạy về Kinh sách, về sự khôn ngoan, về Torah và về Phúc Âm.",
+    "Tôi đã chữa lành người mù và người mắc bệnh phong, và làm cho người chết sống lại theo sự cho phép của Allah.",
+    "Tôi nặn đất sét thành hình chim và chúng đã trở thành chim nhờ sự cho phép của Allah.",
+    "Tôi loan báo tin vui về một sứ giả sẽ đến sau tôi, tên là Ahmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tôi là ai?",
+      "options": [
+        "Jalut (Goliath)",
+        "Tiên tri Dhul-Kifl",
+        "Tiên tri Salih",
+        "Tiên tri Isa (Jesus)",
+        "Tiên tri Al-Yasa (Elisha)"
+      ],
+      "answer": "Tiên tri Isa (Jesus)"
+    },
+    "trial": {
+      "label": "Thử nghiệm/Sự kiện",
+      "options": [
+        "Bị một con cá lớn nuốt chửng",
+        "Đóng một chiếc thuyền để sống sót qua trận lụt",
+        "Biết nói từ khi còn nằm nôi và thực hiện những phép màu theo sự cho phép của Allah.",
+        "Bị ném vào ngọn lửa đã được làm nguội và an toàn.",
+        "Rẽ biển bằng cây gậy."
+      ],
+      "answer": "Biết nói từ khi còn nằm nôi và thực hiện những phép màu theo sự cho phép của Allah."
+    },
+    "location": {
+      "label": "Yếu tố chính",
+      "options": [
+        "Bụi cây bốc cháy",
+        "Những chú chim đất sét được thổi hồn sống động.",
+        "Con tàu Noah",
+        "Con bê vàng",
+        "Cây gậy biến thành con rắn"
+      ],
+      "answer": "Những chú chim đất sét được thổi hồn sống động."
+    },
+    "outcome": {
+      "label": "Kết quả",
+      "options": [
+        "Bị phá hủy bởi một trận động đất mạnh",
+        "Bị phá hủy bởi một vụ nổ kinh hoàng",
+        "Chết đuối trong trận đại hồng thủy",
+        "Bị đất nuốt chửng vì kiêu hãnh",
+        "Được đưa lên với Allah, không bị giết cũng không bị đóng đinh."
+      ],
+      "answer": "Được đưa lên với Allah, không bị giết cũng không bị đóng đinh."
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

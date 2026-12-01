@@ -1,0 +1,61 @@
+{
+  "title": "L'interruzione che ha portato alla rivelazione",
+  "intro": "In un affollato raduno dove l'attenzione era concentrata sui potenti e sugli influenti, un cercatore invisibile giunse silenziosamente, desideroso di essere ricordato. Inizialmente ignorata, quest'anima sarebbe diventata la ragione di una correzione divina che avrebbe onorato la sincerità al di sopra dello status.",
+  "clues": [
+    "Mi sono fatto avanti con sincerità, cercando di purificarmi e di trarre beneficio da questo monito.",
+    "Mi sono avvicinato mentre il Messaggero era impegnato in un colloquio con importanti leader dei Quraysh, sperando di ricevere una guida.",
+    "Non posso vedere con gli occhi, ma ho cercato la comprensione con il cuore.",
+    "In quel momento fui guardato con disapprovazione e mi voltarono le spalle, non per odio ma per distrazione.",
+    "Allah ha rivelato versetti che rimproverano quel cipiglio e onorano la mia sincera venuta.",
+    "Io sono Abdullah ibn Umm Maktum, il compagno cieco il cui arrivo ha portato alla rivelazione della Sura Abasa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Waraqah ibn Nawfal",
+        "Abdullah ibn Umm Maktum, il compagno cieco",
+        "Abu Jahl ibn Hisham",
+        "Mus'ab ibn Umayr"
+      ],
+      "answer": "Abdullah ibn Umm Maktum, il compagno cieco"
+    },
+    "trial": {
+      "label": "Qual era la mia prova/evento?",
+      "options": [
+        "Ho richiesto la divisione della luna come prova",
+        "Sono stato inghiottito da un grande pesce per aver abbandonato il mio popolo",
+        "Sono venuto in cerca di purificazione mentre il Profeta era impegnato con i capi dei Quraysh",
+        "Mi è stato chiesto di interpretare il sogno del re in prigione",
+        "Mi è stato ordinato di sacrificare il mio unico figlio"
+      ],
+      "answer": "Sono venuto in cerca di purificazione mentre il Profeta era impegnato con i capi dei Quraysh"
+    },
+    "location": {
+      "label": "Elemento chiave della mia storia",
+      "options": [
+        "Il palazzo degli specchi a Saba",
+        "Il fuoco preparato per la distruzione degli idoli",
+        "Il pozzo dove una camicia era macchiata di sangue finto",
+        "L'Arca costruita per sopravvivere al diluvio",
+        "L'assemblea dei capi dei Quraysh viene chiamata all'Islam"
+      ],
+      "answer": "L'assemblea dei capi dei Quraysh viene chiamata all'Islam"
+    },
+    "outcome": {
+      "label": "Cosa è stato decretato riguardo a me?",
+      "options": [
+        "Allah ha fatto sì che la terra mi inghiottisse, insieme al mio tesoro, a causa della mia superbia.",
+        "Allah ha fatto annegare me e il mio esercito nel mare diviso",
+        "Allah ha trasformato me e il mio popolo in scimmie per aver violato il sabato.",
+        "Allah ha rivelato la Sura Abasa in mio onore e il Profeta mi ha accolto in seguito",
+        "Allah ha mandato uccelli con pietre d'argilla per distruggere il mio esercito"
+      ],
+      "answer": "Allah ha rivelato la Sura Abasa in mio onore e il Profeta mi ha accolto in seguito"
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

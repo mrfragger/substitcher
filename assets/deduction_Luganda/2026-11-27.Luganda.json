@@ -1,0 +1,61 @@
+{
+  "title": "Ekibuga Kikyuse",
+  "intro": "Mu kiwonvu ekyali kijjudde obuli bw’enguzi, emmeeme emu omwesigwa yayimirira yokka ng’evuganya n’omuyaga. Olw’okuweebwa omulimu gw’okuyita ekitundu ekijeemera okudda mu bulongoofu, ffiga eno yayolekagana n’okusekererwa, okutiisibwatiisibwa, n’okuzikirizibwa okw’enkomerero nga bakka okuva mu bbanga.",
+  "clues": [
+    "Nasindikibwa ng’omubaka mu kitundu ekyasukkulumye ku nsalo zonna.",
+    "Nnalabula abantu bange ku mpisa ez’obugwenyufu nga tewali ggwanga lyonna lyali likoze.",
+    "Nawa obulagirizi mu bulongoofu, naye abantu bange ne bansekerera era ne basaba okubonerezebwa mu kifo ky’ekyo.",
+    "Nasaba Allah abayambe ku bantu bange abalya enguzi bwe bantiisatiisa okungoba.",
+    "Bamalayika bajja gye ndi mu ngeri y’abagenyi, ne mbatya olw’abantu bange.",
+    "Nalagirwa okugenda ekiro n’abagoberezi bange, era amayinja ag’ebbumba eryafumbibwa ne gatonnya ku abo abasigadde emabega."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nze Ani?",
+      "options": [
+        "Nabbi Shuayb",
+        "Nabbi Lut",
+        "Nabbi Idris",
+        "Nabbi Salih",
+        "Nabbi Hud"
+      ],
+      "answer": "Nabbi Lut"
+    },
+    "trial": {
+      "label": "Omusango Gwa Bantu Bange Gwaali Ki?",
+      "options": [
+        "Okusiba eŋŋamira enkazi eya Allah",
+        "Okukola ebikolwa eby’obugwenyufu ebiswaza nga eggwanga lyonna lye litamanyidde ddala",
+        "Okuzimba eminaala egy’ekika ekya waggulu olw’amalala",
+        "Okusinza ennyana eya zaabu nga omukulembeze waabwe taliiwo",
+        "Okuziyiza ekipimo n’obuzito mu by’obusuubuzi"
+      ],
+      "answer": "Okukola ebikolwa eby’obugwenyufu ebiswaza nga eggwanga lyonna lye litamanyidde ddala"
+    },
+    "location": {
+      "label": "Kiki Ekyasindikibwa Ku Bamenyi b’amateeka?",
+      "options": [
+        "Amataba agaabikka ku ntikko z’ensozi",
+        "Amayinja ag’ebbumba erifumbiddwa nga Mukama wo yamussaako akabonero",
+        "Okubwatuka okw’amaanyi okwabakwata ng’enjuba evuddeyo",
+        "Ebinyonyi nga bitisse amayinja nga bikuba eggye eririko enjovu",
+        "Ekibinja ky’enzige, enkwale n’ebikere"
+      ],
+      "answer": "Amayinja ag’ebbumba erifumbiddwa nga Mukama wo yassaako akabonero"
+    },
+    "outcome": {
+      "label": "Kiki Ekyasembayo Okuvaamu?",
+      "options": [
+        "Nnazuukizibwa nga ndi mulamu okutuuka mu ggulu",
+        "Namira ekyennyanja ekinene olwo ne nsonyiwa",
+        "Nasuulibwa mu muliro ogwafuuka ennyogovu era nga tegulina bulabe",
+        "Nalokoka n’abagoberezi bange okuggyako munnange eyasigala emabega",
+        "Nnasula mu mpuku okumala emyaka mingi"
+      ],
+      "answer": "Nalokoka n’abagoberezi bange okuggyako munnange eyasigala emabega"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Hüljes koopa taga",
+  "intro": "Kujutage ette usaldusväärset hinge ebajumalate linnas, mis oli tuntud oma aususe poolest juba ammu enne ilmutust. Ta taandub üksildasse koopasse ja seejärel öisele põgenemisretkele, mis muudab ajalugu. Kas saate nimetada selle Allahi teenri?",
+  "clues": [
+    "Enne ilmutuse saabumist tunti mind oma rahva seas usaldusväärse mehena.",
+    "Kui esimesed ilmutuse sõnad minu peale langesid, taandusin ma koopasse jumalateenistusele.",
+    "Oma linnas kohtasin boikotti, pilkamist ja leina, kuid jätkasin siiski ühe Jumala poole pöördumist.",
+    "Öösel viidi mind pühast mošeest kõige kaugemasse mošeesse ja kaugemalegi.",
+    "Lahkusin öösel koos kaaslasega kodust ja peitsin end koopasse, samal ajal kui jälitajad mind otsisid.",
+    "Sisenesin uude linna, kus Allah rajas mulle kogukonna ja viis lõpule oma missiooni maailmadele halastuseks."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Prohvet Isa",
+        "Prohvet Muhamed",
+        "Prohvet Noa",
+        "Prohvet Ibrahim",
+        "Prohvet Musa"
+      ],
+      "answer": "Prohvet Muhamed"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Hijra Mediinasse ja kogukonna rajamine",
+        "Suure kala poolt alla neelatud",
+        "Mere lõhestamine vaarao põgenemiseks",
+        "Laeva ehitamine veeuputuse üleelamiseks",
+        "Tulle visatud ebajumalate purustamise eest"
+      ],
+      "answer": "Hijra Mediinasse ja kogukonna rajamine"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Ebajumalakummardajate valmistatud lõõmav tuli",
+        "Jumaliku juhise järgi ehitatud laev",
+        "Thawri koobas rändeteel",
+        "Siinai mägi, kus Toorat vastu võeti",
+        "Vaala kõht mere sügavustes"
+      ],
+      "answer": "Thawri koobas rändeteel"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Veeuputus uputas uskmatud ja usklikud päästeti",
+        "Allahi käsul muutus tuli jahedaks ja rahulikuks",
+        "Vaal vabastas oma vangi pärast meeleparandust ja ülistamist",
+        "Meri uputas vaarao ja tema armee",
+        "Rajati turvaline kogukond ja islam levis halastusena maailmale"
+      ],
+      "answer": "Rajati turvaline kogukond ja islam levis halastusena maailmale"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Byen vendt på hovedet",
+  "intro": "I en dal gennemsyret af korruption stod en trofast sjæl alene mod strømmen. Denne skikkelse, der havde til opgave at kalde et trodsigt samfund tilbage til renhed, stod over for hån, trusler og ultimativ ødelæggelse, der dale ned fra himlen.",
+  "clues": [
+    "Jeg blev sendt som budbringer til et samfund, der overskred alle grænser.",
+    "Jeg advarede mit folk om en umoral, som ingen nation før dem havde begået.",
+    "Jeg tilbød vejledning i renhed, men mit folk hånede mig og krævede straf i stedet.",
+    "Jeg bad til Allah om hjælp mod mit korrupte folk, da de truede med at udvise mig.",
+    "Engle kom til mig i skikkelse af gæster, og jeg frygtede for dem på grund af mit folk.",
+    "Jeg fik befaling om at tage afsted om natten med mine følgere, og sten af ​​brændt ler regnede over dem, der var tilbage."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Profeten Shuayb",
+        "Profeten Lut",
+        "Profeten Idris",
+        "Profeten Salih",
+        "Profeten Hud"
+      ],
+      "answer": "Profeten Lut"
+    },
+    "trial": {
+      "label": "Hvad var mit folks forbrydelse?",
+      "options": [
+        "At skære forsæderne over Allahs hunkamel",
+        "At begå skammelig umoral, ukendt for nogen nation før",
+        "Bygger høje tårne ​​af arrogance",
+        "Tilbeder guldkalven i deres leders fravær",
+        "Kildebeholdningsmål og -vægt i handel"
+      ],
+      "answer": "At begå skammelig umoral, ukendt for nogen nation før"
+    },
+    "location": {
+      "label": "Hvad blev sendt mod overtræderne?",
+      "options": [
+        "En oversvømmelse, der dækkede bjergtoppene",
+        "Sten af ​​brændt ler, markeret af din Herre",
+        "En voldsom vindstød, der greb dem ved solopgang",
+        "Fugle, der bærer sten mod en hær med elefanter",
+        "En sværm af græshopper, lus og frøer"
+      ],
+      "answer": "Sten af ​​brændt ler, markeret af din Herre"
+    },
+    "outcome": {
+      "label": "Hvad var mit endelige resultat?",
+      "options": [
+        "Jeg blev levende oprejst til himlen",
+        "Jeg blev slugt af en stor fisk og derefter tilgivet",
+        "Jeg blev kastet ind i ilden, der blev kølig og sikker",
+        "Jeg blev frelst med mine følgere, undtagen min ægtefælle, som blev efterladt",
+        "Jeg sov i en hule i mange år"
+      ],
+      "answer": "Jeg blev frelst med mine følgere, undtagen min ægtefælle, som blev efterladt"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

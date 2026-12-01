@@ -1,0 +1,61 @@
+{
+  "title": "A Voz do Berce",
+  "intro": "Imaxina un recén nacido falando con claridade mentres o tecen nos seus brazos amorosos, defendendo a inocencia e proclamando a devoción a Alá. Desde dar forma a arxila para darlle forma a un paxaro ata chamar á oración e á caridade, este servo de Alá leva sinais que deixan abraiados aos espectadores. Dá un paso adiante e descobre a identidade que se agocha tras estas marabillas.",
+  "clues": [
+    "Nacín sen pai por orde de Alá, como sinal para a humanidade.",
+    "Falei como un neno no berce, declarándome servo de Alá ao que se lle deu a revelación.",
+    "Ensináronme o Libro, a sabedoría, a Torá e o Evanxeo.",
+    "Curei cegos e leprosos e resucitei mortos co permiso de Alá.",
+    "Modelei arxila en forma de paxaros e convertéronse en paxaros co permiso de Alá.",
+    "Anunciei a boa nova dun mensaxeiro que viría despois de min chamado Ahmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quen son eu?",
+      "options": [
+        "Jalut (Goliat)",
+        "Profeta Dhul-Kifl",
+        "Profeta Salih",
+        "Profeta Isa (Xesús)",
+        "Profeta Al-Yasa (Eliseo)"
+      ],
+      "answer": "Profeta Isa (Xesús)"
+    },
+    "trial": {
+      "label": "Proba/Evento",
+      "options": [
+        "Foi tragado por un gran peixe",
+        "Construíu unha arca para sobrevivir ao diluvio",
+        "Falou no berce e realizou milagres co permiso de Alá",
+        "Foi lanzado a un lume que se fixo fresco e seguro",
+        "Separou o mar cun bastón"
+      ],
+      "answer": "Falou no berce e realizou milagres co permiso de Alá"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "A Sarza Ardente",
+        "Paxaros de barro que cobraron vida",
+        "A Arca",
+        "O Becerro de Ouro",
+        "O bastón que se converteu nunha serpe"
+      ],
+      "answer": "Paxaros de barro que cobraron vida"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Destruído por un forte terremoto",
+        "Destruído por unha explosión atronadora",
+        "Afogado na gran inundación",
+        "Tragado pola terra por orgullo",
+        "Elevado a Alá, nin morto nin crucificado"
+      ],
+      "answer": "Elevado a Alá, nin morto nin crucificado"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

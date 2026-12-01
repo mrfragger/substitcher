@@ -1,0 +1,61 @@
+{
+  "title": "Linn pööras pea peale",
+  "intro": "Korruptsioonist läbi imbunud orus seisis üks ustav hing vastuvoolule. Ülesandeks saanud kutsuda trotslik kogukond tagasi puhtuse teele, seisis see tegelane silmitsi pilkamise, ähvarduste ja taevast alla langeva lõpliku hävinguga.",
+  "clues": [
+    "Mind saadeti sõnumitoojana kogukonda, mis ületas kõik piirid.",
+    "Ma hoiatasin oma rahvast ebamoraalsuse eest, mida ükski rahvas enne neid polnud toime pannud.",
+    "Pakkusin puhtuse juhatust, aga mu rahvas pilkas mind ja nõudis hoopis karistust.",
+    "Palusin Allahilt abi oma korrumpeerunud rahva vastu, kui nad ähvardasid mind välja visata.",
+    "Inglid tulid minu juurde külaliste kujul ja ma kartsin nende pärast oma rahva pärast.",
+    "Mul kästi öösel koos oma järgijatega lahkuda ja mahajäänute peale sadas põletatud savist kive."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Prohvet Shuayb",
+        "Prohvet Lut",
+        "Prohvet Idris",
+        "Prohvet Salih",
+        "Prohvet Hud"
+      ],
+      "answer": "Prohvet Lut"
+    },
+    "trial": {
+      "label": "Mis oli minu rahva kuritegu?",
+      "options": [
+        "Allahi emase kaameli kintsud",
+        "Häbiväärse ebamoraalsuse toimepanemine, mida ükski rahvas varem ei tundnud",
+        "Kõrgete tornide ehitamine ülbusest",
+        "Kuldvasika kummardamine oma juhi puudumisel",
+        "Kinnipeetava mõõdu ja kaalu kaubanduses"
+      ],
+      "answer": "Häbiväärse ebamoraalsuse toimepanemine, mida ükski rahvas varem ei tundnud"
+    },
+    "location": {
+      "label": "Mis saadeti üleastujate vastu?",
+      "options": [
+        "Üleujutus, mis kattis mäetippe",
+        "Teie Issanda poolt märgistatud küpsetatud savikivid",
+        "Võimas plahvatus, mis haaras nad päikesetõusul",
+        "Linnud kannavad kive elevantidest koosneva armee vastu",
+        "Rohutirtsude, täide ja konnade parv"
+      ],
+      "answer": "Teie Issanda poolt märgistatud küpsetatud savikivid"
+    },
+    "outcome": {
+      "label": "Mis oli minu lõpptulemus?",
+      "options": [
+        "Mind äratati ellu taevasse",
+        "Mind neelas alla suur kala ja siis andestati",
+        "Mind visati tulle, mis muutus jahedaks ja turvaliseks",
+        "Mind päästeti koos oma järgijatega, välja arvatud mu abikaasa, kes jäi maha",
+        "Magasin aastaid koopas"
+      ],
+      "answer": "Mind päästeti koos oma järgijatega, välja arvatud mu abikaasa, kes jäi maha"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

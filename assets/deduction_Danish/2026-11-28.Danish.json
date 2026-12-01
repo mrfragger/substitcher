@@ -1,0 +1,61 @@
+{
+  "title": "Seglet bag hulen",
+  "intro": "Forestil dig en betroet sjæl i en afgudsby, kendt for ærlighed længe før åbenbaringen kom. Tilbage til en ensom hule, derefter en natlig flugtrejse, der ville omforme historien. Kan du navngive denne Allahs tjener?",
+  "clues": [
+    "Jeg var kendt blandt mit folk som den pålidelige, før åbenbaring kom til mig.",
+    "Jeg trak mig tilbage til en hule for at tilbede, da de første åbenbaringsord kom over mig.",
+    "Jeg mødte boykot, hån og sorg i min by, men fortsatte med at påkalde én Gud.",
+    "Jeg blev ført om natten fra den hellige moské til den fjerneste moské og videre.",
+    "Jeg forlod mit hjem om natten med min ledsager og søgte ly i en hule, mens forfølgerne ledte.",
+    "Jeg kom ind i en ny by, hvor Allah oprettede et fællesskab for mig og fuldførte min mission som en barmhjertighed mod verdener."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Profeten Isa",
+        "Profeten Muhammed",
+        "Profeten Nuh",
+        "Profeten Ibrahim",
+        "Profeten Musa"
+      ],
+      "answer": "Profeten Muhammed"
+    },
+    "trial": {
+      "label": "Prøve/begivenhed",
+      "options": [
+        "Hijrah til Medina og etableringen af ​​​​fællesskabet",
+        "At blive slugt af den store fisk",
+        "At dele havet for at undslippe Farao",
+        "Bygger Arken for at overleve Syndfloden",
+        "At blive kastet i ilden for at have knust gudebilleder"
+      ],
+      "answer": "Hijrah til Medina og etableringen af ​​​​fællesskabet"
+    },
+    "location": {
+      "label": "Nøgleelement",
+      "options": [
+        "Den flammende ild, som afgudsdyrkerne havde forberedt",
+        "Arken bygget under guddommelig vejledning",
+        "Thawr-hulen på migrationsrejsen",
+        "Sinaibjerget, hvor Toraen blev modtaget",
+        "Hvalens mave i havets dyb"
+      ],
+      "answer": "Thawr-hulen på migrationsrejsen"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Syndfloden druknede de vantro, og de troende blev frelst",
+        "Ilden blev kølig og fredelig på Allahs befaling",
+        "Hvalen løslod sin fange efter omvendelse og herliggørelse",
+        "Havet druknede Farao og hans hær",
+        "Et trygt samfund blev grundlagt, og islam spredte sig som en nåde til verden"
+      ],
+      "answer": "Et trygt samfund blev grundlagt, og islam spredte sig som en nåde til verden"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

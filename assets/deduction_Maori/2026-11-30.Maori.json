@@ -1,0 +1,61 @@
+{
+  "title": "Te Reo mai i te Pouaka Whakatā",
+  "intro": "Whakaarohia he pēpi hou e kōrero mārama ana i a ia e pupuri ana i roto i ngā ringa aroha, e tiaki ana i te harakore me te whakapuaki i te aroha ki a Allah. Mai i te hanga paru hei manu ki te karanga ki te inoi me te atawhai, kei roto i tēnei pononga a Allah ngā tohu e miharo ai te hunga mātakitaki. Haere whakamua, hurahia te tuakiri kei muri i ēnei mea whakamiharo.",
+  "clues": [
+    "I whānau mai ahau, kāhore he matua i runga i te whakahau a Allah, hei tohu ki te tangata.",
+    "I kōrero ahau i taku tamarikitanga, e kī ana he pononga ahau nā Allah, i homai he whakakitenga.",
+    "I whakaakona ahau ki te Pukapuka, ki te whakaaro nui, ki te Tora me te Rongopai.",
+    "I whakaorangia e au te matapo me te repera, ā, i whakaarahia anō hoki e au te hunga mate i runga i te whakaaetanga a Allah.",
+    "I hanga e ahau te paru kia rite ki te āhua o ngā manu, ā, nā te whakaaetanga a Allah i huri ai rātou hei manu.",
+    "I kauwhau ahau i te rongopai mō tētahi karere e haere mai ana i muri i ahau, ko Ahmad tōna ingoa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Jalut (Koriata)",
+        "Poropiti a Dhul-Kifl",
+        "Poropiti Salih",
+        "Poropiti a Ihaia (Ihu)",
+        "Poropiti Al-Yasa (Eriha)"
+      ],
+      "answer": "Poropiti a Ihaia (Ihu)"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "I horomia e te ika nui",
+        "I hanga e ia he āka hei oranga mō te waipuke",
+        "I kōrero i te whanga tamariki, ā, i mahi merekara i runga i te whakaaetanga a Allah",
+        "I maka ki roto i te ahi i whakamataohia, i haumaru hoki",
+        "I wehea te moana ki te tokotoko"
+      ],
+      "answer": "I kōrero i te whanga tamariki, ā, i mahi merekara i runga i te whakaaetanga a Allah"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "Te Rakau e Mura Ana",
+        "Ngā manu uku i whakaorangia",
+        "Te Āraka",
+        "Te Kuao Kau Koura",
+        "Te tokotoko i huri hei nakahi"
+      ],
+      "answer": "Ngā manu uku i whakaorangia"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I whakangaromia e te rū nui",
+        "I whakangaromia e te whatitiri nui",
+        "I toremi i te waipuke nui",
+        "Horomia e te whenua mō te whakapehapeha",
+        "Kua whakaarahia ki a Allah, kāore i whakamatea, kāore hoki i ripekatia"
+      ],
+      "answer": "Kua whakaarahia ki a Allah, kāore i whakamatea, kāore hoki i ripekatia"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

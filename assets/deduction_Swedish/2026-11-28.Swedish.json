@@ -1,0 +1,61 @@
+{
+  "title": "Sigillet bortom grottan",
+  "intro": "Föreställ dig en betrodd själ i en avgudastad, känd för ärlighet långt innan uppenbarelsen kom. Dra dig tillbaka till en enslig grotta, sedan en nattlig flyktresa som skulle omforma historien. Kan du namnge denne Allahs tjänare?",
+  "clues": [
+    "Jag var känd bland mitt folk som den pålitliga innan uppenbarelsen kom till mig.",
+    "Jag drog mig tillbaka till en grotta för att tillbe när de första uppenbarelseorden kom över mig.",
+    "Jag mötte bojkott, hån och sorg i min stad men fortsatte ändå att åkalla en enda Gud.",
+    "Jag fördes på natten från den heliga moskén till den längst bort belägna moskén och vidare.",
+    "Jag lämnade mitt hem på natten med min kamrat och sökte skydd i en grotta medan förföljare letade.",
+    "Jag gick in i en ny stad där Allah etablerade ett samhälle för mig och fullbordade mitt uppdrag som en barmhärtighet mot världarna."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Profeten Isa",
+        "Profeten Muhammed",
+        "Profeten Nuh",
+        "Profeten Ibrahim",
+        "Profeten Musa"
+      ],
+      "answer": "Profeten Muhammed"
+    },
+    "trial": {
+      "label": "Test/Evenemang",
+      "options": [
+        "Hijrah till Medina och etableringen av gemenskapen",
+        "Att bli uppslukad av den stora fisken",
+        "Dela havet för att undkomma Farao",
+        "Bygga Arken för att överleva Syndafloden",
+        "Att bli kastad i elden för att ha brutit sönder avgudabilder"
+      ],
+      "answer": "Hijrah till Medina och etableringen av gemenskapen"
+    },
+    "location": {
+      "label": "Nyckelelement",
+      "options": [
+        "Den flammande elden som avgudadyrkarna förberett",
+        "Arken byggd under gudomlig instruktion",
+        "Thawr-grottan på migrationsresan",
+        "Sinaiberget där Toran mottogs",
+        "Valens mage i havets djup"
+      ],
+      "answer": "Thawr-grottan på migrationsresan"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Syndafloden dränkte de icke-troende och de troende räddades",
+        "Elden blev sval och fridfull på Allahs befallning",
+        "Valen släppte sin fånge efter ånger och förhärligande",
+        "Havet dränkte Farao och hans armé",
+        "Ett tryggt samhälle grundades och islam spreds som en nåd till världen"
+      ],
+      "answer": "Ett tryggt samhälle grundades och islam spreds som en nåd till världen"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

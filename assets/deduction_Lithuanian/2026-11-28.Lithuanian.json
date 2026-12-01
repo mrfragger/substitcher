@@ -1,0 +1,61 @@
+{
+  "title": "Ruonis už olos ribų",
+  "intro": "Įsivaizduokite patikimą sielą stabų mieste, žinomą dėl sąžiningumo dar gerokai prieš ateinant apreiškimui. Pasislėpkite vienišoje oloje, o tada leiskitės į naktinę pabėgimo kelionę, kuri pakeis istoriją. Ar galite įvardyti šį Alacho tarną?",
+  "clues": [
+    "Prieš man ateinant apreiškimui, savo tautoje buvau žinomas kaip patikimas.",
+    "Kai mane išgirdau pirmuosius apreiškimo žodžius, pasitraukiau į olą melstis.",
+    "Savo mieste susidūriau su boikotu, pajuoka ir sielvartu, tačiau toliau šaukiausi vieno Dievo.",
+    "Naktį mane nuvedė iš šventosios mečetės į tolimiausią mečetę ir dar toliau.",
+    "Naktį su draugu išėjau iš namų ir pasislėpiau oloje, kol persekiotojai ieškojo.",
+    "Įžengiau į naują miestą, kuriame Alachas įkūrė man bendruomenę ir įvykdė mano, kaip pasaulių malonės, misiją."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Pranašas Isa",
+        "Pranašas Muhamedas",
+        "Pranašas Nuh",
+        "Pranašas Ibrahimas",
+        "Pranašas Musa"
+      ],
+      "answer": "Pranašas Muhamedas"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Hidžros perėjimas į Mediną ir bendruomenės įkūrimas",
+        "Prarytas didžiosios žuvies",
+        "Perskiria jūrą, kad pabėgtų nuo faraono",
+        "Arkos statyba, kad išgyventų tvaną",
+        "Įmetimas į ugnį už stabų sudaužymą"
+      ],
+      "answer": "Hidžros perėjimas į Mediną ir bendruomenės įkūrimas"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Stabmeldžių paruošta liepsnojanti ugnis",
+        "Arka, pastatyta pagal Dievo nurodymus",
+        "Thawr urvas migracijos kelionėje",
+        "Sinajaus kalnas, kur buvo gauta Tora",
+        "Banginio pilvas jūros gelmėse"
+      ],
+      "answer": "Thawr urvas migracijos kelionėje"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Tvanas paskandino netikinčiuosius, o tikintieji buvo išgelbėti",
+        "Alacho įsakymu ugnis tapo vėsi ir rami",
+        "Banginis paleido savo nelaisvę po atgailos ir pašlovinimo",
+        "Jūra paskandino faraoną ir jo armiją",
+        "Buvo įkurta saugi bendruomenė ir islamas išplito kaip gailestingumas pasauliams"
+      ],
+      "answer": "Buvo įkurta saugi bendruomenė ir islamas išplito kaip gailestingumas pasauliams"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

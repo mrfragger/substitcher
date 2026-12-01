@@ -1,0 +1,61 @@
+{
+  "title": "La ville sens dessus dessous",
+  "intro": "Dans une vallée gangrenée par la corruption, une âme fidèle se dressait seule contre le courant. Chargée de ramener une communauté rebelle à la pureté, elle dut affronter les moqueries, les menaces et la destruction finale venue du ciel.",
+  "clues": [
+    "J'ai été envoyé comme messager auprès d'une communauté qui transgressait toutes les limites.",
+    "J'ai mis en garde mon peuple contre une immoralité qu'aucune nation avant lui n'avait commise.",
+    "J'ai offert des conseils sur la pureté, mais mon peuple s'est moqué de moi et a exigé une punition.",
+    "J'ai prié Allah de m'aider contre mes semblables corrompus lorsqu'ils ont menacé de m'expulser.",
+    "Des anges me sont venus sous forme d'hôtes, et j'ai craint pour eux à cause de mon peuple.",
+    "On m’a ordonné de partir de nuit avec mes compagnons, et des pierres d’argile cuite se sont abattues sur ceux qui restaient."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Prophète Shuayb",
+        "Le prophète Lout",
+        "Le prophète Idris",
+        "Prophète Salih",
+        "Prophète Hud"
+      ],
+      "answer": "Le prophète Lout"
+    },
+    "trial": {
+      "label": "Quel fut le crime de mon peuple ?",
+      "options": [
+        "Coup de jarret à la chamelle d'Allah",
+        "Commettre une immoralité honteuse, inconnue de toute nation auparavant",
+        "Construire de hautes tours par arrogance",
+        "Ils adorent le veau d'or en l'absence de leur chef.",
+        "Mesure et poids retenus dans le commerce"
+      ],
+      "answer": "Commettre une immoralité honteuse, inconnue de toute nation auparavant"
+    },
+    "location": {
+      "label": "Qu'a-t-on infligé aux contrevenants ?",
+      "options": [
+        "Une inondation qui a recouvert les sommets des montagnes",
+        "Pierres d'argile cuite marquées par ton Seigneur",
+        "Une violente explosion les a surpris au lever du soleil.",
+        "Des oiseaux transportant des pierres contre une armée d'éléphants",
+        "Un essaim de sauterelles, de poux et de grenouilles"
+      ],
+      "answer": "Pierres d'argile cuite marquées par ton Seigneur"
+    },
+    "outcome": {
+      "label": "Quel a été mon résultat final ?",
+      "options": [
+        "J'ai été élevé vivant jusqu'aux cieux",
+        "J'ai été avalé par un grand poisson puis pardonné.",
+        "J'ai été jeté dans un feu qui est devenu froid et sûr",
+        "J'ai été sauvé avec mes disciples, à l'exception de mon conjoint qui est resté sur place.",
+        "J'ai dormi dans une grotte pendant de nombreuses années"
+      ],
+      "answer": "J'ai été sauvé avec mes disciples, à l'exception de mon conjoint qui est resté sur place."
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

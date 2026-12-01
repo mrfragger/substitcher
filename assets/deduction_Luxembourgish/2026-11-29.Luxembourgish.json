@@ -1,0 +1,61 @@
+{
+  "title": "Den Dram, deen d'Schicksal virausgesot huet",
+  "intro": "Stellt Iech vir, Dir kritt eng Visioun vu Stären, déi sech aus Éierbied verbéien, nëmme fir dem Näid vun deenen, déi am nooste sinn, ze konfrontéieren. An d'Däischtert gehäit an an e wäit Land bruecht, ass dës Figur aus der Gefaangenschaft opgestan, fir eng Natioun duerch Jore vu Räichtum a Hongersnout ze beroden.",
+  "clues": [
+    "Ech gouf vu mengem Här mat der Interpretatioun vun Dreem an Eventer geseent.",
+    "Ech gouf vu menge eegene Bridder beneit, déi aus Jalousie géint mech intrigéiert hunn.",
+    "Ech gouf an d'Déifte vun engem Brunn gehäit a spéider fir e klenge Präis u laanschtgänger verkaaft.",
+    "Ech hunn der Versuchung am Haus vu mengem Meeschter an Ägypten widderstanen, an hunn de Prisong iwwer Ungehorsam géintiwwer Allah gewielt.",
+    "Ech hunn d'Dreem vun zwéi Prisongsbegleeder interpretéiert, an duerno den Dram vu siwe fette Kéi, déi vu siwe magere Kéi giess goufen.",
+    "Ech gouf fir d'Lagerhäuser vum Land zoustänneg a gouf schliisslech mat menger Famill erëm vereenegt, déi sech aus Dankbarkeet erofgewéint huet."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "Prophet Hud",
+        "De Prophet Schu'ayb (Jethro)",
+        "Prophet Yusuf (Joseph)",
+        "De Prophet Ayyub (Job)",
+        "Prophet Lot (Lot)"
+      ],
+      "answer": "Prophet Yusuf (Joseph)"
+    },
+    "trial": {
+      "label": "Wat fir eng Prüfung hunn ech erlieft?",
+      "options": [
+        "Vun de Bridder verroden an an e Brunn gehäit",
+        "Waasser verweigert vun enger wonnerbarer Kamelfra",
+        "Eng Ark gebaut ënner Spott vu mengem Vollek",
+        "Ongeschädigt an e blénkegt Feier gehäit",
+        "Verschléckt vun engem grousse Fësch am Mier"
+      ],
+      "answer": "Vun de Bridder verroden an an e Brunn gehäit"
+    },
+    "location": {
+      "label": "Wat fir e Schlësselelement markéiert meng Geschicht?",
+      "options": [
+        "E blëtzend Feier virbereet fir d'Hinrichtung",
+        "Eng grouss Ark op Iwwerschwemmungswaasser",
+        "E brennende Busch um Bierg Sinai",
+        "Geschnëtzte Biergwunnengen zu Al-Hijr",
+        "E déiwe Brunn an der Wüst"
+      ],
+      "answer": "E déiwe Brunn an der Wüst"
+    },
+    "outcome": {
+      "label": "Wéi ass meng Geschicht op en Enn gaangen?",
+      "options": [
+        "Gerett virum Feier, dat kill a friddlech gouf",
+        "Geneeung no laangem Leed a Verloscht geschenkt",
+        "Zerstéiert mat engem gewaltege Wand fir Trotz",
+        "Mat den Ägypten senge Lagerhäuser uvertraut a mat der Famill erëm vereenegt",
+        "Duerch d'Mier gerett, während de Pharao erdronk ass"
+      ],
+      "answer": "Mat den Ägypten senge Lagerhäuser uvertraut a mat der Famill erëm vereenegt"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

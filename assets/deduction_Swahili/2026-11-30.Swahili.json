@@ -1,0 +1,61 @@
+{
+  "title": "Sauti Kutoka Kwenye Kizazi",
+  "intro": "Hebu wazia mtoto mchanga akizungumza kwa uwazi huku ameshikwa mikononi mwa upendo, akitetea kutokuwa na hatia na kutangaza kujitolea kwa Mwenyezi Mungu. Kuanzia kuumba udongo kuwa umbo la ndege hadi wito wa sala na sadaka, mtumishi huyu wa Mwenyezi Mungu ana ishara zinazowaacha watazamaji wakishangaa. Songa mbele na ufunue utambulisho ulio nyuma ya maajabu haya.",
+  "clues": [
+    "Nilizaliwa bila baba kwa amri ya Mwenyezi Mungu, kama ishara kwa wanadamu.",
+    "Nilizungumza kama mtoto mchanga katika utoto wangu, nikijitangaza kuwa mtumishi wa Mwenyezi Mungu aliyepewa ufunuo.",
+    "Nilifundishwa Kitabu na hekima na Torati na Injili.",
+    "Niliponya vipofu na wenye ukoma na kufufua wafu kwa idhini ya Mwenyezi Mungu.",
+    "Niliumba udongo katika umbo la ndege na wakawa ndege kwa idhini ya Mwenyezi Mungu.",
+    "Nilitangaza habari njema ya mjumbe atakayekuja baada yangu aitwaye Ahmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Jaluti (Goliathi)",
+        "Nabii Dhul-Kifl",
+        "Nabii Salih",
+        "Nabii Isa (Yesu)",
+        "Nabii Al-Yasa (Elisha)"
+      ],
+      "answer": "Nabii Isa (Yesu)"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Alimezwa na samaki mkubwa",
+        "Alijenga safina ili kuokoka gharika",
+        "Alizungumza akiwa mtoto na akafanya miujiza kwa idhini ya Mwenyezi Mungu",
+        "Alitupwa kwenye moto uliokuwa baridi na salama",
+        "Aligawanya bahari kwa fimbo"
+      ],
+      "answer": "Alizungumza akiwa mtoto na akafanya miujiza kwa idhini ya Mwenyezi Mungu"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Kichaka Kinachowaka Moto",
+        "Ndege wa udongo wafufuliwa",
+        "Sanduku",
+        "Ndama wa Dhahabu",
+        "Fimbo iliyogeuka kuwa nyoka"
+      ],
+      "answer": "Ndege wa udongo wafufuliwa"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Kuharibiwa na tetemeko kubwa la ardhi",
+        "Imeharibiwa na mlipuko mkubwa",
+        "Kuzama katika mafuriko makubwa",
+        "Imemezwa na dunia kwa ajili ya kiburi",
+        "Aliyeinuliwa kwa ajili ya Mwenyezi Mungu, hakuuawa wala hakusulubiwa"
+      ],
+      "answer": "Aliyeinuliwa kwa ajili ya Mwenyezi Mungu, hakuuawa wala hakusulubiwa"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

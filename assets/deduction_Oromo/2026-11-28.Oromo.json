@@ -1,0 +1,61 @@
+{
+  "title": "Chaappaa Holqa bira darbee",
+  "intro": "Mee lubbuu amanamtuu magaalaa waaqa tolfamaa, mul’anni dhufuu isaa yeroo dheeraa dura amanamummaadhaan beekamtu keessa jirtu yaadi. Gara holqa kophaa ta’etti duubatti deebi’aa, achiis imala halkanii miliquu seenaa irra deebi’ee bocu. Gabricha Rabbii kana maqaa dhahuu dandeessaa?",
+  "clues": [
+    "Utuu mul’anni natti hin dhufin saba koo biratti nama amanamaa ta’ee beekama ture.",
+    "Jechoonni mul’ata jalqabaa yeroo natti bu’an waaqeffannaadhaaf gara holqa tokkootti duubatti deebi’e.",
+    "Magaalaa koo keessatti uggura, qoosaa fi gaddi na mudateera ammas Waaqa tokkotti waamuun itti fufe.",
+    "Halkan masjiida qulqulluu irraa gara masjiida fagoo fi sanaa ol na geessan.",
+    "Halkan hiriyyaa koo wajjin mana kootii baʼee, namoonni ariʼan utuu barbaadanii holqa tokko keessatti gaaddisa godhadheen ture.",
+    "Magaalaa haaraa Rabbiin hawaasa naaf hundeesse seenee ergama koo addunyaaf rahmata ta’ee xumure."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ani Eenyu?",
+      "options": [
+        "Nabi Isaa",
+        "Nabi Muhammad",
+        "Nabi Nuh",
+        "Nabi Ibraahim",
+        "Nabi Muusaa"
+      ],
+      "answer": "Nabi Muhammad"
+    },
+    "trial": {
+      "label": "Yaali/Taatee",
+      "options": [
+        "Hijraa gara Madiinaa fi hundeeffama hawaasaa",
+        "Qurxummii guddichaan liqimfamuu",
+        "Fara'oon jalaa miliquuf galaana addaan baasuu",
+        "Bishaan Badiisaa jalaa ba’uuf Taabotni Ijaaruu",
+        "Waaqolii tolfamoo cabsuuf ibiddatti darbatamuu"
+      ],
+      "answer": "Hijraa gara Madiinaa fi hundeeffama hawaasaa"
+    },
+    "location": {
+      "label": "Qaama Ijoo",
+      "options": [
+        "Ibidda boba'aa waaqeffattoota waaqa tolfamaa qopheessan",
+        "Taabotni qajeelfama waaqayyootiin ijaarame",
+        "Holqa Thawr imala godaansaa irratti",
+        "Tulluu Siinaa bakka Tawraat itti fudhatame",
+        "Garaa qurxummii galaanaa gadi fageenya galaanaa keessa jiru"
+      ],
+      "answer": "Holqa Thawr imala godaansaa irratti"
+    },
+    "outcome": {
+      "label": "Bu'aa",
+      "options": [
+        "Bishaan badiisaa kaafiroota bishaaniin liqimsee mu’mintoonni ni fayyan",
+        "Ibiddi ajaja Rabbiitiin qabbanaa’ee nagaa ta’e",
+        "Whale booji'amaa isaa erga gaabbii fi ulfina argatee booda gadhiise",
+        "Galaannis Faraʼoonii fi loltoota isaa bishaaniin liqimse",
+        "Hawaasni nageenya qabu hundeeffamee Islaamummaan akka rahmata addunyaatti babal’ate"
+      ],
+      "answer": "Hawaasni nageenya qabu hundeeffamee Islaamummaan akka rahmata addunyaatti babal’ate"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

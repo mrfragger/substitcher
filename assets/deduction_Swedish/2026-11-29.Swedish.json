@@ -1,0 +1,61 @@
+{
+  "title": "Drömmen som förutspådde ödet",
+  "intro": "Tänk dig att få en syn av stjärnor som bugar sig i vördnad, bara för att möta avund från sina närmaste. Kastade in i mörkret och förde till ett avlägset land, reste sig denna gestalt från fångenskap för att ge råd till en nation genom år av överflöd och hungersnöd.",
+  "clues": [
+    "Jag välsignades av min Herre med att tyda drömmar och händelser.",
+    "Jag avundades av mina egna bröder, som av svartsjuka smidde planer mot mig.",
+    "Jag kastades ner i en brunns djup och såldes senare för ett ynka pris till förbipasserande resenärer.",
+    "Jag motstod frestelsen i min herres hus i Egypten och valde fängelse framför olydnad mot Allah.",
+    "Jag tolkade drömmarna för två fängelsekamrater, och senare drömmen om sju feta kor som uppätits av sju magra kor.",
+    "Jag fick ansvaret för landets förrådshus och återförenades slutligen med min familj som föll ner i tacksamhet."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Profeten Hud",
+        "Profeten Shu'ayb (Jethro)",
+        "Profeten Yusuf (Josef)",
+        "Profeten Ayyub (Job)",
+        "Profeten Lot (frid vare med honom)"
+      ],
+      "answer": "Profeten Yusuf (Josef)"
+    },
+    "trial": {
+      "label": "Vilken prövning ställdes jag inför?",
+      "options": [
+        "Förrådd av bröder och kastad i en brunn",
+        "Nekade vatten till en mirakulös kamelhona",
+        "Byggde en ark mitt bland hån från mitt folk",
+        "Kastades oskadd i en flammande eld",
+        "Slukad av en stor fisk i havet"
+      ],
+      "answer": "Förrådd av bröder och kastad i en brunn"
+    },
+    "location": {
+      "label": "Vilket nyckelelement kännetecknar min berättelse?",
+      "options": [
+        "En flammande eld förberedd för avrättning",
+        "En stor ark på flodvattnet",
+        "En brinnande buske vid berget Sinai",
+        "Snidade bergsbostäder vid Al-Hijr",
+        "En djup brunn i vildmarken"
+      ],
+      "answer": "En djup brunn i vildmarken"
+    },
+    "outcome": {
+      "label": "Hur slutade min berättelse?",
+      "options": [
+        "Räddad från eld som blev sval och fridfull",
+        "Beviljad helande efter långvarigt lidande och förlust",
+        "Förstört av en våldsam vind för trots",
+        "Anförtrodd Egyptens förråd och återförenad med familjen",
+        "Levererades genom havet medan Farao drunknade"
+      ],
+      "answer": "Anförtrodd Egyptens förråd och återförenad med familjen"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

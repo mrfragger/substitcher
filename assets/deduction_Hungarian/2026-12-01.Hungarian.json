@@ -1,0 +1,61 @@
+{
+  "title": "A kinyilatkoztatást kiváltó megszakítás",
+  "intro": "Egy zsúfolt összejövetelen, ahol a figyelem a hatalmasokra és befolyásosokra összpontosult, egy láthatatlan kereső érkezett csendben, vágyakozva az emlékezésre. Eleinte figyelmen kívül hagyott lélek lett az isteni korrekció oka, amely az őszinteséget a státusz fölé helyezte.",
+  "clues": [
+    "Komolyan előléptem, igyekezve megtisztulni és hasznot húzni az emlékeztetőből.",
+    "Akkor közeledtem, amikor a Küldött a Kurajs törzs kiemelkedő vezetőivel tárgyalt, útmutatást remélve.",
+    "Nem látok a szememmel, de a szívemmel kerestem a betekintést.",
+    "Abban a pillanatban rosszallóan néztek rám, és elfordultak tőlem, nem gyűlöletből, hanem figyelemelterelésből.",
+    "Allah verseket nyilatkoztatott ki, amelyek megdorgálják a homlokráncolást és tisztelettel adóznak az őszinte érkezésemnek.",
+    "Abdullah ibn Umm Maktum vagyok, a vak társa, akinek érkezése miatt Surah Abasa feltárult."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Waraqah ibn Nawfal",
+        "Abdullah ibn Umm Maktum, a vak társ",
+        "Abu Dzsahl ibn Hisham",
+        "Mus'ab ibn Umayr"
+      ],
+      "answer": "Abdullah ibn Umm Maktum, a vak társ"
+    },
+    "trial": {
+      "label": "Mi volt a próbatételem/eseményem?",
+      "options": [
+        "A Hold kettéhasadását követeltem bizonyítékként",
+        "Elnyelt egy nagy hal, mert elhagytam a népemet",
+        "Megtisztulást keresve jöttem, miközben a Próféta a Kurajs törzsfőnökökkel volt elfoglalva.",
+        "Megkértek, hogy fejtsem meg a király álmát a börtönben",
+        "Parancsot kaptam, hogy áldozzam fel egyetlen gyermekemet"
+      ],
+      "answer": "Megtisztulást keresve jöttem, miközben a Próféta a Kurajs törzsfőnökökkel volt elfoglalva."
+    },
+    "location": {
+      "label": "A történetem kulcseleme",
+      "options": [
+        "A tükrös üveg palotája Sabában",
+        "A tűz a bálványok megtörőjének készült",
+        "A kút, ahol egy inget művérrel festettek be",
+        "Az özönvíz túlélésére épített bárka",
+        "A Kurajs törzsfőnökök gyűlését iszlámra hívják"
+      ],
+      "answer": "A Kurajs törzsfőnökök gyűlését iszlámra hívják"
+    },
+    "outcome": {
+      "label": "Mi lett rólam elrendelve?",
+      "options": [
+        "Allah elnyelte a földet engem és a kincsemet a büszkeségemért",
+        "Allah engem és a seregemet a kettévált tengerbe fojtotta",
+        "Allah majmokká változtatott engem és a népemet, mert megszegtük a szombatot",
+        "Allah kinyilatkoztatta nekem az Abasa szúrát, tisztelettel adózva nekem, és a Próféta ezután üdvözölt engem",
+        "Allah madarakat küldött agyagkövekkel, hogy elpusztítsák a seregemet"
+      ],
+      "answer": "Allah kinyilatkoztatta nekem az Abasa szúrát, tisztelettel adózva nekem, és a Próféta ezután üdvözölt engem"
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

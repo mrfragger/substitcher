@@ -1,0 +1,61 @@
+{
+  "title": "Beşikdən Gələn Səs",
+  "intro": "Yenidoğulmuş körpənin sevgi dolu qollarında aydın danışdığını, məsumluğu müdafiə etdiyini və Allaha sədaqətini elan etdiyini təsəvvür edin. Gildən quş formasına salmaqdan tutmuş dua və xeyriyyəçiliyə çağırışa qədər bu Allahın xidmətçisi tamaşaçıları heyrətə salan əlamətlər daşıyır. İrəli addımlayın və bu möcüzələrin arxasındakı kimliyi kəşf edin.",
+  "clues": [
+    "Mən Allahın əmri ilə, bəşəriyyətə bir ibrət olaraq atasız doğulmuşam.",
+    "Mən beşikdə körpə ikən danışırdım, özümü Allahın vəhyi ilə ona verilən bir qulu elan edirdim.",
+    "Mənə Kitab, hikmət, Tövrat və İncil öyrədildi.",
+    "Allahın izni ilə korları və cüzamlıları sağaltdım və ölüləri diriltdim.",
+    "Mən palçıqdan quş formasında düzəltdim və onlar Allahın izni ilə quş oldular.",
+    "Məndən sonra gələcək Əhməd adlı bir elçi ilə müjdə verdim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Cəlut (Qoliat)",
+        "Peyğəmbər Zül-Kifl",
+        "Peyğəmbər Saleh",
+        "İsa peyğəmbər (ə)",
+        "Peyğəmbər Əl-Yəsa (Elişa)"
+      ],
+      "answer": "İsa peyğəmbər (ə)"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Böyük bir balıq tərəfindən uduldu",
+        "Daşqından sağ çıxmaq üçün bir gəmi düzəltdi",
+        "Beşikdə ikən danışmış və Allahın izni ilə möcüzələr göstərmişdir",
+        "Sərin və təhlükəsiz bir atəşə atıldı",
+        "Dənizi bir əsa ilə ayırdı"
+      ],
+      "answer": "Beşikdə ikən danışmış və Allahın izni ilə möcüzələr göstərmişdir"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Yanan Kol",
+        "Gil quşları canlandırıldı",
+        "Gəmi",
+        "Qızıl buzov",
+        "İlana çevrilən əsa"
+      ],
+      "answer": "Gil quşları canlandırıldı"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Güclü zəlzələ nəticəsində dağıdılıb",
+        "Güclü bir partlayışla məhv edildi",
+        "Böyük daşqında boğuldu",
+        "Qürur üçün yer üzünə udulmuş",
+        "Allaha qaldırıldı, nə öldürüldü, nə də çarmıxa çəkildi"
+      ],
+      "answer": "Allaha qaldırıldı, nə öldürüldü, nə də çarmıxa çəkildi"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

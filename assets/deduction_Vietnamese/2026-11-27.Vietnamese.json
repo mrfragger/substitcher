@@ -1,0 +1,61 @@
+{
+  "title": "Thành phố đảo lộn",
+  "intro": "Trong một thung lũng ngập chìm trong tham nhũng, một tâm hồn trung thành đã đứng vững một mình chống lại làn sóng đó. Được giao nhiệm vụ kêu gọi một cộng đồng ngang bướng trở lại với sự trong sạch, nhân vật này phải đối mặt với sự chế giễu, đe dọa và sự hủy diệt cuối cùng từ trên trời giáng xuống.",
+  "clues": [
+    "Tôi được cử đến làm sứ giả cho một cộng đồng đã vượt qua mọi giới hạn.",
+    "Tôi đã cảnh báo người dân của mình về một hành vi vô đạo đức mà chưa một quốc gia nào trước họ từng phạm phải.",
+    "Tôi đã hướng dẫn mọi người sống trong sự thanh khiết, nhưng người dân của tôi lại chế nhạo tôi và đòi trừng phạt.",
+    "Tôi đã cầu nguyện Allah giúp đỡ chống lại những người dân tham nhũng khi họ đe dọa đuổi tôi đi.",
+    "Các thiên thần đến với tôi dưới hình dạng những vị khách, và tôi lo sợ cho họ vì dân tộc tôi.",
+    "Tôi được lệnh phải rời đi vào ban đêm cùng những người theo tôi, và những viên đá nung đỏ như mưa trút xuống những người ở lại."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tôi là ai?",
+      "options": [
+        "Tiên tri Shuayb",
+        "Tiên tri Lut",
+        "Tiên tri Idris",
+        "Tiên tri Salih",
+        "Tiên tri Hud"
+      ],
+      "answer": "Tiên tri Lut"
+    },
+    "trial": {
+      "label": "Dân tộc tôi có tội gì?",
+      "options": [
+        "Cắt gân chân con lạc đà cái của Allah",
+        "Phạm phải hành vi vô đạo đức đáng hổ thẹn chưa từng có tiền lệ ở bất kỳ quốc gia nào trước đây.",
+        "Xây dựng những tòa tháp cao chót vót vì sự kiêu ngạo",
+        "Thờ cúng con bê vàng khi người lãnh đạo vắng mặt.",
+        "Biện pháp khấu trừ và trọng lượng trong thương mại"
+      ],
+      "answer": "Phạm phải hành vi vô đạo đức đáng hổ thẹn chưa từng có tiền lệ ở bất kỳ quốc gia nào trước đây."
+    },
+    "location": {
+      "label": "Điều gì đã được giáng xuống để trừng phạt những kẻ phạm tội?",
+      "options": [
+        "Một trận lũ lụt đã nhấn chìm các đỉnh núi.",
+        "Những viên đá đất nung được đánh dấu bởi Chúa của bạn",
+        "Một luồng gió mạnh ập đến họ lúc bình minh.",
+        "Những con chim mang đá tấn công một đội quân có voi.",
+        "Một đàn châu chấu, chấy rận và ếch."
+      ],
+      "answer": "Những viên đá đất nung được đánh dấu bởi Chúa của bạn"
+    },
+    "outcome": {
+      "label": "Kết quả cuối cùng của tôi là gì?",
+      "options": [
+        "Tôi được nâng lên tận trời cao.",
+        "Tôi bị một con cá lớn nuốt chửng rồi được tha thứ.",
+        "Tôi bị ném vào ngọn lửa, nhưng nó đã nguội lạnh và trở nên an toàn.",
+        "Tôi và những người theo tôi đều được cứu sống, trừ người bạn đời của tôi, người đã bị bỏ lại phía sau.",
+        "Tôi đã ngủ trong hang động nhiều năm."
+      ],
+      "answer": "Tôi và những người theo tôi đều được cứu sống, trừ người bạn đời của tôi, người đã bị bỏ lại phía sau."
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

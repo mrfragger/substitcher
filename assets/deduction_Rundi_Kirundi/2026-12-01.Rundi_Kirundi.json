@@ -1,0 +1,61 @@
+{
+  "title": "Igiciro catumye haba Ivyahishuriwe .",
+  "intro": "Mu nama yuzuye abantu aho ivyiyumviro vyibanda ku bakomeye n’abafise akosho, umurondera ataboneka yarashitse acereje, yipfuza cane kwibukwa. Iyo uwo mutima wirengagijwe mu ntango, wobaye imvo y’ugukosorwa kw’Imana kwatera iteka ukutagira uburyarya kuruta ikibanza.",
+  "clues": [
+    "Naje imbere n’umwete, nshaka gusukurwa no kwungukira ku cibutso.",
+    "Narayegereye igihe Intumwa yariko irakorana n’abarongozi ba Qurayshi bazwi cane, nizigiye ubuyobozi.",
+    "Sinshobora kubona n’amaso yanje, ariko narondeye ugutahura n’umutima wanje.",
+    "Naracitse intege maze ndahindukira muri ako kanya, atari kubera urwanko ahubwo kubera gusamazwa.",
+    "Allah yahishuye imirongo ihana iyo nkuru y’urukundo kandi itera iteka ukuza kwanje ata buryarya.",
+    "Ndi Abdullah ibn Umm Maktum, umugenzi w’impumyi, ukuza kwiwe kwatumye Sura Abasa ihishurirwa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Jewe ndi nde?",
+      "options": [
+        "Hamza mwene Abudu Mutalibu",
+        "Waraka mwene Nawfali",
+        "Abdullah bin Ummu Maktum, umugenzi w'impumyi",
+        "Abu Yahli mwene Hishamu",
+        "Musabu mwene Umayiri"
+      ],
+      "answer": "Abdullah bin Ummu Maktum, umugenzi w'impumyi"
+    },
+    "trial": {
+      "label": "Ikigeragezo/Ivyabaye Vyanje Vyari Ikihe?",
+      "options": [
+        "Nasavye ko ukwezi gucagurwa nk'ikimenyamenya",
+        "Namizwe n'ifi nini kubera nahevye abantu banje .",
+        "Naje kurondera gusukurwa mu gihe Nkurunziza yari ahugiye mu bakuru b'aba Qurayshi .",
+        "Nasabwe gusobanura indoto umwami yarose ari mw'ibohero .",
+        "Nategetswe gutanga umwana wanje w'ikinege ."
+      ],
+      "answer": "Naje kurondera gusukurwa mu gihe Nkurunziza yari ahugiye mu bakuru b'aba Qurayshi ."
+    },
+    "location": {
+      "label": "Ikintu nyamukuru c'inkuru yanje",
+      "options": [
+        "Ingoro y'ibirahuri vy'indorerwamo i Saba",
+        "Umuriro wateguriwe uwumenagura ibigirwamana .",
+        "Iriba aho ishati yari yandujwe n’amaraso y’ikinyoma .",
+        "Ubwato bwakozwe kugira ngo burokoke umwuzure .",
+        "Ikoraniro ry'abakuru b'aba Qurayshi rihamagarwa mu Buyisilamu"
+      ],
+      "answer": "Ikoraniro ry'abakuru b'aba Qurayshi rihamagarwa mu Buyisilamu"
+    },
+    "outcome": {
+      "label": "Ni igiki categetswe kuri jewe?",
+      "options": [
+        "Allah yatumye isi inmira n'ubutunzi bwanje kubera ubwibone bwanje .",
+        "Allah yaroze jewe n'ingabo zanje mu kiyaga cagabanijwemwo ibice .",
+        "Allah yahinduye jewe n'abantu banje nk'inkende kubera guca ku isabato .",
+        "Allah yahishuye Surah Abasa antera iteka kandi Nkurunziza yaranyakiriye inyuma y'aho .",
+        "Allah yarungitse inyoni zifise amabuye y'ibumba kugira ngo zitikize ingabo zanje ."
+      ],
+      "answer": "Allah yahishuye Surah Abasa antera iteka kandi Nkurunziza yaranyakiriye inyuma y'aho ."
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

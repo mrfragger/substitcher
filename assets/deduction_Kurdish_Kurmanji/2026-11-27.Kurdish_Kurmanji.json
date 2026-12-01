@@ -1,0 +1,61 @@
+{
+  "title": "Bajar Serûbin Bû",
+  "intro": "Di geliyekî ku di nav gendeliyê de bû, giyanekî dilsoz bi tena serê xwe li dijî pêla avê sekinî. Ev kesayet, ku erkdar bû ku civatek serhildêr vegerîne paqijiyê, bi tinaz, gef û wêrankirina dawî ya ji asîman daketî re rû bi rû ma.",
+  "clues": [
+    "Ez wek peyamberek ji bo civatekê hatim şandin ku hemû sînoran derbas dikir.",
+    "Min gelê xwe li ser bêexlaqiyek ku berî wan tu miletî nekiriye hişyar kir.",
+    "Min rêberiya paqijiyê pêşkêş kir, lê gelê min tinazên xwe bi min kirin û li şûna wê ceza xwestin.",
+    "Dema ku gelê min ê gendel gef li min dixwar ku ez ê min derxim, min ji Xwedê alîkarî xwest ku li dijî wan alîkariyê bike.",
+    "Firîşte wek mêvan hatin ba min, û ez ji ber gelê xwe ji bo wan ditirsiyam.",
+    "Ferman ji min re hat dayîn ku ez bi şev û bi peyrewên xwe re derkevim, û kevirên ji heriya sorkirî li ser yên ku li pey xwe hiştibûn bariyan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Pêxember Şûayb",
+        "Pêxember Lût",
+        "Pêxember Îdrîs",
+        "Pêxember Salih",
+        "Pêxember Hûd"
+      ],
+      "answer": "Pêxember Lût"
+    },
+    "trial": {
+      "label": "Sûcê Gelê Min Çi Bû?",
+      "options": [
+        "Şopandina deveya Xwedê",
+        "Kirina bêexlaqiyeke şermok ku berê ji tu miletî re nenas bû",
+        "Ji xudperestiyê bircên bilind ava dikin",
+        "Di nebûna serokê xwe de golikê zêrîn perestin",
+        "Pîvana ragirtinê û giraniya di bazirganiyê de"
+      ],
+      "answer": "Kirina bêexlaqiyeke şermok ku berê ji tu miletî re nenas bû"
+    },
+    "location": {
+      "label": "Li dijî gunehkaran çi hat şandin?",
+      "options": [
+        "Lehiyek ku serê çiyayan nixumand",
+        "Kevirên ji axa pijyayî yên ku ji hêla Rebbê te ve hatine nîşankirin",
+        "Teqînek mezin wan di rojhilatê rojê de girt",
+        "Çûkên ku keviran hildigirin li dijî artêşek bi fîlan re",
+        "Komek ji kêzik, kêzik û beqan"
+      ],
+      "answer": "Kevirên ji axa pijyayî yên ku ji hêla Rebbê te ve hatine nîşankirin"
+    },
+    "outcome": {
+      "label": "Encama Dawî ya Min Çi Bû?",
+      "options": [
+        "Ez zindî ber bi ezmanan ve hatim rakirin",
+        "Masiyek mezin min daqurtand û paşê min bexş kir",
+        "Ez hatim avêtin nav agirê ku sar û ewle bû",
+        "Ez bi şopînerên xwe re xilas bûm ji bilî hevjîna min a ku li dû xwe ma.",
+        "Ez bi salan di şikeftekê de razam"
+      ],
+      "answer": "Ez bi şopînerên xwe re xilas bûm ji bilî hevjîna min a ku li dû xwe ma."
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

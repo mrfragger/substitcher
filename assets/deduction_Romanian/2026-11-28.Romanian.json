@@ -1,0 +1,61 @@
+{
+  "title": "Sigiliul dincolo de peșteră",
+  "intro": "Imaginează-ți un suflet de încredere într-un oraș al idolilor, cunoscut pentru onestitatea sa cu mult înainte de a veni revelația. Retrage-te într-o peșteră pustie, apoi o călătorie nocturnă de evadare care ar remodela istoria. Poți numi acest slujitor al lui Allah?",
+  "clues": [
+    "Eram cunoscut printre poporul meu ca cel demn de încredere înainte ca revelația să vină la mine.",
+    "M-am retras într-o peșteră pentru închinare când primele cuvinte ale revelației au coborât asupra mea.",
+    "M-am confruntat cu boicot, batjocură și durere în orașul meu, dar am continuat să chem un singur Dumnezeu.",
+    "Am fost dus noaptea de la moscheea sacră la cea mai îndepărtată moschee și dincolo de ea.",
+    "Am plecat de acasă noaptea împreună cu tovarășul meu, adăpostindu-mă într-o peșteră în timp ce urmăritorii mă căutau.",
+    "Am intrat într-un oraș nou unde Allah a întemeiat pentru mine o comunitate și mi-a îndeplinit misiunea de a fi o milă pentru lumi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cine sunt eu?",
+      "options": [
+        "Profetul Isa",
+        "Profetul Mahomed",
+        "Profetul Nuh",
+        "Profetul Ibrahim",
+        "Profetul Musa"
+      ],
+      "answer": "Profetul Mahomed"
+    },
+    "trial": {
+      "label": "Proces/Eveniment",
+      "options": [
+        "Hijra la Medina și înființarea comunității",
+        "Fiind înghițit de peștele cel mare",
+        "Despărțind marea pentru a scăpa de Faraon",
+        "Construirea Arcei pentru a supraviețui Potopului",
+        "A fi aruncat în foc pentru că a zdrobit idoli"
+      ],
+      "answer": "Hijra la Medina și înființarea comunității"
+    },
+    "location": {
+      "label": "Element cheie",
+      "options": [
+        "Focul arzător pregătit de idolatrii",
+        "Arca construită sub instrucțiune divină",
+        "Peștera Thawr în călătoria migrației",
+        "Muntele Sinai, unde a fost primită Tora",
+        "Burta balenei în adâncurile mării"
+      ],
+      "answer": "Peștera Thawr în călătoria migrației"
+    },
+    "outcome": {
+      "label": "Rezultat",
+      "options": [
+        "Potopul i-a înecat pe necredincioși, iar credincioșii au fost mântuiți",
+        "Focul s-a potolit și s-a liniștit prin porunca lui Allah.",
+        "Balena și-a eliberat captivul după pocăință și glorificare",
+        "Marea l-a înecat pe Faraon și armata sa",
+        "O comunitate sigură a fost fondată, iar Islamul s-a răspândit ca o milă pentru lumi."
+      ],
+      "answer": "O comunitate sigură a fost fondată, iar Islamul s-a răspândit ca o milă pentru lumi."
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

@@ -1,0 +1,713 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "صِفَاتٌ عَلَى وَزْنِ فَعِيل",
+        "nameEn": "Adjectives on the pattern fa'īl in the Qur'an",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "الْبَصِيرُ",
+            "en": "and the seeing",
+            "ref": "35:19",
+            "verse": "وَمَا يَسْتَوِى ٱلْأَعْمَىٰ وَٱلْبَصِيرُ",
+            "verseEn": "Not equal are the blind and the seeing,"
+          },
+          {
+            "ar": "نَذِيرٌ",
+            "en": "a warner",
+            "ref": "71:2",
+            "verse": "قَالَ يَـٰقَوْمِ إِنِّى لَكُمْ نَذِيرٌۭ مُّبِينٌ",
+            "verseEn": "He said, \"O my people, indeed I am to you a clear warner -"
+          },
+          {
+            "ar": "الْأَلِيمَ",
+            "en": "the painful",
+            "ref": "10:97",
+            "verse": "وَلَوْ جَآءَتْهُمْ كُلُّ ءَايَةٍ حَتَّىٰ يَرَوُا۟ ٱلْعَذَابَ ٱلْأَلِيمَ",
+            "verseEn": "Even if every sign should come to them, until they see the painful punishment."
+          },
+          {
+            "ar": "حَفِيظًا",
+            "en": "(as) a guardian",
+            "ref": "42:48",
+            "verse": "فَإِنْ أَعْرَضُوا۟ فَمَآ أَرْسَلْنَـٰكَ عَلَيْهِمْ حَفِيظًا ۖ إِنْ عَلَيْكَ إِلَّا ٱلْبَلَـٰغُ ۗ وَإِنَّآ إِذَآ أَذَقْنَا ٱلْإِنسَـٰنَ مِنَّا رَحْمَةًۭ فَرِحَ بِهَا ۖ وَإِن تُصِبْهُمْ سَيِّئَةٌۢ بِمَا قَدَّمَتْ أَيْدِيهِمْ فَإِنَّ ٱلْإِنسَـٰنَ كَفُورٌۭ",
+            "verseEn": "But if they turn away - then We have not sent you, [O Muḥammad], over them as a guardian; upon you is only [the duty of] notification. And indeed, when We let man taste mercy from Us, he rejoices in it; but if evil afflicts him for what his hands have put forth, then indeed, man is ungrateful."
+          }
+        ]
+      },
+      {
+        "name": "الخِدَاعُ وَالِاسْتِهْزَاءُ",
+        "nameEn": "Trickery and mockery mentioned in the Qur'an",
+        "color": "green",
+        "items": [
+          {
+            "ar": "سِحْرٌ",
+            "en": "a magic",
+            "ref": "37:15",
+            "verse": "وَقَالُوٓا۟ إِنْ هَـٰذَآ إِلَّا سِحْرٌۭ مُّبِينٌ",
+            "verseEn": "And say, \"This is not but obvious magic."
+          },
+          {
+            "ar": "كَيْدًا",
+            "en": "a plot",
+            "ref": "52:42",
+            "verse": "أَمْ يُرِيدُونَ كَيْدًۭا ۖ فَٱلَّذِينَ كَفَرُوا۟ هُمُ ٱلْمَكِيدُونَ",
+            "verseEn": "Or do they intend a plan? But those who disbelieve - they are the object of a plan."
+          },
+          {
+            "ar": "مَكَرَ",
+            "en": "plotted",
+            "ref": "13:42",
+            "verse": "وَقَدْ مَكَرَ ٱلَّذِينَ مِن قَبْلِهِمْ فَلِلَّهِ ٱلْمَكْرُ جَمِيعًۭا ۖ يَعْلَمُ مَا تَكْسِبُ كُلُّ نَفْسٍۢ ۗ وَسَيَعْلَمُ ٱلْكُفَّـٰرُ لِمَنْ عُقْبَى ٱلدَّارِ",
+            "verseEn": "And those before them had plotted, but to Allāh belongs the plan entirely. He knows what every soul earns, and the disbelievers will know for whom is the final home."
+          },
+          {
+            "ar": "هُزُوًا",
+            "en": "(in) mockery",
+            "ref": "25:41",
+            "verse": "وَإِذَا رَأَوْكَ إِن يَتَّخِذُونَكَ إِلَّا هُزُوًا أَهَـٰذَا ٱلَّذِى بَعَثَ ٱللَّهُ رَسُولًا",
+            "verseEn": "And when they see you, [O Muḥammad], they take you not except in ridicule, [saying], \"Is this the one whom Allāh has sent as a messenger?"
+          }
+        ]
+      },
+      {
+        "name": "الْوَعْدُ وَالْعَهْدُ وَالْإِذْنُ",
+        "nameEn": "Words for pledges, promises and permissions",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "عَهْدًا",
+            "en": "a promise",
+            "ref": "19:78",
+            "verse": "أَطَّلَعَ ٱلْغَيْبَ أَمِ ٱتَّخَذَ عِندَ ٱلرَّحْمَـٰنِ عَهْدًۭا",
+            "verseEn": "Has he looked into the unseen, or has he taken from the Most Merciful a promise?"
+          },
+          {
+            "ar": "مَّوْثِقًا",
+            "en": "a promise",
+            "ref": "12:80",
+            "verse": "فَلَمَّا ٱسْتَيْـَٔسُوا۟ مِنْهُ خَلَصُوا۟ نَجِيًّۭا ۖ قَالَ كَبِيرُهُمْ أَلَمْ تَعْلَمُوٓا۟ أَنَّ أَبَاكُمْ قَدْ أَخَذَ عَلَيْكُم مَّوْثِقًۭا مِّنَ ٱللَّهِ وَمِن قَبْلُ مَا فَرَّطتُمْ فِى يُوسُفَ ۖ فَلَنْ أَبْرَحَ ٱلْأَرْضَ حَتَّىٰ يَأْذَنَ لِىٓ أَبِىٓ أَوْ يَحْكُمَ ٱللَّهُ لِى ۖ وَهُوَ خَيْرُ ٱلْحَـٰكِمِينَ",
+            "verseEn": "So when they had despaired of him, they secluded themselves in private consultation. The eldest of them said, \"Do you not know that your father has taken upon you an oath by Allāh and [that] before you failed in [your duty to] Joseph? So I will never leave [this] land until my father permits me or Allāh decides for me, and He is the best of judges."
+          },
+          {
+            "ar": "أَذِنتَ",
+            "en": "you grant leave",
+            "ref": "9:43",
+            "verse": "عَفَا ٱللَّهُ عَنكَ لِمَ أَذِنتَ لَهُمْ حَتَّىٰ يَتَبَيَّنَ لَكَ ٱلَّذِينَ صَدَقُوا۟ وَتَعْلَمَ ٱلْكَـٰذِبِينَ",
+            "verseEn": "Allāh has pardoned you, [O Muḥammad, but] why did you give them permission [to remain behind]? [You should not have] until it was evident to you who were truthful and you knew [who were] the liars."
+          },
+          {
+            "ar": "وُعِدْنَا",
+            "en": "we have been promised",
+            "ref": "23:83",
+            "verse": "لَقَدْ وُعِدْنَا نَحْنُ وَءَابَآؤُنَا هَـٰذَا مِن قَبْلُ إِنْ هَـٰذَآ إِلَّآ أَسَـٰطِيرُ ٱلْأَوَّلِينَ",
+            "verseEn": "We have been promised this, we and our forefathers, before; this is not but legends of the former peoples.\""
+          }
+        ]
+      },
+      {
+        "name": "الأَنْصَارُ وَالأَعْدَاءُ",
+        "nameEn": "Helpers and opponents mentioned in the Qur'an",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "عَدُوٌّ",
+            "en": "(are) enemies",
+            "ref": "26:77",
+            "verse": "فَإِنَّهُمْ عَدُوٌّۭ لِّىٓ إِلَّا رَبَّ ٱلْعَـٰلَمِينَ",
+            "verseEn": "Indeed, they are enemies to me, except the Lord of the worlds,"
+          },
+          {
+            "ar": "ضِدًّا",
+            "en": "opponents",
+            "ref": "19:82",
+            "verse": "كَلَّا ۚ سَيَكْفُرُونَ بِعِبَادَتِهِمْ وَيَكُونُونَ عَلَيْهِمْ ضِدًّا",
+            "verseEn": "No! They [i.e., those \"gods\"] will deny their worship of them and will be against them opponents [on the Day of Judgement]."
+          },
+          {
+            "ar": "أَوْلِيَآؤُكُمْ",
+            "en": "(are) your protectors",
+            "ref": "41:31",
+            "verse": "نَحْنُ أَوْلِيَآؤُكُمْ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا وَفِى ٱلْـَٔاخِرَةِ ۖ وَلَكُمْ فِيهَا مَا تَشْتَهِىٓ أَنفُسُكُمْ وَلَكُمْ فِيهَا مَا تَدَّعُونَ",
+            "verseEn": "We [angels] were your allies in worldly life and [are so] in the Hereafter. And you will have therein whatever your souls desire, and you will have therein whatever you request [or wish]"
+          },
+          {
+            "ar": "نَصِيرًا",
+            "en": "any helper",
+            "ref": "17:75",
+            "verse": "إِذًۭا لَّأَذَقْنَـٰكَ ضِعْفَ ٱلْحَيَوٰةِ وَضِعْفَ ٱلْمَمَاتِ ثُمَّ لَا تَجِدُ لَكَ عَلَيْنَا نَصِيرًۭا",
+            "verseEn": "Then [if you had], We would have made you taste double [punishment in] life and double [after] death. Then you would not find for yourself against Us a helper."
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "خاسئا",
+    "display": "خَاسِئًا",
+    "hint": "Describes vision returning humbled and worn out after searching the sky for flaws",
+    "verseRef": "67:4",
+    "arabicVerse": "ثُمَّ ٱرْجِعِ ٱلْبَصَرَ كَرَّتَيْنِ يَنقَلِبْ إِلَيْكَ ٱلْبَصَرُ خَاسِئًۭا وَهُوَ حَسِيرٌۭ",
+    "verse": "67:4 - Then return [your] vision twice again. [Your] vision will return to you humbled while it is fatigued."
+  },
+  "scramble": {
+    "verseRef": "50:45",
+    "reference": "Surah Qaf (50:45)",
+    "segments": [
+      "نَحْنُ أَعْلَمُ",
+      "بِمَا يَقُولُونَ",
+      "وَمَا أَنتَ",
+      "عَلَيْهِم بِجَبَّارٍ",
+      "فَذَكِّرْ بِالْقُرْآنِ",
+      "مَن يَخَافُ وَعِيدِ"
+    ],
+    "translations": [
+      "We know best [of] what",
+      "they say and not",
+      "(are) you over them",
+      "the one to compel But remind",
+      "with the Quran whoever",
+      "fears My threat"
+    ],
+    "hint": "Allah's perfect knowledge of people's words and the Prophet's role to remind with the Quran",
+    "arabic": "نَّحْنُ أَعْلَمُ بِمَا يَقُولُونَ ۖ وَمَآ أَنتَ عَلَيْهِم بِجَبَّارٍۢ ۖ فَذَكِّرْ بِٱلْقُرْءَانِ مَن يَخَافُ وَعِيدِ",
+    "words": [
+      "نَّحْنُ أَعْلَمُ بِمَا",
+      "يَقُولُونَ ۖ وَمَآ",
+      "أَنتَ عَلَيْهِم",
+      "بِجَبَّارٍۢ ۖ فَذَكِّرْ",
+      "بِٱلْقُرْءَانِ مَن",
+      "يَخَافُ وَعِيدِ"
+    ],
+    "verseEn": "We are most knowing of what they say, and you are not over them a tyrant. But remind by the Qur’ān whoever fears My threat."
+  },
+  "roothive": {
+    "center": "ب",
+    "outer": [
+      "ه",
+      "م",
+      "ش",
+      "ي",
+      "ر",
+      "ا"
+    ],
+    "root": {
+      "letters": "بشر",
+      "display": "ب ش ر",
+      "translit": "b-sh-r",
+      "meaning": "The core idea is happy news that brightens the face. From it come words for a person, a bearer of glad tidings, the good news itself, and rejoicing together.",
+      "occurrences": 123,
+      "lemmaCount": 11
+    },
+    "words": [
+      {
+        "w": "ابي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَبَى",
+            "gloss": "refused",
+            "type": "verb",
+            "root": "أبي",
+            "count": 13,
+            "ref": "2:34",
+            "pos": 9,
+            "alt": [
+              "refuse"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "باب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "باب",
+            "gloss": "gates",
+            "type": "noun",
+            "root": "بوب",
+            "count": 27,
+            "ref": "6:44",
+            "pos": 8,
+            "alt": [
+              "gate",
+              "doors"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "برا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بَرَّأَ",
+            "gloss": "absolve",
+            "type": "verb",
+            "root": "برأ",
+            "count": 2,
+            "ref": "12:53",
+            "pos": 2,
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "بشر",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "بُشِّرَ",
+            "gloss": "is given good news",
+            "type": "verb",
+            "root": "بشر",
+            "count": 38,
+            "ref": "4:138",
+            "pos": 1,
+            "alt": [
+              "give tidings",
+              "has been given good news"
+            ],
+            "form": 2
+          },
+          {
+            "lemma": "بَشَر",
+            "gloss": "man",
+            "type": "noun",
+            "root": "بشر",
+            "count": 37,
+            "ref": "3:47",
+            "pos": 9,
+            "alt": [
+              "human being",
+              "human"
+            ]
+          },
+          {
+            "lemma": "بُشْر",
+            "gloss": "glad tidings",
+            "type": "noun",
+            "root": "بشر",
+            "count": 3,
+            "ref": "7:57",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "ربا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "رِبا",
+            "gloss": "usury",
+            "type": "noun",
+            "root": "ربو",
+            "count": 7,
+            "ref": "2:275",
+            "pos": 3
+          }
+        ]
+      },
+      {
+        "w": "ربي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "رَبَّيَ",
+            "gloss": "brought me up",
+            "type": "verb",
+            "root": "ربو",
+            "count": 2,
+            "ref": "17:24",
+            "pos": 11,
+            "alt": [
+              "bring you up"
+            ],
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "ريب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "رَيْب",
+            "gloss": "doubt",
+            "type": "noun",
+            "root": "ريب",
+            "count": 18,
+            "ref": "2:2",
+            "pos": 4,
+            "alt": [
+              "misfortune of time"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "شرب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "شَرِبَ",
+            "gloss": "drink",
+            "type": "verb",
+            "root": "شرب",
+            "count": 15,
+            "ref": "2:249",
+            "pos": 11,
+            "alt": [
+              "drinks"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "شِرْب",
+            "gloss": "drink",
+            "type": "noun",
+            "root": "شرب",
+            "count": 3,
+            "ref": "26:155",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "ماب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَآب",
+            "gloss": "place of return",
+            "type": "noun",
+            "root": "أوب",
+            "count": 9,
+            "ref": "13:29",
+            "pos": 8,
+            "alt": [
+              "return"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ابشر",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "أَبْشِرُ",
+            "gloss": "receive the glad tidings",
+            "type": "verb",
+            "root": "بشر",
+            "count": 1,
+            "ref": "41:30",
+            "pos": 15,
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اربي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَرْبَى",
+            "gloss": "more numerous",
+            "type": "verb",
+            "root": "ربو",
+            "count": 2,
+            "ref": "16:92",
+            "pos": 18,
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "باري",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "بارِئ",
+            "gloss": "creator",
+            "type": "active participle",
+            "root": "برأ",
+            "count": 3,
+            "ref": "2:54",
+            "pos": 13,
+            "alt": [
+              "inventor"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "باشر",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "باشِرُ",
+            "gloss": "have relations with",
+            "type": "verb",
+            "root": "بشر",
+            "count": 2,
+            "ref": "2:187",
+            "pos": 25,
+            "form": 3
+          }
+        ]
+      },
+      {
+        "w": "بريه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "بَرِيَّة",
+            "gloss": "creatures",
+            "type": "noun",
+            "root": "برأ",
+            "count": 2,
+            "ref": "98:6",
+            "pos": 16
+          }
+        ]
+      },
+      {
+        "w": "بشري",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "بُشْرَى",
+            "gloss": "good news",
+            "type": "noun",
+            "root": "بشر",
+            "count": 15,
+            "ref": "3:126",
+            "pos": 5,
+            "alt": [
+              "good tidings",
+              "glad tidings"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بشير",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "بَشِير",
+            "gloss": "bearer of glad tidings",
+            "type": "noun",
+            "root": "بشر",
+            "count": 9,
+            "ref": "2:119",
+            "pos": 4,
+            "alt": [
+              "giver of glad tidings",
+              "bearer of good news"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "شارب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "شارِب",
+            "gloss": "drinkers",
+            "type": "active participle",
+            "root": "شرب",
+            "count": 5,
+            "ref": "16:66",
+            "pos": 17,
+            "alt": [
+              "drink",
+              "to the drinkers"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "شراب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "شَراب",
+            "gloss": "drink",
+            "type": "noun",
+            "root": "شرب",
+            "count": 11,
+            "ref": "6:70",
+            "pos": 38,
+            "alt": [
+              "any drink"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "شهاب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "شِهاب",
+            "gloss": "burning flame",
+            "type": "noun",
+            "root": "شهب",
+            "count": 4,
+            "ref": "15:18",
+            "pos": 6,
+            "alt": [
+              "flaming fire"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مبشر",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مُبَشِّر",
+            "gloss": "bearers of glad tidings",
+            "type": "active participle",
+            "root": "بشر",
+            "count": 9,
+            "ref": "2:213",
+            "pos": 8,
+            "alt": [
+              "bearer of glad tidings"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مريب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُرِيب",
+            "gloss": "suspicious",
+            "type": "active participle",
+            "root": "ريب",
+            "count": 7,
+            "ref": "11:62",
+            "pos": 21,
+            "alt": [
+              "disquieting",
+              "doubter"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مشرب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَشْرَب",
+            "gloss": "drinking place",
+            "type": "noun",
+            "root": "شرب",
+            "count": 3,
+            "ref": "2:60",
+            "pos": 18,
+            "alt": [
+              "drinks"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بهيمه",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "بَهِيمَة",
+            "gloss": "beast",
+            "type": "noun",
+            "root": "بهم",
+            "count": 3,
+            "ref": "5:1",
+            "pos": 8,
+            "alt": [
+              "quadruped"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مبشره",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "مُبَشِّرَة",
+            "gloss": "bearers of glad tidings",
+            "type": "noun",
+            "root": "بشر",
+            "count": 1,
+            "ref": "30:46",
+            "pos": 6
+          }
+        ]
+      }
+    ],
+    "otherFamily": [
+      {
+        "lemma": "يَسْتَبْشِرُ",
+        "gloss": "rejoice",
+        "type": "verb",
+        "root": "بشر",
+        "count": 7,
+        "ref": "3:170",
+        "pos": 7,
+        "alt": [
+          "receive good tidings",
+          "rejoicing"
+        ],
+        "form": 10
+      },
+      {
+        "lemma": "مُسْتَبْشِرَة",
+        "gloss": "rejoicing at good news",
+        "type": "active participle",
+        "root": "بشر",
+        "count": 1,
+        "ref": "80:39",
+        "pos": 2
+      }
+    ],
+    "maxScore": 55,
+    "featuredRoot": "بشر"
+  }
+}

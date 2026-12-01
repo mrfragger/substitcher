@@ -1,0 +1,61 @@
+{
+  "title": "Ang Selyo Labaw sa Langob",
+  "intro": "Handurawa ang usa ka gisaligan nga kalag sa usa ka siyudad sa mga diosdios, nga nailhan sa pagkamatinud-anon dugay na sa wala pa moabot ang pagpadayag. Moadto ka sa usa ka mingaw nga langob, unya usa ka panaw sa pag-ikyas sa kagabhion nga mag-usab sa kasaysayan. Mahimo ba nimo nganlan kining alagad ni Allah?",
+  "clues": [
+    "Nailhan ako sa akong katawhan isip usa ka kasaligan sa wala pa moabot kanako ang pagpadayag.",
+    "Miadto ko sa usa ka langob aron mosimba sa dihang ang unang mga pulong sa pagpadayag mikunsad kanako.",
+    "Giatubang nako ang boycott, pagbiaybiay, ug kasubo sa akong siyudad apan nagpadayon gihapon ako sa pagtawag sa usa ka Diyos.",
+    "Gidala ako sa kagabhion gikan sa sagrado nga mosque ngadto sa pinakalayong mosque ug sa unahan pa.",
+    "Mibiya ko sa akong balay sa kagabhion uban sa akong kauban, nagpasilong sa usa ka langob samtang nangita ang mga naggukod.",
+    "Nisulod ko sa usa ka bag-ong siyudad diin si Allah nagtukod alang kanako og usa ka komunidad ug nahuman ang akong misyon isip usa ka kalooy sa kalibutan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kinsa Ako?",
+      "options": [
+        "Propeta Isa",
+        "Propeta Muhammad",
+        "Propeta Nuh",
+        "Propeta Ibrahim",
+        "Propeta Musa"
+      ],
+      "answer": "Propeta Muhammad"
+    },
+    "trial": {
+      "label": "Pagsulay/Hingpit",
+      "options": [
+        "Ang Hijrah ngadto sa Madinah ug ang pagkatukod sa komunidad",
+        "Gitulon sa dakong isda",
+        "Pagbahin sa dagat aron makaikyas kang Paraon",
+        "Pagtukod sa Arka aron Maluwas sa Lunop",
+        "Gilabay sa kalayo tungod sa pagdugmok sa mga diosdios"
+      ],
+      "answer": "Ang Hijrah ngadto sa Madinah ug ang pagkatukod sa komunidad"
+    },
+    "location": {
+      "label": "Pangunang Elemento",
+      "options": [
+        "Ang nagdilaab nga kalayo nga giandam sa mga magsisimba sa mga diosdios",
+        "Ang Arka nga gitukod ubos sa balaang instruksyon",
+        "Langob sa Thawr sa panaw sa paglalin",
+        "Bukid sa Sinai diin nadawat ang Torah",
+        "Tiyan sa balyena sa kahiladman sa dagat"
+      ],
+      "answer": "Langob sa Thawr sa panaw sa paglalin"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Ang Lunop nalumos sa mga dili magtutuo ug ang mga magtutuo naluwas",
+        "Ang kalayo nahimong bugnaw ug malinawon pinaagi sa sugo ni Allah",
+        "Gibuhian sa balyena ang iyang bihag human sa paghinulsol ug paghimaya",
+        "Ang dagat milumos kang Paraon ug sa iyang kasundalohan",
+        "Usa ka luwas nga komunidad ang natukod ug ang Islam mikaylap isip kalooy sa kalibutan"
+      ],
+      "answer": "Usa ka luwas nga komunidad ang natukod ug ang Islam mikaylap isip kalooy sa kalibutan"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

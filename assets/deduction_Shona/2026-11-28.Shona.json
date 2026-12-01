@@ -1,0 +1,61 @@
+{
+  "title": "Chisimbiso Chiri Mhiri Kwebako",
+  "intro": "Fungidzira mweya wakavimbika muguta rezvifananidzo, unozivikanwa nekuvimbika kare kare zvisati zvazarurwa. Enda kubako riri roga, wobva waenda rwendo rweusiku rwekutiza ruchachinja nhoroondo. Ungataura zita remuranda uyu waAllah here?",
+  "clues": [
+    "Ndaizivikanwa pakati pevanhu vangu semunhu akavimbika ndisati ndaziviswa.",
+    "Ndakaenda kubako kunonamata apo mashoko ekutanga ezvakazarurwa akandiwira.",
+    "Ndakasangana nekurambidzwa, kusekwa uye kushungurudzika muguta rangu asi ndakaramba ndichidana kuna Mwari mumwe chete.",
+    "Ndakatorwa husiku kubva mumosque tsvene kuenda kumosque iri kure nekure.",
+    "Ndakabuda mumba mangu husiku neshamwari yangu, ndakavanda mubako apo vainditevera vaitsvaga.",
+    "Ndakapinda muguta idzva umo Allah akandigadzirira nharaunda uye akapedzisa basa rangu setsitsi kunyika."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Muprofita Isa",
+        "Muporofita Muhammad",
+        "Muprofita Nuh",
+        "Muprofita Ibrahim",
+        "Muprofita Musa"
+      ],
+      "answer": "Muporofita Muhammad"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Hijrah kuenda kuMadina uye kuumbwa kwenharaunda",
+        "Kumedzwa nehove huru",
+        "Kuparadzanisa gungwa kuti vatize Farao",
+        "Kuvaka Areka kuti ipone paMafashamo",
+        "Kukandwa mumoto nekuda kwekuputsa zvifananidzo"
+      ],
+      "answer": "Hijrah kuenda kuMadina uye kuumbwa kwenharaunda"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Moto unopfuta wakagadzirwa nevanonamata zvifananidzo",
+        "Areka yakavakwa pasi pemirairo yaMwari",
+        "Bako reThawr parwendo rwekutama",
+        "Gomo reSinai uko Torah yakagamuchirwa",
+        "Dumbu rehove riri pasi pegungwa"
+      ],
+      "answer": "Bako reThawr parwendo rwekutama"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Mafashamo akanyudza vasingatendi uye vatendi vakaponeswa",
+        "Moto wakatonhora uye wakanyarara nekuraira kwaAllah",
+        "Hove huru yakasunungura musungwa wayo mushure mekupfidza nekukudzwa",
+        "Gungwa rakanyudza Farao neuto rake",
+        "Nharaunda yakachengeteka yakavambwa uye Islam yakapararira setsitsi kunyika"
+      ],
+      "answer": "Nharaunda yakachengeteka yakavambwa uye Islam yakapararira setsitsi kunyika"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Mongongo oyo euti na Berceau",
+  "intro": "Kanisá mwana oyo abotami sika azali koloba na polele ntango asimbi ye na mabɔkɔ ya bolingo, azali kobatela kozanga mbeba mpe kosakola komipesa epai ya Allah. Kobanda na kosala mabele ya lima na lolenge ya ndɛkɛ tii na kobenga epai ya losambo mpe ya bolingo malamu, mosaleli oyo ya Allah amemaka bilembo oyo etikaka batali na kokamwa. Bokende liboso pe bo découvrir identité oyo ezali sima ya ba merveilles oyo.",
+  "clues": [
+    "Nabotamaki kozanga tata na etinda ya Allah, lokola elembo mpo na bomoto.",
+    "Nalobaki lokola bebe na berceau, komisakolaka mosali ya Allah oyo apesameli emoniseli.",
+    "Bateyaki ngai Buku mpe mayele mpe Torah mpe Nsango Malamu.",
+    "Nabikisaki bakufi miso mpe ba maba mpe nasekwisaki bakufi na ndingisa ya Allah.",
+    "Nasalaki mabele ya lima na lolenge ya bandeke mpe bakomaki bandeke na ndingisa ya Allah.",
+    "Nasakolaki nsango ya esengo ya momemi-nsango moko oyo akoya nsima na ngai na nkombo Ahmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nazali Nani?",
+      "options": [
+        "Jalut (Goliate) .",
+        "Mosakoli Dhul-Kifl",
+        "Mosakoli Salih",
+        "Mosakoli Isa (Yesu) .",
+        "Mosakoli Al-Yasa (Elisa) ."
+      ],
+      "answer": "Mosakoli Isa (Yesu) ."
+    },
+    "trial": {
+      "label": "Momekano/Evenement",
+      "options": [
+        "Emelamaki na mbisi moko monene",
+        "Atongaki masuwa mpo na kobika na mpela",
+        "Alobaki na berceau mpe asalaki makamwisi na ndingisa ya Allah",
+        "Babwakaki yango na mɔtɔ oyo basalaki malili mpe na likama te",
+        "Akaboli mbu na lingenda"
+      ],
+      "answer": "Alobaki na berceau mpe asalaki makamwisi na ndingisa ya Allah"
+    },
+    "location": {
+      "label": "Elemento ya ntina",
+      "options": [
+        "Zamba oyo ezali kozika",
+        "Bandɛkɛ ya mabele ya lima ekómaki na bomoi",
+        "Sanduku",
+        "Mwana ya Ngombe ya Wolo",
+        "Ba Staff oyo ekomaki nyoka"
+      ],
+      "answer": "Bandɛkɛ ya mabele ya lima ekómaki na bomoi"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Ebebisamaki na koningana ya mabele moko ya makasi",
+        "Ebebisamaki na mopɛpɛ moko ya nkake",
+        "Azindaki na mpela monene",
+        "Komelama na mabele mpo na lolendo",
+        "Atombolami epai ya Allah, abomami te mpe babakamaki na ekulusu te"
+      ],
+      "answer": "Atombolami epai ya Allah, abomami te mpe babakamaki na ekulusu te"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

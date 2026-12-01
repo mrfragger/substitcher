@@ -1,0 +1,61 @@
+{
+  "title": "Ukuphazamiseka Okwathola Isambulo",
+  "intro": "Embuthanweni ogcwele abantu lapho ukunaka kugxile kwabanamandla nabanamandla, umfuni ongabonakali wafika ngokuthula, elangazelela ukukhunjulwa. Uma enganakwa ekuqaleni, lo mphefumulo wawuzoba yisizathu sokulungiswa kwaphezulu okwakudumisa ubuqotho kunesikhundla.",
+  "clues": [
+    "Ngazinikela ngobuqotho, ngifuna ukuhlanzwa nokuzuza kulesi sikhumbuzo.",
+    "Ngasondela ngesikhathi uMthunywa exoxa nabaholi abavelele bamaQuraysh, nginethemba lokuthola isiqondiso.",
+    "Angikwazi ukubona ngamehlo ami, kodwa ngafuna ukuqonda ngenhliziyo yami.",
+    "Ngacasuka futhi ngafulathela ngaleso sikhathi, hhayi ngenxa yenzondo kodwa ngenxa yokuphazamiseka.",
+    "U-Allah wembula amavesi akhuza lokho kukhungatheka nokuhlonipha ukuza kwami ​​​​okuqotho.",
+    "Ngingu-Abdullah ibn Umm Maktum, umngane oyimpumputhe okufika kwakhe kwabangela ukuba kwembulwe iSurah Abasa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ngingubani mina?",
+      "options": [
+        "UHamza ibn Abdul Muttalib",
+        "UWaraqah ibn Nawfal",
+        "U-Abdullah ibn Umm Maktum, Umngane Oyimpumputhe",
+        "U-Abu Jahl ibn Hisham",
+        "UMus'ab ibn Umayr"
+      ],
+      "answer": "U-Abdullah ibn Umm Maktum, Umngane Oyimpumputhe"
+    },
+    "trial": {
+      "label": "Kwakuyini Isivivinyo/Isenzakalo Sami?",
+      "options": [
+        "Ngafuna ukuhlukana kwenyanga njengobufakazi",
+        "Ngigwinywe yinhlanzi enkulu ngokushiya abantu bakithi",
+        "Ngize ngifuna ukuhlanzwa ngenkathi uMprofethi ematasa namakhosi amaQuraysh",
+        "Ngacelwa ukuba ngichaze iphupho lenkosi ejele",
+        "Ngayalwa ukuba nginikele ngengane yami okuwukuphela kwayo"
+      ],
+      "answer": "Ngize ngifuna ukuhlanzwa ngenkathi uMprofethi ematasa namakhosi amaQuraysh"
+    },
+    "location": {
+      "label": "Isici Esiyinhloko Sendaba Yami",
+      "options": [
+        "Isigodlo sengilazi enesibuko eSaba",
+        "Umlilo olungiselelwe umchithi wezithombe",
+        "Umthombo lapho ihembe lalinamanzi khona ngegazi mbumbulu",
+        "Umkhumbi owakhelwe ukusinda kuzamcolo",
+        "Iqembu lamakhosi amaQuraysh libizelwa kwi-Islam"
+      ],
+      "answer": "Iqembu lamakhosi amaQuraysh libizelwa kwi-Islam"
+    },
+    "outcome": {
+      "label": "Yini Eyanqunywa Ngami?",
+      "options": [
+        "UNkulunkulu wabangela umhlaba ukuba ungigwinye mina nengcebo yami ngenxa yokuziqhenya kwami",
+        "U-Allah wangicwilisa kanye nebutho lami olwandle oluhlukene",
+        "U-Allah wangiphendula mina nabantu bami saba yizinkawu ngenxa yokwephula iSabatha",
+        "U-Allah wembula uSurah Abasa engidumisa futhi uMprofethi wangamukela ngemva kwalokho",
+        "U-Allah wathumela izinyoni namatshe obumba ukuze zibhubhise ibutho lami"
+      ],
+      "answer": "U-Allah wembula uSurah Abasa engidumisa futhi uMprofethi wangamukela ngemva kwalokho"
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

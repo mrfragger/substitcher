@@ -1,0 +1,61 @@
+{
+  "title": "Ar gêr a zo troet war-du an traoñ",
+  "intro": "En ur saonenn leun a vreinadurezh, un ene feal a savas e-unan a-enep ar mare. Karget da c'halv ur gumuniezh difennet en-dro d'ar glannder, an dudenn-se a c'houzañvas mousc'hoarzh, gourdrouzoù ha distruj diwezhañ o tiskenn eus an oabl.",
+  "clues": [
+    "Kaset on bet evel kannad d'ur gumuniezh a dremenas an holl harzoù.",
+    "Diwallet em eus va fobl diwar-benn un direizhder na oa bet graet gant bro ebet en o raok.",
+    "Kinnig a ran titouroù e glannder, met va fobl a rae goap ac'hanon hag a c'houlenne kastiz e-lec'h.",
+    "Pediñ a ran Allah evit sikour ac'hanon a-enep ma fobl breinet pa felle dezho skarzhañ ac'hanon.",
+    "Aeled a zeuas da'm c'havout e stumm tud pedet, ha spontet em boa evito abalamour d'am fobl.",
+    "Gourc'hemennet e voe din mont kuit diouzh an noz gant ma heulierien, ha mein pri poazhet a gouezhas war ar re a chome war o lerc'h."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Piv on-me ?",
+      "options": [
+        "Ar profed Shuayb",
+        "Ar profed Lut",
+        "Ar profed Idris",
+        "Ar profed Salih",
+        "Profed Hud"
+      ],
+      "answer": "Ar profed Lut"
+    },
+    "trial": {
+      "label": "Petra oa torfed ma fobl?",
+      "options": [
+        "Troc'hañ kañval Allah Allah",
+        "Ober un direizhder mezhus dianav da vro ebet a-raok",
+        "Sevel tourioù uhel dre lorc'h",
+        "Azeuliñ al leue aour hep bezañ o penn",
+        "Muzuliañ ha pouez an dalc'h er c'henwerzh"
+      ],
+      "answer": "Ober un direizhder mezhus dianav da vro ebet a-raok"
+    },
+    "location": {
+      "label": "Petra a oa bet kaset a-enep an dorfedourien ?",
+      "options": [
+        "Un dour-beuz a c'holoas ar menezioù",
+        "Mein pri poazhet merket gant ho Aotrou",
+        "Un taol kreñv a dapas anezho da sav-heol",
+        "Evned o tougen mein a-enep un arme gant olifanted",
+        "Un toullad loened, laou ha raned"
+      ],
+      "answer": "Mein pri poazhet merket gant ho Aotrou"
+    },
+    "outcome": {
+      "label": "Petra eo bet ma disoc'h diwezhañ ?",
+      "options": [
+        "savet on bet bev betek an neñvoù",
+        "Lonket on bet gant ur pesk bras neuze pardonet",
+        "Taolet on bet en tan hag a zeuas da vezañ fresk ha sur",
+        "Saveteet on bet gant ma heulierien nemet ma fried a oa chomet war e lerc'h",
+        "Kousket em eus en ur c'hev e-pad meur a vloaz"
+      ],
+      "answer": "Saveteet on bet gant ma heulierien nemet ma fried a oa chomet war e lerc'h"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

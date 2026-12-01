@@ -1,0 +1,61 @@
+{
+  "title": "Itywina Ngaphaya Komqolomba",
+  "intro": "Khawucinge ngomphefumlo othembekileyo kwisixeko sezithixo, owaziwa ngokunyaniseka kudala ngaphambi kokuba kutyhileke. Phindela emqolombeni ongenanto, uze emva koko uhambo lwasebusuku lokusaba oluya kuyila imbali ngokutsha. Ungalibiza eli khoboka lika-Allah?",
+  "clues": [
+    "Bendisaziwa phakathi kwabantu bakuthi njengomntu othembekileyo ngaphambi kokuba ndityhilelwe.",
+    "Ndabuyela emqolombeni ukuze ndinqule xa amazwi okuqala esityhilelo ehla phezu kwam.",
+    "Ndajongana nokungavunyelwa, ukugculelwa kunye nosizi kwisixeko sam kodwa ndaqhubeka ndibiza uThixo omnye.",
+    "Ndathathwa ebusuku ndisuka kwi-mosque engcwele ndasiwa kwi-mosque ekude nangaphaya.",
+    "Ndaphuma endlwini yam ebusuku nomntu endandihamba naye, ndazimela emqolombeni ngelixa abantu ababendisukela babekhangela.",
+    "Ndangena kwisixeko esitsha apho uAllah wandimisela khona uluntu waza wagqibezela umsebenzi wam njengenceba kwihlabathi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "Umprofeti uIsa",
+        "Umprofeti uMuhammad",
+        "Umprofeti uNuh",
+        "Umprofeti uIbrahim",
+        "Umprofeti uMusa"
+      ],
+      "answer": "Umprofeti uMuhammad"
+    },
+    "trial": {
+      "label": "Uvavanyo/Isiganeko",
+      "options": [
+        "Ukusuka eHijrah ukuya eMadinah kunye nokusekwa koluntu",
+        "Ukuginywa yintlanzi enkulu",
+        "Ukwahlukanisa ulwandle ukuze abaleke kuFaro",
+        "Ukwakha iTyeya ukuze isinde kuMkhukula",
+        "Ukuphoswa emlilweni ngenxa yokuphula izithixo"
+      ],
+      "answer": "Ukusuka eHijrah ukuya eMadinah kunye nokusekwa koluntu"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "Umlilo ovuthayo olungiselelwe ngabanquli bezithixo",
+        "Ityeya yakhiwa phantsi kwemiyalelo kaThixo",
+        "Umqolomba weThawr kuhambo lokufuduka",
+        "INtaba yeSinayi apho kwafunyanwa khona iTorah",
+        "Isisu somnenga enzulwini yolwandle"
+      ],
+      "answer": "Umqolomba weThawr kuhambo lokufuduka"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "UMkhukula wabarhaxa abo babengakholwayo baza abakholwayo basindiswa.",
+        "Umlilo waba noxolo kwaye waphola ngomyalelo ka-Allah",
+        "Umnenga wakhulula ibanjwa lawo emva kokuguquka nokuzukiswa",
+        "Ulwandle lwamntywilisela uFaro nomkhosi wakhe",
+        "Kwasekwa uluntu olukhuselekileyo kwaye ubuSilamsi basasazeka njengenceba kwihlabathi liphela"
+      ],
+      "answer": "Kwasekwa uluntu olukhuselekileyo kwaye ubuSilamsi basasazeka njengenceba kwihlabathi liphela"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

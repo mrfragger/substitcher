@@ -1,0 +1,61 @@
+{
+  "title": "El sello más allá de la cueva",
+  "intro": "Imagina a un alma de confianza en una ciudad de ídolos, conocida por su honestidad mucho antes de la revelación. Se retira a una cueva solitaria y luego emprende una travesía nocturna que cambiaría el curso de la historia. ¿Puedes identificar a este siervo de Alá?",
+  "clues": [
+    "Antes de que me llegara la revelación, yo era conocido entre mi gente como el digno de confianza.",
+    "Me retiré a una cueva para orar cuando las primeras palabras de la revelación descendieron sobre mí.",
+    "En mi ciudad sufrí boicots, burlas y dolor, pero seguí clamando a un solo Dios.",
+    "Me llevaron de noche desde la mezquita sagrada hasta la mezquita más lejana y más allá.",
+    "Salí de mi casa de noche con mi compañero y nos refugiamos en una cueva mientras los perseguidores nos buscaban.",
+    "Entré en una nueva ciudad donde Alá estableció para mí una comunidad y completó mi misión como una misericordia para los mundos."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "Profeta Isaías",
+        "El profeta Mahoma",
+        "Profeta Noé",
+        "Profeta Ibrahim",
+        "El profeta Musa"
+      ],
+      "answer": "El profeta Mahoma"
+    },
+    "trial": {
+      "label": "Prueba/Evento",
+      "options": [
+        "Hégira a Medina y establecimiento de la comunidad",
+        "Ser tragado por el gran pez",
+        "Separando el mar para escapar del faraón",
+        "Construyendo el Arca para sobrevivir al Diluvio",
+        "Ser arrojado al fuego por romper ídolos"
+      ],
+      "answer": "Hégira a Medina y establecimiento de la comunidad"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "El fuego abrasador preparado por los idólatras",
+        "El Arca fue construida bajo instrucción divina",
+        "La cueva de Thawr en el viaje de la migración.",
+        "El monte Sinaí, donde se recibió la Torá.",
+        "Vientre de ballena en las profundidades del mar"
+      ],
+      "answer": "La cueva de Thawr en el viaje de la migración."
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "El Diluvio ahogó a los incrédulos y los creyentes fueron salvados",
+        "El fuego se volvió frío y pacífico por mandato de Alá.",
+        "La ballena liberó a su cautivo tras arrepentirse y glorificarlo.",
+        "El mar ahogó al faraón y a su ejército.",
+        "Se fundó una comunidad segura y el Islam se extendió como una misericordia para el mundo."
+      ],
+      "answer": "Se fundó una comunidad segura y el Islam se extendió como una misericordia para el mundo."
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

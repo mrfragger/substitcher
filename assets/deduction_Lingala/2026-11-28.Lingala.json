@@ -1,0 +1,61 @@
+{
+  "title": "Sello oyo eleki Libulu",
+  "intro": "Kanisá molimo oyo batyelaka motema na engumba ya bikeko, oyo eyebani mpo na bosembo kala liboso ete emoniseli eya. Bozonga sima na libulu moko oyo ezali yo moko, sima mobembo ya butu ya kokima oyo ekobongisa lisusu lisolo. Okoki kopesa kombo ya mosali oyo ya Allah?",
+  "clues": [
+    "Nayebanaki kati na bato na ngai lokola moto ya kotyela motema liboso ete emoniseli eyaki epai na ngai.",
+    "Nazongaki nsima na libulu moko mpo na losambo ntango maloba ya yambo ya emoniseli ekita likolo na ngai.",
+    "Nakutanaki na boycott, maseki mpe mawa na engumba na ngai nzokande nakobaki kobenga Nzambe moko.",
+    "Bamemaki ngai na butu longwa na mosquée mosantu kino na mosquée oyo ezalaki mosika mpe koleka.",
+    "Nalongwaki na ndako na ngai na butu elongo na moninga na ngai, komibomba na libulu moko wana bato oyo bazalaki kolanda ngai bazalaki kolukaluka.",
+    "Nakotaki na engumba ya sika esika Allah atie mpo na ngai lisanga mpe nasilisaki mission na ngai lokola ngolu na mokili."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nazali Nani?",
+      "options": [
+        "Mosakoli Yis",
+        "Mosakoli Muhammad",
+        "Mosakoli Nuh",
+        "Mosakoli Ibrahim",
+        "Mosakoli Musa"
+      ],
+      "answer": "Mosakoli Muhammad"
+    },
+    "trial": {
+      "label": "Momekano/Evenement",
+      "options": [
+        "Hijrah na Madinah na établissement ya communauté",
+        "Komelama na mbisi minene",
+        "Kokabola mbu mpo na kokima Farao",
+        "Kotonga Sanduku mpo na kobika na Mpela",
+        "Kobwakama na mɔtɔ mpo na kobuka bikeko"
+      ],
+      "answer": "Hijrah na Madinah na établissement ya communauté"
+    },
+    "location": {
+      "label": "Elemento ya ntina",
+      "options": [
+        "Mɔtɔ ya mɔtɔ oyo basambeli ya bikeko babongisaki",
+        "Sanduku oyo etongamaki na kolanda mateya ya Nzambe",
+        "Cave ya Thawr na mobembo ya migration",
+        "Ngomba Sinai epai bazwaki Torah",
+        "Libumu ya baleine na bozindo ya mbu"
+      ],
+      "answer": "Cave ya Thawr na mobembo ya migration"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Mpela ezindisaki bato oyo bazangi kondima mpe bandimi babikisamaki",
+        "Mɔtɔ ekomaki malili mpe kimia na etinda ya Allah",
+        "Baleine ebimisaki bakangami na yango nsima ya kobongola motema mpe kokumisama",
+        "Mai monene ezindaki Farao ná basoda na ye",
+        "Lisanga ya bokengi esalemaki mpe Islam epalanganaki lokola ngolu na mokili"
+      ],
+      "answer": "Lisanga ya bokengi esalemaki mpe Islam epalanganaki lokola ngolu na mokili"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

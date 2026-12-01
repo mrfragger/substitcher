@@ -1,0 +1,61 @@
+{
+  "title": "Mohra Li Paş Şikeftê",
+  "intro": "Xeyal bike ku mirovekî bawermend li bajarekî pûtan e, ku demek dirêj berî hatina wehyê bi durustî tê nasîn. Vekişe şikefteke tenê, paşê rêwîtiyeke şevî ya revê ku dê dîrokê ji nû ve şekil bide. Tu dikarî navê vî evdê Xwedê bibêjî?",
+  "clues": [
+    "Berî ku wehye ji min re were, ez di nav gelê xwe de wekî mirovê pêbawer dihatim naskirin.",
+    "Dema ku gotinên pêşî yên wehyê li ser min ketin, ez ji bo îbadetê xwe avêtim şikeftekê.",
+    "Ez li bajarê xwe rastî boykot, tinaz û xemgîniyê hatim, lê dîsa jî min bang li yek Xwedayî kir.",
+    "Ez bi şev ji mizgefta pîroz birin mizgefta herî dûr û piştre jî çûm wir.",
+    "Ez bi şev û hevalê xwe ji mala xwe derketim, û dema ku yên li pey min digeriyan, ez xwe li şikeftekê veşartim.",
+    "Ez çûm bajarekî nû ku Xwedê ji min re civatek ava kir û erkê min wekî rehmetek ji bo cîhanê temam kir."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Pêxember Îsa",
+        "Pêxember Muhemmed",
+        "Pêxember Nûh",
+        "Pêxember Îbrahîm",
+        "Pêxember Mûsa"
+      ],
+      "answer": "Pêxember Muhemmed"
+    },
+    "trial": {
+      "label": "Ceribandin/Bûyer",
+      "options": [
+        "Hîcreta ber bi Medînê û avakirina civakê",
+        "Ji aliyê masiyê mezin ve tê daqurtandin",
+        "Ji bo revîna ji Fîr’ewn deryayê vediqetînin",
+        "Avakirina Keştiyê ji bo xilasbûna ji Tofanê",
+        "Ji ber şikandina pûtan hatin avêtin nav agir"
+      ],
+      "answer": "Hîcreta ber bi Medînê û avakirina civakê"
+    },
+    "location": {
+      "label": "Hêmana Sereke",
+      "options": [
+        "Agirê geş ê ku ji hêla muşrikan ve hatiye amadekirin",
+        "Keştiya bi talîmatên Xwedê hate çêkirin",
+        "Şikefta Thawr di rêwîtiya koçberiyê de",
+        "Çiyayê Sînayê ku Tewrat lê hat wergirtin",
+        "Zikê balînayê di kûrahiya deryayê de"
+      ],
+      "answer": "Şikefta Thawr di rêwîtiya koçberiyê de"
+    },
+    "outcome": {
+      "label": "Netîce",
+      "options": [
+        "Tofan kafiran xeniqand û bawermend xilas bûn",
+        "Agir bi fermana Xwedê sar û aram bû",
+        "Piştî tobe û rûmetkirinê balînayê dîlê xwe azad kir.",
+        "Deryayê Fîrewn û artêşa wî xeniqandin",
+        "Civatek ewle hate damezrandin û Îslam wek rehmet ji bo cîhanê belav bû"
+      ],
+      "answer": "Civatek ewle hate damezrandin û Îslam wek rehmet ji bo cîhanê belav bû"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

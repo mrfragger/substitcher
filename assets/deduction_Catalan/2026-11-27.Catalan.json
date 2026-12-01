@@ -1,0 +1,61 @@
+{
+  "title": "La ciutat capgirada",
+  "intro": "En una vall immersa en la corrupció, una ànima fidel es va mantenir sola contra la marea. Amb l'encàrrec de cridar una comunitat desafiant a la puresa, aquesta figura es va enfrontar a burles, amenaces i a la destrucció definitiva que baixava del cel.",
+  "clues": [
+    "Vaig ser enviat com a missatger a una comunitat que va transgredir tots els límits.",
+    "Vaig advertir el meu poble sobre una immoralitat que cap nació abans d'ells havia comès.",
+    "Vaig oferir guia en puresa, però el meu poble es va burlar de mi i va exigir càstig en comptes d'això.",
+    "Vaig pregar a Al·là que em demanés ajuda contra el meu poble corrupte quan van amenaçar d'expulsar-me.",
+    "Uns àngels van venir a mi en forma d'hostes, i vaig tenir por per ells a causa del meu poble.",
+    "Em van ordenar marxar de nit amb els meus seguidors, i pedres d'argila cuita van ploure sobre els que es van quedar enrere."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui sóc jo?",
+      "options": [
+        "Profeta Shuayb",
+        "Profeta Lut",
+        "Profeta Idris",
+        "Profeta Salih",
+        "Profeta Hud"
+      ],
+      "answer": "Profeta Lut"
+    },
+    "trial": {
+      "label": "Quin va ser el crim del meu poble?",
+      "options": [
+        "Tallant els isquiotibials a la camella d'Al·là",
+        "Cometre una immoralitat vergonyosa desconeguda per cap nació abans",
+        "Construint torres elevades per arrogància",
+        "Adoració del vedell d'or en absència del seu líder",
+        "Retenció de mesura i pes en el comerç"
+      ],
+      "answer": "Cometre una immoralitat vergonyosa desconeguda per cap nació abans"
+    },
+    "location": {
+      "label": "Què es va enviar contra els transgressors?",
+      "options": [
+        "Una inundació que va cobrir els cims de les muntanyes",
+        "Pedres d'argila cuita marcades pel vostre Senyor",
+        "Una poderosa explosió que els va atrapar a la sortida del sol",
+        "Ocells que porten pedres contra un exèrcit amb elefants",
+        "Un eixam de llagostes, polls i granotes"
+      ],
+      "answer": "Pedres d'argila cuita marcades pel vostre Senyor"
+    },
+    "outcome": {
+      "label": "Quin va ser el meu resultat final?",
+      "options": [
+        "Vaig ser elevat viu als cels",
+        "Em va engolir un gran peix i després em va perdonar",
+        "Em van llançar al foc que es va tornar fresc i segur",
+        "Em vaig salvar amb els meus seguidors excepte el meu cònjuge que es va quedar enrere",
+        "Vaig dormir en una cova durant molts anys"
+      ],
+      "answer": "Vaig ser salvat amb els meus seguidors excepte el meu cònjuge que es va quedar enrere"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

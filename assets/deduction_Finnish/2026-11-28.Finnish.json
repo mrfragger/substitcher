@@ -1,0 +1,61 @@
+{
+  "title": "Luolan tuolla puolen oleva hylje",
+  "intro": "Kuvittele luotettava sielu epäjumalien kaupungissa, joka tunnettiin rehellisyydestään kauan ennen ilmestystä. Vetäydy yksinäiseen luolaan ja sitten yöllinen pakomatka, joka muokkaisi historiaa. Voitko nimetä tämän Allahin palvelijan?",
+  "clues": [
+    "Minut tunnettiin kansani keskuudessa luotettavana, ennen kuin minulle tuli ilmestys.",
+    "Vetäydyin luolaan palvomaan, kun ensimmäiset ilmestyksen sanat laskeutuivat kohdalleni.",
+    "Kohtasin boikottia, pilkkaa ja surua kaupungissani, mutta jatkoin silti yhden Jumalan puoleen huutamista.",
+    "Minut vietiin yöllä pyhästä moskeijasta kaukaisimpaan moskeijaan ja sen yli.",
+    "Lähdin kotoa yöllä toverini kanssa ja piilouduin luolaan takaa-ajajien etsiessä minua.",
+    "Saavuin uuteen kaupunkiin, jossa Allah perusti minulle yhteisön ja suoritti tehtäväni armonosoituksena maailmoille."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Profeetta Isa",
+        "Profeetta Muhammed",
+        "Profeetta Nooa",
+        "Profeetta Ibrahim",
+        "Profeetta Musa"
+      ],
+      "answer": "Profeetta Muhammed"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Hijra Medinaan ja yhteisön perustaminen",
+        "Suuren kalan nielaisemaksi joutuminen",
+        "Meren halkaiseminen faaraon paetakseen",
+        "Arkin rakentaminen selviytymään vedenpaisumuksesta",
+        "Heitetään tuleen epäjumalien rikkomisesta"
+      ],
+      "answer": "Hijra Medinaan ja yhteisön perustaminen"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Epäjumalanpalvelijoiden valmistama liekehtivä tuli",
+        "Jumalan ohjeiden alaisena rakennettu arkki",
+        "Thawrin luola muuttomatkalla",
+        "Siinain vuori, jolla Toora vastaanotettiin",
+        "Valaan vatsa meren syvyyksissä"
+      ],
+      "answer": "Thawrin luola muuttomatkalla"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Vedenpaisumus hukutti uskottomat ja uskovat pelastuivat",
+        "Allahin käskystä tuli viilensi ja rauhoittui",
+        "Valas vapautti vangin katumuksen ja ylistämisen jälkeen",
+        "Meri hukutti faaraon ja hänen armeijansa",
+        "Turvallinen yhteisö perustettiin ja islam levisi armonosoituksena maailmalle"
+      ],
+      "answer": "Turvallinen yhteisö perustettiin ja islam levisi armonosoituksena maailmalle"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

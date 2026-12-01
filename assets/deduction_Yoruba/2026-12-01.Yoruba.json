@@ -1,0 +1,61 @@
+{
+  "title": "Ìdádúró tí ó mú kí a rí ìfihàn",
+  "intro": "Nínú àwùjọ tí àwọn ènìyàn pọ̀ sí níbi tí àfiyèsí ti dojúkọ àwọn alágbára àti àwọn olókìkí, olùwá kiri kan tí a kò rí dé ní ìdákẹ́jẹ́ẹ́, ó ń fẹ́ ìrántí. Nígbà tí a fojú fo ọkàn yìí dá, yóò di ìdí fún àtúnṣe àtọ̀runwá tí ó bu ọlá fún òtítọ́ ju ipò lọ.",
+  "clues": [
+    "Mo wá síwájú pẹ̀lú ìtara, mo ń wá ọ̀nà láti di mímọ́ àti láti jàǹfààní láti inú ìránnilétí náà.",
+    "Mo sún mọ́ ọn nígbà tí Ojọ̀ náà ń bá àwọn olórí pàtàkì ti Kuraysh ṣe àdéhùn, mo ń retí ìtọ́sọ́nà.",
+    "Mi ò lè fi ojú mi ríran, ṣùgbọ́n mo wá òye pẹ̀lú ọkàn mi.",
+    "Mo bínú gidigidi, mo sì yípadà kúrò ní àkókò yẹn, kìí ṣe nítorí ìkórìíra ṣùgbọ́n nítorí ìpínyà ọkàn.",
+    "Allah fi awọn ẹsẹ ti o n ba oju wi yẹn ati ti o n bọwọ fun wiwa mi tootọ hàn.",
+    "Èmi ni Abdullah ibn Umm Maktum, alábàákẹ́gbẹ́ afọ́jú tí dídé rẹ̀ mú kí a ṣí Surah Abasa payá."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Waraqah ibn Nawfal",
+        "Abdullah ibn Umm Maktum, ẹlẹgbẹ afọju naa",
+        "Abu Jahl ibn Hisham",
+        "Mus’ab ibn Umayr"
+      ],
+      "answer": "Abdullah ibn Umm Maktum, ẹlẹgbẹ afọju naa"
+    },
+    "trial": {
+      "label": "Kí ni ìgbẹ́jọ́/ìṣẹ̀lẹ̀ mi?",
+      "options": [
+        "Mo beere fun pipin oṣupa gẹgẹbi ẹri",
+        "Ẹja ńlá kan gbé mi mì nítorí pé mo fi àwọn ènìyàn mi sílẹ̀",
+        "Mo wa lati wa iwẹnumo nigba ti Anabi n gba ise pelu awon olori Quraysh",
+        "Wọ́n ní kí n túmọ̀ àlá ọba ní ọgbà ẹ̀wọ̀n",
+        "Wọ́n pàṣẹ fún mi láti fi ọmọ mi kan ṣoṣo rúbọ"
+      ],
+      "answer": "Mo wa lati wa iwẹnumo nigba ti Anabi n gba ise pelu awon olori Quraysh"
+    },
+    "location": {
+      "label": "Kókó pàtàkì nínú ìtàn mi",
+      "options": [
+        "Ààfin dígí dígí ní Saba",
+        "Iná tí a pèsè sílẹ̀ fún àwọn tí ó fọ́ àwọn òrìṣà",
+        "Kànga níbi tí wọ́n ti fi ẹ̀jẹ̀ èké bò aṣọ kan",
+        "Ọkọ̀ tí a kọ́ láti la ìkún omi já",
+        "Àpéjọ àwọn olórí Quraysh tí wọ́n ń pè sí ẹ̀sìn Islam"
+      ],
+      "answer": "Àpéjọ àwọn olórí Quraysh tí wọ́n ń pè sí ẹ̀sìn Islam"
+    },
+    "outcome": {
+      "label": "Kí ni wọ́n pàṣẹ nípa mi?",
+      "options": [
+        "Allah jẹ́ kí ilẹ̀ gbé mi àti ìṣúra mi mì fún ìgbéraga mi",
+        "Allah rì èmi àti àwọn ọmọ ogun mi sínú òkun tí ó pín sí méjì",
+        "Allah yí èmi àti àwọn ènìyàn mi padà sí ọ̀bọ nítorí pé a rú òfin ọjọ́ ìsinmi.",
+        "Allah fi Surah Abasa hàn, ó sì fi ọlá fún mi, Annabi sì gbà mí tọwọ́tẹsẹ̀ lẹ́yìn náà",
+        "Allah rán àwọn ẹyẹ pẹ̀lú òkúta amọ̀ láti pa àwọn ọmọ ogun mi run"
+      ],
+      "answer": "Allah fi Surah Abasa hàn, ó fi ọlá fún mi, Annabi sì gbà mí tọwọ́tẹsẹ̀ lẹ́yìn náà"
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

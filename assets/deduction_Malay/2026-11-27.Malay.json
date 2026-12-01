@@ -1,0 +1,61 @@
+{
+  "title": "Bandar Terbalik",
+  "intro": "Di lembah yang penuh dengan rasuah, seorang jiwa yang setia berdiri sendirian melawan arus. Ditugaskan untuk menyeru komuniti yang menentang kembali kepada kesucian, tokoh ini menghadapi ejekan, ancaman, dan kemusnahan muktamad yang turun dari langit.",
+  "clues": [
+    "Aku diutus sebagai utusan kepada suatu kaum yang melampaui batas.",
+    "Aku telah memberi amaran kepada kaumku tentang kemaksiatan yang belum pernah dilakukan oleh mana-mana umat sebelum mereka.",
+    "Aku menawarkan bimbingan dalam kesucian, tetapi kaumku mengejekku dan sebaliknya menuntut hukuman.",
+    "Aku berdoa kepada Allah SWT untuk meminta pertolongan terhadap orang-orangku yang korup ketika mereka mengancam untuk mengusirku.",
+    "Malaikat datang kepadaku dalam bentuk tetamu, dan aku takut akan mereka kerana kaumku.",
+    "Aku diperintahkan untuk pergi pada waktu malam bersama pengikutku, dan batu-batu tanah liat yang dibakar menghujani mereka yang tertinggal."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Siapakah Saya?",
+      "options": [
+        "Nabi Syuaib",
+        "Nabi Luth",
+        "Nabi Idris",
+        "Nabi Saleh",
+        "Nabi Hud"
+      ],
+      "answer": "Nabi Luth"
+    },
+    "trial": {
+      "label": "Apakah Jenayah Bangsaku?",
+      "options": [
+        "Memicit unta betina Allah",
+        "Melakukan perbuatan maksiat yang memalukan yang tidak diketahui oleh mana-mana bangsa sebelum ini",
+        "Membina menara yang tinggi kerana kesombongan",
+        "Menyembah anak lembu emas tanpa kehadiran pemimpin mereka",
+        "Menahan sukatan dan berat dalam perdagangan"
+      ],
+      "answer": "Melakukan perbuatan maksiat yang memalukan yang tidak diketahui oleh mana-mana bangsa sebelum ini"
+    },
+    "location": {
+      "label": "Apa yang Dikirimkan Terhadap Orang-orang yang Melanggar Hukuman?",
+      "options": [
+        "Banjir yang melanda puncak gunung",
+        "Batu-batu tanah liat yang dibakar ditandai oleh Tuhanmu",
+        "Letupan dahsyat yang menyambar mereka ketika matahari terbit",
+        "Burung-burung membawa batu melawan tentera dengan gajah",
+        "Sekumpulan belalang, kutu dan katak"
+      ],
+      "answer": "Batu-batu tanah liat yang dibakar ditandai oleh Tuhanmu"
+    },
+    "outcome": {
+      "label": "Apakah Hasil Akhir Saya?",
+      "options": [
+        "Aku dibangkitkan hidup-hidup ke syurga",
+        "Aku ditelan ikan besar kemudian diampuni",
+        "Aku dicampakkan ke dalam api yang menjadi sejuk dan selamat",
+        "Saya telah diselamatkan bersama pengikut saya kecuali pasangan saya yang ditinggalkan",
+        "Saya tidur di dalam gua selama bertahun-tahun"
+      ],
+      "answer": "Saya telah diselamatkan bersama pengikut saya kecuali pasangan saya yang ditinggalkan"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Beşikden çykan ses",
+  "intro": "Täze doglan çaganyň söýgi gujaklarynda gujaklap, bigünäligi gorap, Alla wepalylygyny yglan edip, aýdyň gepleýändigini göz öňüne getiriň. Palçygy guş şekiline öwürmekden başlap, doga we haýyr-sahawat üçin çagyrmaga çenli, Allanyň bu hyzmatkäri tomaşaçylary haýran galdyrýan alamatlary göterýär. Öňe çykyň we bu täsinlikleriň arkasyndaky kimligi açyň.",
+  "clues": [
+    "Men adamzada alamat hökmünde, Allanyň emri bilen kakasyz dünýä indim.",
+    "Men bäşikde bäbekkä gepledim, özümi Allanyň wahy beren bendesi diýip yglan etdim.",
+    "Maňa Kitap, hikmet, Töwrat we Injil öwredildi.",
+    "Men körleri we leke kesellileri sagaltdym we Allanyň rugsady bilen ölüleri direltdim.",
+    "Men palçykdan guş şekilini ýasadym we olar Allanyň rugsady bilen guşlara öwrüldiler.",
+    "Men özümden soň Ahmet atly bir pygamberiň geljekdigini hoş habar berdim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kim?",
+      "options": [
+        "Jalut (Goliat)",
+        "Zul-Kifl pygamber",
+        "Salih pygamber",
+        "Isa pygamber (Isa)",
+        "Pygamber Al-Ýasa (Elişa)"
+      ],
+      "answer": "Isa pygamber (Isa)"
+    },
+    "trial": {
+      "label": "Synag/Waka",
+      "options": [
+        "Uly balyk tarapyndan ýuwudyldy",
+        "Silden aman galmak üçin gämi gurdy",
+        "Beşikdekä gepledi we Allanyň rugsady bilen möjüzeler görkezdi",
+        "Sowuk we howpsuz edilen oda taşlandy",
+        "Deňzi taýak bilen böldi"
+      ],
+      "answer": "Beşikdekä gepledi we Allanyň rugsady bilen möjüzeler görkezdi"
+    },
+    "location": {
+      "label": "Esasy element",
+      "options": [
+        "Ýanýan Çala",
+        "Palçyk guşlar janlandyryldy",
+        "Sandyk",
+        "Altyn göle",
+        "Ýylana öwrülen taýajyk"
+      ],
+      "answer": "Palçyk guşlar janlandyryldy"
+    },
+    "outcome": {
+      "label": "Netije",
+      "options": [
+        "Güýçli ýer titremesi sebäpli weýran boldy",
+        "Güýçli partlama bilen weýran edildi",
+        "Beýik silde gark boldy",
+        "Tekepbirlik üçin ýer tarapyndan ýuwudyldy",
+        "Allanyň huzuryna göterildi, öldürilmedi we çarmha asylmady"
+      ],
+      "answer": "Allanyň huzuryna göterildi, öldürilmedi we çarmha asylmady"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

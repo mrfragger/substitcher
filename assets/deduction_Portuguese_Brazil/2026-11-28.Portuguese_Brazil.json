@@ -1,0 +1,61 @@
+{
+  "title": "A foca além da caverna",
+  "intro": "Imagine uma alma fiel em uma cidade de ídolos, conhecida por sua honestidade muito antes da revelação. Ela se refugia em uma caverna isolada e embarca em uma jornada noturna de fuga que mudaria a história. Você consegue nomear esse servo de Alá?",
+  "clues": [
+    "Antes da revelação me ser concedida, eu era conhecido entre meu povo como o confiável.",
+    "Eu me retirei para uma caverna para orar quando as primeiras palavras da revelação desceram sobre mim.",
+    "Enfrentei boicote, zombaria e tristeza em minha cidade, mas continuei a clamar por um só Deus.",
+    "Fui levado à noite da mesquita sagrada até a mesquita mais distante e além.",
+    "Saí de casa à noite com meu companheiro, abrigando-me em uma caverna enquanto os perseguidores nos procuravam.",
+    "Entrei numa nova cidade onde Alá estabeleceu para mim uma comunidade e completou minha missão como uma misericórdia para os mundos."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "Profeta Isa",
+        "Profeta Maomé",
+        "Profeta Noé",
+        "Profeta Ibrahim",
+        "Profeta Moisés"
+      ],
+      "answer": "Profeta Maomé"
+    },
+    "trial": {
+      "label": "Teste/Evento",
+      "options": [
+        "Hégira para Medina e estabelecimento da comunidade.",
+        "Sendo engolido pelo grande peixe",
+        "Abrindo o mar para escapar do Faraó",
+        "Construindo a Arca para sobreviver ao Dilúvio",
+        "Ser jogado no fogo por destruir ídolos"
+      ],
+      "answer": "Hégira para Medina e estabelecimento da comunidade."
+    },
+    "location": {
+      "label": "Elemento chave",
+      "options": [
+        "O fogo ardente preparado pelos idólatras",
+        "A Arca foi construída sob instruções divinas.",
+        "A caverna de Thawr na jornada da migração",
+        "Monte Sinai, onde a Torá foi recebida.",
+        "Barriga da baleia nas profundezas do mar"
+      ],
+      "answer": "A caverna de Thawr na jornada da migração"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "O Dilúvio afogou os incrédulos e os crentes foram salvos.",
+        "O fogo esfriou e se tornou pacífico por ordem de Alá.",
+        "A baleia libertou seu prisioneiro após arrependimento e glorificação.",
+        "O mar afogou Faraó e seu exército.",
+        "Uma comunidade segura foi fundada e o Islã se espalhou como uma misericórdia para o mundo."
+      ],
+      "answer": "Uma comunidade segura foi fundada e o Islã se espalhou como uma misericórdia para o mundo."
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

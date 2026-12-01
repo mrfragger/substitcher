@@ -1,0 +1,61 @@
+{
+  "title": "Uphawu Olungaphesheya Komhume",
+  "intro": "Cabanga ngomphefumulo othembekile edolobheni lezithixo, owaziwa ngokwethembeka kudala ngaphambi kokuba isambulo sifike. Phindela emhumeni onesizungu, bese kuba uhambo lwasebusuku lokuphunyuka oluzoshintsha umlando. Ungalisho igama lale nceku ka-Allah?",
+  "clues": [
+    "Ngangaziwa phakathi kwabantu bakithi njengomuntu othembekile ngaphambi kokuba isambulo sifike kimi.",
+    "Ngabuyela emhumeni ukuze ngikhulekele lapho amazwi okuqala esambulo efika kimi.",
+    "Ngabhekana nokungavunyelwa, ukugconwa kanye nosizi edolobheni lakithi kodwa ngaqhubeka nokubiza uNkulunkulu oyedwa.",
+    "Ngathathwa ebusuku ngisuka emosque engcwele ngayiswa emosque ekude kakhulu nangale kwayo.",
+    "Ngaphuma ekhaya ebusuku nomngane wami, ngacasha emhumeni kuyilapho abangixoshayo befuna.",
+    "Ngangena edolobheni elisha lapho u-Allah wangimisela khona umphakathi futhi waqeda umsebenzi wami njengesihe emhlabeni."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ngingubani mina?",
+      "options": [
+        "Umprofethi u-Isa",
+        "Umprofethi uMuhammad",
+        "Umprofethi uNuh",
+        "Umprofethi u-Ibrahim",
+        "Umprofethi uMusa"
+      ],
+      "answer": "Umprofethi uMuhammad"
+    },
+    "trial": {
+      "label": "Isivivinyo/Umcimbi",
+      "options": [
+        "I-Hijrah eya eMadina kanye nokusungulwa komphakathi",
+        "Ukugwinywa yinhlanzi enkulu",
+        "Ukuhlukanisa ulwandle ukuze abalekele uFaro",
+        "Ukwakha Umkhumbi Ukuze Usinde KuZamcolo",
+        "Ukuphonswa emlilweni ngenxa yokuphula izithombe"
+      ],
+      "answer": "I-Hijrah eya eMadina kanye nokusungulwa komphakathi"
+    },
+    "location": {
+      "label": "Isici Esiyinhloko",
+      "options": [
+        "Umlilo ovuthayo olungiselelwe abakhonza izithombe",
+        "UMphongolo wakhiwa ngaphansi kwesiqondiso saphezulu",
+        "Umhume weThawr ohambweni lokufuduka",
+        "INtaba iSinayi lapho kwamukelwa khona iTorah",
+        "Isisu somkhomo ekujuleni kolwandle"
+      ],
+      "answer": "Umhume weThawr ohambweni lokufuduka"
+    },
+    "outcome": {
+      "label": "Umphumela",
+      "options": [
+        "UZamcolo waminzisa abangakholwa futhi abakholwayo basindiswa",
+        "Umlilo waba nokuthula futhi waphola ngomyalo ka-Allah",
+        "Umkhomo ukhulule isiboshwa sawo ngemva kokuphenduka nokukhazinyuliswa",
+        "Ulwandle lwamminzisa uFaro nebutho lakhe",
+        "Kwasungulwa umphakathi ophephile futhi ubuSulumane basakazeka njengesihe emhlabeni wonke"
+      ],
+      "answer": "Kwasungulwa umphakathi ophephile futhi ubuSulumane basakazeka njengesihe emhlabeni wonke"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Prekid koji je donio otkrivenje",
+  "intro": "U prepunom okupljanju gdje je pažnja bila usmjerena na moćne i utjecajne, nevidljivi tragalac se tiho pojavio, žudeći za sjećanjem. U početku zanemarena, ova duša će postati razlog za božansku ispravku koja je iskrenost cijenila više od statusa.",
+  "clues": [
+    "Iskreno sam istupio, želeći da se pročistim i da imam koristi od podsjetnika.",
+    "Približio sam se dok je Poslanik razgovarao s istaknutim vođama Kurejšija, nadajući se uputi.",
+    "Ne mogu vidjeti očima, ali sam srcem tražio uvid.",
+    "U tom trenutku su me mrzili i okrenuli glavu od mene, ne iz mržnje, već iz ometanja.",
+    "Allah je objavio ajete koji koria to mrštenje i poštuju moj iskreni dolazak.",
+    "Ja sam Abdullah ibn Umm Maktum, slijepi ashab čiji je dolazak uzrokovao objavljivanje sure Abasa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko sam ja?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Waraqah ibn Nawfal",
+        "Abdullah ibn Umm Maktum, slijepi ashab",
+        "Ebu Džehl ibn Hišam",
+        "Mus'ab ibn Umayr"
+      ],
+      "answer": "Abdullah ibn Umm Maktum, slijepi ashab"
+    },
+    "trial": {
+      "label": "Šta je bilo moje iskušenje/događaj?",
+      "options": [
+        "Zahtijevao sam cijepanje Mjeseca kao dokaz",
+        "Progutala me velika riba jer sam napustio svoj narod",
+        "Došao sam tražeći pročišćenje dok je Poslanik bio zauzet kurejšijskim vođama.",
+        "Zamolili su me da protumačim kraljev san u zatvoru.",
+        "Naređeno mi je da žrtvujem svoje jedino dijete"
+      ],
+      "answer": "Došao sam tražeći pročišćenje dok je Poslanik bio zauzet kurejšijskim vođama."
+    },
+    "location": {
+      "label": "Ključni element moje priče",
+      "options": [
+        "Palača od ogledala u Sabi",
+        "Vatra pripremljena za rušitelja idola",
+        "Bunar gdje je košulja bila umrljana lažnom krvlju",
+        "Arka izgrađena da preživi potop",
+        "Skupština kurejšijskih poglavara pozvana je na islam."
+      ],
+      "answer": "Skupština kurejšijskih poglavara pozvana je na islam."
+    },
+    "outcome": {
+      "label": "Šta je bilo određeno o meni?",
+      "options": [
+        "Allah je učinio da zemlja proguta mene i moje blago zbog mog ponosa",
+        "Allah je mene i moju vojsku utopio u podijeljenom moru",
+        "Allah je mene i moj narod pretvorio u majmune zbog kršenja Sabata",
+        "Allah je objavio suru Abasa u moju čast, a Poslanik me je nakon toga dočekao.",
+        "Allah je poslao ptice s glinenim kamenjem da unište moju vojsku"
+      ],
+      "answer": "Allah je objavio suru Abasa u moju čast, a Poslanik me je nakon toga dočekao."
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

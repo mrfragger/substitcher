@@ -1,0 +1,61 @@
+{
+  "title": "An Brionglóid a Thuar an Cinniúint",
+  "intro": "Samhlaigh fís a fháil de réaltaí ag cromadh in ómós, ach ansin aghaidh a thabhairt ar éad na ndaoine is gaire dó. Caitheadh ​​isteach sa dorchadas é agus iompraíodh go tír i bhfad i gcéin é, d’éirigh an figiúr seo as a bhraighdeanas chun comhairle a chur ar náisiún trí bhlianta flúirse agus gorta.",
+  "clues": [
+    "Bheannaigh mo Thiarna mé le léirmhíniú aislingí agus imeachtaí.",
+    "Bhí éad orm ag mo dheartháireacha féin, a bhí ag comhcheilg i mo choinne as éad.",
+    "Caitheadh ​​​​mé i ndoimhneacht tobair agus díoladh mé ina dhiaidh sin ar phraghas beag le taistealaithe a bhí ag gabháil thart.",
+    "Sheas mé i gcoinne cathú i dteach mo mháistir san Éigipt, ag roghnú príosúin seachas easumhlaíocht d'Allah.",
+    "Léirigh mé aislingí beirt chomrádaithe príosúin, agus níos déanaí aisling seacht mbó ramhar a d'ith seachtar bó tanaí.",
+    "Cuireadh mé i gceannas ar stórais na talún agus ar deireadh athaontaíodh mé le mo theaghlach a chrom síos le buíochas."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Fáidh Hud",
+        "An Fáidh Shu'ayb (Jethro)",
+        "An Fáidh Iósaf (Iósaf)",
+        "An Fáidh Ayyub (Iób)",
+        "An Fáidh Lút (Lot)"
+      ],
+      "answer": "An Fáidh Iósaf (Iósaf)"
+    },
+    "trial": {
+      "label": "Cén Triail a Bhí Orm?",
+      "options": [
+        "Feallta ag deartháireacha agus caite i dtobar",
+        "Diúltaíodh uisce do chamall baineann míorúilteach",
+        "Thóg mé áirc i measc magadh ó mo mhuintir",
+        "Caitheadh ​​isteach i tine lasrach gan dochar",
+        "Slogtha ag iasc mór sa bhfarraige"
+      ],
+      "answer": "Feallta ag deartháireacha agus caite i dtobar"
+    },
+    "location": {
+      "label": "Cén Príomhghné a Mharcann Mo Scéal?",
+      "options": [
+        "Tine lasrach ullmhaithe le haghaidh forghníomhaithe",
+        "Áirc mhór ar uiscí tuile",
+        "Tor dóite ag Sliabh Shíonáí",
+        "Áiteanna cónaithe sléibhe snoite ag Al-Hijr",
+        "Tobar domhain sa bhfásach"
+      ],
+      "answer": "Tobar domhain sa bhfásach"
+    },
+    "outcome": {
+      "label": "Conas a Chríochnaigh Mo Scéal?",
+      "options": [
+        "Sábháilte ó thine a d’éirigh fionnuar agus síochánta",
+        "Bronnadh leigheas air tar éis fulaingt agus caillteanais fhada",
+        "Scriosta le gaoth fhoréigneach mar gheall ar an dúshlán",
+        "Cuireadh stórais na hÉigipte ar iontaoibh dóibh agus athcheanglaíodh iad lena dteaghlaigh",
+        "Seachadta tríd an bhfarraige agus bádh Pharao"
+      ],
+      "answer": "Cuireadh stórais na hÉigipte ar iontaoibh dóibh agus athcheanglaíodh iad lena dteaghlaigh"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

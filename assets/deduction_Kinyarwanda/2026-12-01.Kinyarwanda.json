@@ -1,0 +1,61 @@
+{
+  "title": "Ihungabana ryatumye habaho ubuhanuzi",
+  "intro": "Mu ikoraniro ryuzuye abantu aho ibitekerezo byibanze ku bakomeye n'abakomeye, umuntu utagaragara yahageze bucece, yifuza kwibuka. Iyo umuntu yabanza kwirengagizwa, uwo muntu yahindukaga impamvu yo gukosorwa n'Imana, yubaha ukuri kuruta icyubahiro.",
+  "clues": [
+    "Naje imbere cyane, nshaka kwiyeza no kungukirwa n'ibyo nibutsa.",
+    "Naramwegereye ubwo Intumwa yari irimo kuganira n'abayobozi bakomeye b'Abakurayishi, nizeye ubuyobozi.",
+    "Sinshobora kubona n'amaso yanjye, ariko nashatse ubwenge n'umutima wanjye.",
+    "Narababaye cyane muri ako kanya, ntabwo ari ukubera urwango ahubwo ni ukubera kurangara.",
+    "Allah yahishuye imirongo ihana ubwo bwihisho bwanjye kandi ikubahiriza ukuza kwanjye kw'ukuri.",
+    "Ndi Abdullah ibn Umm Maktum, mugenzi w’impumyi wageze aho Sura Abasa ihishurwa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndi nde?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Waraqah ibn Nawfal",
+        "Abdullah bin Umm Maktum, Mugenzi wimpumyi",
+        "Abu Jahl ibn Hisham",
+        "Mus'ab ibn Umayr"
+      ],
+      "answer": "Abdullah bin Umm Maktum, Mugenzi wimpumyi"
+    },
+    "trial": {
+      "label": "Ni iki cyabaye igeragezwa ryanjye/ibyabaye?",
+      "options": [
+        "Nasabye ko ukwezi kwacikamo kabiri nk'ikimenyetso",
+        "Namizwe n'ifi ikomeye kubera gusiga abantu banjye",
+        "Naje gushaka isuku mu gihe Intumwa yari ihugiye mu batware b'Abakurayishi",
+        "Nasabwe gusobanura inzozi z'umwami muri gereza",
+        "Nategetswe gutamba umwana wanjye w'ikinege"
+      ],
+      "answer": "Naje gushaka isuku mu gihe Intumwa yari ihugiye mu batware b'Abakurayishi"
+    },
+    "location": {
+      "label": "Ikintu cy'ingenzi mu nkuru yanjye",
+      "options": [
+        "Ingoro y'ikirahure cy'indorerwamo i Saba",
+        "Umuriro wateguriwe uwamenagura ibishushanyo",
+        "Iriba aho ishati yari yandujwe n'amaraso y'ibinyoma",
+        "Ubwato bwubatswe kugira ngo burokoke umwuzure",
+        "Inteko y'abatware b'Abakurayishi ihamagarirwa kwinjira mu idini ya Isilamu"
+      ],
+      "answer": "Inteko y'abatware b'Abakurayishi ihamagarirwa kwinjira mu idini ya Isilamu"
+    },
+    "outcome": {
+      "label": "Ni iki cyategetswe kuri njye?",
+      "options": [
+        "Imana yatumye isi imira njye n'ubutunzi bwanjye kubera ishema ryanjye",
+        "Imana yanshyize mu nyanja yagabanyijemo kabiri jye n'ingabo zanjye",
+        "Imana yanhinduye njye n'abantu banjye inguge kubera kwica Isabato",
+        "Allah yahishuye Sura Abasa anyubaha, maze Intumwa inyakira nyuma",
+        "Imana yohereje inyoni zifite amabuye y'ibumba kugira ngo zisenye ingabo zanjye"
+      ],
+      "answer": "Allah yahishuye Sura Abasa anyubaha, maze Intumwa inyakira nyuma"
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

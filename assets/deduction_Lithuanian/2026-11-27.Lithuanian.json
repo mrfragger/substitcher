@@ -1,0 +1,61 @@
+{
+  "title": "Miestas apvirto aukštyn kojomis",
+  "intro": "Sugedimo apimtame slėnyje viena ištikima siela stovėjo prieš srovę. Įpareigota sugrąžinti nepaklusnią bendruomenę į tyrumą, ši figūra susidūrė su pajuoka, grasinimais ir galutiniu sunaikinimu, krentančiu iš dangaus.",
+  "clues": [
+    "Buvau pasiųstas kaip pasiuntinys į bendruomenę, kuri peržengė visas ribas.",
+    "Įspėjau savo žmones apie amoralumą, kurio nebuvo padariusi jokia tauta iki jų.",
+    "Aš siūliau tyrumo pamokymus, bet mano žmonės iš manęs tyčiojosi ir reikalavo bausmės.",
+    "Meldžiau Alachą pagalbos prieš savo korumpuotus žmones, kai jie grasino mane išvaryti.",
+    "Angelai pas mane atvykdavo svečių pavidalu, ir aš dėl jų bijojau dėl savo žmonių.",
+    "Man buvo įsakyta išvykti naktį su savo pasekėjais, o ant likusiųjų pasipylė degto molio akmenys."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Pranašas Šuaibas",
+        "Pranašas Lutas",
+        "Pranašas Idrisas",
+        "Pranašas Salihas",
+        "Pranašas Hudas"
+      ],
+      "answer": "Pranašas Lutas"
+    },
+    "trial": {
+      "label": "Koks buvo mano žmonių nusikaltimas?",
+      "options": [
+        "Alacho kupranugario pakinklinimas",
+        "Darydamas gėdingą amoralumą, nežinomą jokiai tautai anksčiau",
+        "Statant aukštus bokštus iš arogancijos",
+        "Garbindami auksinį veršį nesant savo vadovo",
+        "Išskaičiuojamasis matas ir svoris prekyboje"
+      ],
+      "answer": "Darydamas gėdingą amoralumą, nežinomą jokiai tautai anksčiau"
+    },
+    "location": {
+      "label": "Kas buvo pasiųsta prieš nusikaltėlius?",
+      "options": [
+        "Potvynis, užliejęs kalnų viršūnes",
+        "Išdegto molio akmenys, pažymėti tavo Viešpaties",
+        "Galingas sprogimas, kuris juos užklupo saulėtekio metu",
+        "Paukščiai, nešiojantys akmenis prieš dramblių armiją",
+        "Skėrių, utėlių ir varlių spiečius"
+      ],
+      "answer": "Išdegto molio akmenys, pažymėti tavo Viešpaties"
+    },
+    "outcome": {
+      "label": "Koks buvo mano galutinis rezultatas?",
+      "options": [
+        "Aš buvau gyvas prikeltas į dangų",
+        "Mane prarijo didelė žuvis, o tada atleido",
+        "Buvau įmestas į ugnį, kuri tapo vėsi ir saugi",
+        "Buvau išgelbėtas kartu su savo pasekėjais, išskyrus savo sutuoktinį, kuris liko",
+        "Daugelį metų miegojau oloje"
+      ],
+      "answer": "Buvau išgelbėtas kartu su savo pasekėjais, išskyrus savo sutuoktinį, kuris liko"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

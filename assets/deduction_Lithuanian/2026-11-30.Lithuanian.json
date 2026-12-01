@@ -1,0 +1,61 @@
+{
+  "title": "Balsas iš lopšio",
+  "intro": "Įsivaizduokite naujagimį, aiškiai kalbantį mylinčiose rankose, ginantį nekaltumą ir skelbiantį atsidavimą Alachui. Nuo paukščio formos formavimo iš molio iki kvietimo melstis ir labdarai – šis Alacho tarnas nešioja ženklus, kurie stebina aplinkinius. Ženkite žingsnį į priekį ir atskleiskite šių stebuklų tapatybę.",
+  "clues": [
+    "Aš gimiau be tėvo Alacho įsakymu, kaip ženklas žmonijai.",
+    "Kalbėjau kaip kūdikis lopšyje, skelbdamas save Alacho, gavusio apreiškimą, tarnu.",
+    "Mane mokė Knygos, išminties, Toros ir Evangelijos.",
+    "Alacho leidimu išgydžiau akluosius ir raupsuotuosius, prikėliau mirusiuosius.",
+    "Aš suformavau iš molio paukščių pavidžius ir Alacho leidimu jie tapo paukščiais.",
+    "Aš paskelbiau džiugią naujieną apie pasiuntinį, kuris ateis po manęs, vardu Ahmadas."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Džalutas (Galijotas)",
+        "Pranašas Dhul-Kifl",
+        "Pranašas Salihas",
+        "Pranašas Isa (Jėzus)",
+        "Pranašas Al-Yasa (Eliziejus)"
+      ],
+      "answer": "Pranašas Isa (Jėzus)"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Buvo prarijęs didelę žuvį",
+        "Pastatė arką, kad išgyventų tvaną",
+        "Kalbėjo lopšyje ir Alacho leidimu darė stebuklus",
+        "Buvo įmestas į ugnį, kuri buvo vėsi ir saugi",
+        "Perskyrė jūrą su personalu"
+      ],
+      "answer": "Kalbėjo lopšyje ir Alacho leidimu darė stebuklus"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Degantis krūmas",
+        "Moliniai paukščiai prikelti",
+        "Arka",
+        "Auksinis veršelis",
+        "Lazda, kuri virto gyvate"
+      ],
+      "answer": "Moliniai paukščiai prikelti"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Sugriautas galingo žemės drebėjimo",
+        "Sugriautas griaustinio sprogimo",
+        "Nuskendo dideliame potvynyje",
+        "Prarytas žemės dėl pasididžiavimo",
+        "Pakeltas pas Alachą, nei nužudytas, nei nukryžiuotas"
+      ],
+      "answer": "Pakeltas pas Alachą, nei nužudytas, nei nukryžiuotas"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

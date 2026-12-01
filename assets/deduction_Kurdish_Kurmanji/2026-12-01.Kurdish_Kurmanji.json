@@ -1,0 +1,61 @@
+{
+  "title": "Astengiya ku Peyxama Dawî Bi Dest Xist",
+  "intro": "Di kombûneke qerebalix de ku bal li ser kesên bi hêz û bibandor bû, lêgerînerekî nedîtî bi bêdengî hat, bêriya bîranînê dikir. Di destpêkê de ji nedîtî ve hat, ev giyan dê bibe sedema sererastkirinek îlahî ku samîmiyetê li ser statuyê birûmet bike.",
+  "clues": [
+    "Ez bi cidî derketim pêş, dixwest ku paqij bibim û ji bîranînê sûd werbigirim.",
+    "Dema ku Qasidê Xwedê bi rêberên navdar ên Qureyşiyan re mijûl bû, bi hêviya rêberiyê, ez nêzîk bûm.",
+    "Ez bi çavên xwe nikarim bibînim, lê min bi dilê xwe li têgihîştinê geriyam.",
+    "Di wê gavê de çavên min bi tinazî li min ketin û ez ji min dûr ketim, ne ji ber nefretê lê ji ber bala min çû.",
+    "Xwedê ayetên ku şermezar dikin û hatina min a ji dil rûmetdar dikin, daxil kirin.",
+    "Ez Abdullah ibn Ummu Mektûm im, ew hevalê kor ê ku hatina wî bû sedema daketina Sûreya Ebese."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Hemze ibn Ebdulmuttelib",
+        "Weraqe ibn Newfel",
+        "Eshabê Kor Ebdullah îbn Umm Mektûm",
+        "Ebû Cehl ibn Hîşam",
+        "Mus'eb ibn Umeyr"
+      ],
+      "answer": "Eshabê Kor Ebdullah îbn Umm Mektûm"
+    },
+    "trial": {
+      "label": "Ceribandin/Bûyera Min Çi Bû?",
+      "options": [
+        "Min wek delîl daxwaza parçekirina heyvê kir",
+        "Ji ber ku min gelê xwe terikand, masiyek mezin min daqurtand",
+        "Ez hatim ku paqij bibim dema ku Pêxember bi serokên Qureyşî re mijûl bû.",
+        "Ji min hat xwestin ku xewna padîşah di zindanê de şîrove bikim",
+        "Ferman hat dayîn ku ez zaroka xwe ya yekane qurban bikim"
+      ],
+      "answer": "Ez hatim ku paqij bibim dema ku Pêxember bi serokên Qureyşî re mijûl bû."
+    },
+    "location": {
+      "label": "Hêmana Sereke ya Çîroka Min",
+      "options": [
+        "Qesra ji cama neynikî li Sabayê",
+        "Agir ji bo şikênerên pûtan hatiye amadekirin",
+        "Bîra ku kirasêk bi xwîna sexte lekeyî bû",
+        "Keştiya ku ji bo xilasbûna ji tofanê hatibû çêkirin",
+        "Civîna serokên Qureyşîyan ji bo Îslamê tê gazîkirin"
+      ],
+      "answer": "Civîna serokên Qureyşîyan ji bo Îslamê tê gazîkirin"
+    },
+    "outcome": {
+      "label": "Çi Der barê Min de Hate Fermankirin?",
+      "options": [
+        "Xwedê ji bo şanaziya min erd kir ku ez û gencîneya min daqurtîne",
+        "Xwedê ez û artêşa min di deryaya parvebûyî de xeniqandin",
+        "Xwedê ez û gelê min ji ber şikandina roja Şemiyê veguherandin meymûnan",
+        "Xwedê sûreya Ebese ji bo rûmeta min şandiye û piştre pêxember min pêşwazî kiriye.",
+        "Xwedê çûk bi kevirên ji axê şandin da ku artêşa min hilweşînin"
+      ],
+      "answer": "Xwedê sûreya Ebese ji bo rûmeta min şandiye û piştre pêxember min pêşwazî kiriye."
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

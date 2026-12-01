@@ -1,0 +1,61 @@
+{
+  "title": "Shaabaddii Ka Dambeysay Godka",
+  "intro": "Bal qiyaas nafta lagu kalsoon yahay ee ku sugan magaalo sanamyo ah, oo loo yaqaan daacadnimo waqti dheer ka hor inta uusan imaan waxyigu. U bax god cidlo ah, ka dibna safar habeenimo ah oo baxsasho ah oo dib u habeyn doona taariikhda. Ma magacaabi kartaa addoonkan Alle?",
+  "clues": [
+    "Dadkayga dhexdooda waxaa la iiga yaqaanay mid la aamini karo ka hor inta uusan waxyigu ii imaan.",
+    "Waxaan u laabtay god si aan u cibaadeysto markii ereyadii ugu horreeyay ee waxyigu igu soo degeen.",
+    "Magaaladayda waxaan kala kulmay qaadacaad, jeesjees iyo murugo haddana waxaan sii waday inaan u duceeyo hal Ilaah.",
+    "Habeenkii ayaa la iga qaaday masaajidka barakeysan ilaa masaajidka ugu fog iyo wixii ka dambeeya.",
+    "Habeenkii ayaan gurigayga ka baxay aniga iyo saaxiibkay, annagoo ku hoynay god halka kuwa daba-galayaa ay raadinayeen.",
+    "Waxaan galay magaalo cusub oo Alle ii sameeyay bulsho, waxaana dhammeeyay hawshii aan u hayay naxariista caalamka."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Nebi Ciise",
+        "Nabi Muxamed",
+        "Nabi Nuux",
+        "Nabi Ibraahim",
+        "Nabi Muuse"
+      ],
+      "answer": "Nabi Muxamed"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "Hijrada ilaa Madiina iyo aasaaska bulshada",
+        "In uu liqo kalluunka weyn",
+        "Kala qaybinta badda si looga baxsado Fircoon",
+        "Dhisidda Doonta si aad uga badbaado daadka",
+        "In lagu tuuro dabka si loo jebiyo sanamyada"
+      ],
+      "answer": "Hijrada ilaa Madiina iyo aasaaska bulshada"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Dabkii ololayay ee ay diyaariyeen kuwa caabuda cibaadada",
+        "Doontii lagu dhisay amar Ilaah",
+        "Godka Thawr ee safarka socdaalka",
+        "Buur Siinay halkaas oo Tawreed laga helay",
+        "Caloosha nibiriga ee ku jirta moolka dheer ee badda"
+      ],
+      "answer": "Godka Thawr ee safarka socdaalka"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Daadkii ayaa qarqiyay gaalada, mu'miniintiina waa la badbaadiyay",
+        "Dabkii wuxuu noqday mid qabow oo nabad ah amarka Alle awgeed.",
+        "Nibirigu wuxuu sii daayay maxbuuskiisii ​​ka dib markii uu toobad keenay oo ammaanay",
+        "Badda ayaa qarqisay Fircoon iyo ciidankiisii",
+        "Bulsho ammaan ah ayaa la aasaasay, Islaamkuna wuxuu ku faafay naxariis adduunyada."
+      ],
+      "answer": "Bulsho ammaan ah ayaa la aasaasay, Islaamkuna wuxuu ku faafay naxariis adduunyada."
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

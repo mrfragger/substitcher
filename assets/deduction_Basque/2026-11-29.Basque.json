@@ -1,0 +1,61 @@
+{
+  "title": "Patua Iragarri Zuen Ametsa",
+  "intro": "Imajinatu izarrak errespetuz makurtzen direla, baina hurbilen daudenen inbidia jasaten duzula. Iluntasunean botata eta urrutiko lurralde batera eramanda, pertsonaia hau gatibutasunetik altxatu zen nazio bati aholku emateko, ugaritasun eta gosete urteetan zehar.",
+  "clues": [
+    "Jaunak bedeinkatu ninduen ametsen eta gertaeren interpretazioarekin.",
+    "Nire anaiek inbidia zuten nirekin, jeloskortasunagatik nire aurka konspiratu baitzuten.",
+    "Putzu baten sakonera bota ninduten eta geroago prezio eskas batean saldu ninduten bidaiari batzuei.",
+    "Egiptoko nire nagusiaren etxean tentazioari eutsi nion, Alarekiko desobedientziaren gainetik espetxea aukeratuz.",
+    "Bi kartzelako lagunen ametsak interpretatu nituen, eta geroago zazpi behi gizen zazpi behi argalek jandako ametsa.",
+    "Lurren biltegien arduradun jarri ninduten eta azkenean esker onez ahuspeztu ziren nire familiarekin elkartu nintzen."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Hud profeta",
+        "Shu'ayb profeta (Jethro)",
+        "Yusuf (Joseph) profeta",
+        "Ayyub (Job) profeta",
+        "Lut (Lot) profeta"
+      ],
+      "answer": "Yusuf (Joseph) profeta"
+    },
+    "trial": {
+      "label": "Zer probari egin behar izan nion aurre?",
+      "options": [
+        "Anaiek traizionatu eta putzu batera bota zuten",
+        "Gamelu eme miragarri bati ura ukatu zioten",
+        "Nire herriaren iseka artean arka bat eraiki nuen",
+        "Su bizian kalterik gabe botata",
+        "Itsasoko arrain handi batek irentsia"
+      ],
+      "answer": "Anaiek traizionatu eta putzu batera bota zuten"
+    },
+    "location": {
+      "label": "Zein elementu gakok markatzen dute nire istorioa?",
+      "options": [
+        "Exekuziorako prestatutako su bizia",
+        "Uholde-uretan arka handi bat",
+        "Sinai mendian erretzen ari den sasi bat",
+        "Al-Hijr-eko mendiko etxebizitza zizelkatuak",
+        "Putzu sakon bat basamortuan"
+      ],
+      "answer": "Putzu sakon bat basamortuan"
+    },
+    "outcome": {
+      "label": "Nola amaitu zen nire istorioa?",
+      "options": [
+        "Sutetik salbatua, fresko eta baketsu bihurtu zena",
+        "Sendatzea eman zaio sufrimendu eta galera luze baten ondoren",
+        "Haize bortitz batek suntsitu zuen desafioagatik",
+        "Egiptoko biltegien ardura eman eta familiarekin elkartu ziren",
+        "Itsasotik libratu zen Faraoia itota hil zen bitartean"
+      ],
+      "answer": "Egiptoko biltegien ardura eman eta familiarekin elkartu ziren"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

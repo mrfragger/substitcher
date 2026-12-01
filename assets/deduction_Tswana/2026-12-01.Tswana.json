@@ -1,0 +1,61 @@
+{
+  "title": "Kgaotso e e Dirileng Tshenolo",
+  "intro": "Mo kokoanong e e neng e tletse mo go neng go tlhomilwe mogopolo mo go ba ba nang le maatla le ba ba nang le tlhotlheletso, mmatli yo o sa bonweng o ne a goroga a didimetse, a tlhologelelwa go gakologelwa. Fa moya ono o ne o ka tlhokomologiwa kwa tshimologong, o ne o tla nna lebaka la go siamisiwa ga bomodimo go go neng go tlotla boammaaruri go na le maemo.",
+  "clues": [
+    "Ke ne ka tla ka tlhoafalo, ke batla go itshekisiwa le go solegelwa molemo ke kgopotso.",
+    "Ke ne ka atamela fa Morongwa a ne a tshwaragane le baeteledipele ba ba tlhageletseng ba Quraysh, ke solofetse kaelo.",
+    "Ga ke kgone go bona ka matlho, mme ke ne ka batla temogo ka pelo ya me.",
+    "Ke ne ka sosobanya sefatlhego mme ka fapoga mo motsotsong oo, e seng ka ntlha ya letlhoo mme ka ntlha ya go itewa tsebe.",
+    "Allah o ne a senola ditemana tse di kgalemang sefatlhego seo le go tlotla go tla ga me ka boammaaruri.",
+    "Ke nna Abdullah ibn Umm Maktum, molekane wa sefofu yo go goroga ga gagwe go dirileng gore Surah Abasa e senolwe."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Hamza ibn Abdul Muthalib",
+        "Warakah ngwana wa ga Nawfale",
+        "Abdullah ibn Umm Maktum, Molekane wa Sefofu",
+        "Abu Jahle ibn Hishame",
+        "Musabe ibn Umayr"
+      ],
+      "answer": "Abdullah ibn Umm Maktum, Molekane wa Sefofu"
+    },
+    "trial": {
+      "label": "Teko/Tiragalo ya me e ne e le eng?",
+      "options": [
+        "Ke ne ke batla go kgaogana ga ngwedi jaaka bosupi",
+        "Ke metswe ke tlhapi e kgolo ka ntlha ya go tlogela batho ba gaetsho",
+        "Ke tlile ke batla go itshekisiwa fa Moporofeti a ne a tshwaregile ka dikgosi tsa Quraysh .",
+        "Ke ne ka kopiwa go tlhalosa toro ya kgosi kwa kgolegelong",
+        "Ke ne ka laelwa gore ke ntshe ngwanake yo o esi setlhabelo"
+      ],
+      "answer": "Ke tlile ke batla go itshekisiwa fa Moporofeti a ne a tshwaregile ka dikgosi tsa Quraysh ."
+    },
+    "location": {
+      "label": "Ntlha ya Botlhokwa ya Kgang ya me",
+      "options": [
+        "Ntlo ya segosi ya galase e e nang le seipone kwa Saba",
+        "Molelo o baakanyeditswe mothubi wa medingwana",
+        "Sediba se hempe e neng e tletse madi a maaka mo go sone",
+        "Areka e e agilweng go falola morwalela",
+        "Kokoano ya dikgosi tsa Quraysh e bilediwa kwa Boiselamong"
+      ],
+      "answer": "Kokoano ya dikgosi tsa Quraysh e bilediwa kwa Boiselamong"
+    },
+    "outcome": {
+      "label": "Go ne ga Laelwa Eng ka Nna?",
+      "options": [
+        "Allah o dirile gore lefatshe le kometse nna le letlotlo la me ka ntlha ya boikgogomoso jwa me",
+        "Allah o ne a nwela le mophato wa me mo lewatleng le le kgaoganeng",
+        "Allah o fetotse nna le batho ba gaetsho go nna ditshwene ka ntlha ya go tlola Sabata",
+        "Allah o ne a senola Surah Abasa a ntlotla mme Moporofeti o ne a nkamogela morago ga moo",
+        "Allah o rometse dinonyane ka matlapa a letsopa go senya mophato wa me"
+      ],
+      "answer": "Allah o ne a senola Surah Abasa a ntlotla mme Moporofeti o ne a nkamogela morago ga moo"
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

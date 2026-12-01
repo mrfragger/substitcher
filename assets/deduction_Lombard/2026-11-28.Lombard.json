@@ -1,0 +1,61 @@
+{
+  "title": "El foca olter la caverna",
+  "intro": "Figürate un’anema de fiducia en una cità de idol, famusa per l’onestà tant prima che rivava la rivelaziun. Ritiràs in d’una caverna solitaria, e dopu un viagg de nott che g’havaria rifurmà la storia. Pœdet nomm chestu servitur de Allah?",
+  "clues": [
+    "Mi l’eri cognossü intra el me popul cuma quel che se pœu fidà prima che la rivelaziun la rivava a mi.",
+    "Me son ritirà en una caverna per venerà quand che i primi parolles de rivelaziun sun vegnuu sü de mi.",
+    "Ho afruntà el boicott, la burla e el dulur in de la me cità e ancamò ho segutad a ciamà un Dio.",
+    "Sun stà purtà de nott de la moschèa sacra a la moschèa püsee luntan e olter.",
+    "Ho lassà cà de nott cunt el me cumpagn, rifugià in d’una caverna menter i inseguitur fasevan la ricerca.",
+    "Son entrà en una nœuva cità indué Allah g’ha stabilì per mi una comunità e g’ha cumpletà la mè missiun cuma misericordia per i mund."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sun mi?",
+      "options": [
+        "Profeta Isa",
+        "Profeta Maometo",
+        "Profeta Nuh",
+        "El prufeta Ibrahim",
+        "Profeta Musa"
+      ],
+      "answer": "Profeta Maometo"
+    },
+    "trial": {
+      "label": "Prova/Event",
+      "options": [
+        "Hijrah a Medina e creaziun de la comunità",
+        "Vesser inglutid del grand pess",
+        "Spartir el mar per scappar dal Faraon",
+        "Costruir l'Arca per soravif al Diluvio",
+        "Vesser butad ind el fœg per romper i idol"
+      ],
+      "answer": "Hijrah a Medina e creaziun de la comunità"
+    },
+    "location": {
+      "label": "Element chiave",
+      "options": [
+        "El fœg ardent preparad dei idolatri",
+        "L'Arca costruida sotta l'istruziun divina",
+        "Grotta de Thawr in del viagg de la migraziun",
+        "El monte Sinai indué l’è stada ricevuda la Torah",
+        "Panza de balena in profondità del mar"
+      ],
+      "answer": "Grotta de Thawr in del viagg de la migraziun"
+    },
+    "outcome": {
+      "label": "Resultad",
+      "options": [
+        "El Diluvio g’ha affogad i incredul e i credent sun stà salvà",
+        "El fœg l’è diventad frècc e tranquill per el comand de Allah",
+        "La balena g’ha lassà el sò prigiunier dopu el pentiment e la glorificaziun",
+        "El mar g’ha affogad el Faraon e i sò armäd",
+        "Una comunità sicüra l’è stada fundada e l’Islam s’è difonduu cuma una misericordia per i mund"
+      ],
+      "answer": "Una comunità sicüra l’è stada fundada e l’Islam s’è difonduu cuma una misericordia per i mund"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

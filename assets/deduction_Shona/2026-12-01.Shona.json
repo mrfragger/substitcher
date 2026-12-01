@@ -1,0 +1,61 @@
+{
+  "title": "Kukanganiswa Kwakaita Kuti Zvizivikanwe",
+  "intro": "Mumusangano wakazara vanhu apo pfungwa dzaitarisa kune vane simba nevane simba, mutsvaga asingaonekwe akasvika chinyararire, achishuva kuyeukwa. Pakutanga, mweya uyu waizove chikonzero chekururamiswa naMwari kwaikudza kutendeseka kupfuura chinzvimbo.",
+  "clues": [
+    "Ndakauya pamberi nemwoyo wese, ndichitsvaga kucheneswa uye kubatsirwa nechiyeuchidzo ichi.",
+    "Ndakasvika apo Mutumwa akanga achitaurirana nevatungamiriri vakakurumbira veQuraysh, ndichitarisira kutungamirirwa.",
+    "Handigoni kuona nemaziso angu, asi ndakatsvaga kunzwisisa nemoyo wangu.",
+    "Ndakafinyamiswa chiso ndikabva ndafuratira panguva iyoyo, kwete nekuda kweruvengo asi nekuda kwekuvhiringika.",
+    "Allah akaburitsa mavhesi achitsiura kufinyamisa kumeso uye achikudza kuuya kwangu kwechokwadi.",
+    "Ndini Abdullah ibn Umm Maktum, shamwari yangu bofu ine kusvika kwayo kwakaita kuti Surah Abasa ibudiswe pachena."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Waraqah ibn Nawfal",
+        "Abdullah ibn Umm Maktum, Bofu Shamwari",
+        "Abu Jahl ibn Hisham",
+        "Mus'ab ibn Umayr"
+      ],
+      "answer": "Abdullah ibn Umm Maktum, Bofu Shamwari"
+    },
+    "trial": {
+      "label": "Chii Chaiva Muedzo Wangu/Chiitiko Changu?",
+      "options": [
+        "Ndakakumbira kuti mwedzi upatsanurwe seuchapupu",
+        "Ndakamedzwa nehove huru nekuda kwekusiya vanhu vangu",
+        "Ndakauya ndichitsvaga kucheneswa apo Muporofita akanga akabatikana nemadzishe echiQuraysh",
+        "Ndakakumbirwa kududzira hope dzamambo ari mujeri",
+        "Ndakarayirwa kuti ndibayire mwana wangu mumwe chete"
+      ],
+      "answer": "Ndakauya ndichitsvaga kucheneswa apo Muporofita akanga akabatikana nemadzishe echiQuraysh"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha Munyaya Yangu",
+      "options": [
+        "Imba yegirazi ine magirazi muSaba",
+        "Moto wakagadzirirwa muputsi wezvifananidzo",
+        "Tsime iro hembe yakanga yakasanganiswa neropa renhema",
+        "Areka yakavakwa kuti ipone mafashamo",
+        "Dare remadzishe echiQuraysh richidanwa kuIslam"
+      ],
+      "answer": "Dare remadzishe echiQuraysh richidanwa kuIslam"
+    },
+    "outcome": {
+      "label": "Chii Chakanga Chatongwa Nezve Ini?",
+      "options": [
+        "Mwari vakaita kuti nyika indimedze ini nepfuma yangu nekuda kwekuzvikudza kwangu",
+        "Mwari vakandinyudza ini neuto rangu mugungwa rakakamurwa",
+        "Mwari vakandishandura ini nevanhu vangu kuita tsoko nekuda kwekutyora Sabata",
+        "Allah akazivisa Surah Abasa achindikudza uye Muporofita akandigamuchira mushure mezvo",
+        "Mwari vakatuma shiri dzine matombo evhu kuti dziparadze hondo yangu"
+      ],
+      "answer": "Allah akazivisa Surah Abasa achindikudza uye Muporofita akandigamuchira mushure mezvo"
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

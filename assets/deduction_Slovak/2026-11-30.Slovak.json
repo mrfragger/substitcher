@@ -1,0 +1,61 @@
+{
+  "title": "Hlas z kolísky",
+  "intro": "Predstavte si novorodenca, ktorý jasne hovorí v milujúcich rukách, obhajuje nevinnosť a hlása oddanosť Alahovi. Od tvarovania hliny do podoby vtáka až po volanie k modlitbe a charite, tento Alahov služobník nesie znamenia, ktoré zanechávajú v očiach divákov úžas. Vykročte vpred a odhaľte identitu týchto zázrakov.",
+  "clues": [
+    "Narodil som sa bez otca na príkaz Alaha, ako znamenie pre ľudstvo.",
+    "Hovoril som ako dieťa v kolíske a vyhlasoval som sa za služobníka Alaha, ktorému bolo dané zjavenie.",
+    "Učili ma Knihu a múdrosť, Tóru a Evanjelium.",
+    "S Alahovým dovolením som uzdravoval slepých a malomocných a kriesil mŕtvych.",
+    "Sformoval som hlinu do tvaru vtákov a s Alahovým dovolením sa vtákmi stali.",
+    "Oznámil som radostnú zvesť o poslovi menom Ahmad, ktorý má prísť za mnou."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Džalut (Goliáš)",
+        "Prorok Zul-Kifl",
+        "Prorok Sálih",
+        "Prorok Isa (Ježiš)",
+        "Prorok Al-Yasa (Elizeáš)"
+      ],
+      "answer": "Prorok Isa (Ježiš)"
+    },
+    "trial": {
+      "label": "Skúšobná verzia/udalosť",
+      "options": [
+        "Prehltla ho veľká ryba",
+        "Postavil archu, aby prežil potopu",
+        "Hovoril v kolíske a s Alahovým dovolením konal zázraky",
+        "Bol hodený do ohňa, ochladeného a bezpečného",
+        "Rozdelil more palicou"
+      ],
+      "answer": "Hovoril v kolíske a s Alahovým dovolením konal zázraky"
+    },
+    "location": {
+      "label": "Kľúčový prvok",
+      "options": [
+        "Horiaci ker",
+        "Hlinené vtáky ožili",
+        "Archa",
+        "Zlaté teľa",
+        "Zamestnanec, ktorý sa stal hadom"
+      ],
+      "answer": "Hlinené vtáky ožili"
+    },
+    "outcome": {
+      "label": "Výsledok",
+      "options": [
+        "Zničené silným zemetrasením",
+        "Zničené hromovým výbuchom",
+        "Utopený vo veľkej povodni",
+        "Pohltený zemou pre pýchu",
+        "Vzkriesený k Alahovi, ani zabitý, ani ukrižovaný"
+      ],
+      "answer": "Vzkriesený k Alahovi, ani zabitý, ani ukrižovaný"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Ang Selyo sa Lampas ng Yungib",
+  "intro": "Gunigunihin ang isang mapagkakatiwalaang kaluluwa sa isang lungsod ng mga diyus-diyosan, na kilala sa katapatan bago pa man dumating ang rebelasyon. Magtago sa isang malungkot na kuweba, pagkatapos ay isang paglalakbay sa gabi ng pagtakas na humuhubog muli sa kasaysayan. Mapapangalanan mo ba ang lingkod na ito ni Allah?",
+  "clues": [
+    "Kilala ako sa aking mga kababayan bilang isang mapagkakatiwalaan bago pa man dumating sa akin ang kapahayagan.",
+    "Nagtago ako sa isang kweba para sa pagsamba nang dumating sa akin ang mga unang salita ng paghahayag.",
+    "Hinarap ko ang boycott, pangungutya, at kalungkutan sa aking lungsod, ngunit patuloy pa rin akong nananawagan sa iisang Diyos.",
+    "Dinala ako sa gabi mula sa sagradong moske patungo sa pinakamalayong moske at sa kabila pa.",
+    "Umalis ako ng bahay kinagabihan kasama ang aking kasama, at nagtago sa isang kuweba habang hinahanap ako ng mga humahabol.",
+    "Pumasok ako sa isang bagong lungsod kung saan itinatag ni Allah para sa akin ang isang komunidad at tinapos ang aking misyon bilang awa sa mga sanlibutan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Sino Ako?",
+      "options": [
+        "Propeta Isa",
+        "Propeta Muhammad",
+        "Propeta Noah",
+        "Propeta Ibrahim",
+        "Propeta Musa"
+      ],
+      "answer": "Propeta Muhammad"
+    },
+    "trial": {
+      "label": "Pagsubok/Kaganapan",
+      "options": [
+        "Ang Hijrah patungong Madinah at ang pagtatatag ng komunidad",
+        "Nilunok ng malaking isda",
+        "Paghati ng dagat upang makatakas sa Paraon",
+        "Paggawa ng Arka upang Makaligtas sa Baha",
+        "Itinapon sa apoy dahil sa pagdurog sa mga idolo"
+      ],
+      "answer": "Ang Hijrah patungong Madinah at ang pagtatatag ng komunidad"
+    },
+    "location": {
+      "label": "Pangunahing Elemento",
+      "options": [
+        "Ang nagliliyab na apoy na inihanda ng mga sumasamba sa diyus-diyosan",
+        "Ang Arka na itinayo sa ilalim ng tagubilin ng Diyos",
+        "Ang Kweba ng Thawr sa paglalakbay ng migrasyon",
+        "Bundok Sinai kung saan natanggap ang Torah",
+        "Tiyan ng balyena sa kailaliman ng dagat"
+      ],
+      "answer": "Ang Kweba ng Thawr sa paglalakbay ng migrasyon"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Nilunod ng Baha ang mga hindi naniniwala at naligtas ang mga mananampalataya",
+        "Ang apoy ay naging malamig at payapa sa utos ni Allah",
+        "Pinakawalan ng balyena ang bihag nito pagkatapos ng pagsisisi at pagluwalhati",
+        "Nilunod ng dagat ang Paraon at ang kanyang hukbo",
+        "Isang ligtas na komunidad ang itinatag at lumaganap ang Islam bilang awa sa mga mundo"
+      ],
+      "answer": "Isang ligtas na komunidad ang itinatag at lumaganap ang Islam bilang awa sa mga mundo"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

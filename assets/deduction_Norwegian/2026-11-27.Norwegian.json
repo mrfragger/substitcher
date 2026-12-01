@@ -1,0 +1,61 @@
+{
+  "title": "Byen snudd på hodet",
+  "intro": "I en dal gjennomsyret av korrupsjon sto én trofast sjel alene mot strømmen. Denne skikkelsen, som fikk i oppgave å kalle et trassig samfunn tilbake til renhet, møtte hån, trusler og den ytterste ødeleggelsen som kom ned fra himmelen.",
+  "clues": [
+    "Jeg ble sendt som et budbringer til et samfunn som overskred alle grenser.",
+    "Jeg advarte mitt folk mot en umoral som ingen nasjon før dem hadde begått.",
+    "Jeg tilbød veiledning i renhet, men mitt folk spottet meg og krevde straff i stedet.",
+    "Jeg ba til Allah om hjelp mot mitt korrupte folk da de truet med å utvise meg.",
+    "Engler kom til meg i form av gjester, og jeg fryktet for dem på grunn av mitt folk.",
+    "Jeg ble befalt å dra om natten med mine følgere, og steiner av brent leire regnet over dem som var igjen."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Profeten Shuayb",
+        "Profeten Lut",
+        "Profeten Idris",
+        "Profeten Salih",
+        "Profeten Hud"
+      ],
+      "answer": "Profeten Lut"
+    },
+    "trial": {
+      "label": "Hva var mitt folks forbrytelse?",
+      "options": [
+        "Å skjære hamstring på Allahs hunnkamel",
+        "Å begå skammelig umoral som ingen nasjon tidligere har kjent",
+        "Å bygge høye tårn av arroganse",
+        "Tilbe gullkalven i lederens fravær",
+        "Kildebeholdningsmål og vekt i handel"
+      ],
+      "answer": "Å begå skammelig umoral som ingen nasjon tidligere har kjent"
+    },
+    "location": {
+      "label": "Hva ble sendt mot overtrederne?",
+      "options": [
+        "En flom som dekket fjelltoppene",
+        "Steiner av brent leire merket av din Herre",
+        "En mektig vindpust som grep dem ved soloppgang",
+        "Fugler som bærer steiner mot en hær med elefanter",
+        "En sverm av gresshopper, lus og frosker"
+      ],
+      "answer": "Steiner av brent leire merket av din Herre"
+    },
+    "outcome": {
+      "label": "Hva var mitt endelige resultat?",
+      "options": [
+        "Jeg ble levende oppreist til himmelen",
+        "Jeg ble slukt av en stor fisk, og så tilgitt",
+        "Jeg ble kastet inn i ild som ble kjølig og trygg",
+        "Jeg ble frelst med mine følgere, bortsett fra ektefellen min, som ble etterlatt",
+        "Jeg sov i en hule i mange år"
+      ],
+      "answer": "Jeg ble frelst med mine følgere, bortsett fra ektefellen min, som ble etterlatt"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Somnium Quod Fatum Praedixit",
+  "intro": "Finge te visionem stellarum reverentiae inclinantium accipere, solum ut invidia ab iis qui proximi sunt experiaris. In tenebras proiectus et in terram longinquam delatus, hic persona e captivitate surrexit ut gentem per annos ubertatis et famis consuleret.",
+  "clues": [
+    "A Domino meo interpretatione somniorum et eventuum benedictus sum.",
+    "Invidiam habebam a fratribus meis, qui ex zelo contra me insidiabantur.",
+    "In putei profundum proiectus sum, et postea pretio vili viatoribus praetereuntibus venditus sum.",
+    "In domo domini mei in Aegypto temptationi restiti, carcerem prae inoboedientia erga Allah eligens.",
+    "Somnia duorum sodalium carceris interpretatus sum, et postea somnium septem vaccarum pinguum a septem macris comesarum.",
+    "Horreis agri praepositus sum et tandem cum familia mea, quae gratitudine prostravit, coniunctus sum."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Propheta Hud",
+        "Propheta Shu'ayb (Iethro)",
+        "Propheta Yusuf (Iosephus)",
+        "Propheta Ayyub (Iob)",
+        "Propheta Lut (Lot)"
+      ],
+      "answer": "Propheta Yusuf (Iosephus)"
+    },
+    "trial": {
+      "label": "Quam probationem subii?",
+      "options": [
+        "A fratribus proditus et in puteum proiectus",
+        "Aqua camelæ mirabilis negata",
+        "Arcam aedificavi inter ludibria populi mei",
+        "In ignem ardentem incolumis proiectus",
+        "Ab magno pisce in mari deglutitus"
+      ],
+      "answer": "A fratribus proditus et in puteum proiectus"
+    },
+    "location": {
+      "label": "Quod elementum principale fabulam meam notat?",
+      "options": [
+        "Ignis ardens ad supplicium paratus",
+        "Arca magna super aquas diluvii",
+        "Rubus ardens ad montem Sinai",
+        "Domus montanae sculptae apud Al-Hijr",
+        "Puteus profundus in deserto"
+      ],
+      "answer": "Puteus profundus in deserto"
+    },
+    "outcome": {
+      "label": "Quomodo fabula mea finita est?",
+      "options": [
+        "Servatus ab igne qui frigidus et pacificus factus est",
+        "Sanatio concessa post longam passionem et iacturam",
+        "Vento vehementi ob contumaciam deleta",
+        "Horreis Aegypti commissis et cum familia iterum coniunctis",
+        "Per mare liberatus dum Pharao submersus est"
+      ],
+      "answer": "Horreis Aegypti commissis et cum familia iterum coniunctis"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

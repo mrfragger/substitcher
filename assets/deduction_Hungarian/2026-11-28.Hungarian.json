@@ -1,0 +1,61 @@
+{
+  "title": "A pecsét a barlangon túl",
+  "intro": "Képzelj el egy megbízható lelket egy bálványok városában, akit jóval a kinyilatkoztatás előtt az őszinteségéről ismertek. Vonulj vissza egy magányos barlangba, majd egy éjszakai menekülés, amely átformálja a történelmet. Meg tudod nevezni Allah szolgáját?",
+  "clues": [
+    "Mielőtt kinyilatkoztatást kaptam volna, megbízható emberként ismertek a népem között.",
+    "Egy barlangba vonultam vissza imádkozni, amikor a kinyilatkoztatás első szavai szálltak rám.",
+    "Bojkotttal, gúnnyal és gyásszal szembesültem a városomban, mégis továbbra is egy Istenhez kiáltottam.",
+    "Éjszaka elvittek a szent mecsetből a legtávolabbi mecsetbe és azon túlra.",
+    "Éjszaka elhagytam otthonomat a társammal, és egy barlangban húzódtam meg, amíg az üldözők kerestek.",
+    "Beléptem egy új városba, ahol Allah közösséget alapított számomra, és beteljesítettem küldetésemet, hogy kegyelmet szerezzek a világnak."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Isa próféta",
+        "Mohamed próféta",
+        "Nuh próféta",
+        "Ibrahim próféta",
+        "Mózes próféta"
+      ],
+      "answer": "Mohamed próféta"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Hidzsra Medinába és a közösség megalapítása",
+        "Elnyeli a nagy hal",
+        "A tenger kettéválasztása a fáraó elől menekülve",
+        "A bárka építése az özönvíz túlélésére",
+        "Tűzbe vetik őket bálványok összetöréséért"
+      ],
+      "answer": "Hidzsra Medinába és a közösség megalapítása"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "A bálványimádók által készített lángoló tűz",
+        "Az isteni utasításra épített bárka",
+        "Thawr-barlang a vándorlás útján",
+        "A Sínai-hegy, ahol a Tórát átvették",
+        "A bálna hasa a tenger mélyén"
+      ],
+      "answer": "Thawr-barlang a vándorlás útján"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Az özönvíz elnyelte a hitetleneket, a hívők pedig megmenekültek",
+        "Allah parancsára a tűz lehűlt és békés lett.",
+        "A bálna bűnbánat és dicsőítés után szabadon engedte foglyát",
+        "A tenger elnyelte a fáraót és seregét",
+        "Egy biztonságos közösség jött létre, és az iszlám kegyelemként terjedt el a világ számára"
+      ],
+      "answer": "Egy biztonságos közösség jött létre, és az iszlám kegyelemként terjedt el a világ számára"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Olu sitere na obere ụlọ",
+  "intro": "Were anya nke uche hụ nwa amụrụ ọhụrụ ka ọ na-ekwu okwu nke ọma mgbe o ji aka ịhụnanya jide ya, na-agbachitere ịdị ọcha ma na-ekwupụta nsọpụrụ nye Allah. Site n'ịkpụ ụrọ ka ọ bụrụ nnụnụ ruo n'ịkpọku ekpere na ọrụ ebere, ohu Allah a nwere ihe ịrịba ama ndị na-eme ka ndị na-ekiri ihe na-atụ egwu. Gaa n'ihu ma chọpụta ihe dị n'azụ ihe ebube ndị a.",
+  "clues": [
+    "A mụrụ m n'enweghị nna site n'iwu Allah, dị ka ihe ịrịba ama nye ụmụ mmadụ.",
+    "Ekwuru m okwu dịka nwa ọhụrụ nọ n'ime akpa nwa, na-ekwupụta na m bụ ohu nke Allah nyere m mkpughe.",
+    "A kụziiri m Akwụkwọ na amamihe na Tora na Oziọma.",
+    "M gwọrọ ndị ìsì na ndị ekpenta ma kpọlite ​​ndị nwụrụ anwụ site n'ikike Chineke.",
+    "M kpụọ ụrọ ka ọ bụrụ ọdịdị nnụnụ, ha wee ghọọ nnụnụ site n'ikike Chineke.",
+    "Akpọsara m ozi ọma gbasara onye ozi ga-abịa mgbe m nọchiri aha ya bụ Ahmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ònye ka m bụ?",
+      "options": [
+        "Jalut (Goliath)",
+        "Onye Amụma Dhul-Kifl",
+        "Onye Amụma Salih",
+        "Onye Amụma Aịza (Jizọs)",
+        "Onye Amụma Al-Yasa (Elisha)"
+      ],
+      "answer": "Onye Amụma Aịza (Jizọs)"
+    },
+    "trial": {
+      "label": "Nnwale/Ihe Omume",
+      "options": [
+        "Azụ dị ukwuu loro ya",
+        "Wuru ụgbọ iji lanarị iju mmiri ahụ",
+        "Kwuo okwu n'oge ọ nọ n'afọ nne ya ma mee ọrụ ebube site n'ikike Chineke",
+        "A tụbara ya n'ọkụ e mere ka ọ dị jụụ ma dị nchebe",
+        "Eji mkpara kewaa oké osimiri ahụ"
+      ],
+      "answer": "Kwuo okwu n'oge ọ nọ n'afọ ma rụọ ọrụ ebube site n'ikike Chineke"
+    },
+    "location": {
+      "label": "Isi Ihe",
+      "options": [
+        "Osisi Na-ere Ọkụ",
+        "A kpọlitere nnụnụ ụrọ n'ọnwụ",
+        "Igbe ahụ",
+        "Nwa Ehi Ọlaedo ahụ",
+        "Mkpanaka ahụ nke ghọrọ agwọ"
+      ],
+      "answer": "A kpọlitere nnụnụ ụrọ n'ọnwụ"
+    },
+    "outcome": {
+      "label": "Nsonaazụ",
+      "options": [
+        "Ala ọma jijiji bibiri ya",
+        "E bibiri ya site na égbè eluigwe",
+        "Mmiri gbawara n'oké idei mmiri ahụ",
+        "Ala loro ya maka nganga",
+        "A kpọlitere ya n'ebe Allah nọ, a nwụghị ya ma ọ bụ kpọgideghị ya n'obe"
+      ],
+      "answer": "A kpọlitere ya n'ebe Allah nọ, a nwụghị ya ma ọ bụ kpọgideghị ya n'obe"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

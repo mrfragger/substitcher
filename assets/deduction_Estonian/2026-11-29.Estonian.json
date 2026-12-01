@@ -1,0 +1,61 @@
+{
+  "title": "Unistus, mis ennustas saatust",
+  "intro": "Kujutage ette, et näete tähti, kes kummardavad aupaklikult, kuid seisavad silmitsi lähimate kadedusega. Pimedusse heidetuna ja kaugele maale viidud kuju tõusis vangistusest, et anda rahvale nõu külluse- ja näljaaastatel.",
+  "clues": [
+    "Issand õnnistas mind unenägude ja sündmuste tõlgendamisega.",
+    "Mu oma vennad kadestasid mind ja pidasid armukadedusest mu vastu vandenõu.",
+    "Mind heideti kaevu sügavustesse ja müüdi hiljem mööduvatele ränduritele tühise hinna eest.",
+    "Ma panin oma isanda majas Egiptuses kiusatusele vastu, valides vangla Allahile mitteallumise asemel.",
+    "Ma tõlgendasin kahe vangikaaslase unenägusid ja hiljem unenägu seitsmest paksust lehmast, keda seitse kõhna lehma sõid.",
+    "Mind määrati maa aitade eest vastutama ja lõpuks taasühinesin oma perega, kes tänutäheks kummardasid."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Prohvet Hud",
+        "Prohvet Šu'ayb (Jetro)",
+        "Prohvet Yusuf (Joosep)",
+        "Prohvet Ayyub (Iiob)",
+        "Prohvet Lut (Lot)"
+      ],
+      "answer": "Prohvet Yusuf (Joosep)"
+    },
+    "trial": {
+      "label": "Millise katsumusega ma silmitsi seisin?",
+      "options": [
+        "Vendade poolt reedetud ja kaevu visatud",
+        "Imelisele kaamelile keelati vesi",
+        "Ehitas laeva oma rahva pilkamise keskel",
+        "Visatud vigastusteta lõõmavasse tulle",
+        "Suur kala meres alla neelas"
+      ],
+      "answer": "Vendade poolt reedetud ja kaevu visatud"
+    },
+    "location": {
+      "label": "Milline põhielement iseloomustab minu lugu?",
+      "options": [
+        "Hukkamiseks ettevalmistatud lõõmav tuli",
+        "Suur laev üleujutusvetel",
+        "Põlev põõsas Siinai mäel",
+        "Nikerdatud mägielamud Al-Hijris",
+        "Sügav kaev kõrbes"
+      ],
+      "answer": "Sügav kaev kõrbes"
+    },
+    "outcome": {
+      "label": "Kuidas mu lugu lõppes?",
+      "options": [
+        "Päästetud tulekahjust, mis muutus jahedaks ja rahulikuks",
+        "Pärast pikka kannatust ja kaotust anti tervenemine",
+        "Hävitas vastupanu pärast äge tuul",
+        "Usaldatud Egiptuse varahoidlate eest ja taasühinenud perekonnaga",
+        "Läbi mere toimetatud, kui vaarao uppus"
+      ],
+      "answer": "Usaldatud Egiptuse varahoidlate eest ja taasühinenud perekonnaga"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

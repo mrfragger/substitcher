@@ -1,0 +1,61 @@
+{
+  "title": "Ronis aiz alas",
+  "intro": "Iedomājieties uzticamu dvēseli elku pilsētā, kas pazīstama ar godīgumu ilgi pirms atklāsmes. Atpūtieties vientuļā alā un pēc tam dodieties nakts bēgšanas ceļojumā, kas pārveidos vēsturi. Vai varat nosaukt šo Allāha kalpu?",
+  "clues": [
+    "Pirms atklāsmes nāca pie manis, mani pazina ļaužu vidū kā uzticamo.",
+    "Es atkāpos alā pielūgt Dievu, kad pār mani nolaidās pirmie atklāsmes vārdi.",
+    "Savā pilsētā es saskāros ar boikotu, izsmieklu un bēdām, tomēr turpināju piesaukt vienu Dievu.",
+    "Naktī mani aizveda no svētās mošejas uz tālāko mošeju un vēl tālāk.",
+    "Es naktī kopā ar savu biedru pametu mājas un patvēros alā, kamēr vajātāji mani meklēja.",
+    "Es iegāju jaunā pilsētā, kur Allāhs man nodibināja kopienu un pabeidza savu misiju kā žēlastība pasaulei."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Pravietis Isa",
+        "Pravietis Muhameds",
+        "Pravietis Nuhs",
+        "Pravietis Ibrahims",
+        "Pravietis Musa"
+      ],
+      "answer": "Pravietis Muhameds"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Hidžras ceļojums uz Medīnu un kopienas nodibināšana",
+        "Tikt norītai ar lielo zivi",
+        "Šķirt jūru, lai bēgtu no faraona",
+        "Šķirsta būvēšana, lai pārdzīvotu plūdus",
+        "Iemešana ugunī par elku salauzšanu"
+      ],
+      "answer": "Hidžras ceļojums uz Medīnu un kopienas nodibināšana"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Elku pielūdzēju sagatavotā liesmojošā uguns",
+        "Šķirsts, kas celts pēc dievišķa norādījuma",
+        "Thawr ala migrācijas ceļojumā",
+        "Sinaja kalns, kur tika saņemta Tora",
+        "Vaļa vēders jūras dzīlēs"
+      ],
+      "answer": "Thawr ala migrācijas ceļojumā"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Plūdi noslīcināja neticīgos, un ticīgie tika izglābti",
+        "Pēc Allāha pavēles uguns kļuva vēsa un mierīga.",
+        "Pēc grēku nožēlas un pagodināšanas valis atbrīvoja savu gūstekni",
+        "Jūra noslīcināja faraonu un viņa armiju",
+        "Tika nodibināta droša kopiena, un islāms izplatījās kā žēlastība pasaulei"
+      ],
+      "answer": "Tika nodibināta droša kopiena, un islāms izplatījās kā žēlastība pasaulei"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

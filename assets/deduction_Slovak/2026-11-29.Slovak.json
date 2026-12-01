@@ -1,0 +1,61 @@
+{
+  "title": "Sen, ktorý predpovedal osud",
+  "intro": "Predstavte si, že máte víziu hviezd, ktoré sa s úctou klaňajú, len aby ste čelili závisti od svojich najbližších. Táto postava, vrhnutá do temnoty a odnesená do vzdialenej krajiny, povstala zo zajatia, aby radila národu počas rokov hojnosti a hladu.",
+  "clues": [
+    "Môj Pán ma požehnal výkladom snov a udalostí.",
+    "Závideli mi moji vlastní bratia a zo žiarlivosti proti mne kovali pikle.",
+    "Bol som hodený do hlbín studne a neskôr predaný za chabú cenu okoloidúcim cestujúcim.",
+    "V dome môjho pána v Egypte som odolal pokušeniu a radšej som si vybral väzenie ako neposlušnosť voči Alahovi.",
+    "Vyložil som sny dvoch väzenských spoločníkov a neskôr sen o siedmich tučných kravách, ktoré zožralo sedem chudých.",
+    "Bol som poverený správou zásobární krajiny a nakoniec som sa opäť stretol so svojou rodinou, ktorá sa mi vďačne poklonila."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Prorok Hud",
+        "Prorok Šu'ajb (Jetro)",
+        "Prorok Júsuf (Jozef)",
+        "Prorok Ayyub (Jób)",
+        "Prorok Lút (Lót)"
+      ],
+      "answer": "Prorok Júsuf (Jozef)"
+    },
+    "trial": {
+      "label": "Akej skúške som čelil?",
+      "options": [
+        "Zradený bratmi a hodený do studne",
+        "Zázračnej ťave odopreli vodu",
+        "Postavil som archu uprostred posmechu od môjho ľudu",
+        "Hodený do plápolajúceho ohňa bez zranenia",
+        "Prehltnutý veľkou rybou v mori"
+      ],
+      "answer": "Zradený bratmi a hodený do studne"
+    },
+    "location": {
+      "label": "Aký kľúčový prvok charakterizuje môj príbeh?",
+      "options": [
+        "Horiaci oheň pripravený na popravu",
+        "Veľká archa na potopných vodách",
+        "Horiaci ker na vrchu Sinaj",
+        "Vyrezávané horské obydlia v Al-Hijr",
+        "Hlboká studňa v divočine"
+      ],
+      "answer": "Hlboká studňa v divočine"
+    },
+    "outcome": {
+      "label": "Ako sa skončil môj príbeh?",
+      "options": [
+        "Zachránený pred ohňom, ktorý sa stal chladným a pokojným",
+        "Uzdravenie po dlhom utrpení a strate",
+        "Zničený prudkým vetrom pre vzdor",
+        "Zverený do egyptských zásobární a opäť stretnutý s rodinou",
+        "Vyslobodený cez more, zatiaľ čo sa faraón topil"
+      ],
+      "answer": "Zverenené egyptské zásobárne a opäť stretnutie s rodinou"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

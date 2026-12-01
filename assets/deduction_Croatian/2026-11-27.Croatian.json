@@ -1,0 +1,61 @@
+{
+  "title": "Grad okrenut naopačke",
+  "intro": "U dolini ogrezloj u korupciji, jedna vjerna duša stajala je sama protiv struje. Zadužena da pozove prkosnu zajednicu natrag u čistoću, ova se figura suočila s ismijavanjem, prijetnjama i konačnim uništenjem koje se spuštalo s neba.",
+  "clues": [
+    "Poslan sam kao glasnik zajednici koja je prekoračila sve granice.",
+    "Upozorio sam svoj narod na nemoral koji nijedan narod prije njih nije počinio.",
+    "Ponudio sam upute u čistoći, ali moj narod me ismijavao i umjesto toga zahtijevao kaznu.",
+    "Molio sam se Allahu za pomoć protiv mog pokvarenog naroda kada su mi prijetili da će me protjerati.",
+    "Anđeli su mi došli u obliku gostiju, a ja sam se bojao za njih zbog svog naroda.",
+    "Bilo mi je naređeno da odem noću sa svojim sljedbenicima, a kamenje od pečene gline zasulo se kišom po onima koji su ostali."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tko sam ja?",
+      "options": [
+        "Poslanik Šuajb",
+        "Poslanik Lut",
+        "Poslanik Idris",
+        "Poslanik Salih",
+        "Poslanik Hud"
+      ],
+      "answer": "Poslanik Lut"
+    },
+    "trial": {
+      "label": "Koji je bio zločin mog naroda?",
+      "options": [
+        "Prerezivanje tetive Alahove deve",
+        "Počinivši sramotan nemoral nepoznat nijednoj naciji prije",
+        "Gradeći visoke tornjeve iz arogancije",
+        "Obožavanje zlatnog teleta u odsutnosti svog vođe",
+        "Zadržavanje mjere i težine u trgovini"
+      ],
+      "answer": "Počinivši sramotan nemoral nepoznat nijednoj naciji prije"
+    },
+    "location": {
+      "label": "Što je poslano protiv prijestupnika?",
+      "options": [
+        "Poplava koja je prekrila planinske vrhove",
+        "Kamenje od pečene gline obilježeno tvojim Gospodarom",
+        "Snažan udar koji ih je zahvatio u zoru",
+        "Ptice nose kamenje protiv vojske sa slonovima",
+        "Roj skakavaca, ušiju i žaba"
+      ],
+      "answer": "Kamenje od pečene gline obilježeno tvojim Gospodarom"
+    },
+    "outcome": {
+      "label": "Koji je bio moj konačni ishod?",
+      "options": [
+        "Živ sam uzdignut u nebesa",
+        "Progutala me velika riba, a onda mi je oprošteno",
+        "Bačen sam u vatru koja je postala hladna i sigurna",
+        "Spašen sam sa svojim sljedbenicima osim mog supruga koji je ostao iza",
+        "Godinama sam spavao u pećini"
+      ],
+      "answer": "Spašen sam sa svojim sljedbenicima osim mog supruga koji je ostao iza"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

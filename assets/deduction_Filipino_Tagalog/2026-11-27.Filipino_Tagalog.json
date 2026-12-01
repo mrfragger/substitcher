@@ -1,0 +1,61 @@
+{
+  "title": "Binaligtad ang Lungsod",
+  "intro": "Sa isang lambak na puno ng katiwalian, isang tapat na kaluluwa ang nag-iisang tumayo laban sa agos. Dahil sa tungkuling ipanumbalik ang isang mapanghimagsik na komunidad sa kadalisayan, ang pigurang ito ay naharap sa pangungutya, mga banta, at tuluyang pagkawasak na bumababa mula sa langit.",
+  "clues": [
+    "Ako ay isinugo bilang isang mensahero sa isang pamayanan na lumabag sa lahat ng hangganan.",
+    "Binalaan ko ang aking bayan tungkol sa isang kahalayan na hindi pa nagawa ng ibang bansa bago sila.",
+    "Nagbigay ako ng patnubay sa kadalisayan, ngunit kinutya ako ng aking mga tao at sa halip ay humingi ng parusa.",
+    "Nanalangin ako kay Allah para sa tulong laban sa aking mga tiwaling tao nang bantaan nila akong palalayasin.",
+    "Dumating sa akin ang mga anghel sa anyo ng mga panauhin, at ako'y nangamba para sa kanila dahil sa aking mga kababayan.",
+    "Inutusan akong umalis sa gabi kasama ang aking mga tagasunod, at umulan ng mga batong luwad sa mga naiwan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Sino Ako?",
+      "options": [
+        "Propeta Shuayb",
+        "Propeta Lut",
+        "Propeta Idris",
+        "Propeta Salih",
+        "Propeta Hud"
+      ],
+      "answer": "Propeta Lut"
+    },
+    "trial": {
+      "label": "Ano ang naging krimen ng aking bayan?",
+      "options": [
+        "Pagpipigil sa babaeng kamelyo ni Allah",
+        "Paggawa ng kahiya-hiyang imoralidad na hindi pa nakikilala ng alinmang bansa noon",
+        "Pagtatayo ng matataas na tore dahil sa kayabangan",
+        "Pagsamba sa ginintuang guya nang wala ang kanilang pinuno",
+        "Pagbabawas ng sukat at timbang sa kalakalan"
+      ],
+      "answer": "Paggawa ng kahiya-hiyang imoralidad na hindi pa nakikilala ng alinmang bansa noon"
+    },
+    "location": {
+      "label": "Ano ang Ipinadala Laban sa mga Sumuway?",
+      "options": [
+        "Isang baha na tumakip sa mga tuktok ng bundok",
+        "Mga batong luwad na minarkahan ng iyong Panginoon",
+        "Isang malakas na pagsabog na sumalubong sa kanila sa pagsikat ng araw",
+        "Mga ibong may dalang bato laban sa isang hukbong may mga elepante",
+        "Isang kuyog ng mga balang, kuto at palaka"
+      ],
+      "answer": "Mga batong luwad na minarkahan ng iyong Panginoon"
+    },
+    "outcome": {
+      "label": "Ano ang Aking Pangwakas na Kinalabasan?",
+      "options": [
+        "Ako'y binuhay na buhay papunta sa kalangitan",
+        "Nilunok ako ng isang malaking isda tapos pinatawad",
+        "Itinapon ako sa apoy na naging malamig at ligtas",
+        "Naligtas ako kasama ang aking mga tagasunod maliban sa aking asawa na naiwan",
+        "Natulog ako sa isang kuweba nang maraming taon"
+      ],
+      "answer": "Naligtas ako kasama ang aking mga tagasunod maliban sa aking asawa na naiwan"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

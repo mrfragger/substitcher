@@ -1,0 +1,61 @@
+{
+  "title": "El segell més enllà de la cova",
+  "intro": "Imagineu-vos una ànima de confiança en una ciutat d'ídols, coneguda per la seva honestedat molt abans que arribés la revelació. Retirar-se a una cova solitària i després un viatge nocturn d'escapament que remodelaria la història. Podeu anomenar aquest servent d'Al·là?",
+  "clues": [
+    "Jo era conegut entre el meu poble com el digne de confiança abans que la revelació em vingués.",
+    "Em vaig retirar a una cova per adorar quan les primeres paraules de revelació van descendir sobre mi.",
+    "Vaig patir boicots, burles i dolor a la meva ciutat, però vaig continuar invocant un únic Déu.",
+    "De nit em van portar des de la mesquita sagrada fins a la mesquita més llunyana i més enllà.",
+    "Vaig sortir de casa meva de nit amb el meu company, refugiant-me en una cova mentre els perseguidors em buscaven.",
+    "Vaig entrar en una nova ciutat on Al·là va establir per a mi una comunitat i va completar la meva missió com a misericòrdia per als mons."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui sóc jo?",
+      "options": [
+        "Profeta Isa",
+        "Profeta Mahoma",
+        "Profeta Nuh",
+        "Profeta Ibrahim",
+        "Profeta Musa"
+      ],
+      "answer": "Profeta Mahoma"
+    },
+    "trial": {
+      "label": "Prova/Esdeveniment",
+      "options": [
+        "Hègira a Medina i establiment de la comunitat",
+        "Ser engolit pel gran peix",
+        "Obre el mar per escapar del faraó",
+        "Construint l'Arca per sobreviure al Diluvi",
+        "Ser llançat al foc per trencar ídols"
+      ],
+      "answer": "Hègira a Medina i establiment de la comunitat"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "El foc ardent preparat pels idòlatres",
+        "L'Arca construïda sota instrucció divina",
+        "Cova de Thawr en el viatge de migració",
+        "El Mont Sinaí, on es va rebre la Torà",
+        "El ventre de la balena a les profunditats del mar"
+      ],
+      "answer": "Cova de Thawr en el viatge de migració"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "El Diluvi va ofegar els incrèduls i els creients es van salvar",
+        "El foc es va refredar i es va calmar per ordre d'Al·là",
+        "La balena va alliberar el seu captiv després del penediment i la glorificació",
+        "El mar va ofegar el faraó i el seu exèrcit",
+        "Es va fundar una comunitat segura i l'Islam es va estendre com una misericòrdia pels mons"
+      ],
+      "answer": "Es va fundar una comunitat segura i l'Islam es va estendre com una misericòrdia pels mons"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

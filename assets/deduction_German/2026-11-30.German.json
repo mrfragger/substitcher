@@ -1,0 +1,61 @@
+{
+  "title": "Die Stimme aus der Wiege",
+  "intro": "Stell dir ein Neugeborenes vor, das in liebevollen Armen liegt und klar spricht, die Unschuld verteidigt und seine Hingabe zu Allah bekennt. Vom Formen eines Vogels aus Ton bis zum Aufruf zum Gebet und zur Wohltätigkeit – dieser Diener Allahs vollbringt Zeichen, die die Betrachter in Staunen versetzen. Tritt näher und enthülle die Identität hinter diesen Wundern.",
+  "clues": [
+    "Ich wurde auf Geheiß Allahs ohne Vater geboren, als Zeichen für die Menschheit.",
+    "Schon als Säugling in der Wiege sprach ich und erklärte mich zu einem Diener Allahs, dem Offenbarung gegeben wurde.",
+    "Mir wurden das Buch und die Weisheit, die Tora und das Evangelium gelehrt.",
+    "Ich heilte Blinde und Aussätzige und erweckte Tote mit Allahs Erlaubnis zum Leben.",
+    "Ich formte aus Ton Vögel, und durch Allahs Erlaubnis wurden sie zu Vögeln.",
+    "Ich verkündete die frohe Botschaft, dass nach mir ein Bote namens Ahmad kommen würde."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Jalut (Goliath)",
+        "Prophet Dhul-Kifl",
+        "Prophet Salih",
+        "Prophet Isa (Jesus)",
+        "Prophet Al-Yasa (Elisha)"
+      ],
+      "answer": "Prophet Isa (Jesus)"
+    },
+    "trial": {
+      "label": "Prozess/Veranstaltung",
+      "options": [
+        "Wurde von einem großen Fisch verschluckt",
+        "Er baute eine Arche, um die Flut zu überleben.",
+        "Sie sprach schon in der Wiege und vollbrachte mit Allahs Erlaubnis Wunder.",
+        "Wurde in ein abgekühltes und sicheres Feuer geworfen",
+        "Teilte das Meer mit einem Stab"
+      ],
+      "answer": "Sie sprach schon in der Wiege und vollbrachte mit Allahs Erlaubnis Wunder."
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Der brennende Busch",
+        "Tonvögel zum Leben erweckt",
+        "Die Arche",
+        "Das goldene Kalb",
+        "Der Stab, der zur Schlange wurde"
+      ],
+      "answer": "Tonvögel zum Leben erweckt"
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Durch ein gewaltiges Erdbeben zerstört",
+        "Von einer gewaltigen Explosion zerstört",
+        "Ertrunken in der großen Flut",
+        "Vom Stolz von der Erde verschlungen",
+        "Zu Allah erhoben, weder getötet noch gekreuzigt"
+      ],
+      "answer": "Zu Allah erhoben, weder getötet noch gekreuzigt"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

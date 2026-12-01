@@ -1,0 +1,61 @@
+{
+  "title": "Město se obrátilo vzhůru nohama",
+  "intro": "V údolí prodchnutém korupcí stála jedna věrná duše sama proti proudu. Pověřená úkolem přivolat vzdorovitou komunitu zpět k čistotě, tato postava čelila posměchu, hrozbám a konečné zkáze sestupující z nebes.",
+  "clues": [
+    "Byl jsem vyslán jako posel do komunity, která překročila veškeré meze.",
+    "Varoval jsem svůj lid před nemravností, které se žádný národ před nimi nedopustil.",
+    "Nabídl jsem vedení v čistotě, ale můj lid se mi posmíval a místo toho požadoval trest.",
+    "Modlil jsem se k Alláhovi o pomoc proti mému zkaženému lidu, když mi vyhrožovali vyhoštěním.",
+    "Andělé ke mně přišli v podobě hostů a já se o ně bál kvůli svému lidu.",
+    "Dostal jsem rozkaz odejít v noci se svými následovníky a na ty, kteří zůstali, pršely kameny z vypálené hlíny."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Prorok Šuajb",
+        "Prorok Lut",
+        "Prorok Idrís",
+        "Prorok Sálih",
+        "Prorok Hud"
+      ],
+      "answer": "Prorok Lut"
+    },
+    "trial": {
+      "label": "Jaký byl zločin mého lidu?",
+      "options": [
+        "Podříznutí Alláhovy velbloudice",
+        "Spáchání hanebné nemravnosti, kterou žádný národ předtím neznal",
+        "Stavba vznešených věží z arogance",
+        "Uctívání zlatého telete v nepřítomnosti svého vůdce",
+        "Zadržování míry a hmotnosti v obchodě"
+      ],
+      "answer": "Spáchání hanebné nemravnosti, kterou žádný národ předtím neznal"
+    },
+    "location": {
+      "label": "Co bylo posláno proti přestupníkům?",
+      "options": [
+        "Povodeň, která zaplavila vrcholky hor",
+        "Kameny z pálené hlíny poznamenané tvým Pánem",
+        "Mohutný výbuch, který je zachvátil při východu slunce",
+        "Ptáci nesoucí kameny proti armádě se slony",
+        "Roj kobylek, vší a žab"
+      ],
+      "answer": "Kameny z pálené hlíny poznamenané tvým Pánem"
+    },
+    "outcome": {
+      "label": "Jaký byl můj konečný výsledek?",
+      "options": [
+        "Byl jsem zaživa vznesen do nebes",
+        "Byl jsem spolknut velkou rybou a pak mi bylo odpuštěno",
+        "Byl jsem vržen do ohně, který se stal chladným a bezpečným",
+        "Byl jsem zachráněn se svými následovníky, kromě mého manžela/manželky, který/která zůstala pozadu.",
+        "Spal jsem v jeskyni mnoho let"
+      ],
+      "answer": "Byl jsem zachráněn se svými následovníky, kromě mého manžela/manželky, který/která zůstala pozadu."
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

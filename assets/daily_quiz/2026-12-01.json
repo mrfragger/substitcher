@@ -1,0 +1,721 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "أَعْضَاءُ الْجِسْمِ",
+        "nameEn": "Body Parts Mentioned in the Qur'an",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "الْأَعْيُنِ",
+            "en": "(the) stealthy glance",
+            "ref": "40:19",
+            "verse": "يَعْلَمُ خَآئِنَةَ ٱلْأَعْيُنِ وَمَا تُخْفِى ٱلصُّدُورُ",
+            "verseEn": "He knows that which deceives the eyes and what the breasts conceal."
+          },
+          {
+            "ar": "لِلشَّوَىٰ",
+            "en": "of the skin of the head",
+            "ref": "70:16",
+            "verse": "نَزَّاعَةًۭ لِّلشَّوَىٰ",
+            "verseEn": "A remover of exteriors."
+          },
+          {
+            "ar": "التَّرَاقِيَ",
+            "en": "the collar bones",
+            "ref": "75:26",
+            "verse": "كَلَّآ إِذَا بَلَغَتِ ٱلتَّرَاقِىَ",
+            "verseEn": "No! When it [i.e., the soul] has reached the collar bones"
+          },
+          {
+            "ar": "الصُّدُورِ",
+            "en": "(is in) the breasts",
+            "ref": "31:23",
+            "verse": "وَمَن كَفَرَ فَلَا يَحْزُنكَ كُفْرُهُۥٓ ۚ إِلَيْنَا مَرْجِعُهُمْ فَنُنَبِّئُهُم بِمَا عَمِلُوٓا۟ ۚ إِنَّ ٱللَّهَ عَلِيمٌۢ بِذَاتِ ٱلصُّدُورِ",
+            "verseEn": "And whoever has disbelieved - let not his disbelief grieve you. To Us is their return, and We will inform them of what they did. Indeed, Allāh is Knowing of that within the breasts."
+          }
+        ]
+      },
+      {
+        "name": "أَلْفَاظٌ بِصِيغَةِ جَمْعِ الْمُؤَنَّثِ السَّالِمِ",
+        "nameEn": "Arabic words in the feminine plural form (ending in -āt)",
+        "color": "green",
+        "items": [
+          {
+            "ar": "السَّمَاوَاتُ",
+            "en": "and the heavens",
+            "ref": "39:67",
+            "verse": "وَمَا قَدَرُوا۟ ٱللَّهَ حَقَّ قَدْرِهِۦ وَٱلْأَرْضُ جَمِيعًۭا قَبْضَتُهُۥ يَوْمَ ٱلْقِيَـٰمَةِ وَٱلسَّمَـٰوَٰتُ مَطْوِيَّـٰتٌۢ بِيَمِينِهِۦ ۚ سُبْحَـٰنَهُۥ وَتَعَـٰلَىٰ عَمَّا يُشْرِكُونَ",
+            "verseEn": "They have not appraised Allāh with true appraisal, while the earth entirely will be [within] His grip on the Day of Resurrection, and the heavens will be folded in His right hand. Exalted is He and high above what they associate with Him."
+          },
+          {
+            "ar": "الصَّالِحَاتِ",
+            "en": "[the] righteous deeds",
+            "ref": "45:30",
+            "verse": "فَأَمَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ فَيُدْخِلُهُمْ رَبُّهُمْ فِى رَحْمَتِهِۦ ۚ ذَٰلِكَ هُوَ ٱلْفَوْزُ ٱلْمُبِينُ",
+            "verseEn": "So as for those who believed and did righteous deeds, their Lord will admit them into His mercy. That is what is the clear attainment."
+          },
+          {
+            "ar": "الْمُؤْمِنَاتُ",
+            "en": "the believing women",
+            "ref": "60:10",
+            "verse": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا جَآءَكُمُ ٱلْمُؤْمِنَـٰتُ مُهَـٰجِرَٰتٍۢ فَٱمْتَحِنُوهُنَّ ۖ ٱللَّهُ أَعْلَمُ بِإِيمَـٰنِهِنَّ ۖ فَإِنْ عَلِمْتُمُوهُنَّ مُؤْمِنَـٰتٍۢ فَلَا تَرْجِعُوهُنَّ إِلَى ٱلْكُفَّارِ ۖ لَا هُنَّ حِلٌّۭ لَّهُمْ وَلَا هُمْ يَحِلُّونَ لَهُنَّ ۖ وَءَاتُوهُم مَّآ أَنفَقُوا۟ ۚ وَلَا جُنَاحَ عَلَيْكُمْ أَن تَنكِحُوهُنَّ إِذَآ ءَاتَيْتُمُوهُنَّ أُجُورَهُنَّ ۚ وَلَا تُمْسِكُوا۟ بِعِصَمِ ٱلْكَوَافِرِ وَسْـَٔلُوا۟ مَآ أَنفَقْتُمْ وَلْيَسْـَٔلُوا۟ مَآ أَنفَقُوا۟ ۚ ذَٰلِكُمْ حُكْمُ ٱللَّهِ ۖ يَحْكُمُ بَيْنَكُمْ ۚ وَٱللَّهُ عَلِيمٌ حَكِيمٌۭ",
+            "verseEn": "O you who have believed, when the believing women come to you as emigrants, examine [i.e., test] them. Allāh is most knowing as to their faith. And if you know them to be believers, then do not return them to the disbelievers; they are not lawful [wives] for them, nor are they lawful [husbands] for them. But give them [i.e., the disbelievers] what they have spent. And there is no blame upon you if you marry them when you have given them their due compensation [i.e., mahr]. And hold not to marriage bonds with disbelieving women, but ask for what you have spent and let them [i.e., the disbelievers] ask for what they have spent. That is the judgement of Allāh; He judges between you. And Allāh is Knowing and Wise."
+          },
+          {
+            "ar": "الْآيَاتِ",
+            "en": "the Verses",
+            "ref": "7:174",
+            "verse": "وَكَذَٰلِكَ نُفَصِّلُ ٱلْـَٔايَـٰتِ وَلَعَلَّهُمْ يَرْجِعُونَ",
+            "verseEn": "And thus do We [explain in] detail the verses, and perhaps they will return."
+          }
+        ]
+      },
+      {
+        "name": "افْتِرَاءَاتُ الْمُكَذِّبِينَ عَلَى الْوَحْيِ",
+        "nameEn": "Derogatory labels disbelievers gave the Revelation",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "جِنَّةٍ",
+            "en": "(is) any madness",
+            "ref": "7:184",
+            "verse": "أَوَلَمْ يَتَفَكَّرُوا۟ ۗ مَا بِصَاحِبِهِم مِّن جِنَّةٍ ۚ إِنْ هُوَ إِلَّا نَذِيرٌۭ مُّبِينٌ",
+            "verseEn": "Then do they not give thought? There is in their companion [i.e., Muḥammad (ﷺ)] no madness. He is not but a clear warner."
+          },
+          {
+            "ar": "سِحْرٌ",
+            "en": "(is) a magic",
+            "ref": "46:7",
+            "verse": "وَإِذَا تُتْلَىٰ عَلَيْهِمْ ءَايَـٰتُنَا بَيِّنَـٰتٍۢ قَالَ ٱلَّذِينَ كَفَرُوا۟ لِلْحَقِّ لَمَّا جَآءَهُمْ هَـٰذَا سِحْرٌۭ مُّبِينٌ",
+            "verseEn": "And when Our verses are recited to them as clear evidences, those who disbelieve say of the truth when it has come to them, \"This is obvious magic.\""
+          },
+          {
+            "ar": "أَسَاطِيرُ",
+            "en": "Stories",
+            "ref": "83:13",
+            "verse": "إِذَا تُتْلَىٰ عَلَيْهِ ءَايَـٰتُنَا قَالَ أَسَـٰطِيرُ ٱلْأَوَّلِينَ",
+            "verseEn": "When Our verses are recited to him, he says, \"Legends of the former peoples.\""
+          },
+          {
+            "ar": "شَيْطَانٍ",
+            "en": "(of) Shaitaan",
+            "ref": "81:25",
+            "verse": "وَمَا هُوَ بِقَوْلِ شَيْطَـٰنٍۢ رَّجِيمٍۢ",
+            "verseEn": "And it [i.e., the Qur’ān] is not the word of a devil, expelled [from the heavens]."
+          }
+        ]
+      },
+      {
+        "name": "كَلِمَاتٌ تَدُلُّ عَلَى الْكَمِّيَّةِ وَالْمِقْدَارِ",
+        "nameEn": "Words denoting quantity, portion or extent",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "ثُلَّةٌ",
+            "en": "A company",
+            "ref": "56:39",
+            "verse": "ثُلَّةٌۭ مِّنَ ٱلْأَوَّلِينَ",
+            "verseEn": "A company of the former peoples"
+          },
+          {
+            "ar": "جَمِيعًا",
+            "en": "together",
+            "ref": "10:99",
+            "verse": "وَلَوْ شَآءَ رَبُّكَ لَـَٔامَنَ مَن فِى ٱلْأَرْضِ كُلُّهُمْ جَمِيعًا ۚ أَفَأَنتَ تُكْرِهُ ٱلنَّاسَ حَتَّىٰ يَكُونُوا۟ مُؤْمِنِينَ",
+            "verseEn": "And had your Lord willed, those on earth would have believed - all of them entirely. Then, [O Muḥammad], would you compel the people in order that they become believers?"
+          },
+          {
+            "ar": "بَعْضُهُمْ",
+            "en": "some of them",
+            "ref": "68:30",
+            "verse": "فَأَقْبَلَ بَعْضُهُمْ عَلَىٰ بَعْضٍۢ يَتَلَـٰوَمُونَ",
+            "verseEn": "Then they approached one another, blaming each other."
+          },
+          {
+            "ar": "أَكْثَرَكُمْ",
+            "en": "most of you",
+            "ref": "43:78",
+            "verse": "لَقَدْ جِئْنَـٰكُم بِٱلْحَقِّ وَلَـٰكِنَّ أَكْثَرَكُمْ لِلْحَقِّ كَـٰرِهُونَ",
+            "verseEn": "We had certainly brought you the truth, but most of you, to the truth, were averse."
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "كنز",
+    "display": "كَنْزٌ",
+    "hint": "Material riches the deniers demanded be cast down to the Messenger from above",
+    "verseRef": "25:8",
+    "arabicVerse": "أَوْ يُلْقَىٰٓ إِلَيْهِ كَنزٌ أَوْ تَكُونُ لَهُۥ جَنَّةٌۭ يَأْكُلُ مِنْهَا ۚ وَقَالَ ٱلظَّـٰلِمُونَ إِن تَتَّبِعُونَ إِلَّا رَجُلًۭا مَّسْحُورًا",
+    "verse": "25:8 - Or [why is not] a treasure presented to him [from heaven], or does he [not] have a garden from which he eats?\" And the wrongdoers say, \"You follow not but a man affected by magic.\""
+  },
+  "scramble": {
+    "verseRef": "18:4",
+    "reference": "Surah Al-Kahf (18:4)",
+    "segments": [
+      "وَيُنذِرَ الَّذِينَ",
+      "قَالُوا",
+      "اتَّخَذَ اللَّهُ",
+      "وَلَدًا"
+    ],
+    "translations": [
+      "And to warn those who",
+      "say Allah has taken",
+      "Allah has taken",
+      "a son"
+    ],
+    "hint": "A warning about a false claim concerning Allah's oneness",
+    "arabic": "وَيُنذِرَ ٱلَّذِينَ قَالُوا۟ ٱتَّخَذَ ٱللَّهُ وَلَدًۭا",
+    "words": [
+      "وَيُنذِرَ ٱلَّذِينَ",
+      "قَالُوا۟ ٱتَّخَذَ",
+      "ٱللَّهُ",
+      "وَلَدًۭا"
+    ],
+    "verseEn": "And to warn those who say, \"Allāh has taken a son\"."
+  },
+  "roothive": {
+    "center": "ي",
+    "outer": [
+      "ا",
+      "ء",
+      "ل",
+      "و",
+      "ت",
+      "م"
+    ],
+    "root": {
+      "letters": "اتي",
+      "display": "ا ت ي",
+      "translit": "ʾ-t-y",
+      "meaning": "The core idea is coming and bringing something toward someone. From this grow meanings of arriving, giving, and causing something to reach its time.",
+      "occurrences": 549,
+      "lemmaCount": 6
+    },
+    "words": [
+      {
+        "w": "اتي",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "آتَى",
+            "gloss": "was given",
+            "type": "verb",
+            "root": "أتي",
+            "count": 271,
+            "ref": "2:136",
+            "pos": 16,
+            "alt": [
+              "is given",
+              "has been given"
+            ],
+            "form": 4
+          },
+          {
+            "lemma": "أَتَى",
+            "gloss": "comes",
+            "type": "verb",
+            "root": "أتي",
+            "count": 264,
+            "ref": "2:106",
+            "pos": 7,
+            "alt": [
+              "come",
+              "bring"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "آتِي",
+            "gloss": "come",
+            "type": "active participle",
+            "root": "أتي",
+            "count": 9,
+            "ref": "19:93",
+            "pos": 8,
+            "alt": [
+              "coming"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "امي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أُمِّيّ",
+            "gloss": "unlettered ones",
+            "type": "noun",
+            "root": "أمم",
+            "count": 6,
+            "ref": "2:78",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "اوي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "آوَى",
+            "gloss": "took",
+            "type": "verb",
+            "root": "أوي",
+            "count": 9,
+            "ref": "12:69",
+            "pos": 5,
+            "form": 4
+          },
+          {
+            "lemma": "أَوَى",
+            "gloss": "could take refuge",
+            "type": "verb",
+            "root": "أوي",
+            "count": 5,
+            "ref": "11:80",
+            "pos": 8,
+            "alt": [
+              "retreated"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "ليل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "لَيْل",
+            "gloss": "night",
+            "type": "noun",
+            "root": "ليل",
+            "count": 84,
+            "ref": "10:24",
+            "pos": 30,
+            "alt": [
+              "nights"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ميت",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَيِّت",
+            "gloss": "dead",
+            "type": "noun",
+            "root": "موت",
+            "count": 38,
+            "ref": "2:28",
+            "pos": 5,
+            "alt": [
+              "die"
+            ]
+          },
+          {
+            "lemma": "مَيْت",
+            "gloss": "dead",
+            "type": "noun",
+            "root": "موت",
+            "count": 5,
+            "ref": "6:122",
+            "pos": 3
+          }
+        ]
+      },
+      {
+        "w": "ميل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَيْل",
+            "gloss": "deviation",
+            "type": "noun",
+            "root": "ميل",
+            "count": 2,
+            "ref": "4:27",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "ولي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "وَلِيّ",
+            "gloss": "protector",
+            "type": "noun",
+            "root": "ولي",
+            "count": 86,
+            "ref": "2:107",
+            "pos": 15,
+            "alt": [
+              "allies",
+              "protectors"
+            ]
+          },
+          {
+            "lemma": "وَلَّى",
+            "gloss": "make friends",
+            "type": "verb",
+            "root": "ولي",
+            "count": 30,
+            "ref": "6:129",
+            "pos": 2,
+            "alt": [
+              "turned back",
+              "turned"
+            ],
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "يوم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "يَوْم",
+            "gloss": "day",
+            "type": "noun",
+            "root": "يوم",
+            "count": 475,
+            "ref": "1:4",
+            "pos": 2,
+            "alt": [
+              "days",
+              "periods"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اليم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَلِيم",
+            "gloss": "painful",
+            "type": "adjective",
+            "root": "ألم",
+            "count": 72,
+            "ref": "2:10",
+            "pos": 9,
+            "alt": [
+              "painful punishment"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "املي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَمْلَى",
+            "gloss": "give respite",
+            "type": "verb",
+            "root": "ملو",
+            "count": 9,
+            "ref": "3:178",
+            "pos": 6,
+            "alt": [
+              "are dictated"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اولي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَوْلَى",
+            "gloss": "nearer",
+            "type": "noun",
+            "root": "ولي",
+            "count": 11,
+            "ref": "3:68",
+            "pos": 2,
+            "alt": [
+              "closer",
+              "woe"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "تولي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "تَوَلَّى",
+            "gloss": "turns away",
+            "type": "verb",
+            "root": "ولي",
+            "count": 78,
+            "ref": "2:205",
+            "pos": 2,
+            "alt": [
+              "turned",
+              "takes as an ally"
+            ],
+            "form": 5
+          }
+        ]
+      },
+      {
+        "w": "تيمم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "تَيَمَّمُ",
+            "gloss": "aim",
+            "type": "verb",
+            "root": "يمم",
+            "count": 3,
+            "ref": "2:267",
+            "pos": 15,
+            "alt": [
+              "tayammum",
+              "tayyammum"
+            ],
+            "form": 5
+          }
+        ]
+      },
+      {
+        "w": "ماتي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مَأْتِيّ",
+            "gloss": "sure to come",
+            "type": "passive participle",
+            "root": "أتي",
+            "count": 1,
+            "ref": "19:61",
+            "pos": 11
+          }
+        ]
+      },
+      {
+        "w": "مالي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مالِئ",
+            "gloss": "fill",
+            "type": "active participle",
+            "root": "ملأ",
+            "count": 2,
+            "ref": "37:66",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "ماوي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَأْوَى",
+            "gloss": "abode",
+            "type": "noun",
+            "root": "أوي",
+            "count": 22,
+            "ref": "3:151",
+            "pos": 15,
+            "alt": [
+              "refuge"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مليت",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُلِئَتْ",
+            "gloss": "filled",
+            "type": "verb",
+            "root": "ملأ",
+            "count": 6,
+            "ref": "72:8",
+            "pos": 5,
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "مليم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُلِيم",
+            "gloss": "blameworthy",
+            "type": "active participle",
+            "root": "لوم",
+            "count": 2,
+            "ref": "37:142",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "موتي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مُؤْتي",
+            "gloss": "ones who give",
+            "type": "active participle",
+            "root": "أتي",
+            "count": 1,
+            "ref": "4:162",
+            "pos": 17
+          }
+        ]
+      },
+      {
+        "w": "مولي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَوْلَى",
+            "gloss": "relation",
+            "type": "noun",
+            "root": "ولي",
+            "count": 18,
+            "ref": "44:41",
+            "pos": 4,
+            "alt": [
+              "protector"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "يتيم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "يَتِيم",
+            "gloss": "orphan",
+            "type": "noun",
+            "root": "يتم",
+            "count": 23,
+            "ref": "4:127",
+            "pos": 14,
+            "alt": [
+              "orphans",
+              "two orphan boys"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ايتاء",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "إِيتاء",
+            "gloss": "giving",
+            "type": "verbal noun",
+            "root": "أتي",
+            "count": 3,
+            "ref": "16:90",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "تاويل",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "تَأْوِيل",
+            "gloss": "interpretation",
+            "type": "verbal noun",
+            "root": "أول",
+            "count": 17,
+            "ref": "4:59",
+            "pos": 28,
+            "alt": [
+              "determination",
+              "interpretation of"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "موالي",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مَوالِي",
+            "gloss": "heirs",
+            "type": "noun",
+            "root": "ولي",
+            "count": 3,
+            "ref": "4:33",
+            "pos": 3
+          }
+        ]
+      },
+      {
+        "w": "ولايت",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "وَلايَت",
+            "gloss": "protection",
+            "type": "noun",
+            "root": "ولي",
+            "count": 2,
+            "ref": "8:72",
+            "pos": 25
+          }
+        ]
+      }
+    ],
+    "otherFamily": [],
+    "maxScore": 54,
+    "featuredRoot": "أتي"
+  }
+}

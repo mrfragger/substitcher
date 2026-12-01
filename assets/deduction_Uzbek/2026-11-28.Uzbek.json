@@ -1,0 +1,61 @@
+{
+  "title": "G'orning ortidagi muhr",
+  "intro": "Vahiy kelishidan ancha oldin halolligi bilan mashhur bo'lgan butlar shahrida ishonchli bir jonni tasavvur qiling. Yolg'iz g'orga chekining, keyin tarixni o'zgartiradigan tungi qochish safariga chiqing. Allohning bu bandasini ayta olasizmi?",
+  "clues": [
+    "Menga vahiy kelishidan oldin ham qavmim orasida ishonchli kishi sifatida tanilgan edim.",
+    "Menga birinchi vahiy kalimalari nozil bo'lganida, men ibodat qilish uchun g'orga chekindim.",
+    "Men o'z shahrimda boykot, masxara va qayg'uga duch keldim, ammo baribir bitta Xudoga iltijo qilishda davom etdim.",
+    "Meni kechasi muqaddas masjiddan eng uzoq masjidga va undan ham uzoqroqqa olib borishdi.",
+    "Kechasi hamrohim bilan uydan chiqib ketdim, ta'qibchilar qidirayotgan paytda g'orda yashirinib yurdim.",
+    "Men yangi shaharga kirdim, u yerda Alloh men uchun bir jamoa yaratdi va olamlarga rahmat sifatidagi vazifamni bajardi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Payg'ambar Iso",
+        "Payg'ambar Muhammad",
+        "Nuh payg'ambar",
+        "Ibrohim payg'ambar",
+        "Muso payg'ambar"
+      ],
+      "answer": "Payg'ambar Muhammad"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Madinaga hijrat qilish va jamoatning tashkil topishi",
+        "Katta baliq tomonidan yutib yuborilmoqda",
+        "Fir'avndan qochish uchun dengizni ikkiga bo'lish",
+        "To'fondan omon qolish uchun kema qurish",
+        "Butlarni sindirgani uchun olovga tashlanmoqda"
+      ],
+      "answer": "Madinaga hijrat qilish va jamoatning tashkil topishi"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Mushriklar tomonidan tayyorlangan alangali olov",
+        "Ilohiy ko'rsatma asosida qurilgan kema",
+        "Migratsiya safarida Savr g'ori",
+        "Tavrot qabul qilingan Sinay tog'i",
+        "Dengiz tubidagi kitning qorni"
+      ],
+      "answer": "Migratsiya safarida Savr g'ori"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "To'fon kofirlarni cho'ktirdi va mo'minlar najot topdilar",
+        "Allohning amri bilan olov salqin va osoyishta bo'ldi.",
+        "Kit tavba qilib, ulug'langandan keyin asirini qo'yib yubordi",
+        "Dengiz Fir'avn va uning qo'shinini cho'ktirdi",
+        "Xavfsiz jamiyat barpo etildi va Islom olamlarga rahmat sifatida tarqaldi"
+      ],
+      "answer": "Xavfsiz jamiyat barpo etildi va Islom olamlarga rahmat sifatida tarqaldi"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

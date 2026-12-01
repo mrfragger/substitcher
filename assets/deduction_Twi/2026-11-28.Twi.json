@@ -1,0 +1,61 @@
+{
+  "title": "Nsɔano a Ɛwɔ Ɔbodan no Akyi",
+  "intro": "Fa no sɛ ɔkra bi a wogye no di wɔ abosom kurow bi mu, a wonim no sɛ nokwaredi bere tenten ansa na adiyisɛm reba. San w’akyi kɔ ɔbodan bi a ɛyɛ ankonam mu, afei anadwo akwantu a wode guan a ɛbɛsan asiesie abakɔsɛm. Wobɛtumi abɔ Allah akoa yi din?",
+  "clues": [
+    "Na wonim me wɔ me nkurɔfo mu sɛ obi a wotumi de ho to no so ansa na adiyisɛm reba me nkyɛn.",
+    "Mesan m’akyi kɔɔ ɔbodan bi mu kɔsom bere a adiyisɛm nsɛm a edi kan no sian baa me so no.",
+    "Mihyiaa boycott, fɛwdi ne awerɛhow wɔ me kurow mu nanso mekɔɔ so frɛɛ Onyankopɔn biako.",
+    "Wɔde me fii asɔredan kronkron no mu anadwo kɔɔ asɔredan a ɛwɔ akyirikyiri sen biara ne akyirikyiri.",
+    "Me ne me hokafo no fii me fie anadwo, na yɛde me ho kɔhyɛɛ ɔbodan bi mu bere a wɔn a wɔtaa me no hwehwɛɛ nneɛma mu no.",
+    "Mehyɛnee kuro foforɔ bi a Allah de mpɔtam bi sii hɔ maa me na mewiee m’asɛmpatrɛ adwuma sɛ mmɔborɔhunu ma wiase nyinaa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Meyɛ Henanom?",
+      "options": [
+        "Odiyifo Yes",
+        "Ɔkɔmhyɛni Muhammad",
+        "Ɔkɔmhyɛni Nuh",
+        "Ɔkɔmhyɛni Ibrahim",
+        "Ɔkɔmhyɛni Musa"
+      ],
+      "answer": "Ɔkɔmhyɛni Muhammad"
+    },
+    "trial": {
+      "label": "Sɔhwɛ/Asɛm a esii",
+      "options": [
+        "Hijrah a ɛkɔ Madinah ne mpɔtam hɔ a wɔde besi hɔ",
+        "Mpataa akɛse no amene wɔn",
+        "Po no mu a wɔbɛpaapae mu de aguan Farao",
+        "Adaka no a wɔresi na ama wɔanya nkwa wɔ Nsuyiri no mu",
+        "Wɔtow wɔn gu ogya mu esiane sɛ wɔabubu abosom nti"
+      ],
+      "answer": "Hijrah a ɛkɔ Madinah ne mpɔtam hɔ a wɔde besi hɔ"
+    },
+    "location": {
+      "label": "Ade Titiriw",
+      "options": [
+        "Ogya a ɛredɛw a abosonsomfo no siesiee no",
+        "Adaka a wosii wɔ ɔsoro nkyerɛkyerɛ ase no",
+        "Cave of Thawr wɔ akwantuo a ɛfa atutra ho",
+        "Bepɔw Sinai a wogyee Torah no",
+        "Whale yafunu a ɛwɔ po no mu bun mu"
+      ],
+      "answer": "Cave of Thawr wɔ akwantuo a ɛfa atutra ho"
+    },
+    "outcome": {
+      "label": "Nsunsuansoɔ",
+      "options": [
+        "Nsuyiri no memee atiafoa no na wogyee agyidifoa no nkwa",
+        "Egya no danee nwini na asomdwoe nam Allah ahyedee so",
+        "Whale no gyaee ne dommum no bere a wanu ne ho na wɔhyɛɛ no ​​anuonyam akyi",
+        "Ɛpo no memee Farao ne n’asraafo",
+        "Wɔhyehyɛɛ mpɔtam a ahotɔ wɔ hɔ na Islam trɛwee sɛ mmɔborohunu maa wiase nyinaa"
+      ],
+      "answer": "Wɔhyehyɛɛ mpɔtam a ahotɔ wɔ hɔ na Islam trɛwee sɛ mmɔborohunu maa wiase nyinaa"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Codka ka yimid Gogolka",
+  "intro": "Bal qiyaas ilmo yar oo si cad u hadlaya isagoo gacmaha jacayl ku haya, difaacaya daahirnimada iyo ku dhawaaqida cibaadada Alle. Laga bilaabo sameynta dhoobada qaabka shimbir ilaa u yeerida salaadda iyo sadaqada, addoonkan Alle wuxuu sitaa calaamado dadka daawanaya ka yaabiya. Hore u soco oo soo bandhig aqoonsiga ka dambeeya yaabkan.",
+  "clues": [
+    "Aabbe la'aan ayaan ku dhashay amarka Alle, taasoo ah calaamad u ah aadanaha.",
+    "Waxaan u hadlay sidii ilmo yar oo ku jira sariirta, anigoo isku sheegaya inaan ahay addoon Alle waxyi siiyay.",
+    "Waxaa la i baray Kitaabka iyo xigmadda iyo Tawreed iyo Injiil.",
+    "Waxaan bogsiiyay indhoolayaasha iyo kuwa baraska qaba, waxaana soo nooleeyay kuwii dhintay idanka Alle.",
+    "Dhoobo ayaan u sameeyay qaabka shimbiraha, waxayna noqdeen shimbiro idanka Alle.",
+    "Waxaan ku dhawaaqay war farxad leh oo ah in rasuul iga daba iman doono oo la yiraahdo Axmed."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Jalut (Goliath)",
+        "Nabi Dhul-Kifl",
+        "Nabi Saalix",
+        "Nebi Ciise (Ciise)",
+        "Nabi Al-Yasa (Eliisha)"
+      ],
+      "answer": "Nebi Ciise (Ciise)"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "Waxaa liqay kalluun weyn",
+        "Dooni ayay dhisteen si ay uga badbaadaan daadkii",
+        "Wuxuu ku hadlay sariirta isagoo jiifa oo mucjisooyin sameeyay isagoo Alle idankiisa ku jira",
+        "Waxaa lagu tuuray dab qabow oo ammaan ah",
+        "Badda ayay usha ku qaybisay"
+      ],
+      "answer": "Wuxuu ku hadlay sariirta isagoo jiifa oo mucjisooyin sameeyay isagoo Alle idankiisa ku jira"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Geedka Gubanaya",
+        "Shimbiro dhoobo ah ayaa la soo nooleeyay",
+        "Sanduuqa",
+        "Keeggii Dahabka ahaa",
+        "Ushii abeeso noqotay"
+      ],
+      "answer": "Shimbiro dhoobo ah ayaa la soo nooleeyay"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Dhulgariir xoog leh ayaa burburiyay",
+        "Waxaa burburiyay qarax onkod weyn",
+        "Ku qaraqmay daadkii weynaa",
+        "Dhulku kibir awgeed ayuu u liqay",
+        "Eebe kor loogu qaaday, lama dilin mana la iskutallaabin"
+      ],
+      "answer": "Eebe kor loogu qaaday, lama dilin mana la iskutallaabin"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

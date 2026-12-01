@@ -1,0 +1,61 @@
+{
+  "title": "Das Siegel hinter der Höhle",
+  "intro": "Stell dir eine vertrauenswürdige Seele in einer Stadt der Götzen vor, die schon lange vor der Offenbarung für ihre Ehrlichkeit bekannt war. Sie zog sich in eine einsame Höhle zurück und unternahm eine nächtliche Flucht, die die Geschichte verändern sollte. Kannst du diesen Diener Allahs nennen?",
+  "clues": [
+    "Ich war in meinem Volk als der Vertrauenswürdige bekannt, bevor mir die Offenbarung zuteilwurde.",
+    "Ich zog mich zum Gebet in eine Höhle zurück, als die ersten Worte der Offenbarung über mich kamen.",
+    "Ich sah mich in meiner Stadt Boykott, Spott und Trauer ausgesetzt, doch ich beharrte weiterhin auf dem einen Gott.",
+    "Ich wurde nachts von der heiligen Moschee zur entferntesten Moschee und darüber hinaus gebracht.",
+    "Ich verließ nachts mit meinem Begleiter mein Zuhause und suchte Schutz in einer Höhle, während meine Verfolger nach mir suchten.",
+    "Ich kam in eine neue Stadt, wo Allah mir eine Gemeinschaft errichtete und meine Mission als Barmherzigkeit für die Welten vollendete."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Prophet Isa",
+        "Prophet Muhammad",
+        "Prophet Nuh",
+        "Prophet Ibrahim",
+        "Prophet Musa"
+      ],
+      "answer": "Prophet Muhammad"
+    },
+    "trial": {
+      "label": "Prozess/Veranstaltung",
+      "options": [
+        "Die Hidschra nach Medina und die Gründung der Gemeinde",
+        "Vom großen Fisch verschluckt werden",
+        "Das Meer teilen, um dem Pharao zu entkommen",
+        "Der Bau der Arche, um die Sintflut zu überleben",
+        "Für das Zerstören von Götzenbildern ins Feuer geworfen werden"
+      ],
+      "answer": "Die Hidschra nach Medina und die Gründung der Gemeinde"
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Das lodernde Feuer, das von den Götzendienern entzündet wurde",
+        "Die Arche wurde nach göttlicher Anweisung gebaut.",
+        "Höhle von Thawr auf der Wanderung",
+        "Berg Sinai, wo die Tora empfangen wurde",
+        "Der Bauch des Wals in den Tiefen des Meeres"
+      ],
+      "answer": "Höhle von Thawr auf der Wanderung"
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Die Sintflut ertränkte die Ungläubigen, und die Gläubigen wurden gerettet.",
+        "Durch Allahs Befehl wurde das Feuer kühl und friedlich.",
+        "Der Wal ließ seinen Gefangenen nach dessen Reue und Verherrlichung frei.",
+        "Das Meer ertränkte den Pharao und sein Heer.",
+        "Eine sichere Gemeinschaft wurde gegründet und der Islam verbreitete sich als Gnade für die Welt."
+      ],
+      "answer": "Eine sichere Gemeinschaft wurde gegründet und der Islam verbreitete sich als Gnade für die Welt."
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

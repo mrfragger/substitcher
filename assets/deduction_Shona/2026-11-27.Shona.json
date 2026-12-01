@@ -1,0 +1,61 @@
+{
+  "title": "Guta Rakapidigurwa",
+  "intro": "Mumupata wakazara nehuori, mumwe munhu akatendeka akamira ega achipikisa mafungu. Aine basa rekudzosa nzanga yakaramba kuchena, munhu uyu akatarisana nekusekwa, kutyisidzirwa, uye kuparadzwa kwekupedzisira kuchiburuka kubva kudenga.",
+  "clues": [
+    "Ndakatumwa semutumwa kunharaunda yaidarika miganhu yese.",
+    "Ndakanyevera vanhu vangu nezvehupombwe hwaisamboitwa nerudzi rwakavatangira.",
+    "Ndakapa nhungamiro yakachena, asi vanhu vangu vakandiseka uye vakakumbira chirango panzvimbo pezvo.",
+    "Ndakanyengetera kuna Allah kuti andibatsire kurwisa vanhu vangu vane huwori pavakandityisidzira kuti vaizondidzinga.",
+    "Ngirozi dzakauya kwandiri dziri muchimiro chevaenzi, uye ndakavatya nekuda kwevanhu vangu.",
+    "Ndakarayirwa kuti ndiende husiku nevateveri vangu, uye matombo evhu rakabikwa akanaya pamusoro peavo vakasara."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Muporofita Shuayb",
+        "Muporofita Lut",
+        "Muprofita Idris",
+        "Muprofita Salih",
+        "Muporofita Hud"
+      ],
+      "answer": "Muporofita Lut"
+    },
+    "trial": {
+      "label": "Mhosva Yevanhu Vangu Yaiva Yei?",
+      "options": [
+        "Kuruma ngamera hadzi yaAllah",
+        "Kuita hupombwe hunonyadzisa husingazivikanwe nenyika chero ipi zvayo kare",
+        "Kuvaka shongwe refu nekuda kwekuzvikudza",
+        "Kunamata mhuru yegoridhe pasina mutungamiriri wavo",
+        "Kuyera nekurema kwemutengo wekutengesa"
+      ],
+      "answer": "Kuita hupombwe hunonyadzisa husingazivikanwe nenyika chero ipi zvayo kare"
+    },
+    "location": {
+      "label": "Chii Chakatumirwa Kurwisa Vadariki?",
+      "options": [
+        "Mafashamo akafukidza misoro yemakomo",
+        "Matombo evhu rakabikwa akaiswa chiratidzo naIshe wako",
+        "Kuputika kukuru kwakavabata pakubuda kwezuva",
+        "Shiri dzakatakura matombo dzichirwisa hondo ine nzou",
+        "Boka remhashu, inda nematatya"
+      ],
+      "answer": "Matombo evhu rakabikwa akaiswa chiratidzo naIshe wako"
+    },
+    "outcome": {
+      "label": "Chii Chakaitika Pakupedzisira Kwangu?",
+      "options": [
+        "Ndakamutswa ndiri mupenyu kudenga",
+        "Ndakamedzwa nehove huru ndikazoregererwa",
+        "Ndakakandwa mumoto wakava wakadzikama uye wakachengeteka",
+        "Ndakaponeswa nevateveri vangu kunze kwemurume wangu akasiyiwa",
+        "Ndakarara mubako kwemakore mazhinji"
+      ],
+      "answer": "Ndakaponeswa nevateveri vangu kunze kwemurume wangu akasiyiwa"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

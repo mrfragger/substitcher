@@ -1,0 +1,61 @@
+{
+  "title": "Şəhər Alt-Üst Oldu",
+  "intro": "Korrupsiyaya qərq olmuş bir vadidə sadiq bir ruh təkbaşına dalğaya qarşı dayandı. Təcavüzkar bir cəmiyyəti saflığa çağırmaq vəzifəsi daşıyan bu şəxs istehza, təhdid və göydən enən son məhvlə üzləşdi.",
+  "clues": [
+    "Mən həddi aşan bir qövmə elçi olaraq göndərildim.",
+    "Mən xalqımı onlardan əvvəl heç bir millətin etmədiyi bir əxlaqsızlıq barədə xəbərdar etdim.",
+    "Mən təmizliklə hidayət təklif etdim, amma qövmüm məni lağa qoyub cəza tələb etdi.",
+    "Məni qovmaqla hədələyərkən, pozğun qövmümə qarşı Allahdan kömək istədim.",
+    "Mələklər qonaqlar şəklində yanıma gəldilər və mən qövmümə görə onlar üçün qorxdum.",
+    "Mənə gecə ikən ardıcıllarımla birlikdə getməyim əmr edildi və geridə qalanların üzərinə bişmiş gil daşlar yağdı."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Şüeyb peyğəmbər",
+        "Lut peyğəmbər",
+        "İdris peyğəmbər",
+        "Peyğəmbər Saleh",
+        "Hud peyğəmbər"
+      ],
+      "answer": "Lut peyğəmbər"
+    },
+    "trial": {
+      "label": "Xalqımın Günahı Nə İdi?",
+      "options": [
+        "Allahın dişi dəvəsinin budlarının kəsilməsi",
+        "Əvvəllər heç bir millətin tanımadığı utancverici əxlaqsızlıq",
+        "Təkəbbürdən uca qüllələr tikmək",
+        "Liderinin yoxluğunda qızıl buzova ibadət etmək",
+        "Ticarətdə tutma ölçüsü və çəkisi"
+      ],
+      "answer": "Əvvəllər heç bir millətin tanımadığı utancverici əxlaqsızlıq"
+    },
+    "location": {
+      "label": "Günahkarlara qarşı nə göndərildi?",
+      "options": [
+        "Dağların zirvələrini bürüyən bir sel",
+        "Rəbbinin işarələdiyi bişmiş gil daşlar",
+        "Günəş çıxanda onları bürüyən güclü bir səs",
+        "Fillərlə bir orduya daş daşıyan quşlar",
+        "Çəyirtkə, bit və qurbağa sürüsü"
+      ],
+      "answer": "Rəbbinin nişanəsi olan bişmiş gil daşlar"
+    },
+    "outcome": {
+      "label": "Son nəticəm nə oldu?",
+      "options": [
+        "Mən diri-diri göylərə qaldırıldım",
+        "Böyük bir balıq tərəfindən uduldum, sonra bağışlandım",
+        "Mən sərin və təhlükəsiz olan oda atıldım",
+        "Arxada qalan həyat yoldaşımdan başqa izləyicilərimlə birlikdə xilas oldum",
+        "Mən illərdir mağarada yatmışam"
+      ],
+      "answer": "Arxada qalan həyat yoldaşımdan başqa izləyicilərimlə birlikdə xilas oldum"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

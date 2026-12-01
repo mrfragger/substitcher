@@ -1,0 +1,61 @@
+{
+  "title": "Miasto wywrócone do góry nogami",
+  "intro": "W dolinie przesiąkniętej zepsuciem, jedna wierna dusza samotnie stanęła naprzeciwko fali. Zadaniem jej było przywrócenie buntowniczej społeczności czystości, a ta postać stawiła czoła szyderstwom, groźbom i ostatecznemu zniszczeniu spadającemu z nieba.",
+  "clues": [
+    "Zostałem wysłany jako posłaniec do społeczności, która przekroczyła wszelkie granice.",
+    "Ostrzegałem swój lud przed niemoralnością, jakiej nie dopuścił się żaden naród przed nimi.",
+    "Oferowałem przewodnictwo w czystości, ale mój lud wyśmiał mnie i zażądał kary.",
+    "Modliłem się do Allaha o pomoc w walce z moim skorumpowanym ludem, gdy grozili mi wydaleniem.",
+    "Aniołowie przyszli do mnie pod postacią gości i bałem się o nich ze względu na mój lud.",
+    "Rozkazano mi wyruszyć nocą wraz z moimi zwolennikami, a kamienie z wypalonej gliny spadły na tych, którzy pozostali."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Prorok Szuajb",
+        "Prorok Lut",
+        "Prorok Idris",
+        "Prorok Salih",
+        "Prorok Hud"
+      ],
+      "answer": "Prorok Lut"
+    },
+    "trial": {
+      "label": "Jakie przestępstwo popełnił mój lud?",
+      "options": [
+        "Podcięcie ścięgna wielbłądzicy Allaha",
+        "Dopuszczając się haniebnej niemoralności, nieznanej dotąd żadnemu narodowi",
+        "Budowanie wysokich wież z arogancji",
+        "Oddawanie czci złotemu cielcowi pod nieobecność przywódcy",
+        "Wstrzymanie miary i wagi w handlu"
+      ],
+      "answer": "Dopuszczając się haniebnej niemoralności, nieznanej dotąd żadnemu narodowi"
+    },
+    "location": {
+      "label": "Co zostało posłane przeciwko przestępcom?",
+      "options": [
+        "Powódź, która pokryła szczyty gór",
+        "Kamienie z wypalanej gliny naznaczone przez twego Pana",
+        "Potężny wybuch, który porwał ich o wschodzie słońca",
+        "Ptaki niosące kamienie przeciwko armii ze słoniami",
+        "Rój szarańczy, wszy i żab"
+      ],
+      "answer": "Kamienie z wypalanej gliny naznaczone przez twego Pana"
+    },
+    "outcome": {
+      "label": "Jaki był mój ostateczny wynik?",
+      "options": [
+        "Zostałem wskrzeszony żywy do nieba",
+        "Zostałem połknięty przez wielką rybę, a potem mi wybaczono",
+        "Zostałem wrzucony w ogień, który stał się chłodny i bezpieczny",
+        "Zostałem uratowany wraz ze swoimi zwolennikami, z wyjątkiem mojego małżonka, który został w tyle",
+        "Przez wiele lat spałem w jaskini"
+      ],
+      "answer": "Zostałem uratowany wraz ze swoimi zwolennikami, z wyjątkiem mojego małżonka, który został w tyle"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

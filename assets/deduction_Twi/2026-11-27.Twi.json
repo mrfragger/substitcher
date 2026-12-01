@@ -1,0 +1,61 @@
+{
+  "title": "Kurow no Danee ne ho",
+  "intro": "Wɔ bon bi a ɔporɔw ahyɛ mu ma mu no, ɔkra nokwafo biako nkutoo gyinaa asorɔkye no ano. Bere a wɔde adwuma hyɛɛ saa onipa yi nsa sɛ ɔmfrɛ ɔmanfo a wɔsɔre tia no nsan nkɔ ahotew mu, na ohyiaa fɛwdi, ahunahuna, ne ɔsɛe a etwa to a efi soro sian ba.",
+  "clues": [
+    "Wɔsomaa me sɛ ɔbɔfo kɔɔ mpɔtam bi a wobu anohyeto nyinaa so.",
+    "Mebɔɔ me nkurɔfo kɔkɔ wɔ ɔbrasɛe bi a ɔman biara nni hɔ a edii wɔn anim nyɛɛ no ​​ho.",
+    "Mede akwankyerɛ mae wɔ ahotew mu, nanso me nkurɔfo dii me ho fɛw na wɔhwehwɛɛ asotwe mmom.",
+    "Mebɔɔ Allah mpaeɛ sɛ ɔmmoa me tia me nkurofoɔ a wɔdi aporɔw no berɛ a wɔhunahunaa me sɛ wɔbɛpam me.",
+    "Abɔfoɔ baa me nkyɛn sɛ ahɔhoɔ, na me suro maa wɔn ɛnam me nkurɔfoɔ nti.",
+    "Wɔhyɛɛ me sɛ me ne m’akyidifoɔ mfi hɔ anadwo, na aboɔ a wɔde dɔteɛ a wɔato tɔeɛ guu wɔn a wɔagyaw wɔn hɔ no so."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Meyɛ Henanom?",
+      "options": [
+        "Ɔkɔmhyɛni Shuayb",
+        "Odiyifo Lut",
+        "Odiyifo Idris",
+        "Ɔkɔmhyɛni Salih",
+        "Odiyifo Hud"
+      ],
+      "answer": "Odiyifo Lut"
+    },
+    "trial": {
+      "label": "Dɛn Ne Me Nkurɔfo Nsɛmmɔnedi?",
+      "options": [
+        "Hamstringing Allah yoma abaa no",
+        "Ɔbrasɛe a ɛyɛ aniwu a ɔman biara nnim da",
+        "Ahantan nti na wɔresi abantenten a ɛkorɔn",
+        "Sika nantwi ba a wɔsom bere a wɔn kannifo nni hɔ",
+        "Nsusuwii ne emu duru a wɔde sie wɔ aguadi mu"
+      ],
+      "answer": "Ɔbrasɛe a ɛyɛ aniwu a ɔman biara nnim da"
+    },
+    "location": {
+      "label": "Dɛn na Wɔsomaa Tiaa Mmaratofo no?",
+      "options": [
+        "Nsuyiri bi a ɛkataa mmepɔw atifi",
+        "Abo a wɔde dɔte a wɔato a w’Awurade ahyɛ no agyirae",
+        "Ɔtopae a ano yɛ den a ɛkyeree wɔn bere a owia apuei no",
+        "Nnomaa a wɔsoa abo tia asraafo dɔm bi a asono ka ho",
+        "Mmodabi, nwansena ne mponkyerɛn akuwakuw"
+      ],
+      "answer": "Abo a wɔde dɔte a wɔato a w’Awurade ahyɛ no agyirae"
+    },
+    "outcome": {
+      "label": "Dɛn ne Nea Efii Mu Bae Awiei?",
+      "options": [
+        "Wɔnyanee me nkwa mu kɔɔ soro",
+        "Mpataa kɛse bi menee me afei wɔde kyɛɛ me",
+        "Wɔtow me guu ogya a ɛbɛyɛɛ nwini na ahobammɔ wom mu",
+        "Wɔgyee me ne m’akyidifoɔ gye me hokafoɔ a wɔgyaa no wɔ akyire no",
+        "Medaa ɔbodan bi mu mfe pii"
+      ],
+      "answer": "Wɔgyee me ne m’akyidifoɔ gye me hokafoɔ a wɔgyaa no wɔ akyire no"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

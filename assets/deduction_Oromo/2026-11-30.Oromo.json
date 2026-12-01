@@ -1,0 +1,61 @@
+{
+  "title": "Sagalee Cradle irraa",
+  "intro": "Mee daa’imni reefuu dhalate harka jaalalaatiin qabamee, qulqullummaa falmuu fi Rabbiif of kennuu labsuu ifa ta’ee yeroo dubbatu fakkeessi. Suphee bifa simbirroo bocuu irraa kaasee hanga gara kadhannaa fi sadaqaatti waamuutti, gabrichi Rabbii kun mallattoolee namoota ilaalan ajaa’ibsiisan qabata. Fuulduratti tarkaanfadhuu eenyummaa dinqiiwwan kana duuba jiru saaxi.",
+  "clues": [
+    "Ajaja Rabbiitiin, dhala namaaf mallattoo ta'ee abbaa malee dhaladhe.",
+    "Ani akka daa’imaatti siree keessaatti, gabricha Rabbiin buutiin kennameef ta’uu koo of labsee dubbadhe.",
+    "Kitaaba fi ogummaa fi Tawraat fi Wangeela na barsiifame.",
+    "Jaamaa fi dhukkuba nadaayii fayyisee eyyama Rabbiitiin du'e kaase.",
+    "Suphee boca simbirroo godhee hayyama Rabbiitiin simbirroo ta'an.",
+    "Ergamaan maqaa koo Ahmad jedhamu akka dhufu oduu gammachiisaa beeksise."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ani Eenyu?",
+      "options": [
+        "Jalut (Goliyaad) .",
+        "Nabi Dhul-Kifl",
+        "Nabi Saalih",
+        "Nabi Isaa (Yesuus) .",
+        "Nabi Al-Yaasaa (Elishaa) ."
+      ],
+      "answer": "Nabi Isaa (Yesuus) ."
+    },
+    "trial": {
+      "label": "Yaali/Taatee",
+      "options": [
+        "Qurxummii guddaa tokkoon liqimfame",
+        "Bishaan badiisaa irraa lubbuun hafuuf doonii ijaare",
+        "Siree keessatti dubbate, eeyyama Rabbiitiin mu’jizaa hojjataa ture",
+        "Ibidda qabbanaa'aa fi nageenya qabu godhame keessatti darbatame",
+        "Galaana ulee tokkoon addaan baase"
+      ],
+      "answer": "Siree keessatti dubbate, eeyyama Rabbiitiin mu’ajiba hojjate"
+    },
+    "location": {
+      "label": "Qaama Ijoo",
+      "options": [
+        "Bosona Gubaa jiru",
+        "Simbirroonni suphee jireenyatti fidan",
+        "Taabota",
+        "Re'ee Warqee",
+        "Ulee bofa ta'e"
+      ],
+      "answer": "Simbirroonni suphee jireenyatti fidan"
+    },
+    "outcome": {
+      "label": "Bu'aa",
+      "options": [
+        "Kirkira lafaa jabaa ta'een barbadaa'e",
+        "Dhohinsa qilleensaatiin barbadaa'e",
+        "Lolaa guddaa sana keessatti liqimfame",
+        "Of tuuluuf lafaan liqimfame",
+        "Gara Rabbiitti ol kaafame, hin ajjeefamne, hin fannifamne"
+      ],
+      "answer": "Gara Rabbiitti ol kaafame, hin ajjeefamne, hin fannifamne"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

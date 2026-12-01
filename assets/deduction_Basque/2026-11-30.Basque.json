@@ -1,0 +1,61 @@
+{
+  "title": "Sehaskatik datorren ahotsa",
+  "intro": "Imajinatu jaioberri bat argi eta garbi hitz egiten beso maitasunez beteta, errugabetasuna defendatuz eta Alarekiko debozioa aldarrikatuz. Buztina txori baten forman moldatzetik hasi eta otoitz eta karitaterako dei egiteraino, Alaren zerbitzari honek ikusleak harrituta uzten dituzten seinaleak daramatza. Aurrera egin eta mirari hauen atzean dagoen identitatea ezagutu.",
+  "clues": [
+    "Aitarik gabe jaio nintzen Alaren aginduz, gizateriarentzat seinale gisa.",
+    "Sehaskan haurtxo bat nintzela hitz egin nuen, Alaren zerbitzari errebelazioa jaso zuela aldarrikatuz.",
+    "Liburua, jakinduria, Tora eta Ebanjelioa irakatsi zizkidaten.",
+    "Itsuak eta legenardunak sendatu eta hildakoak piztu nituen Alaren baimenarekin.",
+    "Buztina txorien forma eman nion eta Alaren baimenarekin txori bihurtu ziren.",
+    "Ahmad izeneko mezulari baten berri pozgarria iragarri nuen nire ondoren etorriko zela."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Jalut (Goliat)",
+        "Dhul-Kifl profeta",
+        "Salih profeta",
+        "Isa profeta (Jesus)",
+        "Al-Yasa (Eliseo) profeta"
+      ],
+      "answer": "Isa profeta (Jesus)"
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Arrain handi batek irentsi zuen",
+        "Uholdeari aurre egiteko arka bat eraiki zuten",
+        "Sehaskan hitz egin eta mirariak egin zituen Alaren baimenarekin",
+        "Sutara bota zuten, fresko eta seguru bihurtuz",
+        "Itsasoa makila batekin zatitu zuen"
+      ],
+      "answer": "Sehaskan hitz egin eta mirariak egin zituen Alaren baimenarekin"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Sasi Erretzailea",
+        "Buztinezko txoriak bizia hartu dute",
+        "Arka",
+        "Urrezko Txahala",
+        "Suge bihurtu zen makila"
+      ],
+      "answer": "Buztinezko txoriak bizia hartu dute"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Lurrikara handi batek suntsitu zuen",
+        "Trumoi-leherketa batek suntsitu zuen",
+        "Uholde handian itota.",
+        "Lurrak irentsi du harrotasunagatik",
+        "Ala-ri goratua, ez hila ez gurutziltzatua"
+      ],
+      "answer": "Ala-ri goratua, ez hila ez gurutziltzatua"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

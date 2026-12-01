@@ -1,0 +1,61 @@
+{
+  "title": "Staden vänds upp och ner",
+  "intro": "I en dal dränkt i korruption stod en trogen själ ensam mot strömmen. Med uppgift att kalla ett trotsigt samhälle tillbaka till renhet mötte denna figur hån, hot och slutgiltig förintelse som kom från himlen.",
+  "clues": [
+    "Jag sändes som budbärare till ett samhälle som överskred alla gränser.",
+    "Jag varnade mitt folk för en omoral som ingen nation före dem hade begått.",
+    "Jag erbjöd vägledning i renhet, men mitt folk hånade mig och krävde straff istället.",
+    "Jag bad till Allah om hjälp mot mitt korrupta folk när de hotade att utvisa mig.",
+    "Änglar kom till mig i skepnad av gäster, och jag fruktade för dem för mitt folks skull.",
+    "Jag beordrades att ge mig av på natten med mina följeslagare, och stenar av bränd lera regnade över dem som lämnades kvar."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Profeten Shuayb",
+        "Profeten Lut",
+        "Profeten Idris",
+        "Profeten Salih",
+        "Profeten Hud"
+      ],
+      "answer": "Profeten Lut"
+    },
+    "trial": {
+      "label": "Vad var mitt folks brott?",
+      "options": [
+        "Att skära av Allahs honkamel",
+        "Att begå skamlig omoral okänd för någon nation tidigare",
+        "Bygga höga torn av arrogans",
+        "Att dyrka guldkalven i frånvaro av sin ledare",
+        "Källskattemått och vikt i handeln"
+      ],
+      "answer": "Att begå skamlig omoral okänd för någon nation tidigare"
+    },
+    "location": {
+      "label": "Vad sändes mot överträdarna?",
+      "options": [
+        "En översvämning som täckte bergstopparna",
+        "Stenar av bränd lera, märkta av din Herre",
+        "En mäktig vindpust som grep tag i dem vid soluppgången",
+        "Fåglar som bär stenar mot en armé med elefanter",
+        "En svärm av gräshoppor, löss och grodor"
+      ],
+      "answer": "Stenar av bränd lera, märkta av din Herre"
+    },
+    "outcome": {
+      "label": "Vad blev mitt slutresultat?",
+      "options": [
+        "Jag uppväcktes levande till himlen",
+        "Jag blev uppslukad av en stor fisk och sedan förlåten",
+        "Jag kastades in i elden som blev sval och säker",
+        "Jag blev frälst med mina följare förutom min make/maka som blev kvar",
+        "Jag sov i en grotta i många år"
+      ],
+      "answer": "Jag blev frälst med mina följare förutom min make/maka som blev kvar"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

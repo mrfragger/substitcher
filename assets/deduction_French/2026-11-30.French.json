@@ -1,0 +1,61 @@
+{
+  "title": "La voix du berceau",
+  "intro": "Imaginez un nouveau-né parlant avec clarté, blotti dans des bras aimants, défendant l'innocence et proclamant sa dévotion à Allah. De la création d'un oiseau en argile à l'appel à la prière et à la charité, ce serviteur d'Allah accomplit des prodiges qui émerveillent. Approchez et découvrez l'identité qui se cache derrière ces merveilles.",
+  "clues": [
+    "Je suis né sans père par la volonté d'Allah, comme un signe pour l'humanité.",
+    "J'ai parlé comme un nourrisson dans son berceau, me déclarant serviteur d'Allah, ayant reçu la révélation.",
+    "On m'a enseigné le Livre, la sagesse, la Torah et l'Évangile.",
+    "J'ai guéri les aveugles et les lépreux, et j'ai ressuscité les morts par la permission d'Allah.",
+    "J'ai façonné de l'argile en forme d'oiseaux et, par la permission d'Allah, ils sont devenus des oiseaux.",
+    "J'ai annoncé la bonne nouvelle de la venue d'un messager nommé Ahmad, qui viendrait après moi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Jalut (Goliath)",
+        "Prophète Dhul-Kifl",
+        "Prophète Salih",
+        "Prophète Isa (Jésus)",
+        "Prophète Al-Yasa (Élisée)"
+      ],
+      "answer": "Prophète Isa (Jésus)"
+    },
+    "trial": {
+      "label": "Essai/Événement",
+      "options": [
+        "A été avalé par un grand poisson",
+        "Ils ont construit une arche pour survivre au déluge.",
+        "Il parlait dès le berceau et accomplissait des miracles par la permission d'Allah.",
+        "A été jeté dans un feu refroidi et en sécurité",
+        "J'ai fendu la mer avec un bâton"
+      ],
+      "answer": "Il parlait dès le berceau et accomplissait des miracles par la permission d'Allah."
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "Le Buisson Ardent",
+        "Oiseaux en argile prenant vie",
+        "L'Arche",
+        "Le veau d'or",
+        "Le bâton qui se transforma en serpent"
+      ],
+      "answer": "Oiseaux en argile prenant vie"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "Détruit par un puissant tremblement de terre",
+        "Détruit par une explosion tonitruante",
+        "Noyés lors du grand déluge",
+        "Englouti par la terre par orgueil",
+        "Élevé vers Allah, ni tué ni crucifié"
+      ],
+      "answer": "Élevé vers Allah, ni tué ni crucifié"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

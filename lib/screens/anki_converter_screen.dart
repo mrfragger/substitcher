@@ -1603,7 +1603,7 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
                 child: ElevatedButton(
                   onPressed: (_quranBusy || _isProcessing) ? null : _runSplitCurrent,
                   style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.cyan.shade900,
+                    backgroundColor: Colors.deepPurple.shade900,
                     foregroundColor: Colors.white,
                   ),
                   child: const Text('Split Current Audiobook'),

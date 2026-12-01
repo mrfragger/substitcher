@@ -1,0 +1,61 @@
+{
+  "title": "Taleyi Xəbər Verən Yuxu",
+  "intro": "Təsəvvür edin ki, ulduzların ehtiramla baş əydiyini və ən yaxınlarının paxıllığı ilə qarşılaşdığını görə bilərsiniz. Qaranlığa atılıb uzaq bir diyara aparılan bu fiqur, əsirlikdən qalxaraq bolluq və aclıq illərində bir xalqa məsləhət verir.",
+  "clues": [
+    "Rəbbim mənə yuxuların və hadisələrin yozumunu verdi.",
+    "Paxıllıqdan mənə qarşı sui-qəsd quran öz qardaşlarım mənə həsəd aparırdılar.",
+    "Məni bir quyunun dərinliyinə atdılar və sonradan yoldan keçənlərə çox ucuz qiymətə satdılar.",
+    "Mən Misirdə ağamın evində Allaha itaətsizlik etməkdənsə, zindanı seçərək vəsvəsəyə müqavimət göstərdim.",
+    "Mən iki zindan yoldaşının yuxularını, daha sonra isə yeddi arıq inəyin yeddi kök inəyin yediyi yuxunu yozdum.",
+    "Mən torpağın anbarlarına nəzarətçi təyin edildim və nəhayət, şükür edərək səcdəyə qapanan ailəmlə qovuşdum."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Hud peyğəmbər",
+        "Şüeyb peyğəmbər (Yətro)",
+        "Yusif peyğəmbər (Yusif)",
+        "Əyyub peyğəmbər",
+        "Lut peyğəmbər (ə)"
+      ],
+      "answer": "Yusif peyğəmbər (Yusif)"
+    },
+    "trial": {
+      "label": "Hansı sınaqla qarşılaşdım?",
+      "options": [
+        "Qardaşlar tərəfindən xəyanətə uğradı və quyuya atıldı",
+        "Möcüzəvi bir dişi dəvəyə su verilmədi",
+        "Xalqımın istehzası arasında bir gəmi düzəltdim",
+        "Zərər çəkmədən alovlanan bir oda atıldı",
+        "Dənizdə böyük bir balıq tərəfindən uduldu"
+      ],
+      "answer": "Qardaşlar tərəfindən xəyanətə uğradı və quyuya atıldı"
+    },
+    "location": {
+      "label": "Hekayəmi hansı əsas element fərqləndirir?",
+      "options": [
+        "Edam üçün hazırlanmış alovlu bir od",
+        "Daşqın suları üzərində böyük bir gəmi",
+        "Sina dağında yanan bir kol",
+        "Əl-Hicrdə oyma dağ yaşayış yerləri",
+        "Səhrada dərin bir quyu"
+      ],
+      "answer": "Səhrada dərin bir quyu"
+    },
+    "outcome": {
+      "label": "Hekayəm necə bitdi?",
+      "options": [
+        "Sərin və dinc hala gələn oddan xilas oldum",
+        "Uzun əzab və itkidən sonra şəfa tapıldı",
+        "Müqavimət göstərdiyinə görə şiddətli bir küləklə məhv edildi",
+        "Misirin anbarları əmanət edildi və ailəsi ilə yenidən birləşdi",
+        "Firon boğularkən dənizdən xilas oldu"
+      ],
+      "answer": "Misirin anbarları əmanət edildi və ailəsi ilə yenidən birləşdi"
+    }
+  },
+  "verseRef": "12:32",
+  "arabic": "قَالَتْ فَذَٰلِكُنَّ ٱلَّذِى لُمْتُنَّنِى فِيهِ ۖ وَلَقَدْ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ فَٱسْتَعْصَمَ ۖ وَلَئِن لَّمْ يَفْعَلْ مَآ ءَامُرُهُۥ لَيُسْجَنَنَّ وَلَيَكُونًۭا مِّنَ ٱلصَّـٰغِرِينَ",
+  "verse": "She said, \"That is the one about whom you blamed me. And I certainly sought to seduce him, but he firmly refused; and if he will not do what I order him, he will surely be imprisoned and will be of those debased.\" (12:32)"
+}

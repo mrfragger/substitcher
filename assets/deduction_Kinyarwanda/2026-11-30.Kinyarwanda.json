@@ -1,0 +1,61 @@
+{
+  "title": "Ijwi riva mu cyaro",
+  "intro": "Tekereza umwana ukiri muto avuga neza afashe mu maboko y'urukundo, arengera ubuziranenge kandi atangaza ko yiyeguriye Imana. Kuva ku kubumba ibumba mu ishusho y'inyoni kugeza ku guhamagarira gusenga no gufasha, uyu mugaragu wa Allah afite ibimenyetso bisiga abamureba ubwoba. Imbere maze umenye neza ibiri inyuma y'ibi bitangaza.",
+  "clues": [
+    "Navutse nta se mfite ku itegeko rya Allah, nk'ikimenyetso ku bantu.",
+    "Navuze nkiri uruhinja mu gihe cy'ubwana, niyita umugaragu wa Allah wahishuriwe.",
+    "Nigishijwe Igitabo n'ubwenge na Torah n'Ivanjiri.",
+    "Nakijije impumyi n'umubembe kandi nazuye abapfuye ku bushake bwa Allah.",
+    "Nabumbye ibumba mu ishusho y'inyoni maze zihinduka inyoni ku bushake bwa Allah.",
+    "Natangaje inkuru nziza y'intumwa izaza nyuma yanjye yitwa Ahmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndi nde?",
+      "options": [
+        "Jaluti (Goliyati)",
+        "Intumwa Dhul-Kifl",
+        "Intumwa Salih",
+        "Umuhanuzi Isa (Yesu)",
+        "Intumwa Al-Yasa (Elisha)"
+      ],
+      "answer": "Umuhanuzi Isa (Yesu)"
+    },
+    "trial": {
+      "label": "Igeragezwa/Ikibazo",
+      "options": [
+        "Yamizwe n'ifi nini",
+        "Yubatse ubwato kugira ngo ishobore kurokoka umwuzure",
+        "Yavugaga mu bwana bwe akora ibitangaza ku bw'uburenganzira bwa Allah",
+        "Yajugunywe mu muriro ukonje kandi utekanye",
+        "Yatandukanyije inyanja n'inkoni"
+      ],
+      "answer": "Yavugaga mu bwana bwe akora ibitangaza ku bw'uburenganzira bwa Allah"
+    },
+    "location": {
+      "label": "Ikintu cy'ingenzi",
+      "options": [
+        "Igihuru Gitwika",
+        "Inyoni z'ibumba zazutse",
+        "Isanduku",
+        "Inyana y'izahabu",
+        "Inkoni yahindutse inzoka"
+      ],
+      "answer": "Inyoni z'ibumba zazutse"
+    },
+    "outcome": {
+      "label": "Ibisubizo",
+      "options": [
+        "Yasenywe n'umutingito ukomeye",
+        "Yashenywe n'inkuba nyinshi",
+        "Yarohamye mu myuzure ikomeye",
+        "Yamizwe n'isi kubera ubwibone",
+        "Yazamuwe ku bw'Imana, ntiyishwe cyangwa ngo abambwe ku musaraba"
+      ],
+      "answer": "Yazamuwe ku bw'Imana, ntiyishwe cyangwa ngo abambwe ku musaraba"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

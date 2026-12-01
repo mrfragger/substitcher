@@ -1,0 +1,61 @@
+{
+  "title": "Sigilde caggal Cave",
+  "intro": "Miijo-ɗee yonta hoolaare e nder wuro sanamuuji, ganndiraaɗo nuunɗal ko ɓooyi hade wahyu arde. Rewrude e luggere wootere, caggal ɗuum yahdu jamma dogdu mbaylotoondu daartol. Mbele aɗa waawi innirde oo maccuɗo Alla?",
+  "clues": [
+    "Miɗo anndiraa e nder leñol am koolaaɗo hade wahyu arde e am.",
+    "Mi rewi e ngaska ngam dewal nde konnguɗi wahyu gadani ɗii njippii e am.",
+    "Mi fotti bee boykot, jaleeɗe e sunaare nder wuro am amma mi jokki noddugo Allah gooto.",
+    "Mi ƴettaa jamma gila juulirde teddunde haa juulirde ɓurnde woɗɗude e caggal mum.",
+    "Mi yalti galle am jamma e sehil am, miɗo hoɗi e nder ngaska, rewooɓe ina njiyloo.",
+    "Mi naatii wuro keso ngo Alla tabitini mi renndo, mi timminii golle am yurmeende e winndereeji."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hol ko ngonmi?",
+      "options": [
+        "Annabi Isaa",
+        "Annabi Muhammadu",
+        "Annabi Nuuhu",
+        "Annabi Ibraahiima",
+        "Annabi Muusaa"
+      ],
+      "answer": "Annabi Muhammadu"
+    },
+    "trial": {
+      "label": "Ñaawoore/Kewu",
+      "options": [
+        "Hijra haa Madiina e tabitinde renndo ngoo",
+        "Ko liɗɗi mawɗi ɗii njuumtata",
+        "Feccude maayo ngam daɗde e Firawna",
+        "Mahngo Laana ngam daɗde e Ilam",
+        "Wereede e nder yiite ngam ɓuuɓnude sanamuuji"
+      ],
+      "answer": "Hijra haa Madiina e tabitinde renndo ngoo"
+    },
+    "location": {
+      "label": "Elemen keyɗo",
+      "options": [
+        "Yiite ngulnge nge rewooɓe sanamuuji peewni",
+        "Laana ka mahaa ko e dow yamiroore Alla",
+        "Cave Thawr e laawol hijjoore",
+        "Tufnde Sinay ɗo Tawreeta heɓtinaa ɗoo",
+        "Redu baleejo e nder lugge maayo"
+      ],
+      "answer": "Cave Thawr e dow yahdu hijjoore"
+    },
+    "outcome": {
+      "label": "Keeɓal",
+      "options": [
+        "Ilam ɗam yani e heeferɓe, gooŋɗinɓe kis",
+        "Yiite ngee wonti cooyngal e jam e yamiroore Alla",
+        "Baleen oo yaltini nanngaaɗo mum caggal tuubu e teddinde",
+        "Geec yooni Firawna e konu mum",
+        "Renndo kisal sosaa, Lislaam saaktii ko yurmeende e winndere ndee"
+      ],
+      "answer": "Renndo kisal sosaa, Lislaam saaktii ko yurmeende e winndere ndee"
+    }
+  },
+  "verseRef": "4:170",
+  "arabic": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلرَّسُولُ بِٱلْحَقِّ مِن رَّبِّكُمْ فَـَٔامِنُوا۟ خَيْرًۭا لَّكُمْ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًۭا",
+  "verse": "O mankind, the Messenger has come to you with the truth from your Lord, so believe; it is better for you. But if you disbelieve - then indeed, to Allāh belongs whatever is in the heavens and earth. And ever is Allāh Knowing and Wise. (4:170)"
+}

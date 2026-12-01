@@ -1,0 +1,61 @@
+{
+  "title": "Głos z kołyski",
+  "intro": "Wyobraź sobie noworodka, który przemawia jasno, trzymanego w kochających ramionach, broni niewinności i głosi oddanie Allahowi. Od formowania gliny w kształt ptaka po nawoływanie do modlitwy i jałmużny, ten sługa Allaha niesie znaki, które wprawiają obserwatorów w zachwyt. Zrób krok naprzód i odkryj tożsamość kryjącą się za tymi cudami.",
+  "clues": [
+    "Urodziłem się bez ojca z rozkazu Allaha, jako znak dla ludzkości.",
+    "Przemawiałem jak niemowlę w kołysce, ogłaszając się sługą Allaha, któremu dano objawienie.",
+    "Nauczono mnie Księgi i mądrości, Tory i Ewangelii.",
+    "Za pozwoleniem Allaha uzdrawiałem niewidomych i trędowatych oraz wskrzeszałem umarłych.",
+    "Ulepiłem z gliny kształty ptaków, a one stały się ptakami za pozwoleniem Allaha.",
+    "Ogłosiłem radosną nowinę o posłańcu, który miał przybyć po mnie, imieniem Ahmad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Dżalut (Goliat)",
+        "Prorok Dhul-Kifl",
+        "Prorok Salih",
+        "Prorok Isa (Jezus)",
+        "Prorok Al-Yasa (Elizeusz)"
+      ],
+      "answer": "Prorok Isa (Jezus)"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Został połknięty przez wielką rybę",
+        "Zbudował arkę, aby przetrwać potop",
+        "Mówił w kołysce i czynił cuda za pozwoleniem Allaha",
+        "Został wrzucony do ognia, ostudzony i zabezpieczony",
+        "Rozdzielił morze laską"
+      ],
+      "answer": "Mówił w kołysce i czynił cuda za pozwoleniem Allaha"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Płonący krzew",
+        "Gliniane ptaki przywrócone do życia",
+        "Arka",
+        "Złoty cielec",
+        "Laska, która stała się wężem"
+      ],
+      "answer": "Gliniane ptaki przywrócone do życia"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Zniszczony przez potężne trzęsienie ziemi",
+        "Zniszczony przez potężny wybuch",
+        "Utonął w wielkiej powodzi",
+        "Pochłonięty przez ziemię za dumę",
+        "Wywyższony do Allaha, nie zabity ani nie ukrzyżowany"
+      ],
+      "answer": "Wywyższony do Allaha, nie zabity ani nie ukrzyżowany"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}

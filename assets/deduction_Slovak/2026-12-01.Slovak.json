@@ -1,0 +1,61 @@
+{
+  "title": "Prerušenie, ktoré si vyslúžilo odhalenie",
+  "intro": "V preplnenom zhromaždení, kde sa pozornosť sústreďovala na mocných a vplyvných, sa ticho objavil neviditeľný hľadač, túžiaci po spomienkach. Táto duša, spočiatku prehliadaná, sa stala dôvodom božského napomenutia, ktoré uprednostňovalo úprimnosť pred postavením.",
+  "clues": [
+    "Úprimne som sa prihlásil, snažiac sa očistiť a mať z tejto pripomienky úžitok.",
+    "Priblížil som sa, keď sa Posol rozprával s prominentnými vodcami Kurajšovcov, v nádeji, že dostanem radu.",
+    "Nevidím očami, ale srdcom som hľadal vhľad.",
+    "V tej chvíli sa na mňa mračili a odvrátili sa odo mňa, nie z nenávisti, ale z rozptýlenia.",
+    "Alah zjavil verše, ktoré karhajú toto zamračenie a ctia môj úprimný príchod.",
+    "Som Abdullah ibn Umm Maktum, slepý spoločník, ktorého príchod spôsobil zjavenie súry Abasa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Hamza ibn Abdul Muttalib",
+        "Waraqah ibn Nawfal",
+        "Abdullah ibn Umm Maktum, Slepý spoločník",
+        "Abu Džahl ibn Hišám",
+        "Mus'ab ibn Umajr"
+      ],
+      "answer": "Abdullah ibn Umm Maktum, Slepý spoločník"
+    },
+    "trial": {
+      "label": "Aká bola moja skúška/udalosť?",
+      "options": [
+        "Požadoval som rozdelenie mesiaca ako dôkaz",
+        "Zhltla ma veľká ryba, pretože som opustil svoj ľud.",
+        "Prišiel som hľadať očistenie, zatiaľ čo Prorok bol zaneprázdnený kurajšovskými náčelníkmi.",
+        "Požiadali ma, aby som vo väzení vyložil kráľov sen.",
+        "Bolo mi prikázané obetovať svoje jediné dieťa"
+      ],
+      "answer": "Prišiel som hľadať očistenie, zatiaľ čo Prorok bol zaneprázdnený kurajšovskými náčelníkmi."
+    },
+    "location": {
+      "label": "Kľúčový prvok môjho príbehu",
+      "options": [
+        "Palác zrkadlového skla v Sabe",
+        "Oheň pripravený pre ničiteľa modiel",
+        "Studňa, kde bola košeľa zafarbená falošnou krvou",
+        "Archa postavená tak, aby prežila potopu",
+        "Zhromaždenie kurajšovských náčelníkov je povolané k islamu"
+      ],
+      "answer": "Zhromaždenie kurajšovských náčelníkov je povolané k islamu"
+    },
+    "outcome": {
+      "label": "Čo bolo o mne nariadené?",
+      "options": [
+        "Alah spôsobil, že zem pohltila mňa aj môj poklad pre moju pýchu",
+        "Alah utopil mňa a moju armádu v rozdelenom mori",
+        "Alah premenil mňa a môj ľud na opice za porušenie Sabatu",
+        "Alah zjavil súru Abasa, ktorá ma uctievala, a Prorok ma potom privítal.",
+        "Alah poslal vtáky s hlinenými kameňmi, aby zničili moju armádu"
+      ],
+      "answer": "Alah zjavil súru Abasa, ktorá ma uctievala, a Prorok ma potom privítal."
+    }
+  },
+  "verseRef": "80:2",
+  "arabic": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "verse": "Because there came to him the blind man, [interrupting]. (80:2)"
+}

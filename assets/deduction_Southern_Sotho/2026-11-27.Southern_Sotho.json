@@ -1,0 +1,61 @@
+{
+  "title": "Motse o ile oa Fetoha ka Tsela e Fetohileng",
+  "intro": "Phuleng e tletseng bobolu, motho a le mong ea tšepahalang o ile a ema a le mong khahlanong le leqhubu. A filoe mosebetsi oa ho bitsa sechaba se manganga hore se khutlele bohloeking, motho enoa o ile a tobana le litšomo, litšokelo le timetso ea ho qetela e theohang leholimong.",
+  "clues": [
+    "Ke ile ka romeloa ke le lenģosa sechabeng se neng se tlōla meeli eohle.",
+    "Ke ile ka lemosa batho ba heso ka boitšoaro bo bobe boo ho seng sechaba se kileng sa bo etsa pele ho bona.",
+    "Ke ile ka fana ka tataiso ka bohloeki, empa batho ba ka ba ile ba ntšeha 'me ba batla kotlo ho e-na le hoo.",
+    "Ke ile ka rapela Allah hore a nthuse khahlanong le batho ba ka ba bolileng ha ba ne ba ntšosa ka ho nteleka.",
+    "Mangeloi a tlile ho 'na ka sebōpeho sa baeti, 'me ke ne ke a tšaba ka lebaka la batho ba heso.",
+    "Ke ile ka laeloa hore ke tsamaee bosiu le balateli ba ka, 'me majoe a letsopa le besitsoeng a nesetsa ba setseng pula."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke mang?",
+      "options": [
+        "Moprofeta Shuayb",
+        "Moprofeta Lute",
+        "Moprofeta Idris",
+        "Moprofeta Salih",
+        "Moprofeta Hud"
+      ],
+      "answer": "Moprofeta Lute"
+    },
+    "trial": {
+      "label": "Tlōlo ea Molao ea Batho ba Ka e ne e le Eng?",
+      "options": [
+        "Ho holofatsa kamele e tšehali ea Allah",
+        "Ho etsa boitšoaro bo bobe bo hlabisang lihlong boo sechaba leha e le sefe se neng se sa bo tsebe pele",
+        "Ho haha ​​litora tse telele ka boikhohomoso",
+        "Ho rapela namane ea khauta ha moetapele oa bona a le sieo",
+        "Tekanyo le boima ba ho thibela khoebong"
+      ],
+      "answer": "Ho etsa boitšoaro bo bobe bo hlabisang lihlong boo sechaba leha e le sefe se neng se sa bo tsebe pele"
+    },
+    "location": {
+      "label": "Ho ile ha Romeloa Eng Khahlanong le Batlōli ba Molao?",
+      "options": [
+        "Moroallo o ileng oa koahela litlhōrō tsa lithaba",
+        "Majoe a letsopa le besitsoeng a tšoailoeng ke Morena oa hau",
+        "Molumo o matla o ileng oa ba tšoara ha letsatsi le chaba",
+        "Linonyana li jere majoe khahlanong le lebotho le nang le litlou",
+        "Sehlopha sa litsie, linta le lihohoana"
+      ],
+      "answer": "Majoe a letsopa le besitsoeng a tšoailoeng ke Morena oa hau"
+    },
+    "outcome": {
+      "label": "Sephetho sa ka sa ho Qetela e ne e le sefe?",
+      "options": [
+        "Ke ile ka tsosetsoa leholimong ke phela",
+        "Ke ile ka metsoa ke tlhapi e kholo eaba ke tšoareloa",
+        "Ke ile ka lahleloa mollong o ileng oa ba pholileng le o sireletsehileng",
+        "Ke pholositsoe le balateli ba ka ntle le molekane oa ka ea setseng morao",
+        "Ke robetse lehaheng ka lilemo tse ngata"
+      ],
+      "answer": "Ke pholositsoe le balateli ba ka ntle le molekane oa ka ea setseng morao"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

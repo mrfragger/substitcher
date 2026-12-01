@@ -1,0 +1,61 @@
+{
+  "title": "A város a feje tetejére állt",
+  "intro": "Egy romlottsággal átitatott völgyben egyetlen hűséges lélek állt egyedül az árral szemben. Feladata, hogy egy dacos közösséget visszahívjon a tisztaságra, gúnnyal, fenyegetésekkel és az égből alászálló végső pusztulással nézett szembe.",
+  "clues": [
+    "Hírvivőként küldtek egy olyan közösséghez, amely minden határt átlépt.",
+    "Figyelmeztettem népemet egy olyan erkölcstelenségre, amelyet előttük egyetlen nemzet sem követett el.",
+    "Útmutatást kínáltam a tisztaságban, de a népem kigúnyolt, és ehelyett büntetést követelt.",
+    "Allahhoz imádkoztam segítségért a korrupt népemmel szemben, amikor azzal fenyegetőztek, hogy kiutasítanak.",
+    "Angyalok vendégek képében érkeztek hozzám, és féltem őket a népem miatt.",
+    "Parancsot kaptam, hogy éjszaka távozzak a követőimmel, és égetett agyagkövek záporoztak azokra, akik hátramaradtak."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Shuajb próféta",
+        "Lut próféta",
+        "Idrisz próféta",
+        "Szálih próféta",
+        "Hud próféta"
+      ],
+      "answer": "Lut próféta"
+    },
+    "trial": {
+      "label": "Mi volt a népem bűne?",
+      "options": [
+        "Allah tevéjének megbénítása",
+        "Szégyenletes erkölcstelenséget követ el, amely korábban egyetlen nemzet számára sem volt ismert",
+        "Magas tornyokat építenek arroganciából",
+        "Az aranyborjú imádása vezetőjük távollétében",
+        "Visszatartási mérték és súly a kereskedelemben"
+      ],
+      "answer": "Szégyenletes erkölcstelenséget követ el, amely korábban egyetlen nemzet számára sem volt ismert"
+    },
+    "location": {
+      "label": "Mit küldtek a vétkesek ellen?",
+      "options": [
+        "Egy árvíz, amely ellepte a hegycsúcsokat",
+        "Égett agyag kövek, amelyeket Urad jelölt meg",
+        "Egy hatalmas robbanás ragadta el őket napkeltekor",
+        "Madarak köveket cipelnek egy elefántokból álló sereg ellen",
+        "Sáskák, tetvek és békák rajja"
+      ],
+      "answer": "Égett agyag kövek, amelyeket Urad jelölt meg"
+    },
+    "outcome": {
+      "label": "Mi volt a végeredményem?",
+      "options": [
+        "Élve emeltek fel a mennyekbe",
+        "Elnyelt egy nagy hal, majd megbocsátott",
+        "Tűzbe dobtak, ami hűvös és biztonságos lett",
+        "A követőimmel együtt üdvözültem, kivéve a házastársamat, akit hátrahagytak",
+        "Sok éven át aludtam egy barlangban"
+      ],
+      "answer": "A követőimmel együtt üdvözültem, kivéve a házastársamat, akit hátrahagytak"
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

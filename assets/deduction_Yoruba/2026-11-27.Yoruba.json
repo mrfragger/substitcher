@@ -1,0 +1,61 @@
+{
+  "title": "Ìlú náà yípadà sí òdìkejì",
+  "intro": "Nínú àfonífojì kan tí ó kún fún ìwà ìbàjẹ́, ọkàn olóòótọ́ kan dúró nìkan lòdì sí ìṣàn omi náà. Nígbà tí a yàn án láti pe àwùjọ àwọn aláìgbọràn padà sí mímọ́, ẹni yìí dojúkọ ẹ̀gàn, ìhalẹ̀mọ́ni, àti ìparun ìkẹyìn tí ó ń sọ̀kalẹ̀ láti ojú ọ̀run.",
+  "clues": [
+    "Wọ́n rán mi gẹ́gẹ́ bí ìránṣẹ́ sí àwùjọ kan tí ó ré gbogbo ààlà kọjá.",
+    "Mo kìlọ̀ fún àwọn ènìyàn mi nípa ìwà àìtọ́ tí orílẹ̀-èdè kan kò tíì ṣe ṣáájú wọn rí.",
+    "Mo fún mi ní ìtọ́sọ́nà ní mímọ́, ṣùgbọ́n àwọn ènìyàn mi fi mí ṣe ẹlẹ́yà wọ́n sì béèrè fún ìyà dípò.",
+    "Mo gbàdúrà sí Allah fún ìrànlọ́wọ́ lórí àwọn ènìyàn mi tí wọ́n ti bàjẹ́ nígbà tí wọ́n halẹ̀ mọ́ mi láti lé mi jáde.",
+    "Àwọn áńgẹ́lì wá sí ọ̀dọ̀ mi ní ìrísí àlejò, mo sì bẹ̀rù wọn nítorí àwọn ènìyàn mi.",
+    "Wọ́n pàṣẹ fún mi láti lọ pẹ̀lú àwọn ọmọlẹ́yìn mi ní òru, òkúta amọ̀ tí a yan sì rọ̀ sórí àwọn tí wọ́n fi sílẹ̀."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Wòlíì Ṣúáíbù",
+        "Wòlíì Lọ́ọ̀tì",
+        "Wòlíì Idris",
+        "Wòlíì Sálíh",
+        "Wòlíì Húdì"
+      ],
+      "answer": "Wòlíì Lọ́ọ̀tì"
+    },
+    "trial": {
+      "label": "Kí ni ẹ̀ṣẹ̀ àwọn ènìyàn mi?",
+      "options": [
+        "Fífi ẹ̀kúnrẹ́rẹ́ Allah lu bọ́ọ̀lù",
+        "Ṣíṣe ìwà àìtọ́ tí kò hàn sí orílẹ̀-èdè kankan rí",
+        "Kíkọ́ àwọn ilé gíga láti inú ìgbéraga",
+        "Wọ́n ń jọ́sìn ère ọmọ màlúù wúrà nígbà tí olórí wọn kò sí níbẹ̀",
+        "Iwọn idaduro ati iwuwo ninu iṣowo"
+      ],
+      "answer": "Ṣíṣe ìwà àìtọ́ tí kò hàn sí orílẹ̀-èdè kankan rí"
+    },
+    "location": {
+      "label": "Kí ni wọ́n fi ránṣẹ́ sí àwọn arúfin?",
+      "options": [
+        "Ìkún omi tó bo orí àwọn òkè ńlá",
+        "Àwọn òkúta amọ̀ tí Olúwa rẹ fi àmì sí",
+        "Ariwo ńlá kan tó gbá wọn mú ní àsìkò tí oòrùn ń yọ",
+        "Àwọn ẹyẹ tí wọ́n gbé òkúta sí ẹgbẹ́ ọmọ ogun pẹ̀lú àwọn erin",
+        "Ẹgbẹ́ eṣú, iná àti ọ̀pọ̀lọ́"
+      ],
+      "answer": "Àwọn òkúta amọ̀ tí Olúwa rẹ fi àmì sí"
+    },
+    "outcome": {
+      "label": "Kí Ni Àbájáde Ìkẹyìn Mi?",
+      "options": [
+        "A jí mi dìde láàyè sí ọ̀run",
+        "Ẹja ńlá kan gbé mi mì lẹ́yìn náà a dáríjì mí",
+        "Wọ́n jù mí sínú iná tó tutù tó sì dáàbò bo mi",
+        "Wọ́n gbà mí là pẹ̀lú àwọn ọmọlẹ́yìn mi àyàfi aya mi tí wọ́n fi sílẹ̀.",
+        "Mo sùn ninu ihò kan fun ọpọlọpọ ọdun"
+      ],
+      "answer": "Wọ́n gbà mí là pẹ̀lú àwọn ọmọlẹ́yìn mi àyàfi aya mi tí wọ́n fi sílẹ̀."
+    }
+  },
+  "verseRef": "51:35",
+  "arabic": "فَأَخْرَجْنَا مَن كَانَ فِيهَا مِنَ ٱلْمُؤْمِنِينَ",
+  "verse": "So We brought out whoever was in them [i.e., the cities] of the believers. (51:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "D'Stëmm aus der Wieg",
+  "intro": "Stellt Iech e neigebuerene Mënsch vir, deen kloer schwätzt, während e a léiwe Äerm gehale gëtt, d'Onschold verdeedegt an dem Allah seng Hingabe verkënnegt. Vun der Formung vu Lehm a Form vun engem Vugel bis zum Opruff zum Gebied a Léift, dësen Dénger vun Allah dréit Zeeche mat sech, déi d'Zuschauer beandrocken. Trëtt no vir a entdeckt d'Identitéit hannert dëse Wonner.",
+  "clues": [
+    "Ech sinn ouni Papp op Uerder vun Allah gebuer, als Zeechen fir d'Mënschheet.",
+    "Ech hunn wéi e Puppelchen an der Wieg geschwat a mech als Dénger vun Allah erkläert, deem seng Offenbarung mir ginn ass.",
+    "Mir gouf d'Buch an d'Wäisheet an d'Tora an d'Evangelium geléiert.",
+    "Ech hunn déi Blannen an déi Aussätzeg geheelt an déi Doudeg mat der Erlaabnes vun Allah erëmbelieft.",
+    "Ech hunn aus Lehm d'Form vu Vigel geformt an si sinn duerch d'Erlaabnes vun Allah zu Vigel ginn.",
+    "Ech hunn déi glécklech Noriicht vun engem Bot mam Numm Ahmad verkënnegt, deen no mir kënnt."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "Jalut (Goliath)",
+        "Prophet Dhul-Kifl",
+        "Prophet Salih",
+        "De Prophet Isa (Jesus)",
+        "De Prophet Al-Yasa (Elisha)"
+      ],
+      "answer": "De Prophet Isa (Jesus)"
+    },
+    "trial": {
+      "label": "Prozess/Evenement",
+      "options": [
+        "Gouf vun engem grousse Fësch verschléckt",
+        "Eng Ark gebaut fir d'Iwwerschwemmung ze iwwerliewen",
+        "Huet an der Wieg geschwat a Wonner mat der Erlaabnes vun Allah gemaach",
+        "Gouf an e Feier gehäit, dat kill a sécher gemaach gouf",
+        "Huet d'Mier mat engem Staf getrennt"
+      ],
+      "answer": "Huet an der Wieg geschwat a Wonner mat der Erlaabnes vun Allah gemaach"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "De brennende Busch",
+        "Lehmvullen zum Liewen erweckt",
+        "D'Ark",
+        "Dat gëllent Kalb",
+        "De Staff, deen zu enger Schlaang gouf"
+      ],
+      "answer": "Lehmvullen zum Liewen erweckt"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Duerch e staarkt Äerdbiewen zerstéiert",
+        "Zerstéiert duerch e staarken Explosioun",
+        "Erdronk an der grousser Iwwerschwemmung",
+        "Vun der Äerd aus Stolz verschléckt",
+        "Zu Allah erweckt, weder ëmbruecht nach gekräizegt"
+      ],
+      "answer": "Zu Allah erweckt, weder ëmbruecht nach gekräizegt"
+    }
+  },
+  "verseRef": "43:64",
+  "arabic": "إِنَّ ٱللَّهَ هُوَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۚ هَـٰذَا صِرَٰطٌۭ مُّسْتَقِيمٌۭ",
+  "verse": "Indeed, Allāh is my Lord and your Lord, so worship Him. This is a straight path.\" (43:64)"
+}
