@@ -3,27 +3,13 @@ import '../models/font_category.dart';
 class FontDatabase {
   static final Map<String, FontMetadata> _fonts = {
 
-    // ==================== free/ligatures/Gluk ====================
-    'FoglihtenNo07': FontMetadata(fontName: 'FoglihtenNo07', mainCategory: FontCategory.free, subCategories: [FontCategory.ligatures], studio: FontCategory.gluk),
-    'Galberik': FontMetadata(fontName: 'Galberik', mainCategory: FontCategory.free, subCategories: [FontCategory.ligatures], studio: FontCategory.gluk),
-    'QumpellkaNo12': FontMetadata(fontName: 'QumpellkaNo12', mainCategory: FontCategory.free, subCategories: [FontCategory.ligatures], studio: FontCategory.gluk),
-    'ZnikomitNo24': FontMetadata(fontName: 'ZnikomitNo24', mainCategory: FontCategory.free, subCategories: [FontCategory.ligatures], studio: FontCategory.gluk),
 
     // ==================== free/Various ====================
-    'Audiowide': FontMetadata(fontName: 'Audiowide', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.various),
     'Basenji': FontMetadata(fontName: 'Basenji', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.various),
-    'Coaster Black': FontMetadata(fontName: 'Coaster Black', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.various),
-    'Devinne Swash': FontMetadata(fontName: 'Devinne Swash', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.various),
-    'Glf-Cikutra': FontMetadata(fontName: 'Glf-Cikutra', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.various),
     'Junegull': FontMetadata(fontName: 'Junegull', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.various),
     'Ketupat Ramadhan': FontMetadata(fontName: 'Ketupat Ramadhan', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.various),
     'Kinesthesia': FontMetadata(fontName: 'Kinesthesia', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.various),
-    'Pricedown Black': FontMetadata(fontName: 'Pricedown Black', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.various),
-    'Righteous': FontMetadata(fontName: 'Righteous', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.various),
-    'Shojumaru': FontMetadata(fontName: 'Shojumaru', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.various),
-    'Spicy Rice': FontMetadata(fontName: 'Spicy Rice', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.various),
     'Syndra': FontMetadata(fontName: 'Syndra', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.various),
-    'Ultra': FontMetadata(fontName: 'Ultra', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.various),
 
  // ==================== free/foreign/languages ====================
      '0xProto': FontMetadata(fontName: '0xProto', mainCategory: FontCategory.free, subCategories: [FontCategory.foreign], studio: null),
@@ -78,9 +64,7 @@ class FontDatabase {
      'Axaria': FontMetadata(fontName: 'Axaria', mainCategory: FontCategory.demo, subCategories: [FontCategory.ligatures], studio: FontCategory.various123),
      'Bello Curve': FontMetadata(fontName: 'Bello Curve', mainCategory: FontCategory.demo, subCategories: [FontCategory.ligatures], studio: FontCategory.various123),
      'Carevo': FontMetadata(fontName: 'Carevo', mainCategory: FontCategory.demo, subCategories: [FontCategory.ligatures], studio: FontCategory.various123),
-     'Efiafys': FontMetadata(fontName: 'Efiafys', mainCategory: FontCategory.demo, subCategories: [FontCategory.ligatures], studio: FontCategory.various123),
      'Emandline': FontMetadata(fontName: 'Emandline', mainCategory: FontCategory.demo, subCategories: [FontCategory.ligatures], studio: FontCategory.various123),
-     'Maple Peachy': FontMetadata(fontName: 'Maple Peachy', mainCategory: FontCategory.demo, subCategories: [FontCategory.ligatures], studio: FontCategory.various123),
      'Fortunish': FontMetadata(fontName: 'Fortunish', mainCategory: FontCategory.demo, subCategories: [FontCategory.ligatures], studio: FontCategory.various123),
      'Sophia Melanie': FontMetadata(fontName: 'Sophia Melanie', mainCategory: FontCategory.demo, subCategories: [FontCategory.ligatures], studio: FontCategory.various123),
      'Zentaro': FontMetadata(fontName: 'Zentaro', mainCategory: FontCategory.demo, subCategories: [FontCategory.ligatures], studio: FontCategory.various123),

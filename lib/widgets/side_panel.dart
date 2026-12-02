@@ -2779,8 +2779,7 @@ class SidePanel extends StatelessWidget {
         const Divider(color: Colors.white24),
         _buildCategoryButton('free', FontCategory.free, null, null),
         if (selectedMainCategory == FontCategory.free) ...[
-          _buildSubCategoryButton('ligatures', FontCategory.ligatures),
-          _buildSubCategoryButton('Various', null,
+          _buildSubCategoryButton('various', null,
               studio: FontCategory.various),
           _buildSubCategoryButton('foreign', FontCategory.foreign),
           _buildSubCategoryButton('Arabic', FontCategory.arabic),
