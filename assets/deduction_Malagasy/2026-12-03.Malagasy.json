@@ -1,0 +1,61 @@
+{
+  "title": "Ny sakana vy sy varahina",
+  "intro": "Alaivo sary an-tsaina ny faravodilanitra midadasika iray izay toa milentika ao anaty rano maizina ny masoandro, ary lavitra any ambadika any, eo anelanelan'ny tandavan-tendrombohitra roa avo dia avo, dia misy vahoaka mamoy fo mangataka fiarovana. Tonga eto amin'ity toerana ity ny mpandeha mahery iray manana fahefana amin'ny lalana rehetra, miatrika safidy eo amin'ny fanomezana voninahitra sy ny fanompoana an'i Allah.",
+  "clues": [
+    "Nomen'Andriamanitra ahy ny fomba sy ny lalana ety an-tany, ary nanaraka lalana iray aho.",
+    "Tonga teo amin'ny toerana nilentehan'ny masoandro aho ary nahita azy nilentika tao anaty loharano maizina teo akaikin'ny vahoaka izay nomena ahy fahefana.",
+    "Dia tonga tany amin'ny fiposahan'ny masoandro aho ary nahita vahoaka tsy nanana fialofana tamin'izany.",
+    "Tonga teo anelanelan'ny sakana roa teny an-tendrombohitra aho ary nihaona tamin'ny vahoaka iray izay zara raha nahazo fiteny.",
+    "Nanolotra hetra tamiko izy ireo raha hanorina fefy eo anelanelan'izy ireo sy Ya'juj ary Ma'juj aho, saingy nilaza aho fa izay naorin'ny Tompoko no tsara kokoa, ary nangataka hery sy vy aho.",
+    "Nametraka vy teo anelanelan'ny hantsana aho, nandrehitra afo tamin'ny tafondro, ary nandraraka varahina nitsonika teo amboniny mba hanaovana fefy tsy azon'izy ireo nianiana na nohadina."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Jalut",
+        "Karun",
+        "Abu Lahab",
+        "Namroud",
+        "Dhul-Qarnayn"
+      ],
+      "answer": "Dhul-Qarnayn"
+    },
+    "trial": {
+      "label": "Fitsapana/Hetsika",
+      "options": [
+        "Fanamboarana sambo fiara mba ho tafavoaka velona amin'ny safodrano lehibe",
+        "Fananganana sakana mba hisakanana ny Ya'juj sy Ma'juj",
+        "Tafavoaka velona rehefa natelin'ny trondro goavambe",
+        "Manasaraka ny ranomasina amin'ny tehina mba handosirana tafika iray",
+        "Natsipy tao anaty afo izay lasa mangatsiaka sy azo antoka"
+      ],
+      "answer": "Fananganana sakana mba hisakanana ny Ya'juj sy Ma'juj"
+    },
+    "location": {
+      "label": "Singa fototra",
+      "options": [
+        "Sambofiara vita tamin'ny hazo fisaka sy fantsika",
+        "Lapa misy gorodona fitaratra",
+        "Tehina izay lasa menarana",
+        "Ombilahy kely volamena vita amin'ny firavaka",
+        "Takelaka vy voaisy tombo-kase varahina mitsonika"
+      ],
+      "answer": "Takelaka vy voaisy tombo-kase varahina mitsonika"
+    },
+    "outcome": {
+      "label": "vokatra",
+      "options": [
+        "Mijanona ny sakana mandra-pahatongan'ny fampanantenan'i Allah ary rava izany",
+        "Niova ny olona noho ny fandikana ny Sabata",
+        "Nikatona ny ranomasina ka maty an-drano izy ireo",
+        "Novonoin'ny vorona tamin'ny vato ny tafiky ny elefanta",
+        "Lasa mangatsiaka sy azo antoka ny afo araka ny didin'i Allah"
+      ],
+      "answer": "Mijanona ny sakana mandra-pahatongan'ny fampanantenan'i Allah ary rava izany"
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

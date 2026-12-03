@@ -1,0 +1,61 @@
+{
+  "title": "Oyma Kayalıklar Arasındaki Çağıran",
+  "intro": "Kayalıklara oyulmuş taş evlerin bulunduğu bir vadide, yalnız bir ses, gelişen bir toplumu tek bir Yaratıcıya geri çağırdı. Yaşayan bir mucizeyi kanıt olarak gören bu kişi, üç kader dolu günde minnettarlığın isyankarlığa dönüşmesine tanık oldu.",
+  "clues": [
+    "Allah beni, dağlara ustalık ve gururla evler oyan bir kavme gönderdi.",
+    "Halkımı yalnızca Allah'a ibadet etmeye ve atalarının putlarını terk etmeye çağırdım.",
+    "Onlara açık bir işaret olarak güçlü bir dişi deve getirdim ve ona zarar vermemeleri konusunda uyardım.",
+    "Ona da sırası gelince içmesine izin vermelerini söyledim ve ona zarar verecek şekilde dokunmanın ceza getireceği konusunda uyardım.",
+    "Halkım emre karşı geldi ve kibirli bir isyanla dişi devenin bacaklarını sakatladı.",
+    "Onlara üç gün boyunca evlerinde kalmaları için uyarıda bulundum, ardından müthiş bir patlama suçluları vurdu ve cansız yattılar."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Peygamber Hud",
+        "Peygamber Şuayb",
+        "Peygamber İlyas",
+        "Peygamber Salih",
+        "Peygamber Lut"
+      ],
+      "answer": "Peygamber Salih"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "Dişi devenin reddedilmesi ve engellenmesi",
+        "Putları kırdığı için alev alev yanan bir ateşe atılmak.",
+        "Ben yokken altın buzağıya tapınmak",
+        "Denizdeki büyük balık tarafından yutulmak",
+        "Büyük tufandan kurtulmak için bir gemi inşa etmek"
+      ],
+      "answer": "Dişi devenin reddedilmesi ve engellenmesi"
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Çöldeki Sina Dağı",
+        "Mekke'deki Kutsal Cami",
+        "Karıncalar Vadisi",
+        "Mısır'ın Nil Nehri",
+        "El-Hijr, oyma taş evlerin bulunduğu kayalık vadi."
+      ],
+      "answer": "El-Hijr, oyma taş evlerin bulunduğu kayalık vadi."
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Yarılmış denizde boğuldu",
+        "Şiddetli bir patlama ve deprem sonucu yıkıldı.",
+        "Göklere diri diri yükseltildiler",
+        "Şabat gününü ihlal ettikleri için maymuna dönüştürüldüler.",
+        "Nuh'un gemisinde selden kurtarıldılar"
+      ],
+      "answer": "Şiddetli bir patlama ve deprem sonucu yıkıldı."
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

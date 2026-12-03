@@ -1,0 +1,61 @@
+{
+  "title": "Wookat bi ci biir xeer yuñ tass",
+  "intro": "Ci vale bu bari ay kër yuñ defaree xeer, amna benn baat buy woo askan wuy yokku, mu dellu ci benn Boroom biy sàkk. Ñu wóolu ko kéemtaan buy dundu ngir firnde, nit ki gis ngërëm soppeeku nekk ñaawtéef ci diiru ñatti fan yu metti.",
+  "clues": [
+    "Yàlla yónnee ma ci askan wuy yatt ay kër ci tundu yi, ànd ak mën mën ak ngor.",
+    "Dama woo sama xeet ñu jaamu Yàlla rekk te bàyyi seeni xërëm maam.",
+    "Ma indil leen benn gaam bu jigéen bu am doole, muy firnde bu leer, ma artu leen ñu baña gaañ ko.",
+    "Ma ne leen ñu bàyyi ko mu naan ci boppam, ba noppi ma artu leen ni suñu ko laalee luy lore dina ñu ko yar.",
+    "Sama askan nangu wuñu ko, daal di dagg gaam bu jigéen bi ci fippu gu réy-réy.",
+    "Ma artu leen ñu nekk ci seen kër ñatti fan, ginaaw ga mu am mbëkk bu am doole jàpp defkatu ñaawtéef yi, ñu tëdd ba ñàkk seen bakkan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Man Kan laa?",
+      "options": [
+        "Boroom bi Hud",
+        "Boroom bi Shu'ayb",
+        "Ilyas",
+        "Boroom bi Salih",
+        "Luut Yàlla"
+      ],
+      "answer": "Boroom bi Salih"
+    },
+    "trial": {
+      "label": "Jàngat/Xew-xew",
+      "options": [
+        "weddi ak dagg gaam bu jigéen bi",
+        "ñu sànni leen ci safara suy tàkk ndax dañu dagg xër yi",
+        "Jaamu naat bu wurus bi sama absence",
+        "Jën wu mag wi ci géej gi wann ko",
+        "Tabax gaal ngir mucc ci mbënd mu mag mi"
+      ],
+      "answer": "weddi ak dagg gaam bu jigéen bi"
+    },
+    "location": {
+      "label": "Ëlëm bu am solo",
+      "options": [
+        "Tundu Sinai ci màndiŋ",
+        "Masjid bu sell bi ci Màkka",
+        "Vallé des fourmis",
+        "Dexu Nile bu Egypt",
+        "Al-Hijr, valé rocheux des maisons en pierre sculptées"
+      ],
+      "answer": "Al-Hijr, valé rocheux des maisons en pierre sculptées"
+    },
+    "outcome": {
+      "label": "Njureef",
+      "options": [
+        "Dafa féey ci géej gi",
+        "Suuf suy yëngu ak mbëkk bu am doole moo ko yàq",
+        "Dekki di dundu dem asamaan si",
+        "Ñu soppi leen nekk ay maymu ndax dañu sàggane bisu noflaay bi",
+        "Mucc ci biir gaal gi ci mbënd mi"
+      ],
+      "answer": "Suuf suy yëngu ak mbëkk bu am doole moo ko yàq"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

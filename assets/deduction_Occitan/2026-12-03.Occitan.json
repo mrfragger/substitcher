@@ -1,0 +1,61 @@
+{
+  "title": "La barrèra de fèrre e de coire",
+  "intro": "Imaginatz un orizont vast ont lo solelh sembla s'enfonsar dins d'aigas escuras, e luènh mai enlà, entre doas cadenas de montanhas imponentas, un pòble desesperat demanda la proteccion. Un viatjaire poderós empoderat de mejans sus cada camin arriba a aquel luòc, davant una causida entre omenatge e servici per l'amor d'Allah.",
+  "clues": [
+    "Me donèron de mejans e de camins sus la tèrra per Allah, e seguiguèri un camin.",
+    "Arribèri al luòc de ponch del solelh e lo trobèri se colcar dins una font escura prèp d'un pòble que me donèt l'autoritat.",
+    "Arribèri alara al luòc levant del solelh e trobèri un pòble sens abric d'aquò.",
+    "Arribèri entre doas barrèras de montanha e rescontrèri un pòble que podiá a pena comprene lo discors.",
+    "Me ofriguèron omenatge se voliái bastir una barrèra entre eles e Ya'juj e Ma'juj, mas diguèri que çò que mon Senhor m'establiguèt es melhor, e demandèri fòrça e fèrre.",
+    "Apilavi de fuèlhas de fèrre entre los falaises, aluquèri lo fuòc amb de soflet, e i versèri de coire fondut per far una barrèra que podián pas escalar o cavar."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui soi ieu?",
+      "options": [
+        "Jalut",
+        "Qarun",
+        "Abu Lahab",
+        "Namrud",
+        "Dhul-Qarnayn"
+      ],
+      "answer": "Dhul-Qarnayn"
+    },
+    "trial": {
+      "label": "Ensag/Eveniment",
+      "options": [
+        "Bastir una arca per subreviure a una granda inondacion",
+        "Bastir una barrèra per conténer Ya'juj e Ma'juj",
+        "Subreviure a èsser engolit per un grand peis",
+        "Partir la mar amb un baston per escapar a una armada",
+        "Èsser getat dins un fuòc que venguèt fresc e segur"
+      ],
+      "answer": "Bastir una barrèra per conténer Ya'juj e Ma'juj"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Una arca bastida de planchas e de claus",
+        "Un palais amb un solèr de veire",
+        "Un baston que venguèt una sèrp",
+        "Un vedèl d'aur fach de joièls",
+        "Fuèlhas de fèrre tancadas amb de coire fondut"
+      ],
+      "answer": "Fuèlhas de fèrre tancadas amb de coire fondut"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "La barrièra ten fins que la promessa d'Allah venga e es nivelada",
+        "Lo pòble se transformèt per aver trencat lo sabbat",
+        "La mar se barrèt suls perseguidors e s'afoguèron",
+        "L'armada d'elefants foguèt abatuda per d'aucèls amb de pèiras",
+        "Lo fuòc venguèt frescor e seguretat per l'òrdre d'Allah"
+      ],
+      "answer": "La barrièra ten fins que la promessa d'Allah venga e es nivelada"
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

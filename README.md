@@ -39,7 +39,7 @@ Opus chaptered audiobook player, encoder and editor with colored subtitles and f
 
 - download 43 demo fonts + two free foreign fonts or search for them to download on font websites
 - custom fonts can all be in one directory within various subdirectories, it recursively loads the fonts
-- ![customfonts.zip 20 MB](https://github.com/mrfragger/substitcher/raw/main/images/customfonts.zip)
+- ![customfonts.zip 19 MB](https://github.com/mrfragger/substitcher/raw/main/images/customfonts.zip)
 - in font panel set custom folder to this one and all fonts will be loaded
 - [177Studio](https://177studio.com) with 18 fonts
 - [Letterara Studio](https://letterarastudio.com) with 6 fonts

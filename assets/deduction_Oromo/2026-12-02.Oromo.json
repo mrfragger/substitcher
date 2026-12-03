@@ -1,0 +1,61 @@
+{
+  "title": "Waamicha Cirracha Bocame Keessa",
+  "intro": "Gammoojjii manneen dhagaa cirracha irratti bocaman keessatti sagalee kophaa ta’e tokko hawaasa guddachaa jiru gara Uumaa tokkootti deebisee waame. Dinqii jiraataa akka ragaatti imaanaa kan itti kenname lakkoofsi kun guyyoota hiree sadii keessatti galatni gara mormiitti akka jijjiiramu ilaaleera.",
+  "clues": [
+    "Ummata ogummaa fi of tuuluun gaara keessatti mana bocuuf Rabbiin na erge.",
+    "Ummanni koo Rabbiin tokkicha gabbaruu fi sanyiiwwan abbootii isaanii akka dhiisan waame.",
+    "Gaala dubaraa humna guddaa qabdu akka mallattoo ifa ta’etti fidee akka ishee hin miidhan akeekkachiise.",
+    "Dabareen ishee akka dhugdu itti himee miidhaan ishee tuquun adabbii akka fidu akeekkachiise.",
+    "Sabni koo ajaja cabsee fincila of tuulummaatiin gaala dubaraa hamstrung.",
+    "Guyyaa sadiif mana isaaniitti akka gammadan akeekkachiise, achiis dhohinsi cimaan namoota balleessan qabatee lubbuu malee ciisan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ani Eenyu?",
+      "options": [
+        "Nabi Hud",
+        "Nabi Shu'ayb",
+        "Nabi Ilyaas",
+        "Nabi Saalih",
+        "Nabi Luut"
+      ],
+      "answer": "Nabi Saalih"
+    },
+    "trial": {
+      "label": "Yaali/Taatee",
+      "options": [
+        "Haaluu fi hamstringing gaala dubaraa",
+        "Waaqolii tolfamoo cabsuuf ibidda boba'aa keessatti darbatamuu",
+        "Bakka ani hin jirretti re'ee warqee waaqeffachuu",
+        "Qurxummii guddaa galaana keessa jiruun liqimfamuu",
+        "Bishaan badiisaa guddaa sanarraa lubbuun hafuuf doonii ijaaruu"
+      ],
+      "answer": "Haaluu fi hamstringing gaala dubaraa"
+    },
+    "location": {
+      "label": "Qaama Ijoo",
+      "options": [
+        "Tulluu Siinaa gammoojjii keessa jiru",
+        "Masjiida Qulqulluu Makkaa",
+        "Gammoojjii qamalee",
+        "Laga Abbayyaa Gibxii",
+        "Al-Hijr, gammoojjii dhagaa mana dhagaa bocame"
+      ],
+      "answer": "Al-Hijr, gammoojjii dhagaa mana dhagaa bocame"
+    },
+    "outcome": {
+      "label": "Bu'aa",
+      "options": [
+        "Galaana addaan ba'e keessatti liqimfame",
+        "Dhohinsa cimaa fi kirkira lafaatiin barbadaa'e",
+        "Lubbuun gara samiitti ol kaafame",
+        "Sanbata cabsuuf gara hantuutaatti jijjiirame",
+        "Doonii irra taa'ee lolaa irraa baraare"
+      ],
+      "answer": "Dhohinsa cimaa fi kirkira lafaatiin barbadaa'e"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

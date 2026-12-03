@@ -1,0 +1,61 @@
+{
+  "title": "Temir va mis to'sig'i",
+  "intro": "Quyosh qorong'u suvlarga botib ketayotgandek tuyuladigan ulkan ufqni tasavvur qiling va undan uzoqda, ikkita baland tog 'tizmasi orasida umidsiz xalq himoya so'raydi. Har bir yo'ldan o'tish imkoniyatiga ega bo'lgan qudratli sayohatchi bu joyga yetib keladi va Alloh yo'lida hurmat va xizmat o'rtasida tanlov qilish imkoniyatiga ega bo'ladi.",
+  "clues": [
+    "Alloh menga yer yuzida vosita va yo'llar berdi va men bir yo'ldan yurdim.",
+    "Quyosh botadigan joyga yetib borganimda, uni menga tasarruf etilgan qavm yaqinidagi loyqa buloqda botayotganini ko'rdim.",
+    "Keyin men quyosh chiqayotgan joyga yetib bordim va undan panoh topa olmaydigan bir qavmni topdim.",
+    "Men ikkita togʻ toʻsigʻi orasiga yetib keldim va nutqni zoʻrgʻa tushunadigan bir odamga duch keldim.",
+    "Agar ular bilan Ya'juj va Ma'juj o'rtasida to'siq qursam, menga soliq taklif qilishdi. Lekin men Robbim meni joylashtirgan narsa yaxshiroq, dedim va mustahkamlik va temir so'radim.",
+    "Men jarliklar orasiga temir choyshablar uydim, bo'g'iqlar bilan olov yoqdim va ustiga eritilgan misni quyib, ular chiqa olmaydigan yoki qazib ololmaydigan to'siq yasadim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Jalut",
+        "Qorun",
+        "Abu Lahab",
+        "Namrud",
+        "Zulqarnayn"
+      ],
+      "answer": "Zulqarnayn"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Katta to'fondan omon qolish uchun kema qurish",
+        "Ya'juj va Ma'jujni to'sish uchun to'siq qurish",
+        "Katta baliq yutib yuborilishidan omon qolish",
+        "Qo'shindan qochish uchun dengizni tayoq bilan ikkiga bo'lish",
+        "Salqin va xavfsiz bo'lgan olovga tashlanmoqda"
+      ],
+      "answer": "Ya'juj va Ma'jujni to'sish uchun to'siq qurish"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Taxta va mixlardan qurilgan kema",
+        "Shisha polli saroy",
+        "Ilonga aylangan tayoq",
+        "Zargarlik buyumlaridan yasalgan oltin buzoq",
+        "Eritilgan mis bilan muhrlangan temir varaqlar"
+      ],
+      "answer": "Eritilgan mis bilan muhrlangan temir varaqlar"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Bu to'siq Allohning va'dasi kelguncha va u tekislanmaguncha saqlanib qoladi.",
+        "Odamlar shanba kunini buzgani uchun o'zgarib ketishdi",
+        "Dengiz ta'qibchilar ustidan yopildi va ular cho'kib ketishdi",
+        "Fil qo'shinini qushlar tosh bilan urib tushirdi",
+        "Allohning amri bilan olov salqinlik va xavfsizlikka aylandi."
+      ],
+      "answer": "Bu to'siq Allohning va'dasi kelguncha va u tekislanmaguncha saqlanib qoladi."
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

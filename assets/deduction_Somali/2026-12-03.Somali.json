@@ -1,0 +1,61 @@
+{
+  "title": "Caqabadda Birta iyo Naxaasta",
+  "intro": "Bal qiyaas cirka oo aad u ballaaran oo qorraxdu u muuqato inay ku degto biyo madow, meel fogna, oo u dhaxaysa laba buurood oo dhaadheer, dad quus ah ayaa baryaya badbaado. Socod xooggan oo awood u leh awood kasta oo uu ku maro waddo kasta ayaa yimid meeshan, isagoo wajahaya doorasho u dhaxaysa cashuurta iyo adeegga Alle dartiis.",
+  "clues": [
+    "Waxaa Alle i siiyay waddo iyo waddooyin dhulka ah, waxaana raacay waddo.",
+    "Waxaan gaaray meeshii qorraxdu ka dhacaysay, waxaana arkay iyadoo ku dhacaysa il mugdi ah oo u dhow dad la i siiyay awood.",
+    "Dabadeed waxaan gaaray meesha qorraxdu ka soo baxdo, waxaana helay dad aan hoy ka haysan.",
+    "Waxaan imid laba darbi oo buuro ah dhexdooda, waxaana la kulmay dad aan hadalka si fiican u fahmi karin.",
+    "Waxay ii soo bandhigeen duco haddii aan iyaga iyo Ya'juuj iyo Ma'juuj dhex dhigi lahaa, laakiin waxaan idhi waxa Rabbi igu dejiyay ayaa ka wanaagsan, waxaana weydiistay xoog iyo bir.",
+    "Waxaan dhagaxyada dhexdooda ku tuulay xaabo bir ah, dab ayaan ku shiday bullaacad, oo waxaan ku shubay naxaas dhalaalaysa si aan u sameeyo xayndaab aysan ka gudbi karin ama u qodi karin."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Jalut",
+        "Qaaruun",
+        "Abuu Lahab",
+        "Namrud",
+        "Dhul-Qarnayn"
+      ],
+      "answer": "Dhul-Qarnayn"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "Samaynta doon si aad uga badbaado daad weyn",
+        "Dhisidda xayndaab lagu xakameeyo Ya'juj iyo Ma'juj",
+        "Ka badbaaday in kalluun weyn liqo",
+        "Badda oo ul lagu qaybiyo si looga baxsado ciidan",
+        "In lagu tuuro dab qabow oo ammaan ah"
+      ],
+      "answer": "Dhisidda xayndaab lagu xakameeyo Ya'juj iyo Ma'juj"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Doon laga sameeyay looxyo iyo musmaarro",
+        "Qasri dabaq ah oo muraayad ah",
+        "Ul abeeso noqotay",
+        "Wub dahab ah oo laga sameeyay dahab",
+        "Go'yaal bir ah oo lagu shaabadeeyay naxaas la dhalaaliyay"
+      ],
+      "answer": "Go'yaal bir ah oo lagu shaabadeeyay naxaas la dhalaaliyay"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Caqabaddu way sii jirtaa ilaa ballanka Alle yimaado oo la simo.",
+        "Dadku waxay isu beddeleen jebinta Sabtida awgeed",
+        "Baddu waxay ku xidhnayd dadkii raacdaysnaa wayna qarqeen",
+        "Ciidanka maroodiga waxaa dhagaxyo ku dhuftay shimbiro.",
+        "Dabku wuxuu noqday qabow iyo badbaado amarka Alle."
+      ],
+      "answer": "Caqabadu way sii jirtaa ilaa ballanka Alle yimaado oo la simo."
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

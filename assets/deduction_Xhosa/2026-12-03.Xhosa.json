@@ -1,0 +1,61 @@
+{
+  "title": "Umqobo weNsimbi noCopper",
+  "intro": "Khawucinge ngombono omkhulu apho ilanga libonakala ngathi litshona emanzini amnyama, kwaye ngaphaya kwawo, phakathi kweentaba ezimbini eziphakamileyo, abantu abaphelelwe lithemba bacela ukhuseleko. Umhambi onamandla onamandla oxhotyiswe zizinto ezininzi kuzo zonke iindlela ufika kule ndawo, ejongene nokukhetha phakathi kokuhlonipha nokukhonza ngenxa ka-Allah.",
+  "clues": [
+    "UAllah wandinika iindlela neendlela phezu komhlaba, ndaza ndalandela indlela.",
+    "Ndafika apho ilanga litshona khona ndaza ndalifumana litshona emthonjeni omdaka kufutshane nabantu endandinikwe igunya phezu kwabo.",
+    "Emva koko ndafika kwindawo ephuma ilanga ndaza ndafumana abantu abangenandawo yokukhosela kulo.",
+    "Ndafika phakathi kwemiqobo emibini yeentaba ndaza ndadibana nabantu ababengaqondi kakuhle intetho.",
+    "Bandinika imbeko ukuba ndingakha umqobo phakathi kwabo noYa'juj noMa'juj, kodwa ndathi oko iNkosi yam yandimisa kuko kungcono, ndaza ndacela amandla nesinyithi.",
+    "Ndafaka amacwecwe esinyithi phakathi kweengxondorha, ndavutha umlilo ngeentsimbi, ndaza ndagalela ubhedu olunyibilikisiweyo phezu kwawo ukuze ndenze umqobo ababengenakukwazi ukuwukhwela okanye ukuwugqobhoza."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "IJalut",
+        "IQarun",
+        "U-Abu Lahab",
+        "INamrud",
+        "Dhul-Qarnayn"
+      ],
+      "answer": "Dhul-Qarnayn"
+    },
+    "trial": {
+      "label": "Uvavanyo/Isiganeko",
+      "options": [
+        "Ukwakha umkhombe ukuze usinde kumkhukula omkhulu",
+        "Ukwakha umqobo wokuthintela uYa'juj kunye noMa'juj",
+        "Ukusinda ekuginyweni yintlanzi enkulu",
+        "Ukwahlula ulwandle ngentonga ukuze abaleke umkhosi",
+        "Ukuphoswa emlilweni owaba shushu kwaye ukhuselekile"
+      ],
+      "answer": "Ukwakha umqobo wokuthintela uYa'juj kunye noMa'juj"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "Umkhombe owakhiwe ngamaplanga nezikhonkwane",
+        "Ibhotwe elinomgangatho weglasi",
+        "Intonga eyaba yinyoka",
+        "Ithole legolide elenziwe ngezinto zokuhombisa",
+        "Amashiti entsimbi atywinwe ngobhedu olunyibilikisiweyo"
+      ],
+      "answer": "Amashiti entsimbi atywinwe ngobhedu olunyibilikisiweyo"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "Umqobo uyahlala ukho de kufike isithembiso sika-Allah size sibekwe",
+        "Abantu baguquka ngenxa yokuphula iSabatha",
+        "Ulwandle lwabagubungela abo babebasukela baza batshona",
+        "Umkhosi weendlovu wabethwa ziintaka ngamatye",
+        "Umlilo waba yindawo epholileyo nekhuselekileyo ngomyalelo ka-Allah"
+      ],
+      "answer": "Umqobo uyahlala ukho de kufike isithembiso sika-Allah size sibekwe"
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

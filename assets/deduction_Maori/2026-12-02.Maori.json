@@ -1,0 +1,61 @@
+{
+  "title": "Te Kaikaranga i waenganui i ngā pari whakairo",
+  "intro": "I roto i te awaawa o ngā whare kōhatu i keria ki ngā pari, ka karangahia e te reo takitahi te hapori whai rawa kia hoki ki te Kaihanga kotahi. I tukua mai he merekara ora hei tohu, ka mātakitaki tēnei tangata i te hurihanga o te whakawhetai hei whakakeke i roto i ngā rā e toru.",
+  "clues": [
+    "I tonoa ahau e Allah ki tētahi iwi nāna i whakairo ngā whare ki ngā maunga me te pūkenga me te whakapehapeha.",
+    "I karanga ahau i tōku iwi kia karakia ki a Allah anake, kia whakarērea hoki ngā whakapakoko a ō rātou tūpuna.",
+    "I kawea mai e ahau tētahi kamera uha nui hei tohu mārama, ā, i whakatūpato atu ahau i a rātou kia kaua e pā kino ki a ia.",
+    "I mea atu ahau kia tukua ia kia inu i a ia anō, ā, i whakatūpato ahau he whiu te pā kino ki a ia.",
+    "I whakakeke taku iwi ki te whakahau, ā, i whakangote ratou i te kamera uha i roto i te whakapehapeha.",
+    "I whakatūpato ahau i a rātou kia noho pai ki ō rātou kāinga mō ngā rā e toru, kātahi ka pā te hau nui ki te hunga hara, ā, takoto mate ana rātou."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Poropiti a Hūta",
+        "Poropiti Shu'ayb",
+        "Poropiti a Iria",
+        "Poropiti Salih",
+        "Poropiti Ruta"
+      ],
+      "answer": "Poropiti Salih"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te whakakorekore me te whakawhāiti i te kamera uha",
+        "Te maka ki roto i te ahi mura hei wawahi i ngā whakapakoko",
+        "Te karakia ki te kuao kau koura i ahau e ngaro ana",
+        "Te horomia e te ika nui o te moana",
+        "Te hanga i tētahi āka hei oranga mō te waipuke nui"
+      ],
+      "answer": "Te whakakorekore me te whakawhāiti i te kamera uha"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "Maunga Hinai i te koraha",
+        "Te Whare Karakia Tapu i Meka",
+        "Te awaawa o ngā pōpokorua",
+        "Te awa o te Nile o Ihipa",
+        "Al-Hijr, te awaawa toka o ngā whare kōhatu whakairo"
+      ],
+      "answer": "Al-Hijr, te awaawa toka o ngā whare kōhatu whakairo"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I toremi i te moana kua wehea",
+        "I whakangaromia e te pahūtanga nui me te rū whenua",
+        "I whakaarahia ora ki te rangi",
+        "I hurihia hei makimaki mō te takahi i te Hāpati",
+        "I whakaorangia i runga i te āka i te waipuke"
+      ],
+      "answer": "I whakangaromia e te pahūtanga nui me te rū whenua"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Mpigaji Simu Miongoni mwa Miamba Iliyochongwa",
+  "intro": "Katika bonde la nyumba za mawe zilizochongwa kwenye miamba, sauti moja iliita jamii inayostawi irudi kwa Muumba mmoja. Akiwa amekabidhiwa muujiza ulio hai kama uthibitisho, mtu huyu aliona shukrani ikigeuka kuwa uasi katika siku tatu za mwisho.",
+  "clues": [
+    "Nilitumwa na Mwenyezi Mungu kwa watu waliochonga nyumba milimani kwa ustadi na fahari.",
+    "Niliwaita watu wangu wamuabudu Mwenyezi Mungu pekee na kuachana na sanamu za mababu zao.",
+    "Niliwaletea ngamia jike mkubwa kama ishara iliyo wazi na nikawaonya wasimdhuru.",
+    "Niliwaambia wamruhusu anywe kwa zamu yake na nikamuonya kwamba kumgusa kwa madhara kungeleta adhabu.",
+    "Watu wangu walikataa amri na wakamkata ngamia jike mishipa kwa uasi wa kiburi.",
+    "Niliwaonya wafurahie nyumba zao kwa siku tatu, kisha mlipuko mkubwa ukawapata wahalifu na wakalala bila uhai."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Nabii Hud",
+        "Nabii Shu'ayb",
+        "Nabii Ilyas",
+        "Nabii Salih",
+        "Nabii Lut"
+      ],
+      "answer": "Nabii Salih"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Kukataliwa na kupigwa kwa ngamia jike",
+        "Kutupwa kwenye moto unaowaka kwa kuvunja sanamu",
+        "Kuabudu ndama wa dhahabu nikiwa sipo",
+        "Kumezwa na samaki mkubwa baharini",
+        "Kujenga safina ili kuokoka gharika kuu"
+      ],
+      "answer": "Kukataliwa na kupigwa kwa ngamia jike"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Mlima Sinai jangwani",
+        "Msikiti Mtakatifu huko Makka",
+        "Bonde la mchwa",
+        "Mto Nile wa Misri",
+        "Al-Hijr, bonde la miamba la nyumba za mawe zilizochongwa"
+      ],
+      "answer": "Al-Hijr, bonde la miamba la nyumba za mawe zilizochongwa"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Kuzama katika bahari iliyogawanyika",
+        "Kuharibiwa na mlipuko mkubwa na tetemeko la ardhi",
+        "Alifufuliwa akiwa hai hadi mbinguni",
+        "Alibadilishwa kuwa nyani kwa kuvunja Sabato",
+        "Aliokolewa ndani ya safina kutokana na mafuriko"
+      ],
+      "answer": "Kuharibiwa na mlipuko mkubwa na tetemeko la ardhi"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

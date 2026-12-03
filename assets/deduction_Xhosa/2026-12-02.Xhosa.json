@@ -1,0 +1,61 @@
+{
+  "title": "Umbizi Phakathi Kwamatye Aqingqiweyo",
+  "intro": "Kwintlambo yezindlu zamatye eziqingqwe kwiingxondorha, ilizwi elilodwa labiza uluntu oluchumayo ukuba lubuyele kuMdali omnye. Enikwe ummangaliso ophilayo njengobungqina, lo mntu wabukela umbulelo uguquka waba kukungathobeli kwiintsuku ezintathu ezinesiphelo.",
+  "clues": [
+    "Ndathunywa nguAllah kubantu abaqopha izindlu ezintabeni ngobuchule nangokuzingca.",
+    "Ndibize abantu bam ukuba banqule uAllah yedwa baze balahle izithixo zookhokho babo.",
+    "Ndibaphathele inkamela enkulu yenkamela njengomqondiso ocacileyo, ndabalumkisa ukuba bangayilimazi.",
+    "Ndibaxelele ukuba mabamvumele asele ngexesha lakhe, ndaza ndabalumkisa ukuba ukumchukumisa ngokumenzakalisa kuya kuzisa isohlwayo.",
+    "Abantu bam bawutyeshele umyalelo baza bayinqumla imisipha inkamela ngokuvukela ngokuzikhukhumeza.",
+    "Ndabalumkisa ukuba bayonwabele amakhaya abo iintsuku ezintathu, emva koko kwabakho uqhushumbo olukhulu, baza balala bengenabomi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "Umprofeti uHud",
+        "Umprofeti uShu'ayb",
+        "Umprofeti uIlyas",
+        "Umprofeti uSalih",
+        "Umprofeti uLut"
+      ],
+      "answer": "Umprofeti uSalih"
+    },
+    "trial": {
+      "label": "Uvavanyo/Isiganeko",
+      "options": [
+        "Ukukhanyela nokubetheka kwenkamela yenkamela",
+        "Ukuphoswa emlilweni ovuthayo ngenxa yokuqhekeza izithixo",
+        "Ndinqula ithole legolide ndingekho",
+        "Ukuginywa yintlanzi enkulu elwandle",
+        "Ukwakha umkhombe ukuze usinde kumkhukula omkhulu"
+      ],
+      "answer": "Ukukhanyela nokubetheka kwenkamela yenkamela"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "INtaba yeSinayi entlango",
+        "I-Mosque Engcwele eMecca",
+        "Intlambo yeembovane",
+        "UMlambo iNayile waseYiputa",
+        "I-Al-Hijr, intlambo enamatye enezindlu zamatye aqingqiweyo"
+      ],
+      "answer": "I-Al-Hijr, intlambo enamatye enezindlu zamatye aqingqiweyo"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "Nditshonile elwandle oluqhekekileyo",
+        "Itshatyalaliswe kukuqhuma okukhulu kunye nenyikima",
+        "Uvuselwe ezulwini ephila",
+        "Waguqulwa waba ziinkawu ngenxa yokuphula iSabatha",
+        "Wasindiswa emkhombeni kwisikhukula"
+      ],
+      "answer": "Itshatyalaliswe kukuqhuma okukhulu kunye nenyikima"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

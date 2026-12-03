@@ -1,0 +1,61 @@
+{
+  "title": "Den som ringer blant de utskårne klippene",
+  "intro": "I en dal med steinhus hugget inn i klippene, kalte en enslig stemme et blomstrende samfunn tilbake til én Skaper. Betrodd et levende mirakel som bevis, så denne skikkelsen takknemlighet bli til trass i løpet av tre skjebnesvangre dager.",
+  "clues": [
+    "Jeg ble sendt av Allah til et folk som hugget hus inn i fjellene med dyktighet og stolthet.",
+    "Jeg kalte mitt folk til å tilbe Allah alene og forlate sine forfedres avguder.",
+    "Jeg brakte dem en mektig hunnkamel som et klart tegn og advarte dem mot å skade henne.",
+    "Jeg ba dem om å la henne drikke i sin tur, og advarte dem om at det ville føre til straff å berøre henne med skade.",
+    "Mitt folk trosset kommandoen og lenket hunnkamelen i arrogant opprør.",
+    "Jeg advarte dem om å nyte hjemmene sine i tre dager, så grep en mektig vind de urettferdige, og de lå der livløse."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Profeten Hud",
+        "Profeten Shu'ayb",
+        "Profeten Ilyas",
+        "Profeten Salih",
+        "Profeten Lut"
+      ],
+      "answer": "Profeten Salih"
+    },
+    "trial": {
+      "label": "Prøve/arrangement",
+      "options": [
+        "Fornektelsen og hamstringen av hunnkamelen",
+        "Å bli kastet i en flammende ild for å ha knust avguder",
+        "Tilber gullkalven i mitt fravær",
+        "Å bli slukt av den store fisken i havet",
+        "Å bygge en ark for å overleve den store flommen"
+      ],
+      "answer": "Fornektelsen og hamstringen av hunnkamelen"
+    },
+    "location": {
+      "label": "Nøkkelelement",
+      "options": [
+        "Sinai-fjellet i ørkenen",
+        "Den hellige moskeen i Mekka",
+        "Maurenes dal",
+        "Nilen i Egypt",
+        "Al-Hijr, den steinete dalen med utskårne steinhus"
+      ],
+      "answer": "Al-Hijr, den steinete dalen med utskårne steinhus"
+    },
+    "outcome": {
+      "label": "Utfall",
+      "options": [
+        "Druknet i det delte havet",
+        "Ødelagt av et kraftig jordskjelv og eksplosjon",
+        "Levende oppreist til himmelen",
+        "Forvandlet til aper for å bryte sabbaten",
+        "Reddet fra flommen om bord på arken"
+      ],
+      "answer": "Ødelagt av et kraftig jordskjelv og eksplosjon"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

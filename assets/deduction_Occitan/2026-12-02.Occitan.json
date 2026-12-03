@@ -1,0 +1,61 @@
+{
+  "title": "Lo cridant d'entre los bauces talhats",
+  "intro": "Dins una val d'ostals de pèira talhats dins de falaises, una votz sola cridèt una societat prospèra de retorn a un sol Creator. Confiada d'un miracle vivent coma pròva, aquela figura vegèt la gratitud virar en desfís en tres jorns fatals.",
+  "clues": [
+    "Foguèri mandat per Allah a un pòble que talhèt d'ostals dins las montanhas amb destresa e fiertat.",
+    "Cridèri mon pòble a adorar Allah sol e a abandonar las idòlas de lors aujòls.",
+    "Lor portèri una camèla poderosa coma signe clar e los avertiguèri de li far pas mal.",
+    "Lor diguèri de la daissar beure a son torn e avertiguèri que la tocar de mal portariá de castig.",
+    "Mon pòble desfièt lo comandament e s'escampèt la camèla dins una rebellion arroganta.",
+    "Los avertiguèri de gaudir de lors ostals pendent tres jorns, puèi una fòrta explosion prenguèt los malfactors e jaguèron sens vida."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui soi ieu?",
+      "options": [
+        "Profèta Hud",
+        "Profèta Shu'ayb",
+        "Lo profèta Ilyas",
+        "Profèta Salih",
+        "Lo profèta Lut"
+      ],
+      "answer": "Profèta Salih"
+    },
+    "trial": {
+      "label": "Ensag/Eveniment",
+      "options": [
+        "La negacion e l'isquiotibial de la camèla",
+        "Èsser getat dins un fuòc ardent per trencar d'idòlas",
+        "Adorant lo vedèl d'aur en mon abséncia",
+        "Èsser engolit pels grands peisses dins la mar",
+        "Bastir una arca per subreviure al grand inondacion"
+      ],
+      "answer": "La negacion e l'isquiotibialitat de la camèla"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Lo mont Sinai dins lo desèrt",
+        "La Mosqueta Sagrada a La Mèca",
+        "La val de las formigas",
+        "Lo riu Nil d'Egipte",
+        "Al-Hijr, la vallée rocheuse des maisons en pierre taillées"
+      ],
+      "answer": "Al-Hijr, la vallée rocheuse des maisons en pierre taillées"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Afogats dins la mar separada",
+        "Destruch per un poderós esclat e un tèrratrem",
+        "Levat viu als cèls",
+        "Transformats en simis per trencar lo sabbat",
+        "Salvat a bòrd de l'arca de l'inondacion"
+      ],
+      "answer": "Destruch per un poderós esclat e un tèrratrem"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

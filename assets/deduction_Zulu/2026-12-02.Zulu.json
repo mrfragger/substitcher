@@ -1,0 +1,61 @@
+{
+  "title": "Ummemezeli Phakathi Kwamadwala Aqoshiwe",
+  "intro": "Esigodini sezindlu zamatshe eziqoshwe emaweni, izwi elilodwa labiza umphakathi ochumayo ukuba ubuyele kuMdali oyedwa. Ephathiswe isimangaliso esiphilayo njengobufakazi, lo muntu wabuka ukubonga kuphenduka ukungalaleli ezinsukwini ezintathu zenhlekelele.",
+  "clues": [
+    "Ngathunyelwa ngu-Allah kubantu abaqopha izindlu ezintabeni ngobuchule nangokuziqhenya.",
+    "Ngabiza abantu bami ukuba bakhonze u-Allah kuphela futhi balahle izithixo zokhokho babo.",
+    "Ngibalethele ikamela lensikazi elikhulu njengesibonakaliso esicacile futhi ngabaxwayisa ukuthi bangalimazi.",
+    "Ngabatshela ukuthi bamvumele aphuze ngesikhathi sakhe futhi ngabaxwayisa ngokuthi ukumthinta ngokumlimaza kuzoletha isijeziso.",
+    "Abantu bami abawulalelanga umyalo futhi banquma ikamela eliyisifazane ngokuvukela okuqhoshayo.",
+    "Ngabaxwayisa ukuba bajabulele amakhaya abo izinsuku ezintathu, kwabe sekuqhuma ukuqhuma okukhulu kwabamba abenzi bobubi balala bengenampilo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ngingubani mina?",
+      "options": [
+        "Umprofethi uHud",
+        "Umprofethi uShu'ayb",
+        "Umprofethi u-Ilyas",
+        "Umprofethi uSalih",
+        "Umprofethi uLut"
+      ],
+      "answer": "Umprofethi uSalih"
+    },
+    "trial": {
+      "label": "Isivivinyo/Umcimbi",
+      "options": [
+        "Ukuphika nokushaywa kwekamela lensikazi",
+        "Ukuphonswa emlilweni ovuthayo ngenxa yokuphula izithombe",
+        "Ukukhulekela ithole legolide ngingekho",
+        "Ukugwinywa yinhlanzi enkulu olwandle",
+        "Ukwakha umkhumbi ukuze usinde kuzamcolo omkhulu"
+      ],
+      "answer": "Ukuphika nokushaywa kwekamela lensikazi"
+    },
+    "location": {
+      "label": "Isici Esiyinhloko",
+      "options": [
+        "INtaba iSinayi ehlane",
+        "I-Mosque Engcwele eMecca",
+        "Isigodi sezintuthwane",
+        "UMfula iNayile waseGibhithe",
+        "I-Al-Hijr, isigodi esinamatshe esinezindlu zamatshe eziqoshiwe"
+      ],
+      "answer": "I-Al-Hijr, isigodi esinamatshe esinezindlu zamatshe eziqoshiwe"
+    },
+    "outcome": {
+      "label": "Umphumela",
+      "options": [
+        "Ngicwile olwandle oluhlukanisiwe",
+        "Wabhujiswa ukuqhuma okukhulu nokuzamazama komhlaba",
+        "Wavuselwa ezulwini ephila",
+        "Waguqulwa waba yizinkawu ngenxa yokwephula iSabatha",
+        "Wasindiswa emkhunjini kusukela kuzamcolo"
+      ],
+      "answer": "Wabhujiswa ukuqhuma okukhulu nokuzamazama komhlaba"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

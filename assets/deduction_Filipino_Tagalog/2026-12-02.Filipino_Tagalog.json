@@ -1,0 +1,61 @@
+{
+  "title": "Ang Tumatawag sa Gitna ng mga Ukit na Bangin",
+  "intro": "Sa isang lambak ng mga tahanang bato na inukit sa mga bangin, isang nag-iisang tinig ang nananawagan sa isang maunlad na lipunan pabalik sa iisang Lumikha. Pinagkatiwalaan ng isang buhay na himala bilang patunay, nasaksihan ng pigurang ito ang pasasalamat na nauwi sa pagsuway sa loob ng tatlong malagim na araw.",
+  "clues": [
+    "Ako ay isinugo ni Allah sa isang bayang umukit ng mga bahay sa mga bundok nang may kasanayan at pagmamalaki.",
+    "Nanawagan ako sa aking mga kababayan na sambahin lamang si Allah at talikuran ang mga diyus-diyusan ng kanilang mga ninuno.",
+    "Dinalhan ko sila ng isang makapangyarihang kamelyong babae bilang isang malinaw na tanda at binalaan ko sila na huwag itong saktan.",
+    "Sinabihan ko sila na hayaan siyang uminom at nagbabala na ang paghawak sa kanya nang may pananakit ay may kaakibat na parusa.",
+    "Sinuway ng aking bayan ang utos at pinigilan ang babaeng kamelyo dahil sa mayabang na paghihimagsik.",
+    "Binalaan ko sila na magsaya sa kanilang mga tahanan sa loob ng tatlong araw, pagkatapos ay isang malakas na pagsabog ang bumalot sa mga gumagawa ng masama at sila ay nabuwal na walang buhay."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Sino Ako?",
+      "options": [
+        "Propeta Hud",
+        "Propeta Shu'ayb",
+        "Propeta Ilyas",
+        "Propeta Salih",
+        "Propeta Lut"
+      ],
+      "answer": "Propeta Salih"
+    },
+    "trial": {
+      "label": "Pagsubok/Kaganapan",
+      "options": [
+        "Ang pagtanggi at pagpipigil sa babaeng kamelyo",
+        "Itinapon sa nagliliyab na apoy dahil sa pagdurog sa mga idolo",
+        "Ang pagsamba sa ginintuang guya habang wala ako",
+        "Nilunok ng malalaking isda sa dagat",
+        "Paggawa ng arka upang makaligtas sa malaking baha"
+      ],
+      "answer": "Ang pagtanggi at pagpipigil sa babaeng kamelyo"
+    },
+    "location": {
+      "label": "Pangunahing Elemento",
+      "options": [
+        "Bundok Sinai sa disyerto",
+        "Ang Sagradong Moske sa Mecca",
+        "Ang lambak ng mga langgam",
+        "Ang Ilog Nilo ng Ehipto",
+        "Al-Hijr, ang mabatong lambak ng mga inukit na bahay na bato"
+      ],
+      "answer": "Al-Hijr, ang mabatong lambak ng mga inukit na bahay na bato"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Nalunod sa hating dagat",
+        "Nawasak ng isang malakas na pagsabog at lindol",
+        "Binuhay na buhay sa kalangitan",
+        "Naging mga unggoy dahil sa paglabag sa Sabbath",
+        "Naligtas sa baha sakay ng arka"
+      ],
+      "answer": "Nawasak ng isang malakas na pagsabog at lindol"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

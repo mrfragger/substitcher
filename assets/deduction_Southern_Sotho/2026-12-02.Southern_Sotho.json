@@ -1,0 +1,61 @@
+{
+  "title": "Moletsi Har'a Mafika a Betliloeng",
+  "intro": "Phuleng ea matlo a majoe a betliloeng mafikeng, lentsoe le le leng le ile la bitsa sechaba se atlehileng ho 'Mōpi a le mong. A filoe mohlolo o phelang e le bopaki, motho enoa o ile a shebella teboho e fetoha ho se mamele ka matsatsi a mararo a bohlokoa.",
+  "clues": [
+    "Ke rometsoe ke Allah ho batho ba betlileng matlo lithabeng ka tsebo le boikhohomoso.",
+    "Ke ile ka bitsa batho ba ka ho rapela Allah a le mong le ho lahla litšoantšo tsa baholo-holo ba bona.",
+    "Ke ba tliselitse kamele e tšehali e matla e le pontšo e hlakileng 'me ka ba lemosa hore ba se ke ba e ntša kotsi.",
+    "Ke ile ka ba bolella hore ba mo lumelle ho noa ka nako ea hae 'me ka ba lemosa hore ho mo ama ka kotsi ho tla tlisa kotlo.",
+    "Batho ba ka ba ile ba hana taelo mme ba kgaola kamele e tshehadi mesifa ka borabele bo ikhohomosang.",
+    "Ke ile ka ba lemosa hore ba thabele matlo a bona ka matsatsi a mararo, eaba ho phatloha ho matla ho tšoara bafosi 'me ba robala ba se na bophelo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke mang?",
+      "options": [
+        "Moprofeta Hud",
+        "Moprofeta Shu'ayb",
+        "Moprofeta Ilyas",
+        "Moprofeta Salih",
+        "Moprofeta Lute"
+      ],
+      "answer": "Moprofeta Salih"
+    },
+    "trial": {
+      "label": "Nyeoe/Ketsahalo",
+      "options": [
+        "Ho latola le ho longoa ha kamele e tšehali",
+        "Ho lahleloa mollong o tukang ka lebaka la ho roba litšoantšo tse rapeloang",
+        "Ho rapela namane ea khauta ha ke le sieo",
+        "Ho metsoa ke tlhapi e kgolo lewatleng",
+        "Ho haha ​​​​areka ho pholoha moroallo o moholo"
+      ],
+      "answer": "Ho latola le ho longoa ha kamele e tšehali"
+    },
+    "location": {
+      "label": "Karolo ea Bohlokoa",
+      "options": [
+        "Thaba ea Sinai lefeelleng",
+        "Mosque e Halalelang Mecca",
+        "Phula ea bohloa",
+        "Noka ea Nile ea Egepeta",
+        "Al-Hijr, phula e majoe ea matlo a majoe a betliloeng"
+      ],
+      "answer": "Al-Hijr, phula e majoe ea matlo a majoe a betliloeng"
+    },
+    "outcome": {
+      "label": "Sephetho",
+      "options": [
+        "Ho khangoa ke metsi leoatleng le arohaneng",
+        "E sentsoe ke ho phatloha ho matla le tšisinyeho ea lefatše",
+        "Ho tsosetsoa leholimong ba phela",
+        "A fetoloa litšoene ka lebaka la ho roba Sabatha",
+        "O ile a pholosoa ka arekeng moroallong"
+      ],
+      "answer": "E sentsoe ke ho phatloha ho matla le tšisinyeho ea lefatše"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

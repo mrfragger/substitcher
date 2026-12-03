@@ -1,0 +1,61 @@
+{
+  "title": "A vas és réz gátja",
+  "intro": "Képzelj el egy hatalmas horizontot, ahol a nap sötét vízbe merülni látszik, és messze azon túl, két magas hegylánc között egy kétségbeesett nép könyörög védelemért. Egy hatalmas utazó, akinek minden útra lehetősége van, megérkezik erre a helyre, és választania kell a sarc és az Allahért végzett szolgálat között.",
+  "clues": [
+    "Allah eszközöket és ösvényeket adott nekem a földön, és én egy utat követtem.",
+    "Elértem a nap lenyugvóhelyét, és egy zavaros forrásban találtam lenyugodni egy olyan nép közelében, amely felett hatalmat kaptam.",
+    "Aztán elértem a napfelkelte helyét, és egy olyan népre bukkantam, amelyik nem tudott menedéket találni előle.",
+    "Két hegyi akadály közé érkeztem, és olyan emberekkel találkoztam, akik alig értették a beszédet.",
+    "Adót ajánlottak fel, ha gátat emelek közéjük és Ya’juj, valamint Ma’juj közé, de én azt mondtam, hogy amiben az Úr engem megalapozott, az jobb, és erőt és vasat kértem.",
+    "Vaslemezeket halmoztam a sziklák közé, fújtatóval tüzet gyújtottam, és olvasztott rezet öntöttem rá, hogy olyan gátat képezzek, amelyen nem tudtak átmászni vagy áttörni."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Jalut",
+        "Qarun",
+        "Abu Laháb",
+        "Namrud",
+        "Dhul-Qarnayn"
+      ],
+      "answer": "Dhul-Qarnayn"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Bárkaépítés egy nagy özönvíz túlélésére",
+        "Gát építése Ya'juj és Ma'juj elszigetelésére",
+        "Túlélni, miután egy nagy hal lenyelte",
+        "A tenger kettéválasztása egy bottal, hogy elmeneküljön a sereg elől",
+        "Egy hűvös és biztonságos tűzbe dobva"
+      ],
+      "answer": "Gát építése Ya'juj és Ma'juj elszigetelésére"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "Deszkákból és szögekből épített bárka",
+        "Egy palota üvegpadlóval",
+        "Egy bot, ami kígyóvá változott",
+        "Ékszerből készült aranyborjú",
+        "Olvadt rézzel lezárt vaslemezek"
+      ],
+      "answer": "Olvadt rézzel lezárt vaslemezek"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "A gát addig tart, amíg Allah ígérete be nem következik, és le nem rombolják.",
+        "Az emberek átalakultak, mert megszegték a szombatot",
+        "A tenger bezárult az üldözők felett, és megfulladtak",
+        "Madarak kövekkel verték le az elefánthadsereget",
+        "A tűz Allah parancsára hűvössé és biztonsággá vált"
+      ],
+      "answer": "A gát addig tart, amíg Allah ígérete be nem következik, és le nem rombolják."
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

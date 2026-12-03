@@ -1,0 +1,61 @@
+{
+  "title": "Dzelzs un vara barjera",
+  "intro": "Iztēlojieties plašu apvārsni, kur saule, šķiet, grimst tumšos ūdeņos, un tālu aiz tā, starp divām augstkalnu grēdām, izmisusi tauta lūdz aizsardzību. Varens ceļotājs, kuram ir līdzekļi pār katru ceļu, ierodas šajā vietā, saskaroties ar izvēli starp cieņu un kalpošanu Allāha vārdā.",
+  "clues": [
+    "Allāhs man deva līdzekļus un ceļus pa zemi, un es sekoju noteiktam ceļam.",
+    "Es sasniedzu saules rietuma vietu un atradu to rietam duļķainā avotā netālu no tautas, pār kuru man bija dota vara.",
+    "Tad es sasniedzu saules lēkta vietu un atradu cilvēkus, kuriem nebija no tās patvēruma.",
+    "Es nonācu starp diviem kalnu šķēršļiem un satiku cilvēkus, kuri tik tikko spēja saprast runu.",
+    "Viņi man piedāvāja nodevas, ja es uzcelšu barjeru starp viņiem un Jadžuju un Madžuju, bet es teicu, ka tas, ko mans Kungs mani iedibināja, ir labāks, un lūdzu spēku un dzelzi.",
+    "Es saliku dzelzs loksnes starp klintīm, ar plēšām iekurināju uguni un pārlēju to ar izkausētu varu, lai izveidotu barjeru, pa kuru viņi nevarētu ne pārkāpt, ne izrakties."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Džaluta",
+        "Koruns",
+        "Abu Lahābs",
+        "Namrud",
+        "Dhul-Qarnayn"
+      ],
+      "answer": "Dhul-Qarnayn"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Šķirsta būvēšana, lai pārdzīvotu lielus plūdus",
+        "Barjeras būvniecība, lai ierobežotu Jadžu un Madžu",
+        "Izdzīvošana pēc lielas zivs norīšanas",
+        "Šķirt jūru ar nūju, lai izbēgtu no armijas",
+        "Iemests ugunī, kas kļuva vēsa un droša"
+      ],
+      "answer": "Barjeras būvniecība, lai ierobežotu Jadžu un Madžu"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "No dēļiem un naglām celta šķirsta",
+        "Pils ar stikla grīdu",
+        "Persona, kas pārvērtās par čūsku",
+        "Zelta teļš, kas izgatavots no rotaslietām",
+        "Dzelzs loksnes, kas noslēgtas ar izkausētu varu"
+      ],
+      "answer": "Dzelzs loksnes, kas noslēgtas ar izkausētu varu"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Barjera turas, līdz piepildās Allāha solījums un tā tiek nolīdzināta.",
+        "Cilvēki tika pārveidoti par sabata pārkāpšanu",
+        "Jūra aizvērās pār vajātājiem, un viņi noslīka",
+        "Ziloņu armiju putni notrieca ar akmeņiem",
+        "Pēc Allāha pavēles uguns kļuva par vēsumu un drošību"
+      ],
+      "answer": "Barjera turas, līdz piepildās Allāha solījums un tā tiek nolīdzināta."
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

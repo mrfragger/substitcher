@@ -1,0 +1,61 @@
+{
+  "title": "Chipingamupinyi cheSimbi neMhangura",
+  "intro": "Fungidzira denga guru apo zuva rinoita seriri kunyura mumvura ine rima, uye kure kure, pakati pemakomo maviri marefu, vanhu vakapererwa netariro vanokumbira dziviriro. Mufambi ane simba ane simba pamusoro penzira dzese anosvika panzvimbo iyi, akatarisana nesarudzo pakati pemutero nekushandira Mwari.",
+  "clues": [
+    "Ndakapihwa nzira dzekufamba nadzo panyika naAllah, uye ndakatevera nzira.",
+    "Ndakasvika pakuvira kwezuva ndikaona richinyura muchitubu chine rima pedyo nevanhu vandakapihwa simba pamusoro pavo.",
+    "Ndakabva ndasvika panzvimbo yekubuda kwezuva ndikawana vanhu vasina pekuvanda kubva mariri.",
+    "Ndakasvika pakati pemiganhu miviri yemakomo ndikasangana nevanhu vaisanyatsonzwisisa mutauro.",
+    "Vakandipa rukudzo kana ndikavaka chipingamupinyi pakati pavo naYa'juj naMa'juj, asi ndakati izvo Ishe wangu vakandisimbisa mazviri zviri nani, ndikakumbira simba nesimbi.",
+    "Ndakaunganidza machira esimbi pakati pematombo, ndikabatidza moto nemvuto, ndikadurura mhangura yakanyungudutswa pamusoro payo kuti ndiite chipingamupinyi chavaisagona kukwira kana kuchera."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Jalut",
+        "Qarun",
+        "Abu Lahab",
+        "Namrud",
+        "Dhul-Qarnayn"
+      ],
+      "answer": "Dhul-Qarnayn"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Kuvaka areka kuti ipone mafashamo makuru",
+        "Kuvaka chipingamupinyi chekudzora Ya'juj naMa'juj",
+        "Kupona kumedzwa nehove huru",
+        "Kuparadzanisa gungwa netsvimbo kuti atize hondo",
+        "Kukandwa mumoto wakava unotonhorera uye wakachengeteka"
+      ],
+      "answer": "Kuvaka chipingamupinyi chekudzora Ya'juj naMa'juj"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Areka yakavakwa nemapuranga nezvipikiri",
+        "Imba yamambo ine pasi regirazi",
+        "Tsvimbo yakazova nyoka",
+        "Mhuru yegoridhe yakagadzirwa nezvishongo",
+        "Machira esimbi akavharwa nemhangura yakanyungudutswa"
+      ],
+      "answer": "Machira esimbi akavharwa nemhangura yakanyungudutswa"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Chidziviriro chinomira kusvika chipikirwa chaAllah chasvika uye chaderedzwa",
+        "Vanhu vakashanduka nekuda kwekutyora Sabata",
+        "Gungwa rakafukidza vaivatevera ndokunyura",
+        "Hondo yenzou yakarohwa neshiri nematombo",
+        "Moto wakava kutonhora uye kuchengetedzeka nekuda kwemurairo waAllah"
+      ],
+      "answer": "Chidziviriro chinomira kusvika chipikirwa chaAllah chasvika uye chaderedzwa"
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

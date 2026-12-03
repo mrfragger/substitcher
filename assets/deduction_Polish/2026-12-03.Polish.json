@@ -1,0 +1,61 @@
+{
+  "title": "Bariera żelaza i miedzi",
+  "intro": "Wyobraź sobie rozległy horyzont, gdzie słońce zdaje się tonąć w ciemnych wodach, a daleko poza nim, pomiędzy dwoma strzelistymi pasmami górskimi, zdesperowany lud błaga o ochronę. Potężny wędrowiec, wyposażony w środki na każdą drogę, dociera do tego miejsca, stając przed wyborem między hołdem a służbą dla Allaha.",
+  "clues": [
+    "Bóg dał mi środki i ścieżki na ziemi, a ja podążałem drogą.",
+    "Dotarłem do miejsca, gdzie zachodziło słońce, i zobaczyłem, że zachodziło w mętnym źródle w pobliżu ludu, nad którym powierzono mi władzę.",
+    "Następnie dotarłem do miejsca wschodu słońca i znalazłem ludzi, którzy nie mieli przed nim żadnego schronienia.",
+    "Dotarłem między dwie bariery górskie i spotkałem ludzi, którzy ledwo rozumieli mowę.",
+    "Zaoferowali mi daninę, jeśli zbuduję barierę między nimi a Ya'juj i Ma'judżem, ale powiedziałem, że to, w czym umocnił mnie mój Pan, jest lepsze, i poprosiłem o siłę i żelazo.",
+    "Ułożyłem żelazne blachy między klifami, rozpaliłem ogień miechami i oblałem je roztopioną miedzią, aby zbudować barierę, której nie mogli wspiąć się ani przekopać."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Dżalut",
+        "Karun",
+        "Abu Lahab",
+        "Namrud",
+        "Dhul-Qarnayn"
+      ],
+      "answer": "Dhul-Qarnayn"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Budowa arki, która przetrwa wielki potop",
+        "Budowa bariery w celu powstrzymania Ya'juj i Ma'juj",
+        "Przeżyć połknięcie przez wielką rybę",
+        "Rozdzielenie morza laską, aby uciec przed armią",
+        "Wrzucenie do ognia, który stał się chłodny i bezpieczny"
+      ],
+      "answer": "Budowa bariery, która ma powstrzymać Ya'juj i Ma'juj"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Arka zbudowana z desek i gwoździ",
+        "Pałac z podłogą ze szkła",
+        "Laska, która stała się wężem",
+        "Złoty cielec wykonany z biżuterii",
+        "Blachy żelazne uszczelnione stopioną miedzią"
+      ],
+      "answer": "Blachy żelazne uszczelnione stopioną miedzią"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Bariera ta będzie stała, dopóki nie nadejdzie obietnica Allaha i nie zostanie zburzona",
+        "Ludzie zostali przemienieni za złamanie szabatu",
+        "Morze zamknęło się nad prześladowcami i utonęli",
+        "Armia słoni została pokonana przez ptaki kamieniami",
+        "Ogień stał się chłodem i bezpieczeństwem na rozkaz Allaha"
+      ],
+      "answer": "Bariera ta będzie stała, dopóki nie nadejdzie obietnica Allaha i nie zostanie zburzona"
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Bangkerê Di Navbera Zinaran De",
+  "intro": "Di geliyekî ji xanîyên kevirî yên ku di zinaran de hatine kolandin de, dengekî tenê civatek geş gazî yek Afirîner kir. Bi mûcîzeyek zindî wekî delîl, ev kes temaşe kir ku şikir di sê rojên çarenûssaz de veguherî serhildêriyê.",
+  "clues": [
+    "Ez ji aliyê Xwedê ve hatim şandin ba gelekî ku bi jêhatî û serbilindî li çiyayan xanî kolandin.",
+    "Min gazî gelê xwe kir ku tenê ji Xwedê re îbadet bikin û dev ji pûtên bav û kalên xwe berdin.",
+    "Min deveyekî pir mezin wek nîşanek eşkere ji wan re anî û hişyarî da wan ku zirarê nedin wê.",
+    "Min ji wan re got ku bila ew jî bi dorê vexwe û min hişyarî da wan ku destdana wê bi zirarê dê cezayê bîne.",
+    "Gelê min ferman red kir û bi serhildaneke xwe ya serbilind deveyê mê birrîn.",
+    "Min hişyarî da wan ku sê rojan ji malên xwe kêfê bikin, paşê teqînek mezin bi ser gunehkaran de girt û ew bêcan man."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Pêxember Hûd",
+        "Pêxember Şûayb",
+        "Pêxember Îlyas",
+        "Pêxember Salih",
+        "Pêxember Lût"
+      ],
+      "answer": "Pêxember Salih"
+    },
+    "trial": {
+      "label": "Ceribandin/Bûyer",
+      "options": [
+        "Înkar û şikandina deveyê keç",
+        "Ji bo şikandina pûtan, avêtin nav agirê geş",
+        "Di nebûna min de perestina golikê zêrîn",
+        "Ji aliyê masiyê mezin ê di deryayê de ve tê daqurtandin",
+        "Avakirina keştiyekê ji bo xilasbûna ji tofana mezin"
+      ],
+      "answer": "Înkar û şikandina deveyê keç"
+    },
+    "location": {
+      "label": "Hêmana Sereke",
+      "options": [
+        "Çiyayê Sînayê li çolê",
+        "Mizgefta Pîroz li Mekkeyê",
+        "Geliyê morîyan",
+        "Çemê Nîlê yê Misrê",
+        "El-Hîcr, geliyê kevirî yê xanîyên ji kevirên neqişandî"
+      ],
+      "answer": "El-Hîcr, geliyê kevirî yê xanîyên ji kevirên neqişandî"
+    },
+    "outcome": {
+      "label": "Netîce",
+      "options": [
+        "Di deryaya perçebûyî de xeniqî",
+        "Bi teqîn û erdhejeke mezin wêran bûye",
+        "Zindî ber bi asîmanan ve hat rakirin",
+        "Ji bo şikandina Şemiyê veguherî meymûnan",
+        "Di keştiyê de ji tofanê hatin xilaskirin"
+      ],
+      "answer": "Bi teqîn û erdhejeke mezin wêran bûye"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

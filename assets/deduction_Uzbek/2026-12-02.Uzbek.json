@@ -1,0 +1,61 @@
+{
+  "title": "O'yilgan qoyalar orasida chaqiruvchi",
+  "intro": "Qoyalarga o'yilgan tosh uylar vodiysida yolg'iz bir ovoz gullab-yashnayotgan jamiyatni yagona Yaratguvchiga qaytarishga chaqirdi. Dalil sifatida tirik mo''jiza ishonib topshirilgan bu shaxs minnatdorchilikning uch taqdirli kunda bo'ysunmaslikka aylanishini kuzatdi.",
+  "clues": [
+    "Men Alloh tomonidan tog'larga mahorat va mag'rurlik bilan uylar o'yib qurgan qavmga yuborilganman.",
+    "Men qavmimni yolg'iz Allohga ibodat qilishga va ota-bobolarining butlaridan voz kechishga chaqirdim.",
+    "Men ularga aniq bir mo''jiza sifatida ulkan urg'ochi tuya olib keldim va ularga unga zarar yetkazmaslik haqida ogohlantirdim.",
+    "Men ularga navbat bilan uni ichishga qo'yib berishlarini aytdim va unga zarar yetkazish jazoga olib kelishi haqida ogohlantirdim.",
+    "Mening qavmim buyruqqa bo'ysunmadi va takabburlik bilan isyon ko'tarib, tuyaning sonlarini kesib tashladi.",
+    "Men ularga uch kun davomida uylaridan bahramand bo'lishni buyurdim, keyin zolimlarni kuchli bir ovoz tutdi va ular jonsiz holda yotishdi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Payg'ambar Hud",
+        "Payg'ambar Shu'ayb",
+        "Payg'ambar Ilyos",
+        "Payg'ambar Solih",
+        "Lut payg'ambar"
+      ],
+      "answer": "Payg'ambar Solih"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Urg'ochi tuyaning inkor etilishi va sonlarining mushagiga tegishi",
+        "Butlarni sindirib tashlagani uchun alangali olovga tashlanmoqda",
+        "Mening yo'qligimda oltin buzoqqa sig'inish",
+        "Dengizdagi ulkan baliqlar tomonidan yutib yuborilmoqda",
+        "Buyuk to'fondan omon qolish uchun kema qurish"
+      ],
+      "answer": "Urg'ochi tuyaning inkor etilishi va sonlarining mushagiga tegishi"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Cho'lda Sinay tog'i",
+        "Makkadagi muqaddas masjid",
+        "Chumolilar vodiysi",
+        "Misrning Nil daryosi",
+        "Al-Hijr, o'ymakor tosh uylarning qoyali vodiysi"
+      ],
+      "answer": "Al-Hijr, o'ymakor tosh uylarning qoyali vodiysi"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Ikkiga bo'lingan dengizda cho'kib ketdi",
+        "Kuchli portlash va zilzila natijasida vayron bo'lgan",
+        "Osmonga tiriklayin ko'tarildi",
+        "Shabbat kunini buzgani uchun maymunga aylantirildi",
+        "Kemada to'fondan qutqarildi"
+      ],
+      "answer": "Kuchli portlash va zilzila natijasida vayron bo'lgan"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

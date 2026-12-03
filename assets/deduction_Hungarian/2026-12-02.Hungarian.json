@@ -1,0 +1,61 @@
+{
+  "title": "A hívó a faragott sziklák között",
+  "intro": "Egy sziklákba vájt kőházak völgyében egy magányos hang egy virágzó társadalmat szólított vissza az egyetlen Teremtőhöz. Egy élő csodával bizonyítva, ez az alak végignézte, ahogy a hála három végzetes napon dacba fordul.",
+  "clues": [
+    "Allah küldött engem egy olyan néphez, akik ügyességgel és büszkén vájtak házakat a hegyekbe.",
+    "Arra szólítottam fel népemet, hogy egyedül Allahot imádják, és hagyják el őseik bálványait.",
+    "Hoztam nekik egy hatalmas nőstény tevét egyértelmű jelül, és figyelmeztettem őket, hogy ne bántsák.",
+    "Azt mondtam nekik, hogy hadd igyon, ha ő is ihat, és figyelmeztettem, hogy ha bántja, az büntetést von maga után.",
+    "Népem dacolt a paranccsal, és arrogáns lázadásban megbénította a nőstény tevét.",
+    "Figyelmeztettem őket, hogy élvezzék otthonaikat három napig, majd egy hatalmas robbanás elragadta a gonosztevőket, és élettelenül feküdtek."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Hud próféta",
+        "Suajb próféta",
+        "Ilja próféta",
+        "Szálih próféta",
+        "Lut próféta"
+      ],
+      "answer": "Szálih próféta"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "A nőstény teve tagadása és megbénulása",
+        "Lángoló tűzbe vetik őket bálványok összetöréséért",
+        "Imádják az aranyborjút távollétemben",
+        "Elnyel a tengerben a nagy hal",
+        "Bárkaépítés a nagy özönvíz túlélésére"
+      ],
+      "answer": "A nőstény teve tagadása és megbénulása"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "Sínai-hegy a sivatagban",
+        "A Szent Mecset Mekkában",
+        "A hangyák völgye",
+        "Az egyiptomi Nílus",
+        "Al-Hijr, a faragott kőházak sziklás völgye"
+      ],
+      "answer": "Al-Hijr, a faragott kőházak sziklás völgye"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Megfulladva a kettévált tengerben",
+        "Egy hatalmas robbanás és földrengés pusztította el",
+        "Élve felemelték a mennyekbe",
+        "Majmokká változtak a szombat megszegéséért",
+        "Megmentették a bárkára az özönvíz elől"
+      ],
+      "answer": "Egy hatalmas robbanás és földrengés pusztította el"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

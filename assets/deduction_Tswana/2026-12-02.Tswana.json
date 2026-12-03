@@ -1,0 +1,61 @@
+{
+  "title": "Moletsi mo gare ga Mafika a a Betlilweng",
+  "intro": "Mo mokgatšheng wa matlo a maje a a gabilweng mo mafikeng, lentswe le le nosi le ne la bitsa setšhaba se se atlegileng gore se boele kwa Mmoping a le mongwe fela. E re ka a ne a neilwe kgakgamatso e e tshelang jaaka bosupi, motho yono o ne a lebile tebogo e fetoga go nna go tlhoka maitseo mo malatsing a le mararo a a botlhoko.",
+  "clues": [
+    "Ke rometswe ke Allah ho batho ba neng ba betla matlo dithabeng ka bokgoni le boikgantsho.",
+    "Ke ne ka bitsa batho ba me go obamela Allah a le esi le go tlogela medingwana ya borraabonemogologolwane.",
+    "Ke ne ka ba tlisetsa kamela e namagadi e e nonofileng e le sesupo se se bonalang sentle mme ka ba tlhagisa gore ba se ka ba mo utlwisa botlhoko.",
+    "Ke ne ka ba bolelela gore ba mo letle go nwa ka nako ya gagwe mme ka tlhagisa gore go mo ama ka go mo utlwisa botlhoko go ne go tla mo otlhaya.",
+    "Batho ba me ba ne ba gana taelo mme ba kgaola kamela e namagadi marapo ka botsuolodi jwa boikgogomoso.",
+    "Ke ne ka ba tlhagisa gore ba itumelele magae a bone malatsi a le mararo, morago ga moo go thunya go go maatla go ne ga tshwara badirabosula mme ba rapama ba se na botshelo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Moporofeti Hud",
+        "Moporofeti Shu'ayb",
+        "Moporofeti Ilyas",
+        "Moporofeti Salih",
+        "Moporofeti Lute"
+      ],
+      "answer": "Moporofeti Salih"
+    },
+    "trial": {
+      "label": "Teko/Tiragalo",
+      "options": [
+        "Go latolwa le go kgaolwa ga kamela e namagadi",
+        "Go latlhelwa mo molelong o o tukang ka ntlha ya go thuba medingwana",
+        "Go obamela namane ya gauta ke seyo",
+        "Go mediwa ke tlhapi e kgolo mo lewatleng",
+        "Go aga araka go falola morwalela o mogolo"
+      ],
+      "answer": "Go latolwa le go kgaolwa ga kamela e namagadi"
+    },
+    "location": {
+      "label": "Elemente ya Botlhokwa",
+      "options": [
+        "Thaba ya Sinai mo sekakeng",
+        "Mosque o o Boitshepo kwa Mecca",
+        "Mokgatšha wa ditshoswane",
+        "Noka ya Nile ya Egepeto",
+        "Al-Hijr, mokgatšha o o matlapa wa matlo a a betlilweng ka maje"
+      ],
+      "answer": "Al-Hijr, mokgatšha o o matlapa wa matlo a a betlilweng ka maje"
+    },
+    "outcome": {
+      "label": "Botso",
+      "options": [
+        "O nwetse mo lewatleng le le kgaoganeng",
+        "E sentswe ke go thunya go gogolo le thoromo ya lefatshe",
+        "Go tsosediwa kwa magodimong a tshela",
+        "Ba fetotswe go nna ditshwene ka ntlha ya go tlola Sabata",
+        "O pholositswe mo morwaleleng mo arakeng"
+      ],
+      "answer": "E sentswe ke go thunya go gogolo le thoromo ya lefatshe"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

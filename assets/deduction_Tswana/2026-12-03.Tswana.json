@@ -1,0 +1,61 @@
+{
+  "title": "Leparego la Tshipi le Koporo",
+  "intro": "Akanya ka lefaufau le legolo le letsatsi le lebegang le nwela mo metsing a mantsho gone, mme kwa kgakala, fa gare ga dithaba tse pedi tse di kwa godimo, batho ba ba itlhobogileng ba kopa gore ba sirelediwe. Mojanala yo o nonofileng yo o nang le maatla a go dirisa dilo mo tseleng nngwe le nngwe o goroga mo lefelong leno, a lebane le go tlhopha fa gare ga lekgetho le tirelo ka ntlha ya ga Allah.",
+  "clues": [
+    "Ke ne ka fiwa ditsela le ditsela tse di fetang lefatshe ke Allah, mme ka latela tsela.",
+    "Ke ne ka fitlha kwa letsatsi le phirima teng mme ka fitlhela le phirima mo motsweding o o lefifi gaufi le batho ba ke neng ke neilwe taolo mo go bone.",
+    "Ke ne ka fitlha kwa lefelong le letsatsi le tlhabang kwa go lone mme ka fitlhela batho ba ba neng ba sena tshireletso mo go lone.",
+    "Ke ne ka goroga fa gare ga dikgoreletsi tse pedi tsa dithaba mme ka kopana le batho ba ba neng ba sa kgone go tlhaloganya puo sentle.",
+    "Ba ne ba ntshetsa lekgetho fa nka aga sekgoreletsi fa gare ga bone le Ya'juj le Ma'juj, mme ka re se Morena wa me a ntlhomileng mo go sone se botoka, mme ka kopa maatla le tshipi.",
+    "Ke ne ke kgobokanya ditshipi fa gare ga mafika, ke gotsa molelo ka dibelu, ke bo ke tshela kopore e e nyerolotsweng mo go yone go dira sekgoreletsi se ba neng ba ka se kgone go se palama kgotsa go se epa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Jalut",
+        "Qarun",
+        "Abu Lahab",
+        "Namrut",
+        "Thul-Qarnayn"
+      ],
+      "answer": "Thul-Qarnayn"
+    },
+    "trial": {
+      "label": "Teko/Tiragalo",
+      "options": [
+        "Go aga araka go falola morwalela o mogolo",
+        "Go aga sekgoreletsi go thibela Ya'juj le Ma'juj",
+        "Go falola go komediwa ke tlhapi e kgolo",
+        "Go kgaoganya lewatle ka thobane go falola mophato",
+        "Go latlhelwa mo molelong o o neng wa tsidifala e bile o babalesegile"
+      ],
+      "answer": "Go aga sekgoreletsi go thibela Ya'juj le Ma'juj"
+    },
+    "location": {
+      "label": "Elemente ya Botlhokwa",
+      "options": [
+        "Areka e e agilweng ka mapolanka le dipekere",
+        "Ntlo ya segosi e e nang le bodilo jwa galase",
+        "Lore lo lo neng lwa fetoga noga",
+        "Namane ya gauta e e dirilweng ka mabenyane",
+        "Matlhare a tshipi a a tswaletsweng ka kopore e e thetsweng"
+      ],
+      "answer": "Matlhare a tshipi a a tswaletsweng ka kopore e e thetsweng"
+    },
+    "outcome": {
+      "label": "Botso",
+      "options": [
+        "Leparego le tla nna go fitlha tsholofetso ya ga Allah e tla mme e lekalekanngwa",
+        "Batho ba ne ba fetolwa ka ntlha ya go tlola Sabata",
+        "Lewatle le ne la tswala balatedi mme ba nwela",
+        "Mophato wa ditlou wa itewa ke dinonyane ka matlapa .",
+        "Molelo o ne wa nna tsidifalo le pabalesego ka taelo ya ga Allah"
+      ],
+      "answer": "Leparego le tla nna go fitlha tsholofetso ya ga Allah e tla mme e lekalekanngwa"
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

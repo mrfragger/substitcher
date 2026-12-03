@@ -4,12 +4,17 @@ class FontDatabase {
   static final Map<String, FontMetadata> _fonts = {
 
 
-    // ==================== free/Various ====================
-    'Basenji': FontMetadata(fontName: 'Basenji', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.various),
-    'Junegull': FontMetadata(fontName: 'Junegull', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.various),
-    'Ketupat Ramadhan': FontMetadata(fontName: 'Ketupat Ramadhan', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.various),
-    'Kinesthesia': FontMetadata(fontName: 'Kinesthesia', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.various),
-    'Syndra': FontMetadata(fontName: 'Syndra', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.various),
+    // ==================== free/typodermic ====================
+    'Basenji semibold': FontMetadata(fontName: 'Basenji semibold', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.typodermic),
+    'Good Timing bold': FontMetadata(fontName: 'Good Timing bold', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.typodermic),
+    'Honfleur heavy': FontMetadata(fontName: 'Honfleur heavy', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.typodermic),
+    'Junegull extrabold': FontMetadata(fontName: 'Junegull extrabold', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.typodermic),
+    'Kenyan Coffee bold': FontMetadata(fontName: 'Kenyan Coffee bold', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.typodermic),
+    'Kirsty bold': FontMetadata(fontName: 'Kirsty bold', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.typodermic),
+    'Kinesthesia semibold': FontMetadata(fontName: 'Kinesthesia semibold', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.typodermic),
+    'Overload': FontMetadata(fontName: 'Overload', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.typodermic),
+    'Pricedown black': FontMetadata(fontName: 'Pricedown black', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.typodermic),
+    'Syndra semibold': FontMetadata(fontName: 'Syndra semibold', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.typodermic),
 
  // ==================== free/foreign/languages ====================
      '0xProto': FontMetadata(fontName: '0xProto', mainCategory: FontCategory.free, subCategories: [FontCategory.foreign], studio: null),
@@ -28,6 +33,7 @@ class FontDatabase {
 
   // ==================== free/arabic ====================
       'El Messiri': FontMetadata(fontName: 'El Messiri', mainCategory: FontCategory.free, subCategories: [FontCategory.arabic], studio: null),
+      'Ketupat Ramadhan': FontMetadata(fontName: 'Ketupat Ramadhan', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.arabic),
       'Marhey': FontMetadata(fontName: 'Marhey', mainCategory: FontCategory.free, subCategories: [FontCategory.arabic], studio: null),
       'Markazi Text': FontMetadata(fontName: 'Markazi Text', mainCategory: FontCategory.free, subCategories: [FontCategory.arabic], studio: null),
       'Scheherazade New Bold': FontMetadata(fontName: 'Scheherazade New Bold', mainCategory: FontCategory.free, subCategories: [FontCategory.arabic], studio: null),
@@ -73,9 +79,7 @@ class FontDatabase {
 
      'Chocolate Chips': FontMetadata(fontName: 'Chocolate Chips', mainCategory: FontCategory.demo, subCategories: [FontCategory.misc123], studio: null),
      'De Latto': FontMetadata(fontName: 'De Latto', mainCategory: FontCategory.demo, subCategories: [FontCategory.misc123], studio: null),
-     'Peace Begins': FontMetadata(fontName: 'Peace Begins', mainCategory: FontCategory.demo, subCategories: [FontCategory.misc123], studio: null),
      'Rebellion Squad': FontMetadata(fontName: 'Rebellion Squad', mainCategory: FontCategory.demo, subCategories: [FontCategory.misc123], studio: null),
-     'Restco': FontMetadata(fontName: 'Restco', mainCategory: FontCategory.demo, subCategories: [FontCategory.misc123], studio: null),
      'Row Vatikano': FontMetadata(fontName: 'Row Vatikano', mainCategory: FontCategory.demo, subCategories: [FontCategory.misc123], studio: null),
 
      // ==================== demo/missingligatures/177studio ====================

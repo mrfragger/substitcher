@@ -1,0 +1,61 @@
+{
+  "title": "Burdin eta kobrezko hesia",
+  "intro": "Imajinatu horizonte zabal bat, non eguzkia ur ilunetan hondoratzen den dirudien, eta haratago, bi mendikate garaien artean, babesa eskatzen duen herri etsi bat. Bide guztiak gainditzeko baliabideak dituen bidaiari ahaltsu bat leku honetara iristen da, omenaldiaren eta Alaren izenean zerbitzatzearen artean aukeratu beharrean.",
+  "clues": [
+    "Allah-ek bideak eta bideak eman zizkidan lurrean zehar, eta bide bati jarraitu nion.",
+    "Eguzkia sartzen den lekura iritsi nintzen eta iturburu ilun batean sartzen aurkitu nuen, aginpidea eman zidaten herri baten ondoan.",
+    "Orduan, eguzkiaren irteerara iritsi nintzen eta babesik gabeko herri bat aurkitu nuen.",
+    "Bi mendi-hesiren artean iritsi nintzen eta ia ez zekien hizkera jende batekin egin nuen topo.",
+    "Ya'juj eta Ma'juj-en artean hesi bat eraikiko banuen, baldin eta haien eta haien artean oztopo bat eraikiko banuen, baina nik esan nien Jaunak ezarri ninduena hobea zela, eta indarra eta burdina eskatu nituen.",
+    "Burdinazko xaflak pilatu nituen amildegien artean, hauspoekin sua piztu nuen, eta kobre urtua bota nuen gainean, eskalatu edo zulatu ezin zezaketen hesi bat egiteko."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Jalut",
+        "Qarun",
+        "Abu Lahab",
+        "Namrud",
+        "Dhul-Qarnayn"
+      ],
+      "answer": "Dhul-Qarnayn"
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Uholde handi bati aurre egiteko arka bat eraikitzea",
+        "Ya'juj eta Ma'juj geldiarazteko hesi bat eraikitzea",
+        "Arrain handi batek irentsi ondoren bizirik irautea",
+        "Itsasoa makila batekin zatitzea armada batetik ihes egiteko",
+        "Su fresko eta seguru bihurtu zen sutara botata"
+      ],
+      "answer": "Ya'juj eta Ma'juj geldiarazteko hesi bat eraikitzea"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Oholez eta iltzez eraikitako arka bat",
+        "Kristalezko zorua duen jauregi bat",
+        "Suge bihurtu zen makila",
+        "Bitxiekin egindako urrezko txahal bat",
+        "Burdinazko xaflak kobre urtuarekin zigilatuta"
+      ],
+      "answer": "Burdinazko xaflak kobre urtuarekin zigilatuta"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Hesia eusten da Allahren promesa etorri eta berdindu arte",
+        "Jendea eraldatu egin zen Sabbatua hausteagatik",
+        "Itsasoa itxi zen jazarleak estaliz eta ito egin ziren",
+        "Elefanteen armada hegaztiek harriekin jo zuten",
+        "Sua freskotasun eta segurtasun bihurtu zen Alaren aginduz"
+      ],
+      "answer": "Hesia eusten da Allahren promesa etorri eta berdindu arte"
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

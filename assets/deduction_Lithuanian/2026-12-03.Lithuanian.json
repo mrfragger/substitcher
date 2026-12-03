@@ -1,0 +1,61 @@
+{
+  "title": "Geležies ir vario barjeras",
+  "intro": "Įsivaizduokite platų horizontą, kur saulė, regis, leidžiasi į tamsius vandenis, o toli už jų, tarp dviejų aukštų kalnų grandinių, beviltiška tauta maldauja apsaugos. Galingas keliautojas, turintis išteklių kiekvienam keliui, atvyksta į šią vietą, susidūręs su pasirinkimu tarp duoklės ir tarnystės Alacho labui.",
+  "clues": [
+    "Man Alachas davė priemones ir kelius žemėje, ir aš ėjau tuo keliu.",
+    "Pasiekiau saulės nusileidimo vietą ir radau ją besileidžiančią drumstame šaltinyje netoli žmonių, kuriems man buvo suteikta valdžia.",
+    "Tada pasiekiau saulės tekėjimo vietą ir radau žmones, kurie nuo jos nebuvo pastogės.",
+    "Atvykau tarp dviejų kalnų užtvarų ir sutikau žmones, kurie vos suprato kalbą.",
+    "Jie pasiūlė man duoklę, jei pastatysiu barjerą tarp jų ir Ja'džudžo bei Madžudžo, bet aš pasakiau, kad tai, kuo mane įsteigė Viešpats, yra geriau, ir paprašiau stiprybės bei geležies.",
+    "Tarp uolų sudėjau geležinius lakštus, dumplėmis užkūriau ugnį ir užpyliau išlydyto vario, kad sukurčiau barjerą, kuriuo jie negalėtų nei perlipti, nei prasikasti."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Džalutas",
+        "Qarun",
+        "Abu Lahabas",
+        "Namrudas",
+        "Dhul-Qarnayn"
+      ],
+      "answer": "Dhul-Qarnayn"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Arkos statyba, kad išgyventų didelį tvaną",
+        "Statant barjerą Ya'juj ir Ma'juj sulaikymui",
+        "Išgyvenęs prarytą didelės žuvies",
+        "Jūrą perskiriant lazda, norint pabėgti nuo armijos",
+        "Įmestas į ugnį, kuri tapo vėsi ir saugi"
+      ],
+      "answer": "Statant barjerą Ya'juj ir Ma'juj sulaikymui"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Arka, pastatyta iš lentų ir vinių",
+        "Rūmai su stiklinėmis grindimis",
+        "Lazdelė, kuri virto gyvate",
+        "Auksinis veršis, pagamintas iš papuošalų",
+        "Geležies lakštai, užsandarinti išlydytu variu"
+      ],
+      "answer": "Geležies lakštai, užsandarinti išlydytu variu"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Barjeras laikosi, kol ateis Alacho pažadas ir jis bus nugriautas.",
+        "Žmonės buvo pakeisti dėl to, kad laužė sabatą",
+        "Jūra užliejo persekiotojus ir jie nuskendo",
+        "Dramblių armiją paukščiai parbloškė akmenimis",
+        "Alacho įsakymu ugnis tapo vėsa ir saugumu"
+      ],
+      "answer": "Barjeras laikosi, kol ateis Alacho pažadas ir jis bus nugriautas."
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

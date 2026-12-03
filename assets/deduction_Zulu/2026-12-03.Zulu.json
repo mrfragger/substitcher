@@ -1,0 +1,61 @@
+{
+  "title": "Isithiyo Sensimbi Nethusi",
+  "intro": "Cabanga ngomkhathi omkhulu lapho ilanga libonakala lishona khona emanzini amnyama, futhi kude kakhulu, phakathi kwezintaba ezimbili eziphakeme, abantu abaphelelwe yithemba bacela isivikelo. Umhambi onamandla onamandla onamandla phezu kwazo zonke izindlela ufika kule ndawo, ebhekene nokukhetha phakathi kwentela kanye nenkonzo ngenxa ka-Allah.",
+  "clues": [
+    "Nganikwa izindlela nezindlela phezu komhlaba ngu-Allah, futhi ngalandela indlela.",
+    "Ngafika lapho ilanga lishona khona ngalithola lishona emthonjeni ongcolile eduze kwabantu enganginikwe igunya phezu kwabo.",
+    "Ngabe sengifika endaweni lapho ilanga liphuma khona ngathola abantu abangenakho ukucashela kulo.",
+    "Ngafika phakathi kwemingcele emibili yezintaba futhi ngahlangana nabantu ababengakwazi ukuqonda kahle inkulumo.",
+    "Banginika inhlonipho uma ngingakha umgoqo phakathi kwabo noYa'juj noMa'juj, kodwa ngathi lokho iNkosi yami eyangimisa kukho kungcono, futhi ngacela amandla nensimbi.",
+    "Nganqwabelanisa amashidi ensimbi phakathi kwamawa, ngavuthisa umlilo ngezifutho, ngathela ithusi elincibilikisiwe phezu kwawo ukuze ngenze umgoqo ababengenakukwazi ukuwukhuphuka noma ukuwumba."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ngingubani mina?",
+      "options": [
+        "I-Jalut",
+        "I-Qarun",
+        "Abu Lahab",
+        "I-Namrud",
+        "UDhul-Qarnayn"
+      ],
+      "answer": "UDhul-Qarnayn"
+    },
+    "trial": {
+      "label": "Isivivinyo/Umcimbi",
+      "options": [
+        "Ukwakha umkhumbi ukuze usinde kuzamcolo omkhulu",
+        "Ukwakha isithiyo sokuvimbela uYa'juj noMa'juj",
+        "Ukusinda ekugwinyweni yinhlanzi enkulu",
+        "Ukuhlukanisa ulwandle ngentonga ukuze ubalekele ibutho",
+        "Ukuphonswa emlilweni owaba pholile futhi uphephile"
+      ],
+      "answer": "Ukwakha isithiyo sokuvimbela uYa'juj noMa'juj"
+    },
+    "location": {
+      "label": "Isici Esiyinhloko",
+      "options": [
+        "Umkhumbi owakhiwe ngamapulangwe nezipikili",
+        "Isigodlo esinephansi lengilazi",
+        "Intonga eyaba yinyoka",
+        "Ithole legolide elenziwe ngobucwebe",
+        "Amashidi ensimbi avaliwe ngethusi elincibilikisiwe"
+      ],
+      "answer": "Amashidi ensimbi avaliwe ngethusi elincibilikisiwe"
+    },
+    "outcome": {
+      "label": "Umphumela",
+      "options": [
+        "Isithiyo sihlala kuze kufike isithembiso sika-Allah futhi sibekwe ezingeni",
+        "Abantu baguqulwa ngenxa yokwephula iSabatha",
+        "Ulwandle lwavala abaxoshayo futhi baminza.",
+        "Ibutho lezindlovu lashaywa yizinyoni ngamatshe",
+        "Umlilo waba ukuphola nokuphepha ngomyalo ka-Allah"
+      ],
+      "answer": "Isithiyo sihlala kuze kufike isithembiso sika-Allah futhi sibekwe ezingeni"
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

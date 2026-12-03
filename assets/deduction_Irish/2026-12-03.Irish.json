@@ -1,0 +1,61 @@
+{
+  "title": "Bacainn an Iarainn agus an Chopair",
+  "intro": "Samhlaigh léaslíne fairsing ina bhfuil an ghrian ag dul faoi uisce dorcha, agus i bhfad níos faide anonn, idir dhá shliabhraon arda, tá pobal éadóchasach ag impí ar chosaint. Tagann taistealaí cumhachtach, cumasach le hacmhainní thar gach cosán, chuig an áit seo, agus rogha roimhe idir ómós agus seirbhís ar mhaithe le Allah.",
+  "clues": [
+    "Thug Allah modhanna agus cosáin dom thar an talamh, agus lean mé bealach.",
+    "Shroich mé áit luí na gréine agus fuair mé í ag luí i dtobar dorcha in aice le pobal a raibh údarás tugtha dom orthu.",
+    "Ansin shroich mé áit éirí na gréine agus fuair mé pobal gan foscadh uaithi.",
+    "Shroich mé idir dhá bhacainn sléibhe agus casadh orm muintir nárbh fhéidir leo a gcuid cainte a thuiscint beagnach.",
+    "Thairg siad ómós dom dá dtógfainn bacainn eatarthu agus Ya'juj agus Ma'juj, ach dúirt mé gur fearr an rud a bhunaigh mo Thiarna mé ann, agus d'iarr mé neart agus iarann.",
+    "Chuir mé carn iarainn idir na haillte, las mé tine le builg, agus dhoirt mé copar leáite air chun bacainn a dhéanamh nach bhféadfaidís dreapadh ná tochailt tríd."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Jalut",
+        "Qarún",
+        "Abu Lahab",
+        "Namrud",
+        "Dhul-Qarnayn"
+      ],
+      "answer": "Dhul-Qarnayn"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Ag tógáil áirce chun maireachtáil i ndiaidh tuile mhóir",
+        "Bacainn a thógáil chun Ya'juj agus Ma'juj a choinneáil siar",
+        "Ag maireachtáil tar éis a bheith slogtha ag iasc mór",
+        "Ag scaradh na farraige le bata chun éalú ó arm",
+        "Á chaitheamh isteach i dtine a d’éirigh fionnuar agus sábháilte"
+      ],
+      "answer": "Bacainn a thógáil chun Ya'juj agus Ma'juj a choinneáil siar"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "Áirc tógtha as cláir agus tairní",
+        "Pálás le hurlár gloine",
+        "Sloinne a d’éirigh ina nathair",
+        "Lao órga déanta as seodra",
+        "Bileoga iarainn séalaithe le copar leáite"
+      ],
+      "answer": "Bileoga iarainn séalaithe le copar leáite"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Seasann an bacainn go dtí go dtiocfaidh gealltanas Allah agus go ndéanfar í a chothromú",
+        "Rinneadh claochlú ar na daoine as an tSabóid a bhriseadh",
+        "Dhún an fharraige thar na tóraitheoirí agus bádh siad",
+        "Buaileadh arm na n-eilifintí le clocha ag éin",
+        "Rinneadh fionnuar agus sábháilteacht den tine de réir ordú Allah"
+      ],
+      "answer": "Seasann an bacainn go dtí go dtiocfaidh gealltanas Allah agus go ndéanfar í a chothromú"
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

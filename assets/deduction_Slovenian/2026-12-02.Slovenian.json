@@ -1,0 +1,61 @@
+{
+  "title": "Klicatelj med izklesanimi pečinami",
+  "intro": "V dolini kamnitih hiš, vklesanih v pečine, je osamljen glas klical cvetočo družbo nazaj k enemu Stvarniku. Ta postava, ki ji je bil kot dokaz zaupan živi čudež, je v treh usodnih dneh opazovala, kako se je hvaležnost spremenila v kljubovanje.",
+  "clues": [
+    "Alah me je poslal k ljudstvu, ki je spretno in ponosno vklesalo domove v gore.",
+    "Svoje ljudstvo sem pozval, naj časti samo Alaha in opusti malike svojih prednikov.",
+    "Pripeljal sem jim mogočno kamelo kot jasno znamenje in jih posvaril, naj ji ne storijo nič žalega.",
+    "Rekel sem jim, naj ji pustijo piti, in jih opozoril, da bo vsak, ki se je dotakne, kaznovan.",
+    "Moje ljudstvo je kljubovalo ukazu in v arogantnem uporu ohromilo kamelo.",
+    "Opozoril sem jih, naj tri dni uživajo v svojih domovih, nato pa je močan sunek zajel prestopnike in so obležali brez življenja."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Prerok Hud",
+        "Prerok Šuajb",
+        "Prerok Iljas",
+        "Prerok Salih",
+        "Prerok Lut"
+      ],
+      "answer": "Prerok Salih"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "Zanikanje in podkoljenje kamele",
+        "Zaradi razbijanja malikov so bili vrženi v plameneč ogenj",
+        "Častijo zlato tele v moji odsotnosti",
+        "Biti pogoltnjen s strani velikih rib v morju",
+        "Gradnja barke za preživetje velikega potopa"
+      ],
+      "answer": "Zanikanje in podkoljenje kamele"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Gora Sinaj v puščavi",
+        "Sveta mošeja v Meki",
+        "Dolina mravelj",
+        "Reka Nil v Egiptu",
+        "Al-Hidžr, skalnata dolina izklesanih kamnitih hiš"
+      ],
+      "answer": "Al-Hidžr, skalnata dolina izklesanih kamnitih hiš"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Utopljen v razdvojenem morju",
+        "Uničeno zaradi močne eksplozije in potresa",
+        "Živ dvignjen v nebesa",
+        "Zaradi kršenja sobote so se spremenili v opice",
+        "Rešeni na barki pred potopom"
+      ],
+      "answer": "Uničeno zaradi močne eksplozije in potresa"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

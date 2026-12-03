@@ -648,8 +648,8 @@ class SidePanel extends StatelessWidget {
                       context, 'Quran', PanelMode.quran, quranEntries.length),
                   _buildTabButton(
                       context, 'List', PanelMode.quranList, 4832),
-                  _buildTabButton(context, '⌘Quiz', PanelMode.quiz, 222),
-                  _buildTabButton(context, '⌘Related', PanelMode.related, 222),
+                  _buildTabButton(context, '⌘Quiz', PanelMode.quiz, 224),
+                  _buildTabButton(context, '⌘Related', PanelMode.related, 224),
                   _buildTabButton(context, 'Alif', PanelMode.alif, alifAlphabet.length),
                   _buildTabButton(
                       context, 'LUTs', PanelMode.luts, 508),
@@ -2779,8 +2779,8 @@ class SidePanel extends StatelessWidget {
         const Divider(color: Colors.white24),
         _buildCategoryButton('free', FontCategory.free, null, null),
         if (selectedMainCategory == FontCategory.free) ...[
-          _buildSubCategoryButton('various', null,
-              studio: FontCategory.various),
+          _buildSubCategoryButton('typodermic', null,
+              studio: FontCategory.typodermic),
           _buildSubCategoryButton('foreign', FontCategory.foreign),
           _buildSubCategoryButton('Arabic', FontCategory.arabic),
           _buildSubCategoryButton('Baloo', FontCategory.baloo),

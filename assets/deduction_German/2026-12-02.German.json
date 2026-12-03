@@ -1,0 +1,61 @@
+{
+  "title": "Der Rufer zwischen den behauenen Klippen",
+  "intro": "In einem Tal mit in die Felsen gehauenen Steinhäusern rief eine einsame Stimme eine blühende Gesellschaft zurück zum Schöpfer. Mit einem lebenden Wunder als Beweis ausgestattet, erlebte diese Gestalt, wie sich Dankbarkeit innerhalb von drei schicksalhaften Tagen in Trotz verwandelte.",
+  "clues": [
+    "Ich wurde von Allah zu einem Volk gesandt, das mit Geschick und Stolz seine Häuser in die Berge hauchte.",
+    "Ich rief mein Volk dazu auf, allein Allah anzubeten und die Götzen ihrer Vorfahren aufzugeben.",
+    "Ich brachte ihnen eine mächtige Kamelstute als deutliches Zeichen und warnte sie davor, ihr etwas anzutun.",
+    "Ich habe ihnen gesagt, sie sollen auch mal trinken dürfen, und sie gewarnt, dass es Bestrafung nach sich ziehen würde, wenn sie ihr Schaden zufügen würden.",
+    "Mein Volk widersetzte sich dem Befehl und fesselte die Kamelstute in arroganter Rebellion.",
+    "Ich hatte ihnen geraten, ihre Häuser drei Tage lang zu genießen, dann ergriff eine gewaltige Explosion die Übeltäter und sie blieben leblos liegen."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Prophet Hud",
+        "Prophet Shu'ayb",
+        "Prophet Ilyas",
+        "Prophet Salih",
+        "Prophet Lut"
+      ],
+      "answer": "Prophet Salih"
+    },
+    "trial": {
+      "label": "Prozess/Veranstaltung",
+      "options": [
+        "Die Verleugnung und Lähmung der Kamelstute",
+        "Für das Zerstören von Götzenbildern in ein loderndes Feuer geworfen werden",
+        "Anbetung des goldenen Kalbs in meiner Abwesenheit",
+        "Vom großen Fisch im Meer verschluckt werden",
+        "Bau einer Arche, um die große Flut zu überleben"
+      ],
+      "answer": "Die Verleugnung und Lähmung der Kamelstute"
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Berg Sinai in der Wüste",
+        "Die Heilige Moschee in Mekka",
+        "Das Tal der Ameisen",
+        "Der Nil in Ägypten",
+        "Al-Hijr, das felsige Tal der in Stein gehauenen Häuser"
+      ],
+      "answer": "Al-Hijr, das felsige Tal der in Stein gehauenen Häuser"
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Ertrunken im geteilten Meer",
+        "Durch eine gewaltige Explosion und ein Erdbeben zerstört",
+        "Lebendig in den Himmel erhoben",
+        "Wegen Sabbatbruchs in Affen verwandelt",
+        "Gerettet an Bord der Arche vor der Flut"
+      ],
+      "answer": "Durch eine gewaltige Explosion und ein Erdbeben zerstört"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

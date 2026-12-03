@@ -1,0 +1,61 @@
+{
+  "title": "Barrière de fer et de cuivre",
+  "intro": "Xalaatal benn horizon bu yaatu, fu jant bi melni dafay suux ci ndox mu lëndëm, fu sori, diggante ñaari tundu yu kawe, nit ñu bari ñuy ñaan ñu aar leen. Tukkikat bu am doole te am kàttan ci bépp yoon, dafay yegsi ci barab bii, mu wara tànn diggante juuti ak liggéey ngir Yàlla.",
+  "clues": [
+    "Yàlla jox nama yoon ak yoon ci kaw suuf si, ma topp benn yoon.",
+    "Ma yegsi ci barab bi jant bi di so, ma gis ko mu so ci benn ndox mu lëndëm ci wetu askan wi ma jox kiliftéef.",
+    "Ma yegsi ci barab bi jant bi di fenk, ma daje ak askan wu amul fuñu mëna rëcci.",
+    "Ma yegsi ci diggante ñaari tundu, ma daje ak nit ñu bari ñu mënul dégg kàddu.",
+    "Ñu daal di ma jox galag su ma tabaxee ab xaaj ci seen diggante ak Ya'juj ak Ma'juj, waaye ma ne li ma sama Boroom taxawal moo gën, ma ñaan doole ak weñ.",
+    "Ma dajale ay tol weñ ci diggante xeer yi, ma taal xal ak soufflet, ba noppi ma sotti ci kaw përëm buy seey ngir ñu baña mëna yéeg wala gas."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Man Kan laa?",
+      "options": [
+        "Jalut",
+        "Qarun",
+        "Abu Lahab",
+        "Namruud",
+        "Dul-Qarnayn"
+      ],
+      "answer": "Dul-Qarnayn"
+    },
+    "trial": {
+      "label": "Jàngat/Xew-xew",
+      "options": [
+        "Tabax gaal ngir mucc ci mbënd mu mag",
+        "Tabax benn barrière ngir tëye Ya'juj ak Ma'juj",
+        "Jën wu mag wann ko mucc",
+        "Xaajale géej gi ak benn yatt ngir rëcci ci larme bi",
+        "ñu sànni leen ci safara bu sedd ba noppi amul benn sikk"
+      ],
+      "answer": "Tabax benn barrière ngir tëye Ya'juj ak Ma'juj"
+    },
+    "location": {
+      "label": "Ëlëm bu am solo",
+      "options": [
+        "Gaal gi ñu tabax ak ay plank ak ay pontu",
+        "Palais bu am dëru weer",
+        "Baton bu mujjee nekk jaan",
+        "Naat bu wurus buñ defaree takkaay",
+        "Tool de fer fermée avec cuivre fondu"
+      ],
+      "answer": "Tool de fer fermée avec cuivre fondu"
+    },
+    "outcome": {
+      "label": "Njureef",
+      "options": [
+        "Barrière bi dina wéy ba digeb Yàlla ñëw, mu jeex",
+        "Nit ñi soppiku nañu ndax dañu sàggane bisu noflaay bi",
+        "Geej gi daal di tëj ñi leen doon topp, ñu féey",
+        "Picc yi dóor nañu larme ñay bi ak xeer",
+        "Safara nekkoon seddal ak kaaraange ci ndigalu Yàlla"
+      ],
+      "answer": "Barrière bi dina wéy ba digeb Yàlla ñëw, mu jeex"
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

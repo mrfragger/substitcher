@@ -1,0 +1,61 @@
+{
+  "title": "Šauklys tarp iškaltų uolų",
+  "intro": "Slėnyje, kuriame stovi akmeniniai namai, iškalti į uolas, vienišas balsas šaukė klestinčią visuomenę atgal pas vieną Kūrėją. Patikima gyvo stebuklo įrodymu, ši figūra per tris lemtingas dienas stebėjo, kaip dėkingumas virto nepaklusnumu.",
+  "clues": [
+    "Alachas mane pasiuntė pas žmones, kurie sumaniai ir išdidžiai raižė namus kalnuose.",
+    "Aš pašaukiau savo žmones garbinti vien Alachą ir atsisakyti savo protėvių stabų.",
+    "Kaip aiškų ženklą atnešiau jiems galingą kupranugarį ir perspėjau jai nepakenkti.",
+    "Liepiau jiems leisti jai atsigerti ir perspėjau, kad už jos žalingą prisilietimą būsiu nubaustas.",
+    "Mano žmonės nepakluso įsakymui ir arogantiškai maištuodami sužalojo kupranugarę.",
+    "Įspėjau juos džiaugtis savo namais tris dienas, tada galingas sprogimas pagrobė piktadarius ir jie gulėjo be gyvybės ženklų."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Pranašas Hudas",
+        "Pranašas Šuayb",
+        "Pranašas Ilja",
+        "Pranašas Salihas",
+        "Pranašas Lutas"
+      ],
+      "answer": "Pranašas Salihas"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Kupranugarės neigimas ir pakinklinės sausgyslės suspaudimas",
+        "Įmestas į liepsnojančią ugnį už stabų sudaužymą",
+        "Garbinu auksinį veršį man nesant",
+        "Būti prarytam didelės žuvies jūroje",
+        "Arkos statyba, kad išgyventų didįjį tvaną"
+      ],
+      "answer": "Kupranugarės neigimas ir pakinklinės sausgyslės suspaudimas"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Sinajaus kalnas dykumoje",
+        "Šventoji mečetė Mekoje",
+        "Skruzdėlių slėnis",
+        "Egipto Nilo upė",
+        "Al-Hijr, uolėtas slėnis su raižytais akmenimis"
+      ],
+      "answer": "Al-Hijr, uolėtas slėnis su raižytais akmenimis"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Nuskendo atsiskyrusioje jūroje",
+        "Sugriauta galingo sprogimo ir žemės drebėjimo",
+        "Gyvai prikeltas į dangų",
+        "Už sabato pažeidimą pavirto beždžionėmis",
+        "Išgelbėtas laive nuo tvano"
+      ],
+      "answer": "Sugriauta galingo sprogimo ir žemės drebėjimo"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

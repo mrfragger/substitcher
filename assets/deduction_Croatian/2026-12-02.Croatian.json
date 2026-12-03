@@ -1,0 +1,61 @@
+{
+  "title": "Pozivatelj među uklesanim liticama",
+  "intro": "U dolini kamenih kuća uklesanih u litice, usamljeni glas pozivao je napredno društvo natrag jednom Stvoritelju. Povjeren živom čudu kao dokaz, ova je figura promatrala kako se zahvalnost pretvara u prkos u tri sudbonosna dana.",
+  "clues": [
+    "Allah me poslao narodu koji je vješto i ponosno klesao kuće u planinama.",
+    "Pozvao sam svoj narod da obožava samo Allaha i da napusti idole svojih predaka.",
+    "Doveo sam im moćnu devu kao jasan znak i upozorio ih da joj ne naude.",
+    "Rekao sam im da joj dopuste da pije i upozorio ih da će joj nanošenje štete donijeti kaznu.",
+    "Moj narod je prkosio zapovijedi i u arogantnoj pobuni oštetio devu.",
+    "Upozorio sam ih da uživaju u svojim domovima tri dana, a onda je snažan udar udario prestupnike i oni su ležali beživotno."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tko sam ja?",
+      "options": [
+        "Poslanik Hud",
+        "Poslanik Šu'ajb",
+        "Poslanik Iljas",
+        "Poslanik Salih",
+        "Poslanik Lut"
+      ],
+      "answer": "Poslanik Salih"
+    },
+    "trial": {
+      "label": "Suđenje/Događaj",
+      "options": [
+        "Poricanje i podvrtanje tetive deve",
+        "Bacanje u plamteću vatru zbog razbijanja idola",
+        "Klanjanje zlatnom teletu u mojoj odsutnosti",
+        "Biti progutan od strane velike ribe u moru",
+        "Izgradnja arke za preživljavanje velikog potopa"
+      ],
+      "answer": "Poricanje i podvrtanje tetive deve"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Planina Sinaj u pustinji",
+        "Sveta džamija u Meki",
+        "Dolina mrava",
+        "Rijeka Nil u Egiptu",
+        "Al-Hidžr, stjenovita dolina isklesanih kamenih kuća"
+      ],
+      "answer": "Al-Hidžr, stjenovita dolina isklesanih kamenih kuća"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Utopljen u razdvojenom moru",
+        "Uništeno snažnom eksplozijom i potresom",
+        "Živ uzdignut do neba",
+        "Pretvoreni u majmune zbog kršenja Sabata",
+        "Spašen na arci od potopa"
+      ],
+      "answer": "Uništeno snažnom eksplozijom i potresom"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

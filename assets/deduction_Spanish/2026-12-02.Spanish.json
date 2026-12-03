@@ -1,0 +1,61 @@
+{
+  "title": "El que llama entre los acantilados esculpidos",
+  "intro": "En un valle de casas de piedra excavadas en los acantilados, una voz solitaria llamó a una sociedad próspera a regresar a un solo Creador. Confiado con un milagro viviente como prueba, este personaje vio cómo la gratitud se transformaba en desafío en tres días fatídicos.",
+  "clues": [
+    "Fui enviado por Alá a un pueblo que, con habilidad y orgullo, construyó sus hogares en las montañas.",
+    "Hice un llamado a mi pueblo para que adorara solo a Alá y abandonara los ídolos de sus antepasados.",
+    "Les traje una poderosa camella como señal inequívoca y les advertí que no le hicieran daño.",
+    "Les dije que la dejaran beber cuando le tocara y les advertí que cualquier daño que pudieran causarle les acarrearía un castigo.",
+    "Mi gente desafió la orden y, en un acto de arrogante rebelión, inmovilizó a la camella.",
+    "Les advertí que disfrutaran de sus hogares durante tres días, entonces una poderosa ráfaga se abalanzó sobre los malhechores y quedaron sin vida."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "Profeta Hud",
+        "Profeta Shu'ayb",
+        "Profeta Ilyas",
+        "Profeta Salih",
+        "Profeta Lut"
+      ],
+      "answer": "Profeta Salih"
+    },
+    "trial": {
+      "label": "Prueba/Evento",
+      "options": [
+        "La negación y la limitación de la capacidad de la camella",
+        "Ser arrojado a un fuego abrasador por romper ídolos",
+        "Adorando al becerro de oro en mi ausencia",
+        "Ser tragado por el gran pez en el mar",
+        "Construir un arca para sobrevivir al gran diluvio"
+      ],
+      "answer": "La negación y la limitación de la capacidad de la camella"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "El monte Sinaí en el desierto",
+        "La Mezquita Sagrada de La Meca",
+        "El valle de las hormigas",
+        "El río Nilo de Egipto",
+        "Al-Hijr, el valle rocoso de casas de piedra tallada."
+      ],
+      "answer": "Al-Hijr, el valle rocoso de casas de piedra tallada."
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Ahogado en el mar abierto",
+        "Destruido por una poderosa explosión y un terremoto.",
+        "Elevado vivo a los cielos",
+        "Transformados en monos por quebrantar el sábado.",
+        "Salvados del diluvio a bordo del arca"
+      ],
+      "answer": "Destruido por una poderosa explosión y un terremoto."
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

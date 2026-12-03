@@ -1,0 +1,61 @@
+{
+  "title": "Bariéra zo železa a medi",
+  "intro": "Predstavte si rozsiahly horizont, kde sa zdá, že slnko zapadá do temných vôd, a ďaleko za ním, medzi dvoma týčiacimi sa horskými pásmami, zúfalý ľud prosí o ochranu. Na toto miesto prichádza mocný cestovateľ, ktorý má prostriedky na každú cestu a stojí pred voľbou medzi úctou a službou Alahovi.",
+  "clues": [
+    "Alah mi dal prostriedky a cesty po zemi a ja som nasledoval jednu cestu.",
+    "Dosiahol som miesto západu slnka a našiel som ho zapadať v kalnom prameni blízko ľudu, nad ktorým mi bola zverená moc.",
+    "Potom som dosiahol miesto východu slnka a našiel som tam ľudí, ktorí pred ním nemali žiadny úkryt.",
+    "Dorazil som medzi dve horské bariéry a stretol som ľudí, ktorí sotva rozumeli reči.",
+    "Ponúkli mi daň, ak postavím bariéru medzi nimi a Ja’džudžom a Ma’džudžom, ale povedal som, že to, v čom ma môj Pán ustanovil, je lepšie, a požiadal som o silu a železo.",
+    "Medzi útesy som nahromadil železné plechy, zapálil oheň mechmi a nalial som na to roztavenú meď, aby som vytvoril bariéru, ktorú nemohli preliezť ani prekopať."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Džalut",
+        "Qarun",
+        "Abú Laháb",
+        "Namrud",
+        "Dhul-Qarnayn"
+      ],
+      "answer": "Dhul-Qarnayn"
+    },
+    "trial": {
+      "label": "Skúšobná verzia/udalosť",
+      "options": [
+        "Stavba archy na prežitie veľkej potopy",
+        "Stavba bariéry na zadržanie Ya'juj a Ma'juj",
+        "Prežitie po prehltnutí veľkou rybou",
+        "Rozdeľuje more palicou, aby unikol armáde",
+        "Byť hodený do ohňa, ktorý sa stal chladným a bezpečným"
+      ],
+      "answer": "Stavba bariéry na zadržanie Ya'juj a Ma'juj"
+    },
+    "location": {
+      "label": "Kľúčový prvok",
+      "options": [
+        "Archa postavená z dosiek a klincov",
+        "Palác so sklenenou podlahou",
+        "Palica, ktorá sa premenila na hada",
+        "Zlaté teľa vyrobené zo šperkov",
+        "Železné plechy utesnené roztavenou meďou"
+      ],
+      "answer": "Železné plechy utesnené roztavenou meďou"
+    },
+    "outcome": {
+      "label": "Výsledok",
+      "options": [
+        "Bariéra drží, kým nepríde Alláhov prísľub a nebude zrovnaná s ňou.",
+        "Ľudia sa premenili za porušovanie soboty",
+        "More sa zatvorilo nad prenasledovateľmi a oni sa utopili",
+        "Sloniu armádu zrazili vtáky kameňmi",
+        "Oheň sa stal chladom a bezpečím na príkaz Alaha"
+      ],
+      "answer": "Bariéra drží, kým nepríde Alláhov prísľub a nebude zrovnaná s ňou."
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

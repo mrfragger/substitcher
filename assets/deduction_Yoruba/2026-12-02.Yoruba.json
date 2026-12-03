@@ -1,0 +1,61 @@
+{
+  "title": "Olùpè Láàrín àwọn Òkè Gígé",
+  "intro": "Nínú àfonífojì àwọn ilé òkúta tí a gbẹ́ sí àpáta, ohùn kan ṣoṣo pe àwùjọ tí ó ń gbèrú padà sí ọ̀dọ̀ Ẹlẹ́dàá kan. Nítorí iṣẹ́ ìyanu alààyè tí a fi lé e lọ́wọ́ gẹ́gẹ́ bí ẹ̀rí, ẹni yìí rí i pé ọpẹ́ yípadà sí ìtakora ní ọjọ́ mẹ́ta tí ó kún fún àjálù.",
+  "clues": [
+    "Allah rán mi sí àwọn ènìyàn kan tí wọ́n fi ọgbọ́n àti ìgbéraga gbẹ́ ilé sí orí àwọn òkè ńlá.",
+    "Mo pe awon eniyan mi lati sin Allah nikan soso ki won si fi awon oriṣa awon baba nla won sile.",
+    "Mo mú abo ràkúnmí alágbára kan wá fún wọn gẹ́gẹ́ bí àmì tí ó hàn gbangba, mo sì kìlọ̀ fún wọn pé kí wọ́n má ṣe pa á lára.",
+    "Mo sọ fún wọn pé kí wọ́n jẹ́ kí ó mu ọtí ní àkókò tirẹ̀, mo sì kìlọ̀ pé fífọwọ́ kan án pẹ̀lú ìpalára yóò mú ìyà wá.",
+    "Àwọn ènìyàn mi kọ̀ láti pàṣẹ, wọ́n sì gé abo ràkúnmí náà ní ìṣọ̀tẹ̀ ìgbéraga.",
+    "Mo kìlọ̀ fún wọn pé kí wọ́n gbádùn ilé wọn fún ọjọ́ mẹ́ta, lẹ́yìn náà ni ìbúgbàù ńlá kan gbá àwọn aláìṣòótọ́ náà, wọ́n sì sùn lọ láìsí ẹ̀mí."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Wòlíì Húdì",
+        "Wòlíì Ṣúáíbù",
+        "Wòlíì Ilyas",
+        "Wòlíì Sálíh",
+        "Wòlíì Lọ́ọ̀tì"
+      ],
+      "answer": "Wòlíì Sálíh"
+    },
+    "trial": {
+      "label": "Ìdánwò/Ìṣẹ̀lẹ̀",
+      "options": [
+        "Ìkọ̀ àti fífọ́ abo ràkúnmí náà",
+        "Jíjẹ́ ẹni tí a jù sínú iná tí ń jó fún fífọ́ àwọn ère",
+        "Mo ń jọ́sìn ère màlúù wúrà nígbà tí mo bá wà níbí",
+        "Jíjẹ́ tí ẹja ńlá inú òkun gbé mì",
+        "Kíkọ́ ọkọ̀ ojú omi láti la ìkún omi ńlá náà já"
+      ],
+      "answer": "Ìkọ̀ àti fífọ́ abo ràkúnmí náà"
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Òkè Sinai ní aṣálẹ̀",
+        "Mọ́sálásí Mímọ́ ní Máàkì",
+        "Àfonífojì àwọn èèrà",
+        "Odò Náílì ti Íjíbítì",
+        "Al-Hijr, àfonífojì àpáta tí àwọn ilé òkúta gbígbẹ́ wà"
+      ],
+      "answer": "Al-Hijr, àfonífojì àpáta tí àwọn ilé òkúta gbígbẹ́ wà"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "Tí a rì sínú omi òkun tí ó pínyà",
+        "Afẹ́fẹ́ ńlá àti ìsẹ̀lẹ̀ ilẹ̀ pa á run",
+        "A jí i dìde láàyè sí ọ̀run",
+        "A yípadà sí ọ̀bọ fún rírú ọjọ́ ìsinmi",
+        "A gbà á là nínú ọkọ̀ ojú omi kúrò nínú ìkún omi"
+      ],
+      "answer": "Afẹ́fẹ́ ńlá àti ìsẹ̀lẹ̀ ilẹ̀ pa á run"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

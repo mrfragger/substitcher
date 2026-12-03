@@ -1,0 +1,61 @@
+{
+  "title": "An Glaoiteoir i measc na nAillte Snoite",
+  "intro": "I ngleann tithe cloiche snoite sna haillte, ghlaoigh guth uaigneach sochaí rathúil ar ais chuig Cruthaitheoir amháin. Agus míorúilt bheo curtha ar iontaoibh dó mar chruthúnas, chonaic an figiúr seo buíochas ag casadh ina dúshlán i dtrí lá cinniúnacha.",
+  "clues": [
+    "Chuir Allah mé chuig pobal a shnoigh tithe sna sléibhte le scileanna agus le bród.",
+    "D’iarr mé ar mo mhuintir adhradh a thabhairt d’Allah ina aonar agus íodail a sinsear a thréigean.",
+    "Thug mé camall baineann cumhachtach dóibh mar chomhartha soiléir agus thug mé rabhadh dóibh gan dochar a dhéanamh di.",
+    "Dúirt mé leo ligean di deoch a ól ina seal agus thug mé rabhadh dóibh go mbeadh pionós mar thoradh ar í a theagmháil le rud éigin eile.",
+    "Sháraigh mo mhuintir an t-ordú agus chuir siad bac ar an gcamall baineann in éirí amach uaibhreach.",
+    "Thug mé rabhadh dóibh taitneamh a bhaint as a dtithe ar feadh trí lá, ansin ghabh séideadh mór na daoine a rinne an milleán agus luigh siad gan anam."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Fáidh Hud",
+        "Fáidh Shu'ayb",
+        "An Fáidh Ilyas",
+        "Fáidh Salih",
+        "Fáidh Lút"
+      ],
+      "answer": "Fáidh Salih"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Séanadh agus bacainn an chamaill baineann",
+        "A bheith caite i dtine lasrach as íodail a bhriseadh",
+        "Ag adhradh an lao órga i mo éagmais",
+        "Á shlogadh ag an iasc mór sa bhfarraige",
+        "Ag tógáil áirce chun maireachtáil ón tuile mhór"
+      ],
+      "answer": "Séanadh agus bacainn an chamaill baineann"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "Sliabh Shíonáí san fhásach",
+        "An Mosc Naofa i Mecca",
+        "Gleann na seangán",
+        "Abhainn na Níle san Éigipt",
+        "Al-Hijr, gleann creagach na dtithe cloiche snoite"
+      ],
+      "answer": "Al-Hijr, gleann creagach na dtithe cloiche snoite"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Báite sa bhfarraige scoilte",
+        "Scriosta ag pléascadh agus crith talún mór",
+        "Ardaithe beo chun na bhflaitheas",
+        "Claochlaithe ina n-apaí as briseadh na Sabóide",
+        "Sábháilte ar bord na háirce ón tuile"
+      ],
+      "answer": "Scriosta ag pléascadh agus crith talún mór"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

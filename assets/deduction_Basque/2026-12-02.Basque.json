@@ -1,0 +1,61 @@
+{
+  "title": "Deitzailea amildegi zizelkatuen artean",
+  "intro": "Harkaitzetan zizelkatutako harrizko etxeen haran batean, ahots bakarti batek gizarte oparoa Sortzaile bakar batengana deitu zuen. Froga gisa mirari bizidun bat emanik, figura honek esker ona desafio bihurtzen ikusi zuen hiru egun zorigaiztokoetan.",
+  "clues": [
+    "Alak bidali ninduen mendietan etxeak trebetasunez eta harrotasunez zizelkatu zituen herri batera.",
+    "Nire herria Ala bakarrik gurtzera eta arbasoen idoloak alde batera uztera deitu nuen.",
+    "Gamelu eme indartsu bat ekarri nien seinale argi gisa eta kalterik ez egiteko abisatu nien.",
+    "Txandaka edaten uzteko esan nien eta kalte egiteak zigorra ekarriko zuela ohartarazi nien.",
+    "Nire herriak aginduari muzin egin eta gamelu emeari hankak moztu zizkion matxinada harroputz batean.",
+    "Hiru egunez beren etxeez gozatzeko abisatu nien, baina orduan leherketa bortitz batek gaizkileak harrapatu zituen eta bizigabe geratu ziren."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Hud profeta",
+        "Shu'ayb profeta",
+        "Ilyas profeta",
+        "Salih profeta",
+        "Lut profeta"
+      ],
+      "answer": "Salih profeta"
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Gamelu emearen ukazioa eta izterreko mina",
+        "Idoloak hausteagatik su bizian botata izatea",
+        "Urrezko txahala gurtzen nire absentzian",
+        "Itsasoko arrain handiek irentsita",
+        "Uholde handitik bizirauteko arka bat eraikitzea"
+      ],
+      "answer": "Gamelu emearen ukazioa eta izterreko mina"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Sinai mendia basamortuan",
+        "Mekako Meskita Sakratua",
+        "Inurrien harana.",
+        "Egiptoko Nilo ibaia",
+        "Al-Hijr, harrizko etxe zizelkatuen harana"
+      ],
+      "answer": "Al-Hijr, harrizko etxe zizelkatuen harana"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Itsaso zatituan itota",
+        "Lurrikara eta eztanda handi batek suntsitu zuten",
+        "Zeruetara bizirik altxatuta",
+        "Sabbath hausteagatik tximino bihurtuak",
+        "Uholdeetatik arkan salbatua"
+      ],
+      "answer": "Lurrikara eta eztanda handi batek suntsitu zuten"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

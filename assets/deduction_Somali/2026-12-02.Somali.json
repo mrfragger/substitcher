@@ -1,0 +1,61 @@
+{
+  "title": "Qofka Soo Yeeray Buuraha La Xardhay",
+  "intro": "Dooxo guryo dhagax ah oo loo qoday dhagaxyo, cod keli ah ayaa bulsho barwaaqo ah ugu yeeray hal Abuure. Iyada oo lagu aaminay mucjiso nool oo caddayn u ah, qofkan ayaa arkay mahadnaqa oo isu beddelay caasinimo saddex maalmood gudahood.",
+  "clues": [
+    "Waxaa Alle ii soo diray dad guryo ku xardhay buuraha iyagoo xirfad iyo kibir leh.",
+    "Waxaan dadkayga ugu yeeray inay caabudaan Alle oo keliya oo ay ka tagaan sanamyadii awowayaashood.",
+    "Waxaan u keenay hashii weynayd calaamad cad, waxaanan uga digay inaysan wax yeelin.",
+    "Waxaan u sheegay inay cabbaan markeeda, waxaana uga digay in taabashada iyada oo waxyeello leh ay ciqaab keeni doonto.",
+    "Dadkaygu waxay ka hor yimaadeen amarka oo waxay gowraceen hashii iyagoo kibir badan.",
+    "Waxaan uga digay inay guryahooda ku raaxaystaan ​​saddex maalmood, ka dibna qarax xooggan ayaa qabsaday dadkii xumaanta sameeyay wayna jiifeen iyagoo aan waxba haysan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Nabi Huud",
+        "Nabi Shucayb",
+        "Nabi Ilyaas",
+        "Nabi Saalix",
+        "Nabi Luut"
+      ],
+      "answer": "Nabi Saalix"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "Dafiridda iyo jabka geela",
+        "In lagu tuuro dab ololaya si loo jebiyo sanamyada",
+        "Caabudidda weysha dahabka ah anigoo maqan",
+        "Waxaa liqay kalluunka weyn ee badda ku jira",
+        "Samaynta doon si aad uga badbaado daadkii weynaa"
+      ],
+      "answer": "Dafiridda iyo jabka geela"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Buur Siinay oo lamadegaanka ku taal",
+        "Masjidka Barakeysan ee Makka",
+        "Dooxada quraanjada",
+        "Webiga Niil ee Masar",
+        "Al-Hijr, dooxada dhagaxa ah ee guryaha dhagaxa la xardhay"
+      ],
+      "answer": "Al-Hijr, dooxada dhagaxa ah ee guryaha dhagaxa la xardhay"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Badda kala go'day ayaa ku qaraqmay",
+        "Waxaa burburiyay qarax xooggan iyo dhulgariir",
+        "Kor loogu qaaday samada isagoo nool",
+        "Waxaa loo beddelay daanyeerro si ay u jabiyaan Sabtida",
+        "Daadkii ayaa laga badbaadiyay doonnidii dusheeda"
+      ],
+      "answer": "Waxaa burburiyay qarax xooggan iyo dhulgariir"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

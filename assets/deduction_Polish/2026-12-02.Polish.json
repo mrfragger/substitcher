@@ -1,0 +1,61 @@
+{
+  "title": "Wzywający wśród rzeźbionych klifów",
+  "intro": "W dolinie kamiennych domów wykutych w klifach, samotny głos przywołał kwitnące społeczeństwo z powrotem do jedynego Stwórcy. Powierzona żywemu cudowi jako dowód, ta postać obserwowała, jak wdzięczność przeradza się w bunt w ciągu trzech fatalnych dni.",
+  "clues": [
+    "Zostałem posłany przez Allaha do ludu, który z kunsztem i dumą budował domy w górach.",
+    "Wezwałem swój lud, aby czcił wyłącznie Allaha i porzucił bożki swoich przodków.",
+    "Przyprowadziłem im potężną wielbłądzicę jako jasny znak i ostrzegłem ich, żeby jej nie robili krzywdy.",
+    "Powiedziałem im, żeby pozwolili jej pić, gdy nadejdzie jej kolej, i ostrzegłem, że zrobienie jej krzywdy będzie karane.",
+    "Mój lud zlekceważył rozkaz i w aroganckim geście buntu sparaliżował wielbłądzicę.",
+    "Ostrzegłem ich, żeby cieszyli się swoimi domami przez trzy dni, lecz wówczas potężny huk porwał przestępców i leżeli bez życia."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Prorok Hud",
+        "Prorok Szuajb",
+        "Prorok Ilyas",
+        "Prorok Salih",
+        "Prorok Lut"
+      ],
+      "answer": "Prorok Salih"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Zaprzeczenie i złamanie ścięgna wielbłądzicy",
+        "Wrzucenie w płonący ogień za niszczenie bożków",
+        "Oddawanie czci złotemu cielcowi pod moją nieobecność",
+        "Połknięty przez wielką rybę w morzu",
+        "Budowa arki, która przetrwa wielki potop"
+      ],
+      "answer": "Zaprzeczenie i złamanie ścięgna wielbłądzicy"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Góra Synaj na pustyni",
+        "Święty Meczet w Mekce",
+        "Dolina mrówek",
+        "Rzeka Nil w Egipcie",
+        "Al-Hijr, skalista dolina z rzeźbionymi kamiennymi domami"
+      ],
+      "answer": "Al-Hijr, skalista dolina z rzeźbionymi kamiennymi domami"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Utonął w rozstępującym się morzu",
+        "Zniszczony przez potężny wybuch i trzęsienie ziemi",
+        "Podniesiony żywy do niebios",
+        "Zamienieni w małpy za łamanie szabatu",
+        "Ocaleni na pokładzie arki przed potopem"
+      ],
+      "answer": "Zniszczony przez potężny wybuch i trzęsienie ziemi"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

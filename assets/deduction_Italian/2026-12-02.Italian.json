@@ -1,0 +1,61 @@
+{
+  "title": "Il richiamo tra le rupi scolpite",
+  "intro": "In una valle di case di pietra scavate nelle scogliere, una voce solitaria richiamò una fiorente società a ricondursi all'unico Creatore. Affidata a questa figura un miracolo vivente come prova, vide la gratitudine trasformarsi in sfida in tre giorni fatidici.",
+  "clues": [
+    "Sono stato inviato da Allah a un popolo che scavava case nelle montagne con abilità e orgoglio.",
+    "Ho esortato il mio popolo ad adorare solo Allah e ad abbandonare gli idoli dei loro antenati.",
+    "Ho portato loro una possente cammella come segno inequivocabile e li ho avvertiti di non farle del male.",
+    "Ho detto loro di lasciarla bere a sua volta e ho avvertito che toccarla in modo dannoso avrebbe comportato una punizione.",
+    "Il mio popolo disobbedì all'ordine e, in un atto di arrogante ribellione, ferì gravemente la cammella.",
+    "Li avvertii di godersi le loro case per tre giorni, poi una potente esplosione colpì i malfattori e li lasciai senza vita."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "Profeta Hud",
+        "Profeta Shu'ayb",
+        "Il profeta Ilia",
+        "Profeta Salih",
+        "Profeta Lutero"
+      ],
+      "answer": "Profeta Salih"
+    },
+    "trial": {
+      "label": "Prova/Evento",
+      "options": [
+        "La negazione e l'immobilizzazione della cammella",
+        "Essere gettati in un fuoco ardente per aver distrutto gli idoli",
+        "Adorare il vitello d'oro in mia assenza",
+        "Essere inghiottito dai grandi pesci del mare",
+        "Costruire un'arca per sopravvivere al grande diluvio"
+      ],
+      "answer": "La negazione e l'immobilizzazione della cammella"
+    },
+    "location": {
+      "label": "Elemento chiave",
+      "options": [
+        "Il monte Sinai nel deserto",
+        "La Sacra Moschea della Mecca",
+        "La valle delle formiche",
+        "Il fiume Nilo d'Egitto",
+        "Al-Hijr, la valle rocciosa delle case in pietra scolpita"
+      ],
+      "answer": "Al-Hijr, la valle rocciosa delle case in pietra scolpita"
+    },
+    "outcome": {
+      "label": "Risultato",
+      "options": [
+        "Annegato nel mare diviso",
+        "Distrutto da una potente esplosione e da un terremoto",
+        "Risuscitato vivo al cielo",
+        "Trasformati in scimmie per aver violato il sabato",
+        "Salvati a bordo dell'arca dal diluvio"
+      ],
+      "answer": "Distrutto da una potente esplosione e da un terremoto"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Uwiyambaje mu mabuye yashushanyije",
+  "intro": "Mu kibaya cy’amazu y’amabuye yashushanyijwe mu bitare, ijwi rimwe ryahamagaye umuryango utera imbere risubira ku Muremyi umwe. Ahawe igitangaza kizima nk'igihamya, uyu muntu yabonye gushima guhinduka ukwigomeka mu minsi itatu y’amakuba.",
+  "clues": [
+    "Natumwe na Allah ku bantu bashushanyije amazu mu misozi bakoresheje ubuhanga n'ishema.",
+    "Nahamagariye abantu banjye gusenga Allah wenyine no kureka ibigirwamana by'abakurambere babo.",
+    "Nabazaniye ingamiya nini y'ingore nk'ikimenyetso gisobanutse kandi ndababurira kutayigirira nabi.",
+    "Nababwiye ko bamureka akanywa inzoga mu gihe cye, kandi nababwiye ko kumukoraho byamuzanira igihano.",
+    "Abantu banjye banze itegeko, batema ingamiya y'ingore mu bwigomeke bukabije.",
+    "Nababuriye ngo bishimire amazu yabo iminsi itatu, hanyuma igisasu gikomeye gihita gifata abagizi ba nabi bararyama bapfa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndi nde?",
+      "options": [
+        "Umuhanuzi Hud",
+        "Intumwa Shu'ayb",
+        "Intumwa Ilyas",
+        "Intumwa Salih",
+        "Umuhanuzi Lut"
+      ],
+      "answer": "Intumwa Salih"
+    },
+    "trial": {
+      "label": "Igeragezwa/Ikibazo",
+      "options": [
+        "Kwanga no gukomeretsa ingamiya y'ingore",
+        "Gutabwa mu muriro ugurumana kubera kumenagura ibigirwamana",
+        "Gusenga inyana ya zahabu ntahari",
+        "Kumirwa n'ifi nini mu nyanja",
+        "Kubaka ubwato kugira ngo burokoke umwuzure ukomeye"
+      ],
+      "answer": "Kwanga no gukomeretsa ingamiya y'ingore"
+    },
+    "location": {
+      "label": "Ikintu cy'ingenzi",
+      "options": [
+        "Umusozi wa Sinayi mu butayu",
+        "Umusigiti Mutagatifu i Maka",
+        "Ikibaya cy'ibimonyo",
+        "Uruzi rwa Nili rwo mu Misiri",
+        "Al-Hijr, ikibaya cy'amabuye kirimo amazu y'amabuye ashushanyije"
+      ],
+      "answer": "Al-Hijr, ikibaya cy'amabuye kirimo amazu y'amabuye ashushanyije"
+    },
+    "outcome": {
+      "label": "Ibisubizo",
+      "options": [
+        "Yarohamye mu nyanja yagabanutsemo ibice",
+        "Yasenyutse n'igitero gikomeye n'umutingito w'isi",
+        "Yazuwe mu ijuru ari muzima",
+        "Yahinduwe inkende kubera kwica Isabato",
+        "Yarokowe mu bwato kubera umwuzure"
+      ],
+      "answer": "Yasenyutse n'igitero gikomeye n'umutingito w'isi"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "O Chamador Entre os Cantís Esculpidos",
+  "intro": "Nun val de casas de pedra esculpidas en cantís, unha voz solitaria chamou a unha sociedade próspera de volta a un único Creador. Confiada cun milagre vivente como proba, esta figura viu como a gratitude se convertía en desafío en tres días fatídicos.",
+  "clues": [
+    "Fun enviado por Alá a un pobo que esculpiu casas nas montañas con habilidade e orgullo.",
+    "Chamei ao meu pobo a adorar só a Alá e a abandonar os ídolos dos seus antepasados.",
+    "Trouxenlles unha poderosa cameloa como sinal claro e advertilles que non lle fixesen dano.",
+    "Díxenlles que a deixasen beber á súa vez e advertinlles que se a tocasen con algún tipo de dano sería castigada.",
+    "O meu pobo desafiou a orde e cortou os tendóns da camelo nunha arrogante rebelión.",
+    "Advertilles que gozasen dos seus fogares durante tres días, e entón unha forte explosión apoderouse dos malfeitores, que quedaron sen vida."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quen son eu?",
+      "options": [
+        "Profeta Hud",
+        "Profeta Shu'ayb",
+        "Profeta Ilyas",
+        "Profeta Salih",
+        "Profeta Lut"
+      ],
+      "answer": "Profeta Salih"
+    },
+    "trial": {
+      "label": "Proba/Evento",
+      "options": [
+        "A negación e as pernas do brazo da camelo",
+        "Ser lanzado a un lume abrasador por romper ídolos",
+        "Adorando o becerro de ouro na miña ausencia",
+        "Sendo tragado polos grandes peixes do mar",
+        "Construíndo unha arca para sobrevivir ao gran diluvio"
+      ],
+      "answer": "A negación e as pernas do brazo da camelo"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "Monte Sinaí no deserto",
+        "A Mesquita Sagrada da Meca",
+        "O val das formigas",
+        "O río Nilo de Exipto",
+        "Al-Hijr, o val rochoso das casas de pedra tallada"
+      ],
+      "answer": "Al-Hijr, o val rochoso das casas de pedra tallada"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Afogado no mar dividido",
+        "Destruído por unha forte explosión e terremoto",
+        "Elevado vivo aos ceos",
+        "Transformados en simios por romper o sábado",
+        "Salvados a bordo da arca do diluvio"
+      ],
+      "answer": "Destruído por unha forte explosión e terremoto"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Kizuizi cha Chuma na Shaba",
+  "intro": "Hebu wazia upeo mkubwa wa macho ambapo jua linaonekana kuzama katika maji yenye giza, na mbali zaidi, kati ya safu mbili ndefu za milima, watu wenye kukata tamaa wanaomba ulinzi. Msafiri hodari aliye na uwezo katika kila njia anafika mahali hapa, akikabiliwa na chaguo kati ya ushuru na huduma kwa ajili ya Mwenyezi Mungu.",
+  "clues": [
+    "Mwenyezi Mungu amenipa njia na njia juu ya dunia, na nikafuata njia.",
+    "Nilifika mahali jua lilipokuwa likitua na kukuta jua likitua katika chemchemi yenye giza karibu na watu niliopewa mamlaka juu yao.",
+    "Kisha nikafika mahali jua linapochomoza na nikakuta watu wasio na mahali pa kujikinga nalo.",
+    "Nilifika kati ya vizuizi viwili vya milima na kukutana na watu ambao hawakuweza kuelewa vizuri usemi.",
+    "Walinipa heshima kama ningejenga kizuizi kati yao na Ya'juj na Ma'juj, lakini nikasema kile ambacho Mola wangu aliniweka ndani yake ni bora zaidi, na nikaomba nguvu na chuma.",
+    "Nilirundika mabamba ya chuma kati ya miamba, nikawasha moto kwa kutumia mvukuto, na kumimina shaba iliyoyeyushwa juu yake ili kutengeneza kizuizi ambacho hawangeweza kupanda au kuchimba."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Jalut",
+        "Qarun",
+        "Abu Lahab",
+        "Namrud",
+        "Dhul-Qarnayn"
+      ],
+      "answer": "Dhul-Qarnayn"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Kujenga safina ili kuokoka gharika kubwa",
+        "Kujenga kizuizi cha kuwazuia Ya'juj na Ma'juj",
+        "Kunusurika kumezwa na samaki mkubwa",
+        "Kugawanya bahari kwa fimbo ili kutoroka jeshi",
+        "Kutupwa kwenye moto uliokuwa baridi na salama"
+      ],
+      "answer": "Kujenga kizuizi cha kuwazuia Ya'juj na Ma'juj"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Safina iliyojengwa kwa mbao na misumari",
+        "Jumba lenye sakafu ya kioo",
+        "Fimbo iliyogeuka kuwa nyoka",
+        "Ndama wa dhahabu aliyetengenezwa kwa vito vya mapambo",
+        "Karatasi za chuma zilizofungwa kwa shaba iliyoyeyushwa"
+      ],
+      "answer": "Karatasi za chuma zilizofungwa kwa shaba iliyoyeyushwa"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Kizuizi hubaki hadi ahadi ya Mwenyezi Mungu itakapokuja na kusawazishwa",
+        "Watu walibadilishwa kwa kuvunja Sabato",
+        "Bahari iliwafunika wale waliokuwa wakiwafuatilia na wakazama",
+        "Jeshi la tembo lilipigwa mawe na ndege",
+        "Moto ukawa baridi na usalama kwa amri ya Mwenyezi Mungu"
+      ],
+      "answer": "Kizuizi hubaki hadi ahadi ya Mwenyezi Mungu itakapokuja na kusawazishwa"
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

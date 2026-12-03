@@ -1,0 +1,61 @@
+{
+  "title": "Den som ringer bland de huggna klipporna",
+  "intro": "I en dal av stenhus uthuggna i klippor, kallade en ensam röst ett blomstrande samhälle tillbaka till en enda Skapare. Anförtrodd ett levande mirakel som bevis, såg denna gestalt tacksamhet förvandlas till trots under tre ödesdigra dagar.",
+  "clues": [
+    "Jag sändes av Allah till ett folk som med skicklighet och stolthet högg ut hus i bergen.",
+    "Jag uppmanade mitt folk att dyrka Allah allena och överge sina förfäders avgudar.",
+    "Jag gav dem en mäktig kamelhona som ett tydligt tecken och varnade dem för att skada henne.",
+    "Jag sa åt dem att låta henne dricka i sin tur och varnade dem för att det skulle bli straffat att röra henne med skada.",
+    "Mitt folk trotsade befallningen och lät kamelhonan häva i arrogant uppror.",
+    "Jag varnade dem för att de skulle njuta av sina hem i tre dagar, men en väldig vindpust grep de onda och de låg där döda."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Profeten Hud",
+        "Profeten Shu'ayb",
+        "Profeten Ilyas",
+        "Profeten Salih",
+        "Profeten Lut"
+      ],
+      "answer": "Profeten Salih"
+    },
+    "trial": {
+      "label": "Test/Evenemang",
+      "options": [
+        "Förnekelsen och förträngningen av honkamelen",
+        "Att bli kastad i en flammande eld för att ha brutit sönder avgudabilder",
+        "Tillber guldkalven i min frånvaro",
+        "Att bli uppslukad av de stora fiskarna i havet",
+        "Att bygga en ark för att överleva den stora översvämningen"
+      ],
+      "answer": "Förnekelsen och förträngningen av honkamelen"
+    },
+    "location": {
+      "label": "Nyckelelement",
+      "options": [
+        "Sinaiberget i öknen",
+        "Den heliga moskén i Mecka",
+        "Myrornas dal",
+        "Nilen i Egypten",
+        "Al-Hijr, den klippiga dalen med snidade stenhus"
+      ],
+      "answer": "Al-Hijr, den klippiga dalen med snidade stenhus"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Drunknade i det delade havet",
+        "Förstördes av en kraftig explosion och jordbävning",
+        "Levande uppväckt till himlen",
+        "Förvandlades till apor för att de bröt sabbaten",
+        "Räddad ombord på arken från syndafloden"
+      ],
+      "answer": "Förstördes av en kraftig explosion och jordbävning"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

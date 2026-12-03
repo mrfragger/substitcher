@@ -18,7 +18,7 @@ class FontCategory {
   static const String baloo = 'baloo';
   static const String alternates = 'alternates';
   static const String studio177 = '177studio';
-  static const String various = 'various';
+  static const String typodermic = 'typodermic';
   static const String various123 = 'various123';
 }
 

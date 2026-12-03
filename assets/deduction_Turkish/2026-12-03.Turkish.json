@@ -1,0 +1,61 @@
+{
+  "title": "Demir ve Bakır Bariyeri",
+  "intro": "Güneşin karanlık sulara batıyormuş gibi göründüğü uçsuz bucaksız bir ufuk hayal edin; çok daha ötede, iki yükselen dağ sırası arasında, çaresiz bir halk korunma için yalvarıyor. Her yolu kontrol edebilecek imkanlara sahip güçlü bir yolcu bu yere varıyor ve Allah yolunda haraç ödemek ile hizmet etmek arasında bir seçimle karşı karşıya kalıyor.",
+  "clues": [
+    "Allah bana yeryüzünde yollar ve imkanlar verdi ve ben de bir yolu izledim.",
+    "Güneşin battığı yere ulaştım ve yetkim verilen bir halkın yakınlarında, bulanık bir pınarın dibinde battığını gördüm.",
+    "Sonra güneşin doğduğu yere ulaştım ve orada güneşten korunacak hiçbir yeri olmayan bir halkla karşılaştım.",
+    "İki dağ geçidi arasından vardım ve konuşmayı zar zor anlayabilen bir halkla karşılaştım.",
+    "Onlar, eğer onlarla Ya'cuj ve Ma'cuj arasına bir engel inşa edersem bana haraç teklif ettiler, ama ben Rabbimin beni yerleştirdiği yerin daha iyi olduğunu söyledim ve güç ve demir istedim.",
+    "Kayalıkların arasına demir levhalar yığdım, körükle ateş yaktım ve tırmanamayacakları veya kazamayacakları bir bariyer oluşturmak için üzerine erimiş bakır döktüm."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Jalut",
+        "Karun",
+        "Ebu Lahab",
+        "Namrud",
+        "Zülkarneyn"
+      ],
+      "answer": "Zülkarneyn"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "Büyük bir tufandan kurtulmak için bir gemi inşa etmek",
+        "Ya'cuj ve Ma'cuj'u çevrelemek için bir bariyer inşa etmek",
+        "Büyük bir balık tarafından yutulmaktan kurtulmak",
+        "Bir ordudan kaçmak için denizi bir asa ile ikiye ayırmak.",
+        "Soğuyup güvenli hale gelen bir ateşe atılmak"
+      ],
+      "answer": "Ya'cuj ve Ma'cuj'u çevrelemek için bir bariyer inşa etmek"
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Tahtalardan ve çivilerden yapılmış bir gemi",
+        "Cam zeminli bir saray",
+        "Yılana dönüşen bir asa",
+        "Mücevherlerden yapılmış altın bir buzağı.",
+        "Eritilmiş bakırla kapatılmış demir levhalar"
+      ],
+      "answer": "Eritilmiş bakırla kapatılmış demir levhalar"
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Bu engel, Allah'ın vaadi gerçekleşene ve ortadan kalkana kadar varlığını sürdürür.",
+        "İnsanlar Şabat gününü ihlal ettikleri için değişime uğradılar.",
+        "Deniz, takipçilerin üzerine kapandı ve boğuldular.",
+        "Fil ordusu, taş atan kuşlar tarafından vurularak yok edildi.",
+        "Allah'ın emriyle ateş serinliğe ve güvenliğe dönüştü."
+      ],
+      "answer": "Bu engel, Allah'ın vaadi gerçekleşene ve ortadan kalkana kadar varlığını sürdürür."
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

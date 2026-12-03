@@ -1,0 +1,61 @@
+{
+  "title": "L'appelant parmi les falaises sculptées",
+  "intro": "Dans une vallée de maisons de pierre creusées à flanc de falaise, une voix solitaire appela une société florissante à se tourner vers un Créateur unique. Dépositaire d'un miracle vivant comme preuve, cette figure vit la gratitude se muer en rébellion en trois jours fatidiques.",
+  "clues": [
+    "J'ai été envoyé par Allah vers un peuple qui, avec habileté et fierté, creusait des maisons dans les montagnes.",
+    "J'ai appelé mon peuple à adorer Allah seul et à abandonner les idoles de leurs ancêtres.",
+    "Je leur ai amené une chamelle puissante comme signe évident et je les ai avertis de ne pas lui faire de mal.",
+    "Je leur ai dit de la laisser boire à son tour et je les ai avertis que tout geste déplacé envers elle serait puni.",
+    "Mon peuple a désobéi à l'ordre et, dans une rébellion arrogante, a mutilé la chamelle.",
+    "Je les avais prévenus de profiter de leurs maisons pendant trois jours, puis une violente explosion s'abattit sur les malfaiteurs et ils gisaient sans vie."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Prophète Hud",
+        "Prophète Shu'ayb",
+        "Le prophète Ilyas",
+        "Prophète Salih",
+        "Le prophète Lout"
+      ],
+      "answer": "Prophète Salih"
+    },
+    "trial": {
+      "label": "Essai/Événement",
+      "options": [
+        "Le déni et l'entrave de la chamelle",
+        "Être jeté dans un brasier pour avoir brisé des idoles",
+        "Adorer le veau d'or en mon absence",
+        "Être avalé par le grand poisson de la mer",
+        "Construire une arche pour survivre au grand déluge"
+      ],
+      "answer": "Le déni et l'entrave de la chamelle"
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "Le mont Sinaï dans le désert",
+        "La Mosquée sacrée de La Mecque",
+        "La vallée des fourmis",
+        "Le Nil d'Égypte",
+        "Al-Hijr, la vallée rocheuse des maisons en pierre sculptée"
+      ],
+      "answer": "Al-Hijr, la vallée rocheuse des maisons en pierre sculptée"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "Noyé dans la mer séparée",
+        "Détruit par une puissante explosion et un tremblement de terre",
+        "Ressuscité vivant jusqu'aux cieux",
+        "Transformés en singes pour avoir enfreint le sabbat",
+        "Sauvés du déluge à bord de l'arche"
+      ],
+      "answer": "Détruit par une puissante explosion et un tremblement de terre"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

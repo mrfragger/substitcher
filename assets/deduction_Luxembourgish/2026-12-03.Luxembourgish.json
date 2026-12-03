@@ -1,0 +1,61 @@
+{
+  "title": "D'Barrière aus Eisen a Koffer",
+  "intro": "Stellt Iech en enorme Horizont vir, wou d'Sonn an däischtert Waasser ënnergeet, a wäit driwwer eraus, tëscht zwou riesege Biergketten, freet e verzweifelt Vollek ëm Schutz. E mächtege Reesenden, deen iwwer all Wee berechtegt ass, kënnt op dëser Plaz un, konfrontéiert mat der Wiel tëscht Tribut an Déngscht fir Allahs Wuel.",
+  "clues": [
+    "Mir goufen Mëttelen a Weeër iwwer d'Äerd vun Allah ginn, an ech sinn engem Wee gefollegt.",
+    "Ech sinn op der Plaz vun der Sonnenënnergang ukomm a fonnt, datt se an enger däischterer Quell bei engem Vollek ënnergaangen ass, iwwer dat ech Autoritéit kritt hunn.",
+    "Dunn sinn ech op der Plaz vun der Sonnenopgang ukomm a hunn e Vollek fonnt, dat kee Schutz virun hir hat.",
+    "Ech sinn tëscht zwou Biergbarrièren ukomm a sinn op e Vollek gestouss, dat kaum eng Sprooch verstanen huet.",
+    "Si hunn mir Tribut ugebueden, wann ech eng Barrière tëscht hinnen an dem Ya'juj an dem Ma'juj géif bauen, mä ech hunn gesot, datt dat, an deem mäin Här mech bestallt huet, besser ass, an hunn ëm Kraaft an Eisen gefrot.",
+    "Ech hunn Eisenblecher tëscht d'Fielsen opgestapelt, mat engem Balg Feier ugestach a geschmollte Koffer driwwer gegoss, fir eng Barrière ze maachen, duerch déi se net klammen oder gruewe konnten."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "Jalut",
+        "Qarun",
+        "Abu Lahab",
+        "Namrud",
+        "Dhul-Qarnayn"
+      ],
+      "answer": "Dhul-Qarnayn"
+    },
+    "trial": {
+      "label": "Prozess/Evenement",
+      "options": [
+        "Eng Ark bauen fir eng grouss Iwwerschwemmung ze iwwerliewen",
+        "Eng Barrière bauen fir Ya'juj a Ma'juj ze enthalen",
+        "Iwwerliewen, vun engem grousse Fësch verschléckt ze ginn",
+        "D'Mier mat engem Staf trennen fir enger Arméi ze flüchten",
+        "An e Feier gehäit ginn, dat kill a sécher gouf"
+      ],
+      "answer": "Eng Barrière bauen fir Ya'juj a Ma'juj ze enthalen"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "Eng Ark aus Planken an Neel gebaut",
+        "E Palais mat engem Buedem aus Glas",
+        "E Staff, deen zu enger Schlaang gouf",
+        "E gëllent Kalb aus Bijouen",
+        "Eisenblecher mat geschmoltenem Koffer versiegelt"
+      ],
+      "answer": "Eisenblecher mat geschmoltenem Koffer versiegelt"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "D'Barriär bleift bestoen, bis d'Versprieche vun Allah kënnt an se ausgeglach gëtt",
+        "D'Leit hunn sech verännert, well se de Sabbat gebrach hunn",
+        "D'Mier huet sech iwwer d'Verfolleger zougemaach an si sinn erdronk",
+        "D'Elefantenarméi gouf vu Vigel mat Steng erofgeschloen",
+        "D'Feier gouf op dem Kommando vum Allah zu Killheet a Sécherheet"
+      ],
+      "answer": "D'Barriär bleift bestoen, bis d'Versprieche vun Allah kënnt an se ausgeglach gëtt"
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

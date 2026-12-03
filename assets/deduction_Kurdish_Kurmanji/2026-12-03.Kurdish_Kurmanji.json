@@ -1,0 +1,61 @@
+{
+  "title": "Astengiya Hesin û Sifir",
+  "intro": "Xeyal bike asoyekî fireh ku tê de roj xuya dike ku dikeve nav avên tarî, û dûrtir, di navbera du rêzeçiyayên bilind de, gelek mirovên bêhêvî ji bo parastinê lava dikin. Rêwîyekî bihêz ku bi derfetên xwe li ser her rêyê dixebite digihîje vê derê, û bi hilbijartinekê re rû bi rû ye di navbera perestin û xizmetkirina ji bo Xwedê de.",
+  "clues": [
+    "Xwedê rê û rêbaz li ser erdê dan min û min rêyek şopand.",
+    "Ez gihîştim cihê ku roj diçe ava û min dît ku ew di kaniyeke tarî de, li nêzîkî gelek kesên ku desthilatdarî li ser wan hatibû dayîn, diçe ava.",
+    "Piştre ez gihîştim cihê ku roj hiltê û min gelek dît ku tu stargeh jê tunebû.",
+    "Ez gihîştim navbera du çiyayan û rastî gelek kesan hatim ku hema hema nikarin axaftinê fêm bikin.",
+    "Wan ji min re bac dan ger ez di navbera wan û Yecûc û Mecûc de bendekî ava bikim, lê min got tiştê ku Xwedayê min min tê de bicîh kiriye çêtir e, û min hêz û hesin xwest.",
+    "Min pelên hesin di navbera zinaran de kom kirin, bi xişir agir pêxist û sifirê heliyayî li ser rijand da ku astengiyek çêbikim ku ew nikaribin pê bikevin an jî tê de bikolin."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Jalut",
+        "Qarûn",
+        "Ebû Leheb",
+        "Nemrûd",
+        "Zul-Qerneyn"
+      ],
+      "answer": "Zul-Qerneyn"
+    },
+    "trial": {
+      "label": "Ceribandin/Bûyer",
+      "options": [
+        "Avakirina keştiyekê ji bo xilasbûna ji tofana mezin",
+        "Çêkirina bendavê ji bo dorpêçkirina Yecûc û Mecûc",
+        "Ji daqurtandina ji aliyê masiyek mezin ve sax filitîn",
+        "Ji bo revîna ji artêşekê, deryayê bi gopalê veqetînin",
+        "Avêtina nav agirê ku sar û ewle bûye"
+      ],
+      "answer": "Çêkirina bendavê ji bo dorpêçkirina Yecûc û Mecûc"
+    },
+    "location": {
+      "label": "Hêmana Sereke",
+      "options": [
+        "Keştiyek ji taxte û mixan hatiye çêkirin",
+        "Qesrek bi erd ji cam",
+        "Dara ku bû mar",
+        "Gûlakek zêrîn ji zêrên çêkirî",
+        "Pelên hesinî yên bi sifirê heliyayî hatine mohrkirin"
+      ],
+      "answer": "Pelên hesinî yên bi sifirê heliyayî hatine mohrkirin"
+    },
+    "outcome": {
+      "label": "Netîce",
+      "options": [
+        "Asteng berdewam dike heta ku soza Xwedê were û ew were hilweşandin.",
+        "Xelk ji bo şikandina roja Şemiyê hate guhertin",
+        "Derya li ser peyrewên xwe girt û ew xeniqîn",
+        "Artêşa fîlan ji aliyê çûkan ve bi keviran hate xistin",
+        "Agir bi fermana Xwedê bû sarbûn û ewlehî"
+      ],
+      "answer": "Asteng berdewam dike heta ku soza Xwedê were û ew were hilweşandin."
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

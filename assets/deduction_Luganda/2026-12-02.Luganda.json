@@ -1,0 +1,61 @@
+{
+  "title": "Omuyita Mu Njazi Eziyooleddwa",
+  "intro": "Mu kiwonvu ky’amaka ag’amayinja agaali gayooleddwa mu njazi, eddoboozi eryali lyokka lyayita ekibiina ekikulaakulana okudda eri Omutonzi omu. Ng’akwasiddwa ekyamagero ekiramu ng’obukakafu, ffiga eno yalaba okwebaza okukyuka ne kufuuka okujeemera mu nnaku ssatu ez’enkomerero.",
+  "clues": [
+    "Nasindika Allah eri abantu abaayoola amaka mu nsozi n’obukugu n’amalala.",
+    "Nayita abantu bange okusinza Allah yekka n’okusuula ebifaananyi bya bajjajjaabwe.",
+    "Nabaleetera engamiya enkazi ey’amaanyi ng’akabonero akategeerekeka era ne mbalabula obutamukolako bulabe.",
+    "Nabagamba nti bamuleke anywe mu kkubo lye era ne balabula nti okumukwatako obulabe kijja kuleeta ekibonerezo.",
+    "Abantu bange baajeemera ekiragiro ne basala eŋŋamira enkazi mu bujeemu obw’amalala.",
+    "Nabalabula okunyumirwa amaka gaabwe okumala ennaku ssatu, olwo okubwatuka okw’amaanyi ne kukwata abakozi ne bagalamira nga tebalina bulamu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nze Ani?",
+      "options": [
+        "Nabbi Hud",
+        "Nabbi Shu'ayb",
+        "Nabbi Ilyas",
+        "Nabbi Salih",
+        "Nabbi Lut"
+      ],
+      "answer": "Nabbi Salih"
+    },
+    "trial": {
+      "label": "Okugezesebwa/Ekibaddewo",
+      "options": [
+        "Okwegaana n’okusiba eŋŋamira enkazi",
+        "Okusuulibwa mu muliro ogwaka olw’okumenya ebifaananyi",
+        "Okusinza ennyana eya zaabu nga siriiwo",
+        "Okumira ebyennyanja ebinene mu nnyanja",
+        "Okuzimba eryato okusobola okuwona amataba amanene"
+      ],
+      "answer": "Okwegaana n’okusiba eŋŋamira enkazi"
+    },
+    "location": {
+      "label": "Ekintu Ekikulu",
+      "options": [
+        "Olusozi Sinaayi mu ddungu",
+        "Omuzikiti Omutukuvu e Makka",
+        "Ekiwonvu ky’enseenene",
+        "Omugga Kiyira ogw’e Misiri",
+        "Al-Hijr, ekiwonvu eky’amayinja eky’amaka ag’amayinja agayooleddwa"
+      ],
+      "answer": "Al-Hijr, ekiwonvu eky’amayinja eky’amaka ag’amayinja agayooleddwa"
+    },
+    "outcome": {
+      "label": "Ebivudemu",
+      "options": [
+        "Yabbira mu nnyanja eyawuddwamu",
+        "Yasaanawo olw’okubwatuka okw’amaanyi ne musisi",
+        "Yazuukizibwa nga mulamu okutuuka mu ggulu",
+        "Yafuulibwa enkima olw’okumenya Ssabbiiti",
+        "Yawonyezebwa ku lyato okuva mu mataba"
+      ],
+      "answer": "Yasaanawo olw’okubwatuka okw’amaanyi ne musisi"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

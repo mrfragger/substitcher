@@ -1,0 +1,61 @@
+{
+  "title": "Kutsuja nikerdatud kaljude seas",
+  "intro": "Kaljudesse raiutud kivimajade orus kutsus üksildane hääl õitsvat ühiskonda tagasi ühe Looja juurde. Usaldatud elava ime tõestuseks, nägi see kuju kolme saatusliku päeva jooksul, kuidas tänulikkus muutus trotsiks.",
+  "clues": [
+    "Allah saatis mind rahva juurde, kes ehitas mägedesse oskuslikult ja uhkusega maju.",
+    "Ma kutsusin oma rahvast üles kummardama üksnes Allahi ja hülgama oma esivanemate ebajumalaid.",
+    "Ma tõin neile võimsa emaskamaali selgeks märgiks ja hoiatasin neid, et nad talle liiga ei teeks.",
+    "Ma käskisin neil lasta tal omakorda juua ja hoiatasin, et tema puudutamine toob kaasa karistuse.",
+    "Mu rahvas trotsis käsku ja raius ülbes mässus emase kaameli kintsud.",
+    "Ma hoiatasin neid, et nad naudiksid oma kodusid kolm päeva, siis haaras võimas plahvatus ülekohtutegijad ja nad lamasid elutult."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Prohvet Hud",
+        "Prohvet Šu'ayb",
+        "Prohvet Ilja",
+        "Prohvet Salih",
+        "Prohvet Lut"
+      ],
+      "answer": "Prohvet Salih"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Emase kaameli eitamine ja reielihaste vigastus",
+        "Põlevasse tulle heidetakse ebajumalate purustamise pärast",
+        "Kuldvasika kummardamine minu äraolekul",
+        "Meres oleva suure kala poolt alla neelatud",
+        "Laeva ehitamine suure veeuputuse üleelamiseks"
+      ],
+      "answer": "Emase kaameli eitamine ja reielihaste vigastus"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Siinai mägi kõrbes",
+        "Püha mošee Mekas",
+        "Sipelgate org",
+        "Egiptuse Niiluse jõgi",
+        "Al-Hijr, kivist nikerdatud majadega kaljune org"
+      ],
+      "answer": "Al-Hijr, kivist nikerdatud majadega kaljune org"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Uppus lahku läinud meres",
+        "Hävis võimas plahvatus ja maavärin",
+        "Elusalt taevasse üles äratatud",
+        "Muutusid ahvideks hingamispäeva rikkumise eest",
+        "Päästetud laeval veeuputuse eest"
+      ],
+      "answer": "Hävis võimas plahvatus ja maavärin"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

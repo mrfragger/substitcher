@@ -1,0 +1,669 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "أَوَامِرُ فِي الْقُرْآنِ",
+        "nameEn": "Commands in the Qur'an",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "كُلُوا",
+            "en": "Eat",
+            "ref": "23:51",
+            "verse": "يَـٰٓأَيُّهَا ٱلرُّسُلُ كُلُوا۟ مِنَ ٱلطَّيِّبَـٰتِ وَٱعْمَلُوا۟ صَـٰلِحًا ۖ إِنِّى بِمَا تَعْمَلُونَ عَلِيمٌۭ",
+            "verseEn": "[Allāh said], \"O messengers, eat from the good foods and work righteousness. Indeed I, of what you do, am Knowing."
+          },
+          {
+            "ar": "ارْجِعُوا",
+            "en": "Return",
+            "ref": "12:81",
+            "verse": "ٱرْجِعُوٓا۟ إِلَىٰٓ أَبِيكُمْ فَقُولُوا۟ يَـٰٓأَبَانَآ إِنَّ ٱبْنَكَ سَرَقَ وَمَا شَهِدْنَآ إِلَّا بِمَا عَلِمْنَا وَمَا كُنَّا لِلْغَيْبِ حَـٰفِظِينَ",
+            "verseEn": "Return to your father and say, 'O our father, indeed your son has stolen, and we did not testify except to what we knew. And we were not witnesses of the unseen."
+          },
+          {
+            "ar": "فَذُوقُوا",
+            "en": "So taste",
+            "ref": "8:35",
+            "verse": "وَمَا كَانَ صَلَاتُهُمْ عِندَ ٱلْبَيْتِ إِلَّا مُكَآءًۭ وَتَصْدِيَةًۭ ۚ فَذُوقُوا۟ ٱلْعَذَابَ بِمَا كُنتُمْ تَكْفُرُونَ",
+            "verseEn": "And their prayer at the House [i.e., the Kaʿbah] was not except whistling and handclapping. So taste the punishment for what you disbelieved [i.e., practiced of deviations]."
+          },
+          {
+            "ar": "اقْعُدُوا",
+            "en": "Sit",
+            "ref": "9:46",
+            "verse": "۞ وَلَوْ أَرَادُوا۟ ٱلْخُرُوجَ لَأَعَدُّوا۟ لَهُۥ عُدَّةًۭ وَلَـٰكِن كَرِهَ ٱللَّهُ ٱنۢبِعَاثَهُمْ فَثَبَّطَهُمْ وَقِيلَ ٱقْعُدُوا۟ مَعَ ٱلْقَـٰعِدِينَ",
+            "verseEn": "And if they had intended to go forth, they would have prepared for it [some] preparation. But Allāh disliked their being sent, so He kept them back, and they were told, \"Remain [behind] with those who remain.\""
+          }
+        ]
+      },
+      {
+        "name": "الْمَشَاعِرُ وَالْمَوَاقِفُ النَّفْسِيَّةُ",
+        "nameEn": "Human emotions and inner attitudes",
+        "color": "green",
+        "items": [
+          {
+            "ar": "غَضَبٌ",
+            "en": "wrath",
+            "ref": "7:152",
+            "verse": "إِنَّ ٱلَّذِينَ ٱتَّخَذُوا۟ ٱلْعِجْلَ سَيَنَالُهُمْ غَضَبٌۭ مِّن رَّبِّهِمْ وَذِلَّةٌۭ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُفْتَرِينَ",
+            "verseEn": "Indeed, those who took the calf [for worship] will obtain anger from their Lord and humiliation in the life of this world, and thus do We recompense the inventors [of falsehood]."
+          },
+          {
+            "ar": "يَخْشَىٰ",
+            "en": "fears",
+            "ref": "80:9",
+            "verse": "وَهُوَ يَخْشَىٰ",
+            "verseEn": "While he fears [Allāh],"
+          },
+          {
+            "ar": "يَطْمَعُ",
+            "en": "he desires",
+            "ref": "74:15",
+            "verse": "ثُمَّ يَطْمَعُ أَنْ أَزِيدَ",
+            "verseEn": "Then he desires that I should add more."
+          },
+          {
+            "ar": "صَبَرُوا",
+            "en": "they were patient",
+            "ref": "23:111",
+            "verse": "إِنِّى جَزَيْتُهُمُ ٱلْيَوْمَ بِمَا صَبَرُوٓا۟ أَنَّهُمْ هُمُ ٱلْفَآئِزُونَ",
+            "verseEn": "Indeed, I have rewarded them this Day for their patient endurance - that they are the attainers [of success].\""
+          }
+        ]
+      },
+      {
+        "name": "مُصْطَلَحَاتُ الْحَرْبِ وَالْحَشْدِ وَالْكَيْدِ",
+        "nameEn": "Warfare, mustering and plotting terms",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "ٱلْجُنُودِ",
+            "en": "(of) the hosts",
+            "ref": "85:17",
+            "verse": "هَلْ أَتَىٰكَ حَدِيثُ ٱلْجُنُودِ",
+            "verseEn": "Has there reached you the story of the soldiers -"
+          },
+          {
+            "ar": "ٱلْجَمْعَانِ",
+            "en": "the two hosts",
+            "ref": "3:166",
+            "verse": "وَمَآ أَصَـٰبَكُمْ يَوْمَ ٱلْتَقَى ٱلْجَمْعَانِ فَبِإِذْنِ ٱللَّهِ وَلِيَعْلَمَ ٱلْمُؤْمِنِينَ",
+            "verseEn": "And what struck you on the day the two armies met [at Uḥud] was by permission of Allāh that He might make evident the [true] believers"
+          },
+          {
+            "ar": "فَحَشَرَ",
+            "en": "And he gathered",
+            "ref": "79:23",
+            "verse": "فَحَشَرَ فَنَادَىٰ",
+            "verseEn": "And he gathered [his people] and called out."
+          },
+          {
+            "ar": "كَيْدًا",
+            "en": "a plan",
+            "ref": "21:70",
+            "verse": "وَأَرَادُوا۟ بِهِۦ كَيْدًۭا فَجَعَلْنَـٰهُمُ ٱلْأَخْسَرِينَ",
+            "verseEn": "And they intended for him a plan [i.e., harm], but We made them the greatest losers."
+          }
+        ]
+      },
+      {
+        "name": "جُمُوعُ التَّكْسِيرِ فِي الْقُرْآنِ",
+        "nameEn": "Arabic nouns in the broken plural form",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "أَرْجُلٌ",
+            "en": "feet",
+            "ref": "7:195",
+            "verse": "أَلَهُمْ أَرْجُلٌۭ يَمْشُونَ بِهَآ ۖ أَمْ لَهُمْ أَيْدٍۢ يَبْطِشُونَ بِهَآ ۖ أَمْ لَهُمْ أَعْيُنٌۭ يُبْصِرُونَ بِهَآ ۖ أَمْ لَهُمْ ءَاذَانٌۭ يَسْمَعُونَ بِهَا ۗ قُلِ ٱدْعُوا۟ شُرَكَآءَكُمْ ثُمَّ كِيدُونِ فَلَا تُنظِرُونِ",
+            "verseEn": "Do they have feet by which they walk? Or do they have hands by which they strike? Or do they have eyes by which they see? Or do they have ears by which they hear? Say, [O Muḥammad], \"Call your 'partners' and then conspire against me and give me no respite."
+          },
+          {
+            "ar": "أَفْنَانٍ",
+            "en": "branches",
+            "ref": "55:48",
+            "verse": "ذَوَاتَآ أَفْنَانٍۢ",
+            "verseEn": "Having [spreading] branches."
+          },
+          {
+            "ar": "أَصْحَابُ",
+            "en": "And the inhabitants",
+            "ref": "22:44",
+            "verse": "وَأَصْحَـٰبُ مَدْيَنَ ۖ وَكُذِّبَ مُوسَىٰ فَأَمْلَيْتُ لِلْكَـٰفِرِينَ ثُمَّ أَخَذْتُهُمْ ۖ فَكَيْفَ كَانَ نَكِيرِ",
+            "verseEn": "And the inhabitants of Madyan. And Moses was denied, so I prolonged enjoyment for the disbelievers; then I seized them, and how [terrible] was My reproach."
+          },
+          {
+            "ar": "الْقُرُونِ",
+            "en": "(of) the generations",
+            "ref": "20:51",
+            "verse": "قَالَ فَمَا بَالُ ٱلْقُرُونِ ٱلْأُولَىٰ",
+            "verseEn": "[Pharaoh] said, \"Then what is the case of the former generations?\""
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "موسى",
+    "display": "مُوسَىٰ",
+    "hint": "The prophet called by name in the sacred valley",
+    "verseRef": "20:11",
+    "arabicVerse": "فَلَمَّآ أَتَىٰهَا نُودِىَ يَـٰمُوسَىٰٓ",
+    "verse": "20:11 - And when he came to it, he was called, \"O Moses,"
+  },
+  "scramble": {
+    "verseRef": "57:7",
+    "reference": "Al-Hadid (57:7)",
+    "segments": [
+      "آمِنُوا بِاللَّهِ",
+      "وَرَسُولِهِ وَأَنفِقُوا",
+      "مِمَّا جَعَلَكُم مُّسْتَخْلَفِينَ",
+      "فِيهِ فَالَّذِينَ آمَنُوا",
+      "مِنكُمْ وَأَنفَقُوا",
+      "لَهُمْ أَجْرٌ كَبِيرٌ"
+    ],
+    "translations": [
+      "Believe in Allah and His Messenger",
+      "and spend of what He has made you",
+      "trustees therein And those",
+      "who believe among you",
+      "and spend for them",
+      "(is) a reward great"
+    ],
+    "hint": "Faith and charity bring a great reward",
+    "arabic": "ءَامِنُوا۟ بِٱللَّهِ وَرَسُولِهِۦ وَأَنفِقُوا۟ مِمَّا جَعَلَكُم مُّسْتَخْلَفِينَ فِيهِ ۖ فَٱلَّذِينَ ءَامَنُوا۟ مِنكُمْ وَأَنفَقُوا۟ لَهُمْ أَجْرٌۭ كَبِيرٌۭ",
+    "words": [
+      "ءَامِنُوا۟ بِٱللَّهِ وَرَسُولِهِۦ",
+      "وَأَنفِقُوا۟ مِمَّا جَعَلَكُم",
+      "مُّسْتَخْلَفِينَ فِيهِ ۖ فَٱلَّذِينَ",
+      "ءَامَنُوا۟ مِنكُمْ",
+      "وَأَنفَقُوا۟ لَهُمْ",
+      "أَجْرٌۭ كَبِيرٌۭ"
+    ],
+    "verseEn": "Believe in Allāh and His Messenger and spend out of that in which He has made you successive inheritors. For those who have believed among you and spent, there will be a great reward."
+  },
+  "roothive": {
+    "center": "ع",
+    "outer": [
+      "ن",
+      "ص",
+      "ا",
+      "ط",
+      "ه",
+      "م"
+    ],
+    "root": {
+      "letters": "صنع",
+      "display": "ص ن ع",
+      "translit": "ṣ-n-ʿ",
+      "meaning": "The core idea is skillful making or crafting something with care. Its forms grow from simple making to crafted work, special training, and even built structures.",
+      "occurrences": 20,
+      "lemmaCount": 5
+    },
+    "words": [
+      {
+        "w": "صنع",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "صَنَعُ",
+            "gloss": "make",
+            "type": "verb",
+            "root": "صنع",
+            "count": 15,
+            "ref": "7:137",
+            "pos": 24,
+            "alt": [
+              "construct"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "صُنْع",
+            "gloss": "work",
+            "type": "noun",
+            "root": "صنع",
+            "count": 2,
+            "ref": "18:104",
+            "pos": 11
+          }
+        ]
+      },
+      {
+        "w": "طعم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "طَعِمُ",
+            "gloss": "taste",
+            "type": "verb",
+            "root": "طعم",
+            "count": 5,
+            "ref": "2:249",
+            "pos": 17,
+            "alt": [
+              "ate",
+              "can eat"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "طمع",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "طَمَع",
+            "gloss": "hope",
+            "type": "noun",
+            "root": "طمع",
+            "count": 4,
+            "ref": "7:56",
+            "pos": 9
+          }
+        ]
+      },
+      {
+        "w": "عام",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "عام",
+            "gloss": "year",
+            "type": "noun",
+            "root": "عوم",
+            "count": 9,
+            "ref": "2:259",
+            "pos": 20,
+            "alt": [
+              "one year",
+              "two years"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "عصا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "عَصا",
+            "gloss": "disobeys",
+            "type": "verb",
+            "root": "عصي",
+            "count": 27,
+            "ref": "4:14",
+            "pos": 2,
+            "alt": [
+              "disobey"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "عَصا",
+            "gloss": "staff",
+            "type": "noun",
+            "root": "عصو",
+            "count": 10,
+            "ref": "2:60",
+            "pos": 7
+          }
+        ]
+      },
+      {
+        "w": "عمه",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "عَمَّة",
+            "gloss": "paternal aunts",
+            "type": "noun",
+            "root": "عمم",
+            "count": 3,
+            "ref": "4:23",
+            "pos": 6,
+            "alt": [
+              "father's sisters"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "عهن",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "عِهْن",
+            "gloss": "like wool",
+            "type": "noun",
+            "root": "عهن",
+            "count": 2,
+            "ref": "70:9",
+            "pos": 3
+          }
+        ]
+      },
+      {
+        "w": "منع",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَنَعَ",
+            "gloss": "prevents",
+            "type": "verb",
+            "root": "منع",
+            "count": 12,
+            "ref": "2:114",
+            "pos": 4,
+            "alt": [
+              "has been denied",
+              "prevented"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "نعم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نَعَم",
+            "gloss": "cattle",
+            "type": "noun",
+            "root": "نعم",
+            "count": 33,
+            "ref": "6:138",
+            "pos": 3
+          }
+        ]
+      },
+      {
+        "w": "اطاع",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَطاعَ",
+            "gloss": "obey",
+            "type": "verb",
+            "root": "طوع",
+            "count": 72,
+            "ref": "4:13",
+            "pos": 5,
+            "alt": [
+              "obeys",
+              "obeyed"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اطعم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَطْعَمَ",
+            "gloss": "feed",
+            "type": "verb",
+            "root": "طعم",
+            "count": 13,
+            "ref": "6:14",
+            "pos": 10,
+            "alt": [
+              "feeds",
+              "is fed"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اعان",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَعانَ",
+            "gloss": "assist",
+            "type": "verb",
+            "root": "عون",
+            "count": 2,
+            "ref": "18:95",
+            "pos": 7,
+            "alt": [
+              "helped"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انعم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنْعَمَ",
+            "gloss": "favored",
+            "type": "verb",
+            "root": "نعم",
+            "count": 17,
+            "ref": "4:69",
+            "pos": 8,
+            "alt": [
+              "allah bestowed favor",
+              "has bestowed favor"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "صنعه",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "صَنْعَة",
+            "gloss": "making",
+            "type": "noun",
+            "root": "صنع",
+            "count": 1,
+            "ref": "21:80",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "طاعه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "طاعَة",
+            "gloss": "obedience",
+            "type": "noun",
+            "root": "طوع",
+            "count": 3,
+            "ref": "4:81",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "طعام",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "طَعام",
+            "gloss": "food",
+            "type": "noun",
+            "root": "طعم",
+            "count": 24,
+            "ref": "2:61",
+            "pos": 7,
+            "alt": [
+              "feeding",
+              "feed"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "عاصم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "عاصِم",
+            "gloss": "protector",
+            "type": "active participle",
+            "root": "عصم",
+            "count": 3,
+            "ref": "10:27",
+            "pos": 14,
+            "alt": [
+              "defender"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مناع",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَنّاع",
+            "gloss": "forbidder",
+            "type": "adjective",
+            "root": "منع",
+            "count": 2,
+            "ref": "50:25",
+            "pos": 1,
+            "alt": [
+              "preventer"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مهطع",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُهْطِع",
+            "gloss": "racing ahead",
+            "type": "active participle",
+            "root": "هطع",
+            "count": 3,
+            "ref": "14:43",
+            "pos": 1,
+            "alt": [
+              "hasten"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نعمه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "نِعْمَة",
+            "gloss": "favor",
+            "type": "noun",
+            "root": "نعم",
+            "count": 50,
+            "ref": "2:211",
+            "pos": 11,
+            "alt": [
+              "favor of allah",
+              "favors"
+            ]
+          },
+          {
+            "lemma": "نَعْمَة",
+            "gloss": "pleasant things",
+            "type": "noun",
+            "root": "نعم",
+            "count": 2,
+            "ref": "44:27",
+            "pos": 1,
+            "alt": [
+              "ease"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اصطنع",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "اصْطَنَعْ",
+            "gloss": "chosen",
+            "type": "verb",
+            "root": "صنع",
+            "count": 1,
+            "ref": "20:41",
+            "pos": 1,
+            "form": 8
+          }
+        ]
+      },
+      {
+        "w": "اطعام",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "إِطْعام",
+            "gloss": "feeding",
+            "type": "verbal noun",
+            "root": "طعم",
+            "count": 3,
+            "ref": "5:89",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "مصانع",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "مَصانِع",
+            "gloss": "strongholds",
+            "type": "noun",
+            "root": "صنع",
+            "count": 1,
+            "ref": "26:129",
+            "pos": 2
+          }
+        ]
+      }
+    ],
+    "otherFamily": [],
+    "maxScore": 48,
+    "featuredRoot": "صنع"
+  }
+}

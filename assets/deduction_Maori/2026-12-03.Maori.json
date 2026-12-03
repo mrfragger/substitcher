@@ -1,0 +1,61 @@
+{
+  "title": "Te Ārai o te Rino me te Parahi",
+  "intro": "Whakaarohia tētahi pae tawhiti e tō ana te rā ki roto i ngā wai pōuriuri, ā, i tawhiti rawa atu, i waenganui i ngā pae maunga teitei e rua, ka tono te iwi matekiri kia tiakina. Ka tae mai tētahi kaihaerere nui whai mana ki ngā ara katoa ki tēnei wāhi, me te whiriwhiri i waenga i te takoha me te mahi ki a Allah.",
+  "clues": [
+    "I homai e Allah ki ahau ngā tikanga me ngā ara puta noa i te whenua, ā, i whai ahau i tētahi ara.",
+    "Ka tae atu ahau ki te tōnga o te rā, ā, ka kitea e au e tō ana i roto i tētahi puna pōuriuri e tata ana ki tētahi iwi i tukua mai ki ahau te mana whakahaere.",
+    "Kātahi ahau ka tae ki te putanga mai o te rā, ā, ka kite ahau i tētahi iwi kāore he piringa i reira.",
+    "I tae atu ahau i waenganui i ngā arai maunga e rua, ā, ka tūtaki ahau ki tētahi iwi kāore i te tino mārama ki te kōrero.",
+    "I tuku mai rātou i tētahi takoha ki ahau mēnā ka hanga e ahau he ārai i waenganui i a rātou me Ya'juj me Ma'juj, engari i mea ahau ko tā tōku Ariki i whakatū ai i ahau he pai ake, ā, i tono atu ahau kia homai he kaha me te rino.",
+    "I whakapuranga e ahau ngā rino ki waenganui i ngā pari, i tahuna he ahi ki ngā pupuhi ahi, ā, i ringihia he parahi rewa ki runga hei hanga i tētahi ārai kāore e taea e rātou te piki, te keri rānei mā roto."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Jalut",
+        "Karauna",
+        "Āpu Rāhapi",
+        "Namrud",
+        "Dhul-Qarnayn"
+      ],
+      "answer": "Dhul-Qarnayn"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te hanga i tētahi āka hei oranga mō tētahi waipuke nui",
+        "Te hanga i tētahi ārai hei aukati i a Ya'juj me Ma'juj",
+        "Te ora i te horomia e te ika nui",
+        "Te wehe i te moana ki te tokotoko hei mawhiti i te ope taua",
+        "Te maka ki roto i te ahi i whakamatao, i haumaru hoki"
+      ],
+      "answer": "Te hanga i tētahi ārai hei aukati i a Ya'juj me Ma'juj"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "He āka i hangaia ki ngā papa me ngā whao",
+        "He whare rangatira me te papa karāhe",
+        "He tokotoko i huri hei nakahi",
+        "He kuao kau koura i hangaia ki ngā whakapaipai",
+        "Ngā pepa rino kua hiritia ki te parahi rewa"
+      ],
+      "answer": "Ngā pepa rino kua hiritia ki te parahi rewa"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "Ka mau tonu te ārai kia tae mai rā anō te kupu whakaari a Allah, ā, kia whakakorea rā anō",
+        "I hurihia te iwi nā te takahi i te Hāpati",
+        "I taupokina ngā kaiwhai e te moana, ā, i toremi rātou",
+        "I patua te ope arewhana e ngā manu ki ngā kōhatu",
+        "Nā te whakahau a Allah i huri ai te ahi hei mātao, hei haumaru hoki."
+      ],
+      "answer": "Ka mau tonu te ārai kia tae mai rā anō te kupu whakaari a Allah, ā, kia whakakorea rā anō"
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

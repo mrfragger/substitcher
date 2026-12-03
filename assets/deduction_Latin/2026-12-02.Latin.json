@@ -1,0 +1,61 @@
+{
+  "title": "Vocator Inter Rupes Sculptas",
+  "intro": "In valle domorum lapidearum in rupes sculptarum, vox sola societatem florentem ad unum Creatorem revocabat. Miraculo viventi quasi probatione commissa, haec persona gratiam in contumaciam tribus diebus fatalibus conversam observavit.",
+  "clues": [
+    "Ab Allah missus sum ad populum qui domos in montibus cum arte et superbia exsculpserunt.",
+    "Populum meum vocavi ut solum Allah colerent et idola maiorum suorum relinquerent.",
+    "Camelam magnam eis in signum manifestum attuli et monui ne ei nocerent.",
+    "Dixi eis ut eam vicissim bibere permitterent et monui poenam allaturam esse si eam noceant.",
+    "Populus meus mandatum sprevit et camelam in superba rebellione vinxerunt.",
+    "Monui eos ut domibus suis per triduum fruerentur, deinde ingens flatus nocentes corripuit et exanimes iacuerunt."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Propheta Hud",
+        "Propheta Shu'ayb",
+        "Propheta Ilyas",
+        "Propheta Salih",
+        "Propheta Lut"
+      ],
+      "answer": "Propheta Salih"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "Negatio et femoris debilitatio cameli feminae",
+        "In ignem ardentem proici propter idola confringenda",
+        "Vitulum aureum in absentia mea adorans",
+        "Absorpti a magnis piscibus maris",
+        "Arcam aedificans ad magnum diluvium supervivendum"
+      ],
+      "answer": "Negatio et femoris debilitatio cameli feminae"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Mons Sinai in deserto",
+        "Sacra Mesquita Meccae",
+        "Vallis formicarum",
+        "Nilus Aegypti",
+        "Al-Hijr, vallis saxosa domorum lapide caelatarum"
+      ],
+      "answer": "Al-Hijr, vallis saxosa domorum lapide caelatarum"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "In mari diviso submersi",
+        "Magna flamine et terrae motu deleta",
+        "Vivus ad caelum evectus",
+        "In simias transformati propter sabbatum violandum",
+        "Servati in arca a diluvio"
+      ],
+      "answer": "Magna flamine et terrae motu deleta"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

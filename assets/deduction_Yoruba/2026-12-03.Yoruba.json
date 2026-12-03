@@ -1,0 +1,61 @@
+{
+  "title": "Ìdènà Irin àti Ejò",
+  "intro": "Fojú inú wo ibi gíga kan níbi tí oòrùn ti ń rì sínú omi dúdú, àti ní òkè ńlá, láàárín àwọn òkè ńlá méjì, àwọn ènìyàn tí wọ́n ní ìrẹ̀wẹ̀sì ń bẹ̀bẹ̀ fún ààbò. Arìnrìn àjò alágbára kan tí ó ní agbára lórí gbogbo ipa ọ̀nà dé ibi yìí, tí ó dojúkọ yíyàn láàárín owó orí àti iṣẹ́ ìsìn fún Ọlọ́run.",
+  "clues": [
+    "Allah fún mi ní ọ̀nà àti ipa ọ̀nà lórí ilẹ̀ ayé, mo sì tẹ̀lé ọ̀nà kan.",
+    "Mo dé ibi tí oòrùn ti ń wọ̀, mo sì rí i tí ó ń wọ̀ nínú ìsun omi kan tí ó ṣókùnkùn lẹ́gbẹ̀ẹ́ àwọn ènìyàn tí wọ́n fún mi ní àṣẹ lórí.",
+    "Lẹ́yìn náà ni mo dé ibi tí oòrùn ti ń yọ, mo sì rí àwọn ènìyàn tí kò ní ààbò kankan láti ibẹ̀.",
+    "Mo dé àárín àwọn odi méjì tí ó wà lórí òkè, mo sì pàdé àwọn ènìyàn tí wọn kò mọ bí wọ́n ṣe ń sọ̀rọ̀ dáadáa.",
+    "Wọ́n fún mi ní owó orí tí mo bá lè ṣe ààbò láàrín wọn àti Ya’juj àti Ma’juj, ṣùgbọ́n mo sọ pé ohun tí Olúwa mi fi mí sí ni ó dára jù, mo sì béèrè fún agbára àti irin.",
+    "Mo kó àwọn aṣọ irin jọ sí àárín àwọn àpáta náà, mo fi àwọn ariwo dáná iná, mo sì da bàbà dídán sórí rẹ̀ láti ṣe ààbò tí wọn kò lè gùn tàbí gbẹ́."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Jalut",
+        "Kárún",
+        "Abu Lahab",
+        "Namrud",
+        "Dhul-Qarnayn"
+      ],
+      "answer": "Dhul-Qarnayn"
+    },
+    "trial": {
+      "label": "Ìdánwò/Ìṣẹ̀lẹ̀",
+      "options": [
+        "Kíkọ́ ọkọ̀ ojú omi láti la ìkún omi ńlá kan já",
+        "Kíkó odi kan láti ko Ya’juj àti Ma’juj mọ́lẹ̀",
+        "Bí ẹja ńlá kan bá gbé mi mì, ó yè bọ́ lọ́wọ́ ìṣòro.",
+        "Pín omi òkun pẹ̀lú ọ̀pá láti sá fún ẹgbẹ́ ọmọ ogun kan",
+        "Jíjẹ́ ẹni tí a jù sínú iná tí ó tutù tí ó sì ní ààbò"
+      ],
+      "answer": "Kíkó odi kan láti ko Ya’juj àti Ma’juj mọ́lẹ̀"
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Ọkọ̀ ayọ́kẹ́lẹ́ kan tí a fi pákó àti ìṣó kọ́",
+        "Ààfin pẹ̀lú ilẹ̀ dígí",
+        "Ọ̀pá tí ó di ejò",
+        "Ọmọ màlúù wúrà tí a fi ohun ọ̀ṣọ́ ṣe",
+        "Àwọn aṣọ irin tí a fi bàbà dídì tí a fi dídì"
+      ],
+      "answer": "Àwọn aṣọ irin tí a fi bàbà dídì tí a fi dídì"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "Ìdènà náà dúró títí tí ìlérí Allah yóò fi dé tí a ó sì tẹ́ ẹ sílẹ̀.",
+        "Àwọn ènìyàn yí padà nítorí pé wọ́n rú ọjọ́ ìsinmi",
+        "Òkun pa àwọn tí ń lépa wọn mọ́, wọ́n sì rì sínú omi",
+        "Àwọn ẹyẹ fi òkúta pa àwọn ọmọ ogun erin náà",
+        "Iná náà di ìtútù àti ààbò nípasẹ̀ àṣẹ Allāhu."
+      ],
+      "answer": "Ìdènà náà dúró títí tí ìlérí Allah yóò fi dé tí a ó sì tẹ́ ẹ sílẹ̀."
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}

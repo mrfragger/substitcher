@@ -1,0 +1,61 @@
+{
+  "title": "Volajúci medzi vytesanými útesmi",
+  "intro": "V údolí kamenných domov vytesaných do útesov, osamelý hlas volal prosperujúcu spoločnosť späť k jednému Stvoriteľovi. Zverenej živému zázraku ako dôkazu, táto postava sledovala, ako sa vďačnosť v troch osudných dňoch mení na vzdor.",
+  "clues": [
+    "Bol som poslaný Alahom k ľuďom, ktorí si s hrdosťou a zručnosťou vytesali domy do hôr.",
+    "Vyzval som svoj ľud, aby uctieval iba Alaha a opustil modly svojich predkov.",
+    "Priviedol som im mocnú ťavu ako jasné znamenie a varoval som ich, aby jej neublížili.",
+    "Povedal som im, aby ju nechali piť aj ona a varoval som ich, že ak sa jej dotknú, prinesú si trest.",
+    "Môj ľud ignoroval rozkaz a v arogantnej vzbure ochromil ťavu.",
+    "Varoval som ich, aby si tri dni užívali svoje domovy, potom mocný výbuch zasiahol páchateľov a oni ležali bez života."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Prorok Hud",
+        "Prorok Šu'ayb",
+        "Prorok Iljas",
+        "Prorok Sálih",
+        "Prorok Lut"
+      ],
+      "answer": "Prorok Sálih"
+    },
+    "trial": {
+      "label": "Skúšobná verzia/udalosť",
+      "options": [
+        "Popretie a podrezanie hamstringov ťavy",
+        "Byť hodený do plápolajúceho ohňa za rozbíjanie modiel",
+        "Uctievajúc zlaté teľa v mojej neprítomnosti",
+        "Byť prehltnutý veľkou rybou v mori",
+        "Stavba archy na prežitie veľkej potopy"
+      ],
+      "answer": "Popretie a podrezanie hamstringov ťavy"
+    },
+    "location": {
+      "label": "Kľúčový prvok",
+      "options": [
+        "Hora Sinaj v púšti",
+        "Posvätná mešita v Mekke",
+        "Údolie mravcov",
+        "Rieka Níl v Egypte",
+        "Al-Hidžr, skalnaté údolie s vytesanými kamennými domami"
+      ],
+      "answer": "Al-Hidžr, skalnaté údolie s vytesanými kamennými domami"
+    },
+    "outcome": {
+      "label": "Výsledok",
+      "options": [
+        "Utopený v rozdvojenom mori",
+        "Zničené silným výbuchom a zemetrasením",
+        "Zaživa pozdvihnutý do nebies",
+        "Premenení na opice za porušenie Sabatu",
+        "Zachránený na palube korábu pred potopou"
+      ],
+      "answer": "Zničené silným výbuchom a zemetrasením"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

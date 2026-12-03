@@ -1,0 +1,61 @@
+{
+  "title": "Saucējs starp izgrebtajām klintīm",
+  "intro": "Klintīs izcirstu akmens māju ielejā vientuļa balss aicināja plaukstošu sabiedrību atgriezties pie viena Radītāja. Uzticēta dzīva brīnuma kā pierādījuma, šī būtne trīs liktenīgās dienās vēroja, kā pateicība pārvēršas nepakļāvībā.",
+  "clues": [
+    "Allāhs mani sūtīja pie tautas, kas ar prasmi un lepnumu cēla mājas kalnos.",
+    "Es aicināju savus ļaudis pielūgt tikai Allāhu un atteikties no savu senču elkiem.",
+    "Es viņiem atnesu varenu kamieli kā skaidru zīmi un brīdināju viņus tai nenodarīt pāri.",
+    "Es viņiem teicu, lai ļauj viņai dzert, kad viņa pati ierodas, un brīdināju, ka, pieskaroties viņai ar ļaunu rīcību, tiks piespriests sods.",
+    "Mani ļaudis nepaklausīja pavēlei un augstprātīgā dumpī sažņaudza kamieļu mātīti.",
+    "Es viņus brīdināju trīs dienas baudīt savas mājas, tad spēcīgs vējš sagrāba ļaundarus, un viņi gulēja bez dzīvības."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Pravietis Huds",
+        "Pravietis Šuajbs",
+        "Pravietis Iļja",
+        "Pravietis Salihs",
+        "Pravietis Lūts"
+      ],
+      "answer": "Pravietis Salihs"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Kamieļmātes noliegšana un sastiepumi",
+        "Iemests liesmojošā ugunī par elku sagraušanu",
+        "Pielūdzot zelta teļu manā prombūtnē",
+        "Tikt norītai no lielās zivs jūrā",
+        "Šķirsta būvēšana, lai pārdzīvotu lielos plūdus"
+      ],
+      "answer": "Kamieļmātes noliegšana un sastiepumi"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Sinaja kalns tuksnesī",
+        "Svētā mošeja Mekā",
+        "Skudru ieleja",
+        "Ēģiptes Nīlas upe",
+        "Al-Hidžras akmeņainā ieleja ar cirstām akmens mājām"
+      ],
+      "answer": "Al-Hidžras akmeņainā ieleja ar cirstām akmens mājām"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Noslīcis pāršķeltajā jūrā",
+        "Iznīcināts spēcīga sprādziena un zemestrīces rezultātā",
+        "Augšupcelts dzīvs debesīs",
+        "Pārveidoti par pērtiķiem par sabata pārkāpšanu",
+        "Izglābts uz šķirsta no plūdiem"
+      ],
+      "answer": "Iznīcināts spēcīga sprādziena un zemestrīces rezultātā"
+    }
+  },
+  "verseRef": "69:4",
+  "arabic": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ",
+  "verse": "Thamūd and ʿAad denied the Striking Calamity [i.e., the Resurrection]. (69:4)"
+}

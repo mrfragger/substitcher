@@ -1,0 +1,61 @@
+{
+  "title": "Dəmir və Mis Sədd",
+  "intro": "Günəşin qaranlıq sulara qərq olduğu geniş bir üfüq təsəvvür edin və uzaqlarda, iki uca dağ silsiləsi arasında çarəsiz bir xalq qorunmaq üçün yalvarır. Hər yolun üzərində vasitə olan qüdrətli bir səyyah bu yerə gəlir və Allah rizası üçün hörmət və xidmət arasında seçim qarşısında qalır.",
+  "clues": [
+    "Allah mənə yer üzündə vasitə və yollar verdi və mən bir yol tutdum.",
+    "Günəşin batdığı yerə çatdım və onu mənə tabe olduğum bir qövmün yaxınlığındakı bulanıq bir çeşmədə batarkən gördüm.",
+    "Sonra günəşin doğduğu yerə çatdım və günəşdən sığınacaq tapa bilməyən bir tayfa tapdım.",
+    "İki dağ maneəsinin arasına çatdım və nitqi çətinliklə başa düşən bir adamla qarşılaşdım.",
+    "Əgər onlarla Yəcuc və Məcuc arasında bir sədd çəksəm, mənə xərac təklif etdilər. Amma mən dedim ki, Rəbbim məni orada yerləşdirib, daha yaxşıdır və möhkəmlik və dəmir istədim.",
+    "Qayaların arasına dəmir lövhələr yığdım, körüklə od yandırdım və üstünə əridilmiş mis tökdüm ki, dırmaşa və ya qaza bilməyəcəkləri bir sədd düzəltdim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Cəlut",
+        "Qarun",
+        "Əbu Ləhəb",
+        "Nəmrud",
+        "Zül-Qərneyn"
+      ],
+      "answer": "Zül-Qərneyn"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Böyük bir daşqından sağ çıxmaq üçün bir gəmi tikmək",
+        "Yəcuc və Məcucların qarşısını almaq üçün bir maneə qurmaq",
+        "Böyük bir balığın udduğundan sağ qalmaq",
+        "Ordudan qaçmaq üçün dənizi əsa ilə bölmək",
+        "Sərin və təhlükəsiz hala gələn bir oda atılmaq"
+      ],
+      "answer": "Yəcuc və Məcucların qarşısını almaq üçün bir maneə qurmaq"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Taxta və mismarlardan tikilmiş bir gəmi",
+        "Döşəməsi şüşədən olan bir saray",
+        "İlana çevrilən bir əsa",
+        "Zərgərlikdən hazırlanmış qızıl buzov",
+        "Əridilmiş mis ilə möhürlənmiş dəmir təbəqələr"
+      ],
+      "answer": "Əridilmiş mis ilə möhürlənmiş dəmir təbəqələr"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Bu maneə Allahın vədi gəlib yox olana qədər qüvvədədir.",
+        "Şənbə gününü pozduqları üçün insanlar dəyişdilər",
+        "Dəniz təqibçilərin üzərinə bağlandı və onlar boğuldular",
+        "Fil ordusu daşlarla quşlar tərəfindən vuruldu",
+        "Allahın əmri ilə atəş sərinliyə və əmin-amanlığa çevrildi."
+      ],
+      "answer": "Bu maneə Allahın vədi gəlib yox olana qədər qüvvədədir."
+    }
+  },
+  "verseRef": "18:94",
+  "arabic": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّۭا",
+  "verse": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\" (18:94)"
+}
