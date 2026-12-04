@@ -6,11 +6,8 @@ class FontDatabase {
 
     // ==================== free/typodermic ====================
     'Basenji semibold': FontMetadata(fontName: 'Basenji semibold', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.typodermic),
-    'Good Timing bold': FontMetadata(fontName: 'Good Timing bold', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.typodermic),
     'Honfleur heavy': FontMetadata(fontName: 'Honfleur heavy', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.typodermic),
     'Junegull extrabold': FontMetadata(fontName: 'Junegull extrabold', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.typodermic),
-    'Kenyan Coffee bold': FontMetadata(fontName: 'Kenyan Coffee bold', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.typodermic),
-    'Kirsty bold': FontMetadata(fontName: 'Kirsty bold', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.typodermic),
     'Kinesthesia semibold': FontMetadata(fontName: 'Kinesthesia semibold', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.typodermic),
     'Overload': FontMetadata(fontName: 'Overload', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.typodermic),
     'Pricedown black': FontMetadata(fontName: 'Pricedown black', mainCategory: FontCategory.free, subCategories: [], studio: FontCategory.typodermic),
@@ -78,7 +75,6 @@ class FontDatabase {
      // ==================== demo/misc123 ====================
 
      'Chocolate Chips': FontMetadata(fontName: 'Chocolate Chips', mainCategory: FontCategory.demo, subCategories: [FontCategory.misc123], studio: null),
-     'De Latto': FontMetadata(fontName: 'De Latto', mainCategory: FontCategory.demo, subCategories: [FontCategory.misc123], studio: null),
      'Rebellion Squad': FontMetadata(fontName: 'Rebellion Squad', mainCategory: FontCategory.demo, subCategories: [FontCategory.misc123], studio: null),
      'Row Vatikano': FontMetadata(fontName: 'Row Vatikano', mainCategory: FontCategory.demo, subCategories: [FontCategory.misc123], studio: null),
 
@@ -101,7 +97,6 @@ class FontDatabase {
     'Bentley Vintage': FontMetadata(fontName: 'Bentley Vintage', mainCategory: FontCategory.demo, subCategories: [FontCategory.alternates]),
     'Bisque Veloute demo': FontMetadata(fontName: 'Bisque Veloute demo', mainCategory: FontCategory.demo, subCategories: [FontCategory.alternates]),
     'Bremlin': FontMetadata(fontName: 'Bremlin', mainCategory: FontCategory.demo, subCategories: [FontCategory.alternates]),
-    'Dantene': FontMetadata(fontName: 'Dantene', mainCategory: FontCategory.demo, subCategories: [FontCategory.alternates]),
     'Kambegi': FontMetadata(fontName: 'Kambegi', mainCategory: FontCategory.demo, subCategories: [FontCategory.alternates]),
     'Mount Hills': FontMetadata(fontName: 'Mount Hills', mainCategory: FontCategory.demo, subCategories: [FontCategory.alternates]),
     'Sorean': FontMetadata(fontName: 'Sorean', mainCategory: FontCategory.demo, subCategories: [FontCategory.alternates]),

@@ -37,13 +37,13 @@ Opus chaptered audiobook player, encoder and editor with colored subtitles and f
 
 ![](images/fonts.jpg)
 
-- download 43 demo fonts + two free foreign fonts or search for them to download on font websites
+- download 41 demo fonts + two free foreign fonts or search for them to download on font websites
 - custom fonts can all be in one directory within various subdirectories, it recursively loads the fonts
 - ![customfonts.zip 19 MB](https://github.com/mrfragger/substitcher/raw/main/images/customfonts.zip)
 - in font panel set custom folder to this one and all fonts will be loaded
 - [177Studio](https://177studio.com) with 18 fonts
 - [Letterara Studio](https://letterarastudio.com) with 6 fonts
-- [Grezline Studio](https://grezlinestudio.com) with 6 fonts
+- [Grezline Studio](https://grezlinestudio.com) with 5 fonts
 
 ```bash
 │  customfonts
@@ -52,7 +52,6 @@ Opus chaptered audiobook player, encoder and editor with colored subtitles and f
 │   ├── Bentley Vintage.otf (Grezline)
 │   ├── Bisque Veloute demo.otf (Krismagraph)
 │   ├── Bremlin.otf (Grezline)
-│   ├── Dantene.otf (Grezline)
 │   ├── Kambegi.ttf (Sealoung)
 │   ├── Mount Hills.otf (Ergibi)
 │   └── Sorean.otf (Grezline)
@@ -75,7 +74,6 @@ Opus chaptered audiobook player, encoder and editor with colored subtitles and f
 │   └── Zentaro.ttf (Letterara)
 ├── misc123
 │   ├── Chocolate Chips.otf (inermedia)
-│   ├── De Latto.ttf (GraphicSauce)
 │   ├── Rebellion Squad.ttf (GraphicSauce)
 │   └── Row Vatikano.ttf (authentype Lab)
 ├── missingligatures177
