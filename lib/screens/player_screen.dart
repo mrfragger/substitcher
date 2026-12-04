@@ -169,6 +169,7 @@ class _PlayerScreenState extends State<PlayerScreen>
   int _repeatCount = 1;
   int _repeatPlaysCompleted = 0;
   int _rangeRepeatTotal = 0;
+  DateTime? _lastRangeEndAt;
 
   bool _showPanel = false;
   bool _panelCollapsed = false;
@@ -1096,6 +1097,50 @@ class _PlayerScreenState extends State<PlayerScreen>
 
   void _cancelQuranQueue() => setState(() => _quranQueue = null);
 
+  /// Handles the end of a pending Quran range (repeat, stop, or next in queue).
+  /// Returns true if the current chapter was the end of that range.
+  bool _tryHandleRangeEnd() {
+    final stopRef = _pendingStopRef;
+    final book = _currentAudiobook;
+    if (stopRef == null || book == null) return false;
+    if (_currentChapterIndex >= book.chapters.length) return false;
+    if (!book.chapters[_currentChapterIndex].title
+        .startsWith(stopRef.chapterIdEnd)) {
+      return false;
+    }
+
+    // The position and completed streams can both report the same ending.
+    final now = DateTime.now();
+    if (_lastRangeEndAt != null &&
+        now.difference(_lastRangeEndAt!) < const Duration(milliseconds: 800)) {
+      return true;
+    }
+    _lastRangeEndAt = now;
+
+    if (_rangeRepeatsRemaining > 1) {
+      _rangeRepeatsRemaining--;
+      _navigateToQuranVerse(_rangeRepeatRef!, _rangeRepeatFilteredIndex,
+          isRangeRepeatNav: true);
+      return true;
+    }
+
+    setState(() {
+      _rangeRepeatsRemaining = 0;
+      _rangeRepeatRef = null;
+      _pendingStopRef = null;
+    });
+    player.pause();
+
+    if (_quranQueue != null && _quranQueue!.isNotEmpty) {
+      final next = _quranQueue!.removeAt(0);
+      _navigatingFromQueue = true;
+      _navigateToQuranVerse(next, _quranQueueFilteredIndex);
+    } else {
+      _quranQueue = null;
+    }
+    return true;
+  }
+
   Future<void> _loadFavoriteLuts() async {
     final prefs = await SharedPreferences.getInstance();
     setState(() {
@@ -1265,6 +1310,10 @@ class _PlayerScreenState extends State<PlayerScreen>
         }
         _saveToHistory();
       }
+    });
+    player.stream.completed.listen((completed) {
+      if (!completed || !mounted) return;
+      _tryHandleRangeEnd();
     });
   }
 
@@ -1513,34 +1562,7 @@ class _PlayerScreenState extends State<PlayerScreen>
     if (_currentChapterIndex >= _currentAudiobook!.chapters.length) return;
     final chapter = _currentAudiobook!.chapters[_currentChapterIndex];
     if (position >= chapter.endTime) {
-      if (_pendingStopRef != null) {
-        final endId = _pendingStopRef!.chapterIdEnd;
-        final currentTitle =
-            _currentAudiobook!.chapters[_currentChapterIndex].title;
-        if (currentTitle.startsWith(endId)) {
-          if (_rangeRepeatsRemaining > 1) {
-            _rangeRepeatsRemaining--;
-            final rangeToReplay = _rangeRepeatRef!;
-            _navigateToQuranVerse(rangeToReplay, _rangeRepeatFilteredIndex, isRangeRepeatNav: true);
-            return;
-          }
-          setState(() {
-            _rangeRepeatsRemaining = 0;
-            _rangeRepeatRef = null;
-            _pendingStopRef = null;
-          });
-          player.pause();
-          setState(() => _pendingStopRef = null);
-          if (_quranQueue != null && _quranQueue!.isNotEmpty) {
-            final next = _quranQueue!.removeAt(0);
-            _navigatingFromQueue = true;
-            _navigateToQuranVerse(next, _quranQueueFilteredIndex);
-          } else {
-            _quranQueue = null;
-          }
-          return;
-        }
-      }
+            if (_tryHandleRangeEnd()) return;
       if (!_playedChapters.contains(_currentChapterIndex)) {
         _playedChapters.add(_currentChapterIndex);
       }
