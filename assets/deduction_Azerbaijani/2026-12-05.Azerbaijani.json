@@ -1,0 +1,61 @@
+{
+  "title": "Uzunmüddətli əzablar zamanı dözümlülük",
+  "intro": "Təsəvvür edin ki, yalnız etibar qalana qədər mərhələlərlə rahatlıq içində yaşayacaqsınız. Bu rəqəmin ətrafında itkilər itki üstə-üstə yığılır, amma sədaqət heç vaxt sarsılmır. Daha yaxın gəlin və qulaq asın, çünki bu, uzun sürən əzabların səbr və mərhəmətin sübutuna çevrildiyi bir hekayədir.",
+  "clues": [
+    "Sınaqlar həyatımın hər tərəfinə toxunmazdan əvvəl bolluq içində idim.",
+    "Bədənimə, var-dövlətimə və ailəmə təsir edən uzun müddətli çətinliklərə dözdüm.",
+    "Mən heç vaxt Rəbbimdən üz döndərmədim, amma fəryad etdim ki, mənə bir bəla üz vermişdir və Allah rəhm edənlərin ən rəhmlisidir.",
+    "Mən əzab çəkdiyim müddətdə Şeytanın mənə yorğunluq və əzab verdiyini bildirdim.",
+    "Mənə ayağımla yerə vurub sərin bir yuyunma yeri və şəfa üçün içmək əmri verildi.",
+    "Allah əzabımı aradan qaldırdı, ailəmi mənə qaytardı və onlara bir rəhmət və xatırlatma olaraq bunun bir bənzərini verdi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Hud peyğəmbər",
+        "Əyyub peyğəmbər",
+        "Yunus peyğəmbər",
+        "Lut peyğəmbər",
+        "Şüeyb peyğəmbər"
+      ],
+      "answer": "Əyyub peyğəmbər"
+    },
+    "trial": {
+      "label": "Hansı sınaqdan keçdim?",
+      "options": [
+        "İllərlə davam edən xəstəlik, var-dövlət və ailə itkisi səbirlə",
+        "Dişi dəvəni öldürən qövmümün xəyanəti",
+        "Dənizdə böyük bir balığın udması",
+        "Xalqımın inkarı güclü küləklə məhvə aparır",
+        "Sağ-salamat alovlanan bir oda atılmaq"
+      ],
+      "answer": "İllərlə davam edən xəstəlik, var-dövlət və ailə itkisi səbirlə"
+    },
+    "location": {
+      "label": "Şəfa tapdığım əsas yer nə idi?",
+      "options": [
+        "İlahi göstərişlə tikilmiş gəmi",
+        "Yanan kollarla birlikdə müqəddəs Tuva vadisi",
+        "Yuyunmaq və içmək üçün sərin bir bulaq",
+        "Möminlər üçün hazırlanmış alovlu xəndək",
+        "Nəslimlə birlikdə ucaldılan Kəbə"
+      ],
+      "answer": "Yuyunmaq və içmək üçün sərin bir bulaq"
+    },
+    "outcome": {
+      "label": "Nəticəm Nə Oldu?",
+      "options": [
+        "Şənbə gününü pozduğuna görə meymuna çevrilib",
+        "Bölünmüş dənizdə ev sahibləri ilə boğuldu",
+        "Təkəbbür üçün xəzinələrlə yer üzünə udulmuş",
+        "Allahın mərhəməti sayəsində sağalıb ailəsi ilə yenidən qovuşdu",
+        "İşarələri rədd etdiyinə görə güclü zəlzələ nəticəsində əzilib"
+      ],
+      "answer": "Allahın mərhəməti sayəsində sağalıb ailəsi ilə yenidən qovuşdu"
+    }
+  },
+  "verseRef": "38:43",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةًۭ مِّنَّا وَذِكْرَىٰ لِأُو۟لِى ٱلْأَلْبَـٰبِ",
+  "verse": "And We granted him his family and a like [number] with them as mercy from Us and a reminder for those of understanding. (38:43)"
+}
