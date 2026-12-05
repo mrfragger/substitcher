@@ -1,0 +1,61 @@
+{
+  "title": "Resitasyon Odyans Envizib Aswè a",
+  "intro": "Imajine yon vwayaj lannwit san repo anba yon syèl silansye, kote yon gwoup moun kache fè yon poz, kaptive pa yon resitasyon ki pa sanble ak anyen yo te janm wè anvan. Odyans envizib sa a koute ak atansyon, santi yon syèl pwoteje anlè, epi retounen transfòme ak yon mesaj ijan pou pwòp kominote yo a.",
+  "clues": [
+    "Nou pa fèt ak ajil, men nou fèt ak yon dife san lafimen, yon dife ki boule, yon bagay ki pa ka wè ak je lèzòm.",
+    "Yon fwa nou te eseye koute syèl la ak espionaj, men nou te jwenn li plen ak gad pwisan ak flanm dife byen wo.",
+    "Nou te fè yon poz yon swa pou nou koute pandan yo t ap resite Koran an, epi nou te sezi pa bèl bagay li te genyen an.",
+    "Nou te deklare ke nou p ap janm asosye okenn patnè ak Senyè nou an apre sa nou te tande a.",
+    "Nou divize nan mitan nou — nan mitan nou gen moun ki jis yo e nan mitan nou gen moun ki pa fè sa.",
+    "Nou te prese retounen al jwenn pèp nou an kòm avètisman, pou nou rele yo pou yo reponn a moun ki t ap rele Allah la."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki moun mwen ye?",
+      "options": [
+        "Djinn ki te koute Koran an",
+        "Mesaje Vil la nan Sourat Ya-Sin",
+        "Moun Elefan yo",
+        "Zanj ki te pote bon nouvèl Izarak bay Abraram yo",
+        "Sòsye Farawon yo"
+      ],
+      "answer": "Djinn ki te koute Koran an"
+    },
+    "trial": {
+      "label": "Pwosè/Evènman",
+      "options": [
+        "Bati yon baryè fè ak kwiv atravè de mòn",
+        "Ofri yon rekòt jaden pandan w refize ede pòv yo",
+        "Tande resite Koran an epi aksepte lafwa",
+        "Dòmi nan yon gwòt pandan plizyè syèk pou chape anba pèsekisyon",
+        "Mande yon chamo kòm siy epi koupe kwis li"
+      ],
+      "answer": "Tande resite Koran an epi aksepte lafwa"
+    },
+    "location": {
+      "label": "Eleman kle",
+      "options": [
+        "Syèl la pwoteje ak flanm dife k ap tire",
+        "Lach la ki te repoze sou Mòn Judi a",
+        "Dife a te fè Ibrahim fre epi an sekirite.",
+        "Palè an vè glas nan Saba a",
+        "Kay sakre ki te bati nan Makkah la"
+      ],
+      "answer": "Syèl la pwoteje ak flanm dife k ap tire"
+    },
+    "outcome": {
+      "label": "Rezilta",
+      "options": [
+        "Yo te tounen makak paske yo te vyole Saba a",
+        "Yo te nwaye nan lanmè a pandan y ap pouswiv Musa",
+        "Yo te detwi pa yon gwo eksplozyon paske yo te rejte Salih",
+        "Latè te vale yo poutèt awogans yo te genyen pou trezò yo",
+        "Yo retounen vin jwenn pèp nou an kòm avètisman k ap rele Allah"
+      ],
+      "answer": "Yo retounen vin jwenn pèp nou an kòm avètisman k ap rele Allah"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

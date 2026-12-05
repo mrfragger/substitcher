@@ -1,0 +1,61 @@
+{
+  "title": "Nevidljiva publika noći Recitacija",
+  "intro": "Zamislite nemirno noćno putovanje pod tihim nebom, gdje skrivena grupa zastaje, očarana recitovanjem kakvo nikada prije niste vidjeli. Ova nevidljiva publika pažljivo sluša, osjeća zaštićeno nebo iznad sebe i vraća se preobražena s hitnom porukom za svoju zajednicu.",
+  "clues": [
+    "Nismo od gline, već od bezdimne, užarene vatre, stvoreni skriveni od ljudskog pogleda.",
+    "Jednom smo pokušali prisluškivati ​​nebo, ali smo ga zatekli ispunjenog moćnim stražarima i plamtećim plamenovima.",
+    "Jedne noći smo zastali da slušamo dok se učio Kur'an i bili smo zadivljeni njegovom čudesnošću.",
+    "Izjavili smo da nikada nećemo nikoga pripisivati ​​Gospodaru našem, nakon onoga što smo čuli.",
+    "Podijeljeni smo među sobom - među nama su pravednici, a među nama su i oni koji su drugačiji.",
+    "Požurili smo nazad našem narodu kao opominjući, pozivajući ih da se odazovu Allahovom pozivatelju."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko sam ja?",
+      "options": [
+        "Džin koji je slušao Kur'an",
+        "Poslanici grada u suri Ja-Sin",
+        "Narod slona",
+        "Anđeli koji su Ibrahimu donijeli radosnu vijest o Isaku",
+        "Faraonovi čarobnjaci"
+      ],
+      "answer": "Džin koji je slušao Kur'an"
+    },
+    "trial": {
+      "label": "Proba/Događaj",
+      "options": [
+        "Izgradnja barijere od željeza i bakra preko dvije planine",
+        "Nudeći žetvu iz vrta, a odbijajući pomoći siromašnima",
+        "Slušanje učenja Kur'ana i prihvatanje vjerovanja",
+        "Spavanje u pećini stoljećima kako bi se izbjegao progon",
+        "Zahtijevanje deve kao znak, a zatim njeno prerezivanje"
+      ],
+      "answer": "Slušanje učenja Kur'ana i prihvatanje vjerovanja"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Čuvano nebo s pucketavim plamenovima",
+        "Kovčeg koji počiva na gori Judi",
+        "Vatra je osvježila i učinila sigurnom za Ibrahima",
+        "Palača od ogledala u Sabi",
+        "Sveta kuća izgrađena u Meki"
+      ],
+      "answer": "Čuvano nebo s pucketavim plamenovima"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Pretvoreni su u majmune zbog kršenja Sabata",
+        "Utopili su se u moru dok su progonili Musu",
+        "Uništeni su snažnom eksplozijom zbog odbacivanja Saliha",
+        "Progutala ih je zemlja zbog arogancije nad blagom",
+        "Vratili su se našem narodu kao opominjući koji pozivaju Allaha"
+      ],
+      "answer": "Vratili su se našem narodu kao opominjući koji pozivaju Allaha"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

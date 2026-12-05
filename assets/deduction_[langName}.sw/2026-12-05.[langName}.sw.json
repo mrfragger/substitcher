@@ -1,0 +1,61 @@
+{
+  "title": "Uvumilivu kupitia Mateso ya Muda Mrefu",
+  "intro": "Fikiria maisha ya starehe yakiondolewa hatua kwa hatua hadi uaminifu pekee ubaki. Karibu na takwimu hii, hasara hurundikana juu ya hasara, lakini kujitolea hakuyumbishwi kamwe. Sogea karibu na usikilize, kwani hii ni hadithi ambapo mateso ya muda mrefu yanakuwa ushuhuda wa uvumilivu na rehema.",
+  "clues": [
+    "Nilibarikiwa na wingi kabla ya majaribu kugusa kila sehemu ya maisha yangu.",
+    "Nilivumilia dhiki ya muda mrefu iliyoathiri mwili wangu, utajiri wangu, na familia yangu.",
+    "Sikuwahi kugeuka kutoka kwa Mola wangu, bali niliita kwamba dhiki imenigusa na Mwenyezi Mungu ndiye Mwenye kurehemu zaidi kuliko wenye rehema.",
+    "Nilitangaza kwamba Shetani alinigusa kwa uchovu na mateso wakati wa mateso yangu.",
+    "Niliamriwa kupiga chini kwa mguu wangu ili kutoa mahali pa kuogea na kinywaji cha uponyaji.",
+    "Mwenyezi Mungu aliniondolea mateso yangu, akanirudishia familia yangu na akanipa kama hayo kama rehema na ukumbusho."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Nabii Hud",
+        "Nabii Ayyub (Ayubu)",
+        "Nabii Yunus",
+        "Nabii Lut",
+        "Nabii Shu'ayb"
+      ],
+      "answer": "Nabii Ayyub (Ayubu)"
+    },
+    "trial": {
+      "label": "Nilivumilia Jaribio Gani?",
+      "options": [
+        "Miaka mingi ya ugonjwa, kupoteza utajiri na familia kwa uvumilivu",
+        "Usaliti kutoka kwa watu wangu waliomuua ngamia jike",
+        "Kumezwa na samaki mkubwa baharini",
+        "Kukataliwa kwa watu wangu kunakopelekea kwenye uharibifu kwa upepo mkali",
+        "Kutupwa kwenye moto unaowaka bila kujeruhiwa"
+      ],
+      "answer": "Miaka mingi ya ugonjwa, kupoteza utajiri na familia kwa uvumilivu"
+    },
+    "location": {
+      "label": "Je, Mahali Pangu Muhimu pa Uponyaji Palikuwa Papi?",
+      "options": [
+        "Sanduku la Agano Lilijengwa kwa Maagizo ya Mungu",
+        "Bonde takatifu la Tuwa lenye kichaka kinachowaka moto",
+        "Chemchemi baridi ya kuoshea na kunywa",
+        "Handaki linalowaka moto limeandaliwa kwa ajili ya waumini",
+        "Kaaba iliyolelewa na watoto wangu"
+      ],
+      "answer": "Chemchemi baridi ya kuoshea na kunywa"
+    },
+    "outcome": {
+      "label": "Matokeo Yangu Yalikuwa Yapi?",
+      "options": [
+        "Alibadilishwa kuwa nyani kwa kuvunja Sabato",
+        "Kuzama na wenyeji katika bahari iliyogawanyika",
+        "Imemezwa na dunia na hazina za kiburi",
+        "Kuponywa na kuunganishwa tena na familia kuliongezwa kama rehema kutoka kwa Mwenyezi Mungu",
+        "Kupondwa na tetemeko kubwa la ardhi kwa sababu ya kukataa ishara"
+      ],
+      "answer": "Kuponywa na kuunganishwa tena na familia kuliongezwa kama rehema kutoka kwa Mwenyezi Mungu"
+    }
+  },
+  "verseRef": "38:43",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةًۭ مِّنَّا وَذِكْرَىٰ لِأُو۟لِى ٱلْأَلْبَـٰبِ",
+  "verse": "And We granted him his family and a like [number] with them as mercy from Us and a reminder for those of understanding. (38:43)"
+}

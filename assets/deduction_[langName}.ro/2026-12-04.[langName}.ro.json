@@ -1,0 +1,61 @@
+{
+  "title": "Recitarea publicului nevăzut al nopții",
+  "intro": "Imaginează-ți o călătorie nocturnă neliniștită sub un cer tăcut, unde un grup ascuns se oprește, captivat de o recitare nemaiîntâlnită până acum. Acest public nevăzut ascultă cu atenție, simte un rai păzit deasupra și se întoarce transformat cu un mesaj urgent pentru propria comunitate.",
+  "clues": [
+    "Nu suntem din lut, ci dintr-un foc arzător și fără fum, creați ascuns vederii omenești.",
+    "Am încercat odată să ascultăm cerul, dar l-am găsit plin de gărzi puternice și flăcări arzătoare.",
+    "Într-o noapte ne-am oprit să ascultăm cum se recita Coranul și am fost uimiți de minunea lui.",
+    "Am declarat că nu vom mai asocia niciodată vreun partener cu Domnul nostru, după cele ce am auzit.",
+    "Suntem divizați între noi — printre noi sunt cei drepți și printre noi sunt cei care nu sunt drepți.",
+    "Ne-am grăbit înapoi la poporul nostru ca avertizatori, chemându-i să răspundă chemării lui Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cine sunt eu?",
+      "options": [
+        "Djinnul care a ascultat Coranul",
+        "Mesagerii orașului din Sura Ya-Sin",
+        "Oamenii elefantului",
+        "Îngerii care i-au adus lui Ibrahim vestea cea bună despre Isaac",
+        "Vrăjitorii faraonului"
+      ],
+      "answer": "Djinnul care a ascultat Coranul"
+    },
+    "trial": {
+      "label": "Proces/Eveniment",
+      "options": [
+        "Construirea unei bariere de fier și cupru peste doi munți",
+        "Oferind recolta din grădină, refuzând să-i ajute pe săraci",
+        "Ascultarea recitării Coranului și îmbrățișarea credinței",
+        "Dormind într-o peșteră timp de secole pentru a scăpa de persecuție",
+        "Cerând o cămilă ca semn, apoi tăindu-i hamstring-ul"
+      ],
+      "answer": "Ascultarea recitării Coranului și îmbrățișarea credinței"
+    },
+    "location": {
+      "label": "Element cheie",
+      "options": [
+        "Cerul păzit cu flăcări țâșnitoare",
+        "Arca odihnindu-se pe Muntele Judi",
+        "Focul l-a răcorit și l-a făcut sigur pe Ibrahim",
+        "Palatul din sticlă oglindită din Saba",
+        "Casa sacră construită la Mecca"
+      ],
+      "answer": "Cerul păzit cu flăcări țâșnitoare"
+    },
+    "outcome": {
+      "label": "Rezultat",
+      "options": [
+        "Am fost transformați în maimuțe pentru că au încălcat Sabatul",
+        "S-au înecat în mare în timp ce îl urmăreau pe Musa",
+        "Au fost distruși de o explozie puternică pentru că l-au respins pe Salih",
+        "Au fost înghițiți de pământ pentru aroganța față de comori",
+        "S-au întors la poporul nostru ca avertizatori care Îl cheamă pe Allah"
+      ],
+      "answer": "S-au întors la poporul nostru ca avertizatori care Îl cheamă pe Allah"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

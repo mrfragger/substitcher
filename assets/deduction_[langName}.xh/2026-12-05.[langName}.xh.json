@@ -1,0 +1,61 @@
+{
+  "title": "Ukunyamezela Intlungu Ende",
+  "intro": "Khawucinge ngobomi obukhululekileyo obususwe ngamanqanaba de kubekho ukuthembana kuphela. Kujikeleze eli nani, ilahleko iyanda ngokulahlekelwa, kodwa ukuzinikela akugungqi. Sondela uphulaphule, kuba eli libali apho ukubandezeleka ixesha elide kuba bubungqina bomonde nenceba.",
+  "clues": [
+    "Ndasikelelwa ngobuninzi ngaphambi kokuba izilingo zichaphazele yonke indawo yobomi bam.",
+    "Ndinyamezele uxinzelelo olude oluye lwachaphazela umzimba wam, ubutyebi bam, kunye nendlu yam.",
+    "Andizange ndimke eNkosini yam, kodwa ndathi ndifikelwe yintlungu kwaye uAllah ungoyena unenceba ngaphezu kwabo banenceba.",
+    "Ndathi uSathana undichukumisile ngokudinwa nokuthuthunjiswa ngexesha lokubandezeleka kwam.",
+    "Ndayalelwa ukuba ndibethe umhlaba ngonyawo lwam ukuze ndikhuphe indawo epholileyo yokuhlamba kunye nesiselo sokuphiliswa.",
+    "U-Allah wasusa ukubandezeleka kwam, wabuyisela usapho lwam kum waza walunika olufana nalo njengenceba nesikhumbuzo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "Umprofeti uHud",
+        "Umprofeti u-Ayyub (uYobhi)",
+        "Umprofeti uYunus",
+        "Umprofeti uLut",
+        "Umprofeti uShu'ayb"
+      ],
+      "answer": "Umprofeti u-Ayyub (uYobhi)"
+    },
+    "trial": {
+      "label": "Luluphi Uvavanyo Endilunyamezeleyo?",
+      "options": [
+        "Iminyaka yokugula, ukulahlekelwa bubutyebi kunye nosapho ngomonde",
+        "Ukungcatshwa ngabantu bam ababulele inkamela",
+        "Ukuginywa yintlanzi enkulu elwandle",
+        "Ukulahlwa kwabantu bam okukhokelela ekutshatyalalisweni ngumoya onamandla",
+        "Ukuphoswa emlilweni ovuthayo ndingenzakalanga"
+      ],
+      "answer": "Iminyaka yokugula, ukulahlekelwa bubutyebi kunye nosapho ngomonde"
+    },
+    "location": {
+      "label": "Yayiyintoni Indawo Yam Ephambili Yokuphilisa?",
+      "options": [
+        "Ityeya yakhiwa phantsi kwemiyalelo kaThixo",
+        "Intlambo engcwele yaseTuwa enehlathi elivuthayo",
+        "Umthombo opholileyo wokuhlamba nokusela",
+        "Umsele ovuthayo ulungiselelwe amakholwa",
+        "IKaaba ekhuliswe nenzala yam"
+      ],
+      "answer": "Umthombo opholileyo wokuhlamba nokusela"
+    },
+    "outcome": {
+      "label": "Yayiyintoni Isiphumo Sam?",
+      "options": [
+        "Waguqulwa waba ziinkawu ngenxa yokuphula iSabatha",
+        "Nditshoniswe ngababuki zindwendwe elwandle olwahlulwe phakathi",
+        "Uginywe ngumhlaba ngobutyebi ngenxa yokuzikhukhumeza",
+        "Ukuphiliswa nokudibana kwakhona nosapho kwaphindwa kabini njengenceba evela ku-Allah",
+        "Utyunyuzwe yinyikima enkulu ngenxa yokwala imiqondiso"
+      ],
+      "answer": "Ukuphiliswa nokudibana kwakhona nosapho kwaphindwa kabini njengenceba evela ku-Allah"
+    }
+  },
+  "verseRef": "38:43",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةًۭ مِّنَّا وَذِكْرَىٰ لِأُو۟لِى ٱلْأَلْبَـٰبِ",
+  "verse": "And We granted him his family and a like [number] with them as mercy from Us and a reminder for those of understanding. (38:43)"
+}

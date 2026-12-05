@@ -1,0 +1,61 @@
+{
+  "title": "Te Manawanui i roto i te Mamae Roa",
+  "intro": "Whakaarohia he oranga whakamarie e tangohia ana i ngā wāhanga katoa tae noa ki te wā e toe ana ko te whakawhirinaki anake. I tēnei āhua, e puranga ana te mate ki runga ake i te mate, engari kāore te aroha e memeha. Haere mai, whakarongo mai, he kōrero tēnei e whakaatu ana i te manawanui me te aroha ki te mamae roa.",
+  "clues": [
+    "I manaakitia ahau ki te hua i mua i te pānga mai o te whakamātautau ki ngā wāhanga katoa o tōku ao.",
+    "I whakamanawanui ahau i te mamae roa i pā ki tōku tinana, ki ōku taonga, me tōku whare.",
+    "Kāore au i tahuri ke i tōku Ariki, engari i karanga ahau kua pā mai te pōuri ki ahau, ā, ko Allah te Tino Atawhai o te hunga atawhai.",
+    "I kī atu ahau kua pā mai a Hātana ki ahau ki te ngenge me te whakamamae i ahau e mamae nei.",
+    "I whakahaua ahau kia papaki i te whenua ki tōku waewae kia puta mai ai he wāhi horoi matao, he wai hoki hei inu whakaora.",
+    "I tangohia e te Atua tōku mamae, i whakahokia mai tōku whānau ki ahau, ā, i homai hoki e ia ki a rātou te mamae rite tonu hei tohu aroha, hei whakamahara hoki."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Poropiti a Hūta",
+        "Poropiti a Ayyub (Hōpa)",
+        "Poropiti Yunus",
+        "Poropiti Ruta",
+        "Poropiti Shu'ayb"
+      ],
+      "answer": "Poropiti a Ayyub (Hōpa)"
+    },
+    "trial": {
+      "label": "He aha te whakamātautau i whakamanawanuitia e au?",
+      "options": [
+        "Ngā tau o te mate, te ngaronga o te taonga me te whānau me te manawanui",
+        "Te tinihanga a tōku iwi, nā rātou i patu te kamera uha",
+        "Te horomia e te ika nui i te moana",
+        "Te whakakāhore i taku iwi, ka arahi atu ki te whakangaromanga e te hau nui",
+        "Ka makaia ki roto i te ahi mura, kāore he whara"
+      ],
+      "answer": "Ngā tau o te mate, te ngaronga o te taonga me te whānau me te manawanui"
+    },
+    "location": {
+      "label": "He aha te wāhi matua mōku i whakaora ai?",
+      "options": [
+        "Te Āka i hangaia i raro i te tohutohu a te Atua",
+        "Te awaawa tapu o Tuwa me te rakau e mura ana",
+        "He puna matao mō te horoi me te inu",
+        "Te awaawa mura kua whakaritea mō te hunga whakapono",
+        "I whakaarahia te Kaaba me aku uri"
+      ],
+      "answer": "He puna matao mō te horoi me te inu"
+    },
+    "outcome": {
+      "label": "He aha te hua i puta mai i ahau?",
+      "options": [
+        "I hurihia hei makimaki mō te takahi i te Hāpati",
+        "I toremi tahi me ngā ope taua i te moana wehewehe",
+        "Horomia ana e te whenua ngā taonga mō te whakapehapeha",
+        "Kua ora, kua hoki anō ki te whānau, kua whakanuia hei aroha noa mai i a Allah",
+        "I pakaruhia e te rū nui mō te whakakore i ngā tohu"
+      ],
+      "answer": "Kua ora, kua hoki anō ki te whānau, kua whakanuia hei aroha noa mai i a Allah"
+    }
+  },
+  "verseRef": "38:43",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةًۭ مِّنَّا وَذِكْرَىٰ لِأُو۟لِى ٱلْأَلْبَـٰبِ",
+  "verse": "And We granted him his family and a like [number] with them as mercy from Us and a reminder for those of understanding. (38:43)"
+}

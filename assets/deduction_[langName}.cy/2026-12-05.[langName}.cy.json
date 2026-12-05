@@ -1,0 +1,61 @@
+{
+  "title": "Y Dygnwch Trwy Gystudd Hirfaith",
+  "intro": "Dychmygwch fywyd o gysur wedi'i dynnu i ffwrdd fesul cam nes mai dim ond ymddiriedaeth sy'n weddill. O amgylch y ffigur hwn, mae colled yn pentyrru ar ôl colled, ond nid yw ymroddiad byth yn pylu. Camwch yn agosach a gwrandewch, oherwydd dyma stori lle mae dioddefaint hirfaith yn dod yn dyst i amynedd a thrugaredd.",
+  "clues": [
+    "Cefais fy mendithio â digonedd cyn i dreial gyffwrdd â phob rhan o fy mywyd.",
+    "Dioddefais ofid hir a effeithiodd ar fy nghorff, fy nghyfoeth, a fy nheulu.",
+    "Ni throais erioed oddi wrth fy Arglwydd, ond gwaeddais fod gofid wedi fy nghyffwrdd ac mai Allah yw'r Mwyaf Trugarog o'r rhai trugarog.",
+    "Datganais fod Satan wedi fy nghyffwrdd â blinder a phoen yn ystod fy nghystudd.",
+    "Gorchmynnwyd i mi daro'r llawr â'm troed i ddod â lle golchi oer a diod allan i iacháu.",
+    "Tynnodd Allah fy nioddefaint, adferodd fy nheulu i mi a rhoi’r hyn oedd debyg iddynt fel trugaredd ac atgof."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Pwy ydw i?",
+      "options": [
+        "Proffwyd Hud",
+        "Y Proffwyd Ayyub (Job)",
+        "Proffwyd Yunus",
+        "Proffwyd Lut",
+        "Proffwyd Shu'ayb"
+      ],
+      "answer": "Y Proffwyd Ayyub (Job)"
+    },
+    "trial": {
+      "label": "Pa Dreial a Ddioddefais?",
+      "options": [
+        "Blynyddoedd o salwch, colli cyfoeth a theulu gydag amynedd",
+        "Brad gan fy mhobl a laddodd y gamel fenywaidd",
+        "Cael eich llyncu gan bysgodyn mawr yn y môr",
+        "Gwadu fy mhobl yn arwain at ddinistr gan wynt nerthol",
+        "Cael eich taflu i dân llachar heb niwed"
+      ],
+      "answer": "Blynyddoedd o salwch, colli cyfoeth a theulu gydag amynedd"
+    },
+    "location": {
+      "label": "Beth oedd fy lle allweddol ar gyfer iacháu?",
+      "options": [
+        "Yr Arch a adeiladwyd o dan gyfarwyddyd dwyfol",
+        "Dyffryn cysegredig Tuwa gyda'r llwyn llosgi",
+        "Ffynnon oer ar gyfer golchi ac yfed",
+        "Y ffos danbaid a baratowyd ar gyfer credinwyr",
+        "Y Kaaba a godwyd gyda fy epil"
+      ],
+      "answer": "Ffynnon oer ar gyfer golchi ac yfed"
+    },
+    "outcome": {
+      "label": "Beth Oedd Fy Nghanlyniad?",
+      "options": [
+        "Wedi'u trawsnewid yn epaod am dorri'r Saboth",
+        "Boddi gyda gwesteiwyr yn y môr rhanedig",
+        "Wedi'i lyncu gan y ddaear â thrysorau am falchder",
+        "Wedi iacháu ac ailymuno â'r teulu wedi'i ddyblu fel trugaredd gan Allah",
+        "Wedi'i falu gan ddaeargryn nerthol am wrthod arwyddion"
+      ],
+      "answer": "Wedi iacháu ac ailymuno â'r teulu wedi'i ddyblu fel trugaredd gan Allah"
+    }
+  },
+  "verseRef": "38:43",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةًۭ مِّنَّا وَذِكْرَىٰ لِأُو۟لِى ٱلْأَلْبَـٰبِ",
+  "verse": "And We granted him his family and a like [number] with them as mercy from Us and a reminder for those of understanding. (38:43)"
+}

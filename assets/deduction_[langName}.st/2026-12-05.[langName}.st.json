@@ -1,0 +1,61 @@
+{
+  "title": "Mamello ka Mahlomola a Nako e Telele",
+  "intro": "Nahana ka bophelo ba boiketlo bo hlobolisitsoeng ka mekhahlelo ho fihlela tšepo e setse feela. Ho potoloha palo ena, tahlehelo e bokellana ka tahlehelo, leha ho le jwalo boinehelo ha bo sisinyehe. Atamela haufi mme o mamele, hobane ena ke pale moo mahlomola a nako e telele e bang bopaki ba mamello le mohau.",
+  "clues": [
+    "Ke ile ka hlohonolofatsoa ka bongata pele liteko li ama karolo e 'ngoe le e 'ngoe ea bophelo ba ka.",
+    "Ke ile ka mamella mahlomola a nako e telele a ileng a ama 'mele oa ka, leruo la ka le lelapa la ka.",
+    "Ha kea ka ka furalla Morena oa ka, empa ke ile ka hoeletsa hore mahlomola a nkutloile 'me Allah ke Mohau ho feta ba mohau.",
+    "Ke ile ka bolela hore Satane o ntlhorisitse ka mokhathala le tlhokofatso nakong ea mahlomola a ka.",
+    "Ke ile ka laeloa hore ke otle fatše ka leoto ho ntša sebaka se pholileng sa ho hlapa le seno bakeng sa pholiso.",
+    "Allah o ile a tlosa mahlomola a ka, a mpusetsa lelapa la ka 'me a mpha a tšoanang le 'ona e le mohau le khopotso."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke mang?",
+      "options": [
+        "Moprofeta Hud",
+        "Moprofeta Ayyub (Jobo)",
+        "Moprofeta Yunus",
+        "Moprofeta Lute",
+        "Moprofeta Shu'ayb"
+      ],
+      "answer": "Moprofeta Ayyub (Jobo)"
+    },
+    "trial": {
+      "label": "Ke Mamelletse Teko Efe?",
+      "options": [
+        "Lilemo tsa ho kula, tahlehelo ea leruo le lelapa ka mamello",
+        "Ho ekoa ke batho ba ka ba bolaileng kamele e tšehali",
+        "Ho metsoa ke tlhapi e kgolo lewatleng",
+        "Ho latoloa ha batho ba ka ho isa timetsong ka moea o matla",
+        "Ho lahleloa mollong o tukang ntle le kotsi"
+      ],
+      "answer": "Lilemo tsa ho kula, tahlehelo ea leruo le lelapa ka mamello"
+    },
+    "location": {
+      "label": "Sebaka sa ka sa Bohlokoa sa Pholiso e ne e le sefe?",
+      "options": [
+        "Areka e hahiloe tlas'a taelo ea Molimo",
+        "Phula e halalelang ea Tuwa e nang le sehlahla se tukang",
+        "Seliba se pholileng sa ho hlatsoa le ho noa",
+        "Foro e tukang e lokiselitsoe balumeli",
+        "Kaaba e holisitsoeng le bana ba ka"
+      ],
+      "answer": "Seliba se pholileng sa ho hlatsoa le ho noa"
+    },
+    "outcome": {
+      "label": "Sephetho sa ka e bile sefe?",
+      "options": [
+        "A fetoloa litšoene ka lebaka la ho roba Sabatha",
+        "Ho khangoa ke baeti leoatleng le arohaneng",
+        "Ho metsoa ke lefats'e ka matlotlo a boikhohomoso",
+        "Ho folisoa le ho kopanngoa hape le lelapa ho imenne habeli e le mohau o tsoang ho Allah",
+        "Ho sithabetsoa ke tšisinyeho e matla ea lefatše ka lebaka la ho hana lipontšo"
+      ],
+      "answer": "Ho folisoa le ho kopanngoa hape le lelapa ho imenne habeli e le mohau o tsoang ho Allah"
+    }
+  },
+  "verseRef": "38:43",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةًۭ مِّنَّا وَذِكْرَىٰ لِأُو۟لِى ٱلْأَلْبَـٰبِ",
+  "verse": "And We granted him his family and a like [number] with them as mercy from Us and a reminder for those of understanding. (38:43)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Vateereri Vasingaonekwi veKudzokorora Kwehusiku",
+  "intro": "Fungidzira rwendo rwehusiku rusina kugadzikana pasi pedenga rakanyarara, uko boka revanhu vakahwanda rinomira, rakatorwa mwoyo nekudzokorora kwaro kusina kumbobvira kwamboitika. Vateereri ava vasingaonekwi vanoteerera zvakanyanya, vanonzwa denga rakachengetedzwa riri kumusoro, uye vanodzoka vashandurwa neshoko rekukurumidzira kunharaunda yavo.",
+  "clues": [
+    "Isu hatisi vevhu asi vemoto usingapfungairi, unopisa, wakasikwa wakafukidzwa kuti usaonekwe nevanhu.",
+    "Takamboedza kuteerera denga, asi takariwana rizere nevarindi vane simba nemoto unopfuta.",
+    "Takambomira rimwe zuva tichiteerera Korani payaiverengwa, uye takashamiswa nekushamisika kwayo.",
+    "Takazivisa kuti hatizombofi takabatanidza chero mubatsiri naIshe wedu mushure mezvatakanzwa.",
+    "Takakamurana pakati pedu — pakati pedu pane vakarurama uye pakati pedu pane vamwe.",
+    "Takakurumidza kudzokera kuvanhu vedu sevanonyevera, tichivadana kuti vapindure kune anodana Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Majini Akateerera Qur'an",
+        "Vatumwa veGuta muSurah Ya-Sin",
+        "Vanhu veNzou",
+        "Ngirozi Dzakaunza Mashoko Akanaka aIsaka kuna Ibrahim",
+        "Varoyi vaFarao"
+      ],
+      "answer": "Majini Akateerera Qur'an"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Kuvaka chipingamupinyi chesimbi nemhangura pamakomo maviri",
+        "Kupa goho remubindu asi vachiramba kubatsira varombo",
+        "Kunzwa Korani ichiverengwa uye kugamuchira chitendero",
+        "Kurara mubako kwemazana emakore kutiza kutambudzwa",
+        "Kuda ngamera hadzi sechiratidzo wobva waisunga"
+      ],
+      "answer": "Kunzwa Korani ichiverengwa uye kugamuchira chitendero"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Denga rakachengetedzwa rine marimi emoto anopfuta",
+        "Areka yakamira paGomo reJudhi",
+        "Moto wakatonhodza uye wakaita kuti Ibrahim agare akachengeteka",
+        "Imba yegirazi ine magirazi muSaba",
+        "Imba tsvene yakavakwa muMakkah"
+      ],
+      "answer": "Denga rakachengetedzwa rine marimi emoto anopfuta"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Vakachinjwa kuita tsoko nekuda kwekutyora Sabata",
+        "Vakanyura mugungwa vachitevera Musa",
+        "Vakaparadzwa nekuputika kukuru nekuda kwekuramba Salih",
+        "Vakamedzwa nenyika nekuda kwekuzvikudza pamusoro pepfuma",
+        "Kudzokera kuvanhu vedu sevayambiri vanoshevedzera kuna Allah"
+      ],
+      "answer": "Kudzokera kuvanhu vedu sevayambiri vanoshevedzera kuna Allah"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

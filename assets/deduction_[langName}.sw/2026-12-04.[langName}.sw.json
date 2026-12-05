@@ -1,0 +1,61 @@
+{
+  "title": "Hadhira Isiyoonekana ya Usomaji wa Usiku",
+  "intro": "Hebu wazia safari ya usiku isiyotulia chini ya anga tulivu, ambapo kundi lililofichwa linasimama, likivutiwa na kisomo ambacho hakijawahi kutokea hapo awali. Hadhira hii isiyoonekana inasikiliza kwa makini, inahisi mbingu iliyolindwa juu, na inarudi ikiwa imebadilishwa na ujumbe wa dharura kwa jamii yao wenyewe.",
+  "clues": [
+    "Sisi si wa udongo bali wa moto usio na moshi, unaowaka, ulioumbwa kwa kufunikwa macho ya wanadamu.",
+    "Tuliwahi kujaribu kusikiliza mbingu, lakini tuliikuta imejaa walinzi wenye nguvu na miali ya moto inayowaka.",
+    "Tulisimama usiku mmoja kusikiliza Qur'ani ilipokuwa ikisomwa, nasi tukashangazwa na mshangao wake.",
+    "Tulitangaza kwamba hatutamshirikisha Mola wetu na chochote baada ya yale tuliyoyasikia.",
+    "Tumegawanyika miongoni mwetu — miongoni mwetu wako wenye haki na miongoni mwetu wako wale walio kinyume chake.",
+    "Tulirudi haraka kwa watu wetu kama waonyaji, tukiwaita wamwitikie mwitaji wa Mwenyezi Mungu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Majini Waliosikiliza Qur'ani",
+        "Wajumbe wa Mji katika Surah Ya-Sin",
+        "Watu wa Tembo",
+        "Malaika Waliomletea Ibrahim Habari Njema za Isaka",
+        "Wachawi wa Farao"
+      ],
+      "answer": "Majini Waliosikiliza Qur'ani"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Kujenga kizuizi cha chuma na shaba katika milima miwili",
+        "Kutoa mavuno ya bustani huku kukataa kuwasaidia maskini",
+        "Kusikia Qur'an ikisomwa na kukumbatia imani",
+        "Kulala pangoni kwa karne nyingi ili kuepuka mateso",
+        "Kudai ngamia jike kama ishara kisha kumgonga"
+      ],
+      "answer": "Kusikia Qur'an ikisomwa na kukumbatia imani"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Mbingu iliyolindwa yenye miali ya moto",
+        "Sanduku likiwa limeegemea juu ya Mlima Judi",
+        "Moto ulimfanya Ibrahim awe baridi na salama",
+        "Jumba la kioo lenye kioo huko Saba",
+        "Nyumba takatifu iliyojengwa Makka"
+      ],
+      "answer": "Mbingu iliyolindwa yenye miali ya moto"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Waligeuzwa kuwa nyani kwa kuvunja Sabato",
+        "Walizama baharini walipokuwa wakimfuata Musa",
+        "Waliangamizwa na mlipuko mkubwa kwa kumkataa Salih",
+        "Walimezwa na ardhi kwa kiburi juu ya hazina",
+        "Imerudishwa kwa watu wetu kama waonyaji wanaomwita Mwenyezi Mungu"
+      ],
+      "answer": "Imerudishwa kwa watu wetu kama waonyaji wanaomwita Mwenyezi Mungu"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

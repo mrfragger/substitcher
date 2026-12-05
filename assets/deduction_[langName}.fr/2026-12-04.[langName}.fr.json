@@ -1,0 +1,61 @@
+{
+  "title": "Le public invisible de la récitation nocturne",
+  "intro": "Imaginez un voyage nocturne agité sous un ciel silencieux, où un groupe invisible fait une pause, captivé par une récitation hors du commun. Ce public invisible écoute attentivement, perçoit une présence céleste protectrice et revient transformé, porteur d'un message urgent pour sa communauté.",
+  "clues": [
+    "Nous ne sommes pas faits d'argile, mais d'un feu brûlant et sans fumée, créé à l'abri des regards humains.",
+    "Nous avons jadis cherché à écouter aux portes du ciel, mais nous l'avons trouvé rempli de puissants gardes et de flammes ardentes.",
+    "Un soir, nous nous sommes arrêtés pour écouter la récitation du Coran, et nous avons été frappés par sa beauté.",
+    "Après ce que nous avons entendu, nous avons déclaré que nous n'associerions jamais aucun partenaire à notre Seigneur.",
+    "Nous sommes divisés entre nous — parmi nous se trouvent les justes et parmi nous se trouvent ceux qui ne le sont pas.",
+    "Nous sommes retournés en hâte auprès de notre peuple en tant qu'avertis, les appelant à répondre à l'appel d'Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Les djinns qui écoutaient le Coran",
+        "Les messagers de la ville dans la sourate Ya-Sin",
+        "Le peuple de l'éléphant",
+        "Les anges qui ont apporté la bonne nouvelle d'Isaac à Ibrahim",
+        "Les Sorciers du Pharaon"
+      ],
+      "answer": "Les djinns qui écoutaient le Coran"
+    },
+    "trial": {
+      "label": "Essai/Événement",
+      "options": [
+        "Construire une barrière de fer et de cuivre à travers deux montagnes",
+        "Offrir les fruits de son jardin tout en refusant d'aider les pauvres",
+        "Entendre la récitation du Coran et embrasser la foi",
+        "Dormir dans une grotte pendant des siècles pour échapper aux persécutions",
+        "Exiger une chamelle en guise de signe, puis la blesser aux ischio-jambiers."
+      ],
+      "answer": "Entendre la récitation du Coran et embrasser la foi"
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "Le ciel gardé par des flammes jaillissantes",
+        "L'arche reposant sur le mont Judi",
+        "Le feu rendait Ibrahim frais et sûr.",
+        "Le palais de verre miroir de Saba",
+        "La maison sacrée construite à La Mecque"
+      ],
+      "answer": "Le ciel gardé par des flammes jaillissantes"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "Ils furent transformés en singes pour avoir enfreint le sabbat.",
+        "Ils se sont noyés en mer en poursuivant Musa",
+        "Ont été détruits par une puissante explosion pour avoir rejeté Salih",
+        "Ont été engloutis par la terre pour leur arrogance envers un trésor",
+        "Ils sont revenus parmi notre peuple comme des avertisseurs appelant à Allah"
+      ],
+      "answer": "Ils sont revenus parmi notre peuple comme des avertisseurs appelant à Allah"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

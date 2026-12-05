@@ -1,0 +1,61 @@
+{
+  "title": "Tungi qiroatning ko'rinmas auditoriyasi",
+  "intro": "Jim osmon ostidagi notinch tungi sayohatni tasavvur qiling, u yerda yashirin guruh to'xtab, ilgari hech qachon uchratilmagan qiroatga mahliyo bo'ladi. Bu ko'rinmas tomoshabin diqqat bilan tinglaydi, yuqoridagi qo'riqlanadigan osmonni his qiladi va o'z jamoalari uchun shoshilinch xabar bilan o'zgarib qaytadi.",
+  "clues": [
+    "Biz loydan emas, balki tutunsiz, kuydiradigan olovdan yaratilganmiz, inson ko'zidan yashiringanmiz.",
+    "Biz bir paytlar osmonni tinglashga harakat qilgan edik, lekin uni kuchli qo'riqchilar va alanga alangasi bilan to'lgan holda topdik.",
+    "Bir kuni kechasi Qur'on tilovat qilinayotganini tinglash uchun to'xtadik va uning mo''jizasidan hayratda qoldik.",
+    "Biz eshitganimizdan keyin hech qachon Robbimizga hech kimni sherik qilmasligimizni e'lon qildik.",
+    "Biz o'z oramizda bo'linib ketganmiz - oramizda solihlar bor, oramizda esa boshqacha odamlar bor.",
+    "Biz qavmimiz oldiga ogohlantiruvchi sifatida shoshilib qaytib, ularni Allohning chaqirig'iga javob berishga chaqirdik."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Qur'onni tinglagan jin",
+        "Yasin surasidagi shahar elchilari",
+        "Fil xalqi",
+        "Ibrohimga Ishoqning xushxabarini keltirgan farishtalar",
+        "Fir'avnning sehrgarlari"
+      ],
+      "answer": "Qur'onni tinglagan jin"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Ikki tog' orasidan temir va mis to'siq qurish",
+        "Kambag'allarga yordam berishdan bosh tortib, bog' hosilini taklif qilish",
+        "Qur'on tilovatini eshitish va iymon keltirish",
+        "Ta'qiblardan qochish uchun asrlar davomida g'orda uxlash",
+        "Belgi sifatida urg'ochi tuyani talab qilib, keyin uning son mushaklarini kesish"
+      ],
+      "answer": "Qur'on tilovatini eshitish va iymon keltirish"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Olovli olov bilan qo'riqlanadigan osmon",
+        "Kema Judi tog'ida to'xtab turibdi",
+        "Olov Ibrohim uchun salqin va xavfsiz qildi.",
+        "Sabadagi oynali shisha saroy",
+        "Makkada qurilgan muqaddas uy"
+      ],
+      "answer": "Olovli olov bilan qo'riqlanadigan osmon"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Shabbat kunini buzganliklari uchun maymunlarga aylantirildilar",
+        "Musoni ta'qib qilayotganlarida dengizga cho'kib ketishdi",
+        "Solihni rad etganliklari uchun kuchli olov bilan halok bo'ldilar.",
+        "Xazina ustidan takabburlik tufayli yer tomonidan yutib yuborildi",
+        "Allohga chaqiruvchi ogohlantiruvchi sifatida qavmimizga qaytib keldik"
+      ],
+      "answer": "Allohga chaqiruvchi ogohlantiruvchi sifatida qavmimizga qaytib keldik"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

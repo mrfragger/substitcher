@@ -1,0 +1,61 @@
+{
+  "title": "Neviditeľné publikum noci, recitácia",
+  "intro": "Predstavte si nepokojnú nočnú cestu pod tichou oblohou, kde sa skrytá spoločnosť zastaví, uchvátená recitáciou, akú ešte nikdy nezažili. Toto neviditeľné publikum pozorne počúva, cíti strážené nebo nad hlavou a vracia sa premenené s naliehavým posolstvom pre svoju vlastnú komunitu.",
+  "clues": [
+    "Nie sme z hliny, ale z bezdymného, ​​spaľujúceho ohňa, stvorení skrytí pred ľudským zrakom.",
+    "Kedysi sme sa snažili odpočúvať nebo, ale našli sme ho plné mocných strážcov a plápolajúcich plameňov.",
+    "Jednej noci sme sa zastavili, aby sme si vypočuli recitovanie Koránu, a boli sme ohromení jeho úžasom.",
+    "Vyhlásili sme, že po tom, čo sme počuli, už nikdy nebudeme priraďovať k nášmu Pánovi žiadneho spoločníka.",
+    "Sme rozdelení medzi sebou – medzi nami sú spravodliví a medzi nami sú tí, ktorí nie sú.",
+    "Ponáhľali sme sa späť k nášmu ľudu ako varovatelia a volali sme ich, aby odpovedali volaniu Alaha."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Džin, ktorý počúval Korán",
+        "Poslovia mesta v súre Ja-Sin",
+        "Ľudia slona",
+        "Anjeli, ktorí priniesli Ibrahimovi radostnú zvesť o Izákovi",
+        "Faraónovi čarodejníci"
+      ],
+      "answer": "Džin, ktorý počúval Korán"
+    },
+    "trial": {
+      "label": "Skúšobná verzia/udalosť",
+      "options": [
+        "Budovanie bariéry zo železa a medi cez dve hory",
+        "Ponúka úrodu zo záhrady a zároveň odmieta pomáhať chudobným",
+        "Počúvanie recitovaného Koránu a prijímanie viery",
+        "Spanie v jaskyni po stáročia, aby sa uniklo prenasledovaniu",
+        "Požadovať ťavu ako znamenie a potom jej podrezať šlachy"
+      ],
+      "answer": "Počúvanie recitovaného Koránu a prijímanie viery"
+    },
+    "location": {
+      "label": "Kľúčový prvok",
+      "options": [
+        "Strážené nebo s strieľajúcimi plameňmi",
+        "Archa spočívajúca na vrchu Judi",
+        "Oheň ochladil a zabezpečil Ibrahimovi bezpečie.",
+        "Zrkadlový sklenený palác v Sabe",
+        "Posvätný dom postavený v Mekke"
+      ],
+      "answer": "Strážené nebo s strieľajúcimi plameňmi"
+    },
+    "outcome": {
+      "label": "Výsledok",
+      "options": [
+        "Boli premenení na opice za porušenie Sabatu",
+        "Utopili sa v mori pri prenasledovaní Músu",
+        "Boli zničení mohutným výbuchom za odmietnutie Saliha",
+        "Boli pohltení zemou pre aroganciu nad pokladom",
+        "Vrátili sa k nášmu ľudu ako varovatelia volajúci k Alahovi"
+      ],
+      "answer": "Vrátili sa k nášmu ľudu ako varovatelia volajúci k Alahovi"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

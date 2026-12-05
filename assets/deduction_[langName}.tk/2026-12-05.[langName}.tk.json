@@ -1,0 +1,61 @@
+{
+  "title": "Uzak wagtlap dowam eden kynçylyklaryň dowamynda çydamlylyk",
+  "intro": "Diňe ynam galýança, tapgyrlaýyn rahatlyk durmuşynyň aýrylyp gidýändigini göz öňüne getiriň. Bu şekiliň töwereginde ýitgiler ýitgileriň üstüne-üstüne düşýär, ýöne wepalylyk hiç haçan üýtgemeýär. Ýakynlaşyň we diňleň, sebäbi bu hekaýada uzak wagtlap dowam edýän jebir-jepanyň sabyrlylygyň we rehimdarlygyň subutnamasyna öwrülýändigi aýdylýar.",
+  "clues": [
+    "Synaglar durmuşymyň her bir bölegine täsir etmezden öň, men bolçulyk bilen bereketlendim.",
+    "Men bedenime, baýlygyma we maşgalama täsir edýän uzak wagtlap ejir çekdim.",
+    "Men Rebbimden hiç haçan ýüz öwürmedim, ýöne maňa betbagtçylyk ýetendigini we Allah rehimlileriň iň rehimlisiniňdigini aýtdym.",
+    "Men ejir çekýän wagtym Şeýtanyň maňa ýadawlyk we azap berendigini aýtdym.",
+    "Maňa aýagym bilen ýere urmak, sowuk ýuwunýan ýer we şypa bermek üçin içgi çykarmak buýruldy.",
+    "Allah meniň jebir-jepamy aýyrdy, maşgala agzalarymy maňa gaýtardy we olara rehim we ýatlatma hökmünde şoňa meňzeşini berdi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kim?",
+      "options": [
+        "Hud pygamber",
+        "Eýýup pygamber (Eýýup)",
+        "Ýunus pygamber",
+        "Lut pygamber",
+        "Şuaýb pygamber"
+      ],
+      "answer": "Eýýup pygamber (Eýýup)"
+    },
+    "trial": {
+      "label": "Men nähili synaga döz geldim?",
+      "options": [
+        "Sabyr bilen köp ýyllyk kesel, baýlygyň we maşgalanyň ýitgisi",
+        "Düýäni öldüren halkymyň dönükligi",
+        "Deňizde uly balygyň tarapyndan ýuwutulmak",
+        "Meniň halkymyň inkär edilmegi güýçli ýeliň ýok edilmegine getirýär",
+        "Ýanýan oda zyýansyz taşlanmak"
+      ],
+      "answer": "Sabyr bilen köp ýyllyk kesel, baýlygyň we maşgalanyň ýitgisi"
+    },
+    "location": {
+      "label": "Meniň sagalmagymyň esasy ýeri nämedi?",
+      "options": [
+        "Hudaýyň görkezmesi bilen gurlan gämi",
+        "Ýanýan gyrymsy agaçly Tuwanyň mukaddes jülgesi",
+        "Ýuwunmak we içmek üçin sowuk çeşme",
+        "Ynanýanlar üçin taýýarlanan ýanýan hendek",
+        "Meniň nesillerim bilen birlikde direldilen Käbe"
+      ],
+      "answer": "Ýuwunmak we içmek üçin sowuk çeşme"
+    },
+    "outcome": {
+      "label": "Meniň netijäm nähili boldy?",
+      "options": [
+        "Sabat günini bozandygy üçin maýmynlara öwrüldi",
+        "Bölünen deňizde goşunlar bilen gark boldy",
+        "Tekepbirlik üçin ýer hazynalary bilen ýuwudyldy",
+        "Allanyň rehimi hökmünde sagalyp, maşgalasy bilen gaýtadan birleşdi",
+        "Belgileri ret edendigi üçin güýçli ýer titremesi sebäpli ezildi"
+      ],
+      "answer": "Allanyň rehimi hökmünde sagalyp, maşgalasy bilen gaýtadan birleşdi"
+    }
+  },
+  "verseRef": "38:43",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةًۭ مِّنَّا وَذِكْرَىٰ لِأُو۟لِى ٱلْأَلْبَـٰبِ",
+  "verse": "And We granted him his family and a like [number] with them as mercy from Us and a reminder for those of understanding. (38:43)"
+}

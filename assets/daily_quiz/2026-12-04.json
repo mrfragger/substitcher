@@ -1,0 +1,716 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "أَفْعَالُ الْحَرَكَةِ وَالتَّنَقُّلِ",
+        "nameEn": "Movement verbs mentioned in the Qur'an",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "جَاءَهُم",
+            "en": "has come to them",
+            "ref": "23:68",
+            "verse": "أَفَلَمْ يَدَّبَّرُوا۟ ٱلْقَوْلَ أَمْ جَآءَهُم مَّا لَمْ يَأْتِ ءَابَآءَهُمُ ٱلْأَوَّلِينَ",
+            "verseEn": "Then have they not reflected over the word [i.e., the Qur’ān], or has there come to them that which had not come to their forefathers?"
+          },
+          {
+            "ar": "يَسِيرُوا",
+            "en": "they travel",
+            "ref": "40:21",
+            "verse": "۞ أَوَلَمْ يَسِيرُوا۟ فِى ٱلْأَرْضِ فَيَنظُرُوا۟ كَيْفَ كَانَ عَـٰقِبَةُ ٱلَّذِينَ كَانُوا۟ مِن قَبْلِهِمْ ۚ كَانُوا۟ هُمْ أَشَدَّ مِنْهُمْ قُوَّةًۭ وَءَاثَارًۭا فِى ٱلْأَرْضِ فَأَخَذَهُمُ ٱللَّهُ بِذُنُوبِهِمْ وَمَا كَانَ لَهُم مِّنَ ٱللَّهِ مِن وَاقٍۢ",
+            "verseEn": "Have they not traveled through the land and observed how was the end of those who were before them? They were greater than them in strength and in impression on the land, but Allāh seized them for their sins. And they had not from Allāh any protector."
+          },
+          {
+            "ar": "تُرْجَعُونَ",
+            "en": "you will be returned",
+            "ref": "11:34",
+            "verse": "وَلَا يَنفَعُكُمْ نُصْحِىٓ إِنْ أَرَدتُّ أَنْ أَنصَحَ لَكُمْ إِن كَانَ ٱللَّهُ يُرِيدُ أَن يُغْوِيَكُمْ ۚ هُوَ رَبُّكُمْ وَإِلَيْهِ تُرْجَعُونَ",
+            "verseEn": "And my advice will not benefit you - although I wished to advise you - if Allāh should intend to put you in error. He is your Lord, and to Him you will be returned.\""
+          },
+          {
+            "ar": "أَرْسَلْنَا",
+            "en": "We sent",
+            "ref": "37:72",
+            "verse": "وَلَقَدْ أَرْسَلْنَا فِيهِم مُّنذِرِينَ",
+            "verseEn": "And We had already sent among them warners."
+          }
+        ]
+      },
+      {
+        "name": "أَسْمَاء مُؤَنَّثَة مُنْتَهِيَة بِالتَّاءِ الْمَرْبُوطَة",
+        "nameEn": "Arabic nouns ending with tāʾ marbūṭa",
+        "color": "green",
+        "items": [
+          {
+            "ar": "تَذْكِرَةً",
+            "en": "a reminder",
+            "ref": "56:73",
+            "verse": "نَحْنُ جَعَلْنَـٰهَا تَذْكِرَةًۭ وَمَتَـٰعًۭا لِّلْمُقْوِينَ",
+            "verseEn": "We have made it a reminder and provision for the travelers,"
+          },
+          {
+            "ar": "فَاحِشَةٍ",
+            "en": "immorality",
+            "ref": "33:30",
+            "verse": "يَـٰنِسَآءَ ٱلنَّبِىِّ مَن يَأْتِ مِنكُنَّ بِفَـٰحِشَةٍۢ مُّبَيِّنَةٍۢ يُضَـٰعَفْ لَهَا ٱلْعَذَابُ ضِعْفَيْنِ ۚ وَكَانَ ذَٰلِكَ عَلَى ٱللَّهِ يَسِيرًۭا",
+            "verseEn": "O wives of the Prophet, whoever of you should commit a clear immorality - for her the punishment would be doubled two fold, and ever is that, for Allāh, easy."
+          },
+          {
+            "ar": "السَّاعَةُ",
+            "en": "the Hour (is)",
+            "ref": "45:32",
+            "verse": "وَإِذَا قِيلَ إِنَّ وَعْدَ ٱللَّهِ حَقٌّۭ وَٱلسَّاعَةُ لَا رَيْبَ فِيهَا قُلْتُم مَّا نَدْرِى مَا ٱلسَّاعَةُ إِن نَّظُنُّ إِلَّا ظَنًّۭا وَمَا نَحْنُ بِمُسْتَيْقِنِينَ",
+            "verseEn": "And when it was said, 'Indeed, the promise of Allāh is truth and the Hour [is coming] - no doubt about it,' you said, 'We know not what is the Hour. We assume only assumption, and we are not convinced.'\""
+          },
+          {
+            "ar": "كَرَّةً",
+            "en": "a return",
+            "ref": "26:102",
+            "verse": "فَلَوْ أَنَّ لَنَا كَرَّةًۭ فَنَكُونَ مِنَ ٱلْمُؤْمِنِينَ",
+            "verseEn": "Then if we only had a return [to the world] and could be of the believers...\""
+          }
+        ]
+      },
+      {
+        "name": "أَفْعَالُ التَّفْضِيلِ وَالتَّمْكِينِ الإِلَهِيِّ",
+        "nameEn": "Verbs of Allah bestowing favor and establishment",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "آتَيْنَا",
+            "en": "We gave",
+            "ref": "32:23",
+            "verse": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ فَلَا تَكُن فِى مِرْيَةٍۢ مِّن لِّقَآئِهِۦ ۖ وَجَعَلْنَـٰهُ هُدًۭى لِّبَنِىٓ إِسْرَٰٓءِيلَ",
+            "verseEn": "And We certainly gave Moses the Scripture, so do not be in doubt over his meeting. And We made it [i.e., the Torah] guidance for the Children of Israel."
+          },
+          {
+            "ar": "اخْتَرْنَاهُمْ",
+            "en": "We chose them",
+            "ref": "44:32",
+            "verse": "وَلَقَدِ ٱخْتَرْنَـٰهُمْ عَلَىٰ عِلْمٍ عَلَى ٱلْعَـٰلَمِينَ",
+            "verseEn": "And We certainly chose them by knowledge over [all] the worlds."
+          },
+          {
+            "ar": "مَكَّنَّاهُمْ",
+            "en": "We had established them",
+            "ref": "46:26",
+            "verse": "وَلَقَدْ مَكَّنَّـٰهُمْ فِيمَآ إِن مَّكَّنَّـٰكُمْ فِيهِ وَجَعَلْنَا لَهُمْ سَمْعًۭا وَأَبْصَـٰرًۭا وَأَفْـِٔدَةًۭ فَمَآ أَغْنَىٰ عَنْهُمْ سَمْعُهُمْ وَلَآ أَبْصَـٰرُهُمْ وَلَآ أَفْـِٔدَتُهُم مِّن شَىْءٍ إِذْ كَانُوا۟ يَجْحَدُونَ بِـَٔايَـٰتِ ٱللَّهِ وَحَاقَ بِهِم مَّا كَانُوا۟ بِهِۦ يَسْتَهْزِءُونَ",
+            "verseEn": "And We had certainly established them in such as We have not established you, and We made for them hearing and vision and hearts [i.e., intellect]. But their hearing and vision and hearts availed them not from anything [of the punishment] when they were [continually] rejecting the signs of Allāh; and they were enveloped by what they used to ridicule."
+          },
+          {
+            "ar": "فَضَّلَكُمْ",
+            "en": "has preferred you",
+            "ref": "7:140",
+            "verse": "قَالَ أَغَيْرَ ٱللَّهِ أَبْغِيكُمْ إِلَـٰهًۭا وَهُوَ فَضَّلَكُمْ عَلَى ٱلْعَـٰلَمِينَ",
+            "verseEn": "He said, \"Is it other than Allāh I should desire for you as a god while He has preferred you over the worlds?\""
+          }
+        ]
+      },
+      {
+        "name": "خَفَايَا النَّفْسِ وَالنَّجْوَى",
+        "nameEn": "Hidden assumptions, desires, dreams and secrets",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "ظَنُّكُمُ",
+            "en": "(was) your assumption",
+            "ref": "41:23",
+            "verse": "وَذَٰلِكُمْ ظَنُّكُمُ ٱلَّذِى ظَنَنتُم بِرَبِّكُمْ أَرْدَىٰكُمْ فَأَصْبَحْتُم مِّنَ ٱلْخَـٰسِرِينَ",
+            "verseEn": "And that was your assumption which you assumed about your Lord. It has brought you to ruin, and you have become among the losers.\""
+          },
+          {
+            "ar": "بِأَهْوَائِهِم",
+            "en": "by their (vain) desires",
+            "ref": "6:119",
+            "verse": "وَمَا لَكُمْ أَلَّا تَأْكُلُوا۟ مِمَّا ذُكِرَ ٱسْمُ ٱللَّهِ عَلَيْهِ وَقَدْ فَصَّلَ لَكُم مَّا حَرَّمَ عَلَيْكُمْ إِلَّا مَا ٱضْطُرِرْتُمْ إِلَيْهِ ۗ وَإِنَّ كَثِيرًۭا لَّيُضِلُّونَ بِأَهْوَآئِهِم بِغَيْرِ عِلْمٍ ۗ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِٱلْمُعْتَدِينَ",
+            "verseEn": "And why should you not eat of that upon which the name of Allāh has been mentioned while He has explained in detail to you what He has forbidden you, excepting that to which you are compelled. And indeed do many lead [others] astray through their [own] inclinations without knowledge. Indeed, your Lord - He is most knowing of the transgressors."
+          },
+          {
+            "ar": "أَحْلَامُهُم",
+            "en": "their minds",
+            "ref": "52:32",
+            "verse": "أَمْ تَأْمُرُهُمْ أَحْلَـٰمُهُم بِهَـٰذَآ ۚ أَمْ هُمْ قَوْمٌۭ طَاغُونَ",
+            "verseEn": "Or do their minds command them to [say] this, or are they a transgressing people?"
+          },
+          {
+            "ar": "سِرَّهُمْ",
+            "en": "their secret(s)",
+            "ref": "43:80",
+            "verse": "أَمْ يَحْسَبُونَ أَنَّا لَا نَسْمَعُ سِرَّهُمْ وَنَجْوَىٰهُم ۚ بَلَىٰ وَرُسُلُنَا لَدَيْهِمْ يَكْتُبُونَ",
+            "verseEn": "Or do they think that We hear not their secrets and their private conversations? Yes, [We do], and Our messengers [i.e., angels] are with them recording."
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "رجل",
+    "display": "رَجُلًا",
+    "hint": "A grown male person, contrasted with woman or child",
+    "verseRef": "6:9",
+    "arabicVerse": "وَلَوْ جَعَلْنَـٰهُ مَلَكًۭا لَّجَعَلْنَـٰهُ رَجُلًۭا وَلَلَبَسْنَا عَلَيْهِم مَّا يَلْبِسُونَ",
+    "verse": "6:9 - And if We had made him [i.e., the messenger] an angel, We would have made him [appear as] a man, and We would have covered them with that in which they cover themselves [i.e., confusion and doubt]."
+  },
+  "scramble": {
+    "verseRef": "7:201",
+    "reference": "Al-A'raf (7:201)",
+    "segments": [
+      "إِنَّ الَّذِينَ اتَّقَوْا",
+      "إِذَا مَسَّهُمْ طَائِفٌ",
+      "مِّنَ الشَّيْطَانِ",
+      "تَذَكَّرُوا فَإِذَا",
+      "هُم مُّبْصِرُونَ"
+    ],
+    "translations": [
+      "Indeed those who fear (Allah)",
+      "when touches them an evil thought",
+      "from the Shaitaan",
+      "they remember (Allah) and then",
+      "they (are) those who see (aright)"
+    ],
+    "hint": "About taqwa and how the God-conscious resist Satan's whispers through remembrance",
+    "arabic": "إِنَّ ٱلَّذِينَ ٱتَّقَوْا۟ إِذَا مَسَّهُمْ طَـٰٓئِفٌۭ مِّنَ ٱلشَّيْطَـٰنِ تَذَكَّرُوا۟ فَإِذَا هُم مُّبْصِرُونَ",
+    "words": [
+      "إِنَّ ٱلَّذِينَ ٱتَّقَوْا۟",
+      "إِذَا مَسَّهُمْ طَـٰٓئِفٌۭ",
+      "مِّنَ ٱلشَّيْطَـٰنِ",
+      "تَذَكَّرُوا۟ فَإِذَا",
+      "هُم مُّبْصِرُونَ"
+    ],
+    "verseEn": "Indeed, those who fear Allāh - when an impulse touches them from Satan, they remember [Him] and at once they have insight."
+  },
+  "roothive": {
+    "center": "م",
+    "outer": [
+      "ء",
+      "ت",
+      "ل",
+      "و",
+      "ا",
+      "ي"
+    ],
+    "root": {
+      "letters": "ملا",
+      "display": "م ل ا",
+      "translit": "m-l-ʾ",
+      "meaning": "The core idea is fullness and being filled to capacity. It grows into words for filling, being full, and leaders who fill a gathering with influence.",
+      "occurrences": 40,
+      "lemmaCount": 5
+    },
+    "words": [
+      {
+        "w": "اتم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَتَمَّ",
+            "gloss": "perfect",
+            "type": "verb",
+            "root": "تمم",
+            "count": 16,
+            "ref": "2:233",
+            "pos": 9,
+            "alt": [
+              "complete",
+              "completes"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "امل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَمَل",
+            "gloss": "hope",
+            "type": "noun",
+            "root": "أمل",
+            "count": 2,
+            "ref": "18:46",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "امي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أُمِّيّ",
+            "gloss": "unlettered ones",
+            "type": "noun",
+            "root": "أمم",
+            "count": 6,
+            "ref": "2:78",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "ماء",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "ماء",
+            "gloss": "water",
+            "type": "noun",
+            "root": "موه",
+            "count": 63,
+            "ref": "2:22",
+            "pos": 11
+          }
+        ]
+      },
+      {
+        "w": "مات",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "ماتَ",
+            "gloss": "die",
+            "type": "verb",
+            "root": "موت",
+            "count": 39,
+            "ref": "3:144",
+            "pos": 11,
+            "alt": [
+              "dies",
+              "died"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "مال",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مال",
+            "gloss": "wealth",
+            "type": "noun",
+            "root": "مول",
+            "count": 86,
+            "ref": "2:188",
+            "pos": 13,
+            "alt": [
+              "any wealth",
+              "wealth of allah"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ملء",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مِلْء",
+            "gloss": "full",
+            "type": "noun",
+            "root": "ملأ",
+            "count": 1,
+            "ref": "3:91",
+            "pos": 11
+          }
+        ]
+      },
+      {
+        "w": "ملا",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مَلَأ",
+            "gloss": "chiefs",
+            "type": "noun",
+            "root": "ملأ",
+            "count": 30,
+            "ref": "11:38",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "موت",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَوْت",
+            "gloss": "death",
+            "type": "noun",
+            "root": "موت",
+            "count": 50,
+            "ref": "25:3",
+            "pos": 18
+          }
+        ]
+      },
+      {
+        "w": "ميت",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَيِّت",
+            "gloss": "dead",
+            "type": "noun",
+            "root": "موت",
+            "count": 38,
+            "ref": "2:28",
+            "pos": 5,
+            "alt": [
+              "die"
+            ]
+          },
+          {
+            "lemma": "مَيْت",
+            "gloss": "dead",
+            "type": "noun",
+            "root": "موت",
+            "count": 5,
+            "ref": "6:122",
+            "pos": 3
+          }
+        ]
+      },
+      {
+        "w": "ميل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَيْل",
+            "gloss": "deviation",
+            "type": "noun",
+            "root": "ميل",
+            "count": 2,
+            "ref": "4:27",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "يوم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "يَوْم",
+            "gloss": "day",
+            "type": "noun",
+            "root": "يوم",
+            "count": 475,
+            "ref": "1:4",
+            "pos": 2,
+            "alt": [
+              "days",
+              "periods"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اليم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَلِيم",
+            "gloss": "painful",
+            "type": "adjective",
+            "root": "ألم",
+            "count": 72,
+            "ref": "2:10",
+            "pos": 9,
+            "alt": [
+              "painful punishment"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "امات",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَماتَ",
+            "gloss": "causes death",
+            "type": "verb",
+            "root": "موت",
+            "count": 21,
+            "ref": "53:44",
+            "pos": 3,
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "امام",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "إِمام",
+            "gloss": "guide",
+            "type": "noun",
+            "root": "أمم",
+            "count": 12,
+            "ref": "2:124",
+            "pos": 11,
+            "alt": [
+              "leaders",
+              "leader"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "املي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَمْلَى",
+            "gloss": "give respite",
+            "type": "verb",
+            "root": "ملو",
+            "count": 9,
+            "ref": "3:178",
+            "pos": 6,
+            "alt": [
+              "are dictated"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "تيمم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "تَيَمَّمُ",
+            "gloss": "aim",
+            "type": "verb",
+            "root": "يمم",
+            "count": 3,
+            "ref": "2:267",
+            "pos": 15,
+            "alt": [
+              "tayammum",
+              "tayyammum"
+            ],
+            "form": 5
+          }
+        ]
+      },
+      {
+        "w": "مالي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مالِئ",
+            "gloss": "fill",
+            "type": "active participle",
+            "root": "ملأ",
+            "count": 2,
+            "ref": "37:66",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "ماوي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَأْوَى",
+            "gloss": "abode",
+            "type": "noun",
+            "root": "أوي",
+            "count": 22,
+            "ref": "3:151",
+            "pos": 15,
+            "alt": [
+              "refuge"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ملوم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَلُوم",
+            "gloss": "blameworthy",
+            "type": "passive participle",
+            "root": "لوم",
+            "count": 5,
+            "ref": "17:29",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "مليت",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مُلِئَتْ",
+            "gloss": "filled",
+            "type": "verb",
+            "root": "ملأ",
+            "count": 6,
+            "ref": "72:8",
+            "pos": 5,
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "مليم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُلِيم",
+            "gloss": "blameworthy",
+            "type": "active participle",
+            "root": "لوم",
+            "count": 2,
+            "ref": "37:142",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "ممات",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَمات",
+            "gloss": "dying",
+            "type": "noun",
+            "root": "موت",
+            "count": 3,
+            "ref": "6:162",
+            "pos": 6,
+            "alt": [
+              "death"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "موتت",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَوْتَت",
+            "gloss": "death",
+            "type": "noun",
+            "root": "موت",
+            "count": 3,
+            "ref": "37:59",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "مولي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَوْلَى",
+            "gloss": "relation",
+            "type": "noun",
+            "root": "ولي",
+            "count": 18,
+            "ref": "44:41",
+            "pos": 4,
+            "alt": [
+              "protector"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "يتيم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "يَتِيم",
+            "gloss": "orphan",
+            "type": "noun",
+            "root": "يتم",
+            "count": 23,
+            "ref": "4:127",
+            "pos": 14,
+            "alt": [
+              "orphans",
+              "two orphan boys"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "امتلا",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "امْتَلَأْ",
+            "gloss": "filled",
+            "type": "verb",
+            "root": "ملأ",
+            "count": 1,
+            "ref": "50:30",
+            "pos": 5,
+            "form": 8
+          }
+        ]
+      },
+      {
+        "w": "موالي",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مَوالِي",
+            "gloss": "heirs",
+            "type": "noun",
+            "root": "ولي",
+            "count": 3,
+            "ref": "4:33",
+            "pos": 3
+          }
+        ]
+      }
+    ],
+    "otherFamily": [],
+    "maxScore": 56,
+    "featuredRoot": "ملأ"
+  }
+}

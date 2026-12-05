@@ -1,0 +1,61 @@
+{
+  "title": "Kutsungirira Kutambura Kusingaperi",
+  "intro": "Fungidzira hupenyu hwekunyaradzwa hwakabviswa zvishoma nezvishoma kusvika pasara kuvimbana chete. Pachiverengero ichi, kurasikirwa kunoungana pamusoro pekurasikirwa, asi kuzvipira hakumbozununguki. Swedera pedyo uteerere, nekuti iyi inyaya apo kutambura kwenguva refu kunova chiratidzo chekushivirira netsitsi.",
+  "clues": [
+    "Ndakakomborerwa nekuwanda kwezviyedzo zvisati zvabata chikamu chese chehupenyu hwangu.",
+    "Ndakatsungirira kutambudzika kwenguva refu kwakakanganisa muviri wangu, pfuma yangu, uye mhuri yangu.",
+    "Handina kumbobvira ndatsauka kubva kuna Ishe wangu, asi ndakadanidzira kuti nhamo yakandibata uye Allah ndiye ane tsitsi kupfuura vose vane tsitsi.",
+    "Ndakati Satani akandibata nekuneta uye kurwadziwa panguva yekutambudzika kwangu.",
+    "Ndakarayirwa kuti ndirove pasi netsoka yangu kuti ndibudise nzvimbo inotonhorera yekugezera nechinwiwa chekurapwa.",
+    "Mwari vakabvisa kutambura kwangu, vakadzorera mhuri yangu kwandiri uye vakavapa zvakafanana nazvo setsitsi nechiyeuchidzo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Muporofita Hud",
+        "Muprofita Ayyub (Jobho)",
+        "Muprofita Yunus",
+        "Muporofita Lut",
+        "Muporofita Shu'ayb"
+      ],
+      "answer": "Muprofita Ayyub (Jobho)"
+    },
+    "trial": {
+      "label": "Ndakatsungirira Muedzo Upi?",
+      "options": [
+        "Makore ekurwara, kurasikirwa nepfuma nemhuri nemoyo murefu",
+        "Kutengeswa nevanhu vangu vakauraya ngamera hadzi",
+        "Kumedzwa nehove huru mugungwa",
+        "Kurambwa kwevanhu vangu kunotungamira mukuparadzwa nemhepo ine simba",
+        "Kukandwa mumoto unopfuta usina kukuvara"
+      ],
+      "answer": "Makore ekurwara, kurasikirwa nepfuma nemhuri nemoyo murefu"
+    },
+    "location": {
+      "label": "Ndeipi Nzvimbo Yangu Yekurapa Yaiva Yakakosha?",
+      "options": [
+        "Areka yakavakwa pasi pemirairo yaMwari",
+        "Mupata mutsvene weTuwa une gwenzi rinopfuta",
+        "Chitubu chinotonhorera chekugezesa nekunwira",
+        "Mugero unopfuta wakagadzirirwa vatendi",
+        "Kaaba yakarerwa nevana vangu"
+      ],
+      "answer": "Chitubu chinotonhorera chekugezesa nekunwira"
+    },
+    "outcome": {
+      "label": "Chii Chakaitika Kwangu?",
+      "options": [
+        "Akachinjwa kuita tsoko nekuda kwekutyora Sabata",
+        "Kunyura nevashanyi mugungwa rakakamurwa",
+        "Kumedzwa nenyika nepfuma yekuzvikudza",
+        "Kuporeswa uye kusanganiswazve nemhuri kwakapetwa kaviri setsitsi dzinobva kuna Allah",
+        "Akaparadzwa nekudengenyeka kwenyika kukuru nekuda kwezviratidzo zvekuramba"
+      ],
+      "answer": "Kuporeswa uye kusanganiswazve nemhuri kwakapetwa kaviri setsitsi dzinobva kuna Allah"
+    }
+  },
+  "verseRef": "38:43",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةًۭ مِّنَّا وَذِكْرَىٰ لِأُو۟لِى ٱلْأَلْبَـٰبِ",
+  "verse": "And We granted him his family and a like [number] with them as mercy from Us and a reminder for those of understanding. (38:43)"
+}

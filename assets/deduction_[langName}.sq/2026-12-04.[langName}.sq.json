@@ -1,0 +1,61 @@
+{
+  "title": "Recitimi i Publikut të Padukshëm të Natës",
+  "intro": "Imagjinoni një udhëtim të shqetësuar natën nën qiell të heshtur, ku një grup i fshehur ndalet, i magjepsur nga një recitim i pashoq që nuk është hasur më parë. Ky audiencë e padukshme dëgjon me vëmendje, ndjen një qiell të ruajtur sipër dhe kthehet i transformuar me një mesazh urgjent për komunitetin e tyre.",
+  "clues": [
+    "Ne nuk jemi prej balte, por prej një zjarri pa tym dhe përvëlues, të krijuar të fshehur nga shikimi i njeriut.",
+    "Njëherë kërkuam të përgjonim qiellin, por e gjetëm plot me roje të fuqishme dhe flakë përvëluese.",
+    "Një natë ndaluam për të dëgjuar kur po recitohej Kurani dhe u mahnitëm nga mrekullia e tij.",
+    "Ne shpallëm se nuk do t’i shoqërojmë kurrë asnjë shok Zotit tonë pas asaj që dëgjuam.",
+    "Ne jemi të ndarë midis nesh - midis nesh janë të drejtët dhe midis nesh janë ata që nuk janë të tillë.",
+    "Ne nxituam të ktheheshim te populli ynë si paralajmërues, duke i thirrur ata që t’i përgjigjeshin thirrësit të Allahut."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kush jam unë?",
+      "options": [
+        "Xhindi që dëgjoi Kuranin",
+        "Të dërguarit e qytetit në suren Ja-Sin",
+        "Njerëzit e Elefantit",
+        "Engjëjt që i sollën lajmin e gëzuar Ibrahimit për Isakun",
+        "Magjistarët e Faraonit"
+      ],
+      "answer": "Xhindi që dëgjoi Kuranin"
+    },
+    "trial": {
+      "label": "Provë/Ngjarje",
+      "options": [
+        "Ndërtimi i një pengese prej hekuri dhe bakri midis dy maleve",
+        "Duke ofruar të korrat e kopshtit ndërsa refuzon të ndihmojë të varfrit",
+        "Dëgjimi i recitimit të Kuranit dhe përqafimi i besimit",
+        "Të flesh në një shpellë për shekuj me radhë për t'i shpëtuar persekutimit",
+        "Duke kërkuar një deve si shenjë dhe pastaj duke ia prerë paralizën"
+      ],
+      "answer": "Dëgjimi i recitimit të Kuranit dhe përqafimi i besimit"
+    },
+    "location": {
+      "label": "Elementi kyç",
+      "options": [
+        "Qielli i ruajtur me flakë që qëllojnë",
+        "Arka që qëndron në malin Judi",
+        "Zjarri e bëri të freskët dhe të sigurt Ibrahimin.",
+        "Pallati prej qelqi të pasqyruar në Saba",
+        "Shtëpia e shenjtë e ndërtuar në Mekë"
+      ],
+      "answer": "Qielli i ruajtur me flakë që qëllojnë"
+    },
+    "outcome": {
+      "label": "Rezultati",
+      "options": [
+        "U shndërruan në majmunë për shkak se shkelën të Shabatit",
+        "U mbytën në det ndërsa ndiqnin Musain",
+        "U shkatërruan nga një shpërthim i fuqishëm për shkak se e refuzuan Salihun.",
+        "U gëlltitën nga toka për arrogancë mbi thesarin",
+        "U kthyen te populli ynë si paralajmërues duke iu lutur Allahut"
+      ],
+      "answer": "U kthyen te populli ynë si paralajmërues duke iu lutur Allahut"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

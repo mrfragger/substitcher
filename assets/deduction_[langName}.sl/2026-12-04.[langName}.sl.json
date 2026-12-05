@@ -1,0 +1,61 @@
+{
+  "title": "Nevidno občinstvo nočne recitacije",
+  "intro": "Predstavljajte si nemirno nočno potovanje pod tihim nebom, kjer se skrita skupina ustavi, očarana nad recitacijo, kakršne še niste videli. To nevidno občinstvo pozorno posluša, zazna varovano nebo nad seboj in se preobraženo vrne z nujnim sporočilom za svojo skupnost.",
+  "clues": [
+    "Nismo iz gline, temveč iz brezdimnega, žgočega ognja, ustvarjenega skrito pred človeškim očesom.",
+    "Nekoč smo poskušali prisluškovati nebu, a smo ga našli polnega mogočnih stražarjev in plamenečih plamenov.",
+    "Neke noči smo se ustavili, da bi poslušali recitiranje Korana, in presenetila nas je njegova čudovitost.",
+    "Po tem, kar smo slišali, smo izjavili, da nikoli več ne bomo nikogar povezovali z našim Gospodom.",
+    "Razdeljeni smo med seboj – med nami so pravični in med nami so drugačni.",
+    "Kot svarilci smo se pohiteli nazaj k našemu ljudstvu in jih pozvali, naj se odzovejo klicu Alaha."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Džin, ki je poslušal Koran",
+        "Mestni poslanci v suri Ja-Sin",
+        "Ljudje slona",
+        "Angeli, ki so Ibrahimu prinesli veselo novico o Izaku",
+        "Faraonovi čarovniki"
+      ],
+      "answer": "Džin, ki je poslušal Koran"
+    },
+    "trial": {
+      "label": "Preizkus/Dogodek",
+      "options": [
+        "Gradnja železne in bakrene pregrade čez dve gori",
+        "Ponujanje pridelka z vrta, medtem ko noče pomagati revnim",
+        "Poslušanje recitiranja Korana in sprejemanje vere",
+        "Stoletja spanja v jami, da bi se izognili preganjanju",
+        "Zahteva kamelo kot znak in nato njeno zadnjo stegensko mišico"
+      ],
+      "answer": "Poslušanje recitiranja Korana in sprejemanje vere"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Varovano nebo s streljajočimi plameni",
+        "Barka počiva na gori Judi",
+        "Ogenj je Ibrahima osvežil in varoval.",
+        "Zrcalna steklena palača v Sabi",
+        "Sveta hiša, zgrajena v Meki"
+      ],
+      "answer": "Varovano nebo s streljajočimi plameni"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Spremenili so se v opice zaradi kršenja sobote",
+        "Utopili so se v morju, medtem ko so zasledovali Muso",
+        "Uničila jih je mogočna eksplozija, ker so zavrnili Saliha",
+        "Zaradi arogance nad zakladom jih je pogoltnila zemlja",
+        "Vrnili so se k našemu ljudstvu kot svarilci, ki kličejo k Alahu"
+      ],
+      "answer": "Vrnili so se k našemu ljudstvu kot svarilci, ki kličejo k Alahu"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

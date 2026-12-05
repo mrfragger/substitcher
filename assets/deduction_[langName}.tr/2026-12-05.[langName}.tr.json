@@ -1,0 +1,61 @@
+{
+  "title": "Uzun Süreli Sıkıntıya Dayanma",
+  "intro": "Konfor dolu bir hayatın aşama aşama elinden alındığını ve geriye sadece güvenin kaldığını hayal edin. Bu figürün etrafında kayıplar üst üste yığılıyor, ancak bağlılık asla sarsılmıyor. Yaklaşın ve dinleyin, çünkü bu, uzun süren acıların sabır ve merhametin bir kanıtı haline geldiği bir hikaye.",
+  "clues": [
+    "Hayatımın her alanına zorluklar dokunmadan önce bolluk ve bereketle kutsanmıştım.",
+    "Uzun süren bir sıkıntı yaşadım; bu sıkıntı bedenimi, mal varlığımı ve evimi etkiledi.",
+    "Rabbimden asla yüz çevirmedim, fakat sıkıntının bana dokunduğunu O'na bildirdim ve Allah, merhametlilerin en merhametlisidir.",
+    "Hastalığım sırasında şeytanın bana yorgunluk ve azap verdiğini ilan ettim.",
+    "Bana, serin bir yıkama yeri ve şifalı bir içecek çıkarmak için ayağımla yere vurmam emredildi.",
+    "Allah acılarımı giderdi, ailemi bana geri verdi ve rahmet ve ibret olsun diye onlarla birlikte aynısını nasip etti."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Peygamber Hud",
+        "Peygamber Eyüp (Job)",
+        "Peygamber Yunus",
+        "Peygamber Lut",
+        "Peygamber Şuayb"
+      ],
+      "answer": "Peygamber Eyüp (Job)"
+    },
+    "trial": {
+      "label": "Ne tür zorluklar yaşadım?",
+      "options": [
+        "Yıllarca süren hastalık, maddi kayıp ve ailevi kayıplar, sabırla birlikte.",
+        "Dişi deveyi öldüren halkımın ihaneti",
+        "Denizde büyük bir balık tarafından yutulmak",
+        "Halkımın reddedilmesi, güçlü rüzgarın yıkımına yol açtı.",
+        "Alev alev yanan bir ateşin içine zarar görmeden atılmak"
+      ],
+      "answer": "Yıllarca süren hastalık, maddi kayıp ve ailevi kayıplar, sabırla birlikte."
+    },
+    "location": {
+      "label": "İyileşmemin Temel Kaynağı Neydi?",
+      "options": [
+        "Nuh'un Gemisi, ilahi talimatla inşa edilmiştir.",
+        "Yanan çalılıkların bulunduğu Tuwa'nın kutsal vadisi.",
+        "Yıkanmak ve içmek için serin bir kaynak.",
+        "İnananlar için hazırlanan alevli siper",
+        "Kabe, çocuklarımla birlikte büyütüldü."
+      ],
+      "answer": "Yıkanmak ve içmek için serin bir kaynak."
+    },
+    "outcome": {
+      "label": "Sonuç Ne Oldu?",
+      "options": [
+        "Şabat gününü ihlal ettikleri için maymuna dönüştürüldüler.",
+        "Bölünmüş denizde ordularla birlikte boğuldular",
+        "Kibir yüzünden hazinelerle birlikte toprak tarafından yutuldu.",
+        "İyileşmek ve aileyle yeniden bir araya gelmek, Allah'tan gelen bir rahmetin iki katıydı.",
+        "İşaretleri reddettiği için büyük bir depremde yerle bir oldu."
+      ],
+      "answer": "İyileşmek ve aileyle yeniden bir araya gelmek, Allah'tan gelen bir rahmetin iki katıydı."
+    }
+  },
+  "verseRef": "38:43",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةًۭ مِّنَّا وَذِكْرَىٰ لِأُو۟لِى ٱلْأَلْبَـٰبِ",
+  "verse": "And We granted him his family and a like [number] with them as mercy from Us and a reminder for those of understanding. (38:43)"
+}

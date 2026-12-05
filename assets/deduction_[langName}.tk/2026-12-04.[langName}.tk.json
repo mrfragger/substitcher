@@ -1,0 +1,61 @@
+{
+  "title": "Gijeki okalyşyň görünmeýän tomaşaçylary",
+  "intro": "Sessiz asmanyň aşagyndaky dynçsyz gijeki syýahaty göz öňüne getiriň, şol ýerde gizlin toparyň öň hiç haçan duş gelmeýän bir okalyşa haýran galyp, özüni begendirýän wagty saklanýar. Bu görünmeýän tomaşaçylar üns bilen diňleýärler, ýokarda goragly asmany duýýarlar we öz jemgyýeti üçin gyssagly habar bilen özgerip gaýdyp gelýärler.",
+  "clues": [
+    "Biz palçykdan däl-de, tüssäsiz, ýanýan otdan, ynsan gözüniň alnynda ýaradylan.",
+    "Biz bir gezek asmany gizlin diňlemek isledik, ýöne onuň güýçli goragçylar we ýanyp duran ýalynlar bilen doldurylandygyny gördük.",
+    "Bir gije Gurhan okalýan wagty diňlemek üçin biraz saklandyk we onuň täsinligine haýran galdyk.",
+    "Biz eşidenimizden soň, Rebbimize hiç haçan hiç kimi şärik goşmajakdygymyzy yglan etdik.",
+    "Biz öz aramyzda bölünendiris - aramyzda dogruçyl adamlar, aramyzda bolsa başgalar bar.",
+    "Biz duýduryş beriji hökmünde kowumymyzyň ýanyna howlukyp gaýdyp geldik we olary Allanyň çagyryjysyna jogap bermäge çagyrdyk."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kim?",
+      "options": [
+        "Gurhany diňleýän jyn",
+        "Ýasin süresinde şäheriň habarçylary",
+        "Pil halky",
+        "Ybrahyma Yshagyň hoş habaryny getiren perişdeler",
+        "Fyrownyň jadygöýleri"
+      ],
+      "answer": "Gurhany diňleýän jyn"
+    },
+    "trial": {
+      "label": "Synag/Waka",
+      "options": [
+        "Iki dagyň üstünden demir we misden böwet gurmak",
+        "Garyplara kömek etmekden ýüz öwürýän mahaly bag hasylyny hödürlemek",
+        "Kuranyň okalyşyny eşitmek we ynanmagy kabul etmek",
+        "Zulmdan gaça durmak üçin asyrlaryň dowamynda gowakda ýatmak",
+        "Düýäni alamat hökmünde talap edip, soňra onuň aýaklaryny kesmek"
+      ],
+      "answer": "Kuranyň okalyşyny eşitmek we ynanmagy kabul etmek"
+    },
+    "location": {
+      "label": "Esasy element",
+      "options": [
+        "Atylýan otlar bilen goragly asman",
+        "Gämi Judi dagynda durýar",
+        "Ot Ibrahim üçin sowuk we howpsuz boldy",
+        "Sabadaky aýnaly aýna köşk",
+        "Mekkede gurlan mukaddes öý"
+      ],
+      "answer": "Atylýan otlar bilen goragly asman"
+    },
+    "outcome": {
+      "label": "Netije",
+      "options": [
+        "Sabat güni bozandyklary üçin maýmynlara öwrüldiler",
+        "Musany yzarlaýarka deňizde gark boldular",
+        "Salihi ret edendikleri üçin güýçli bir partlama bilen ýok edildiler",
+        "Hazyna üstünlik gazanmak üçin tekepbirlik edendikleri üçin ýer tarapyndan ýutuldylar",
+        "Allany çagyrýan duýduryş beriji hökmünde kowumymyza gaýdyp geldik"
+      ],
+      "answer": "Allany çagyrýan duýduryş beriji hökmünde kowumymyza gaýdyp geldik"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Te Hunga Whakarongo Kore i Kitea o te Whakapuakitanga o te Pō",
+  "intro": "Whakaarohia tētahi haerenga pō marino i raro i te rangi mārie, te wāhi e tū ai tētahi rōpū huna, e miharo ana ki tētahi waiata whakataki kāore i kitea i mua. Ka whakarongo pai tēnei hunga whakarongo kāore i kitea, ka rongo i te rangi e tiakina ana i runga, ā, ka hoki mai me te karere akiaki mō tō rātou ake hapori.",
+  "clues": [
+    "Ehara tātou i te paru, engari he ahi wera, kāhore he paoa, i hanga kia huna i te tirohanga a te tangata.",
+    "I whai mātou i mua ki te whakarongo puku i te rangi, engari i kitea e mātou kua kī tonu i ngā kaitiaki kaha me ngā mura ahi e mura ana.",
+    "I tū mātou i tētahi pō ki te whakarongo ki te Qur'an e whakahuatia ana, ā, i miharo mātou ki tōna whakamiharo.",
+    "I kī mātou e kore rawa mātou e hono i tētahi atu hoa ki tō mātou Ariki i muri i ngā mea i rangona e mātou.",
+    "Kua wehewehea tātou — kei roto i a tātou te hunga tika, ā, kei roto hoki i a tātou te hunga ehara i te tika.",
+    "I hohoro mātou te hoki ki tō mātou iwi hei kaiwhakatūpato, me te karanga i a rātou kia whakarongo ki te kaikaranga a Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Ngā Jinn i Whakarongo ki te Qur'an",
+        "Ngā Karere o te Tāone i roto i te Surah Ya-Sin",
+        "Te Iwi o te Arewhana",
+        "Ngā Anahera i kawe mai i ngā rongo pai mō Ihaka ki a Āperahama",
+        "Ngā Tohunga Makutu a Parao"
+      ],
+      "answer": "Ngā Jinn i Whakarongo ki te Qur'an"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te hanga i tētahi ārai rino me te parahi i waenganui i ngā maunga e rua",
+        "Te tuku i te hua o te māra, engari e kore e āwhina i te hunga rawakore",
+        "Te whakarongo ki te Qur'an e whakahuatia ana, me te awhi i te whakapono",
+        "Te moe i roto i te ana mō ngā rautau hei mawhiti i te whakatoi",
+        "Te tono i tētahi kamera uha hei tohu, kātahi ka whakangote i te hope"
+      ],
+      "answer": "Te whakarongo ki te Qur'an e whakahuatia ana, me te awhi i te whakapono"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "Te rangi e tiakina ana me ngā mura e pupuhi ana",
+        "Te āaka e tau ana i runga i Maunga Hūti",
+        "Nā te ahi i whakamatao, i haumaru hoki a Ibrahim",
+        "Te whare karaihe whakaata i Saba",
+        "Ko te whare tapu i hangaia ki Makkah"
+      ],
+      "answer": "Te rangi e tiakina ana me ngā mura e pupuhi ana"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I hurihia hei makimaki mō te takahi i te Hāpati",
+        "I toremi mātou ki te moana i a rātou e whai ana i a Mōsa",
+        "I whakangaromia e te pahūtanga nui mō te whakakorenga i a Salih",
+        "I horomia e te whenua mō te whakapehapeha mō te taonga",
+        "Kua hoki mai ki tō tātou iwi hei kaiwhakatūpato e karanga ana ki a Allah"
+      ],
+      "answer": "Kua hoki mai ki tō tātou iwi hei kaiwhakatūpato e karanga ana ki a Allah"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

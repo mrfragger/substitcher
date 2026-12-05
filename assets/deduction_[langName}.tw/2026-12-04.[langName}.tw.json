@@ -1,0 +1,61 @@
+{
+  "title": "Atiefo a Wonhu Wɔn a Wɔyɛ Anadwo Nkyerɛkyerɛmu",
+  "intro": "Fa w’adwene bu anadwo akwantu a ahomegye nnim wɔ wim a ɛhɔ yɛ dinn ase, baabi a kuw bi a ahintaw gyina hɔ kakra, a akenkan bi a ɛnte sɛ biribiara a wɔahyia pɛn agye wɔn nnommum. Saa atiefo a wonhu wɔn yi tie yiye, wɔte ɔsoro a wɔawɛn wɔ soro no nka, na wɔsan ba a wɔasakra wɔn ho a wɔde nkrasɛm a egye ntɛmpɛ ma wɔn ankasa mpɔtam hɔfo.",
+  "clues": [
+    "Yɛnyɛ dɔte na mmom ogya a wusiw nnim na ɛyɛ hyew, a wɔbɔɔ no a wɔakata so afi nnipa ani so.",
+    "Bere bi yɛhwehwɛɛ sɛ yebetie ɔsoro, nanso yehui sɛ awɛmfo a wɔn ho yɛ den ne ogyaframa a ɛredɛw ahyɛ mu ma.",
+    "Yegyinaa hɔ anadwo bi tiee bere a wɔrekenkan Kur’aan no, na n’anwonwade no yɛɛ yɛn nwonwa.",
+    "Yɛpaee mu kae sɛ yɛremfa ɔhokafo biara mmɔ yɛn Awurade ho da wɔ nea yɛtee no akyi.",
+    "Yɛkyekyɛ mu wɔ yɛn ho — yɛn mu na ateneneefoɔ wɔ hɔ na yɛn mu nso wɔ hɔ a ɛnte saa.",
+    "Yɛde ahopere san kɔɔ yɛn nkurɔfoɔ nkyɛn sɛ kɔkɔbɔfoɔ, frɛɛ wɔn sɛ wɔnnye Allah frɛfoɔ no so."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Meyɛ Henanom?",
+      "options": [
+        "Jinn a Wotiee Kur'aan no",
+        "Kuro no mu Asomafoɔ a wɔwɔ Surah Ya-Sin mu",
+        "Nnipa a Wɔyɛ Asono",
+        "Abɔfoɔ a Wɔde Isak ho asɛmpa brɛɛ Ibrahim",
+        "Farao Nkɔmfoɔ"
+      ],
+      "answer": "Jinn a Wotiee Kur'aan no"
+    },
+    "trial": {
+      "label": "Sɔhwɛ/Asɛm a esii",
+      "options": [
+        "Dade ne kɔbere akwanside a wɔde besi mmepɔw abien so",
+        "Turo mu nnɔbae a wɔde bɛma bere a wɔpow sɛ wɔbɛboa ahiafo no",
+        "Kur’aan no a wɔbɛte na wɔagye gyidie atom",
+        "Ɔbodan mu a wɔdae mfehaha pii sɛnea ɛbɛyɛ a wobeguan ɔtaa",
+        "Yoma abere a wɔhwehwɛ sɛ sɛnkyerɛnne afei hamstringing no"
+      ],
+      "answer": "Kur’aan no a wɔbɛte na wɔagye gyidie atom"
+    },
+    "location": {
+      "label": "Ade Titiriw",
+      "options": [
+        "Ɔsoro a wɔawɛn no a ogyaframa a ɛretu",
+        "Adaka a ɛda Bepɔw Yudi so",
+        "Ogya no maa Ibrahim yɛɛ nwini na ahobammɔ wom",
+        "Ahemfie a wɔde ahwehwɛ ayɛ a ɛwɔ Saba no",
+        "Ofie kronkron a wosii wɔ Makkah"
+      ],
+      "answer": "Ɔsoro a wɔawɛn no a ogyaframa a ɛretu"
+    },
+    "outcome": {
+      "label": "Nsunsuansoɔ",
+      "options": [
+        "Wɔdan wɔn akraman esiane Homeda a wobuu so nti",
+        "Wɔmenee wɔn wɔ po no mu bere a na wɔredi Musa akyi no",
+        "Wɔsɛee wɔn denam ɔtopae a ano yɛ den so esiane sɛ wɔpoo Salih nti",
+        "Asase menee wɔn esiane ademude ho ahantan nti",
+        "Sane baa yen nkurofoo mu se akobofoo a wofre Allah"
+      ],
+      "answer": "Sane baa yen nkurofoo no ho se akobofoo a wofre Allah"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

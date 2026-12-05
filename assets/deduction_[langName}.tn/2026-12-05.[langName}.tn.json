@@ -1,0 +1,61 @@
+{
+  "title": "Boitshoko mo Pogisong e e Tsenelang Nako e Telele",
+  "intro": "Akanya fela botshelo jwa kgomotso bo amogiwa ka dikgato go fitlha go sala fela go tshepana. Go dikologa palo eno, tatlhegelo e kgobokana mo godimo ga tatlhegelo, le fa go ntse jalo boineelo ga bo ke bo reketla. Atamela o reetse, ka gonne eno ke kgang e mo go yone go boga ka nako e telele go nnang bosupi jwa bopelotelele le kutlwelobotlhoko.",
+  "clues": [
+    "Ke ne ka segofadiwa ka nala pele ga teko e ama karolo nngwe le nngwe ya botshelo jwa me.",
+    "Ke ne ka itshokela tlalelo e e neng ya tsaya lobaka lo loleele e e neng ya ama mmele wa me, khumo ya me le ba ntlo ya me.",
+    "Ga ke ise ke ko ke fapoge Morena wa me, mme ke ne ka bitsa gore tlalelo e nkamile mme Allah ke Moutlwelobotlhoko go gaisa ba ba kutlwelobotlhoko.",
+    "Ke ne ka bolela gore Satane o ne a nkgoma ka letsapa le pogiso ka nako ya pogisego ya me.",
+    "Ke ne ka laelwa go itaya fa fatshe ka lonao lwa me go ntsha lefelo le le tsidifetseng la go tlhapa le go nwa go fodisa.",
+    "Allah o ne a tlosa pogiso ya me, a busetsa lelapa la me mo go nna mme a mpha se se tshwanang le seo le bone jaaka kutlwelobotlhoko le kgopotso."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Moporofeti Hud",
+        "Moporofeti Ayyub (Jobe)",
+        "Moporofeti Yunus",
+        "Moporofeti Lute",
+        "Moporofeti Shu'ayb"
+      ],
+      "answer": "Moporofeti Ayyub (Jobe)"
+    },
+    "trial": {
+      "label": "Ke ne ka Itshokela Teko Efe?",
+      "options": [
+        "Dingwaga tsa bolwetse, go latlhegelwa ke khumo le lelapa ka bopelotelele",
+        "Go oka ga batho ba gaetsho ba ba bolaileng kamela e namagadi",
+        "Go mediwa ke tlhapi e kgolo mo lewatleng",
+        "Go itatola batho ba me go isa tshenyegong ka phefo e e maatla",
+        "Go latlhelwa mo molelong o o tukang o sa gobala"
+      ],
+      "answer": "Dingwaga tsa bolwetse, go latlhegelwa ke khumo le lelapa ka bopelotelele"
+    },
+    "location": {
+      "label": "Lefelo la me la Botlhokwa la go Fola e ne e le lefe?",
+      "options": [
+        "Areka e e neng ya agiwa ka taelo ya Modimo",
+        "Mokgatšha o o boitshepo wa Tuwa o o nang le setlhatshana se se tukang",
+        "Motswedi o o tsidifetseng wa go tlhapa le go nwa",
+        "Mosele o o tukang o baakanyeditswe badumedi",
+        "Kaaba e e godisitsweng le bana ba me"
+      ],
+      "answer": "Motswedi o o tsiditsana wa go tlhapa le go nwa"
+    },
+    "outcome": {
+      "label": "Phelelo ya me e ne e le efe?",
+      "options": [
+        "Ba fetotswe go nna ditshwene ka ntlha ya go tlola Sabata",
+        "E nwetse le baamogedi mo lewatleng le le kgaoganeng",
+        "A mediwa ke lefatshe ka matlotlo a boikgogomoso",
+        "Go fodisiwa le go kopanngwa gape le ba lelapa go menagane gabedi jaaka kutlwelobotlhoko e e tswang kwa go Allah",
+        "Go thubaganngwa ke thoromo e kgolo ya lefatshe ka ntlha ya go gana matshwao"
+      ],
+      "answer": "Go fodisiwa le go kopanngwa gape le ba lelapa go menagane gabedi jaaka kutlwelobotlhoko e e tswang kwa go Allah"
+    }
+  },
+  "verseRef": "38:43",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةًۭ مِّنَّا وَذِكْرَىٰ لِأُو۟لِى ٱلْأَلْبَـٰبِ",
+  "verse": "And We granted him his family and a like [number] with them as mercy from Us and a reminder for those of understanding. (38:43)"
+}

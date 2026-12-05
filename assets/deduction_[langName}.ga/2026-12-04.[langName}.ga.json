@@ -1,0 +1,61 @@
+{
+  "title": "Aithris ar Lucht Féachana Dofheicthe na hOíche",
+  "intro": "Samhlaigh turas oíche suaimhneach faoi spéartha ciúine, áit a ndéanann cuideachta i bhfolach sos, gafa ag aithris nach bhfacthas a leithéid riamh cheana. Éisteann an lucht féachana dofheicthe seo go géar, mothaíonn siad neamh garda thuas, agus filleann siad claochlaithe le teachtaireacht phráinneach dá bpobal féin.",
+  "clues": [
+    "Ní as cré muid ach as tine gan toit, loiscneach, cruthaithe i bhfolach ó radharc an duine.",
+    "Uair amháin rinneamar iarracht éisteacht leis an spéir, ach fuaireamar í lán de ghardaí cumhachtacha agus de lasracha lasracha.",
+    "Sheasamar oíche amháin le héisteacht nuair a bhí an Corán á aithris, agus bhain a ionadh an-taitneamh asainn.",
+    "D’fhógair muid nach gcuirfimis aon pháirtí lenár dTiarna choíche tar éis a chuala muid.",
+    "Táimid roinnte eatarthu féin — tá na fíréin inár measc agus tá na daoine eile inár measc.",
+    "D’fhill muid ar ais chuig ár muintir ar luas lasrach mar rabhaidh, ag glaoch orthu freagairt do ghlaoiteoir Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "An Jinn a d'éist leis an Qur'an",
+        "Teachtairí an Bhaile i Surah Ya-Sin",
+        "Muintir an Eilifint",
+        "Na hAingil a Thug Dea-Scéal Íosác d'Ibrahim",
+        "Draoithe an Fharó"
+      ],
+      "answer": "An Jinn a d'éist leis an Qur'an"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Ag tógáil bacainn iarainn agus copair trasna dhá shliabh",
+        "Ag tairiscint fómhar gairdín agus ag diúltú cabhrú leis na boicht",
+        "Ag éisteacht leis an Qur'an á aithris agus ag glacadh le creideamh",
+        "Ag codladh i bpluais ar feadh na gcéadta bliain chun éalú ó ghéarleanúint",
+        "Ag éileamh camall baineann mar chomhartha agus ansin ag gearradh a mhuinchille"
+      ],
+      "answer": "Ag éisteacht leis an Qur'an á aithris agus ag glacadh le creideamh"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "An neamh garda le lasracha lámhach",
+        "An áirc ina luí ar Shliabh Judi",
+        "Rinne an tine fionnuar agus sábháilte d'Ibrahim",
+        "An pálás gloine scáthánach i Saba",
+        "An teach naofa a tógadh i Mecca"
+      ],
+      "answer": "An neamh garda le lasracha lámhach"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Rinneadh apaí díobh as briseadh na Sabóide",
+        "Bádh sa bhfarraige iad agus iad ag tóraíocht Músa",
+        "Scriosadh iad le pléasc mór as Salih a dhiúltú",
+        "Slogadh ag an talamh iad as uabhar a bheith acu ar stór",
+        "Ar ais chuig ár muintir mar rabhaidh ag glaoch ar Allah"
+      ],
+      "answer": "Ar ais chuig ár muintir mar rabhaidh ag glaoch ar Allah"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

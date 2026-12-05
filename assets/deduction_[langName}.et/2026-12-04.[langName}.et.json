@@ -1,0 +1,61 @@
+{
+  "title": "Öise nähtamatu publiku ettelugemine",
+  "intro": "Kujutage ette rahutut öist teekonda vaikse taeva all, kus varjatud seltskond peatub, lummatuna enneolematust ettekandest. See nähtamatu publik kuulab tähelepanelikult, aimab ülalpool valvatud taevast ja naaseb muutununa, edastades oma kogukonnale pakilise sõnumi.",
+  "clues": [
+    "Me ei ole savist, vaid suitsuvabast, kõrvetavast tulest, mis on loodud inimpilgu eest varjatult.",
+    "Kord püüdsime taevast pealt kuulata, aga leidsime selle olevat täis võimsaid valvureid ja lõõmavaid leeke.",
+    "Ühel õhtul peatusime, et kuulata, kuidas Koraani ette loeti, ja selle imelisus hämmastas meid.",
+    "Pärast kuuldut kuulutasime, et me ei seo enam kunagi oma Issanda kõrvale ühtegi kaaslast.",
+    "Me oleme omavahel lõhenenud – meie seas on õigemeelsed ja meie seas on need, kes on teistsugused.",
+    "Me kiirustasime hoiatajatena oma rahva juurde tagasi, kutsudes neid vastama Allahi kutsujale."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Džinn, kes kuulas Koraani",
+        "Linna sõnumitoojad suuras Ya-Sinis",
+        "Elevandi rahvas",
+        "Inglid, kes tõid Ibrahimile rõõmusõnumi Iisakist",
+        "Vaarao nõiad"
+      ],
+      "answer": "Džinn, kes kuulas Koraani"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Rauast ja vasest tõkke ehitamine kahe mäe kohale",
+        "Pakkudes aiasaaki, keeldudes samal ajal vaeseid aitamast",
+        "Koraani ettelugemise kuulamine ja usu omaksvõtmine",
+        "Sajandeid koopas magamine tagakiusamise vältimiseks",
+        "Nõudes märgiks emaskaameli ja seejärel selle reielihaste lõhki ajades"
+      ],
+      "answer": "Koraani ettelugemise kuulamine ja usu omaksvõtmine"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Valvatud taevas tulistavate leekidega",
+        "Laev puhkab Juudi mäel",
+        "Tuli tegi Ibrahimi jaoks jahedaks ja turvaliseks",
+        "Peegelklaasist palee Sabas",
+        "Mekasse ehitatud pühakoda"
+      ],
+      "answer": "Valvatud taevas tulistavate leekidega"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Muutusime ahvideks hingamispäeva rikkumise pärast",
+        "Uppusid merre Musa jälitamisel",
+        "Hävitati võimsa plahvatuse poolt Salihi hülgamise pärast",
+        "Maa neelas meid aarde pärast ülbuse pärast",
+        "Naasesid meie rahva juurde hoiatajatena, kes hüüavad Allahi poole"
+      ],
+      "answer": "Naasesid meie rahva juurde hoiatajatena, kes hüüavad Allahi poole"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

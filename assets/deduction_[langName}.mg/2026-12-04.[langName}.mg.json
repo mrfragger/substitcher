@@ -1,0 +1,61 @@
+{
+  "title": "Ireo mpihaino tsy hita maso tamin'ny fanononana ny Alina",
+  "intro": "Alaivo sary an-tsaina ny dia an-tongotra amin'ny alina tsy milamina eo ambanin'ny lanitra mangina, izay misy vondron'olona miafina mijanona, voasarika tamin'ny fanononana zavatra tsy mbola nisy toa azy. Mihaino tsara ireo mpihaino tsy hita maso ireo, mahatsapa fa misy lanitra miambina any ambony, ary miverina mitondra hafatra maika ho an'ny vondrom-piarahamoniny.",
+  "clues": [
+    "Tsy vita tamin'ny tanimanga isika, fa avy amin'ny afo mirehitra tsy misy setroka, noforonina tsy ho hitan'ny olombelona.",
+    "Niezaka nihaino tsara ny feon'ny lanitra izahay indray mandeha, saingy hitanay fa feno mpiambina mahery vaika sy lelafo mirehitra izy io.",
+    "Nijanona kely izahay indray alina mba hihaino ny famakiana ny CORAN, ary talanjona tamin'ny fahagagana tao anatiny izahay.",
+    "Nanambara izahay fa tsy hampiaraka na iza na iza amin'ny Tomponay intsony rehefa avy izay renay.",
+    "Mizara roa sosona isika — eo amintsika ny olo-marina ary eo amintsika koa ireo hafa noho izany.",
+    "Niverina haingana tany amin'ny vahoakanay izahay ho mpampitandrina, niantso azy ireo mba hamaly ny antson'i Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Ireo Jinn izay nihaino ny CORAN",
+        "Ireo iraky ny tanàna ao amin'ny Sourah Ya-Sin",
+        "Ny Vahoakan'ny Elefanta",
+        "Ireo Anjely Nitondra Vaovao Mahafaly Momba an'i Isaka tamin'i Ibrahim",
+        "Ireo Mpamosavy an'i Farao"
+      ],
+      "answer": "Ireo Jinn izay nihaino ny CORAN"
+    },
+    "trial": {
+      "label": "Fitsapana/Hetsika",
+      "options": [
+        "Fananganana fefy vy sy varahina eo amin'ny tendrombohitra roa",
+        "Manolotra vokatra avy amin'ny zaridaina nefa mandà tsy hanampy ny mahantra",
+        "Mihaino ny CORAN mamaky sy manaiky ny finoana",
+        "Natory tao anaty lava-bato nandritra ny taonjato maro mba handosirana ny fanenjehana",
+        "Mangataka rameva vavy ho famantarana avy eo dia manapaka azy amin'ny tendany"
+      ],
+      "answer": "Mihaino ny CORAN mamaky sy manaiky ny finoana"
+    },
+    "location": {
+      "label": "Singa fototra",
+      "options": [
+        "Ny lanitra voaaro miaraka amin'ny lelafo mirehitra",
+        "Ny sambofiara nipetraka teo amin'ny Tendrombohitra Jodi",
+        "Nahatonga an'i Ibrahim ho tony sy milamina ny afo",
+        "Ny lapa fitaratra fitaratra ao Saba",
+        "Ny trano masina naorina tao Makkah"
+      ],
+      "answer": "Ny lanitra voaaro miaraka amin'ny lelafo mirehitra"
+    },
+    "outcome": {
+      "label": "vokatra",
+      "options": [
+        "Novaina ho rajako noho ny fandikana ny Sabata",
+        "Maty an-drano tao an-dranomasina izy ireo raha nanenjika an'i Musa",
+        "Rava tamin'ny fipoahana mahery vaika noho ny fandavana an'i Salih",
+        "Natelina tamin'ny tany noho ny avonavona noho ny harena",
+        "Niverina tany amin'ny vahoakantsika ho mpampitandrina miantso an'i Allah"
+      ],
+      "answer": "Niverina tany amin'ny vahoakantsika ho mpampitandrina miantso an'i Allah"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

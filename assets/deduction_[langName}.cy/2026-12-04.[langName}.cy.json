@@ -1,0 +1,61 @@
+{
+  "title": "Cynulleidfa Anweledig y Nos Adrodd",
+  "intro": "Dychmygwch daith nosol aflonydd o dan awyr dawel, lle mae cwmni cudd yn oedi, wedi'i swyno gan adrodd na welwyd ei debyg erioed o'r blaen. Mae'r gynulleidfa anweledig hon yn gwrando'n astud, yn teimlo nefoedd gwarchodedig uwchben, ac yn dychwelyd wedi'u trawsnewid â neges frys i'w cymuned eu hunain.",
+  "clues": [
+    "Nid ydym o glai, ond o dân di-fwg, llosgi, wedi'i greu wedi'i guddio rhag golwg dynol.",
+    "Ar un adeg fe geisiasom glustfeinio ar y nefoedd, ond fe'i gwelsom yn llawn gwarchodwyr pwerus a fflamau llachar.",
+    "Fe wnaethon ni oedi un noson i wrando pan oedd y Qur'an yn cael ei adrodd, a chawsom ein taro gan ei ryfeddod.",
+    "Fe wnaethon ni ddatgan na fyddem byth yn cysylltu unrhyw bartner â'n Harglwydd ar ôl yr hyn a glywsom.",
+    "Rydym wedi ein rhannu yn ein plith ein hunain — yn ein plith mae'r cyfiawn ac yn ein plith mae'r rhai fel arall.",
+    "Brysion ni’n ôl at ein pobl fel rhybuddwyr, gan eu galw i ymateb i alwad Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Pwy ydw i?",
+      "options": [
+        "Y Jinn a Wrandodd ar y Qur'an",
+        "Negeswyr y Dref yn Surah Ya-Sin",
+        "Pobl yr Eliffant",
+        "Yr Angylion a Ddaeth â Newyddion Da Isaac i Ibrahim",
+        "Dewiniaid y Pharo"
+      ],
+      "answer": "Y Jinn a Wrandodd ar y Qur'an"
+    },
+    "trial": {
+      "label": "Treial/Digwyddiad",
+      "options": [
+        "Adeiladu rhwystr o haearn a chopr ar draws dau fynydd",
+        "Cynnig cynhaeaf gardd wrth wrthod helpu'r tlodion",
+        "Clywed y Qur'an yn cael ei adrodd a chofleidio cred",
+        "Cysgu mewn ogof am ganrifoedd i ddianc rhag erledigaeth",
+        "Gofyn am gamel fel arwydd ac yna ei thorri’n ôl i’r geg"
+      ],
+      "answer": "Clywed y Qur'an yn cael ei adrodd a chofleidio cred"
+    },
+    "location": {
+      "label": "Elfen Allweddol",
+      "options": [
+        "Y nefoedd gwarchodedig gyda fflamiau saethu",
+        "Yr arch yn gorffwys ar Fynydd Judi",
+        "Gwnaeth y tân yn oer ac yn ddiogel i Ibrahim",
+        "Y palas gwydr drych yn Saba",
+        "Y tŷ cysegredig a adeiladwyd ym Makkah"
+      ],
+      "answer": "Y nefoedd gwarchodedig gyda fflamiau saethu"
+    },
+    "outcome": {
+      "label": "Canlyniad",
+      "options": [
+        "Cawson nhw eu troi'n epaod am dorri'r Saboth",
+        "Boddwyd yn y môr wrth fynd ar ôl Musa",
+        "Fe'n dinistriwyd gan ffrwydrad nerthol am wrthod Salih",
+        "Cawsant eu llyncu gan y ddaear am eu bod yn falch o drysor",
+        "Dychwelwyd at ein pobl fel rhybuddwyr yn galw ar Allah"
+      ],
+      "answer": "Dychwelwyd at ein pobl fel rhybuddwyr yn galw ar Allah"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

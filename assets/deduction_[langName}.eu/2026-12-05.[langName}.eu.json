@@ -1,0 +1,61 @@
+{
+  "title": "Iraupena atsekabe luzearen bidez",
+  "intro": "Imajinatu erosotasun bizitza bat, etapaka kenduz, konfiantza bakarrik geratu arte. Irudi honen inguruan, galerak galera bata bestearen atzetik pilatzen dira, baina debozioa ez da inoiz ahultzen. Hurbildu eta entzun, hau sufrimendu luzea pazientziaren eta errukiaren lekuko bihurtzen den istorio bat baita.",
+  "clues": [
+    "Ugaritasunez bedeinkatu nintzen probak nire bizitzako alderdi guztiak ukitu aurretik.",
+    "Nire gorputza, nire aberastasuna eta nire etxea kaltetu zituen larritasun luzea jasan nuen.",
+    "Ez nintzen inoiz nire Jaunarengandik urrundu, baizik eta oihu egin nuen atsekabeak ukitu ninduela eta Ala dela errukitsuen artean Errukitsuena.",
+    "Satanek nekea eta tormentua eragin zizkidala adierazi nuen nire atsekabearen garaian.",
+    "Oinarekin lurra jotzeko agindu zidaten, garbileku fresko bat eta sendatzeko edateko.",
+    "Ala-k nire sufrimendua kendu zuen, nire familia itzuli zidan eta antzeko beste bat eman zien erruki eta oroigarri gisa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Hud profeta",
+        "Ayyub (Job) profeta",
+        "Yunus profeta",
+        "Lut profeta",
+        "Shu'ayb profeta"
+      ],
+      "answer": "Ayyub (Job) profeta"
+    },
+    "trial": {
+      "label": "Zer Proba Jasan Dut?",
+      "options": [
+        "Urteetako gaixotasuna, aberastasuna galtzea eta pazientzia duen familia",
+        "Gamelu emea hil zuten nire herriaren traizioa",
+        "Itsasoko arrain handi batek irentsi izana",
+        "Nire herriaren ukazioa haize bortitzak suntsitzera eramaten du",
+        "Su bizian kalterik gabe botata egotea"
+      ],
+      "answer": "Urteetako gaixotasuna, aberastasuna galtzea eta pazientzia duen familia"
+    },
+    "location": {
+      "label": "Zein izan zen nire sendatzeko leku nagusia?",
+      "options": [
+        "Jainkozko agindupean eraikitako Arka",
+        "Tuwako haran sakratua, sasi errearekin",
+        "Garbitzeko eta edateko udaberri freskoa",
+        "Sinestunentzat prestatutako lubaki sutsua",
+        "Kaaba nire ondorengoekin hazitakoa"
+      ],
+      "answer": "Garbitzeko eta edateko udaberri freskoa"
+    },
+    "outcome": {
+      "label": "Zein izan zen nire emaitza?",
+      "options": [
+        "Sabbath hausteagatik tximino bihurtuak",
+        "Itsaso zatituan ostalariekin itota",
+        "Lurrak irentsi du harrokeriagatik altxorrekin",
+        "Sendatu eta familiarekin elkartu zen Alaren erruki bikoitzari esker",
+        "Seinaleak baztertzeagatik lurrikara handi batek zapaldua"
+      ],
+      "answer": "Sendatu eta familiarekin elkartu zen Alaren erruki bikoitzari esker"
+    }
+  },
+  "verseRef": "38:43",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةًۭ مِّنَّا وَذِكْرَىٰ لِأُو۟لِى ٱلْأَلْبَـٰبِ",
+  "verse": "And We granted him his family and a like [number] with them as mercy from Us and a reminder for those of understanding. (38:43)"
+}

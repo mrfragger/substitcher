@@ -1,0 +1,61 @@
+{
+  "title": "An Seasmhacht trí Phian Fhadtréimhseach",
+  "intro": "Samhlaigh saol compordach a bhaintear de réir a chéile go dtí nach bhfanann ach muinín. Timpeall an fhigiúir seo, carnann caillteanas ar chaillteanas, ach ní bhíonn an dúthracht ag luascadh choíche. Téigh níos gaire agus éist, mar is scéal é seo ina mbíonn fulaingt fhada ina fhianaise ar fhoighne agus ar thrócaire.",
+  "clues": [
+    "Bhí mé beannaithe le flúirse sular bhain triail le gach cuid de mo shaol.",
+    "D’fhulaing mé anacair fhada a raibh tionchar aici ar mo chorp, ar mo shaibhreas agus ar mo theaghlach.",
+    "Níor chas mé riamh ó mo Thiarna, ach ghlaoigh mé amach go raibh anacair orm agus gurb é Allah an Trócaire is Trócaireach de na trócaire.",
+    "D’fhógair mé gur bhain Sátan liom le tuirse agus le céasadh le linn mo thrioblóide.",
+    "Tugadh ordú dom an talamh a bhualadh le mo chos chun áit níocháin fhionnuar agus deoch a thabhairt amach le haghaidh leighis.",
+    "Bhain Allah mo fhulaingt, thug sé mo theaghlach ar ais dom agus dheonaigh sé a leithéid dóibh mar thrócaire agus mar mheabhrúchán."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Fáidh Hud",
+        "An Fáidh Ayyub (Iób)",
+        "Fáidh Yunus",
+        "Fáidh Lút",
+        "Fáidh Shu'ayb"
+      ],
+      "answer": "An Fáidh Ayyub (Iób)"
+    },
+    "trial": {
+      "label": "Cén Triail a D’fhulaing Mé?",
+      "options": [
+        "Blianta breoiteachta, cailliúint saibhris agus teaghlaigh le foighne",
+        "Feall ag mo mhuintir a mharaigh an camall baineann",
+        "Á shlogadh ag iasc mór sa bhfarraige",
+        "Séanadh mo mhuintire a fhágann go scriosfar iad le gaoth mhór",
+        "Á chaitheamh isteach i tine lasrach gan dochar"
+      ],
+      "answer": "Blianta breoiteachta, cailliúint saibhris agus teaghlaigh le foighne"
+    },
+    "location": {
+      "label": "Cén áit ba thábhachtaí a bhí agam le haghaidh cneasaithe?",
+      "options": [
+        "An Áirc a tógadh faoi threoir Dé",
+        "Gleann naofa Tuwa leis an tor dóite",
+        "Tobar fionnuar le haghaidh níocháin agus óil",
+        "An trinse lasrach ullmhaithe do chreidmhigh",
+        "An Kaaba a tógadh le mo shliocht"
+      ],
+      "answer": "Tobar fionnuar le haghaidh níocháin agus óil"
+    },
+    "outcome": {
+      "label": "Cad a Bhí Mo Thoradh?",
+      "options": [
+        "Claochlaithe ina n-apaí as briseadh na Sabóide",
+        "Báite le hóstach sa bhfarraige roinnte",
+        "Slogtha ag an talamh le seoda le haghaidh uabhar",
+        "Sláintithe agus athcheangailte lena muintir mar thrócaire ó Allah.",
+        "Brúite ag crith talún ollmhór as comharthaí a dhiúltú"
+      ],
+      "answer": "Sláintithe agus athcheangailte lena muintir mar thrócaire ó Allah."
+    }
+  },
+  "verseRef": "38:43",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةًۭ مِّنَّا وَذِكْرَىٰ لِأُو۟لِى ٱلْأَلْبَـٰبِ",
+  "verse": "And We granted him his family and a like [number] with them as mercy from Us and a reminder for those of understanding. (38:43)"
+}

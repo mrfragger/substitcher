@@ -1,0 +1,61 @@
+{
+  "title": "Vayingiseri Lava Nga Voniki Va Ku Hlaya ka Vusiku",
+  "intro": "Anakanya hi riendzo ra vusiku leri nga tshamisekangiki ehansi ka xibakabaka lexi nga rhuliki, laha khampani leyi fihliweke yi yimaka nyana, yi khomiwe hi ku hlayela loku hambaneke ni nchumu wun’wana ni wun’wana lowu tshameke wu hlangana na wona. Vayingiseri lava va nga voniwiki va yingisela swinene, va twa tilo leri rindziweke ehenhla, naswona va vuya va hundzukile na rungula ra xihatla eka vaaki va vona vini.",
+  "clues": [
+    "A hi va vumba kambe hi va ndzilo lowu nga riki na musi, lowu pfurhaka, lowu tumbuluxiweke wu funengetiwe hi ku vonakala ka vanhu.",
+    "Hi tshame hi lava ku yingisela tilo hi ku tumbela, kambe hi kume leswaku ri tele hi varindzi va matimba ni malangavi lama pfurhaka.",
+    "Hi yime nyana vusiku byin’wana leswaku hi yingisela loko Qur’an yi hlayiwa, naswona hi hlamarisiwe hi ku hlamala ka yona.",
+    "Hi tivise leswaku a hi nge pfuki hi hlanganise munghana wihi na wihi na Hosi ya hina endzhaku ka leswi hi swi tweke.",
+    "Hi avanile exikarhi ka hina — exikarhi ka hina ku na lava lulameke naswona exikarhi ka hina ku na lava hi ndlela yin’wana.",
+    "Hi hatlise hi tlhelela eka vanhu va hina tanihi vatsundzuxi, hi va vitana leswaku va hlamula mufoyineri wa Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Xana Ndzi mani?",
+      "options": [
+        "Jinn Lava Yingiseke Qur'an",
+        "Varhumiwa va Doroba eka Surah Ya-Sin",
+        "Vanhu va Ndlopfu",
+        "Tintsumi Leti Tiseke Mahungu Yo Tsakisa Ya Isaka eka Ibrahim",
+        "Valoyi va Faro"
+      ],
+      "answer": "Jinn Lava Yingiseke Qur'an"
+    },
+    "trial": {
+      "label": "Xikambelo/Xiendlakalo",
+      "options": [
+        "Ku aka xisirhelelo xa nsimbi ni koporo ku tsemakanya tintshava timbirhi",
+        "Ku nyikela ntshovelo wa ntanga loko u ri karhi u ala ku pfuna swisiwana",
+        "Ku twa Qur’an yi hlayiwa na ku amukela ripfumelo",
+        "Ku etlela ebakweni ku ringana malembe-xidzana yo tala leswaku a balekela nxaniso",
+        "Ku lava kamela ya xisati tani hi xikombiso kutani ku yi hamstringing"
+      ],
+      "answer": "Ku twa Qur’an yi hlayiwa na ku amukela ripfumelo"
+    },
+    "location": {
+      "label": "Xiphemu xa Nkoka",
+      "options": [
+        "Tilo leri rindziweke hi malangavi lama duvulaka",
+        "Areka yi tshama eNtshaveni ya Yudi",
+        "Ndzilo wu endle leswaku Ibrahim a kufumela naswona a hlayiseka",
+        "Xigodlho xa nghilazi leyi nga ni swivoni eSaba",
+        "Yindlu yo kwetsima leyi akiweke eMakkah"
+      ],
+      "answer": "Tilo leri rindziweke hi malangavi lama duvulaka"
+    },
+    "outcome": {
+      "label": "Mbuyelo",
+      "options": [
+        "Va hundzuriwile tindlopfu hikwalaho ko tlula Savata",
+        "Va nwile elwandle loko va ri karhi va hlongorisa Musa",
+        "Va lovisiwile hi ku buluka lokukulu hikwalaho ko ala Salih",
+        "Va mitiwe hi misava hikwalaho ka ku tikukumuxa hikwalaho ka xuma",
+        "Va tlhelele eka vanhu va hina tani hi vatsundzuxi lava vitaniwaka eka Allah"
+      ],
+      "answer": "Va tlhelele eka vanhu va hina tani hi vatsundzuxi lava vitaniwaka eka Allah"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

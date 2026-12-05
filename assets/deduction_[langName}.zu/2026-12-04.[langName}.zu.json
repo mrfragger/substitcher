@@ -1,0 +1,61 @@
+{
+  "title": "Izilaleli Ezingabonakali Zokukhumbula Ebusuku",
+  "intro": "Cabanga ngohambo lwasebusuku olungenazinkathazo ngaphansi kwesibhakabhaka esithule, lapho iqembu elifihliwe lime khona, lithathwe yingoma engakaze ibonwe ngaphambili. Lezi zilaleli ezingabonakali zilalela ngokucophelela, zizwa izulu elivikelwe phezulu, bese zibuya ziguquliwe zinomyalezo ophuthumayo womphakathi wazo.",
+  "clues": [
+    "Asisibo obumba kodwa singomlilo ongenantuthu, ovuthayo, odalwe ufihliwe emehlweni abantu.",
+    "Sake safuna ukulalela izulu, kodwa salithola ligcwele abaqaphi abanamandla namalangabi avuthayo.",
+    "Sama ngobunye ubusuku ukuze silalele lapho iQur'an ifundwa, futhi samangala ngokumangala kwayo.",
+    "Samemezela ukuthi asisoze sahlanganisa noma yimuphi umlingani neNkosi yethu ngemva kwalokho esikuzwile.",
+    "Sihlukene phakathi kwethu — phakathi kwethu kukhona abalungile kanti phakathi kwethu kukhona nalabo abangenjalo.",
+    "Sabuyela ngokushesha kubantu bethu njengabaxwayisi, sibabiza ukuba baphendule kumuntu obiza u-Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ngingubani mina?",
+      "options": [
+        "AmaJinn Alalela I-Qur'an",
+        "Izithunywa Zedolobha eSurah Ya-Sin",
+        "Abantu Bendlovu",
+        "Izingelosi Ezaletha Izindaba Ezijabulisayo Zika-Isaka Ku-Ibrahim",
+        "Abathakathi bakaFaro"
+      ],
+      "answer": "AmaJinn Alalela I-Qur'an"
+    },
+    "trial": {
+      "label": "Isivivinyo/Umcimbi",
+      "options": [
+        "Ukwakha isithiyo sensimbi nethusi ezintabeni ezimbili",
+        "Ukunikeza isivuno sensimu ngenkathi wenqaba ukusiza abampofu",
+        "Ukuzwa i-Qur'an ifundwa futhi yamukela inkolelo",
+        "Ukulala emhumeni amakhulu eminyaka ukuze ubalekele ukushushiswa",
+        "Ukufuna ikamela lensikazi njengophawu bese ulishaya ngemisipha"
+      ],
+      "answer": "Ukuzwa i-Qur'an ifundwa futhi yamukela inkolelo"
+    },
+    "location": {
+      "label": "Isici Esiyinhloko",
+      "options": [
+        "Izulu elivikelwe ngamalangabi avuthayo",
+        "Umkhumbi uphumule eNtabeni iJudi",
+        "Umlilo wenza u-Ibrahim waphola futhi waphephile",
+        "Isigodlo sengilazi esibukwayo eSaba",
+        "Indlu engcwele eyakhiwe eMakkah"
+      ],
+      "answer": "Izulu elivikelwe ngamalangabi avuthayo"
+    },
+    "outcome": {
+      "label": "Umphumela",
+      "options": [
+        "Baphenduka izinkawu ngenxa yokwephula iSabatha",
+        "Baminza olwandle ngesikhathi belandela uMose",
+        "Babhujiswa ukuqhuma okukhulu ngenxa yokwenqaba uSalih",
+        "Bagwinywa umhlaba ngenxa yokuzidla ngengcebo",
+        "Sibuyiselwe kubantu bethu njengabaxwayisi ababiza u-Allah"
+      ],
+      "answer": "Sibuyiselwe kubantu bethu njengabaxwayisi ababiza u-Allah"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

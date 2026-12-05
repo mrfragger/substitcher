@@ -1,0 +1,61 @@
+{
+  "title": "Nakts neredzamā auditorija deklamācija",
+  "intro": "Iztēlojieties nemierīgu nakts ceļojumu zem klusām debesīm, kur slēpta kompānija apstājas, aizrauta ar deklamāciju, kas vēl nekad nav redzēta. Šī neredzamā auditorija uzmanīgi klausās, sajūt apsargātas debesis virs galvas un atgriežas pārveidota ar steidzamu vēstījumu savai kopienai.",
+  "clues": [
+    "Mēs neesam no māla, bet gan no bezdūmu, dedzinošas uguns, radītas no cilvēka acīm paslēptas.",
+    "Reiz mēs centāmies noklausīties debesis, bet atradām tās pilnas ar spēcīgiem sargiem un liesmojošām liesmām.",
+    "Kādu nakti mēs apstājāmies, lai klausītos, kad tika lasīts Korāns, un mūs pārsteidza tā brīnums.",
+    "Pēc dzirdētā mēs paziņojām, ka nekad vairs nepiešķirsim nevienu līdzdalībnieku mūsu Kungam.",
+    "Mēs esam sašķelti savā starpā — starp mums ir taisnīgie, un starp mums ir tie, kas ir citādi.",
+    "Mēs steidzāmies atpakaļ pie savas tautas kā brīdinātāji, aicinot viņus atbildēt Allāha aicinātājam."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Džinns, kurš klausījās Korānā",
+        "Pilsētas vēstneši Surah Ya-Sin",
+        "Ziloņa ļaudis",
+        "Eņģeļi, kas atnesa Ibrahimam priecīgo vēsti par Īzāku",
+        "Faraona burvji"
+      ],
+      "answer": "Džinns, kurš klausījās Korānā"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Dzelzs un vara barjeras būvniecība pāri diviem kalniem",
+        "Piedāvājot dārza ražu, atsakoties palīdzēt trūcīgajiem",
+        "Korāna deklamēšanas klausīšanās un ticības pieņemšana",
+        "Gulēšana alā gadsimtiem ilgi, lai izvairītos no vajāšanām",
+        "Pieprasot kamieļa mātīti kā zīmi, tad sastiepjot tai cīpslas"
+      ],
+      "answer": "Korāna deklamēšanas klausīšanās un ticības pieņemšana"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Apsargātās debesis ar šaujošām liesmām",
+        "Šķirsts atpūšas uz Jūdi kalna",
+        "Ugunsgrēks padarīja Ibrahimu vēsu un drošu",
+        "Spoguļstikla pils Sabā",
+        "Mekā uzceltā svētā māja"
+      ],
+      "answer": "Apsargātās debesis ar šaujošām liesmām"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Tika pārvērsti par pērtiķiem par sabata pārkāpšanu",
+        "Noslīka jūrā, dzenoties pakaļ Musai",
+        "Tika iznīcināti varenā sprādzienā par Saliha noraidīšanu",
+        "Zeme mūs aprija par augstprātību par dārgumiem",
+        "Atgriezās pie mūsu ļaudīm kā brīdinātāji, kas piesauc Allāhu"
+      ],
+      "answer": "Atgriezās pie mūsu ļaudīm kā brīdinātāji, kas piesauc Allāhu"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

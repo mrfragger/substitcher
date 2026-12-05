@@ -1,0 +1,61 @@
+{
+  "title": "A Audiência Invisível da Recitação Noturna",
+  "intro": "Imagine uma jornada noturna inquieta sob céus silenciosos, onde uma companhia oculta faz uma pausa, cativada por uma recitação diferente de tudo o que já ouviram. Essa audiência invisível escuta atentamente, pressente um céu protegido acima e retorna transformada, com uma mensagem urgente para sua própria comunidade.",
+  "clues": [
+    "Não somos feitos de barro, mas de um fogo abrasador e sem fumaça, criado oculto da vista humana.",
+    "Certa vez, tentamos espionar o céu, mas o encontramos repleto de poderosos guardiões e chamas ardentes.",
+    "Certa noite, paramos para ouvir a recitação do Alcorão e ficamos impressionados com sua beleza.",
+    "Declaramos que, depois do que ouvimos, jamais associaríamos qualquer parceiro ao nosso Senhor.",
+    "Estamos divididos entre nós — entre nós estão os justos e entre nós estão os que não são.",
+    "Apressamo-nos a voltar ao nosso povo como mensageiros de advertência, convocando-os a responder ao chamado de Alá."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "Os Gênios que Ouviram o Alcorão",
+        "Os Mensageiros da Cidade na Surata Ya-Sin",
+        "O Povo do Elefante",
+        "Os anjos que trouxeram as boas novas de Isaque a Abraão",
+        "Os Feiticeiros do Faraó"
+      ],
+      "answer": "Os Gênios que Ouviram o Alcorão"
+    },
+    "trial": {
+      "label": "Teste/Evento",
+      "options": [
+        "Construindo uma barreira de ferro e cobre entre duas montanhas.",
+        "Oferecer a colheita da horta enquanto se recusa a ajudar os pobres.",
+        "Ouvir a recitação do Alcorão e abraçar a crença.",
+        "Dormindo em uma caverna por séculos para escapar da perseguição.",
+        "Exigir uma camela como sinal e depois mutilá-la."
+      ],
+      "answer": "Ouvir a recitação do Alcorão e abraçar a crença."
+    },
+    "location": {
+      "label": "Elemento chave",
+      "options": [
+        "O paraíso guardado com chamas flamejantes",
+        "A arca repousando no Monte Judi",
+        "O fogo tornou o ambiente fresco e seguro para Ibrahim.",
+        "O palácio de vidro espelhado em Saba",
+        "A casa sagrada construída em Meca"
+      ],
+      "answer": "O paraíso guardado com chamas flamejantes"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Foram transformados em macacos por violarem o sábado.",
+        "Foram afogados no mar enquanto perseguiam Musa.",
+        "Foram destruídos por uma explosão poderosa por rejeitarem Salih.",
+        "Foram engolidos pela terra por arrogância em relação ao tesouro.",
+        "Retornaram ao nosso povo como mensageiros que convocam a Alá."
+      ],
+      "answer": "Retornaram ao nosso povo como mensageiros que convocam a Alá."
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

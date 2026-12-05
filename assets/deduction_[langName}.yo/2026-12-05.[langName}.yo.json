@@ -1,0 +1,61 @@
+{
+  "title": "Ìfaradà Láàárín Ìpọ́njú Pípẹ́",
+  "intro": "Fojú inú wo ìgbésí ayé ìtùnú tí a ti kó kúrò ní ìpele-ìpele títí tí ìgbẹ́kẹ̀lé nìkan yóò fi wà. Ní àyíká ènìyàn yìí, àdánù máa ń pọ̀ sí i, síbẹ̀ ìfọkànsìn kì í yẹ̀. Tẹ̀síwájú kí o sì fetísílẹ̀, nítorí pé ìtàn yìí ni ìjìyà gígùn ti di ẹ̀rí sùúrù àti àánú.",
+  "clues": [
+    "Mo ní ọ̀pọ̀lọpọ̀ ìbùkún kí àdánwò tó kan gbogbo apá ìgbésí ayé mi.",
+    "Mo fara da ìrora ọkàn tó ń bá ara mi, ọrọ̀ mi, àti ìdílé mi fínra fún ìgbà pípẹ́.",
+    "Mi ò yípadà kúrò lọ́dọ̀ Olúwa mi rí, ṣùgbọ́n mo kéde pé wàhálà ti kàn mí àti pé Allāhu ni Aláàánú jùlọ nínú àwọn aláàánú.",
+    "Mo kéde pé Sátánì ti fi àárẹ̀ àti ìjìyà kàn mí nígbà ìpọ́njú mi.",
+    "Wọ́n pàṣẹ fún mi láti fi ẹsẹ̀ mi lu ilẹ̀ láti mú ibi ìwẹ̀ àti ohun mímu tó tutù jáde fún ìwòsàn.",
+    "Allah mú ìjìyà mi kúrò, ó dá ìdílé mi padà fún mi, ó sì fún mi ní irú rẹ̀ pẹ̀lú wọn gẹ́gẹ́ bí àánú àti ìrántí."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Wòlíì Húdì",
+        "Wòlíì Ayyub (Jóòbù)",
+        "Wòlíì Yunus",
+        "Wòlíì Lọ́ọ̀tì",
+        "Wòlíì Ṣúáíbù"
+      ],
+      "answer": "Wòlíì Ayyub (Jóòbù)"
+    },
+    "trial": {
+      "label": "Ìdánwò Wo Ni Mo Fara Da?",
+      "options": [
+        "Ọ̀pọ̀ ọdún àìsàn, pípadánù ọrọ̀ àti ìdílé pẹ̀lú sùúrù",
+        "Ìjìyà láti ọwọ́ àwọn ènìyàn mi tí wọ́n pa abo ràkúnmí",
+        "Bí ẹja ńlá kan nínú òkun bá gbé e mì",
+        "Ìkọ̀sílẹ̀ àwọn ènìyàn mi ń yọrí sí ìparun nípasẹ̀ afẹ́fẹ́ líle.",
+        "Jíjẹ́ tí a jù sínú iná tí ń jó láìsí ìpalára"
+      ],
+      "answer": "Ọ̀pọ̀ ọdún àìsàn, pípadánù ọrọ̀ àti ìdílé pẹ̀lú sùúrù"
+    },
+    "location": {
+      "label": "Kí Ni Ipò Pàtàkì Tí Mo Fi Wá Ìwòsàn?",
+      "options": [
+        "Àpótí tí a kọ́ lábẹ́ ìtọ́ni Ọlọ́run",
+        "Àfonífojì mímọ́ ti Tuwa pẹ̀lú igbó tí ń jó",
+        "Orisun omi tutu fun fifọ ati mimu",
+        "Ààfin iná tí a pèsè sílẹ̀ fún àwọn onígbàgbọ́",
+        "Kaaba tí a tọ́ dàgbà pẹ̀lú àwọn ọmọ mi"
+      ],
+      "answer": "Orisun omi tutu fun fifọ ati mimu"
+    },
+    "outcome": {
+      "label": "Kí Ni Àbájáde Mi?",
+      "options": [
+        "A yípadà sí ọ̀bọ fún rírú ọjọ́ ìsinmi",
+        "Mo rì pẹ̀lú àwọn ọmọ ogun nínú òkun tí a pín sí méjì",
+        "Ayé gbé e mì pẹ̀lú ìṣúra fún ìgbéraga",
+        "A ti wosan ati pe a tun darapọ mọ idile ni ilọpo meji bi aanu lati ọdọ Allah",
+        "Ìsẹ̀lẹ̀ ilẹ̀ mànàmáná wó lulẹ̀ fún kíkọ̀ àwọn àmì sílẹ̀"
+      ],
+      "answer": "A ti wosan ati pe a tun darapọ mọ idile ni ilọpo meji bi aanu lati ọdọ Allah"
+    }
+  },
+  "verseRef": "38:43",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةًۭ مِّنَّا وَذِكْرَىٰ لِأُو۟لِى ٱلْأَلْبَـٰبِ",
+  "verse": "And We granted him his family and a like [number] with them as mercy from Us and a reminder for those of understanding. (38:43)"
+}

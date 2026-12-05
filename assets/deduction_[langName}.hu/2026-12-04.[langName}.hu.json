@@ -1,0 +1,61 @@
+{
+  "title": "Az éjszaka láthatatlan közönsége szavalás",
+  "intro": "Képzelj el egy nyugtalan éjszakai utazást a csendes ég alatt, ahol egy rejtett társaság megáll, lenyűgözve egy olyan szavalattól, amilyet még soha nem láttál. Ez a láthatatlan közönség figyelmesen hallgat, megérzi a felette őrzött mennyországot, és átalakulva tér vissza egy sürgős üzenettel saját közössége számára.",
+  "clues": [
+    "Nem agyagból vagyunk, hanem füst nélküli, perzselő tűzből, melyet az emberi szem elől eltakarva teremtettünk.",
+    "Egyszer megpróbáltuk kihallgatni az eget, de azt hatalmas őrökkel és lobogó lángokkal töltötte meg.",
+    "Egyik este megálltunk hallgatni, miközben a Koránt szavalták, és lenyűgözött minket a csodája.",
+    "Kijelentettük, hogy soha többé nem fogunk Urunk mellé társat társítani a hallottak után.",
+    "Megoszlunk egymás között – közöttünk vannak igazak és közöttünk vannak igaztalanok.",
+    "Figyelmeztetőként siettünk vissza népünkhöz, felszólítva őket, hogy válaszoljanak Allah hívójára."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "A dzsinn, aki hallgatta a Koránt",
+        "A város hírnökei a Ja-Sin szúrában",
+        "Az elefánt népe",
+        "Az angyalok, akik örömhírt hoztak Izsákról Ibrahimnak",
+        "A fáraó varázslói"
+      ],
+      "answer": "A dzsinn, aki hallgatta a Koránt"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Vasból és rézből készült gát építése két hegyen át",
+        "Kerti termést kínálva, miközben megtagadja a szegények segítését",
+        "A Korán felolvasásának hallgatása és a hit elfogadása",
+        "Évszázadokon át egy barlangban aludt az üldöztetés elől",
+        "Nőstény tevét követel jelként, majd megbénítja"
+      ],
+      "answer": "A Korán felolvasásának hallgatása és a hit elfogadása"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "A lángoló, őrzött mennyország",
+        "A bárka a Júdi-hegyen pihen",
+        "A tűz hűvös és biztonságos helyet teremtett Ibrahim számára",
+        "A tükrös üvegpalota Sabában",
+        "A Mekkában épült szent ház"
+      ],
+      "answer": "A lángoló, őrzött mennyország"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Majmokká változtak, mert megszegték a szombatot",
+        "Tengerbe fulladtak, miközben Mózest üldözték",
+        "Egy hatalmas robbanás pusztított el minket, mert elutasították Salihot",
+        "A föld elnyelt minket a kincsek feletti gőg miatt",
+        "Visszatértek népünkhöz, mint Allahhoz kiáltó figyelmeztetők"
+      ],
+      "answer": "Visszatértek népünkhöz, mint Allahhoz kiáltó figyelmeztetők"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

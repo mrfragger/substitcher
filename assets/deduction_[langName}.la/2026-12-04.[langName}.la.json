@@ -1,0 +1,61 @@
+{
+  "title": "Recitatio Auditorii Noctis Invisibilis",
+  "intro": "Finge tibi nocturnum iter inquietum sub caelo silenti, ubi occulta caterva subsistit, capta recitatione qualis numquam antea visa est. Haec invisibilia audientia attente audit, caelum custoditum supra sentit, et transformata redit cum nuntio urgenti pro sua communitate.",
+  "clues": [
+    "Non ex luto sumus, sed ex igne sine fumo, ardente, creatus ab oculis hominum velatus.",
+    "Olim caelum auscultare conati sumus, sed illud custodibus potentibus et flammis ardentibus plenum invenimus.",
+    "Una nocte substitimus ut audiremus cum Alcoranus recitaretur, et eius miraculo permoti sumus.",
+    "Declaravimus nos numquam ullum socium Domino nostro adsociaturos esse post haec quae audivimus.",
+    "Divisi sumus inter nos ipsos — inter nos sunt iusti, inter nos sunt aliter se habent.",
+    "Ad populum nostrum quasi monentes festinavimus, eos vocantes ut ad invocatorem Dei responderent."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Jinn Qui Alcoranum Audivit",
+        "Nuntii Oppidi in Surah Ya-Sin",
+        "Populus Elephantis",
+        "Angeli qui Ibrahimo nuntium laetum de Isaac attulerunt",
+        "Magi Pharaonis"
+      ],
+      "answer": "Jinn Qui Alcoranum Audivit"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "Aedificatio munimenti ferri et aeris inter duos montes",
+        "Messem horti offerens, pauperibus auxilium recusans",
+        "Alcoranus recitatus audiens et fidem amplectens",
+        "In spelunca per saecula dormiens ut persecutionem vitaret",
+        "Camelam in signum postulans, deinde eam femoribus abscindens"
+      ],
+      "answer": "Alcoranus recitatus audiens et fidem amplectens"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Caelum flammis ardentibus custoditum",
+        "Arca in monte Iudi quiescens",
+        "Ignis Ibrahimo refrigeratus et tutus factus est",
+        "Palatium vitreum speculare Sabae",
+        "Domus sacra Meccae aedificata"
+      ],
+      "answer": "Caelum flammis ardentibus custoditum"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "In simias conversi sumus propter sabbatum violandum",
+        "In mari submersi sunt dum Musam persequebantur.",
+        "Ingenti flatu deleti sunt quod Salih repudiaverunt.",
+        "A terra absorpti sumus propter superbiam super thesauros",
+        "Reversi ad populum nostrum ut monentes invocantes Deum"
+      ],
+      "answer": "Reversi ad populum nostrum ut monentes invocantes Deum"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

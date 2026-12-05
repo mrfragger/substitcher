@@ -1,0 +1,61 @@
+{
+  "title": "Yön näkymätön yleisö",
+  "intro": "Kuvittele levoton yömatka hiljaisen taivaan alla, jossa piilossa oleva seurue pysähtyy, lumoutuneena ennennäkemättömästä lausunnasta. Tämä näkymätön yleisö kuuntelee tarkkaan, aistii vartioidun taivaan yläpuolella ja palaa muuttuneena mukanaan kiireellinen viesti omalle yhteisölleen.",
+  "clues": [
+    "Emme ole savea, vaan savutonta, polttavaa tulta, luotu ihmisen katseilta suojattuna.",
+    "Kerran yritimme salakuunnella taivasta, mutta huomasimme sen olevan täynnä voimakkaita vartijoita ja roihuavia liekkejä.",
+    "Eräänä iltana pysähdyimme kuuntelemaan, kun Koraania luettiin, ja sen ihmeellisyys teki meihin vaikutuksen.",
+    "Me julistimme, ettemme koskaan asettaisi ketään Herramme rinnalle sen jälkeen, mitä kuulimme.",
+    "Olemme jakautuneet keskenämme – keskuudessamme on vanhurskaita ja keskuudessamme on niitä, jotka eivät ole oikeamielisiä.",
+    "Kiirehdimme takaisin kansamme luo varoittajina ja kutsuimme heitä vastaamaan Allahin kutsujaan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Dzinni, joka kuunteli Koraania",
+        "Kaupungin sanansaattajat suurassa Ya-Sin",
+        "Norsun kansa",
+        "Enkelit, jotka toivat Iisakin ilosanoman Ibrahimille",
+        "Faaraon velhot"
+      ],
+      "answer": "Dzinni, joka kuunteli Koraania"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Raudasta ja kuparista tehdyn esteen rakentaminen kahden vuoren yli",
+        "Tarjoaa puutarhasatoa kieltäytyen auttamasta köyhiä",
+        "Koraanin kuuleminen lausuttuna ja uskon omaksuminen",
+        "Nukkuminen luolassa vuosisatojen ajan vainon välttämiseksi",
+        "Naaraskamelin vaatiminen merkiksi ja sitten sen takareisien sitominen"
+      ],
+      "answer": "Koraanin kuuleminen lausuttuna ja uskon omaksuminen"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Vartioitu taivas ampuvien liekkien ympäröimänä",
+        "Arkki lepää Juudin vuorella",
+        "Tuli teki Ibrahimille viileäksi ja turvalliseksi",
+        "Peililasipalatsi Sabassa",
+        "Mekkaan rakennettu pyhä huone"
+      ],
+      "answer": "Vartioitu taivas ampuvien liekkien ympäröimänä"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Muututtiin apinoiksi sapatin rikkomisesta",
+        "Hukkuivat mereen ajaessaan takaa Musaa",
+        "Tuhoutuivat mahtavassa räjähdyksessä Salihin hylkäämisen vuoksi",
+        "Maa nielaisi meidät aarteen ylimielisyyden vuoksi",
+        "Palasivat kansamme luo varoittajina, jotka huusivat Allahia"
+      ],
+      "answer": "Palasivat kansamme luo varoittajina, jotka huusivat Allahia"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "L'Audiéncia Invisible de la Recitacion Nocturna",
+  "intro": "Imaginatz un viatge nocturn inquiet jos de cèls silenciós, ont una companhiá amagada s'arrèsta, captivada per una recitacion diferenta de tot çò que siá jamai rencontrat abans. Aquel public invisible escota de prèp, sentís un cèl gardat çai-sus, e tòrna transformat amb un messatge urgent per sa pròpria comunautat.",
+  "clues": [
+    "Sèm pas d'argila mas d'un fuòc sens fum, ardent, creat velhat de la vista umana.",
+    "Cerquèrem un còp d'escotar lo cèl, mas lo trobèrem plen de gardas poderosas e de flamas ardentas.",
+    "Nos arrestèrem una nuèch per escotar quand l'Alcoran èra recitat, e foguèrem frapats per son meravilha.",
+    "Declarèrem qu'associariam pas jamai cap de partenari amb nòstre Senhor après çò qu'ausiguèrem.",
+    "Sèm dividits entre nosautres — entre nosautres son los justes e entre nosautres son los autrament.",
+    "Tornèrem pressa cap a nòstre pòble coma avertidors, los cridant per respondre a l'apelaire d'Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui soi ieu?",
+      "options": [
+        "Los Jinns qu'escotèron l'Alcoran",
+        "Los Messatgièrs de la Vila dins la Soura Ya-Sin",
+        "Lo Pòble de l'Elefant",
+        "Los Angels Que Portèron de Bonas Notícias d'Isaac a Ibrahim",
+        "Los Sorcièrs de Faraon"
+      ],
+      "answer": "Los Jinns qu'escotèron l'Alcoran"
+    },
+    "trial": {
+      "label": "Ensag/Eveniment",
+      "options": [
+        "Bastir una barrèra de fèrre e de coire a travèrs doas montanhas",
+        "Ofrissent una culhida d'òrt del temps que refusa d'ajudar los paures",
+        "Ausir l'Alcoran recitat e embraçar la cresença",
+        "Dormir dins una cauna pendent de sègles per escapar a la persecucion",
+        "Exigissent una camèla coma signe puèi la torçant l'isquiotibial"
+      ],
+      "answer": "Ausir l'Alcoran recitat e embraçar la cresença"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Lo cèl gardat amb de flamas tirant",
+        "L'arca pausada sul mont Judi",
+        "Lo fuòc faguèt fresc e segur per Ibrahim",
+        "Lo palais de veire espelhat a Saba",
+        "L'ostal sacrat bastit a Meca"
+      ],
+      "answer": "Lo cèl gardat amb de flamas tirant"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Foguèron convertits en simis per aver trencat lo sabbat",
+        "Foguèron afogats dins la mar del temps que perseguissián Musa",
+        "Foguèron destruches per una fòrta explosion per aver refusat Salih",
+        "Foguèron engolits per la tèrra per arrogància sul tresaur",
+        "Tornats al nòstre pòble coma avertidors cridant a Allah"
+      ],
+      "answer": "Tornats al nòstre pòble coma avertidors cridant a Allah"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

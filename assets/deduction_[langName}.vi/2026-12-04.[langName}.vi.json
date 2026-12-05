@@ -1,0 +1,61 @@
+{
+  "title": "Khán giả vô hình của buổi ng recitation đêm",
+  "intro": "Hãy hình dung một cuộc hành trình đêm không yên giấc dưới bầu trời tĩnh lặng, nơi một nhóm người bí ẩn dừng lại, say mê lắng nghe một bài diễn thuyết khác hẳn mọi thứ họ từng nghe trước đây. Khán giả vô hình này lắng nghe chăm chú, cảm nhận được một thiên đường được bảo vệ phía trên, và trở về với một thông điệp khẩn cấp dành cho cộng đồng của họ, tất cả đã được biến đổi.",
+  "clues": [
+    "Chúng ta không được tạo nên từ đất sét mà từ một ngọn lửa không khói, rực cháy, được tạo ra khuất khỏi tầm nhìn của con người.",
+    "Chúng ta từng tìm cách nghe lén thiên đường, nhưng chỉ thấy nó đầy rẫy những vệ binh hùng mạnh và ngọn lửa rực cháy.",
+    "Một đêm nọ, chúng tôi dừng lại để lắng nghe người ta đọc kinh Qur'an, và chúng tôi đã vô cùng kinh ngạc trước sự kỳ diệu của nó.",
+    "Sau những gì chúng tôi đã nghe, chúng tôi tuyên bố sẽ không bao giờ kết hợp bất kỳ đối tác nào với Chúa của chúng tôi nữa.",
+    "Chúng ta bị chia rẽ trong chính bản thân mình — trong số chúng ta có người chính trực và trong số chúng ta có những kẻ bất chính.",
+    "Chúng tôi vội vã trở về với dân tộc mình để cảnh báo, kêu gọi họ đáp lại lời kêu gọi của Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tôi là ai?",
+      "options": [
+        "Thần Jinn lắng nghe Kinh Qur'an",
+        "Các sứ giả của thành phố trong Surah Ya-Sin",
+        "Người dân của Voi",
+        "Các thiên thần mang tin vui về I-sác cho I-bra-ra-ham",
+        "Các pháp sư của Pharaoh"
+      ],
+      "answer": "Thần Jinn lắng nghe Kinh Qur'an"
+    },
+    "trial": {
+      "label": "Thử nghiệm/Sự kiện",
+      "options": [
+        "Xây dựng một hàng rào bằng sắt và đồng bắc ngang hai ngọn núi.",
+        "Cung cấp sản vật thu hoạch từ vườn nhà trong khi từ chối giúp đỡ người nghèo.",
+        "Nghe kinh Qur'an được tụng niệm và đón nhận niềm tin.",
+        "Ngủ trong hang động hàng thế kỷ để trốn tránh sự đàn áp",
+        "Đòi một con lạc đà cái làm dấu hiệu rồi lại làm tê liệt nó."
+      ],
+      "answer": "Nghe kinh Qur'an được tụng niệm và đón nhận niềm tin."
+    },
+    "location": {
+      "label": "Yếu tố chính",
+      "options": [
+        "Thiên đường được canh giữ với những tia lửa bùng cháy.",
+        "Hòm giao ước nằm trên núi Judi",
+        "Ngọn lửa đã làm cho Ibrahim cảm thấy mát mẻ và an toàn.",
+        "Cung điện kính tráng gương ở Saba",
+        "Ngôi nhà linh thiêng được xây dựng ở Mecca."
+      ],
+      "answer": "Thiên đường được canh giữ với những tia lửa bùng cháy."
+    },
+    "outcome": {
+      "label": "Kết quả",
+      "options": [
+        "Bị biến thành vượn vì tội vi phạm ngày Sa-bát.",
+        "Họ đã chết đuối trên biển khi đang truy đuổi Musa.",
+        "Họ bị tiêu diệt bởi một vụ nổ mạnh vì đã từ chối Salih.",
+        "Bị đất nuốt chửng vì kiêu ngạo trước kho báu",
+        "Họ trở về với dân tộc chúng ta như những người cảnh báo, kêu gọi mọi người hướng về Allah."
+      ],
+      "answer": "Họ trở về với dân tộc chúng ta như những người cảnh báo, kêu gọi mọi người hướng về Allah."
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

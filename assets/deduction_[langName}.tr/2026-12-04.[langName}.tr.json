@@ -1,0 +1,61 @@
+{
+  "title": "Gece Anlatımının Görünmeyen İzleyicileri",
+  "intro": "Sessiz gökyüzü altında huzursuz bir gece yolculuğunu hayal edin; gizli bir topluluk, daha önce hiç karşılaşmadıkları bir anlatıma kapılmış bir şekilde duraklıyor. Bu görünmeyen dinleyici kitlesi dikkatle dinliyor, yukarıda korunaklı bir cennetin varlığını hissediyor ve kendi toplulukları için acil bir mesajla dönüşmüş olarak geri dönüyor.",
+  "clues": [
+    "Bizler topraktan değil, insan gözünden gizlenmiş, dumansız, yakıcı bir ateşten yaratıldık.",
+    "Bir zamanlar gökyüzünü gizlice dinlemeye çalıştık, ancak oranın güçlü muhafızlarla ve alev alev yanan ateşlerle dolu olduğunu gördük.",
+    "Bir gece Kur'an okunurken durup dinledik ve onun mucizesine hayran kaldık.",
+    "Duyduklarımızdan sonra, Rabbimize asla hiçbir ortak koşmayacağımızı ilan ettik.",
+    "Bizler kendi aramızda bölünmüş durumdayız; aramızda doğru olanlar da var, yanlış olanlar da.",
+    "Bizler, halkımızı uyarmak için aceleyle geri döndük ve onları Allah'ın çağırıcısına karşılık vermeye çağırdık."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Kur'an'ı Dinleyen Cinler",
+        "Yasin Suresi'ndeki Şehrin Elçileri",
+        "Fil Halkı",
+        "İbrahim'e İshak'ın doğumunu müjdeleyen melekler",
+        "Firavunun Büyücüleri"
+      ],
+      "answer": "Kur'an'ı Dinleyen Cinler"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "İki dağ arasına demir ve bakırdan bir bariyer inşa etmek",
+        "Bahçe hasadı sunarken yoksullara yardım etmeyi reddetmek",
+        "Kur'an'ın tilavetini dinlemek ve imanı benimsemek",
+        "Zulümden kaçmak için yüzyıllarca bir mağarada uyudu.",
+        "Bir işaret olarak dişi bir deve istemek, sonra da onun bacaklarını sakatlamak."
+      ],
+      "answer": "Kur'an'ın tilavetini dinlemek ve imanı benimsemek"
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Alevler saçan korunaklı cennet",
+        "Nuh'un gemisi Judi Dağı'nda duruyor.",
+        "Ateş, İbrahim için soğutulmuş ve güvenli hale getirilmişti.",
+        "Saba'daki aynalı cam saray.",
+        "Mekke'de inşa edilen kutsal ev."
+      ],
+      "answer": "Alevler saçan korunaklı cennet"
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Şabat gününü ihlal ettiğimiz için maymuna dönüştürüldük.",
+        "Musa'yı kovalarken denizde boğuldular.",
+        "Salih'i reddettikleri için büyük bir patlamayla yok edildiler.",
+        "Hazineye duydukları kibir yüzünden yerin dibine gömüldüler.",
+        "Allah'a çağıran uyarıcılar olarak halkımıza geri döndüler."
+      ],
+      "answer": "Allah'a çağıran uyarıcılar olarak halkımıza geri döndüler."
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

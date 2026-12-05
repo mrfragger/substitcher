@@ -1,0 +1,61 @@
+{
+  "title": "Abateze amatwi bataboneka mw'ijoro",
+  "intro": "Iyumvire urugendo rw’ijoro rudatekanye munsi y’ikirere gicereje, aho umugwi w’abantu wihishije uhagarara, ukwegerewe n’ugusubiramwo ibintu bitandukanye n’ibindi vyose umuntu yigeze guhura navyo. Abo bantu bataboneka baratega yompi, bumva ijuru riri hejuru ririndwa, bagasubirayo bahindutse bafise ubutumwa bwihutirwa bwo gushikira abantu bo mu kibano cabo bwite.",
+  "clues": [
+    "Ntituri ab’ibumba ahubwo turi ab’umuriro utagira umwotsi, uturira, waremwe utwikiriwe amaso y’abantu.",
+    "Twarigeze kurondera kwumviriza ijuru, ariko twarisanga ryuzuye abarinzi b’inkomezi n’imbeya zigurumana.",
+    "Twarahagaze ijoro rimwe kugira ngo twumvirize igihe Korowani yariko irasomwa, maze turatangazwa n'igitangaza cayo.",
+    "Twaramenyesheje ko ata n’umwe tuzokwigera dufatanya n’Umukama wacu inyuma y’ivyo twumvise.",
+    "Turacitsemwo ibice hagati yacu — muri twebwe harimwo abagororotsi, muri twebwe harimwo abatari abagororotsi.",
+    "Twarasubiye mu bantu bacu nk’abagabisha, tubahamagara ngo bishura uwuhamagara Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Jewe ndi nde?",
+      "options": [
+        "Abajini bumviriza Korowani",
+        "Intumwa z'Igisagara muri Sura Ya-Sin",
+        "Abantu b'inzovu",
+        "Abamarayika Bazaniye Iburahimu Inkuru Nziza ya Izahaki",
+        "Abapfumu ba Farawoni"
+      ],
+      "answer": "Abajini bumviriza Korowani"
+    },
+    "trial": {
+      "label": "Igerageza/Ivyabaye",
+      "options": [
+        "Kubaka uruzitiro rw’icuma n’umuringa rwo kujabuka imisozi ibiri .",
+        "Gutanga umwimbu wo mw’itongo mu gihe wanse gufasha abakene .",
+        "Kumva Korowani isomwa no kwakira imyizere",
+        "Kuryama mu mwobo mu binjana n’ibindi kugira ngo uhunga uruhamo .",
+        "Gusaba ingamiya y’ingore nk’ikimenyetso hanyuma ukayica umugongo"
+      ],
+      "answer": "Kumva Korowani isomwa no kwakira imyizere"
+    },
+    "location": {
+      "label": "Ikintu nyamukuru",
+      "options": [
+        "Ijuru ryarindwa n'imbeya zirasa",
+        "Ubwato bwari ku musozi Yudi .",
+        "Umuriro waratumye Ibrahimu akonjera kandi agira umutekano",
+        "Ingoro y'ibirahuri i Saba",
+        "Inzu nyeranda yubatswe i Makka ."
+      ],
+      "answer": "Ijuru ryarindwa n'imbeya zirasa"
+    },
+    "outcome": {
+      "label": "Ingaruka",
+      "options": [
+        "Barahindutse inkende kubera guca ku Isabato .",
+        "Bararohamye mu kiyaga igihe bariko bakurikirana Musa .",
+        "Baratikijwe n’igisasu gikomeye kubera banse Salih .",
+        "Bamizwe n'isi kubera ubwibone ku butunzi",
+        "Bagarutse mu bantu bacu nk'abagabisha bahamagara Allah ."
+      ],
+      "answer": "Bagarutse mu bantu bacu nk'abagabisha bahamagara Allah ."
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

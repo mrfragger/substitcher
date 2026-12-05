@@ -1,0 +1,61 @@
+{
+  "title": "Abaphulaphuli Abangabonakaliyo Bokukhumbula Ubusuku",
+  "intro": "Khawucinge ngohambo lwasebusuku olungenazintloni phantsi kwesibhakabhaka esithuleyo, apho iqela elifihlakeleyo lima khona, lichukunyiswe yingoma engaqhelekanga nengazange ibonwe ngaphambili. Aba baphulaphuli bangabonakaliyo baphulaphula ngenyameko, bava izulu elikhuselekileyo phezulu, baze babuye beguqukile benomyalezo ongxamisekileyo kuluntu lwabo.",
+  "clues": [
+    "Asingobodongwe kodwa singomlilo ongenamsi, otshisayo, owenziwe wagqunywa emehlweni abantu.",
+    "Sakha safuna ukuphulaphula izulu, kodwa salifumana lizele ngabalindi abanamandla namalangatye avuthayo.",
+    "Sathi cwaka ngobusuku obunye ukuze siphulaphule xa iQur'an yayifundwa, saza samangaliswa kukumangalisa kwayo.",
+    "Sathi asisayi kuze sidibanise naliphi na iqabane neNkosi yethu emva koko sikuvileyo.",
+    "Sahlukene phakathi kwethu — phakathi kwethu kukho amalungisa kwaye phakathi kwethu kukho abo bangenjalo.",
+    "Sabuyela ngokukhawuleza ebantwini bethu njengabalumkisi, sibabiza ukuba baphendule kulowo ubizayo u-Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "IiJinn Ezazimamela IQur'an",
+        "Abathunywa beDolophu kwiSurah Ya-Sin",
+        "Abantu Bendlovu",
+        "Iingelosi Ezazisa Iindaba Ezimnandi Zika-Isaka Ku-Ibrahim",
+        "Abathakathi bakaFaro"
+      ],
+      "answer": "IiJinn Ezazimamela IQur'an"
+    },
+    "trial": {
+      "label": "Uvavanyo/Isiganeko",
+      "options": [
+        "Ukwakha umqobo wesinyithi nobhedu kwiintaba ezimbini",
+        "Ukubonelela ngesivuno segadi ngelixa bengavumi ukunceda amahlwempu",
+        "Ukuva iQur'an ifundwa kwaye yamkela inkolelo",
+        "Ukulala emqolombeni kangangeenkulungwane ukuze ubalekele intshutshiso",
+        "Ukufuna inkamela yemazi njengophawu uze uyibethe ngemisipha"
+      ],
+      "answer": "Ukuva iQur'an ifundwa kwaye yamkela inkolelo"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "Izulu elilindiweyo elinamalangatye avuthayo",
+        "Ityeya iphumle kwiNtaba iJudi",
+        "Umlilo wenziwe waphola kwaye wakhuseleka ku-Ibrahim",
+        "Ibhotwe leglasi elinezibuko eSaba",
+        "Indlu engcwele eyakhiwe eMakkah"
+      ],
+      "answer": "Izulu elilindiweyo elinamalangatye avuthayo"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "Zenziwa iinkawu ngenxa yokuphula iSabatha",
+        "Batshona elwandle ngelixa besukela uMusa",
+        "Batshatyalaliswa kukuqhuma okukhulu ngenxa yokwala uSalih",
+        "Baginywa ngumhlaba ngenxa yokuzikhukhumeza ngenxa yobutyebi",
+        "Sibuyiselwe kubantu bethu njengabalumkisi ababiza uAllah"
+      ],
+      "answer": "Sibuyiselwe kubantu bethu njengabalumkisi ababiza uAllah"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

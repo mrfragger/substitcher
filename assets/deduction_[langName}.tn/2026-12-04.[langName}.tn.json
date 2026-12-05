@@ -1,0 +1,61 @@
+{
+  "title": "Bareetsi ba ba sa Bonweng ba Poeletso ya Bosigo",
+  "intro": "Akanya fela loeto lo lo sa iketlang lwa bosigo ka fa tlase ga loapi lo lo didimetseng, koo setlhopha se se fitlhegileng se emeng go sekae, se kgatlhilwe ke go boeletsa go go sa tshwaneng le sepe se se kileng sa kopana le sone pele. Bareetsi bano ba ba sa bonweng ba reetsa ka kelotlhoko, ba utlwa legodimo le le disitsweng kwa godimo, mme ba boa ba fetogile ka molaetsa o o potlakileng wa setšhaba sa bone.",
+  "clues": [
+    "Ga re ba letsopa mme re ba molelo o o senang mosi, o o fisang, o o bopilweng o bipilwe gore motho a se ka a o bona.",
+    "Re kile ra batla go reetsa legodimo ka sephiri, mme ra fitlhela le tletse ka balebedi ba ba maatla le dikgabo tse di tukang.",
+    "Re ne ra ema go sekae bosigo bongwe go reetsa fa go ne go balwa Qur’an, mme re ne ra kgatlhiwa ke go gakgamadiwa ke yone.",
+    "Re ne ra bolela gore ga re kitla re amanya molekane ope le Morena wa rona morago ga se re se utlwileng.",
+    "Re kgaogane mo gare ga rona — mo gare ga rona go na le basiami mme mo gare ga rona go na le ba ba seng jalo.",
+    "Re ne ra boela kwa bathong ba rona ka bonako jaaka batlhagisi, re ba bitsa gore ba tsibogele mobitsi wa ga Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Majinn a a neng a reeditse Qur'an",
+        "Barongwa ba Motse mo Surah Ya-Sin",
+        "Batho ba Tlou",
+        "Baengele ba ba Tlisetsang Ibrahime Mafoko a a Itumedisang a ga Isake",
+        "Baloi ba ga Faro"
+      ],
+      "answer": "Majinn a a neng a reeditse Qur'an"
+    },
+    "trial": {
+      "label": "Teko/Tiragalo",
+      "options": [
+        "Go aga sekgoreletsi sa tshipi le kopore go kgabaganya dithaba tse pedi",
+        "Go ntsha thobo ya tshingwana mme o gana go thusa bahumanegi",
+        "Go utlwa Qur'an e buiwa le go amogela tumelo",
+        "Go robala mo logageng ka makgolokgolo a dingwaga gore o se ka wa bogisiwa",
+        "Go batla kamela e namagadi jaaka sesupo mme morago ga moo o bo o e kgaola"
+      ],
+      "answer": "Go utlwa Qur'an e buiwa le go amogela tumelo"
+    },
+    "location": {
+      "label": "Elemente ya Botlhokwa",
+      "options": [
+        "Legodimo le le disitsweng ka dikgabo tse di thunyang",
+        "Areka e e neng e le mo Thabeng ya Judi",
+        "Molelo o dirile gore Ibrahim a nne tsidifaditswe e bile a babalesegile",
+        "Ntlo ya segosi ya galase e e nang le seipone kwa Saba",
+        "Ntlo e e boitshepo e e agilweng kwa Makkah"
+      ],
+      "answer": "Legodimo le le disitsweng ka dikgabo tse di thunyang"
+    },
+    "outcome": {
+      "label": "Botso",
+      "options": [
+        "Ba fetotswe ditshwene ka ntlha ya go tlola Sabata",
+        "Ba ne ba nwela mo lewatleng fa ba ntse ba latelela Musa",
+        "Ba sentswe ke go thunya go go maatla ka ntlha ya go gana Salih",
+        "Ba ne ba mediwa ke lefatshe ka ntlha ya boikgogomoso jwa letlotlo",
+        "Ba boela kwa bathong ba rona e le batlhagisi ba ba bitsang Allah"
+      ],
+      "answer": "Ba boela kwa bathong ba rona jaaka batlhagisi ba ba bitsang Allah"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

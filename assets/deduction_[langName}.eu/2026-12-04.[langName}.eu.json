@@ -1,0 +1,61 @@
+{
+  "title": "Gaueko errezitazioaren ikusle ikusezinak",
+  "intro": "Imajinatu gaueko bidaia geldiezin bat zeru isilpean, non ezkutuko konpainia batek geldiune bat egiten duen, inoiz ikusi gabeko errezitazio batek liluratuta. Ikustezin den publiko honek arretaz entzuten du, zeru babestu bat sumatzen du goian, eta eraldatuta itzultzen da bere komunitatearentzako mezu premiazko batekin.",
+  "clues": [
+    "Ez gara buztinezkoak, kerik gabeko su erretzaile batez eginak baizik, gizakiaren bistatik ezkutatuta sortuak.",
+    "Behin zerua entzuten saiatu ginen, baina zaindari indartsuz eta sugar sutsuez beteta aurkitu genuen.",
+    "Gau batean gelditu ginen Koranaren errezitaldia entzuteko, eta haren mirariarekin txundituta geratu ginen.",
+    "Entzun genuenaren ondoren, ez genuela inoiz gure Jaunarekin bazkiderik lotuko adierazi genuen.",
+    "Gure artean banatuta gaude — gure artean zuzenak daude eta gure artean bestelakoak.",
+    "Gure herriarengana presaka itzuli ginen ohartarazle gisa, Alaren deitzaileari erantzuteko deituz."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Koranari entzun zion jinna",
+        "Herriko Mezulariak Surah Ya-Sin-en",
+        "Elefantearen Jendea",
+        "Isaaken berri ona Ibrahimi ekarri zioten aingeruak",
+        "Faraoiaren aztiak."
+      ],
+      "answer": "Koranari entzun zion jinna"
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Bi mendiren artean burdin eta kobrezko hesi bat eraikitzea",
+        "Barazki uzta eskaintzen pobreei laguntzeari uko egiten dion bitartean",
+        "Koranaren errezitazioa entzutea eta sinesmena bereganatzea",
+        "Mendeetan zehar kobazulo batean lo egiten jazarpenetik ihes egiteko",
+        "Gamelu eme bat seinale gisa eskatuz eta gero izterrak moztuz"
+      ],
+      "answer": "Koranaren errezitazioa entzutea eta sinesmena bereganatzea"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Zerua sugarrez babestuta",
+        "Judi mendian dagoen kutxa",
+        "Sua fresko eta seguru bihurtu zen Ibrahimentzat",
+        "Sabako ispiluzko beirazko jauregia",
+        "Mekan eraikitako etxe sakratua"
+      ],
+      "answer": "Zerua sugarrez babestuta"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Sabbatua hausteagatik tximino bihurtu ziren",
+        "Musa atzetik zihoazela itsasoan ito ziren",
+        "Salih arbuiatzeagatik eztanda handi batek suntsitu zituen",
+        "Lurrak irentsi zituen altxorraren gaineko harrokeriagatik",
+        "Ala-ri dei egiten dioten ohartarazle gisa itzuli dira gure herrira"
+      ],
+      "answer": "Ala-ri dei egiten dioten ohartarazle gisa itzuli dira gure herrira"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

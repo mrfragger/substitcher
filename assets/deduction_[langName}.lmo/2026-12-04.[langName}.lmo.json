@@ -1,0 +1,61 @@
+{
+  "title": "El pubblico invisibil de la recitaziun de nott",
+  "intro": "Figürate un viagg de nott inquiet sotta un ciel mut, indué una cumpagnia ascusa la se ferma, cativà de una recitaziun diferent de tüt chel che g’he stà mai incuntrà prima. Chestu publich invisibil asculta de visin, sente un paradis custodì de sora e turna trasfurmà cunt un messaj urgent per la propria comunità.",
+  "clues": [
+    "Num sem minga de argila ma de un fœuch senza fum e brusant, creà velà de la vista del òmm.",
+    "Una volta cercavom de scoltar el ciel, ma l’emmo trovad pien de guardia putent e de flam ardent.",
+    "Num sem fermà una sira per ascultà quand el Coran l’era drèe a recità e sem stà colpì de la sò meraviglia.",
+    "G’hem dichiarà che g’hem mai asocià nissun compagn cunt el noster Signur dopu chel che g’hem sentiu.",
+    "Sem dividü intra de nun - intra de nun g’he sun i giüst e intra de nun g’he sun quei altriment.",
+    "Num sem tornà in fretta al noster popul cuma avvertidur, ciamand-i a responder al chiamadur de Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sun mi?",
+      "options": [
+        "El Jinn che ascultava el Coran",
+        "I messagger de la cità in de la Sura Ya-Sin",
+        "El popul del elefant",
+        "I angel che g’han purtà la bona nutizia de Isaac a Ibrahim",
+        "I stregon del faraon"
+      ],
+      "answer": "El Jinn che ascultava el Coran"
+    },
+    "trial": {
+      "label": "Prova/Event",
+      "options": [
+        "Costruir una bariera de ferr e rame travers dü muntagn",
+        "Ufrir un raccòlt de giardin menter se refuda de vuttà i puaret",
+        "Ascultà el Coran recità e abrazà la credenza",
+        "Dormir in d’una caverna per secul per scappar da la persecuziun",
+        "Dumandar una camel cuma segn e dopu sgrifonàla"
+      ],
+      "answer": "Ascultà el Coran recità e abrazà la credenza"
+    },
+    "location": {
+      "label": "Element chiave",
+      "options": [
+        "El paradis guardà cun di flam che sparan",
+        "L'arca che se pogia sul monte Judi",
+        "El fœuch g’ha rendü frècc e sicür per Ibrahim",
+        "El palazz de veder spegià a Saba",
+        "La cà sacra costruida a Mecca"
+      ],
+      "answer": "El paradis guardà cun di flam che sparan"
+    },
+    "outcome": {
+      "label": "Resultad",
+      "options": [
+        "Sun stà trasfurmà en scimi per avegh violad el Sabat",
+        "Sun stà affogaa in del mar mentre seguivan Musa",
+        "Sun stà distrutt de un grand esplusiun per avegh refüdà Salih",
+        "Sun stà inglutì de la terra per arroganza sül tesoro",
+        "Tornà al noster popul cuma avvertidur che ciaman Allah"
+      ],
+      "answer": "Tornà al noster popul cuma avvertidur che ciaman Allah"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

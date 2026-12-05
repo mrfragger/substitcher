@@ -1,0 +1,61 @@
+{
+  "title": "Nematoma nakties auditorija deklamacija",
+  "intro": "Įsivaizduokite neramią naktinę kelionę po tyliu dangumi, kur paslėpta kompanija stabteli, pakerėta dar niekad nematyto deklamavimo. Ši nematoma publika atidžiai klausosi, jaučia saugomą dangų viršuje ir grįžta pasikeitusi su skubia žinia savo bendruomenei.",
+  "clues": [
+    "Mes ne iš molio, o iš bedūmės, svilinančios ugnies, sukurtos paslėptos nuo žmogaus akių.",
+    "Kartą bandėme pasiklausyti dangaus, bet radome jį pilną galingų sargybinių ir liepsnojančių liepsnų.",
+    "Vieną vakarą stabtelėjome pasiklausyti, kaip buvo skaitomas Koranas, ir mus pribloškė jo stebuklas.",
+    "Po to, ką išgirdome, pareiškėme, kad niekada nebesujungsime jokio partnerio su savo Viešpačiu.",
+    "Esame susiskaldę tarpusavyje – tarp mūsų yra teisiųjų ir tarp mūsų yra tų, kurie kitaip elgiasi.",
+    "Mes skubėjome atgal pas savo žmones kaip perspėtojai, kviesdami juos atsiliepti į Alacho šauklį."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Džinas, kuris klausėsi Korano",
+        "Miesto pasiuntiniai Suroje „Ja-Sinas“",
+        "Dramblio žmonės",
+        "Angelai, kurie atnešė Ibrahimui gerąją naujieną apie Izaoką",
+        "Faraono burtininkai"
+      ],
+      "answer": "Džinas, kuris klausėsi Korano"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Geležies ir vario užtvaros statyba per du kalnus",
+        "Siūlant sodo derlių, atsisakant padėti vargšams",
+        "Klausantis deklamuojamo Korano ir priimant tikėjimą",
+        "Šimtmečius miegojo oloje, kad išvengtų persekiojimo",
+        "Reikalauti kupranugario kaip ženklo, o tada jam surišti raumenis"
+      ],
+      "answer": "Klausantis deklamuojamo Korano ir priimant tikėjimą"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Saugomas dangus su šaudančiomis liepsnomis",
+        "Arka ilsisi ant Judi kalno",
+        "Ugnis Ibrahimui tapo vėsi ir saugi",
+        "Veidrodinio stiklo rūmai Saboje",
+        "Mekoje pastatyti šventieji namai"
+      ],
+      "answer": "Saugomas dangus su šaudančiomis liepsnomis"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Buvo paversti beždžionėmis už sabato laužymą",
+        "Buvo nuskendę jūroje, persekiodami Musą",
+        "Buvo sunaikinti galingo sprogimo už tai, kad atmetė Saliha",
+        "Buvome praryti žemės už aroganciją dėl lobių",
+        "Grįžo pas mūsų žmones kaip perspėtojai, šaukiantys Alachą"
+      ],
+      "answer": "Grįžo pas mūsų žmones kaip perspėtojai, šaukiantys Alachą"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

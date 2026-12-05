@@ -1,0 +1,61 @@
+{
+  "title": "An arvesterien diwelus eus ar sonadeg noz",
+  "intro": "Skeudenniñ ur veaj noz dic'hortoz dindan oabl sioul, ma paouez ur gompagnunezh kuzh, bamet gant ur sonadeg disheñvel diouzh netra bet gwelet biskoazh. An arvesterien diwelus-se a selaou a-dost, a sant un neñv gwarezet a-us, hag a zistro treuzfurmet gant ur gemennadenn prim evit o c'humuniezh o-unan.",
+  "clues": [
+    "N'omp ket eus pri met eus un tan hep moged, o teviñ, krouet kuzhet diouzh gwel an dud.",
+    "Klasket hon eus gwechall selaou an neñv, met kavet hon eus anezhañ leun a warded galloudus ha flammoù flamm.",
+    "Paouez a reomp un nozvezh evit selaou pa veze lennet ar C'horan, ha souezhet omp bet gant e souezh.",
+    "Disklêriet hon eus ne gevrefemp ket kenlabourer ebet gant hon Aotrou goude ar pezh hon eus klevet.",
+    "Rannet omp etrezomp — en hon touez emañ ar re reizh hag en hon touez emañ ar re all.",
+    "Distreiñ a reomp buan d'hor bobl evel evezhierien, o c'halv anezho da respont da c'halver Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Piv on-me ?",
+      "options": [
+        "Ar Jinn a selaoue ar C'horan",
+        "Kannaded ar gêr e Soura Ya-Sin",
+        "Tud an Olifant",
+        "An aeled o deus degaset keloù mat Izaak da Ibrahim",
+        "Sorserien Faraon"
+      ],
+      "answer": "Ar Jinn a selaoue ar C'horan"
+    },
+    "trial": {
+      "label": "Prouenn/Darvoud",
+      "options": [
+        "Sevel ur barrenn houarn ha kouevr a-dreuz daou venez",
+        "Kinnig eost al liorzh en ur nac'h sikour ar beorien",
+        "Klevet ar C'horan o vezañ lennet ha degemer ar gredenn",
+        "Kousket en ur c'hev e-pad kantvedoù evit tec'hout diouzh an heskinerezh",
+        "Goulenn ur c'hañvalez evel sin ha goude-se he strinkañ"
+      ],
+      "answer": "Klevet ar C'horan o vezañ lennet ha degemer ar gredenn"
+    },
+    "location": {
+      "label": "Elfenn bennañ",
+      "options": [
+        "An neñv diwallet gant flammoù tennet",
+        "An arc'h o chom war menez Judi",
+        "An tan a lakaas Ibrahim da vezañ fresk ha sur",
+        "Ar palez gwer melezour e Saba",
+        "An ti sakr savet e Mekka"
+      ],
+      "answer": "An neñv diwallet gant flammoù tennet"
+    },
+    "outcome": {
+      "label": "Disoc'h",
+      "options": [
+        "Troet e oant bet e marmouzien evit bezañ torret ar sabad",
+        "Beuzet e oant bet er mor pa oant o redek war-lerc'h Musa",
+        "Distrujet e oant bet gant un taol-arnod kreñv evit bezañ nac'het Salih",
+        "Lonket e oant bet gant an douar evit ar lorc'h war an teñzor",
+        "Distroet d'hor bobl evel evezhierien o c'halv Allah"
+      ],
+      "answer": "Distroet d'hor bobl evel evezhierien o c'halv Allah"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}

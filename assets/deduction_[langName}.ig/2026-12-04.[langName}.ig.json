@@ -1,0 +1,61 @@
+{
+  "title": "Ndị Na-ege Ntị A Na-anaghị Ahụ Anya n'Anya nke Abali",
+  "intro": "Were anya nke uche gị hụ njem abalị na-enweghị nchekasị n'okpuru mbara igwe dị jụụ, ebe otu ndị zoro ezo kwụsịtụrụ, ihe na-agụgharị ihe dị iche na ihe ọ bụla a hụtụrụla mbụ dọtara uche ha. Ndị a na-anaghị ahụ anya na-ege ntị nke ọma, na-ahụ eluigwe a na-eche nche n'elu, ma na-alọghachi na-ezi ozi dị mkpa maka obodo ha.",
+  "clues": [
+    "Anyị abụghị nke ụrọ kama nke ọkụ na-anaghị anwụrụ ọkụ, nke e kere n'èzí anya mmadụ.",
+    "Anyị chọrọ ige ntị n'eluigwe otu ugboro, mana anyị hụrụ na o jupụtara n'ihe nche siri ike na ọkụ na-enwu enwu.",
+    "Anyị kwụsịtụrụ otu abalị iji gee ntị mgbe a na-agụ Quran, ihe ijuanya ya metụrụ anyị n'ahụ.",
+    "Anyị kwupụtara na anyị agaghị ejikọta onye ọ bụla na Onyenwe anyị mgbe anyị nụrụ ihe anyị nụrụ.",
+    "Anyị kewara n'etiti onwe anyị — n'etiti anyị bụ ndị ezi omume, n'etiti anyị bụkwa ndị ọzọ.",
+    "Anyị gbapụrụ ọsọ laghachikwuru ndị anyị dị ka ndị na-adọ aka ná ntị, na-akpọ ha òkù ka ha zaghachi onye na-akpọ Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ònye ka m bụ?",
+      "options": [
+        "Jin onye gere Quran ntị",
+        "Ndị Ozi Obodo ahụ na Surah Ya-Sin",
+        "Ndị nke Enyí",
+        "Ndị Mmụọ Ozi Ndị Wetara Abraham Ozi Ọma Banyere Aịzik",
+        "Ndị Amoosu Fero"
+      ],
+      "answer": "Jin onye gere Quran ntị"
+    },
+    "trial": {
+      "label": "Nnwale/Ihe Omume",
+      "options": [
+        "Ịrụ ihe mgbochi ígwè na ọla kọpa n'elu ugwu abụọ",
+        "Inye ihe ubi n'ubi ma na-ajụ inyere ndị ogbenye aka",
+        "Ịnụ ka a na-agụ Quran ma nabata nkwenye",
+        "Na-ehi ụra n'ọgba ruo ọtụtụ narị afọ iji gbanahụ mkpagbu",
+        "Ịchọ nne kamel dị ka ihe ịrịba ama wee kụchie ya aka"
+      ],
+      "answer": "Ịnụ ka a na-agụ Quran ma nabata nkwenye"
+    },
+    "location": {
+      "label": "Isi Ihe",
+      "options": [
+        "Eluigwe e chekwara nke ọma nwere ọkụ na-agbawa agbawa",
+        "Ụgbọ ahụ dị n'elu Ugwu Judi",
+        "Ọkụ ahụ mere ka ọ dị jụụ ma dịkwa mma maka Ibrahim",
+        "Obí enyo enyo dị na Saba",
+        "Ụlọ nsọ e wuru na Makkah"
+      ],
+      "answer": "Eluigwe e chekwara nke ọma nwere ọkụ na-agbawa agbawa"
+    },
+    "outcome": {
+      "label": "Nsonaazụ",
+      "options": [
+        "A gbanwere ha ka ha bụrụ enwe maka imebi iwu ụbọchị izu ike",
+        "Mmiri mikpuru ha n'oké osimiri mgbe ha na-achụ Mozis",
+        "Mwakpo dị egwu bibiri m n'ihi ịjụ Salih",
+        "Ala loro m n'ihi mpako n'elu akụ̀",
+        "Alọghachiri n'ebe ndị anyị nọ dị ka ndị na-adọ aka ná ntị na-akpọku Allah"
+      ],
+      "answer": "Alọghachiri n'ebe ndị anyị nọ dị ka ndị na-adọ aka ná ntị na-akpọku Allah"
+    }
+  },
+  "verseRef": "72:11",
+  "arabic": "وَأَنَّا مِنَّا ٱلصَّـٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ ۖ كُنَّا طَرَآئِقَ قِدَدًۭا",
+  "verse": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways. (72:11)"
+}
