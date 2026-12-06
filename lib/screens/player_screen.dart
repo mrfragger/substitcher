@@ -263,6 +263,7 @@ class _PlayerScreenState extends State<PlayerScreen>
   bool _quranVerseIndexBuilding = false;
   List<int>? _quranJuzDurations;
   Map<String, Duration>? _quranAyahDurations;
+  bool _suppressPauseSideEffects = false;
 
   String _defaultFont = 'System Default';
   String? _defaultColorPalette;
@@ -895,6 +896,8 @@ class _PlayerScreenState extends State<PlayerScreen>
   Future<void> _navigateToQuranVerse(
       QuranVerseRef ref, int filteredIndex,
       {bool isRangeRepeatNav = false}) async {
+    // Capture before it is reset below.
+    final fromQueue = _navigatingFromQueue;
     if (!_navigatingFromQueue) {
       _quranQueue = null;
     }
@@ -925,7 +928,6 @@ class _PlayerScreenState extends State<PlayerScreen>
     ).firstMatch(currentBase);
     final language = languageMatch?.group(1) ?? 'Arabic';
     final targetOpusName = 'Quran $language - $rangeKey $reciterSuffix';
-    // final targetOpusName = 'Quran Arabic - $rangeKey $reciterSuffix';
     final targetOpusPath = path.join(parentDir, targetOpusName);
     if (!await File(targetOpusPath).exists()) {
       if (mounted) {
@@ -941,7 +943,6 @@ class _PlayerScreenState extends State<PlayerScreen>
       await _openAudiobook(targetOpusPath);
       await _waitForPlayerReady();
       _refreshQuranJuzDurations();
-      // await Future.delayed(const Duration(seconds: 2));
     }
     final startId = ref.chapterIdStart;
     final chapters = _currentAudiobook?.chapters ?? [];
@@ -968,16 +969,62 @@ class _PlayerScreenState extends State<PlayerScreen>
       );
       setState(() => _pendingStopRef = effectiveStopRef);
     }
-    await _jumpToChapter(chapterIndex, preserveRangeRepeat: true);
-    await player.play();
-        setState(() => _showPanel = false);
 
+    // Gapless continuation: the next verse starts exactly where this one ends,
+    // so the audio is already playing it. Just move the stop marker.
+    if (fromQueue &&
+        !needsNewFile &&
+        player.state.playing &&
+        _currentChapterIndex < chapters.length) {
+      final cur = chapters[_currentChapterIndex];
+      final gap = (chapters[chapterIndex].startTime - cur.endTime).abs();
+      if (gap < const Duration(milliseconds: 300)) {
+        setState(() {
+          _currentChapterIndex = chapterIndex;
+          _showPanel = false;
+        });
         WidgetsBinding.instance.addPostFrameCallback((_) {
           if (mounted) {
             FocusScope.of(context).requestFocus(_focusNode);
           }
         });
+        return;
       }
+    }
+
+    // Normal path: pause, seek, wait until landed, settle, then play.
+    _suppressPauseSideEffects = true;
+    try {
+      await player.pause();
+      await _jumpToChapter(chapterIndex, preserveRangeRepeat: true);
+
+      final target = chapters[chapterIndex].startTime;
+      bool nearTarget(Duration p) =>
+          (p - target).abs() < const Duration(milliseconds: 300);
+      if (!nearTarget(player.state.position)) {
+        try {
+          await player.stream.position
+              .firstWhere(nearTarget)
+              .timeout(const Duration(seconds: 2));
+        } catch (_) {}
+      }
+
+      // Small settle time so the decoder drops any leftover buffer.
+      await Future.delayed(const Duration(milliseconds: 300));
+      await player.play();
+    } finally {
+      _suppressPauseSideEffects = false;
+    }
+
+    if (!mounted) return;
+    setState(() => _showPanel = false);
+
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) {
+        FocusScope.of(context).requestFocus(_focusNode);
+      }
+    });
+  }
 
   void _playNextQuranRef() {
     final active = _activeQuranRef;
@@ -1129,13 +1176,13 @@ class _PlayerScreenState extends State<PlayerScreen>
       _rangeRepeatRef = null;
       _pendingStopRef = null;
     });
-    player.pause();
 
     if (_quranQueue != null && _quranQueue!.isNotEmpty) {
       final next = _quranQueue!.removeAt(0);
       _navigatingFromQueue = true;
-      _navigateToQuranVerse(next, _quranQueueFilteredIndex);
+      _navigateToQuranVerse(next, _quranQueueFilteredIndex); // pauses itself if it must seek
     } else {
+      player.pause();
       _quranQueue = null;
     }
     return true;
