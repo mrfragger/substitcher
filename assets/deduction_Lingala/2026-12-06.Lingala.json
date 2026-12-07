@@ -1,0 +1,61 @@
+{
+  "title": "Berceau oyo epesameli na courant",
+  "intro": "Kanisá naino engumba oyo ekangami na mobeko mpe na nsɔmɔ, epai kolela nyonso ya mwana oyo abotami sika ekoki kobengisa likama. Na molimo moko ya sembo eyei bofuli moko ya kobangisa mpe ya boboto: kotia elikia ya motuya mingi koleka na bopanzani ya ebale moko ya nguya. Limpinga moko te ezali kokɛngɛla masuwa wana ya moke, kaka elaka oyo euti na Oyo-Aleki-Likoló ete oyo ebimisami ekozonga.",
+  "clues": [
+    "Nazalaki na bomoi na eleko oyo mokonzi moko ya mobulu apesaki mitindo ete bákanga bana oyo babotamaki sika mpe báboma bango, mpe bobangi etondaki na bandako na biso.",
+    "Nazwaki bofuli ya sipesiale uta na Allah mpo na komelisa mwana na ngai ya bebe, mpe soki nabangaki mpo na mwana, kobwaka mwana na ebale mpe kozala na mawa te.",
+    "Natiaki bebe na ngai na kati ya sanduku mpe nabwakaki ye na ebale, na kotiaka motema na elaka ya Allah ete akozongisa mwana epai na ngai.",
+    "Natindaki mwana na ngai mosusu alanda mpe atala na mosika mpo na komona nini ekokómela ntolo.",
+    "Motema na ngai ekomaki mpamba na mawa mpe nazalaki pene ya kobimisa makambo oyo esalemaki, soki Allah alendisaki motema na ngai na kondima te.",
+    "Allah azongisaki mwana na ngai ya bebe epai na ngai mpo nakoka komɛlisa mwana mabɛlɛ na ndako ya mokonzi yango moko, nsima ya mwana yango koboya ba infirmiers mosusu nyonso, kokokisa elaka na Ye."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nazali Nani?",
+      "options": [
+        "Mwasi ya Imran",
+        "Maman ya Musa",
+        "Maryam, Mama ya Yis",
+        "Mwasi ya Farao (Asiya) .",
+        "Zulaykha, Mwasi ya Al-Aziz"
+      ],
+      "answer": "Maman ya Musa"
+    },
+    "trial": {
+      "label": "Momekano/Evenement",
+      "options": [
+        "Kosala ntembe na mokonzi moko ya mabe mpo na koyeba nani apesaka bomoi mpe liwa",
+        "Kotonga masuwa monene liboso ya mpela",
+        "Kobwakama na mɔ́tɔ oyo ezali kopela mpo na kobuka bikeko",
+        "Kobwaka bebe na ngai na ebale na bofuli ya bonzambe",
+        "Komela mbisi monene na mbu"
+      ],
+      "answer": "Kobwaka bebe na ngai na ebale na bofuli ya bonzambe"
+    },
+    "location": {
+      "label": "Elemento ya ntina",
+      "options": [
+        "Libulu ya Zamzam na Makkah",
+        "Ebale (Al-Yamm / Ebale Nil) .",
+        "Lobwaku Mosantu ya Tuwa",
+        "Ngomba Judi epai Sanduku epemamaki",
+        "Libulu ya Hira"
+      ],
+      "answer": "Ebale (Al-Yamm / Ebale Nil) ."
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Bazindaki elongo na basoda ya Farao na mbu",
+        "Nakutanaki lisusu na bebe na ngai mpo na komɛlisa bana mabɛlɛ na ndako ya mokonzi ya Farao",
+        "Ebongwanaki na likonzí ya mungwa mpo na kotala nsima",
+        "Emelami na mabele na biloko ya motuya",
+        "Abetamaki na nkake mpo na kosenga komona Allah"
+      ],
+      "answer": "Nakutanaki lisusu na bebe na ngai mpo na komɛlisa bana mabɛlɛ na ndako ya mokonzi ya Farao"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

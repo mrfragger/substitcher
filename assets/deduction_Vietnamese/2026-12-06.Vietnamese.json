@@ -1,0 +1,61 @@
+{
+  "title": "Chiếc nôi được giao phó cho dòng chảy hiện tại",
+  "intro": "Hãy hình dung một thành phố bị bao trùm bởi luật lệ và nỗi sợ hãi, nơi mỗi tiếng khóc của trẻ sơ sinh đều có thể mang đến nguy hiểm. Một linh hồn trung thành chợt nhận ra điều vừa đáng sợ vừa dịu dàng: đặt niềm tin quý giá nhất vào dòng chảy của một con sông hùng vĩ. Không một đội quân nào bảo vệ con thuyền nhỏ bé này, chỉ có lời hứa từ Đấng Tối Cao rằng những gì được thả ra sẽ quay trở lại.",
+  "clues": [
+    "Tôi sống vào thời kỳ mà một bạo chúa ra lệnh bắt giữ và giết hại trẻ sơ sinh, và nỗi sợ hãi bao trùm khắp các gia đình.",
+    "Tôi nhận được một sự soi sáng đặc biệt từ Allah để nuôi dưỡng con mình, và nếu tôi lo sợ cho đứa trẻ, hãy thả nó xuống sông và đừng đau buồn.",
+    "Tôi đặt đứa con của mình vào một chiếc rương và thả xuống sông, tin tưởng vào lời hứa của Allah rằng Ngài sẽ trả lại đứa trẻ cho tôi.",
+    "Tôi sai đứa con còn lại đi theo và quan sát từ xa để xem chuyện gì sẽ xảy ra với cái ngực.",
+    "Lòng tôi trống rỗng vì đau buồn và suýt nữa đã tiết lộ những gì đã xảy ra, nếu như Allah không củng cố niềm tin trong trái tim tôi.",
+    "Allah đã đưa con tôi trở lại với tôi để tôi có thể cho con bú ngay trong cung điện, sau khi đứa trẻ từ chối tất cả những người vú nuôi khác, hoàn thành lời hứa của Ngài."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tôi là ai?",
+      "options": [
+        "Vợ của Imran",
+        "Mẹ của Musa",
+        "Maryam, Mẹ của Isa",
+        "Vợ của Pharaoh (Asiya)",
+        "Zulaykha, vợ của Al-Aziz"
+      ],
+      "answer": "Mẹ của Musa"
+    },
+    "trial": {
+      "label": "Thử nghiệm/Sự kiện",
+      "options": [
+        "Tranh luận với một bạo chúa về việc ai là người ban sự sống và cái chết.",
+        "Xây dựng một con tàu lớn trước trận đại hồng thủy",
+        "Bị ném vào lửa thiêu vì tội phá hủy thần tượng",
+        "Thả đứa con sơ sinh của tôi xuống sông theo cảm hứng thiêng liêng.",
+        "Bị một con cá lớn nuốt chửng dưới biển"
+      ],
+      "answer": "Thả đứa con sơ sinh của tôi xuống sông theo cảm hứng thiêng liêng."
+    },
+    "location": {
+      "label": "Yếu tố chính",
+      "options": [
+        "Giếng Zamzam ở Mecca",
+        "Sông (Al-Yamm / Sông Nile)",
+        "Thung lũng linh thiêng Tuwa",
+        "Núi Judi, nơi Hòm Giao Ước được đặt.",
+        "Hang động Hira"
+      ],
+      "answer": "Sông (Al-Yamm / Sông Nile)"
+    },
+    "outcome": {
+      "label": "Kết quả",
+      "options": [
+        "Chết đuối cùng quân đội của Pharaoh dưới biển.",
+        "Được đoàn tụ với con nhỏ để cho bú tại cung điện của Pharaoh.",
+        "Biến thành một cột muối để nhìn lại quá khứ.",
+        "Bị đất mẹ nuốt chửng cùng với kho báu",
+        "Bị sét đánh vì đòi được gặp Allah"
+      ],
+      "answer": "Được đoàn tụ với con nhỏ để cho bú tại cung điện của Pharaoh."
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

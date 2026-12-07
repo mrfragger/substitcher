@@ -1,0 +1,61 @@
+{
+  "title": "Kolijevka povjerena struji",
+  "intro": "Zamislite grad obuzet dekretom i strahom, gdje svaki novorođeni plač može prizvati opasnost. Jedna vjerna duša ima nadahnuće koje je istovremeno zastrašujuće i nježno: položiti najdragocjenije povjerenje u tok moćne rijeke. Nijedna vojska ne čuva ovaj sićušni brod, samo obećanje Svevišnjeg da će se ono što se oslobodi vratiti.",
+  "clues": [
+    "Živio sam u vrijeme kada je tiranin naredio da se novorođenčad otimaju i ubijaju, a strah je ispunjavao naše domove.",
+    "Dobila sam posebnu inspiraciju od Allaha da dojim svoje dijete, a ako se bojim za dijete, da ga bacim u rijeku i da ne tugujem.",
+    "Stavila sam svoju bebu u škrinju i bacila je u rijeku, vjerujući u Allahovo obećanje da će mi vratiti dijete.",
+    "Poslala sam drugo dijete da prati i promatra iz daljine što će se dogoditi s prsima.",
+    "Srce mi se ispraznilo od tuge i skoro sam otkrio šta se dogodilo, da Allah nije ojačao moje srce u vjeri.",
+    "Allah mi je vratio moje dijete kako bih ga mogla dojiti u samoj palači, nakon što je dijete odbilo sve ostale dojilje, ispunjavajući Njegovo obećanje."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tko sam ja?",
+      "options": [
+        "Imranova supruga",
+        "Musina majka",
+        "Merjem, majka Ise",
+        "Faraonova žena (Asija)",
+        "Zulejha, ​​supruga Al-Aziza"
+      ],
+      "answer": "Musina majka"
+    },
+    "trial": {
+      "label": "Suđenje/Događaj",
+      "options": [
+        "Rasprava s tiranom o tome tko daje život i smrt",
+        "Gradnja velike arke prije potopa",
+        "Bačen u plamteću vatru zbog razbijanja idola",
+        "Bacam svoje dijete u rijeku po božanskom nadahnuću",
+        "Biti progutan od strane velike ribe u moru"
+      ],
+      "answer": "Bacam svoje dijete u rijeku po božanskom nadahnuću"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Bunar Zemzem u Meki",
+        "Rijeka (Al-Yamm / Nil)",
+        "Sveta dolina Tuwa",
+        "Brdo Judi gdje je počivao Kovčeg",
+        "Špilja Hira"
+      ],
+      "answer": "Rijeka (Al-Yamm / Nil)"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Utopljen s faraonovom vojskom u moru",
+        "Ponovno ujedinjena sa svojim dojenčetom kako bih ga dojila u faraonovoj palači",
+        "Pretvoren u stup soli za osvrtanje unatrag",
+        "Progutana zemljom s blagom",
+        "Udario ga grom jer je zahtijevao da vidi Alaha"
+      ],
+      "answer": "Ponovno ujedinjena s mojim dojenčetom kako bih ga dojila u faraonovoj palači"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

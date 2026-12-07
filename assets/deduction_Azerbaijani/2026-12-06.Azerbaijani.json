@@ -1,0 +1,61 @@
+{
+  "title": "Cərəyana Əmanət Edilən Beşik",
+  "intro": "Hər yeni doğulmuş körpənin fəryadı təhlükəyə səbəb ola biləcəyi fərman və qorxu ilə əhatə olunmuş bir şəhəri təsəvvür edin. Bir sadiq insana həm qorxulu, həm də incə bir ilham gəlir: ən qiymətli əmanəti qüdrətli bir çayın axmasına qoymaq. Bu kiçik gəmini heç bir ordu qorumur, yalnız Uca Tanrının azad edilən şeyin geri qayıdacağına dair bir vədi var.",
+  "clues": [
+    "Mən elə bir dövrdə yaşayırdım ki, bir tiran yeni doğulmuş körpələrin tutulub öldürülməsini əmr etmişdi və evlərimiz qorxu ilə dolmuşdu.",
+    "Allahdan körpəmi əmizdirmək və əgər körpə üçün qorxursam, onu çaya atıb kədərlənməmək üçün xüsusi bir ilham aldım.",
+    "Körpəmi sandığa qoyub çaya atdım. Allahın uşağı mənə qaytaracağına dair vədinə etibar etdim.",
+    "Digər uşağımı da uzaqdan izləməyə göndərdim ki, sandığın aqibətini görsün.",
+    "Qəlbim kədərdən boşaldı və əgər Allah qəlbimi imanla gücləndirməsəydi, az qala baş verənləri danışacaqdım.",
+    "Uşaq bütün digər dayələri rədd etdikdən sonra Allah vədini yerinə yetirərək, uşağı sarayda əmizdirə bilməyim üçün uşağımı yanıma qaytardı."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "İmranın həyat yoldaşı",
+        "Musanın anası",
+        "İsanın anası Məryəm",
+        "Fironun arvadı (Asiya)",
+        "Züleyxa, Əl-Əzizin həyat yoldaşı"
+      ],
+      "answer": "Musanın anası"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Bir tiranla kimin həyat və ölüm verdiyi barədə mübahisə",
+        "Daşqından əvvəl böyük bir gəmi tikmək",
+        "Bütləri qırdığı üçün alovlu oda atılmaq",
+        "İlahi ilhamla körpəmi çaya atmaq",
+        "Dənizdə böyük bir balığın udması"
+      ],
+      "answer": "İlahi ilhamla körpəmi çaya atmaq"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Məkkədəki Zəmzəm Quyusu",
+        "Əl-Yəmm / Nil çayı",
+        "Müqəddəs Tuva Vadisi",
+        "Gəminin dayandığı Cudi dağı",
+        "Hira Mağarası"
+      ],
+      "answer": "Əl-Yəmm / Nil çayı"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Fironun ordusu ilə birlikdə dənizdə boğuldu",
+        "Fironun sarayında əmizdirmək üçün körpəmlə yenidən görüşdüm",
+        "Geriyə baxmaq üçün duz sütununa çevrildi",
+        "Xəzinələrlə yer üzü tərəfindən udulmuş",
+        "Allahı görmək istədiyinə görə ildırım vurdu"
+      ],
+      "answer": "Fironun sarayında əmizdirmək üçün körpəmlə yenidən görüşdüm"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

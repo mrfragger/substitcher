@@ -1,0 +1,61 @@
+{
+  "title": "Az áramlatnak bízott bölcső",
+  "intro": "Képzelj el egy várost, amelyet rendeletek és rettegés szorítanak, ahol minden újszülött sírás veszélyt jelenthet. Egyetlen hűséges lélekhez érkezik egy félelmetes és gyengéd sugallat: a legdrágább bizalmat egy hatalmas folyó sodrába helyezni. Nem hadsereg őrzi ezt az apró hajót, csak a Magasságos ígérete, hogy ami elszabadul, az visszatér.",
+  "clues": [
+    "Abban az időben éltem, amikor egy zsarnok elkobozta és megölte az újszülötteket, és félelem töltötte be otthonainkat.",
+    "Különleges sugalmat kaptam Allahtól, hogy szoptassam a csecsemőmet, és ha félek a gyermekért, dobjam a folyóba, és ne bánkódjak.",
+    "Betettem a babámat egy ládába, és a folyóba dobtam, bízva Allah ígéretében, hogy visszaadja nekem a gyermeket.",
+    "Elküldtem a másik gyerekemet, hogy kövessen és távolról figyelje, mi történik a mellkassal.",
+    "A szívem kiürült a bánattól, és majdnem felfedtem, mi történt, ha Allah nem erősítette volna meg a szívemet a hitben.",
+    "Allah visszahozta hozzám a csecsemőmet, hogy a palotában szoptathassam, miután a gyermek minden más dajkát visszautasított, teljesítve ezzel az ígéretét."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Imrán felesége",
+        "Mózes anyja",
+        "Maryam, Isa anyja",
+        "A fáraó felesége (Asija)",
+        "Zulaykha, Al-Aziz felesége"
+      ],
+      "answer": "Mózes anyja"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Egy zsarnokkal vitatkozni arról, hogy ki adja az életet és a halált",
+        "Egy hatalmas bárka építése az özönvíz előtt",
+        "Lángoló tűzbe vetve bálványok összetöréséért",
+        "Isteni ihlet által a folyóba vetve csecsemőmet",
+        "Egy nagy hal lenyelte a tengerben"
+      ],
+      "answer": "Isteni ihlet által a folyóba vetve csecsemőmet"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "A Zamzam kútja Mekkában",
+        "A folyó (Al-Yamm / A Nílus)",
+        "A Tuwa szent völgye",
+        "A Judi-hegy, ahol a Frigyláda nyugodott",
+        "A Hira-barlang"
+      ],
+      "answer": "A folyó (Al-Yamm / A Nílus)"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "A fáraó seregével együtt a tengerbe fulladt",
+        "Újra találkoztam a csecsemőmmel, hogy dajkáljam a fáraó palotájában",
+        "Sóoszloppá alakult át, hogy visszatekinthessünk",
+        "A föld kincsekkel nyelte el",
+        "Villámcsapás csapott rá, mert Allah látását követelte"
+      ],
+      "answer": "Újra találkoztam a csecsemőmmel, hogy dajkáljam a fáraó palotájában"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

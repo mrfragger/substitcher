@@ -1,0 +1,61 @@
+{
+  "title": "Korronteari utzitako sehaska",
+  "intro": "Imajinatu dekretu eta izuak jotako hiri bat, non jaioberri bakoitzak arriskua ekar dezakeen. Arima leial bati inspirazio beldurgarria eta samurra datorkio: ibai ahaltsu baten jarioan konfiantza preziatuena jartzea. Ez dago armadarik ontzi txiki hau zaintzen duenik, Goi-Goikoaren promesa bat baizik, askatzen dena itzuliko dela.",
+  "clues": [
+    "Tirano batek jaioberriak bahitu eta hiltzeko agindu zuen garaian bizi izan nintzen, eta beldurrak bete zituen gure etxeak.",
+    "Ala-rengandik inspirazio berezi bat jaso nuen nire haurra titia emateko, eta haurragatik beldur banintz, ibaira botatzeko eta ez atsekabetzeko.",
+    "Nire haurra kutxa batean sartu eta ibaira bota nuen, Alaren promesan konfiantza izanik, haurra itzuliko zidala esanez.",
+    "Beste haurra bidali nuen urrutitik jarraitzera eta bularrari zer gertatuko zitzaion ikusteko.",
+    "Bihotza hustu zitzaidan atsekabeaz eta ia gertatutakoa agerian utzi nuen, Alak-ek fedean nire bihotza indartu ez balu.",
+    "Alak nire haurra itzuli zidan jauregian bertan titia eman ahal izateko, haurrak beste titi guztiei uko egin ondoren, bere promesa betez."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Imranen emaztea.",
+        "Musaren ama.",
+        "Maryam, Isaren ama",
+        "Faraoiaren emaztea (Asiya)",
+        "Zulaykha, Al-Azizen emaztea"
+      ],
+      "answer": "Musaren ama."
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Bizitza eta heriotza nork ematen dituen eztabaidatzen tirano batekin",
+        "Uholdearen aurretik arka handi bat eraikitzen",
+        "Idoloak hausteagatik su bizian botata izatea",
+        "Jainkozko inspirazioz nire haurra ibaira botatzea",
+        "Itsasoko arrain handi batek irentsi izana"
+      ],
+      "answer": "Jainkozko inspirazioz nire haurra ibaira botatzea"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Zamzam-en putzua Mekan",
+        "Nilo ibaia (Al-Yamm)",
+        "Tuwako Haran Sakratua",
+        "Judi mendia, non Arka atseden hartu zuen",
+        "Hirako kobazuloa."
+      ],
+      "answer": "Nilo ibaia (Al-Yamm)"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Faraoiaren armadarekin itsasoan itota",
+        "Faraoiaren jauregian nire haurtxoarekin elkartu nintzen titia emateko",
+        "Atzera begiratzeko gatz-zutabe bihurtuta",
+        "Lurrak altxorrez irentsia",
+        "Ala ikusteko eskatzeagatik tximista batek jota"
+      ],
+      "answer": "Faraoiaren jauregian nire haurtxoarekin elkartu nintzen titia emateko"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

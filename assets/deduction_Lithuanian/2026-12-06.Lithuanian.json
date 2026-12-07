@@ -1,0 +1,61 @@
+{
+  "title": "Lopšys, patikėtas srovei",
+  "intro": "Įsivaizduokite miestą, apimtą nuosprendžio ir baimės, kur kiekvienas naujagimio verksmas gali kelti pavojų. Vienai ištikimai sielai ateina įkvėpimas, kartu ir bauginantis, ir švelnus: brangiausią savo turtą patikėti galingos upės tėkmei. Šio mažyčio laivo nesaugo jokia armija, tik Aukščiausiojo pažadas, kad tai, kas paleista, sugrįš.",
+  "clues": [
+    "Gyvenau tuo metu, kai tironas įsakė konfiskuoti ir nužudyti naujagimius, ir mūsų namus užpildė baimė.",
+    "Gavau ypatingą Alacho įkvėpimą žindyti savo kūdikį ir, jei bijočiau dėl vaiko, įmesti jį į upę ir neliūdėti.",
+    "Įdėjau savo kūdikį į skrynią ir įmečiau į upę, pasitikėdamas Alacho pažadu, kad Jis grąžins man vaiką.",
+    "Kitą vaiką pasiunčiau sekti paskui mane ir stebėti iš tolo, kas nutiks krūtinei.",
+    "Mano širdis ištuštėjo iš sielvarto ir aš beveik prisipažinau, kas nutiko, jei Alachas nebūtų sustiprinęs mano širdies tikėjime.",
+    "Alachas grąžino man mano kūdikį, kad galėčiau jį maitinti rūmuose, vaikui atsisakius visų kitų maitintojų, taip ištesėdamas Jo pažadą."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Imrano žmona",
+        "Musos motina",
+        "Maryam, Isos motina",
+        "Faraono žmona (Asija)",
+        "Zulaykha, Al-Azizo žmona"
+      ],
+      "answer": "Musos motina"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Ginčas su tironu apie tai, kas suteikia gyvybę ir mirtį",
+        "Didžiojo laivo statyba prieš tvaną",
+        "Įmestas į liepsnojančią ugnį už stabų sudaužymą",
+        "Įmetus mano kūdikį į upę dievišku įkvėpimu",
+        "Būti prarytam didelės žuvies jūroje"
+      ],
+      "answer": "Įmetus mano kūdikį į upę dievišku įkvėpimu"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Zamzamo šulinys Mekoje",
+        "Upė (Al-Yamm / Nilas)",
+        "Šventasis Tuvos slėnis",
+        "Judi kalnas, kur ilsėjosi Arka",
+        "Hiros urvas"
+      ],
+      "answer": "Upė (Al-Yamm / Nilas)"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Nuskendo jūroje su faraono armija",
+        "Vėl susitikau su savo kūdikiu, kad galėčiau maitinti jį faraono rūmuose",
+        "Virto druskos stulpu, kad būtų galima atsigręžti atgal",
+        "Praryta žemės lobių",
+        "Trenkė žaibas už tai, kad reikalavo pamatyti Alachą"
+      ],
+      "answer": "Vėl susitikau su savo kūdikiu, kad galėčiau maitinti jį faraono rūmuose"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Ikiraro cyahawe umuyoboro w'amazi",
+  "intro": "Tekereza umujyi ugizwe n'amategeko n'ubwoba, aho buri mwana urira yashoboraga guteza akaga. Ku muntu umwe wizerwa haza umwuka uteye ubwoba kandi wuzuye ubugwaneza: gushyira icyizere cy'agaciro mu mugezi munini. Nta ngabo zirinda ubu bwato buto, ahubwo ni isezerano riturutse ku Isumbabyose ry'uko icyo cyarekuwe kizagaruka.",
+  "clues": [
+    "Nabayeho mu gihe umunyagitugu yategetse ko abana bavutse bafatwa bakicwa, kandi ubwoba bwari bwuzuye mu ngo zacu.",
+    "Nahawe umwuka wihariye n'Imana wo konsa umwana wanjye, kandi niba natinya ko umwana yajugunywa mu ruzi ntagahinda.",
+    "Nashyize umwana wanjye mu gasanduku maze ndamujugunya mu ruzi, nizeye isezerano rya Allah ry'uko azansubiza umwana.",
+    "Nohereje undi mwana wanjye ngo amukurikire kandi arebe kure kugira ngo arebe uko byagenda ku gituza.",
+    "Umutima wanjye wabaye ubusa kubera agahinda, hafi yo guhishura ibyabaye, iyo Allah atakomeza umutima wanjye mu kwizera.",
+    "Imana yansubije umwana wanjye kugira ngo nongere umwana mu ngoro ubwayo, nyuma y'uko umwana yanze abandi baforomo bose, asohoza isezerano rye."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndi nde?",
+      "options": [
+        "Umugore wa Imran",
+        "Nyina wa Musa",
+        "Mariyamu, Nyina wa Isa",
+        "Umugore wa Farawo (Asiya)",
+        "Zulaykha, Umugore wa Al-Aziz"
+      ],
+      "answer": "Nyina wa Musa"
+    },
+    "trial": {
+      "label": "Igeragezwa/Ikibazo",
+      "options": [
+        "Kujya impaka ku munyagitugu ku byerekeye utanga ubuzima n'urupfu",
+        "Kubaka ubwato bunini mbere y'umwuzure",
+        "Gutabwa mu muriro ugurumana kubera kumenagura ibishushanyo",
+        "Guta umwana wanjye mu ruzi mbifashijwemo n'Imana",
+        "Kumirwa n'ifi nini mu nyanja"
+      ],
+      "answer": "Guta umwana wanjye mu ruzi mbifashijwemo n'Imana"
+    },
+    "location": {
+      "label": "Ikintu cy'ingenzi",
+      "options": [
+        "Iriba rya Zamzam muri Makkah",
+        "Uruzi (Al-Yamm / Nili)",
+        "Ikibaya Gitagatifu cya Tuwa",
+        "Umusozi wa Judi aho Isanduku yahagaze",
+        "Ubuvumo bwa Hira"
+      ],
+      "answer": "Uruzi (Al-Yamm / Nili)"
+    },
+    "outcome": {
+      "label": "Ibisubizo",
+      "options": [
+        "Yarohamye mu nyanja hamwe n'ingabo za Farawo",
+        "Nasubiye kubonana n'uruhinja rwanjye kugira ngo twongerere mu ngoro ya Farawo",
+        "Yahinduwe nk'inkingi y'umunyu kugira ngo usubize amaso inyuma",
+        "Isi yamizwe n'ubutunzi bwayo",
+        "Yakubiswe n'inkuba kubera gusaba kubona Imana"
+      ],
+      "answer": "Nasubiye kubonana n'uruhinja rwanjye kugira ngo twongerere mu ngoro ya Farawo"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

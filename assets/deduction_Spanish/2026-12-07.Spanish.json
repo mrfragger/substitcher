@@ -1,0 +1,61 @@
+{
+  "title": "Las casas talladas y el signo sagrado",
+  "intro": "Imaginen un valle donde los acantilados se transformaron en viviendas seguras y la prosperidad generó orgullo. A esta comunidad llegó un profeta con una señal viviente de Alá, una prueba de obediencia y gratitud. Lo que siguió permanece como una advertencia grabada en la memoria de todos los que reflexionan.",
+  "clues": [
+    "Éramos una comunidad dotada de habilidad y abundancia, y labramos hogares seguros en las montañas.",
+    "Se nos envió un profeta de entre nosotros, Salih, que nos llamó a adorar solo a Allah.",
+    "Exigimos una señal para probar su veracidad, y Alá envió una camella como prueba irrefutable.",
+    "Se nos ordenó dejarla beber a su ritmo y no hacerle daño.",
+    "Desobedecimos la orden y la inmovilizamos, jactándonos de nuestra rebeldía a pesar de la advertencia.",
+    "Nos sorprendió la poderosa ráfaga, y al amanecer yacíamos sin vida en nuestras casas."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quiénes somos?",
+      "options": [
+        "El pueblo de Thamud",
+        "El pueblo de Nuh",
+        "El pueblo de Madyan",
+        "El pueblo de Saba",
+        "La gente de Tubba"
+      ],
+      "answer": "El pueblo de Thamud"
+    },
+    "trial": {
+      "label": "¿Cuál fue nuestra gran prueba?",
+      "options": [
+        "Matar a los mensajeros enviados al pueblo de Ya-Sin.",
+        "Exigiendo maná y codornices en el desierto",
+        "Negarse a entrar en Tierra Santa por miedo",
+        "Adorar al becerro de oro en ausencia de Musa",
+        "Honrar a la camella de Alá como señal"
+      ],
+      "answer": "Honrar a la camella de Alá como señal"
+    },
+    "location": {
+      "label": "¿Cuál fue nuestra señal clave?",
+      "options": [
+        "La camella de Alá",
+        "El maná enviado del cielo",
+        "El ternero hecho de adornos",
+        "El Arca de Noé",
+        "El fuego se vuelve fresco y seguro."
+      ],
+      "answer": "La camella de Alá"
+    },
+    "outcome": {
+      "label": "¿Cuál fue nuestro resultado final?",
+      "options": [
+        "Transformados en monos por quebrantar el sábado.",
+        "Destruido por piedras de arcilla cocida del cielo",
+        "Se ahogó en el mar mientras perseguía a Musa.",
+        "Arrastrado por un viento violento y helado",
+        "Destruido por la poderosa explosión por rebeldía."
+      ],
+      "answer": "Destruido por la poderosa explosión por rebeldía."
+    }
+  },
+  "verseRef": "41:17",
+  "arabic": "وَأَمَّا ثَمُودُ فَهَدَيْنَـٰهُمْ فَٱسْتَحَبُّوا۟ ٱلْعَمَىٰ عَلَى ٱلْهُدَىٰ فَأَخَذَتْهُمْ صَـٰعِقَةُ ٱلْعَذَابِ ٱلْهُونِ بِمَا كَانُوا۟ يَكْسِبُونَ",
+  "verse": "And as for Thamūd, We guided them, but they preferred blindness over guidance, so the thunderbolt of humiliating punishment seized them for what they used to earn. (41:17)"
+}

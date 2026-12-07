@@ -1,0 +1,61 @@
+{
+  "title": "Kolébka svěřená proudu",
+  "intro": "Představte si město sevřené nařízeními a hrůzou, kde každý novorozený pláč může přivolat nebezpečí. K jedné věrné duši přichází inspirace děsivá i něžná zároveň: vložit tu nejcennější důvěru do proudu mocné řeky. Žádná armáda nestřeží tuto malou loď, pouze slib Nejvyššího, že to, co je vypuštěno, se vrátí.",
+  "clues": [
+    "Žil jsem v době, kdy tyran nařídil, aby novorozenci byli chyceni a zabiti, a naše domovy naplňoval strach.",
+    "Dostala jsem od Alláha zvláštní inspiraci, abych kojila své dítě, a pokud bych se o dítě bála, abych ho hodila do řeky a netruchlila.",
+    "Vložila jsem své dítě do truhly a hodila ho do řeky, důvěřujíc Alláhovu slibu, že mi dítě vrátí.",
+    "Poslala jsem své druhé dítě, aby to sledovalo zpovzdálí a sledovalo, co se bude dít s hrudníkem.",
+    "Mé srdce se vyprázdnilo zármutkem a málem jsem prozradil, co se stalo, kdyby Alláh neposílil mé srdce ve víře.",
+    "Alláh mi přivedl zpět mé dítě, abych ho mohla kojit v samotném paláci poté, co dítě odmítlo všechny ostatní kojné, a splnil tak svůj slib."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Imranova manželka",
+        "Matka Musy",
+        "Maryam, matka Isy",
+        "Faraonova manželka (Asija)",
+        "Zulajcha, manželka Al-Azíze"
+      ],
+      "answer": "Matka Musy"
+    },
+    "trial": {
+      "label": "Zkušební verze/událost",
+      "options": [
+        "Debata s tyranem o tom, kdo dává život a smrt",
+        "Stavba velké archy před potopou",
+        "Být uvržen do planoucího ohně za rozbití modl",
+        "Z božského vnuknutí vrhám své dítě do řeky",
+        "Být spolknut velkou rybou v moři"
+      ],
+      "answer": "Z božského vnuknutí vrhám své dítě do řeky"
+    },
+    "location": {
+      "label": "Klíčový prvek",
+      "options": [
+        "Studna Zamzam v Mekce",
+        "Řeka (Al-Yamm / Nil)",
+        "Posvátné údolí Tuwa",
+        "Hora Judi, kde spočívala Archa",
+        "Jeskyně Hira"
+      ],
+      "answer": "Řeka (Al-Yamm / Nil)"
+    },
+    "outcome": {
+      "label": "Výsledek",
+      "options": [
+        "Utopen s faraonovou armádou v moři",
+        "Znovu se setkávám se svým dítětem, abych ho kojila v faraonově paláci",
+        "Proměněn v solný sloup za ohlédnutí zpět",
+        "Pohlceni zemí s poklady",
+        "Zasažen bleskem za to, že požadoval setkání s Alláhem"
+      ],
+      "answer": "Znovu se setkávám se svým dítětem, abych ho kojila v faraonově paláci"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

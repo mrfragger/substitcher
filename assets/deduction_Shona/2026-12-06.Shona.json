@@ -1,0 +1,61 @@
+{
+  "title": "Chidziva Chakapihwa Kuzvinhu Zvazvino",
+  "intro": "Fungidzira guta rakabatwa nemutemo nekutya, uko kuchema kwese kwevacheche kunogona kukoka njodzi. Kumweya mumwe chete wakatendeka kunouya kurudziro inotyisa uye ine unyoro: kuisa chivimbo chakakosha mukuyerera kwerwizi rukuru. Hapana uto rinochengetedza ngarava diki iyi, asi vimbiso inobva kuWekumusoro-soro yekuti zvinosunungurwa zvichadzoka.",
+  "clues": [
+    "Ndakararama panguva iyo mudzvinyiriri akanga arayira kuti vacheche vabatwe uye vaurayiwe, uye kutya kwakazadza misha yedu.",
+    "Ndakawana kurudziro yakakosha kubva kuna Allah yekuyamwisa mwana wangu, uye kana ndaitya mwana, ndaizomukanda murwizi ndisingacheme.",
+    "Ndakaisa mwana wangu mubhokisi ndokumukanda murwizi, ndichivimba nechipikirwa chaAllah chekuti aizondidzorera mwana.",
+    "Ndakatuma mumwe mwana wangu kuti atevere uye atarise ari kure kuti aone zvaizoitika pachipfuva.",
+    "Moyo wangu wakava usina chinhu nekurwadziwa uye ndakapotsa ndazivisa zvakaitika, dai Allah asina kusimbisa moyo wangu mukutenda.",
+    "Allah vakadzosa mwana wangu kwandiri kuti ndikwanise kuyamwisa mwana mumuzinda chaiwo, mushure mekunge mwana aramba vamwe vanamukoti vese, vachizadzisa vimbiso Yavo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Mudzimai waImran",
+        "Amai vaMusa",
+        "Maryam, Amai vaIsa",
+        "Mudzimai waFarao (Asiya)",
+        "Zulaykha, Mudzimai waAl-Aziz"
+      ],
+      "answer": "Amai vaMusa"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Kukakavadzana nedzvinyiriri pamusoro pekuti ndiani anopa hupenyu nerufu",
+        "Kuvaka areka huru mafashamo asati aitika",
+        "Kukandwa mumoto unopfuta nekuda kwekuputsa zvifananidzo",
+        "Kukanda mwana wangu murwizi nekufemerwa naMwari",
+        "Kumedzwa nehove huru mugungwa"
+      ],
+      "answer": "Kukanda mwana wangu murwizi nekufemerwa naMwari"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Tsime reZamzam muMakkah",
+        "Rwizi (Al-Yamm / Nile)",
+        "Mupata Mutsvene weTuwa",
+        "Gomo reJudhi paiva neAreka",
+        "Bako reHira"
+      ],
+      "answer": "Rwizi (Al-Yamm / Nile)"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Akanyura mugungwa nehondo yaFarao",
+        "Ndakasanganazve nemwana wangu mucheche kuti ndiyamwise muimba yaFarao",
+        "Yakashandurwa kuita munyu wekutarisa kumashure",
+        "Yakamedzwa nenyika nepfuma",
+        "Akarohwa nebhanan'ana nekuda kwekuda kuona Allah"
+      ],
+      "answer": "Ndakasanganazve nemwana wangu mucheche kuti ndiyamwise muimba yaFarao"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

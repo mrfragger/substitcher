@@ -1,0 +1,61 @@
+{
+  "title": "Gidaje Masu Sassaka da Alamar Tsarki",
+  "intro": "Ka yi tunanin wani kwari inda aka gina duwatsu zuwa gidaje masu aminci kuma wadata ta kai ga girman kai. Ga wannan al'umma akwai annabi da wata alama mai rai daga Allah, jarabawar biyayya da godiya. Abin da ya biyo baya ya kasance gargaɗi da aka sassaka a cikin tunawa ga duk wanda ya yi tunani.",
+  "clues": [
+    "Mun kasance al'umma mai baiwa da baiwa, kuma mun sassaka gidaje masu tsaro daga tsaunuka.",
+    "An aiko mana da wani annabi daga cikinmu, Salih, yana kiranmu mu bauta wa Allah shi kaɗai.",
+    "Mun nemi wata alama don tabbatar da gaskiyarsa, sai Allah ya aiko da raƙumi a matsayin gwaji bayyananne.",
+    "An umarce mu da mu bar ta ta sha a lokacinta kuma kada mu taɓa ta da wani lahani.",
+    "Mun ƙi bin umarnin muka datse ta, muna alfahari da rashin biyayyarmu duk da gargaɗin.",
+    "Babban busar ta kama mu, kuma da safe muka kwanta a gidajenmu babu rai."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Su waye Mu?",
+      "options": [
+        "Mutanen Samudawa",
+        "Mutanen Nuhu",
+        "Mutanen Madyana",
+        "Mutanen Saba",
+        "Mutanen Tubba"
+      ],
+      "answer": "Mutanen Samudawa"
+    },
+    "trial": {
+      "label": "Menene Babban Jarrabawarmu?",
+      "options": [
+        "Kashe manzannin da aka aika zuwa garin Ya-Sin",
+        "Bukatar manna da makware a cikin daji",
+        "Ƙin shiga Ƙasa Mai Tsarki saboda tsoro",
+        "Bauta wa maraƙin zinare a lokacin da Musa bai",
+        "Girmama raƙumin Allah a matsayin alama"
+      ],
+      "answer": "Girmama raƙumin Allah a matsayin alama"
+    },
+    "location": {
+      "label": "Menene Babban Alamarmu?",
+      "options": [
+        "Raƙumar Allah",
+        "Manna da aka Aiko daga Sama",
+        "Ɗan Maraƙin da aka ƙera daga Kayan Ado",
+        "Jirgin Nuhu",
+        "Wutar Ta Yi Sanyi Kuma Ta Yi Lafiya"
+      ],
+      "answer": "Raƙumar Allah"
+    },
+    "outcome": {
+      "label": "Menene Sakamakonmu na Ƙarshe?",
+      "options": [
+        "An canza shi zuwa birai saboda karya Asabar",
+        "An lalata da duwatsun yumbu da aka gasa daga sama",
+        "An nutsar da shi cikin teku yayin da yake bin Musa",
+        "Iska mai ƙarfi da sanyi ta ɗauke ta",
+        "An halaka shi da babbar iska saboda rashin amincewa"
+      ],
+      "answer": "An halaka shi da babbar iska saboda rashin amincewa"
+    }
+  },
+  "verseRef": "41:17",
+  "arabic": "وَأَمَّا ثَمُودُ فَهَدَيْنَـٰهُمْ فَٱسْتَحَبُّوا۟ ٱلْعَمَىٰ عَلَى ٱلْهُدَىٰ فَأَخَذَتْهُمْ صَـٰعِقَةُ ٱلْعَذَابِ ٱلْهُونِ بِمَا كَانُوا۟ يَكْسِبُونَ",
+  "verse": "And as for Thamūd, We guided them, but they preferred blindness over guidance, so the thunderbolt of humiliating punishment seized them for what they used to earn. (41:17)"
+}

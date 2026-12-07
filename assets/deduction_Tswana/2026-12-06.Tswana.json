@@ -1,0 +1,61 @@
+{
+  "title": "Setlhogo se se Neilweng Motlakase",
+  "intro": "Akanya fela motse o o tletseng taelo le poifo, o mo go one selelo sengwe le sengwe sa lesea le le sa tswang go tsholwa se neng se ka laletsa kotsi. Mo moweng o le mongwe o o ikanyegang go tla tlhotlheletso e e tshosang le e e bonolo: go baya tshepo e e botlhokwa thata mo kelelong ya noka e e maatla. Ga go na mophato ope o o disang sejananyana seno, ke tsholofetso fela e e tswang kwa go Mogodimodimo ya gore se se golotsweng se tla boa.",
+  "clues": [
+    "Ke ne ke tshela ka nako ya fa mmusaesi mongwe a ne a laetse gore masea a a sa tswang go tsholwa a tshwarwe le go bolawa, mme poifo e ne e tletse mo matlong a rona.",
+    "Ke amogetse tlhotlheletso e e kgethegileng go tswa go Allah go amusa lesea la me, mme fa ke ne ke tshaba ngwana, go latlhela ngwana mo nokeng mme ke se ka ka hutsafala.",
+    "Ke ne ka tsenya lesea la me mo sehubeng mme ka le latlhela mo nokeng, ke tshepile tsholofetso ya ga Allah ya gore O tla busetsa ngwana kwa go nna.",
+    "Ke ne ka roma ngwanake yo mongwe gore a latele le go lebelela a le kgakala gore go tlaa diragalang ka sehuba.",
+    "Pelo yame e ne ya nna lolea ka kutlobotlhoko mme ka batla ka senola se se diragetseng, fa Allah a ka bo a sa nonotsha pelo yame mo tumelong.",
+    "Allah o ne a busetsa lesea la me kwa go nna gore ke kgone go amusa ngwana mo ntlong ya segosi ka boyone, morago ga gore ngwana a gane baoki ba bangwe botlhe, a diragatsa tsholofetso ya Gagwe."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Mosadi wa ga Imran",
+        "Mmaagwe Musa",
+        "Maryam, Mmaagwe Isa",
+        "Mosadi wa ga Faro (Asiya)",
+        "Zulaykha, Mosadi wa ga Al-Aziz"
+      ],
+      "answer": "Mmaagwe Musa"
+    },
+    "trial": {
+      "label": "Teko/Tiragalo",
+      "options": [
+        "Go ngangisana le mmusaesi gore ke mang yo o nayang botshelo le loso",
+        "Go aga araka e kgolo pele ga morwalela",
+        "Go latlhelwa mo molelong o o tukang ka ntlha ya go thuba medingwana",
+        "Go latlhela lesea la me mo nokeng ka tlhotlheletso ya bomodimo",
+        "Go mediwa ke tlhapi e kgolo mo lewatleng"
+      ],
+      "answer": "Go latlhela lesea la me mo nokeng ka tlhotlheletso ya bomodimo"
+    },
+    "location": {
+      "label": "Elemente ya Botlhokwa",
+      "options": [
+        "Sediba sa Zamzam kwa Makkah",
+        "Noka (Al-Yamm / Nile)",
+        "Mokgatšha o o Boitshepo wa Tuwa",
+        "Thaba ya Judi kwa Letlole le neng le ikhutsitse gone",
+        "Logaga lwa Hira"
+      ],
+      "answer": "Noka (Al-Yamm / Nile)"
+    },
+    "outcome": {
+      "label": "Botso",
+      "options": [
+        "A nwela le masole a ga Faro mo lewatleng",
+        "Ke kopane gape le lesea la me gore ke le amuse kwa ntlong ya segosi ya ga Faro",
+        "E fetotswe go nna pilara ya letswai la go leba kwa morago",
+        "E meditswe ke lefatshe ka matlotlo",
+        "O iteilwe ke legadima ka ntlha ya go batla go bona Allah"
+      ],
+      "answer": "Ke kopane gape le lesea la me gore ke le amuse kwa ntlong ya segosi ya ga Faro"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

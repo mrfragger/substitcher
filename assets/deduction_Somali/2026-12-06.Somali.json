@@ -1,0 +1,61 @@
+{
+  "title": "Kursiga loo igmaday hadda jira",
+  "intro": "Bal qiyaas magaalo ay ku hareeraysan tahay amar iyo cabsi, halkaas oo qaylo kasta oo dhasha ay khatar ku keeni karto. Hal qof oo aamin ah ayaa u timid dhiirigelin cabsi iyo naxariis leh: in kalsoonida ugu qaalisan la geliyo qulqulka webi weyn. Ciidan ma ilaaliyo markabkan yar, laakiin ballanqaad ka yimid Ilaaha ugu sarreeya oo ah in waxa la sii daayo ay soo laaban doonaan.",
+  "clues": [
+    "Waxaan ku noolaa waqti uu kaligii-taliye amar ku bixiyay in la qabto oo la dilo dhallaanka cusub, cabsina ay ka buuxsantay guryaheenna.",
+    "Waxaan Alle ka helay dhiirigelin gaar ah inaan nuujiyo ilmahayga yar, haddii aan u baqayna ilmaha, inaan ilmaha ku tuuro webiga oo aanan murugoon.",
+    "Ilmahaygii waxaan geliyay sanduuq oo waxaan ku tuuray webiga, anigoo ku kalsoon ballanqaadka Alle ee ah inuu ilmaha ii soo celin doono.",
+    "Waxaan u diray ilmahaygii kale inuu raaco oo uu meel fog ka daawado si uu u arko waxa ku dhici doona laabta.",
+    "Qalbigaygu wuxuu noqday mid madhan oo murugo leh, waxaana ku dhawaaday inaan shaaca ka qaado waxa dhacay, haddii uusan Alle qalbigayga ku xoojin iimaan.",
+    "Ilaahay ayaa ilmahaygii dib iigu soo celiyey si aan ilmaha ugu nuujiyo qasriga laftiisa, ka dib markii ilmuhu diiday dhammaan kalkaaliyayaasha kale, isagoo fulinaya ballanqaadkiisii."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Xaaska Cimraan",
+        "Hooyadii Muuse",
+        "Maryam, Hooyadii Ciise",
+        "Xaaska Fircoon (Asiya)",
+        "Zulaykha, Xaaska Al-Caziiz"
+      ],
+      "answer": "Hooyadii Muuse"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "Ka doodista kaligii taliye cidda nolosha siisa iyo dishaba",
+        "Dhisidda doon weyn ka hor daadka",
+        "In lagu tuuro dab ololaya si loo jebiyo sanamyada",
+        "Ilmahayga oo ku tuuraya webiga iyadoo la adeegsanayo waxyi rabbaani ah",
+        "Kalluun weyn oo badda ku jira oo liqay"
+      ],
+      "answer": "Ilmahayga oo ku tuuraya webiga iyadoo la adeegsanayo waxyi rabbaani ah"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Ceelka Zamzam ee Makkah",
+        "Webiga (Al-Yamm / Webiga Niil)",
+        "Dooxada Barakaysan ee Tuwa",
+        "Buur Judi halkaas oo uu ku nastay Sanduuqii",
+        "Godka Hira"
+      ],
+      "answer": "Webiga (Al-Yamm / Webiga Niil)"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Iyadoo ciidankii Fircoon ay badda ku qarqiyeen",
+        "Waxaan dib ula midoobay ilmahayga si aan u nuujiyo qasriga Fircoon",
+        "Waxaa loo beddelay tiir cusbo ah si dib loogu eego",
+        "Dhulku wuxuu liqay khasnado",
+        "Waxaa ku dhacay onkod isagoo dalbanaya inuu arko Allah"
+      ],
+      "answer": "Waxaan dib ula midoobay ilmahayga si aan u nuujiyo qasriga Fircoon"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

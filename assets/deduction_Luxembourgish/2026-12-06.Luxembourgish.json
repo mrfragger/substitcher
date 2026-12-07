@@ -1,0 +1,61 @@
+{
+  "title": "D'Wieg, déi der Stroumung uvertraut gouf",
+  "intro": "Stellt Iech eng Stad vir, déi vun Dekret a Schrecken agefaange gëtt, wou all neigebuerene Schrei Gefor kéint ausléisen. Eng trei Séil kritt eng Inspiratioun, déi souwuel erschreckend wéi och zäertlech ass: dem Floss vun engem mächtege Floss dat wäertvollst Vertrauen ze leeën. Keng Arméi bewaacht dëst klengt Schëff, nëmmen e Versprieche vum Allerhéchsten, datt dat, wat fräigelooss gëtt, zréckkënnt.",
+  "clues": [
+    "Ech hunn zu enger Zäit gelieft, wou en Tyrann den Uerder ginn hat, Neigebueren ze entféieren an ëmzebréngen, an Angscht huet eis Haiser gefëllt.",
+    "Ech krut eng speziell Inspiratioun vun Allah, mäi Puppelchen ze stëllen, a wann ech Angscht ëm d'Kand hätt, et an de Floss ze geheien an net ze traueren.",
+    "Ech hunn mäi Puppelchen an eng Këscht geluecht an an de Floss gehäit, a vertraut op Allahs Verspriechen, datt Hie mir d'Kand zréckginn géif.",
+    "Ech hunn mäin anert Kand geschéckt, fir him nozekommen a vun der Distanz ze kucken, wat mat der Broscht geschéie géif.",
+    "Mäin Häerz ass vir Trauer eidel ginn an ech hunn bal verroden, wat geschitt war, wann Allah mäin Häerz net am Glawen gestäerkt hätt.",
+    "Allah huet mäi Puppelchen zréck bei mech bruecht, fir datt ech et am Palais selwer kéint stëllen, nodeems d'Kand all aner Stëllen refuséiert huet an domat säi Versprieche erfëllt huet."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "D'Fra vum Imran",
+        "D'Mamm vum Musa",
+        "Maryam, Mamm vum Isa",
+        "D'Fra vum Pharao (Asiya)",
+        "Zulaykha, Fra vum Al-Aziz"
+      ],
+      "answer": "D'Mamm vum Musa"
+    },
+    "trial": {
+      "label": "Prozess/Evenement",
+      "options": [
+        "Debattéiert mat engem Tyrann doriwwer, wien Liewen an Doud gëtt",
+        "Eng grouss Ark virun der Iwwerschwemmung bauen",
+        "An e flammend Feier gehäit ginn, well een Idolen zerstéiert huet",
+        "Mäi Puppelchen duerch göttlech Inspiratioun an de Floss geheien",
+        "Vun engem grousse Fësch am Mier verschléckt ginn"
+      ],
+      "answer": "Mäi Puppelchen duerch göttlech Inspiratioun an de Floss geheien"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "De Brunn vum Zamzam zu Mekka",
+        "De Floss (Al-Yamm / Den Nil)",
+        "Dat Hellegt Dall vun Tuwa",
+        "De Bierg Judi, wou d'Ark gerout huet",
+        "D'Höhl vun Hira"
+      ],
+      "answer": "De Floss (Al-Yamm / Den Nil)"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Mat der Arméi vum Pharao am Mier erdronk",
+        "Mat mengem Puppelchen erëm vereenegt fir am Palais vum Pharao ze stëllen",
+        "An eng Salzsaile fir zeréckzekucken transforméiert",
+        "Vun der Äerd mat Schätz verschléckt",
+        "Vun engem Donnerschlag getraff, well hien Allah wollt gesinn"
+      ],
+      "answer": "Mat mengem Puppelchen erëm vereenegt fir am Palais vum Pharao ze stëllen"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

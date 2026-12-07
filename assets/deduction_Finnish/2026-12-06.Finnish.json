@@ -1,0 +1,61 @@
+{
+  "title": "Virralle uskottu kehto",
+  "intro": "Kuvittele kaupunki, jota säädökset ja kauhu puristavat, jossa jokainen vastasyntyneen itku voi tuoda mukanaan vaaran. Yhdelle uskolliselle sielulle tulee sekä pelottava että herkkä inspiraatio: asettaa kallisarvoisin luottamuksensa mahtavan joen virtaukseen. Tätä pientä alusta ei vartioi armeija, vain Korkeimman lupaus siitä, että se, mikä on vapautettu, palaa.",
+  "clues": [
+    "Elin aikana, jolloin tyranni oli määrännyt vastasyntyneet takavarikoitavaksi ja tapettavaksi, ja pelko täytti kotimme.",
+    "Sain Allahilta erityisen kehotuksen imettää pienokaistani ja jos pelkäsin lapsen puolesta, heittää hänet jokeen surressani.",
+    "Laitoin vauvani arkkuun ja heitin sen jokeen luottaen Allahin lupaukseen, että Hän palauttaisi lapsen minulle.",
+    "Lähetin toisen lapseni seuraamaan ja katsomaan kaukaa, mitä rinnalle tapahtuisi.",
+    "Sydämeni tyhjeni surusta ja melkein paljastin, mitä oli tapahtunut, ellei Allah olisi vahvistanut sydäntäni uskossa.",
+    "Allah toi pienokaiseni takaisin luokseni, jotta voisin imettää häntä palatsissa sen jälkeen, kun lapsi oli kieltäytynyt kaikista muista imettäjistä, täyttäen näin Hänen lupauksensa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Imranin vaimo",
+        "Musan äiti",
+        "Maryam, Isan äiti",
+        "Faaraon vaimo (Asiya)",
+        "Zulaykha, Al-Azizin vaimo"
+      ],
+      "answer": "Musan äiti"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Väittelyä tyrannin kanssa siitä, kuka antaa elämän ja kuoleman",
+        "Suuren arkin rakentaminen ennen vedenpaisumusta",
+        "Heitetään liekehtivään tuleen epäjumalien murskaamisen vuoksi",
+        "Heittäen vauvani jokeen jumalallisesta inspiraatiosta",
+        "Suuren kalan nielaisu meressä"
+      ],
+      "answer": "Heittäen vauvani jokeen jumalallisesta inspiraatiosta"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Zamzamin kaivo Mekassa",
+        "Joki (Al-Yamm / Niili)",
+        "Tuwan pyhä laakso",
+        "Judi-vuori, jolla arkki lepäsi",
+        "Hiran luola"
+      ],
+      "answer": "Joki (Al-Yamm / Niili)"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Hukkui faaraon armeijan kanssa mereen",
+        "Jälleenyhdistynyt vauvani kanssa imettämiseen faaraon palatsissa",
+        "Muuttunut suolapatsaaksi taaksepäin katsomista varten",
+        "Maan nielaisema aarteineen",
+        "Salama iski, koska hän vaati nähdä Allahin"
+      ],
+      "answer": "Jälleenyhdistynyt vauvani kanssa imettämiseen faaraon palatsissa"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

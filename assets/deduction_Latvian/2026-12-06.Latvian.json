@@ -1,0 +1,61 @@
+{
+  "title": "Šūpulis, kas uzticēts straumei",
+  "intro": "Iztēlojieties pilsētu, ko pārņem bailes un baiļu pilns, kur katrs jaundzimušā kliedziens varētu nest briesmas. Vienai uzticīgai dvēselei rodas gan biedējoša, gan maiga iedvesma: uzticēt visdārgāko uzticību varenas upes plūdumam. Šo mazo kuģi nesargā armija, tikai Visaugstākā solījums, ka atbrīvotais atgriezīsies.",
+  "clues": [
+    "Es dzīvoju laikā, kad tirāns bija pavēlējis atņemt un nogalināt jaundzimušos, un mūsu mājas piepildīja bailes.",
+    "Es saņēmu īpašu iedvesmu no Allāha zīdīt savu zīdaini un, ja baidījos par bērnu, iemest bērnu upē un neskumt.",
+    "Es ievietoju savu bērnu lādē un iemetu to upē, paļaujoties uz Allāha solījumu, ka Viņš man atdos bērnu.",
+    "Es aizsūtīju savu otru bērnu sekot līdzi un no attāluma vērot, kas notiks ar krūtīm.",
+    "Mana sirds kļuva tukša no bēdām, un es gandrīz atklāju notikušo, ja vien Allāhs nebūtu stiprinājis manu sirdi ticībā.",
+    "Allāhs atdeva manu zīdaini atpakaļ pie manis, lai es varētu viņu zīdīt pilī, pēc tam, kad bērns atteicās no visām citām zīdītājām, tā piepildot Viņa solījumu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Imrana sieva",
+        "Musas māte",
+        "Marija, Īsas māte",
+        "Faraona sieva (Asija)",
+        "Zulaikha, Al-Aziza sieva"
+      ],
+      "answer": "Musas māte"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Debatējot ar tirānu par to, kurš dod dzīvību un nāvi",
+        "Liela šķirsta būvniecība pirms plūdiem",
+        "Iemests liesmojošā ugunī par elku sagraušanu",
+        "Dievišķas iedvesmas vadīts, iemetot savu zīdaini upē",
+        "Lielas zivs norīšana jūrā"
+      ],
+      "answer": "Dievišķas iedvesmas vadīts, iemetot savu zīdaini upē"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Zamzama aka Mekā",
+        "Upe (Al-Yamm / Nīla)",
+        "Tuvas svētā ieleja",
+        "Džūdija kalns, kur atradās šķirsts",
+        "Hiras ala"
+      ],
+      "answer": "Upe (Al-Yamm / Nīla)"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Noslīka jūrā kopā ar faraona armiju",
+        "Atkal satiku savu zīdaini, lai zīdītu faraona pilī",
+        "Pārveidots sāls stabā, lai atskatītos atpakaļ",
+        "Zeme aprijusi dārgumus",
+        "Zibens spēriens par pieprasījumu redzēt Allāhu"
+      ],
+      "answer": "Atkal satiku savu zīdaini, lai zīdītu faraona pilī"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

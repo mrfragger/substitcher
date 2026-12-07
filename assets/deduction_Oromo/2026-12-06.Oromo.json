@@ -1,0 +1,61 @@
+{
+  "title": "Cradle Kaarentiif Imaanaa Kenname",
+  "intro": "Magaalaa labsii fi sodaadhaan qabamtee fi iyyi reefuu dhalate hundi balaa affeeruu dandaʼu yaadi. Lubbuu amanamtuu tokkoof kaka’umsi sodaachisaa fi lallaafaan ni dhufa: imaanaa hunda caalaa gatii guddaa qabu dhangala’aa laga jabaa tokkoo keessa kaa’uudha. Waraanni doonii xinnoo kana hin eegu, wanti gadhiifamu akka deebiʼu waadaa isa hunda caalaa ol aanaa irraa gale qofa.",
+  "clues": [
+    "Yeroo abbaan irree tokko daa’imman reefuu dhalatan akka qabamanii fi ajjeefaman ajajee fi sodaan mana keenya guute keessa jiraadhe.",
+    "Daa’ima koo hoosisuuf, daa’imaaf yoo sodaadhes daa’ima sana lagatti darbadhee akkan hin gaddineef Rabbiin irraa kaka’umsa addaa argadhe.",
+    "Waadaa Rabbiin mucaa naaf deebisa jedhee naaf kenne amanadhee daa'ima koo garaa keessa kaa'ee lagatti darbadhe.",
+    "Mucaa koo isa kaan garaan maal akka ta'u akka hordofu fi fagoo irraa akka ilaalu erge.",
+    "Onneen koo gaddaan duwwaa ta’ee waan ta’e ibsuuf jedhe, osoo Rabbiin qalbii koo iimaanaan hin jabeessine ta’ee.",
+    "Rabbiin daa’ima koo natti deebisee akkan daa’ima sana masaraa mootummaa keessatti hoosisuuf, erga mucaan sun narsoota biroo hunda didee, waadaa Isaa raawwatee booda."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ani Eenyu?",
+      "options": [
+        "Haadha warraa Imraan",
+        "Haadha Muusaa",
+        "Maariyaam, Haadha Isa",
+        "Haadha manaa Fara'oon (Asiya) .",
+        "Zulaykha, Haadha warraa Al-Aziiz"
+      ],
+      "answer": "Haadha Muusaa"
+    },
+    "trial": {
+      "label": "Yaali/Taatee",
+      "options": [
+        "Jireenyaa fi du'a eenyutu kenna jechuun abbaa irree falmuu",
+        "Bishaan bishaanii dura doonii guddaa ijaaruu",
+        "Waaqolii tolfamoo cabsuuf ibidda boba’aa keessatti darbatamuu",
+        "Daa'ima koo kaka'umsa waaqaatiin lagatti darbachuu",
+        "Qurxummii guddaa galaana keessatti liqimfamuu"
+      ],
+      "answer": "Daa'ima koo kaka'umsa waaqaatiin lagatti darbachuu"
+    },
+    "location": {
+      "label": "Qaama Ijoo",
+      "options": [
+        "Boolla Zamzam Makkaa",
+        "Laga (Al-Yamm / Laga Abbayyaa) .",
+        "Gammoojjii Qulqulluu Tuwaa",
+        "Tulluu Juudii bakka Taabotni itti boqote",
+        "Holqa Hiraa"
+      ],
+      "answer": "Laga (Al-Yamm / Laga Abbayyaa) ."
+    },
+    "outcome": {
+      "label": "Bu'aa",
+      "options": [
+        "Waraana Fara'oon waliin galaana keessatti liqimfame",
+        "Daa'ima koo waliin deebi'ee masaraa Fara'oon keessatti hoosisuuf walitti makame",
+        "Duuba ilaaluuf gara utubaa soogiddaatti jijjiirame",
+        "Qabeenyaan lafaan liqimfame",
+        "Rabbiin arguuf gaafachuu isheetiin qilleensi rukutame"
+      ],
+      "answer": "Daa'ima koo waliin deebi'ee masaraa Fara'oon keessatti hoosisuuf walitti makame"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

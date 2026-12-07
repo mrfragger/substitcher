@@ -1,0 +1,61 @@
+{
+  "title": "Cradle Ekwasiddwa Current",
+  "intro": "Kuba akafaananyi ku kibuga ekikutte ekiragiro n’entiisa, nga buli mwana omuwere akaaba ayinza okuyita akabi. Ku mmeeme emu omwesigwa ejja okubudaabudibwa okutiisa era okugonvu: okuteeka obwesige obusinga okuba obw’omuwendo mu kukulukuta kw’omugga ogw’amaanyi. Tewali ggye likuuma lyato lino ettono, kyokka kisuubizo okuva eri Ali Waggulu Ennyo nti ebyo ebifulumizibwa bijja kudda.",
+  "clues": [
+    "Nnali mu kiseera ng’omutyobooli alagidde abaana abaakazaalibwa okukwatibwa battibwe, era okutya ne kujjula amaka gaffe.",
+    "Nafuna okubudaabudibwa okw’enjawulo okuva ewa Allah okuyonsa omwana wange omuwere, era bwe mba nga ntya olw’omwana, okusuula omwana mu mugga so si nnaku.",
+    "Nateeka omwana wange mu kifuba ne mmusuula mu mugga nga neesiga ekisuubizo kya Allah nti ajja kunzizaayo omwana.",
+    "Nasindika omwana wange omulala okugoberera n’okutunula ng’ali wala okulaba ekigenda okutuuka ku kifuba.",
+    "Omutima gwange gwafuuka bwereere olw’ennaku era katono nfulume ebyali bibaddewo, singa Allah teyanyweza mutima gwange mu kukkiriza.",
+    "Allah yanzizaayo omwana wange omuwere nsobole okuyonsa omwana mu lubiri lwennyini, oluvannyuma lw’omwana okugaana ba nurse abalala bonna, nga atuukiriza ekisuubizo kye."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nze Ani?",
+      "options": [
+        "Mukyala wa Imran",
+        "Maama wa Musa",
+        "Maryam, Maama wa Isa",
+        "Mukyala wa Falaawo (Asiya) .",
+        "Zulaykha, Mukyala wa Al-Aziz"
+      ],
+      "answer": "Maama wa Musa"
+    },
+    "trial": {
+      "label": "Okugezesebwa/Ekibaddewo",
+      "options": [
+        "Okukubaganya ebirowoozo ku mutyobooli ku ani awa obulamu n’okufa",
+        "Okuzimba eryato eddene ng’amataba tegannabaawo",
+        "Okusuulibwa mu muliro ogwaka olw’okumenya ebifaananyi",
+        "Okusuula omwana wange omuwere mu mugga olw’okubudaabudibwa okw’obwakatonda",
+        "Okumira ekyennyanja ekinene mu nnyanja"
+      ],
+      "answer": "Okusuula omwana wange omuwere mu mugga olw’okubudaabudibwa okw’obwakatonda"
+    },
+    "location": {
+      "label": "Ekintu Ekikulu",
+      "options": [
+        "Oluzzi lwa Zamzam mu Makkah",
+        "Omugga (Al-Yamm / Omugga Kiyira) .",
+        "Ekiwonvu Ekitukuvu ekya Tuwa",
+        "Olusozi Yudi Essanduuko we yawummulira",
+        "Empuku ya Hira"
+      ],
+      "answer": "Omugga (Al-Yamm / Omugga Kiyira) ."
+    },
+    "outcome": {
+      "label": "Ebivudemu",
+      "options": [
+        "Yabbira mu mazzi n’eggye lya Falaawo mu nnyanja",
+        "Naddamu okukwatagana n’omwana wange omuwere okuyonsa mu lubiri lwa Falaawo",
+        "Yakyusibwa n’efuuka empagi y’omunnyo olw’okutunula emabega",
+        "Emira ensi n’eby’obugagga",
+        "Yakubwa okubwatuka olw’okusaba okulaba Allah"
+      ],
+      "answer": "Naddamu okukwatagana n’omwana wange omuwere okuyonsa mu lubiri lwa Falaawo"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Il-Bennenna Fdata lill-Kurrent",
+  "intro": "Immaġina belt maħkuma minn digriet u biża’, fejn kull biki ta’ tarbija tat-twelid jista’ jġib miegħu l-periklu. Ruħ waħda fidila tiġi ispirazzjoni kemm tal-biża’ kif ukoll tenera: li tpoġġi l-aktar fiduċja prezzjuża fil-fluss ta’ xmara qawwija. L-ebda armata ma tgħasses din il-bastiment ċkejken, biss wegħda mill-Aktar Għoli li dak li jiġi rilaxxat se jirritorna.",
+  "clues": [
+    "Għext fi żmien meta tirann kien ordna li t-trabi tat-twelid jiġu maqtula, u l-biża’ mliet djarna.",
+    "Irċevejt ispirazzjoni speċjali mingħand Alla biex nirda’ lit-tarbija tiegħi, u jekk nibża’ għat-tifel, narmih fix-xmara u ma nitnikketx.",
+    "Poġġejt lit-tarbija tiegħi f’kaxxa u tefgħu fix-xmara, billi fdajt fil-wegħda ta’ Alla li Hu kien se jerġa’ lura t-tarbija lili.",
+    "Bgħatt lit-tifel l-ieħor tiegħi biex isegwi u josserva mill-bogħod ħalli jara x'se jiġri mis-sider.",
+    "Qalbi tbattlet bin-niket u kważi żvelajt x’kien ġara, kieku Alla ma saħħaħx qalbi fil-fidi.",
+    "Alla ġab lit-tarbija tiegħi lura għandi sabiex inkun nista' nreddgħu fil-palazz innifsu, wara li t-tarbija rrifjutat kull infermiera oħra, u b'hekk wettaq il-wegħda Tiegħu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "Il-Mara ta' Imran",
+        "Omm Musa",
+        "Maryam, Omm Isa",
+        "Mart il-Fargħun (Asiya)",
+        "Zulaykha, Mart Al-Aziz"
+      ],
+      "answer": "Omm Musa"
+    },
+    "trial": {
+      "label": "Prova/Avveniment",
+      "options": [
+        "Jiddibatti tirann dwar min jagħti l-ħajja u l-mewt",
+        "Il-bini ta’ arka kbira qabel id-dilluvju",
+        "Mitfugħ f’nar jaħraq talli kiser l-idoli",
+        "Nixħet lit-tarbija tiegħi fix-xmara b'ispirazzjoni divina",
+        "Nibla’ minn ħuta kbira fil-baħar"
+      ],
+      "answer": "Nixħet lit-tarbija tiegħi fix-xmara b'ispirazzjoni divina"
+    },
+    "location": {
+      "label": "Element Ewlieni",
+      "options": [
+        "Il-Bir ta’ Zamzam f’Mekka",
+        "Ix-Xmara (Al-Yamm / In-Nil)",
+        "Il-Wied Sagru ta' Tuwa",
+        "Il-Muntanja Judi fejn kienet tistrieħ l-Arka",
+        "L-Għar ta’ Hira"
+      ],
+      "answer": "Ix-Xmara (Al-Yamm / In-Nil)"
+    },
+    "outcome": {
+      "label": "Riżultat",
+      "options": [
+        "Għereq mal-armata tal-Fargħun fil-baħar",
+        "Ingħaqadt mat-tarbija tiegħi biex nirgħaha fil-palazz tal-Fargħun",
+        "Trasformat f'pilastru tal-melħ biex inħares lura",
+        "Mibela’ mill-art bit-teżori",
+        "Intlaqat minn sajjetta talli talab li jara lil Alla"
+      ],
+      "answer": "Ingħaqadt mat-tarbija tiegħi biex nirgħaha fil-palazz tal-Fargħun"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

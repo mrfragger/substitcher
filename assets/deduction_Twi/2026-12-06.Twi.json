@@ -1,0 +1,61 @@
+{
+  "title": "Cradle a Wɔde Hyɛ Mprempren no Ase",
+  "intro": "Fa w’adwene bu kurow bi a ahyɛde ne ehu ahyɛ mu ma, baabi a mmofra a wɔawo no foforo biara nteɛm betumi ato nsa afrɛ asiane. Ɔkra nokwafo biako fam no, nhyɛso a ɛyɛ hu na ɛyɛ dɛ nyinaa ba: sɛ ɔde ahotoso a ɛsom bo sen biara bɛto asubɔnten kɛse bi a ɛsen mu. Asraafo dɔm biara nwɛn saa po so hyɛn ketewa yi, bɔhyɛ a efi Ɔsorosoroni no hɔ ara ne sɛ nea wogyae no bɛsan aba.",
+  "clues": [
+    "Metraa ase wɔ bere a na otirimɔdenfo bi ahyɛ sɛ wɔnkyere mmofra a wɔawo wɔn foforo na wonkunkum wɔn, na ehu hyɛɛ yɛn afie ma.",
+    "Menyaa nhyɛsoɔ soronko bi firii Allah hɔ sɛ mɛma me akokoaa nufu, na sɛ mesuro ma abofra no a, mɛtow abofra no agu asubɔnten no mu na manni awerɛhoɔ.",
+    "Mede me ba no too adaka bi mu na metoo no guu asubɔnten no mu, na mede me ho too Allah bɔhyɛ so sɛ Ɔbɛsan de abofra no aba me nkyɛn.",
+    "Mesomaa me ba foforo no sɛ ɔmmɛdi n’akyi na ɔnhwɛ no mfi akyirikyiri nhwɛ nea ɛbɛto ne koko.",
+    "M'akoma yɛɛ hunu wɔ awerɛhoɔ mu na ɛkame ayɛ sɛ medaa nea asi no adi, sɛ Allah anhyɛ m'akoma den wɔ gyidie mu a.",
+    "Allah de me akokoaa no san baa me nkyɛn sɛdeɛ ɛbɛyɛ a mɛtumi ama abofra no nufu wɔ ahemfie no ankasa mu, ɛberɛ a abofra no powee ayarehwɛfoɔ afoforɔ nyinaa akyi, na ɔdii Ne bɔhyɛ so."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Meyɛ Henanom?",
+      "options": [
+        "Imran Yere no",
+        "Musa Maame",
+        "Maryam, Maame a ɔyɛ Yesa",
+        "Farao (Asiya) Yere .",
+        "Zulaykha, Al-Aziz yere"
+      ],
+      "answer": "Musa Maame"
+    },
+    "trial": {
+      "label": "Sɔhwɛ/Asɛm a esii",
+      "options": [
+        "Otirimɔdenfo bi a wogye akyinnye wɔ nea ɔma nkwa ne owu ho",
+        "Wɔresi adaka kɛse bi ansa na nsuyiri no reba",
+        "Wɔtow no gu ogya a ɛredɛw mu esiane sɛ wɔrebubu abosom nti",
+        "Me akokoaa a mede ɔsoro nhyɛso bɛtow agu asubɔnten no mu",
+        "Mpataa kɛse bi a ɔwɔ po mu amene no"
+      ],
+      "answer": "Me akokoaa a mede ɔsoro nhyɛso bɛtow agu asubɔnten no mu"
+    },
+    "location": {
+      "label": "Ade Titiriw",
+      "options": [
+        "Zamzam Abura a ɛwɔ Makkah",
+        "Asubɔnten (Al-Yamm / Nil) .",
+        "Tuwa Bon Kronkron no",
+        "Bepɔw Judi faako a Adaka no gyee no",
+        "Hira Ɔbodan no"
+      ],
+      "answer": "Asubɔnten (Al-Yamm / Nil) ."
+    },
+    "outcome": {
+      "label": "Nsunsuansoɔ",
+      "options": [
+        "Wɔmenee no ne Farao dɔm wɔ po no mu",
+        "Mesan ne me akokoaa no boom maa nufu wɔ Farao ahemfie",
+        "Wɔdanee no nkyene adum a wɔde hwɛ akyi",
+        "Asase a ademude amene no",
+        "Aprannaa bɔɔ no sɛ ɔhwehwɛ sɛ wohu Allah"
+      ],
+      "answer": "Mesan ne me akokoaa no boom maa nufu wɔ Farao ahemfie"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

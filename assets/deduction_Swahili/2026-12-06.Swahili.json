@@ -1,0 +1,61 @@
+{
+  "title": "Kizazi Kilichokabidhiwa kwa Mkondo",
+  "intro": "Hebu wazia mji ulioshikwa na amri na hofu, ambapo kila kilio cha mtoto mchanga kinaweza kualika hatari. Kwa nafsi moja mwaminifu huja msukumo wa kutisha na laini: kuweka uaminifu wa thamani zaidi katika mtiririko wa mto mkubwa. Hakuna jeshi linalolinda chombo hiki kidogo, ni ahadi tu kutoka kwa Aliye Juu Zaidi kwamba kile kitakachoachiliwa kitarudi.",
+  "clues": [
+    "Niliishi wakati ambapo mtawala wa kiimla alikuwa ameamuru watoto wachanga wakamatwe na kuuawa, na hofu ilijaa katika nyumba zetu.",
+    "Nilipokea msukumo maalum kutoka kwa Mwenyezi Mungu wa kumnyonyesha mtoto wangu, na kama ningemhofia mtoto, nimtupe mtoto mtoni na nisihuzunike.",
+    "Nilimweka mtoto wangu kwenye sanduku na kumtupa mtoni, nikiamini ahadi ya Mwenyezi Mungu kwamba angenirudishia mtoto huyo.",
+    "Nilimtuma mtoto wangu mwingine amfuate na kutazama kwa mbali ili kuona kitakachotokea kwenye kifua.",
+    "Moyo wangu ukawa mtupu kwa huzuni na karibu nifichue kilichotokea, kama Mwenyezi Mungu asingeuimarisha moyo wangu katika imani.",
+    "Mwenyezi Mungu alimrudisha mtoto wangu mchanga kwangu ili niweze kumnyonyesha mtoto huyo katika jumba lenyewe, baada ya mtoto huyo kukataa wauguzi wengine wote, akitimiza ahadi Yake."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Mke wa Imran",
+        "Mama wa Musa",
+        "Maryam, Mama wa Isa",
+        "Mke wa Farao (Asiya)",
+        "Zulaykha, Mke wa Al-Aziz"
+      ],
+      "answer": "Mama wa Musa"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Kujadiliana na mtawala wa kidikteta kuhusu nani anayetoa uhai na kifo",
+        "Kujenga safina kubwa kabla ya gharika",
+        "Kutupwa kwenye moto unaowaka kwa kuvunja sanamu",
+        "Kumtupa mtoto wangu mtoni kwa msukumo wa kimungu",
+        "Kumezwa na samaki mkubwa baharini"
+      ],
+      "answer": "Kumtupa mtoto wangu mtoni kwa msukumo wa kimungu"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Kisima cha Zamzam huko Makka",
+        "Mto (Al-Yamm / Nile)",
+        "Bonde Takatifu la Tuwa",
+        "Mlima Judi ambapo Sanduku lilipumzika",
+        "Pango la Hira"
+      ],
+      "answer": "Mto (Al-Yamm / Nile)"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Kuzama na jeshi la Farao baharini",
+        "Niliungana tena na mtoto wangu mchanga kunyonyesha katika jumba la Farao",
+        "Imebadilishwa kuwa nguzo ya chumvi kwa ajili ya kutazama nyuma",
+        "Imemezwa na dunia na hazina",
+        "Kupigwa na radi kwa kudai kumuona Mwenyezi Mungu"
+      ],
+      "answer": "Niliungana tena na mtoto wangu mchanga kunyonyesha katika jumba la Farao"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

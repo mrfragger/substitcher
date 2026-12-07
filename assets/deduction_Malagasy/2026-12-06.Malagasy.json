@@ -1,0 +1,61 @@
+{
+  "title": "Ny Cradle natolotra ho an'ny Current",
+  "intro": "Alaivo sary an-tsaina ny tanàna iray voafehin'ny didy sy ny tahotra, izay mety hampisy loza ny fitarainana rehetra ateraky ny zaza vao teraka. Tonga amin'ny fanahy mahatoky iray ny aingam-panahy sady mampatahotra no malefaka: ny mametraka ny fitokisana sarobidy indrindra amin'ny fikorianan'ny renirano mahery. Tsy misy tafika miambina ity sambo kely ity, fa fampanantenana avy amin'ny Avo Indrindra ihany fa izay avoaka dia hiverina.",
+  "clues": [
+    "Niaina tamin'ny fotoana iray izay nandidian'ny mpitondra jadona ny hisamborana sy hamonoana ireo zaza vao teraka aho, ary nanenika ny tokantranonay ny tahotra.",
+    "Nahazo aingam-panahy manokana avy amin'i Allah aho mba hampinono ny zanako kely, ary raha natahotra ny amin'ny zaza aho dia ariako any an-drano ilay zaza ary tsy halahelo.",
+    "Napetrako tao anaty vata ny zanako ary nariako tao anaty renirano, natoky ny fampanantenan'i Allah fa haveriny amiko ilay zaza.",
+    "Nirahiko nanaraka sy nijery avy lavitra ny zanako iray hafa mba hahitana izay hitranga amin'ilay tratra.",
+    "Nanjary foana ny foko noho ny alahelo ary saika namboraka izay nitranga aho, raha tsy nohamafisin'Andriamanitra tamin'ny finoako ny foko.",
+    "Naverin'Andriamanitra tamiko ny zanako kely mba hahafahako mampinono azy tao an-dapa, rehefa avy nandà ny fampinonoana hafa rehetra ilay zaza, ka nahatanteraka ny fampanantenany."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Ny vadin'i Imran",
+        "Ny Renin'i Musa",
+        "Maryam, Renin'i Isa",
+        "Ny vadin'i Farao (Asiya)",
+        "Zulaykha, vadin'i Al-Aziz"
+      ],
+      "answer": "Ny Renin'i Musa"
+    },
+    "trial": {
+      "label": "Fitsapana/Hetsika",
+      "options": [
+        "Miady hevitra amin'ny mpitondra jadona momba izay manome aina sy fahafatesana",
+        "Nanangana sambo fiara lehibe talohan'ny safodrano",
+        "Atsipy ao anaty afo mirehitra noho ny famotehana ny sampy",
+        "Ny fanariana ny zanako kely tao anaty renirano noho ny tsindrimandrin'Andriamanitra",
+        "Voatelin'ny trondro goavambe any an-dranomasina"
+      ],
+      "answer": "Ny fanariana ny zanako kely tao anaty renirano noho ny tsindrimandrin'Andriamanitra"
+    },
+    "location": {
+      "label": "Singa fototra",
+      "options": [
+        "Ny lavadranon'i Zamzam ao Makkah",
+        "Ny Renirano (Al-Yamm / Ny Neily)",
+        "Ny Lohasahan'i Tuwa Masin'i",
+        "Tendrombohitra Jodi izay nipetrahan'ny Sambo Fiara",
+        "Ny Lava-bato Hira"
+      ],
+      "answer": "Ny Renirano (Al-Yamm / Ny Neily)"
+    },
+    "outcome": {
+      "label": "vokatra",
+      "options": [
+        "Nilentika tao an-dranomasina niaraka tamin'ny tafik'i Farao",
+        "Nihaona tamin'ny zanako kely indray aho mba hampinono tao an-dapan'i Farao",
+        "Niova ho andry sira rehefa mijery ny lasa",
+        "Voatelina tamin'ny harena ny tany",
+        "Voadona varatra noho ny fangatahana hahita an'i Allah"
+      ],
+      "answer": "Nihaona indray tamin'ny zanako kely mba hampinono tao an-dapan'i Farao"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

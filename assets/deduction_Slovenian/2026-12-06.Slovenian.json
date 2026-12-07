@@ -1,0 +1,61 @@
+{
+  "title": "Zibelka, zaupana toku",
+  "intro": "Predstavljajte si mesto, ki ga obdajata odlok in groza, kjer lahko vsak novorojeni krik prikliče nevarnost. Ena zvesta duša dobi navdih, ki je hkrati grozljiv in nežen: najdragocenejše zaupanje položiti v tok mogočne reke. Nobena vojska ne varuje te drobne posode, le obljuba Najvišjega, da se bo tisto, kar bo izpuščeno, vrnilo.",
+  "clues": [
+    "Živel sem v času, ko je tiran ukazal zaseči in ubiti novorojenčke, strah pa je napolnil naše domove.",
+    "Prejela sem poseben navdih od Alaha, naj dojim svojega dojenčka, in če se bojim za otroka, naj ga vržem v reko in ne žalujem.",
+    "Dojenčka sem položila v skrinjo in ga vrgla v reko, zaupajoč Alahovi obljubi, da mi ga bo vrnil.",
+    "Drugega otroka sem poslala, da sledi in od daleč opazuje, kaj se bo zgodilo s prsmi.",
+    "Moje srce se je izpraznilo od žalosti in skoraj sem razkril, kaj se je zgodilo, če mi Allah ne bi okrepil vere.",
+    "Alah mi je prinesel nazaj mojega otroka, da bi ga lahko dojila v sami palači, potem ko je otrok zavrnil vse druge dojilje, s čimer je izpolnil svojo obljubo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Imranova žena",
+        "Musajeva mati",
+        "Marjam, mati Isa",
+        "Faraonova žena (Asija)",
+        "Zulaykha, žena Al-Aziza"
+      ],
+      "answer": "Musajeva mati"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "Razprava s tiraninom o tem, kdo daje življenje in smrt",
+        "Gradnja velike barke pred potopom",
+        "Zaradi razbijanja malikov so bili vrženi v plameneč ogenj",
+        "Po božanskem navdihu mečem svojega otroka v reko",
+        "Biti pogoltnjen s strani velike ribe v morju"
+      ],
+      "answer": "Po božanskem navdihu mečem svojega otroka v reko"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Vodnjak Zamzam v Meki",
+        "Reka (Al-Yamm / Nil)",
+        "Sveta dolina Tuwa",
+        "Gora Judi, kjer je počivala Skrinja",
+        "Jama Hira"
+      ],
+      "answer": "Reka (Al-Yamm / Nil)"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Utopil se je s faraonovo vojsko v morju",
+        "Ponovno združena z dojenčkom, da bi ga dojila v faraonovi palači",
+        "Spremenjen v solni steber za pogled nazaj",
+        "Požrta od zemlje z zakladi",
+        "Zadel ga je strela, ker je zahteval srečanje z Alahom"
+      ],
+      "answer": "Ponovno združena z dojenčkom, da bi ga dojila v faraonovi palači"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

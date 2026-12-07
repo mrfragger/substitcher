@@ -1,0 +1,61 @@
+{
+  "title": "Oqimga ishonib topshirilgan beshik",
+  "intro": "Har bir yangi tug'ilgan chaqaloqning yig'isi xavf tug'dirishi mumkin bo'lgan farmon va dahshat bilan o'ralgan shaharni tasavvur qiling. Bitta sodiq qalbga dahshatli va muloyim ilhom keladi: qudratli daryo oqimiga eng qimmatli ishonchni qo'yish. Bu kichkina kemani hech qanday armiya qo'riqlamaydi, faqat ozod qilingan narsa qaytib kelishi haqidagi Taoloning va'dasi.",
+  "clues": [
+    "Men zolim yangi tug'ilgan chaqaloqlarni olib ketishni va o'ldirishni buyurgan va uylarimizni qo'rquv qamrab olgan bir davrda yashaganman.",
+    "Men Allohdan go'dakni emizish va agar bola uchun qo'rqsam, uni daryoga tashlab, qayg'urmaslik uchun maxsus ilhom oldim.",
+    "Men chaqaloqni sandiqqa solib, daryoga tashladim, Allohning bolani menga qaytarib berishi haqidagi va'dasiga ishondim.",
+    "Men boshqa farzandimni ko'kragiga nima bo'lishini ko'rish uchun uzoqdan kuzatib turishga yubordim.",
+    "Qalbim qayg'udan bo'shab qoldi va agar Alloh qalbimni iymon bilan mustahkamlamaganida, nima bo'lganini deyarli aytib beray deb o'yladim.",
+    "Alloh go'dakni menga qaytarib berdi, shunda men uni saroyda emizishim mumkin edi. Bola boshqa barcha enagalardan bosh tortganidan keyin, Alloh O'z va'dasini bajardi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Imronning xotini",
+        "Musoning onasi",
+        "Iso alayhissalomning onasi Maryam",
+        "Fir'avnning xotini (Osiyo)",
+        "Zulayho, Azizning xotini"
+      ],
+      "answer": "Musoning onasi"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Zolim bilan kim hayot va o'lim beradi degan bahs",
+        "To'fondan oldin katta kema qurish",
+        "Butlarni sindirib tashlagani uchun alangali olovga tashlanadi",
+        "Ilohiy ilhom bilan go'dakni daryoga tashlash",
+        "Dengizda ulkan baliq tomonidan yutib yuborilish"
+      ],
+      "answer": "Ilohiy ilhom bilan go'dakni daryoga tashlash"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Makkadagi Zamzam qudug'i",
+        "Daryo (Al-Yamm / Nil)",
+        "Tuvaning muqaddas vodiysi",
+        "Kema to'xtagan Judi tog'i",
+        "Hiro g'ori"
+      ],
+      "answer": "Daryo (Al-Yamm / Nil)"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Fir'avn qo'shini bilan dengizda cho'kib ketdi",
+        "Fir'avn saroyida emizish uchun chaqalog'im bilan yana uchrashdim",
+        "Orqaga qarash uchun tuz ustuniga aylantirildi",
+        "Yer xazinalar bilan yutib yuborilgan",
+        "Allohni ko'rishni talab qilgani uchun chaqmoq chaqdi"
+      ],
+      "answer": "Fir'avn saroyida emizish uchun chaqalog'im bilan yana uchrashdim"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

@@ -1,0 +1,635 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "أَدَوَاتُ النَّفْيِ وَالرَّدْعِ",
+        "nameEn": "Words expressing negation and denial",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "لَا",
+            "en": "not",
+            "ref": "7:182",
+            "verse": "وَٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا سَنَسْتَدْرِجُهُم مِّنْ حَيْثُ لَا يَعْلَمُونَ",
+            "verseEn": "But those who deny Our signs - We will progressively lead them [to destruction] from where they do not know."
+          },
+          {
+            "ar": "لَنْ",
+            "en": "never, will not",
+            "ref": "84:14",
+            "verse": "إِنَّهُۥ ظَنَّ أَن لَّن يَحُورَ",
+            "verseEn": "Indeed, he had thought he would never return [to Allāh]."
+          },
+          {
+            "ar": "كَلَّا",
+            "en": "Nay",
+            "ref": "78:4",
+            "verse": "كَلَّا سَيَعْلَمُونَ",
+            "verseEn": "No! They are going to know."
+          },
+          {
+            "ar": "مَا",
+            "en": "not",
+            "ref": "26:112",
+            "verse": "قَالَ وَمَا عِلْمِى بِمَا كَانُوا۟ يَعْمَلُونَ",
+            "verseEn": "He said, \"And what is my knowledge of what they used to do?"
+          }
+        ]
+      },
+      {
+        "name": "كَلِمَاتٌ بِضَمَائِرَ مُتَّصِلَةٍ",
+        "nameEn": "Words with attached pronoun suffixes meaning his, him, your, my",
+        "color": "green",
+        "items": [
+          {
+            "ar": "ظَنُّكُم",
+            "en": "(do) you think",
+            "ref": "37:87",
+            "verse": "فَمَا ظَنُّكُم بِرَبِّ ٱلْعَـٰلَمِينَ",
+            "verseEn": "Then what is your thought about the Lord of the worlds?\""
+          },
+          {
+            "ar": "أَجْرِيَ",
+            "en": "payment",
+            "ref": "26:109",
+            "verse": "وَمَآ أَسْـَٔلُكُمْ عَلَيْهِ مِنْ أَجْرٍ ۖ إِنْ أَجْرِىَ إِلَّا عَلَىٰ رَبِّ ٱلْعَـٰلَمِينَ",
+            "verseEn": "And I do not ask you for it any payment. My payment is only from the Lord of the worlds."
+          },
+          {
+            "ar": "تُؤْوِيهِ",
+            "en": "sheltered him",
+            "ref": "70:13",
+            "verse": "وَفَصِيلَتِهِ ٱلَّتِى تُـْٔوِيهِ",
+            "verseEn": "And his nearest kindred who shelter him."
+          },
+          {
+            "ar": "ذَكَرَهُ",
+            "en": "may remember it",
+            "ref": "80:12",
+            "verse": "فَمَن شَآءَ ذَكَرَهُۥ",
+            "verseEn": "So whoever wills may remember it."
+          }
+        ]
+      },
+      {
+        "name": "أَنْبِيَاءُ وَأَلْقَابُ الْمُرْسَلِينَ",
+        "nameEn": "Prophets and titles of messengers",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "نُوحٍ",
+            "en": "Nuh",
+            "ref": "37:79",
+            "verse": "سَلَـٰمٌ عَلَىٰ نُوحٍۢ فِى ٱلْعَـٰلَمِينَ",
+            "verseEn": "\"Peace upon Noah among the worlds.\""
+          },
+          {
+            "ar": "إِبْرَاهِيمَ",
+            "en": "Ibrahim",
+            "ref": "37:109",
+            "verse": "سَلَـٰمٌ عَلَىٰٓ إِبْرَٰهِيمَ",
+            "verseEn": "\"Peace upon Abraham.\""
+          },
+          {
+            "ar": "رَسُولٍ",
+            "en": "(of) a Messenger",
+            "ref": "69:40",
+            "verse": "إِنَّهُۥ لَقَوْلُ رَسُولٍۢ كَرِيمٍۢ",
+            "verseEn": "[That] indeed, it [i.e., the Qur’ān] is the word of a noble Messenger."
+          },
+          {
+            "ar": "نَذِيرٌ",
+            "en": "a warner",
+            "ref": "26:115",
+            "verse": "إِنْ أَنَا۠ إِلَّا نَذِيرٌۭ مُّبِينٌۭ",
+            "verseEn": "I am only a clear warner.\""
+          }
+        ]
+      },
+      {
+        "name": "أَفْعَالُ النَّجَاةِ وَالجَزَاءِ الإِلَهِيِّ",
+        "nameEn": "Acts of divine rescue and recompense",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "فَأَنجَيْنَاهُ",
+            "en": "So We saved him",
+            "ref": "26:119",
+            "verse": "فَأَنجَيْنَـٰهُ وَمَن مَّعَهُۥ فِى ٱلْفُلْكِ ٱلْمَشْحُونِ",
+            "verseEn": "So We saved him and those with him in the laden ship."
+          },
+          {
+            "ar": "نَصَرْنَاهُمْ",
+            "en": "And We helped them",
+            "ref": "37:116",
+            "verse": "وَنَصَرْنَـٰهُمْ فَكَانُوا۟ هُمُ ٱلْغَـٰلِبِينَ",
+            "verseEn": "And We supported them so it was they who overcame."
+          },
+          {
+            "ar": "يُبْدِلَنَا",
+            "en": "will substitute for us",
+            "ref": "68:32",
+            "verse": "عَسَىٰ رَبُّنَآ أَن يُبْدِلَنَا خَيْرًۭا مِّنْهَآ إِنَّآ إِلَىٰ رَبِّنَا رَٰغِبُونَ",
+            "verseEn": "Perhaps our Lord will substitute for us [one] better than it. Indeed, we are toward our Lord desirous.\""
+          },
+          {
+            "ar": "ثُوِّبَ",
+            "en": "been rewarded",
+            "ref": "83:36",
+            "verse": "هَلْ ثُوِّبَ ٱلْكُفَّارُ مَا كَانُوا۟ يَفْعَلُونَ",
+            "verseEn": "Have the disbelievers [not] been rewarded [this Day] for what they used to do?"
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "يوسف",
+    "display": "يُوسُفَ",
+    "hint": "The dreamer of eleven stars whose shirt restored sight",
+    "verseRef": "12:7",
+    "arabicVerse": "۞ لَّقَدْ كَانَ فِى يُوسُفَ وَإِخْوَتِهِۦٓ ءَايَـٰتٌۭ لِّلسَّآئِلِينَ",
+    "verse": "12:7 - Certainly were there in Joseph and his brothers signs for those who ask, [such as]"
+  },
+  "scramble": {
+    "verseRef": "96:14",
+    "reference": "Surah Al-Alaq (96:14)",
+    "segments": [
+      "أَلَمْ يَعْلَم",
+      "بِأَنَّ",
+      "اللَّهَ",
+      "يَرَى"
+    ],
+    "translations": [
+      "Does not he know",
+      "that",
+      "Allah",
+      "sees"
+    ],
+    "hint": "A powerful warning about Allah's constant watchfulness over human deeds",
+    "arabic": "أَلَمْ يَعْلَم بِأَنَّ ٱللَّهَ يَرَىٰ",
+    "words": [
+      "أَلَمْ يَعْلَم",
+      "بِأَنَّ",
+      "ٱللَّهَ",
+      "يَرَىٰ"
+    ],
+    "verseEn": "Does he not know that Allāh sees?"
+  },
+  "roothive": {
+    "center": "ي",
+    "outer": [
+      "و",
+      "ن",
+      "غ",
+      "ا",
+      "ط",
+      "ه"
+    ],
+    "root": {
+      "letters": "طغي",
+      "display": "ط غ ي",
+      "translit": "ṭ-gh-y",
+      "meaning": "The core idea is crossing a proper limit and going too far. It grows into willful rebellion and overpowering excess that leads away from truth and justice.",
+      "occurrences": 39,
+      "lemmaCount": 8
+    },
+    "words": [
+      {
+        "w": "اوي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "آوَى",
+            "gloss": "took",
+            "type": "verb",
+            "root": "أوي",
+            "count": 9,
+            "ref": "12:69",
+            "pos": 5,
+            "form": 4
+          },
+          {
+            "lemma": "أَوَى",
+            "gloss": "could take refuge",
+            "type": "verb",
+            "root": "أوي",
+            "count": 5,
+            "ref": "11:80",
+            "pos": 8,
+            "alt": [
+              "retreated"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "ايه",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "آيَة",
+            "gloss": "sign",
+            "type": "noun",
+            "root": "أيي",
+            "count": 382,
+            "ref": "2:99",
+            "pos": 4,
+            "alt": [
+              "verses",
+              "signs"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "طغي",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "طَغَى",
+            "gloss": "overflowed",
+            "type": "verb",
+            "root": "طغي",
+            "count": 12,
+            "ref": "20:24",
+            "pos": 5,
+            "alt": [
+              "transgressed",
+              "transgress"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "طوي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "طُوًى",
+            "gloss": "tuwa",
+            "type": "noun",
+            "root": "طوي",
+            "count": 2,
+            "ref": "20:12",
+            "pos": 9
+          }
+        ]
+      },
+      {
+        "w": "طين",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "طِين",
+            "gloss": "clay",
+            "type": "noun",
+            "root": "طين",
+            "count": 12,
+            "ref": "6:2",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "غني",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "غَنِيّ",
+            "gloss": "self-sufficient",
+            "type": "noun",
+            "root": "غني",
+            "count": 24,
+            "ref": "2:263",
+            "pos": 10,
+            "alt": [
+              "rich",
+              "free from need"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "غوي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "غَوَى",
+            "gloss": "has he erred",
+            "type": "verb",
+            "root": "غوي",
+            "count": 3,
+            "ref": "53:2",
+            "pos": 5,
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "نهي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نُهَى",
+            "gloss": "intelligence",
+            "type": "noun",
+            "root": "نهي",
+            "count": 2,
+            "ref": "20:54",
+            "pos": 9
+          }
+        ]
+      },
+      {
+        "w": "هوي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "هَوَى",
+            "gloss": "desire",
+            "type": "verb",
+            "root": "هوي",
+            "count": 8,
+            "ref": "2:87",
+            "pos": 22,
+            "alt": [
+              "desired",
+              "incline"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "هين",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "هَيِّن",
+            "gloss": "easy for",
+            "type": "noun",
+            "root": "هون",
+            "count": 3,
+            "ref": "19:9",
+            "pos": 7,
+            "alt": [
+              "easy",
+              "insignificant"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اطغي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "أَطْغَيْ",
+            "gloss": "made him transgress",
+            "type": "verb",
+            "root": "طغي",
+            "count": 1,
+            "ref": "50:27",
+            "pos": 5,
+            "form": 4
+          },
+          {
+            "lemma": "أَطْغَى",
+            "gloss": "more rebellious",
+            "type": "noun",
+            "root": "طغي",
+            "count": 1,
+            "ref": "53:52",
+            "pos": 9
+          }
+        ]
+      },
+      {
+        "w": "اغني",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَغْنَى",
+            "gloss": "availed",
+            "type": "verb",
+            "root": "غني",
+            "count": 15,
+            "ref": "7:48",
+            "pos": 9,
+            "alt": [
+              "avail",
+              "had flourished"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "اغوي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَغْوَيْ",
+            "gloss": "mislead",
+            "type": "verb",
+            "root": "غوي",
+            "count": 8,
+            "ref": "7:16",
+            "pos": 3,
+            "alt": [
+              "have sent me astray",
+              "let you go astray"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انيه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "آنِيَة",
+            "gloss": "boiling",
+            "type": "active participle",
+            "root": "أني",
+            "count": 2,
+            "ref": "88:5",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "طاغي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "طاغي",
+            "gloss": "transgressing",
+            "type": "active participle",
+            "root": "طغي",
+            "count": 6,
+            "ref": "37:30",
+            "pos": 10,
+            "alt": [
+              "transgressors"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "طغوي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "طَغْوَى",
+            "gloss": "transgression",
+            "type": "noun",
+            "root": "طغي",
+            "count": 1,
+            "ref": "91:11",
+            "pos": 3
+          }
+        ]
+      },
+      {
+        "w": "غاوي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "غاوي",
+            "gloss": "astray",
+            "type": "active participle",
+            "root": "غوي",
+            "count": 6,
+            "ref": "37:32",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "غايط",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "غائِط",
+            "gloss": "toilet",
+            "type": "noun",
+            "root": "غوط",
+            "count": 2,
+            "ref": "4:43",
+            "pos": 31
+          }
+        ]
+      },
+      {
+        "w": "هنيي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "هَنِيئ",
+            "gloss": "satisfaction",
+            "type": "noun",
+            "root": "هنأ",
+            "count": 4,
+            "ref": "4:4",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "هييه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "هَيْئَة",
+            "gloss": "like the form",
+            "type": "noun",
+            "root": "هيأ",
+            "count": 2,
+            "ref": "3:49",
+            "pos": 16,
+            "alt": [
+              "like the shape"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "طاغيه",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "طاغِيَة",
+            "gloss": "overpowering",
+            "type": "active participle",
+            "root": "طغي",
+            "count": 1,
+            "ref": "69:5",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "طغيان",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "طُغْيان",
+            "gloss": "rebellion",
+            "type": "verbal noun",
+            "root": "طغي",
+            "count": 9,
+            "ref": "5:64",
+            "pos": 25,
+            "alt": [
+              "transgression"
+            ]
+          }
+        ]
+      }
+    ],
+    "otherFamily": [
+      {
+        "lemma": "طاغُوت",
+        "gloss": "false deities",
+        "type": "noun",
+        "root": "طغي",
+        "count": 8,
+        "ref": "2:256",
+        "pos": 12,
+        "alt": [
+          "evil ones",
+          "false gods"
+        ]
+      }
+    ],
+    "maxScore": 48,
+    "featuredRoot": "طغي"
+  }
+}

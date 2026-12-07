@@ -1,0 +1,61 @@
+{
+  "title": "Izindlu Eziqingqiweyo kunye noMqondiso Ongcwele",
+  "intro": "Khawucinge ngentlambo apho amawa ayenziwe khona amakhaya akhuselekileyo kwaye impumelelo yakhokelela ekuzingceni. Kule ngingqi kweza umprofeti nomqondiso ophilayo ovela ku-Allah, uvavanyo lokuthobela nombulelo. Okwalandelayo kusasisilumkiso esiqoshwe kwinkumbulo yabo bonke abacingayo.",
+  "clues": [
+    "Sasiluluntu olunikwe ubuchule nobutyebi, kwaye sazibumba izindlu ezikhuselekileyo ezintabeni.",
+    "Sathunyelwa umprofeti ophakathi kwethu, uSalih, esibiza ukuba sinqule uAllah yedwa.",
+    "Safuna umqondiso wokuqinisekisa ukuba unyanisekile, waza uAllah wathumela inkamela eyimazi njengesilingo esicacileyo.",
+    "Sasiyalelwe ukuba simshiye asele ngexesha lakhe kwaye singamchukumisi ngendlela enokumenzakalisa.",
+    "Sawutyeshela umyalelo saza samxabela, siqhayisa ngokungathobeli kwethu nangona sasilumkisiwe.",
+    "Sabanjwa kukuqhuma okukhulu, saza kusasa salala singaphilanga emakhayeni ethu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Singoobani?",
+      "options": [
+        "Abantu baseThamud",
+        "Abantu bakaNuh",
+        "Abantu baseMadyan",
+        "Abantu baseSaba",
+        "Abantu baseTubba"
+      ],
+      "answer": "Abantu baseThamud"
+    },
+    "trial": {
+      "label": "Yayiyintoni iMvavanyo Yethu Enkulu?",
+      "options": [
+        "Ukubulala abathunywa ababethunyelwe kwisixeko saseYa-Sin",
+        "Ifuna imana kunye neenkowane entlango",
+        "Ukwala ukungena kwiLizwe eliNgcwele ngenxa yokoyika",
+        "Ukunqula ithole legolide xa uMusa engekho",
+        "Ukuhlonipha inkamela yenkamela ka-Allah njengomqondiso"
+      ],
+      "answer": "Ukuhlonipha inkamela yenkamela ka-Allah njengomqondiso"
+    },
+    "location": {
+      "label": "Yayiyintoni iSiboniso Sethu Esibalulekileyo?",
+      "options": [
+        "Inkamela Eyimazi ka-Allah",
+        "Imana Ethunyelwe Ezulwini",
+        "Ithole Eliyilwe Ngezihombiso",
+        "Ityeya kaNuh",
+        "Umlilo Wenziwe Waphola Waza Wakhuseleka"
+      ],
+      "answer": "Inkamela Eyimazi ka-Allah"
+    },
+    "outcome": {
+      "label": "Yayiyintoni Isiphumo Sethu Sokugqibela?",
+      "options": [
+        "Waguqulwa waba ziinkawu ngenxa yokuphula iSabatha",
+        "Itshatyalaliswe ngamatye odongwe olubhakiweyo oluvela esibhakabhakeni",
+        "Nditshonile elwandle ngelixa ndilandela uMusa",
+        "Ithwalwa ngumoya onamandla, obandayo",
+        "Utshatyalaliswe kukuqhuma okukhulu ngenxa yokungathobeli"
+      ],
+      "answer": "Utshatyalaliswe kukuqhuma okukhulu ngenxa yokungathobeli"
+    }
+  },
+  "verseRef": "41:17",
+  "arabic": "وَأَمَّا ثَمُودُ فَهَدَيْنَـٰهُمْ فَٱسْتَحَبُّوا۟ ٱلْعَمَىٰ عَلَى ٱلْهُدَىٰ فَأَخَذَتْهُمْ صَـٰعِقَةُ ٱلْعَذَابِ ٱلْهُونِ بِمَا كَانُوا۟ يَكْسِبُونَ",
+  "verse": "And as for Thamūd, We guided them, but they preferred blindness over guidance, so the thunderbolt of humiliating punishment seized them for what they used to earn. (41:17)"
+}

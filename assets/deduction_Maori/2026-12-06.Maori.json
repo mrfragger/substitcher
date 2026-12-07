@@ -1,0 +1,61 @@
+{
+  "title": "Te Pourakau i Tukuna ki te Au",
+  "intro": "Whakaarohia tētahi tāone kua mau i te ture me te wehi, i reira ka taea e ia tangi pēpi te karanga i te tūpono. Ka puta mai ki tētahi wairua pono he whakahihiko whakamataku, he whakahihiko ngawari hoki: kia tukua te whakawhirinaki tino utu nui ki te rere o te awa nui. Kāore he ope taua e tiaki ana i tēnei waka iti, engari he kupu whakaari mai i te Runga Rawa ka hoki mai te mea ka tukuna.",
+  "clues": [
+    "I noho ahau i te wā i whakahaua ai e te rangatira nanakia kia hopukina, kia whakamatea ngā pēpi whānau hou, ā, i kī tonu ō mātou kāinga i te wehi.",
+    "I ahu mai i a Allah tētahi whakaaweawe motuhake ki ahau kia whāngai i taku pēpi, ā, ki te mea i mataku ahau mō te tamaiti, me maka e ahau ki te awa, kaua hoki e pouri.",
+    "I whakatakotoria e au taku pēpi ki roto i tētahi pouaka, ā, i maka ki te awa, me te whakawhirinaki ki te kupu whakaari a Allah ka whakahokia mai e ia te tamaiti ki ahau.",
+    "I tonoa e au taku tamaiti kē atu ki te whai mai, ki te mātaki mai i tawhiti, kia kite ai he aha ka pā ki te uma.",
+    "I takoto kau tōku ngākau i te pouri, ā, tata tonu ahau te whakaatu i te mea i tupu, me i kore a Atua e whakakaha i tōku ngākau ki te whakapono.",
+    "I whakahokia mai e Atua taku pēpi ki ahau kia taea ai e au te whāngai i te tamaiti i roto i te whare kingi, i muri i te whakakorenga o te tamaiti i ngā atu whāngai katoa, hei whakatutuki i Tana kupu whakaari."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Te wahine a Imran",
+        "Te Whaea o Musa",
+        "Meriama, te whaea o Īha",
+        "Te Wahine a Parao (Asiya)",
+        "Zulaykha, te wahine a Al-Aziz"
+      ],
+      "answer": "Te Whaea o Musa"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te tautohetohe i tētahi kaitukino mō wai te mea nāna i homai te ora me te mate",
+        "Te hanga i tētahi āka nui i mua i te waipuke",
+        "Te maka ki roto i te ahi mura hei wawahi i ngā whakapakoko",
+        "Te maka i taku pēpi ki te awa mā te whakaaweawe a te Atua",
+        "Te horomia e te ika nui i te moana"
+      ],
+      "answer": "Te maka i taku pēpi ki te awa mā te whakaaweawe a te Atua"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "Te Puna o Zamzam i Makkah",
+        "Te Awa (Al-Yamm / Te Nile)",
+        "Te Raorao Tapu o Tūwa",
+        "Maunga Hūti te wāhi i tau ai te Āraka",
+        "Te Ana o Hira"
+      ],
+      "answer": "Te Awa (Al-Yamm / Te Nile)"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I toremi tahi me te ope taua a Parao i te moana",
+        "I tūtaki anō ki taku pēpi hei whāngai i te whare o Parao",
+        "Kua hurihia hei pou tote hei titiro whakamuri",
+        "Horomia ana e te whenua me ngā taonga",
+        "I pāngia e te whatitiri mō te tono kia kite i a Allah"
+      ],
+      "answer": "I tūtaki anō ki taku pēpi hei whāngai i te whare o Parao"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

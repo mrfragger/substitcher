@@ -1,0 +1,61 @@
+{
+  "title": "Dergûşa ku ji Herikînê re Hatiye Spartin",
+  "intro": "Bajarek xeyal bike ku bi ferman û tirsê hatiye dorpêçkirin, ku her qîrîna nûbûyî dikare xetereyê vexwîne. Ji bo giyanek dilsoz îlhamek hem tirsnak û hem jî nerm tê: ku baweriya herî hêja bixe nav herikîna çemekî mezin. Tu artêş vê keştiya piçûk naparêze, tenê sozek ji Bilindtirîn heye ku tiştê ku tê berdan dê vegere.",
+  "clues": [
+    "Ez di demekê de jiyam ku zordarekî ferman dabû ku pitikên nû bên girtin û kuştin, û tirs malên me dagir kiribû.",
+    "Min ji Xwedê îlhamek taybet wergirt ku ez şîr bidim zarokê xwe, û heke ez ji bo zarok bitirsim, ez zarokê bavêjim çem û xemgîn nebim.",
+    "Min pitika xwe xist nav sandûqekê û avêt çem, min baweriya xwe bi soza Xwedê anî ku ew ê zarokê vegerîne min.",
+    "Min zarokê xwe yê din şand ku li dû min were û ji dûr ve temaşe bike ka dê çi bi serê singê were.",
+    "Dilê min ji xemgîniyê vala bû û min hema bêje eşkere kir ku çi qewimîbû, eger Xwedê dilê min di baweriyê de xurt nekira.",
+    "Xwedê zarokê min vegerand ba min da ku ez bikaribim li qesrê şîr bidim zarokê, piştî ku zarok hemû şîrdayên din red kirin, û bi vî awayî Xwedê soza xwe bi cih anî."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Jina Îmran",
+        "Dayîka Mûsa",
+        "Meryem, dayika Îsa",
+        "Jina Fîrewn (Asiya)",
+        "Zuleyxa, Jina Ezîz"
+      ],
+      "answer": "Dayîka Mûsa"
+    },
+    "trial": {
+      "label": "Ceribandin/Bûyer",
+      "options": [
+        "Nîqaşkirina zalimekî li ser kî jiyan û mirinê dide",
+        "Avakirina keştiyeke mezin berî tofanê",
+        "Ji bo şikandina pûtan, avêtina nav agirê geş",
+        "Bi îlhama xwedayî, ez pitika xwe diavêjim çem",
+        "Ji aliyê masiyek mezin ve di deryayê de tê daqurtandin"
+      ],
+      "answer": "Bi îlhama xwedayî, ez pitika xwe diavêjim çem"
+    },
+    "location": {
+      "label": "Hêmana Sereke",
+      "options": [
+        "Kaniya Zemzemê li Mekkeyê",
+        "Çem (El-Yemm / Nîl)",
+        "Geliyê Pîroz ê Tuwa",
+        "Çiyayê Cûdî cihê ku Keştiya Cûdî lê sekinîbû",
+        "Şikefta Hîra"
+      ],
+      "answer": "Çem (El-Yemm / Nîl)"
+    },
+    "outcome": {
+      "label": "Netîce",
+      "options": [
+        "Bi artêşa Fîrewn re di deryayê de xeniqî",
+        "Ez bi pitikê xwe re li qesra Fîrewn re civiyam da ku şîr bidim",
+        "Ji bo paşve nihêrînê veguherî stûnek xwêyê",
+        "Erdê bi xezîneyan daqurtand",
+        "Ji ber ku xwestiye Xwedê bibîne, birûsk lê daye"
+      ],
+      "answer": "Ez bi pitikê xwe re li qesra Fîrewn re civiyam da ku şîr bidim"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

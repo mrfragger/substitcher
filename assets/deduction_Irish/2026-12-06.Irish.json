@@ -1,0 +1,61 @@
+{
+  "title": "An Cliabhán atá faoi Iontaofacht an tSrutha",
+  "intro": "Samhlaigh cathair atá faoi smacht foraithne agus uafáis, áit a bhféadfadh gach caoineadh nuabheirthe contúirt a spreagadh. Tagann inspioráid scanrúil agus tairisceana chuig anam dílis amháin: an muinín is luachmhaire a chur i sreabhadh abhann cumhachtach. Níl aon arm ag cosaint an tsoithigh bhig seo, ach gealltanas ón Té is Airde go bhfillfidh an rud a scaoiltear saor.",
+  "clues": [
+    "Bhí cónaí orm in am inar ordaigh tíoránach naíonáin nuabheirthe a ghabháil agus a mharú, agus líon eagla ár dtithe.",
+    "Fuair ​​mé inspioráid speisialta ó Allah chun mo naíonán a chothú, agus dá mbeadh eagla orm faoin leanbh, an leanbh a chaitheamh san abhainn agus gan brón a dhéanamh.",
+    "Chuir mé mo leanbh i gcófra agus chaith mé san abhainn é, ag muinín i ngealltanas Allah go dtabharfadh sé an leanbh ar ais dom.",
+    "Chuir mé mo pháiste eile le leanúint agus le faire ó chian le feiceáil cad a tharlódh don chliabhrach.",
+    "Folmhaigh mo chroí le brón agus beagnach gur nocht mé a tharla, murach gur neartaigh Allah mo chroí i gcreideamh.",
+    "Thug Allah mo naíonán ar ais chugam ionas go bhféadfainn é a chothú sa phálás féin, tar éis don leanbh diúltú do gach altra eile, ag comhlíonadh a ghealltanais."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Bean chéile Imran",
+        "Máthair Mhúsa",
+        "Muiream, Máthair Íosa",
+        "Bean chéile an Fharó (Asiya)",
+        "Zulaykha, Bean chéile Al-Aziz"
+      ],
+      "answer": "Máthair Mhúsa"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Ag díospóireacht le tíoránach faoi cé a thugann beatha agus bás",
+        "Áirc mhór á tógáil roimh an tuile",
+        "A bheith á chaitheamh i dtine lasrach as íodail a bhriseadh",
+        "Ag caitheamh mo naíonáin isteach san abhainn le inspioráid dhiaga",
+        "Á shlogadh ag iasc mór sa bhfarraige"
+      ],
+      "answer": "Ag caitheamh mo naíonáin isteach san abhainn le inspioráid dhiaga"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "Tobar Zamzam i Mecca",
+        "An Abhainn (Al-Yamm / An Níl)",
+        "Gleann Naofa Tuwa",
+        "Sliabh Judi áit a raibh an Áirc suite",
+        "Uaimh Hira"
+      ],
+      "answer": "An Abhainn (Al-Yamm / An Níl)"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Báite le harm an Pharaoh sa bhfarraige",
+        "Athcheangailte le mo naíonán le haltra a dhéanamh i bpálás an Pharaoh",
+        "Claochlaithe ina cholún salainn le breathnú siar",
+        "Slogtha ag an talamh le seoda",
+        "Buailte ag tintreach as éileamh a dhéanamh Allah a fheiceáil"
+      ],
+      "answer": "Athcheangailte le mo naíonán le haltra a dhéanamh i bpálás an Pharaoh"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

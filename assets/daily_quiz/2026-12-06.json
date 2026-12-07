@@ -1,0 +1,784 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "أَلْفَاظُ الزَّمَنِ",
+        "nameEn": "Words denoting time",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "يَوْمَئِذٍ",
+            "en": "that Day",
+            "ref": "77:45",
+            "verse": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+            "verseEn": "Woe, that Day, to the deniers."
+          },
+          {
+            "ar": "قَبْلَهُمْ",
+            "en": "before them",
+            "ref": "55:74",
+            "verse": "لَمْ يَطْمِثْهُنَّ إِنسٌۭ قَبْلَهُمْ وَلَا جَآنٌّۭ",
+            "verseEn": "Untouched before them by man or jinnī -"
+          },
+          {
+            "ar": "ٱلْأُولَىٰ",
+            "en": "the former",
+            "ref": "53:56",
+            "verse": "هَـٰذَا نَذِيرٌۭ مِّنَ ٱلنُّذُرِ ٱلْأُولَىٰٓ",
+            "verseEn": "This [Prophet (ﷺ)] is a warner from [i.e., like] the former warners."
+          },
+          {
+            "ar": "ثُمَّ",
+            "en": "then, afterwards",
+            "ref": "4:137",
+            "verse": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ ثُمَّ كَفَرُوا۟ ثُمَّ ءَامَنُوا۟ ثُمَّ كَفَرُوا۟ ثُمَّ ٱزْدَادُوا۟ كُفْرًۭا لَّمْ يَكُنِ ٱللَّهُ لِيَغْفِرَ لَهُمْ وَلَا لِيَهْدِيَهُمْ سَبِيلًۢا",
+            "verseEn": "Indeed, those who have believed then disbelieved, then believed then disbelieved, and then increased in disbelief - never will Allāh forgive them, nor will He guide them to a way."
+          }
+        ]
+      },
+      {
+        "name": "أَدَوَاتُ الِاسْتِفْهَام",
+        "nameEn": "Question words asking what, where and whether",
+        "color": "green",
+        "items": [
+          {
+            "ar": "أَيْنَ",
+            "en": "Where",
+            "ref": "26:92",
+            "verse": "وَقِيلَ لَهُمْ أَيْنَ مَا كُنتُمْ تَعْبُدُونَ",
+            "verseEn": "And it will be said to them, \"Where are those you used to worship"
+          },
+          {
+            "ar": "هَلْ",
+            "en": "will? / whether?",
+            "ref": "37:54",
+            "verse": "قَالَ هَلْ أَنتُم مُّطَّلِعُونَ",
+            "verseEn": "He will say, \"Would you [care to] look?\""
+          },
+          {
+            "ar": "فِيمَ",
+            "en": "In what",
+            "ref": "79:43",
+            "verse": "فِيمَ أَنتَ مِن ذِكْرَىٰهَآ",
+            "verseEn": "In what [position] are you that you should mention it?"
+          },
+          {
+            "ar": "مَا",
+            "en": "what?",
+            "ref": "86:2",
+            "verse": "وَمَآ أَدْرَىٰكَ مَا ٱلطَّارِقُ",
+            "verseEn": "And what can make you know what is the night comer?"
+          }
+        ]
+      },
+      {
+        "name": "أَدْوَارٌ بَشَرِيَّةٌ وَاجْتِمَاعِيَّةٌ",
+        "nameEn": "Occupational and relational human roles",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "ٱلسَّاحِرُ",
+            "en": "the magician",
+            "ref": "20:69",
+            "verse": "وَأَلْقِ مَا فِى يَمِينِكَ تَلْقَفْ مَا صَنَعُوٓا۟ ۖ إِنَّمَا صَنَعُوا۟ كَيْدُ سَـٰحِرٍۢ ۖ وَلَا يُفْلِحُ ٱلسَّاحِرُ حَيْثُ أَتَىٰ",
+            "verseEn": "And throw what is in your right hand; it will swallow up what they have crafted. What they have crafted is but the trick of a magician, and the magician will not succeed wherever he is.\""
+          },
+          {
+            "ar": "رَسُولًا",
+            "en": "A Messenger",
+            "ref": "65:11",
+            "verse": "رَّسُولًۭا يَتْلُوا۟ عَلَيْكُمْ ءَايَـٰتِ ٱللَّهِ مُبَيِّنَـٰتٍۢ لِّيُخْرِجَ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ مِنَ ٱلظُّلُمَـٰتِ إِلَى ٱلنُّورِ ۚ وَمَن يُؤْمِنۢ بِٱللَّهِ وَيَعْمَلْ صَـٰلِحًۭا يُدْخِلْهُ جَنَّـٰتٍۢ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ خَـٰلِدِينَ فِيهَآ أَبَدًۭا ۖ قَدْ أَحْسَنَ ٱللَّهُ لَهُۥ رِزْقًا",
+            "verseEn": "[He sent] a Messenger [i.e., Muḥammad (ﷺ)] reciting to you the distinct verses of Allāh that He may bring out those who believe and do righteous deeds from darknesses into the light. And whoever believes in Allāh and does righteousness - He will admit him into gardens beneath which rivers flow to abide therein forever. Allāh will have perfected for him a provision."
+          },
+          {
+            "ar": "قَرِينُهُ",
+            "en": "his companion",
+            "ref": "50:27",
+            "verse": "۞ قَالَ قَرِينُهُۥ رَبَّنَا مَآ أَطْغَيْتُهُۥ وَلَـٰكِن كَانَ فِى ضَلَـٰلٍۭ بَعِيدٍۢ",
+            "verseEn": "His [devil] companion will say, \"Our Lord, I did not make him transgress, but he [himself] was in extreme error.\""
+          },
+          {
+            "ar": "ضَيْفِي",
+            "en": "(are) my guests",
+            "ref": "15:68",
+            "verse": "قَالَ إِنَّ هَـٰٓؤُلَآءِ ضَيْفِى فَلَا تَفْضَحُونِ",
+            "verseEn": "[Lot] said, \"Indeed, these are my guests, so do not shame me."
+          }
+        ]
+      },
+      {
+        "name": "كَلِمَاتُ الْكَثْرَةِ وَالْإِحَاطَةِ",
+        "nameEn": "Words denoting abundance and totality",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "كَثِيرَةً",
+            "en": "much",
+            "ref": "48:20",
+            "verse": "وَعَدَكُمُ ٱللَّهُ مَغَانِمَ كَثِيرَةًۭ تَأْخُذُونَهَا فَعَجَّلَ لَكُمْ هَـٰذِهِۦ وَكَفَّ أَيْدِىَ ٱلنَّاسِ عَنكُمْ وَلِتَكُونَ ءَايَةًۭ لِّلْمُؤْمِنِينَ وَيَهْدِيَكُمْ صِرَٰطًۭا مُّسْتَقِيمًۭا",
+            "verseEn": "Allāh has promised you much booty that you will take [in the future] and has hastened for you this [victory] and withheld the hands of people from you - that it may be a sign for the believers and [that] He may guide you to a straight path."
+          },
+          {
+            "ar": "أَجْمَعِينَ",
+            "en": "all",
+            "ref": "38:85",
+            "verse": "لَأَمْلَأَنَّ جَهَنَّمَ مِنكَ وَمِمَّن تَبِعَكَ مِنْهُمْ أَجْمَعِينَ",
+            "verseEn": "[That] I will surely fill Hell with you and those of them that follow you all together.\""
+          },
+          {
+            "ar": "مُّحِيطٌ",
+            "en": "encompasses",
+            "ref": "85:20",
+            "verse": "وَٱللَّهُ مِن وَرَآئِهِم مُّحِيطٌۢ",
+            "verseEn": "While Allāh encompasses them from behind."
+          },
+          {
+            "ar": "لُّبَدًا",
+            "en": "abundant",
+            "ref": "90:6",
+            "verse": "يَقُولُ أَهْلَكْتُ مَالًۭا لُّبَدًا",
+            "verseEn": "He says, \"I have spent wealth in abundance.\""
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "حكيم",
+    "display": "حَكِيمٍ",
+    "hint": "Divine attribute meaning All-Wise, often paired with All-Knowing",
+    "verseRef": "11:1",
+    "arabicVerse": "الٓر ۚ كِتَـٰبٌ أُحْكِمَتْ ءَايَـٰتُهُۥ ثُمَّ فُصِّلَتْ مِن لَّدُنْ حَكِيمٍ خَبِيرٍ",
+    "verse": "11:1 - Alif, Lām, Rā. [This is] a Book whose verses are perfected and then presented in detail from [one who is] Wise and Aware"
+  },
+  "scramble": {
+    "verseRef": "24:22",
+    "reference": "Surah An-Nur (24:22)",
+    "segments": [
+      "وَلْيَعْفُوا وَلْيَصْفَحُوا",
+      "أَلَا تُحِبُّونَ أَن",
+      "يَغْفِرَ اللَّهُ لَكُمْ",
+      "وَاللَّهُ غَفُورٌ رَّحِيمٌ"
+    ],
+    "translations": [
+      "And not let swear those of virtue those of virtue among you and the amplitude of means that",
+      "they give (to) the near of kin (to) the near of kin and the needy and the emigrants in (the) way",
+      "(of) Allah And let them pardon and let them overlook (Do) not you like that",
+      "Allah should forgive Allah should forgive you And Allah (is) Oft-Forgiving Most Merciful"
+    ],
+    "hint": "A call to forgive others in order to receive Allah's forgiveness",
+    "arabic": "وَلَا يَأْتَلِ أُو۟لُوا۟ ٱلْفَضْلِ مِنكُمْ وَٱلسَّعَةِ أَن يُؤْتُوٓا۟ أُو۟لِى ٱلْقُرْبَىٰ وَٱلْمَسَـٰكِينَ وَٱلْمُهَـٰجِرِينَ فِى سَبِيلِ ٱللَّهِ ۖ وَلْيَعْفُوا۟ وَلْيَصْفَحُوٓا۟ ۗ أَلَا تُحِبُّونَ أَن يَغْفِرَ ٱللَّهُ لَكُمْ ۗ وَٱللَّهُ غَفُورٌۭ رَّحِيمٌ",
+    "words": [
+      "وَلَا يَأْتَلِ أُو۟لُوا۟ ٱلْفَضْلِ مِنكُمْ وَٱلسَّعَةِ أَن",
+      "يُؤْتُوٓا۟ أُو۟لِى ٱلْقُرْبَىٰ وَٱلْمَسَـٰكِينَ وَٱلْمُهَـٰجِرِينَ فِى سَبِيلِ",
+      "ٱللَّهِ ۖ وَلْيَعْفُوا۟ وَلْيَصْفَحُوٓا۟ ۗ أَلَا تُحِبُّونَ أَن",
+      "يَغْفِرَ ٱللَّهُ لَكُمْ ۗ وَٱللَّهُ غَفُورٌۭ رَّحِيمٌ"
+    ],
+    "verseEn": "And let not those of virtue among you and wealth swear not to give [aid] to their relatives and the needy and the emigrants for the cause of Allāh, and let them pardon and overlook. Would you not like that Allāh should forgive you? And Allāh is Forgiving and Merciful."
+  },
+  "roothive": {
+    "center": "ل",
+    "outer": [
+      "ه",
+      "ا",
+      "م",
+      "ت",
+      "ي",
+      "ث"
+    ],
+    "root": {
+      "letters": "مثل",
+      "display": "م ث ل",
+      "translit": "m-th-l",
+      "meaning": "The core idea is likeness or similarity between two things. From it grow words for examples that show a likeness, images that copy a form, and the idea of being alike or exemplary.",
+      "occurrences": 169,
+      "lemmaCount": 7
+    },
+    "words": [
+      {
+        "w": "اله",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "إِلٰه",
+            "gloss": "god",
+            "type": "noun",
+            "root": "أله",
+            "count": 147,
+            "ref": "2:133",
+            "pos": 23,
+            "alt": [
+              "gods",
+              "one god"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "امل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَمَل",
+            "gloss": "hope",
+            "type": "noun",
+            "root": "أمل",
+            "count": 2,
+            "ref": "18:46",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "اهل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَهْل",
+            "gloss": "people",
+            "type": "noun",
+            "root": "أهل",
+            "count": 127,
+            "ref": "2:105",
+            "pos": 6,
+            "alt": [
+              "people of the book",
+              "worthy"
+            ]
+          },
+          {
+            "lemma": "أُهِلَّ",
+            "gloss": "has been dedicated",
+            "type": "verb",
+            "root": "هلل",
+            "count": 4,
+            "ref": "2:173",
+            "pos": 9,
+            "alt": [
+              "dedicated"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "ثلث",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "ثُلُث",
+            "gloss": "two thirds",
+            "type": "noun",
+            "root": "ثلث",
+            "count": 6,
+            "ref": "4:11",
+            "pos": 15,
+            "alt": [
+              "two-thirds"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ثله",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "ثُلَّة",
+            "gloss": "company",
+            "type": "noun",
+            "root": "ثلل",
+            "count": 3,
+            "ref": "56:13",
+            "pos": 1
+          }
+        ]
+      },
+      {
+        "w": "ليل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "لَيْل",
+            "gloss": "night",
+            "type": "noun",
+            "root": "ليل",
+            "count": 84,
+            "ref": "10:24",
+            "pos": 30,
+            "alt": [
+              "nights"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مال",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مال",
+            "gloss": "wealth",
+            "type": "noun",
+            "root": "مول",
+            "count": 86,
+            "ref": "2:188",
+            "pos": 13,
+            "alt": [
+              "any wealth",
+              "wealth of allah"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مثل",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مَثَل",
+            "gloss": "example",
+            "type": "noun",
+            "root": "مثل",
+            "count": 88,
+            "ref": "2:26",
+            "pos": 7,
+            "alt": [
+              "likeness",
+              "comparison"
+            ]
+          },
+          {
+            "lemma": "مِثْل",
+            "gloss": "like",
+            "type": "noun",
+            "root": "مثل",
+            "count": 75,
+            "ref": "2:113",
+            "pos": 21,
+            "alt": [
+              "similar",
+              "as"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ملا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَلَأ",
+            "gloss": "chiefs",
+            "type": "noun",
+            "root": "ملأ",
+            "count": 30,
+            "ref": "11:38",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "مله",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مِلَّة",
+            "gloss": "religion",
+            "type": "noun",
+            "root": "ملل",
+            "count": 15,
+            "ref": "2:130",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "مهل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مُهْل",
+            "gloss": "like molten brass",
+            "type": "noun",
+            "root": "مهل",
+            "count": 3,
+            "ref": "18:29",
+            "pos": 22,
+            "alt": [
+              "like the murky oil",
+              "like molten copper"
+            ]
+          },
+          {
+            "lemma": "مَهِّلِ",
+            "gloss": "allow them respite",
+            "type": "verb",
+            "root": "مهل",
+            "count": 2,
+            "ref": "73:11",
+            "pos": 5,
+            "alt": [
+              "give respite"
+            ],
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "ميل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَيْل",
+            "gloss": "deviation",
+            "type": "noun",
+            "root": "ميل",
+            "count": 2,
+            "ref": "4:27",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "هلم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "هَلُمّ",
+            "gloss": "bring forward",
+            "type": "noun",
+            "root": "هلم",
+            "count": 2,
+            "ref": "6:150",
+            "pos": 2,
+            "alt": [
+              "come"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "الله",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "اللَّه",
+            "gloss": "besides allah",
+            "type": "proper noun",
+            "root": "أله",
+            "count": 2699,
+            "ref": "1:1",
+            "pos": 2,
+            "alt": [
+              "allah",
+              "allah lets go astray"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "الهي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَلْهَى",
+            "gloss": "diverted",
+            "type": "verb",
+            "root": "لهو",
+            "count": 4,
+            "ref": "15:3",
+            "pos": 4,
+            "alt": [
+              "distracts",
+              "divert"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اليم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَلِيم",
+            "gloss": "painful",
+            "type": "adjective",
+            "root": "ألم",
+            "count": 72,
+            "ref": "2:10",
+            "pos": 9,
+            "alt": [
+              "painful punishment"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "امثل",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "أَمْثَل",
+            "gloss": "best of",
+            "type": "noun",
+            "root": "مثل",
+            "count": 1,
+            "ref": "20:104",
+            "pos": 7
+          }
+        ]
+      },
+      {
+        "w": "املي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَمْلَى",
+            "gloss": "give respite",
+            "type": "verb",
+            "root": "ملو",
+            "count": 9,
+            "ref": "3:178",
+            "pos": 6,
+            "alt": [
+              "are dictated"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "تمثل",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "تَمَثَّلَ",
+            "gloss": "assumed for her the likeness",
+            "type": "verb",
+            "root": "مثل",
+            "count": 1,
+            "ref": "19:17",
+            "pos": 8,
+            "form": 5
+          }
+        ]
+      },
+      {
+        "w": "ثالث",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "ثالِث",
+            "gloss": "third",
+            "type": "noun",
+            "root": "ثلث",
+            "count": 2,
+            "ref": "5:73",
+            "pos": 7
+          }
+        ]
+      },
+      {
+        "w": "ثلاث",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "ثَلاث",
+            "gloss": "thirty",
+            "type": "noun",
+            "root": "ثلث",
+            "count": 8,
+            "ref": "7:142",
+            "pos": 3,
+            "alt": [
+              "three"
+            ]
+          },
+          {
+            "lemma": "ثُلاث",
+            "gloss": "three",
+            "type": "noun",
+            "root": "ثلث",
+            "count": 2,
+            "ref": "4:3",
+            "pos": 14
+          }
+        ]
+      },
+      {
+        "w": "ليله",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "لَيْلَة",
+            "gloss": "night",
+            "type": "noun",
+            "root": "ليل",
+            "count": 8,
+            "ref": "2:51",
+            "pos": 5,
+            "alt": [
+              "nights"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مالي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مالِئ",
+            "gloss": "fill",
+            "type": "active participle",
+            "root": "ملأ",
+            "count": 2,
+            "ref": "37:66",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "مثله",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مَثُلَة",
+            "gloss": "similar punishments",
+            "type": "noun",
+            "root": "مثل",
+            "count": 1,
+            "ref": "13:6",
+            "pos": 9
+          }
+        ]
+      },
+      {
+        "w": "مثلي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مُثْلَى",
+            "gloss": "exemplary",
+            "type": "adjective",
+            "root": "مثل",
+            "count": 1,
+            "ref": "20:63",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "مليت",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُلِئَتْ",
+            "gloss": "filled",
+            "type": "verb",
+            "root": "ملأ",
+            "count": 6,
+            "ref": "72:8",
+            "pos": 5,
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "مليم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُلِيم",
+            "gloss": "blameworthy",
+            "type": "active participle",
+            "root": "لوم",
+            "count": 2,
+            "ref": "37:142",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "اللهم",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "اللَّهُمَّ",
+            "gloss": "o allah",
+            "type": "proper noun",
+            "root": "أله",
+            "count": 5,
+            "ref": "3:26",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "ثلاثه",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "ثَلاثَة",
+            "gloss": "three",
+            "type": "noun",
+            "root": "ثلث",
+            "count": 13,
+            "ref": "2:196",
+            "pos": 49
+          }
+        ]
+      },
+      {
+        "w": "تماثيل",
+        "family": true,
+        "points": 6,
+        "senses": [
+          {
+            "lemma": "تَماثِيل",
+            "gloss": "statues",
+            "type": "noun",
+            "root": "مثل",
+            "count": 2,
+            "ref": "21:52",
+            "pos": 7
+          }
+        ]
+      }
+    ],
+    "otherFamily": [],
+    "maxScore": 63,
+    "featuredRoot": "مثل"
+  }
+}

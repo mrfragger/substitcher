@@ -1,0 +1,61 @@
+{
+  "title": "I-Cradle Ephathiswe i-Current",
+  "intro": "Khawucinge ngesixeko esibanjwe ngumthetho noloyiko, apho ukukhala kwentsha yonke kunokubiza ingozi. Kumphefumlo omnye othembekileyo kuza ugqozi oluyoyikisayo noluthambileyo: ukubeka ithemba elixabisekileyo kumsinga womlambo omkhulu. Akukho mkhosi ulinda esi sikhephe sincinci, kuphela sisithembiso esivela koPhezukonke sokuba oko kukhululwayo kuya kubuya.",
+  "clues": [
+    "Ndandiphila ngexesha apho umlawuli okhohlakeleyo wayeyalela ukuba iintsana ezisandul’ ukuzalwa zibanjwe zibulawe, kwaye uloyiko lwaluzalise amakhaya ethu.",
+    "Ndifumene ugqozi olukhethekileyo oluvela ku-Allah lokuba ndincancise usana lwam, kwaye ukuba ndiyoyika umntwana, ndimlahle emlanjeni ndingabi nasizi.",
+    "Ndabeka umntwana wam ebhokisini ndaza ndamphosa emlanjeni, ndithembele kwisithembiso sika-Allah sokuba uza kumbuyisela umntwana.",
+    "Ndithumele omnye umntwana wam ukuba amlandele aze abukele kude ukuze abone ukuba kuza kwenzeka ntoni esifubeni.",
+    "Intliziyo yam yaba yintlupheko ngenxa yosizi, ndaza ndaphantse ndayityhila into eyenzekileyo, ukuba u-Allah wayengayiqinisanga intliziyo yam elukholweni.",
+    "U-Allah wabuyisela usana lwam kum ukuze ndikwazi ukuncancisa umntwana ebhotwe ngokwalo, emva kokuba umntwana engazange avume bonke abanye abahlengikazi, ezalisekisa isithembiso sakhe."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "Umfazi ka-Imran",
+        "Umama kaMusa",
+        "UMaryam, uMama kaIsa",
+        "Umfazi kaFaro (uAsiya)",
+        "UZulaykha, Umfazi ka-Al-Aziz"
+      ],
+      "answer": "Umama kaMusa"
+    },
+    "trial": {
+      "label": "Uvavanyo/Isiganeko",
+      "options": [
+        "Ukuphikisana ngozwilakhe malunga nokuba ngubani onika ubomi nokufa",
+        "Ukwakha umkhombe omkhulu ngaphambi komkhukula",
+        "Ukuphoswa emlilweni ovuthayo ngenxa yokuqhekeza izithixo",
+        "Ndiphosa usana lwam emlanjeni ngokuphefumlelwa nguThixo",
+        "Ukuginywa yintlanzi enkulu elwandle"
+      ],
+      "answer": "Ndiphosa usana lwam emlanjeni ngokuphefumlelwa nguThixo"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "Iqula laseZamzam eMakkah",
+        "Umlambo (Al-Yamm / UmNayile)",
+        "Intlambo Engcwele yaseTuwa",
+        "INtaba iJudi apho iTyeya yayiphumle khona",
+        "Umqolomba waseHira"
+      ],
+      "answer": "Umlambo (Al-Yamm / UmNayile)"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "Batshoniswe ngumkhosi kaFaro elwandle",
+        "Ndiphinde ndadibana nosana lwam ukuze ndincancise endlwini kaFaro",
+        "Iguqulwe yaba yintsika yetyuwa yokujonga ngasemva",
+        "Uginywe ngumhlaba ngobutyebi",
+        "Ubethwe yindudumo ngenxa yokufuna ukubona uAllah"
+      ],
+      "answer": "Ndidibene nosana lwam ukuze ndincancise endlwini kaFaro"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

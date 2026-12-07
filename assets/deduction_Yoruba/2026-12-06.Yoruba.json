@@ -1,0 +1,61 @@
+{
+  "title": "A fi Àpótí Ẹ̀rọ Agbára tí a gbé kalẹ̀ fún Ìsinsìnyí",
+  "intro": "Fojú inú wo ìlú kan tí òfin àti ìbẹ̀rù ti dì mú, níbi tí gbogbo igbe ọmọ tuntun lè pe ewu. Ìmísí kan wà fún ọkàn olóòótọ́ kan tí ó ní ìbẹ̀rù àti àánú: láti fi ìgbẹ́kẹ̀lé tí ó ṣeyebíye jùlọ sínú ìṣàn odò ńlá kan. Kò sí ẹgbẹ́ ọmọ ogun tí ó ń ṣọ́ ọkọ̀ kékeré yìí, àfi ìlérí láti ọ̀dọ̀ Ọ̀gá Ògo pé ohun tí a tú sílẹ̀ yóò padà wá.",
+  "clues": [
+    "Mo gbé ní àkókò kan tí apànìyàn kan pàṣẹ pé kí a mú àwọn ọmọ tuntun kí a sì pa wọ́n, ìbẹ̀rù sì kún ilé wa.",
+    "Mo gba awokose pataki lati odo Allah lati fun omo mi ni itosi, ti mo ba si bẹru fun omo naa, lati ju omo naa sinu odo ki n ma banuje.",
+    "Mo gbé ọmọ mi sínú àpótí kan mo sì jù ú sínú odò náà, mo gbẹ́kẹ̀lé ìlérí Allah pé òun yóò dá ọmọ náà padà fún mi.",
+    "Mo rán ọmọ mi kejì láti tẹ̀lé e kí ó sì máa wò ó láti ọ̀nà jíjìn láti wo ohun tí yóò ṣẹlẹ̀ sí àyà náà.",
+    "Ọkàn mi di òfo pẹ̀lú ìbànújẹ́, mo sì fẹ́rẹ̀ sọ ohun tó ṣẹlẹ̀, tí Allah kò bá fún mi ní agbára nínú ìgbàgbọ́.",
+    "Allah mú ọmọ mi padà wá sọ́dọ̀ mi kí n lè máa tọ́jú ọmọ náà ní ààfin fúnra rẹ̀, lẹ́yìn tí ọmọ náà kọ̀ láti fún àwọn olùtọ́jú mìíràn ní ìtọ́jú, tí ó sì mú ìlérí Rẹ̀ ṣẹ."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Iyawo Imran",
+        "Ìyá Mósè",
+        "Màríà, Ìyá Isa",
+        "Ìyàwó Fáráò (Asiya)",
+        "Zulaykha, Iyawo Al-Aziz"
+      ],
+      "answer": "Ìyá Mósè"
+    },
+    "trial": {
+      "label": "Ìdánwò/Ìṣẹ̀lẹ̀",
+      "options": [
+        "Jíjíròrò nípa ẹni tí ó fúnni ní ìyè àti ikú",
+        "Kíkọ́ ọkọ̀ ńlá kan kí ìkún omi tó dé",
+        "Jíjẹ́ ẹni tí a jù sínú iná tí ń jó fún fífọ́ àwọn òrìṣà",
+        "Jíjí ọmọ mi sínú odò nípasẹ̀ ìmísí àtọ̀runwá",
+        "Bí ẹja ńlá kan nínú òkun bá gbé e mì"
+      ],
+      "answer": "Jíjí ọmọ mi sínú odò nípasẹ̀ ìmísí àtọ̀runwá"
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Kànga Zamzam ní Makkah",
+        "Odò (Al-Yamm / Nile)",
+        "Àfonífojì Mímọ́ ti Tuwa",
+        "Òkè Judi níbi tí Àpótí Ẹ̀rí dúró sí",
+        "Ihò Hira"
+      ],
+      "answer": "Odò (Al-Yamm / Nile)"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "Pẹ̀lú àwọn ọmọ ogun Fáráò nínú òkun ni wọ́n rì sínú omi",
+        "Mo tún dara pọ̀ mọ́ ọmọ ọwọ́ mi láti tọ́jú ní ààfin Farao",
+        "A yípadà sí ọ̀wọ̀n iyọ̀ fún wíwo ẹ̀yìn",
+        "Ilẹ̀ gbé e mì pẹ̀lú àwọn ìṣúra",
+        "Ààrá mànàmáná kan lù mí fún bíbéèrè láti rí Allah"
+      ],
+      "answer": "Mo tún dara pọ̀ mọ́ ọmọ ọwọ́ mi láti tọ́jú ní ààfin Farao"
+    }
+  },
+  "verseRef": "28:7",
+  "arabic": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "verse": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\" (28:7)"
+}

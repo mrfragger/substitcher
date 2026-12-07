@@ -1,0 +1,61 @@
+{
+  "title": "Domus Sculptae et Signum Sacrum",
+  "intro": "Finge vallem ubi rupes in sedes tutas formatae sunt et prosperitas ad superbiam duxit. Ad hanc communitatem venit propheta cum signo vivo ab Allah, experimento oboedientiae et gratitudinis. Quod secutum est, admonitio in memoria incisa manet omnibus qui cogitant.",
+  "clues": [
+    "Communitas eramus arte et abundantia praedita, et domos tutas e montibus sculpsimus.",
+    "Missus est nobis propheta ex nobis, Salih, qui nos vocavit ut solum Allah colamus.",
+    "Signum postulavimus ut veracitatem eius probaremus, et Deus camelam misit in experimentum manifestum.",
+    "Iussi sumus ut eam vicissim bibere sineremus neque eam noceremus.",
+    "Imperio contemnimus et eam vincula constrinximus, de nostra contumelia gloriantes, quamquam moniti erant.",
+    "Ingenti flatu correpti sumus, et mane exanimes in domibus nostris iacebamus."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui Sumus?",
+      "options": [
+        "Populus Thamud",
+        "Populus Nuh",
+        "Populus Madyani",
+        "Populus Sabae",
+        "Populus Tubbae"
+      ],
+      "answer": "Populus Thamud"
+    },
+    "trial": {
+      "label": "Quae fuit magna nostra probatio?",
+      "options": [
+        "Nuntios ad oppidum Ya-Sin missis interficiendo",
+        "Manna et coturnices in deserto postulantes",
+        "Recusans ingredi Terram Sanctam propter metum",
+        "Adoratio vituli aurei absente Mosa",
+        "Camelam Dei tamquam signum honorans"
+      ],
+      "answer": "Camelam Dei tamquam signum honorans"
+    },
+    "location": {
+      "label": "Quod erat signum nostrum principale?",
+      "options": [
+        "Camelus Allah",
+        "Manna e caelo missum",
+        "Vitulus ex Ornamentis Factus",
+        "Arca Nuh",
+        "Ignis Refrigeratus et Tutus Factus"
+      ],
+      "answer": "Camelus Allah"
+    },
+    "outcome": {
+      "label": "Quid fuit nostrum exitus ultimus?",
+      "options": [
+        "In simias transformati propter sabbatum violandum",
+        "Lapidibus argillae coctae e caelo destructis",
+        "In mari submersus dum Musam persequebatur",
+        "Abreptus vento vehementi et glaciali",
+        "Deletus ingenti flatu propter contumaciam"
+      ],
+      "answer": "Deletus ingenti flatu propter contumaciam"
+    }
+  },
+  "verseRef": "41:17",
+  "arabic": "وَأَمَّا ثَمُودُ فَهَدَيْنَـٰهُمْ فَٱسْتَحَبُّوا۟ ٱلْعَمَىٰ عَلَى ٱلْهُدَىٰ فَأَخَذَتْهُمْ صَـٰعِقَةُ ٱلْعَذَابِ ٱلْهُونِ بِمَا كَانُوا۟ يَكْسِبُونَ",
+  "verse": "And as for Thamūd, We guided them, but they preferred blindness over guidance, so the thunderbolt of humiliating punishment seized them for what they used to earn. (41:17)"
+}
