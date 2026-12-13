@@ -1,0 +1,61 @@
+{
+  "title": "Blaze bi Pride taal",
+  "intro": "Xalaatal sudoon danga jege leeru feeñu bi ba sa mbokk daf lay may nga toog ci rang bu njëkk, waaye nga tann réy-réy ak ñaawal. Lii dafay nettali jaar-jaaru nit ku alal ak darajaam digoon ni dina ñu ko aar, waaye mbañeel gi mu àndaloon ci dëgg moo tax mu am ëlëg guñu bind ci benn chapitre bu gàtt te neex.",
+  "clues": [
+    "Man maa gënoon jege Yonent bu mujj bi, waaye nekk naa benn ci noon yi gëna ñaaw.",
+    "Dama jëfandikoo samay loxo ak sama làmmiñ ak sama alal ngir ñaawal, lor, ak téye wooteb Yàlla.",
+    "Dañu ma artu ni sama alal ak sama liggéey duñu ma musal.",
+    "Maa ngi nekk ci musiba ak sama jabar, yorkatu matt biy gëna xëcc mbañeel gi.",
+    "Dañu wàcce benn Suura ci sama kaw, di wax ni samay loxo dina ñu ñàkk seen bakkan.",
+    "Ñu xamee ma ni Baay biy tàkk xal, mooma nara nekk safara gu tàng."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Man Kan laa?",
+      "options": [
+        "Walid ibn al-mugiira",
+        "Utba ibn Rabiha",
+        "Umayyah ibn Khalaf",
+        "Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Jëf bu siiw",
+      "options": [
+        "Yobbu ab larme ak ay ñay ngir song Kaaba",
+        "Ñu xuloo ak Ibrahim ci joxe dundu ak dee",
+        "Baña bàyyi, ñaawal, gaañ Yonent-Yàlla Mohamed",
+        "Nelaw naa ci lëmu doj ay xarnu ngir rëcci fitnaal",
+        "kër yuñ tass ci tundu yi ci Al-Hijr"
+      ],
+      "answer": "Baña bàyyi, ñaawal, gaañ Yonent-Yàlla Mohamed"
+    },
+    "location": {
+      "label": "Ëlëm bu am solo ci yàqu-yàqu",
+      "options": [
+        "Naat bu wurus buy yuuxu",
+        "Palais bu am weer bu am dër bu nooy",
+        "Fibre palme buñ laxas",
+        "Baton bu xaajale géej gi",
+        "Gaal gu ñu tabax ci ndigalu Yàlla"
+      ],
+      "answer": "Fibre palme buñ laxas"
+    },
+    "outcome": {
+      "label": "Résultat Divine",
+      "options": [
+        "Dañu may nguuru ngelaw, jinn ak picc",
+        "Ñu dekkal ko mu dundu, dem asamaan si, sargal ko",
+        "Nelaw nañu ko téemeeri at ba noppi dekkal ko",
+        "Mucc nañu ak gëmkat yi ci gaal gi ci mbënd mi",
+        "Dañu leen daan ñu dugg ci safara gu tàng, alal ji amul benn njariñ"
+      ],
+      "answer": "Dañu leen daan ñu dugg ci safara gu tàng, alal ji amul benn njariñ"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Zulm saroyi ichidan ibodat",
+  "intro": "O'zingizni mutlaq hokimiyat saroyida tasavvur qiling, u yerda itoatsizlik qiynoq va o'lim deganidir. Boylik, takabburlik va ochiq ishonchsizlik bilan o'ralgan holda, bitta sodiq qalb sirni mahkam ushlaydi va dunyoviy ulug'vorlikdan ancha yuqori uy so'rashga jur'at etadi.",
+  "clues": [
+    "Men o'zini oliy hukmdor deb da'vo qilgan zolimning xonadonida yashardim.",
+    "Men Muso orqali ko'rsatilgan alomatlarni ko'rdim va qalbim ishondi, saroy esa inkor etdi.",
+    "Daryodan topilgan chaqaloq uchun rahm-shafqat so'rab yolvordim, toki o'sha bola orqali tasalli topilsin.",
+    "Men atrofimda e'lon qilingan soxta ilohiylikni rad etdim va faqat Allohga Rabbim sifatida sodiq qoldim.",
+    "Men imonimdan voz kechish o'rniga azob-uqubatlarga va tahdidlarga chidadim.",
+    "Men duo qildim: \"Ey Parvardigorim, menga O'z huzuringda jannatda bir uy bino qil va meni zolim qavmdan qutqar.\""
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Imronning xotini",
+        "Lutning xotini",
+        "Fir'avnning xotini (Osiyo)",
+        "Nuhning xotini",
+        "Abu Lahabning xotini"
+      ],
+      "answer": "Fir'avnning xotini (Osiyo)"
+    },
+    "trial": {
+      "label": "Sinov / Tadbir",
+      "options": [
+        "Baliq ovlash bilan shanba kunini buzdi va jazolandi",
+        "Fir'avn saroyida yashab, Allohga ishongani uchun qiynoqqa solingan",
+        "Xazina to'planib, yer tomonidan yutib yuborildi",
+        "Kema qurilishini masxara qildi va cho'kib ketdi",
+        "Dalil sifatida osmondan dasturxon yozilishini talab qildi"
+      ],
+      "answer": "Fir'avn saroyida yashab, Allohga ishongani uchun qiynoqqa solingan"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Kema tog' ustiga qurilgan",
+        "Jannatda Allohga yaqin joyda ibodat qilingan uy",
+        "Olov salqin va tinch qildi",
+        "Osmondan tushirilgan dasturxon",
+        "Oltin buzoq yo'qligida sig'inilgan"
+      ],
+      "answer": "Jannatda Allohga yaqin joyda ibodat qilingan uy"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Masad surasida ism bilan la'natlangan",
+        "Ta'qib qilayotgan qo'shin bilan dengizda cho'kib ketdi",
+        "Shabbat kunini buzgani uchun o'zgartirildi",
+        "Alloh tomonidan barcha mo'minlar uchun namuna sifatida ko'rsatilgan",
+        "Allohdan boshqa sig'iniladigan butga aylantirildi"
+      ],
+      "answer": "Alloh tomonidan barcha mo'minlar uchun namuna sifatida ko'rsatilgan"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

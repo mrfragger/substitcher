@@ -1,0 +1,61 @@
+{
+  "title": "Ang Panalangin mula sa Loob ng Palasyo ng Tiraniya",
+  "intro": "Gunigunihin ang iyong sarili sa loob ng isang palasyo ng ganap na kapangyarihan, kung saan ang pagsuway ay nangangahulugan ng pagpapahirap at kamatayan. Napapaligiran ng kayamanan, kayabangan, at hayagang kawalan ng paniniwala, isang tapat na kaluluwa ang nananatiling matatag sa lihim at nangahas na humingi ng isang tahanan na higit pa sa makamundong kariktan.",
+  "clues": [
+    "Nanirahan ako sa mismong sambahayan ng malupit na nag-aangking siya ang pinakamataas na panginoon.",
+    "Nakita ko ang mga palatandaang ipinakita sa pamamagitan ni Musa, at naniwala ang aking puso samantalang itinanggi ng palasyo.",
+    "Nagsumamo ako ng awa para sa sanggol na natagpuan sa ilog, na sana'y dumating ang ginhawa sa pamamagitan ng batang iyon.",
+    "Tinanggihan ko ang huwad na kabanalan na ipinapahayag sa paligid ko at kumapit nang mahigpit kay Allah lamang bilang aking Panginoon.",
+    "Tiniis ko ang paghihirap at mga pagbabanta sa halip na talikuran ang aking pananampalataya.",
+    "Nanalangin ako: Panginoon ko, itayo Mo po ako malapit sa Iyo ng isang bahay sa Paraiso, at iligtas Mo po ako mula sa mga taong mapang-api."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Sino Ako?",
+      "options": [
+        "Ang Asawa ni Imran",
+        "Ang Asawa ni Lut",
+        "Ang Asawa ni Paraon (Asiyah)",
+        "Ang Asawa ni Noah",
+        "Ang Asawa ni Abu Lahab"
+      ],
+      "answer": "Ang Asawa ni Paraon (Asiyah)"
+    },
+    "trial": {
+      "label": "Pagsubok / Kaganapan",
+      "options": [
+        "Nilabag ang Sabbath sa pamamagitan ng pangingisda at pinarusahan",
+        "Pinahirapan dahil sa paniniwala kay Allah habang naninirahan sa palasyo ng Paraon",
+        "Nag-impok ng kayamanan at nilamon ng lupa",
+        "Kinutya ang paggawa ng Arko at nalunod",
+        "Humingi ng mesa na inihanda mula sa langit bilang patunay"
+      ],
+      "answer": "Pinahirapan dahil sa paniniwala kay Allah habang naninirahan sa palasyo ng Paraon"
+    },
+    "location": {
+      "label": "Pangunahing Elemento",
+      "options": [
+        "Ang Arka na itinayo sa ibabaw ng bundok",
+        "Isang bahay sa Paraiso ang ipinagdasal malapit sa Allah",
+        "Ang apoy ay nagpalamig at nagpapayapa",
+        "Ang nakahandang mesa na ipinadala mula sa langit",
+        "Ang ginintuang guya ay sinasamba habang wala"
+      ],
+      "answer": "Isang bahay sa Paraiso ang ipinagdasal malapit sa Allah"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Isinumpa sa pangalan sa Surah Al-Masad",
+        "Nalunod sa dagat kasama ang humahabol na hukbo",
+        "Binago dahil sa paglabag sa Sabbath",
+        "Inilatag ng Allah bilang halimbawa para sa lahat ng mananampalataya",
+        "Ginawang isang idolo na sinasamba bukod kay Allah"
+      ],
+      "answer": "Inilatag ng Allah bilang halimbawa para sa lahat ng mananampalataya"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

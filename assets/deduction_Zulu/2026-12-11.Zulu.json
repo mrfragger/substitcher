@@ -1,0 +1,61 @@
+{
+  "title": "Ukubekezela Okukhunjulwa Ngesihe",
+  "intro": "Phakathi kwamagama angenakubalwa athwalwa ngesambulo, umuntu oyedwa ukhanya buthule ngaphandle kwendaba ende noma ukubhekana okumangalisayo. Njengoba idunyiswa ngokukhulunywa okufushane kodwa okunamandla kanye nezinye izinceku eziqinile, lo mphefumulo ukhunjulwa ngokukhuthazela nokulunga kunokuba kube yizimangaliso noma imibuso. Umsebenzi uwukuthola ubuwena obugcinwe ngesineke nesihawu saphezulu.",
+  "clues": [
+    "Kukhulunywa ngami kafushane kwiQuran, ngaphandle kwendaba ende enemininingwane ngami.",
+    "Ngikhunjulwa kanye no-Ismail no-Idris kule ndima efanayo.",
+    "Ngichazwa njengomunye walabo ababebekezela futhi bekhuthazela.",
+    "Ngibalwa phakathi kwezinceku zika-Allah ezilungile.",
+    "U-Allah uthi ngangeniswa esiheni saKhe.",
+    "Igama lami lisho lowo onesabelo noma umthwalo wemfanelo, futhi ngaziwa ngokuthi uDhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ngingubani mina?",
+      "options": [
+        "U-Abu Lahab Umphikisi",
+        "UQarun Uyisicebi Esiqhoshayo",
+        "UHamani Umakhi",
+        "Umprofethi uDhul-Kifl",
+        "UNamrud uMbusi Wesihluku"
+      ],
+      "answer": "Umprofethi uDhul-Kifl"
+    },
+    "trial": {
+      "label": "Isivivinyo/Umcimbi",
+      "options": [
+        "Ukuhola ibutho ngokumelene noTalut empini",
+        "Kudunyiswe ngokubekezela nokulunga kanye nabanye abaprofethi",
+        "Ukuphikisana no-Ibrahim ngobukhosi nokuphila nokufa",
+        "Ukugwinywa yinhlanzi enkulu olwandle",
+        "Ukwakha umbhoshongo ophakeme ukuze ubuke izulu"
+      ],
+      "answer": "Kudunyiswe ngokubekezela nokulunga kanye nabanye abaprofethi"
+    },
+    "location": {
+      "label": "Isici Esiyinhloko",
+      "options": [
+        "Ibutho lezindlovu eMakkah",
+        "Umhume wabalele",
+        "Ulwandle lwahlukana ngenxa kaMusa",
+        "Umlilo ulungiselelwe u-Ibrahim",
+        "Kukhulunywe ngakho kanye no-Ismail no-Idris"
+      ],
+      "answer": "Kukhulunywe ngakho kanye no-Ismail no-Idris"
+    },
+    "outcome": {
+      "label": "Umphumela",
+      "options": [
+        "Uqalekisiwe ngezandla ezibhubhayo kanye nelangabi",
+        "Ukwamukelwa esiheni sika-Allah phakathi kwabalungile",
+        "Kugwinywe umhlaba ngengcebo",
+        "Ngicwile olwandle nababungazi",
+        "Wabhujiswa ukuqhuma okukhulu okuvela esibhakabhakeni"
+      ],
+      "answer": "Ukwamukelwa esiheni sika-Allah phakathi kwabalungile"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Qilleensi Roobni Hin Baatu",
+  "intro": "Biyya humna olka’aa fi of tuulummaa bocame keessatti sagalee kophaa ta’e tokko qofa waaqeffachuuf waama ture. Hoggantoota humna qabaniin kan fudhatama dhabee fi kan itti qoosame, lakkoofsi kun yeroo duumessi dukkanaa’aan walitti qabamu jabaatee dhaabbate — garuu duumessi sun araara tokkollee hin qaban, xumura murteessaa qofa.",
+  "clues": [
+    "Ummata jajjaboo fi of tuulummaa waaqolii sobaa waaqeffatutti nan ergame.",
+    "Rabbiin tokkicha gabbaruufi araarama isarraa akka kadhatu ummata kiyya waame.",
+    "Sabni koo gowwaa fi sobduu naan jedhee natti qoosa, ragaa koos gaafate.",
+    "Rabbiin Ragaa kiyya akka ta’ee fi waan isaan itti hiriiran irraa bilisa ta’uu labse.",
+    "Hayyama Rabbiitiin malee miidhaan tokkollee na tuquu akka hin dandeenye ummata kiyyaatti hime.",
+    "Anaafi warri anaa wajjin amanan araaradhaan kan fayyine yoo ta’u, qilleensi hamaan gogaa ta’e immoo warra gantoota balleesse."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ani Eenyu?",
+      "options": [
+        "Abuu Lahaab",
+        "Khidr Gabricha Rabbii",
+        "Nabi Idriis",
+        "Nabi Al-Yaasaa'.",
+        "Nabi Hud"
+      ],
+      "answer": "Nabi Hud"
+    },
+    "trial": {
+      "label": "Yaali/Taatee",
+      "options": [
+        "Bishaan Badiisaa Guddaa jalaa ba’uuf Taabotni Ijaaruu",
+        "Qurxummii guddaa galaana keessatti liqimfamuu",
+        "Ummanni 'Ad Rabbiin tokkicha gabbaranii sanyummaa akka dhiisan waamuun",
+        "Waaqolii tolfamoo cabsuuf ibiddatti darbatamuu",
+        "Masrii keessatti hidhamee abjuu hiikuu"
+      ],
+      "answer": "Ummanni 'Ad Rabbiin tokkicha gabbaranii sanyummaa akka dhiisan waamuun"
+    },
+    "location": {
+      "label": "Qaama Ijoo",
+      "options": [
+        "Gaala dubaraa akka mallattoo ifa ta'etti ergamte",
+        "Halkan torbaa fi guyyaa saddeetiif qilleensi cimaan gogaa hin qabne",
+        "Re'ee faaya warqee irraa hojjetame",
+        "Simbirroonni dhagaa suphee bishaanitti makame baatanii deeman",
+        "Lolaan guutummaa lafaa uwwise"
+      ],
+      "answer": "Halkan torbaa fi guyyaa saddeetiif qilleensi cimaan gogaa hin qabne"
+    },
+    "outcome": {
+      "label": "Bu'aa",
+      "options": [
+        "Anaa fi amantoonni araaramaan fayyine osoo sabni koo addaan citee jiruu",
+        "Sanbata cabsuu kootiin gara hantuutaatti jijjiirame",
+        "Barii dhohinsa cimaa tokkoon qabame",
+        "Qabeenya koo waliin dacheen liqimfame",
+        "Waraana koo waliin galaana keessatti liqimfame"
+      ],
+      "answer": "Aniifi amantoonni osoo sabni koo addaan ciccituu araaramaan fayyine"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

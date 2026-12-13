@@ -1,0 +1,61 @@
+{
+  "title": "Tiranlık Sarayının İçinden Gelen Dua",
+  "intro": "Kendinizi mutlak gücün hüküm sürdüğü, itaatsizliğin işkence ve ölüm anlamına geldiği bir sarayın içinde hayal edin. Zenginlik, kibir ve açık inançsızlıkla çevrili bir ortamda, sadık bir ruh gizlice direniyor ve dünyevi ihtişamın çok ötesinde bir yuva istemeye cesaret ediyor.",
+  "clues": [
+    "Kendisini en yüksek lord ilan eden zalim hükümdarın evinde yaşadım.",
+    "Musa aracılığıyla gösterilen işaretleri gördüm ve saray inkar ederken kalbim inandı.",
+    "Nehirde bulunan bebek için merhamet diledim, o çocuk aracılığıyla teselli bulabileyim diye dua ettim.",
+    "Çevremde ilan edilen sahte ilahlığı reddettim ve yalnızca Allah'ı Rabbim olarak kabul ettim.",
+    "İnancımdan vazgeçmektense işkencelere ve tehditlere katlandım.",
+    "Dua ettim: Rabbim, bana cennette, yanına bir ev inşa et ve beni zalimlerden koru."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "İmran'ın karısı",
+        "Lut'un Karısı",
+        "Firavunun Karısı (Asiyah)",
+        "Nuh'un Karısı",
+        "Ebu Lahab'ın karısı"
+      ],
+      "answer": "Firavunun Karısı (Asiyah)"
+    },
+    "trial": {
+      "label": "Deneme / Etkinlik",
+      "options": [
+        "Balık tutarak Şabat gününü ihlal etti ve cezalandırıldı.",
+        "Firavunun sarayında yaşarken Allah'a inanması nedeniyle işkence gördü.",
+        "Biriktirilmiş hazine yerin dibine gömüldü.",
+        "Nuh'un Gemisi'nin yapımını alaya aldı ve boğuldu.",
+        "Cennetten indirilmiş bir sofra düzeni talep etti, bunun kanıtı olarak."
+      ],
+      "answer": "Firavunun sarayında yaşarken Allah'a inanması nedeniyle işkence gördü."
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Nuh'un Gemisi dağın üzerine inşa edildi.",
+        "Allah'ın huzurunda dua edilen cennetteki bir ev.",
+        "Ateş serin ve huzurlu bir ortam yarattı.",
+        "Cennetten indirilen sofra kurulmuştu.",
+        "Yokluğunda tapılan altın buzağı"
+      ],
+      "answer": "Allah'ın huzurunda dua edilen cennetteki bir ev."
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Mesad Suresi'nde adı ile lanetlenmiştir.",
+        "Peşinden gelen ordu tarafından denizde boğuldu.",
+        "Şabat gününü ihlal ettiği için dönüştürüldü.",
+        "Allah tarafından tüm müminler için örnek olarak ortaya konmuştur.",
+        "Allah'ın yanı sıra tapılan bir puta dönüştürüldü."
+      ],
+      "answer": "Allah tarafından tüm müminler için örnek olarak ortaya konmuştur."
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

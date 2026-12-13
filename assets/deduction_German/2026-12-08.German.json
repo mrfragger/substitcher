@@ -1,0 +1,61 @@
+{
+  "title": "Das Gebet aus dem Inneren des Palastes der Tyrannei",
+  "intro": "Stell dir vor, du befindest dich in einem Palast absoluter Macht, wo Widerstand Folter und Tod bedeutet. Umgeben von Reichtum, Arroganz und offenem Unglauben hält eine gläubige Seele im Verborgenen stand und wagt es, nach einer Heimat jenseits weltlichen Glanzes zu fragen.",
+  "clues": [
+    "Ich lebte im Haushalt des Tyrannen, der sich selbst als höchsten Herrn bezeichnete.",
+    "Ich sah die Zeichen, die mir durch Musa gezeigt wurden, und mein Herz glaubte daran, während der Palast es leugnete.",
+    "Ich flehte um Gnade für das im Fluss gefundene Kind, damit Trost durch dieses Kind kommen möge.",
+    "Ich wies die falsche Göttlichkeit, die um mich herum verkündet wurde, zurück und hielt an Allah allein als meinem Herrn fest.",
+    "Ich ertrug lieber Qualen und Drohungen, als meinem Glauben abzuschwören.",
+    "Ich betete: Mein Herr, baue mir nahe bei Dir ein Haus im Paradies und errette mich vor den ungerechten Menschen."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Die Frau von Imran",
+        "Die Frau der Lut",
+        "Die Frau des Pharao (Asiyah)",
+        "Die Frau von Nuh",
+        "Die Frau von Abu Lahab"
+      ],
+      "answer": "Die Frau des Pharao (Asiyah)"
+    },
+    "trial": {
+      "label": "Prüfung / Veranstaltung",
+      "options": [
+        "Er brach den Sabbat durch Fischen und wurde dafür bestraft.",
+        "Wegen seines Glaubens an Allah wurde er im Palast des Pharaos gefoltert.",
+        "Sie hortete Schätze und wurde von der Erde verschlungen",
+        "Er verspottete den Bau der Arche und ertrank.",
+        "Er verlangte als Beweis einen vom Himmel gedeckten Tisch."
+      ],
+      "answer": "Wegen seines Glaubens an Allah wurde er im Palast des Pharaos gefoltert."
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Die Arche wurde auf dem Berg gebaut",
+        "Ein Haus im Paradies, für das in der Nähe Allahs gebetet wurde",
+        "Das Feuer sorgte für Kühle und Ruhe.",
+        "Der vom Himmel herabgesandte Tisch ist gedeckt",
+        "Das goldene Kalb wurde in Abwesenheit verehrt."
+      ],
+      "answer": "Ein Haus im Paradies, für das in der Nähe Allahs gebetet wurde"
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Im Surah Al-Masad mit Namen verflucht",
+        "Im Meer ertrunken, verfolgt von der Armee",
+        "Verurteilt wegen Verstoßes gegen den Sabbat",
+        "von Allah als Vorbild für alle Gläubigen vorgegeben",
+        "Es wurde zu einem Götzenbild, das neben Allah angebetet wird."
+      ],
+      "answer": "von Allah als Vorbild für alle Gläubigen vorgegeben"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

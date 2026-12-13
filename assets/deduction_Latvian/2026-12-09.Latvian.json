@@ -1,0 +1,61 @@
+{
+  "title": "Sacensība, kas noveda pie notiesāšanas",
+  "intro": "Jūs stāvat pārpildītā galmā, kur vara pieprasa lojalitāti un izrādi. Jūsu priekšā divas puses gatavojas publiskai cīņai — vienā pusē lielīga valdnieka autoritāte, otrā pusē — vientuļš Allāha kalps, bruņojies tikai ar patiesību. Ap jums pulcējas slaveni mākslinieki, kas aicināti aizstāvēt galma godu. Vērojiet uzmanīgi, jo vienā mirklī ilūzija sabruks, un tās vietā stāsies pārliecība.",
+  "clues": [
+    "Mēs savā zemē bijām slaveni ar savu prasmi radīt ilūzijas un tikām izsaukti uz lielu sacensību.",
+    "Mēs vienojāmies tikties svētku dienā, lai visi cilvēki varētu vērot mūsu priekšnesumu.",
+    "Mēs nometām virves un nūjas, un tie šķita ātri pārvietojamies skatītāju acu priekšā.",
+    "Mēs vērojām, kā Mūsas spieķis aprija mūsu safabricēto, atmaskojot patiesību.",
+    "Mēs nokritām zemē un apliecinājām ticību Musas un Haruna Kungam.",
+    "Valdnieks mums draudēja nogriezt rokas un kājas un sist krustā uz palmu stumbriem, tomēr mēs palikām nelokāmi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Faraona burvji",
+        "Alas ļaudis",
+        "Ziloņa ļaudis",
+        "Ar-Rasas iedzīvotāji",
+        "Meža biedri"
+      ],
+      "answer": "Faraona burvji"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Soļoja kopā ar ziloņiem, lai iznīcinātu Kaabu",
+        "Gadsimtiem ilgi gulēja alā, lai izvairītos no vajāšanām",
+        "Noraidīja pasākumu un tika iznīcināti zemestrīces dēļ",
+        "Pieprasīja no debesīm klātu galdu kā pierādījumu",
+        "Izaicināja Musu ar burvestībām un tad ticēja Allāham"
+      ],
+      "answer": "Izaicināja Musu ar burvestībām un tad ticēja Allāham"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Ala un suns, kas sargā tās ieeju",
+        "Kamielis kā zīme no Allāha",
+        "Virves un nūjas, kas šķita kustamies",
+        "Ababila putni nes māla akmeņus",
+        "Galds klāts ar ēdienu no debesīm"
+      ],
+      "answer": "Virves un nūjas, kas šķita kustamies"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Pacietīgi ticēja un izturēja krustā sišanas draudus",
+        "Tika likti gulēt kā zīme paaudzēm ilgi",
+        "Tika pārvērsti par pērtiķiem par sabata pārkāpšanu",
+        "Noslīka jūrā, vajājot ticīgos",
+        "Tika iznīcināti spēcīga sprādziena rezultātā no debesīm"
+      ],
+      "answer": "Pacietīgi ticēja un izturēja krustā sišanas draudus"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

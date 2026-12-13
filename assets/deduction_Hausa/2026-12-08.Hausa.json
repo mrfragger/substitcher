@@ -1,0 +1,61 @@
+{
+  "title": "Addu'a daga cikin Fadar Mulkin Daular",
+  "intro": "Ka yi tunanin kanka a cikin fadar da ke da cikakken iko, inda rashin biyayya ke nufin azabtarwa da mutuwa. A kewaye da dukiya, girman kai, da rashin yarda a fili, wani mai aminci yana riƙe da ƙarfi a ɓoye kuma yana ƙoƙarin neman gida fiye da kyawun duniya.",
+  "clues": [
+    "Na zauna a gidan azzalumin da ya yi iƙirarin cewa shi ne babban ubangiji.",
+    "Na ga alamun da aka nuna ta hannun Musa, kuma zuciyata ta yi imani yayin da fadar ta musanta.",
+    "Na roƙi jinƙai ga jaririn da aka samu a cikin kogin, domin jinƙai ya samu ta wurin wannan yaron.",
+    "Na ƙi allahntakar ƙarya da aka yi shelarta a kusa da ni kuma na riƙe Allah shi kaɗai a matsayin Ubangijina.",
+    "Na jure wa azaba da barazana maimakon in yi watsi da imanina.",
+    "Na yi addu'a: Ya Ubangijina, ka gina mini gida kusa da kai a Aljanna, kuma ka cece ni daga mutanen da ba su da adalci."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wanene Ni?",
+      "options": [
+        "Matar Imran",
+        "Matar Lutu",
+        "Matar Fir'auna (Asiyah)",
+        "Matar Nuhu",
+        "Matar Abu Lahab"
+      ],
+      "answer": "Matar Fir'auna (Asiyah)"
+    },
+    "trial": {
+      "label": "Gwaji / Taro",
+      "options": [
+        "Ya karya Asabar ta hanyar kamun kifi kuma an hukunta shi",
+        "An azabtar da shi saboda imani da Allah yayin da yake zaune a fadar Fir'auna",
+        "Taska da aka tara kuma ƙasa ta haɗiye ta",
+        "Ya yi ba'a ga ginin Jirgin kuma ya nutsar da shi",
+        "Ya nemi a shimfiɗa teburi daga sama a matsayin shaida"
+      ],
+      "answer": "An azabtar da shi saboda imani da Allah yayin da yake zaune a fadar Fir'auna"
+    },
+    "location": {
+      "label": "Babban Sinadari",
+      "options": [
+        "An gina Akwatin a kan dutse",
+        "Wani gida a Aljanna ya yi addu'a ga Allah kusa da shi",
+        "Wutar ta yi sanyi kuma ta kasance cikin kwanciyar hankali",
+        "An saukar da teburin daga sama",
+        "An yi wa maraƙin zinare sujada a wurin da ba a nan ba"
+      ],
+      "answer": "Wani gida a Aljanna ya yi addu'a ga Allah kusa da shi"
+    },
+    "outcome": {
+      "label": "Sakamako",
+      "options": [
+        "La'ananne da suna a cikin Suratul Masad",
+        "An nutsar da shi cikin teku tare da rundunar da ke bin sa",
+        "An canza shi saboda keta dokar Asabar",
+        "Allah ya kafa misali ga dukkan masu imani",
+        "Ya zama abin bautawa banda Allah"
+      ],
+      "answer": "Allah ya kafa misali ga dukkan masu imani"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

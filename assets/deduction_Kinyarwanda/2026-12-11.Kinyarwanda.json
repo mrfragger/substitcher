@@ -1,0 +1,61 @@
+{
+  "title": "Ukwihangana kwibukwa mu mbabazi",
+  "intro": "Mu mazina menshi anyura mu ihishurwa, hari ishusho imwe irabagirana bucece nta nkuru ndende cyangwa ngo habeho guhangana gukomeye. Ihawe icyubahiro mu magambo make ariko akomeye hamwe n'abandi bagaragu bashikamye, iyi roho yibukwa kubera kwihangana no gukiranuka aho kuba ibitangaza cyangwa ubwami. Inshingano ni ukumenya umwirondoro wabitswe mu kwihangana no mu mbabazi z'Imana.",
+  "clues": [
+    "Muri Korowani havugwamo gato gusa, nta nkuru ndende irambuye kuri njye.",
+    "Ndibukwa hamwe na Ismail na Idris muri icyo gice kimwe.",
+    "Nvugwa ko ndi mu bantu bihanganye kandi bihangana.",
+    "Ndi mu bagaragu b'intungane ba Allah.",
+    "Allah avuga ko ninjijwe mu mbabazi ze.",
+    "Izina ryanjye risobanura umuntu ufite igice cyangwa inshingano, kandi nitwa Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndi nde?",
+      "options": [
+        "Abu Lahab, Umwanzi",
+        "Qarun Umukire w'Imbaraga",
+        "Hamani Umwubatsi",
+        "Intumwa Dhul-Kifl",
+        "Namrud Umunyagitugu"
+      ],
+      "answer": "Intumwa Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Igeragezwa/Ikibazo",
+      "options": [
+        "Kuyobora ingabo zirwanya Talut mu ntambara",
+        "Yashimiwe kwihangana no gukiranuka hamwe n'abahanuzi bagenzi be",
+        "Gutongana na Ibrahim ku bwami n'ubuzima n'urupfu",
+        "Kumirwa n'ifi nini mu nyanja",
+        "Kubaka umunara muremure wo kureba ijuru"
+      ],
+      "answer": "Yashimiwe kwihangana no gukiranuka hamwe n'abahanuzi bagenzi be"
+    },
+    "location": {
+      "label": "Ikintu cy'ingenzi",
+      "options": [
+        "Ingabo z'inzovu i Makka",
+        "Ubuvumo bw'abasinziriye",
+        "Inyanja yatandukanye na Musa",
+        "Umuriro wateguriwe Ibrahim",
+        "Byavuzwe hamwe na Ismail na Idris"
+      ],
+      "answer": "Byavuzwe hamwe na Ismail na Idris"
+    },
+    "outcome": {
+      "label": "Ibisubizo",
+      "options": [
+        "Bavumwe n'amaboko n'umuriro biri kurimbuka",
+        "Yemerewe mu mbabazi za Allah mu bantu b'intungane",
+        "Isi yamizwe n'ubutunzi bwayo",
+        "Barohamye mu nyanja hamwe n'abashyitsi",
+        "Yasenyutse kubera guturika gukomeye kwaturutse mu ijuru"
+      ],
+      "answer": "Yemerewe mu mbabazi za Allah mu bantu b'intungane"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

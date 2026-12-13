@@ -1,0 +1,61 @@
+{
+  "title": "La llama encendida por el orgullo",
+  "intro": "Imagínese estar tan cerca de la luz de la revelación que el parentesco le ofreciera un lugar privilegiado, pero elegir en cambio el orgullo y la burla. Esta es la historia de un personaje cuya riqueza y estatus prometían protección, pero cuya hostilidad hacia la verdad selló un destino inmortalizado en un breve e impactante capítulo.",
+  "clues": [
+    "Yo era el pariente consanguíneo más cercano del último Mensajero, pero me convertí en uno de sus enemigos más acérrimos.",
+    "Utilicé mis manos, mi lengua y mi riqueza para burlarme, dañar y bloquear el llamado a Alá.",
+    "Me advirtieron que ni mis riquezas ni lo que ganara me salvarían jamás.",
+    "Estoy condenada a la ruina junto a mi cónyuge, el que transportaba la leña y avivó la hostilidad.",
+    "Se reveló una sura completa sobre mí, declarando que mis manos perecerían.",
+    "Soy conocido como el Padre de la Llama, destinado a un Fuego abrasador."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayyah ibn Khalaf",
+        "Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Hecho infame",
+      "options": [
+        "Dirigió un ejército con elefantes contra la Kaaba.",
+        "Discutió con Ibrahim sobre dar vida y muerte.",
+        "Se opusieron persistentemente, ridiculizaron y perjudicaron al profeta Mahoma.",
+        "Durmió en una cueva durante siglos para escapar de la persecución.",
+        "Casas excavadas en las montañas de Al-Hijr"
+      ],
+      "answer": "Se opusieron persistentemente, ridiculizaron y perjudicaron al profeta Mahoma."
+    },
+    "location": {
+      "label": "Elemento clave de la ruina",
+      "options": [
+        "Un becerro dorado que mugía",
+        "Un palacio de cristal con suelo liso.",
+        "Una cuerda de fibra de palma retorcida",
+        "Un bastón que separó el mar",
+        "Un arca construida bajo instrucción divina"
+      ],
+      "answer": "Una cuerda de fibra de palma retorcida"
+    },
+    "outcome": {
+      "label": "Resultado divino",
+      "options": [
+        "Se le concedió un reino de viento, genios y pájaros.",
+        "Elevado vivo a los cielos y honrado",
+        "Lo hicieron dormir durante cien años y luego lo resucitaron.",
+        "Salvados del diluvio junto con los creyentes a bordo del arca.",
+        "Condenado a entrar en un fuego abrasador, sin riquezas de ningún beneficio."
+      ],
+      "answer": "Condenado a entrar en un fuego abrasador, sin riquezas de ningún beneficio."
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

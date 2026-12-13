@@ -1,0 +1,61 @@
+{
+  "title": "Vítr, který nepřinesl déšť",
+  "intro": "V zemi tyčící se síly a vytesané hrdosti volal osamělý hlas k uctívání Jediného. Odmítnuta a zesměšňována mocnými vůdci, tato postava stála pevně, zatímco se stahovaly temné mraky – ale ty mraky nepřinesly žádné slitování, pouze rozhodný cíl.",
+  "clues": [
+    "Byl jsem poslán k mocnému a arogantnímu lidu, který uctíval falešné bohy.",
+    "Vyzval jsem svůj lid, aby uctíval jedině Alláha a žádal Něho o odpuštění.",
+    "Můj lid se mi posmíval, nazýval mě hlupákem a lhářem a požadoval po mně důkaz.",
+    "Prohlásil jsem, že Alláh je mým svědkem a že jsem prost toho, co k Němu přidružují.",
+    "Řekl jsem svému lidu, že se mě nemůže dotknout nic zlého, leda s Alláhovým dovolením.",
+    "Já i ti, kdo se mnou uvěřili, byli jsme spaseni milosrdenstvím, zatímco prudký, neplodný vítr zničil ty, kteří popírali."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Abú Laháb",
+        "Khidr, služebník Alláha",
+        "Prorok Idrís",
+        "Prorok Al-Yása",
+        "Prorok Hud"
+      ],
+      "answer": "Prorok Hud"
+    },
+    "trial": {
+      "label": "Zkušební verze/událost",
+      "options": [
+        "Stavba archy pro přežití Velké potopy",
+        "Být spolknut velkou rybou v moři",
+        "Výzva obyvatelům Adu k uctívání pouze Alláha a opuštění idolů",
+        "Být vhozen do ohně za rozbití idolů",
+        "Výklad snů během vězení v Egyptě"
+      ],
+      "answer": "Výzva obyvatelům Adu k uctívání pouze Alláha a opuštění idolů"
+    },
+    "location": {
+      "label": "Klíčový prvek",
+      "options": [
+        "Velbloudice vyslaná jako jasné znamení",
+        "Prudký neúrodný vítr po sedm nocí a osm dní",
+        "Tele vyrobené ze zlatých šperků",
+        "Ptáci nesoucí kameny z vypálené hlíny",
+        "Potopa, která zasáhla celou zemi"
+      ],
+      "answer": "Prudký neúrodný vítr po sedm nocí a osm dní"
+    },
+    "outcome": {
+      "label": "Výsledek",
+      "options": [
+        "Já a věřící jsme byli spaseni milosrdenstvím, zatímco můj lid byl odříznut",
+        "Byl jsem proměněn v opice za porušení Sabatu",
+        "Za úsvitu mě zachvátil mocný výbuch",
+        "Byl jsem pohlcen zemí i s mými poklady",
+        "Utopil jsem se se svou armádou v moři"
+      ],
+      "answer": "Já a věřící jsme byli spaseni milosrdenstvím, zatímco můj lid byl odříznut"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

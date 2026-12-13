@@ -1,0 +1,61 @@
+{
+  "title": "Umonde Okhunjulwayo Ngenceba",
+  "intro": "Phakathi kwamagama angenakubalwa athwalwa ngesityhilelo, umntu omnye ukhanya ngokuzolileyo ngaphandle kwebali elide okanye ukujongana ngemidlalo. Ehlonitshwa ngokukhankanywa okufutshane kodwa okunamandla kunye nabanye abakhonzi abazinzileyo, lo mphefumlo ukhunjulwa ngokunyamezela nobulungisa kunokuba ukhunjulwe ngemimangaliso okanye ubukumkani. Umsebenzi kukufumanisa ubuwena obugcinwe ngomonde nangenceba kaThixo.",
+  "clues": [
+    "Ndikhankanywa kancinci kwiQuran, ngaphandle kwebali elide elineenkcukacha ngam.",
+    "Ndikhunjulwa kunye no-Ismail no-Idris kwisiqendu esinye.",
+    "Ndichazwa njengabanye babantu ababenomonde nababenyamezela.",
+    "Ndibalwa phakathi kwabakhonzi baka-Allah abalungileyo.",
+    "UAllah uthi ndangeniswa kwinceba Yakhe.",
+    "Igama lam lithetha lowo unesabelo okanye uxanduva, kwaye ndaziwa njengoDhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "U-Abu Lahab Umchasi",
+        "UQarun Osisityebi Oqhayisayo",
+        "UHaman Umakhi",
+        "Umprofeti uDhul-Kifl",
+        "UNamrud uMtyholi"
+      ],
+      "answer": "Umprofeti uDhul-Kifl"
+    },
+    "trial": {
+      "label": "Uvavanyo/Isiganeko",
+      "options": [
+        "Ukukhokela umkhosi nxamnye noTalut edabini",
+        "Udunyiswe ngomonde nobulungisa kunye nabanye abaprofeti",
+        "Ukuphikisana no-Ibrahim malunga nobukumkani, ubomi nokufa",
+        "Ukuginywa yintlanzi enkulu elwandle",
+        "Ukwakha inqaba ephakamileyo ukuze ujonge izulu"
+      ],
+      "answer": "Udunyiswe ngomonde nobulungisa kunye nabanye abaprofeti"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "Umkhosi weendlovu eMakkah",
+        "Umqolomba wabaleleyo",
+        "Ulwandle lwahlukana ngenxa kaMusa",
+        "Umlilo ulungiselelwe u-Ibrahim",
+        "Kukhankanyiwe ecaleni kuka-Ismail no-Idris"
+      ],
+      "answer": "Kukhankanyiwe ecaleni kuka-Ismail no-Idris"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "Uqalekisiwe ngezandla ezitshabalalayo kunye nelangatye",
+        "Ukungeniswa kwinceba ka-Allah phakathi kwabalungileyo",
+        "Uginywe ngumhlaba ngobutyebi",
+        "Nditshonile elwandle kunye nababuki zindwendwe",
+        "Itshatyalaliswe kukuqhuma okukhulu okuvela esibhakabhakeni"
+      ],
+      "answer": "Ukungeniswa kwinceba ka-Allah phakathi kwabalungileyo"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Dolina dveh vrtov",
+  "intro": "Predstavljajte si, da vstopate v dolino, blagoslovljeno z obiljem na vseh straneh, kjer preskrba teče brez težav in je hvaležnost edina zahtevana cena. To je zgodba o uspešni skupnosti, ki je kot znak božje naklonjenosti dobila dva bujna vrta, a je bila preizkušena z nehvaležnostjo in odvračanjem pozornosti.",
+  "clues": [
+    "Bili smo skupnost, ki ji je bil dan jasen znak v našem bivališču.",
+    "Živeli smo med dvema vrtovoma, enim na naši desni in enim na naši levi.",
+    "Rečeno nam je bilo, naj jemo od tistega, kar nam je dal naš Gospod, in naj mu bomo hvaležni.",
+    "Blagoslovljeni smo bili z dobro deželo in najbolj odpuščajočim Gospodom.",
+    "Obrnili smo se stran, zato je bila poplava jezu poslana proti nam.",
+    "Naša dva vrta smo zamenjali z vrtovi grenkega sadja, tamariske in redkih lotosovih dreves."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Ljudje iz Junusa",
+        "Ljudje iz Tubbe",
+        "Spremljevalci Ar-Rass",
+        "Prebivalci Sabe",
+        "Ljudje iz Madyana"
+      ],
+      "answer": "Prebivalci Sabe"
+    },
+    "trial": {
+      "label": "Preizkus / dogodek",
+      "options": [
+        "Močan potres, ki nas je zajel ob zori",
+        "Gromoglasen udar, ki nas je pustil brez življenja v naših domovih",
+        "Utapljanje v morju med zasledovanjem vernikov",
+        "Kamni iz žgane gline so deževali na nas",
+        "Poplava jezu, poslana po odvrnitvi"
+      ],
+      "answer": "Poplava jezu, poslana po odvrnitvi"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Dva vrta na desni in levi",
+        "Lesena barka, zgrajena pod božjim nadzorom",
+        "Vzvišeni stebri, ki jim v deželi ni para",
+        "Zlato tele, ki je mukalo",
+        "Hiše, vklesane v gore"
+      ],
+      "answer": "Dva vrta na desni in levi"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Spremenili so nas v opice, ker smo kršili soboto",
+        "Rešila nas je razcepitev morja",
+        "Naše vrtove so nadomestili grenko sadje, tamariski in nekaj lotosovih dreves.",
+        "Vojska ptic je našo vojsko obmetavala s kamenjem",
+        "Dolga leta so nas morali spati v jami"
+      ],
+      "answer": "Naše vrtove so nadomestili grenko sadje, tamariski in nekaj lotosovih dreves."
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

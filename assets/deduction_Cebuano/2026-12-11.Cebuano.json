@@ -1,0 +1,61 @@
+{
+  "title": "Ang Pailub nga Gihinumduman sa Kalooy",
+  "intro": "Taliwala sa dili maihap nga mga ngalan nga gidala pinaagi sa pagpadayag, usa ka tawo ang hilom nga misidlak nga walay taas nga istorya o dramatikong komprontasyon. Gipasidunggan sa usa ka mubo apan gamhanang paghisgot uban sa ubang lig-on nga mga alagad, kini nga kalag gihinumduman tungod sa paglahutay ug pagkamatarong imbes nga mga milagro o mga gingharian. Ang buluhaton mao ang pagbutyag sa usa ka identidad nga gitipigan sa pailub ug balaan nga kalooy.",
+  "clues": [
+    "Nahisgotan lang ako sa Quran sa mubo nga panahon, walay taas ug detalyado nga istorya bahin kanako.",
+    "Nahinumduman ko uban ni Ismail ug Idris sa samang parapo.",
+    "Gihulagway ako nga usa sa mga mapailubon ug mapinadayonon.",
+    "Ako giisip nga usa sa mga matarong nga alagad sa Allah.",
+    "Ang Allah naghisgot nga ako gidawat ngadto sa Iyang kalooy.",
+    "Ang akong ngalan nagpasabot nga ang usa nga adunay bahin o responsibilidad, ug ako nailhan nga Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kinsa Ako?",
+      "options": [
+        "Si Abu Lahab ang Kaaway",
+        "Si Qarun ang Adunahang Hambogero",
+        "Si Haman nga Magtutukod",
+        "Propeta Dhul-Kifl",
+        "Si Namrud ang Malupigon"
+      ],
+      "answer": "Propeta Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Pagsulay/Hingpit",
+      "options": [
+        "Nanguna sa usa ka kasundalohan batok kang Talut sa gubat",
+        "Gidayeg tungod sa pailub ug pagkamatarong uban sa iyang mga kaubang propeta",
+        "Nakiglalis kang Ibrahim bahin sa pagkahari, kinabuhi ug kamatayon",
+        "Gitulon sa usa ka dakong isda sa dagat",
+        "Pagtukod og taas nga tore aron pagtan-aw sa langit"
+      ],
+      "answer": "Gidayeg tungod sa pailub ug pagkamatarong uban sa iyang mga kaubang propeta"
+    },
+    "location": {
+      "label": "Pangunang Elemento",
+      "options": [
+        "Ang kasundalohan sa mga elepante sa Makkah",
+        "Ang langob sa mga natulog",
+        "Ang dagat nabahin alang kang Musa",
+        "Ang kalayo giandam alang kang Ibrahim",
+        "Nahisgotan uban ni Ismail ug Idris"
+      ],
+      "answer": "Nahisgotan uban ni Ismail ug Idris"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Tinunglo sa nagkadunot nga mga kamot ug siga",
+        "Gidawat sa kalooy sa Allah taliwala sa mga matarong",
+        "Gilamoy sa yuta uban sa mga bahandi",
+        "Nalumos sa dagat uban sa mga host",
+        "Gilaglag sa kusog nga pagbuto gikan sa langit"
+      ],
+      "answer": "Gidawat sa kalooy sa Allah taliwala sa mga matarong"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

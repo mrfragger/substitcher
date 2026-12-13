@@ -1,0 +1,61 @@
+{
+  "title": "Vējš, kas nenesa lietu",
+  "intro": "Zemē, kur valdīja milzīgs spēks un lepnums, atskanēja vientuļa balss, kas aicināja pielūgt Vienīgo. Varenu līderu noraidīta un izsmieta, šī figūra stingri turējās, kamēr krājās tumši mākoņi, taču šie mākoņi nenesa žēlastību, tikai izšķirošu galu.",
+  "clues": [
+    "Es tiku sūtīts pie varenas un augstprātīgas tautas, kas pielūdza viltus dievus.",
+    "Es aicināju savus ļaudis pielūgt tikai Allāhu un meklēt Viņa piedošanu.",
+    "Mani ļaudis mani izsmēja, saucot mani par muļķi un meli, un pieprasīja manus pierādījumus.",
+    "Es paziņoju, ka Allāhs ir mans liecinieks un esmu brīvs no tā, ko viņi Viņam saista.",
+    "Es teicu saviem ļaudīm, ka man nekas ļauns nevar tikt nodarīts, izņemot ar Allāha atļauju.",
+    "Es un tie, kas ticēja kopā ar mani, tika izglābti žēlastībā, kamēr spēcīgā, neauglīgā vētra iznīcināja noliedzējus."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Abu Lahābs",
+        "Khidr, Allāha kalps",
+        "Pravietis Idriss",
+        "Pravietis Al-Jasa",
+        "Pravietis Huds"
+      ],
+      "answer": "Pravietis Huds"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Šķirsta būvēšana, lai pārdzīvotu Lielos plūdus",
+        "Lielas zivs norīšana jūrā",
+        "Aicinot Adas iedzīvotājus pielūgt tikai Allāhu un atteikties no elkiem",
+        "Iemešana ugunī par elku salauzšanu",
+        "Sapņu interpretācija ieslodzījuma laikā Ēģiptē"
+      ],
+      "answer": "Aicinot Adas iedzīvotājus pielūgt tikai Allāhu un atteikties no elkiem"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Kamielis, kas sūtīta kā skaidra zīme",
+        "Septiņas naktis un astoņas dienas pūta spēcīgs neauglīgs vējš",
+        "No zelta rotaslietas darināts teļš",
+        "Putni nes cepta māla akmeņus",
+        "Plūdi, kas aptvēra visu zemi"
+      ],
+      "answer": "Septiņas naktis un astoņas dienas pūta spēcīgs neauglīgs vējš"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Es un ticīgie tikām izglābti žēlsirdības dēļ, kamēr mani ļaudis tika nogriezti.",
+        "Es tiku pārvērsts par pērtiķi par sabata pārkāpšanu",
+        "Rītausmā mani sagrāba varens sprādziens",
+        "Mani aprija zeme kopā ar maniem dārgumiem",
+        "Es kopā ar savu armiju noslīku jūrā"
+      ],
+      "answer": "Es un ticīgie tikām izglābti žēlsirdības dēļ, kamēr mani ļaudis tika nogriezti."
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

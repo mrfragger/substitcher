@@ -1,0 +1,61 @@
+{
+  "title": "Concursul care s-a transformat în condamnare",
+  "intro": "Stai într-o curte aglomerată, unde puterea cere loialitate și spectacol. În fața ta, două părți se pregătesc pentru o confruntare publică - pe de o parte, autoritatea unui conducător lăudăros, pe de altă parte, un singur slujitor al lui Allah înarmat doar cu adevăr. În jurul tău se adună artiști celebri, chemați să apere onoarea curții. Urmărește cu atenție, căci într-o singură clipă, iluzia se va prăbuși și certitudinea îi va lua locul.",
+  "clues": [
+    "Eram renumiți în țara noastră pentru priceperea noastră în iluzii și am fost chemați la o mare competiție.",
+    "Am convenit să ne întâlnim într-o zi de festival, pentru ca toți oamenii să poată fi martori la spectacolul nostru.",
+    "Am aruncat frânghiile și bastoanele, și acestea păreau să se miște rapid sub ochii celor care ne priveau.",
+    "Am privit cum personalul lui Musa a înghițit ceea ce fabricasem, expunând adevărul.",
+    "Ne-am prosternat și am mărturisit credința în Domnul lui Moise și al lui Harun.",
+    "Am fost amenințați de conducător cu tăierea mâinilor și picioarelor și răstignirea pe trunchiuri de palmier, totuși am rămas neclintiți."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cine sunt eu?",
+      "options": [
+        "Magicienii Faraonului",
+        "Oamenii din peșteră",
+        "Oamenii elefantului",
+        "Locuitorii din Ar-Rass",
+        "Companionii Pădurii"
+      ],
+      "answer": "Magicienii Faraonului"
+    },
+    "trial": {
+      "label": "Proces/Eveniment",
+      "options": [
+        "A mărșăluit cu elefanți pentru a distruge Kaaba",
+        "A dormit într-o peșteră timp de secole pentru a scăpa de persecuție",
+        "Au respins măsura și au fost distruși de cutremur",
+        "A cerut o masă pregătită din cer ca dovadă",
+        "L-a provocat pe Musa cu vrăjitorie, apoi a crezut în Allah"
+      ],
+      "answer": "L-a provocat pe Musa cu vrăjitorie, apoi a crezut în Allah"
+    },
+    "location": {
+      "label": "Element cheie",
+      "options": [
+        "O peșteră și un câine care îi păzește intrarea",
+        "O cămilă ca semn de la Allah",
+        "Frânghii și bastoane care păreau să se miște",
+        "Păsările din Ababil care cărează pietre de lut",
+        "O masă pregătită cu mâncare din ceruri"
+      ],
+      "answer": "Frânghii și bastoane care păreau să se miște"
+    },
+    "outcome": {
+      "label": "Rezultat",
+      "options": [
+        "A crezut și a îndurat cu răbdare amenințările cu răstignirea",
+        "Au fost făcuți să doarmă ca semn pentru generații",
+        "Am fost transformați în maimuțe pentru că au încălcat Sabatul",
+        "S-au înecat în mare în timp ce îi urmăreau pe credincioși",
+        "Au fost distruse de o explozie puternică din cer"
+      ],
+      "answer": "A crezut și a îndurat cu răbdare amenințările cu răstignirea"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

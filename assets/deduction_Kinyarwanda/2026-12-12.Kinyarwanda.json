@@ -1,0 +1,61 @@
+{
+  "title": "Umuyaga Utazanye Imvura",
+  "intro": "Mu gihugu cy’imbaraga nini n’ubwibone bukabije, ijwi rimwe ryasabaga gusenga Umwe rukumbi. Yanzwe kandi ashinyagurirwa n’abayobozi bakomeye, uyu muntu yahagaze ashikamye mu gihe ibicu byijimye byateranye - ariko ibyo bicu nta mbabazi byari bifite, ahubwo byari iherezo rikomeye.",
+  "clues": [
+    "Natumwe ku bantu b'intwari kandi b'abirasi basengaga imana z'ibinyoma.",
+    "Nahamagariye abantu banjye gusenga Allah wenyine no gusaba imbabazi kuri We.",
+    "Abantu banjye baransetse, banyita umuswa n'umubeshyi, kandi bansaba ibimenyetso.",
+    "Navuze ko Allah ari umuhamya wanjye kandi ko ntari mu byo bamufatanya na byo.",
+    "Nabwiye abantu banjye ko nta kibi cyankoraho keretse Allah abinyemereye.",
+    "Njye n'abo nemeye hamwe nanjye twakijijwe n'imbabazi, mu gihe umuyaga mwinshi w'umutamenwa warimburaga abahakanaga."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndi nde?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, Umugaragu wa Allah",
+        "Umuhanuzi Idris",
+        "Intumwa Al-Yasa'",
+        "Umuhanuzi Hud"
+      ],
+      "answer": "Umuhanuzi Hud"
+    },
+    "trial": {
+      "label": "Igeragezwa/Ikibazo",
+      "options": [
+        "Kubaka Inkuge kugira ngo irokoke Umwuzure Ukomeye",
+        "Kumirwa n'ifi nini mu nyanja",
+        "Guhamagarira abantu ba 'Ad gusenga Allah wenyine no kureka ibigirwamana",
+        "Gutabwa mu muriro kubera kumenagura ibishushanyo",
+        "Gusobanura inzozi igihe yari afungiye muri Egiputa"
+      ],
+      "answer": "Guhamagarira abantu ba 'Ad gusenga Allah wenyine no kureka ibigirwamana"
+    },
+    "location": {
+      "label": "Ikintu cy'ingenzi",
+      "options": [
+        "Ingamiya y'ingore yoherejwe nk'ikimenyetso gisobanutse",
+        "Umuyaga ukomeye w'amajoro arindwi n'iminsi umunani warahushye cyane",
+        "Inyana yakozwe mu mitako ya zahabu",
+        "Inyoni zitwaye amabuye y'ibumba ryatetse",
+        "Umwuzure watwikiriye isi yose"
+      ],
+      "answer": "Umuyaga ukomeye w'amajoro arindwi n'iminsi umunani warahushye cyane"
+    },
+    "outcome": {
+      "label": "Ibisubizo",
+      "options": [
+        "Njye n'abizera twakijijwe n'imbabazi mu gihe abantu banjye bari baraciwe",
+        "Nahinduwe nk'inkende kubera kwica Isabato",
+        "Nafashwe n'igisasu gikomeye mu gitondo",
+        "Namizwe n'isi hamwe n'ubutunzi bwanjye",
+        "Narohamye hamwe n'ingabo zanjye mu nyanja"
+      ],
+      "answer": "Njye n'abizera twakijijwe n'imbabazi mu gihe abantu banjye bari baraciwe"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

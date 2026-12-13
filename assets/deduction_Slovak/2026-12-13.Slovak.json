@@ -1,0 +1,61 @@
+{
+  "title": "Plameň zapálený pýchou",
+  "intro": "Predstavte si, že ste tak blízko svetla zjavenia, že príbuzenstvo ponúka miesto v prvom rade, no namiesto toho si vyberáte pýchu a výsmech. Toto je príbeh postavy, ktorej bohatstvo a postavenie sľubovali ochranu, ale ktorej nepriateľstvo voči pravde spečatilo osud zvečnený v krátkej, prenikavej kapitole.",
+  "clues": [
+    "Mal som najbližšie pokrvné puto s posledným Poslom, no napriek tomu som sa stal jedným z jeho najzúrivejších nepriateľov.",
+    "Používal som svoje ruky, jazyk a bohatstvo na to, aby som sa vysmieval, ubližoval a blokoval volanie k Alahovi.",
+    "Bol som varovaný, že ani moje bohatstvo, ani to, čo som zarobil, ma nikdy nezachráni.",
+    "Som v troskách spárovaný so svojím manželom/manželkou, nosičom dreva, ktorý podnecoval nepriateľstvo.",
+    "Bola o mne zjavená celá súra, ktorá mi prisudzuje záhubu.",
+    "Som známy ako Otec plameňa, predurčený pre planúci Oheň."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umajja ibn Chalaf",
+        "Abu Džahl",
+        "Abú Laháb"
+      ],
+      "answer": "Abú Laháb"
+    },
+    "trial": {
+      "label": "Známy skutok",
+      "options": [
+        "Viedol armádu so slonmi proti Kaabe",
+        "Hádal sa s Ibrahimom o daní života a smrti",
+        "Neustále sa staval proti prorokovi Mohamedovi, zosmiešňoval ho a ubližoval mu",
+        "Stáročia spal v jaskyni, aby unikol prenasledovaniu",
+        "Vytesané domy v horách v Al-Hijr"
+      ],
+      "answer": "Neustále sa staval proti prorokovi Mohamedovi, zosmiešňoval ho a ubližoval mu"
+    },
+    "location": {
+      "label": "Kľúčový prvok ruiny",
+      "options": [
+        "Zlaté teľa, ktoré bučalo",
+        "Sklenený palác s hladkou podlahou",
+        "Lano zo skrútených palmových vlákien",
+        "Palica, ktorá rozdelila more",
+        "Archa postavená podľa božského pokynu"
+      ],
+      "answer": "Lano zo skrútených palmových vlákien"
+    },
+    "outcome": {
+      "label": "Božský výsledok",
+      "options": [
+        "Udelené kráľovstvo vetra, džinov a vtákov",
+        "Zaživa pozdvihnutý do nebies a uctievaný",
+        "Uspatý na sto rokov a potom vzkriesený",
+        "Zachránení s veriacimi na palube korábu pred potopou",
+        "Odsúdený vstúpiť do planúceho ohňa, bez bohatstva, z ktorého by nemal úžitok"
+      ],
+      "answer": "Odsúdený vstúpiť do planúceho ohňa, bez bohatstva, z ktorého by nemal úžitok"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

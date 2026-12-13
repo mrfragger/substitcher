@@ -1,0 +1,61 @@
+{
+  "title": "Der Kampf, der zur Verurteilung führte",
+  "intro": "Du stehst in einem überfüllten Hof, wo Macht Loyalität und Prunk fordert. Vor dir bereiten sich zwei Seiten auf einen öffentlichen Kampf vor – auf der einen Seite die Autorität eines prahlerischen Herrschers, auf der anderen ein einsamer Diener Allahs, bewaffnet nur mit der Wahrheit. Um dich herum versammeln sich gefeierte Künstler, herbeigerufen, um die Ehre des Hofes zu verteidigen. Beobachte genau, denn in einem einzigen Augenblick wird die Illusion zerbrechen und die Gewissheit an ihre Stelle treten.",
+  "clues": [
+    "Wir waren in unserem Land für unsere Kunst der Illusion berühmt und wurden zu einem großen Wettkampf herausgefordert.",
+    "Wir vereinbarten, uns an einem Festtag zu treffen, damit alle Leute unsere Vorführung sehen konnten.",
+    "Wir warfen unsere Seile und Stäbe hin, und es schien, als würden sie sich vor den Augen der Zuschauer blitzschnell bewegen.",
+    "Wir sahen zu, wie die Mitarbeiter von Musa das, was wir erfunden hatten, einfach hinnahmen und so die Wahrheit ans Licht brachten.",
+    "Wir fielen nieder und bekannten unseren Glauben an den Herrn von Musa und Harun.",
+    "Der Herrscher drohte uns mit dem Abhacken von Händen und Füßen und der Kreuzigung an Palmenstämmen, doch wir blieben standhaft."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Die Magier des Pharao",
+        "Die Menschen der Höhle",
+        "Das Volk des Elefanten",
+        "Die Bewohner von Ar-Rass",
+        "Die Gefährten des Waldes"
+      ],
+      "answer": "Die Magier des Pharao"
+    },
+    "trial": {
+      "label": "Prozess/Veranstaltung",
+      "options": [
+        "Marschierte mit Elefanten, um die Kaaba zu zerstören",
+        "Schläften jahrhundertelang in einer Höhle, um der Verfolgung zu entgehen.",
+        "Sie lehnten die Maßnahme ab und wurden durch das Erdbeben zerstört.",
+        "Er verlangte als Beweis einen vom Himmel gedeckten Tisch.",
+        "Er forderte Musa der Zauberei heraus und glaubte dann an Allah."
+      ],
+      "answer": "Er forderte Musa der Zauberei heraus und glaubte dann an Allah."
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Eine Höhle und ein Hund, der ihren Eingang bewacht",
+        "Eine Kamelstute als Zeichen von Allah",
+        "Seile und Stäbe, die sich scheinbar bewegten",
+        "Vögel von Ababil tragen Lehmsteine",
+        "Ein Tisch, gedeckt mit Speisen vom Himmel"
+      ],
+      "answer": "Seile und Stäbe, die sich scheinbar bewegten"
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Sie glaubte den Kreuzigungsdrohungen und ertrug sie mit Geduld.",
+        "Sie wurden zum Schlafen gebracht, als Zeichen für Generationen.",
+        "Wurden in Affen verwandelt, weil sie den Sabbat gebrochen hatten.",
+        "Ertranken im Meer bei der Verfolgung der Gläubigen",
+        "Sie wurden durch eine gewaltige Explosion vom Himmel vernichtet."
+      ],
+      "answer": "Sie glaubte den Kreuzigungsdrohungen und ertrug sie mit Geduld."
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

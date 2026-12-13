@@ -1,0 +1,61 @@
+{
+  "title": "Mwoyo Murefu Unoyeukwa Netsitsi",
+  "intro": "Pakati pemazita asingaverengeki anotakurwa kuburikidza nekuzarurwa, munhu mumwe chete anopenya chinyararire pasina nyaya refu kana kusangana kwemitambo. Achikudzwa muchidimbu asi zvine simba pamwe chete nevamwe varanda vakasimba, mweya uyu unoyeukwa nekuda kwekutsungirira nekururama kwete zvishamiso kana humambo. Basa nderekufumura hunhu hwakachengetedzwa mumoyo murefu netsitsi dzaMwari.",
+  "clues": [
+    "Ndakataurwa muQuran kwenguva pfupi chete, pasina nyaya refu yakadzama nezvangu.",
+    "Ndinoyeukwa pamwe chete naIsmail naIdris muchikamu chimwe chete.",
+    "Ndinotsanangurwa semumwe weavo vaiva nemoyo murefu uye vakatsungirira.",
+    "Ndiri pakati pevaranda vakarurama vaAllah.",
+    "Allah anotaura kuti ndakapinzwa munyasha dzake.",
+    "Zita rangu rinoreva uyo ane chikamu kana mutoro, uye ndinozivikanwa saDhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Abu Lahab Mupikisi",
+        "Qarun Mupfumi Anozvirumbidza",
+        "Hamani Muvaki",
+        "Muporofita Dhul-Kifl",
+        "Namrud Mudzvinyiriri"
+      ],
+      "answer": "Muporofita Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Kutungamira hondo kurwisa Talut muhondo",
+        "Akarumbidzwa nekuda kwemwoyo murefu nekururama pamwe chete nevamwe vaprofita",
+        "Kukakavadzana naIbrahim nezvehumambo, hupenyu nerufu",
+        "Kumedzwa nehove huru mugungwa",
+        "Kuvaka shongwe refu yekutarisa denga"
+      ],
+      "answer": "Akarumbidzwa nekuda kwemwoyo murefu nekururama pamwe chete nevamwe vaprofita"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Hondo yenzou kuMakkah",
+        "Bako revanorara",
+        "Gungwa rakaparadzana kuna Musa",
+        "Moto wakagadzirirwa Ibrahim",
+        "Zvataurwa pamwe chete naIsmail naIdris"
+      ],
+      "answer": "Zvataurwa pamwe chete naIsmail naIdris"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Akatukwa nemaoko ari kuparara nemurazvo",
+        "Kugamuchirwa munyasha dzaAllah pakati pevakarurama",
+        "Yakamedzwa nenyika nepfuma",
+        "Kunyura mugungwa nevashanyi",
+        "Yakaparadzwa nekuputika kukuru kubva kudenga"
+      ],
+      "answer": "Kugamuchirwa munyasha dzaAllah pakati pevakarurama"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

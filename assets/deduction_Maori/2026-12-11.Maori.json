@@ -1,0 +1,61 @@
+{
+  "title": "Te Manawanui e Maharatia ana i roto i te Aroha",
+  "intro": "I roto i ngā ingoa maha i kawea mai i roto i te whakakitenga, kotahi te ahua e tiaho marie ana, kāore he kōrero roa, he tautohetohe whakaari rānei. I whakahonoretia i roto i te whakahua poto engari he kaha i te taha o ētahi atu pononga pumau, e maumaharatia ana tēnei wairua mō te manawanui me te tika, kaua ki ngā merekara, ki ngā rangatiratanga rānei. Ko te mahi he hura i te tuakiri e tiakina ana i roto i te manawanui me te aroha noa o te Atua.",
+  "clues": [
+    "He poto noa iho taku whakahuahua i roto i te Quran, kāhore he kōrero roa mōku.",
+    "E maumahara ana ahau ki a Ismail rāua ko Idris i roto i te kōrero kotahi.",
+    "E whakaahuatia ana ahau hei tētahi o te hunga manawanui, manawanui hoki.",
+    "Kua taua ahau i roto i ngā pononga tika a Allah.",
+    "E mea ana a Allah kua whakaurua ahau ki roto i Tōna aroha noa.",
+    "Ko te tikanga o tōku ingoa ko te tangata he wāhanga, he kawenga rānei tōna, ā, e mōhiotia ana ahau ko Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "te hoariri ko Abu Lahab",
+        "Ko Qarun te tangata whai rawa",
+        "Hamana te Kaihanga",
+        "Poropiti a Dhul-Kifl",
+        "Namrud te Kaitukino"
+      ],
+      "answer": "Poropiti a Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te ārahi i tētahi ope taua ki a Talut i te pakanga",
+        "I whakanuia mō te manawanui me te tika i te taha o ngā poropiti",
+        "Te tautohetohe ki a Ibrahim mō te rangatiratanga, te ora me te mate",
+        "Te horomia e te ika nui i te moana",
+        "Te hanga i tētahi pourewa teitei hei tiro atu ki te rangi"
+      ],
+      "answer": "I whakanuia mō te manawanui me te tika i te taha o ngā poropiti"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "Te ope taua arewhana i Makkah",
+        "Te ana o te hunga moe",
+        "I wehea te moana mō Mohi",
+        "Te ahi i whakaritea mō Ibrahim",
+        "I whakahuatia i te taha o Ismail rāua ko Idris"
+      ],
+      "answer": "I whakahuatia i te taha o Ismail rāua ko Idris"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "Ka kanga ki ngā ringa ngaro me te mura",
+        "Kua whakaurua ki roto i te aroha noa o Allah i roto i te hunga tika",
+        "Horomia ana e te whenua me ngā taonga",
+        "I toremi ki te moana me ngā kaihautū",
+        "I whakangaromia e te pahūtanga nui mai i te rangi"
+      ],
+      "answer": "Kua whakaurua ki roto i te aroha noa o Allah i roto i te hunga tika"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

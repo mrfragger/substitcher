@@ -1,0 +1,61 @@
+{
+  "title": "Makwikwi Akazoguma Ava Kutenda",
+  "intro": "Unomira mudare rakazara vanhu uko simba rinoda kuvimbika uye kuratidzwa. Pamberi pako, mativi maviri anogadzirira kurwa pachena - kune rumwe rutivi, simba remutongi anozvikudza, kune rumwe rutivi, muranda waAllah ega akashongedzerwa nechokwadi chete. Wakakukomberedza unoungana vatambi vane mukurumbira, vakadanwa kudzivirira rukudzo rwedare. Tarisa zvakanyanya, nekuti munguva imwe chete, fungidziro ichaputsika uye chokwadi chichatora nzvimbo yacho.",
+  "clues": [
+    "Taizivikanwa munyika medu nekuda kwehunyanzvi hwedu hwekufungidzira uye takashevedzwa kumakwikwi makuru.",
+    "Takabvumirana kuti pave nemusangano pazuva remutambo, kuitira kuti vanhu vese vagone kuona kuratidzwa kwedu.",
+    "Takakanda pasi tambo dzedu netsvimbo, zvikaita sekuti dzaifamba nekukurumidza pamberi pevaoni.",
+    "Takatarisa tsvimbo yaMusa ichimedza zvatakanga tagadzira, ichiburitsa chokwadi pachena.",
+    "Takawira pasi tichigwadama ndokuzivisa kutenda kwedu muna Ishe waMusa naHarun.",
+    "Takatyisidzirwa nemutongi nekuchekwa maoko netsoka uye kurovererwa pahunde dzemichindwe, asi takaramba takasimba."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Varoyi vaFarao",
+        "Vanhu veBako",
+        "Vanhu veNzou",
+        "Vagari veAr-Rass",
+        "Shamwari dzeMasango"
+      ],
+      "answer": "Varoyi vaFarao"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Vachifamba nenzou kuti vaparadze Kaaba",
+        "Ndakarara mubako kwemazana emakore kuti ndisatambudzwa",
+        "Vakaramba chiyero ichi uye vakaparadzwa nekudengenyeka kwenyika",
+        "Akakumbira tafura yakawaridzwa kubva kudenga seuchapupu",
+        "Akapikisa Musa neuroyi ndokuzotenda muna Allah"
+      ],
+      "answer": "Akapikisa Musa neuroyi ndokuzotenda muna Allah"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Bako nembwa iri kuchengetedza suo raro",
+        "Ngamera hadzi sechiratidzo chinobva kuna Allah",
+        "Tambo netsvimbo zvaiita sezviri kufamba",
+        "Shiri dzeAbabil dzakatakura matombo evhu",
+        "Tafura yakawaridzwa chikafu chinobva kudenga"
+      ],
+      "answer": "Tambo netsvimbo zvaiita sezviri kufamba"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Akatenda uye akatsungirira kutyisidzirwa kwekurovererwa pamuchinjikwa nemoyo murefu",
+        "Zvakaitwa kuti zvirare sechiratidzo chezvizvarwa nezvizvarwa",
+        "Vakachinjwa kuita tsoko nekuda kwekutyora Sabata",
+        "Vakanyura mugungwa vachitevera vatendi",
+        "Vakaparadzwa nekuputika kukuru kwakabva kudenga"
+      ],
+      "answer": "Akatenda uye akatsungirira kutyisidzirwa kwekurovererwa pamuchinjikwa nemoyo murefu"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

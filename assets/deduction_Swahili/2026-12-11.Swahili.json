@@ -1,0 +1,61 @@
+{
+  "title": "Uvumilivu Unaokumbukwa Katika Rehema",
+  "intro": "Miongoni mwa majina mengi yasiyohesabika yanayobebwa kupitia ufunuo, mtu mmoja hung'aa kimya kimya bila hadithi ndefu au mzozo wa kuigiza. Akiheshimiwa kwa kutajwa kwa ufupi lakini kwa nguvu pamoja na watumishi wengine thabiti, roho hii inakumbukwa kwa uvumilivu na haki badala ya miujiza au falme. Kazi ni kufichua utambulisho uliohifadhiwa katika uvumilivu na rehema ya Mungu.",
+  "clues": [
+    "Nimetajwa katika Quran kwa ufupi tu, bila hadithi ndefu ya kina kunihusu.",
+    "Nakumbukwa pamoja na Ismail na Idris katika kifungu kimoja.",
+    "Ninaelezewa kuwa miongoni mwa wale waliokuwa na subira na uvumilivu.",
+    "Mimi nahesabiwa miongoni mwa waja wema wa Mwenyezi Mungu.",
+    "Mwenyezi Mungu anataja kwamba niliingizwa katika rehema Yake.",
+    "Jina langu linamaanisha yule mwenye sehemu au jukumu, na mimi najulikana kama Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Abu Lahab Mpinzani",
+        "Qarun Mtajiri Mwenye Majivuno",
+        "Hamani Mjenzi",
+        "Nabii Dhul-Kifl",
+        "Namrud Mdhalimu"
+      ],
+      "answer": "Nabii Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Kuongoza jeshi dhidi ya Talut vitani",
+        "Alisifiwa kwa uvumilivu na uadilifu pamoja na manabii wenzake",
+        "Kubishana na Ibrahim kuhusu ufalme na uhai na kifo",
+        "Kumezwa na samaki mkubwa baharini",
+        "Kujenga mnara mrefu ili kutazama mbingu"
+      ],
+      "answer": "Alisifiwa kwa uvumilivu na uadilifu pamoja na manabii wenzake"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Jeshi la tembo huko Makka",
+        "Pango la wanaolala",
+        "Bahari ilitengana kwa ajili ya Musa",
+        "Moto ulioandaliwa kwa ajili ya Ibrahim",
+        "Imetajwa pamoja na Ismail na Idris"
+      ],
+      "answer": "Imetajwa pamoja na Ismail na Idris"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Amelaaniwa kwa mikono inayoangamia na moto",
+        "Kuingizwa katika rehema ya Mwenyezi Mungu miongoni mwa watu wema",
+        "Imemezwa na dunia na hazina",
+        "Kuzama baharini na wenyeji",
+        "Imeharibiwa na mlipuko mkubwa kutoka angani"
+      ],
+      "answer": "Kuingizwa katika rehema ya Mwenyezi Mungu miongoni mwa watu wema"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

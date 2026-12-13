@@ -1,0 +1,61 @@
+{
+  "title": "Der Wind, der keinen Regen brachte",
+  "intro": "In einem Land von gewaltiger Stärke und tief verwurzeltem Stolz rief eine einzelne Stimme zur Anbetung des Einen allein auf. Von mächtigen Anführern zurückgewiesen und verspottet, blieb diese Gestalt standhaft, während sich dunkle Wolken zusammenbrauten – doch diese Wolken brachten keine Gnade, nur ein unausweichliches Ende.",
+  "clues": [
+    "Ich wurde zu einem mächtigen und arroganten Volk gesandt, das falsche Götter anbetete.",
+    "Ich rief mein Volk dazu auf, Allah allein anzubeten und Ihn um Vergebung zu bitten.",
+    "Mein Volk verspottete mich, nannte mich töricht und einen Lügner und verlangte einen Beweis von mir.",
+    "Ich erklärte, dass Allah mein Zeuge ist und ich frei bin von dem, was sie Ihm beigesellen.",
+    "Ich sagte meinem Volk, dass mir kein Leid zustoßen könne, außer mit Allahs Erlaubnis.",
+    "Ich und alle, die mit mir glaubten, wurden durch Gnade gerettet, während ein heftiger, unfruchtbarer Wind die Leugner vernichtete."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, der Diener Allahs",
+        "Prophet Idris",
+        "Prophet Al-Yasa'",
+        "Prophet Hud"
+      ],
+      "answer": "Prophet Hud"
+    },
+    "trial": {
+      "label": "Prozess/Veranstaltung",
+      "options": [
+        "Der Bau der Arche, um die Sintflut zu überstehen",
+        "Von einem großen Fisch im Meer verschluckt werden",
+        "Aufruf an das Volk von 'Ad, Allah allein anzubeten und die Götzenbilder aufzugeben",
+        "Für das Zerstören von Götzenbildern ins Feuer geworfen werden",
+        "Traumdeutung während der Gefangenschaft in Ägypten"
+      ],
+      "answer": "Aufruf an das Volk von 'Ad, Allah allein anzubeten und die Götzenbilder aufzugeben"
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Eine Kamelstute wurde als eindeutiges Zeichen geschickt.",
+        "Ein heftiger, öder Wind herrschte sieben Nächte und acht Tage lang.",
+        "Ein Kalb aus Goldschmuck",
+        "Vögel, die Steine ​​aus gebranntem Lehm tragen",
+        "Eine Flut, die die ganze Erde bedeckte"
+      ],
+      "answer": "Ein heftiger, öder Wind herrschte sieben Nächte und acht Tage lang."
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Ich und die Gläubigen wurden durch Gnade gerettet, während mein Volk abgeschnitten wurde.",
+        "Ich wurde in Affen verwandelt, weil ich den Sabbat verletzt hatte.",
+        "Ich wurde im Morgengrauen von einem gewaltigen Sturm erfasst.",
+        "Ich wurde mitsamt meinen Schätzen von der Erde verschlungen.",
+        "Ich bin mit meinem Heer im Meer ertrunken."
+      ],
+      "answer": "Ich und die Gläubigen wurden durch Gnade gerettet, während mein Volk abgeschnitten wurde."
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

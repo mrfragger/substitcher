@@ -1,0 +1,61 @@
+{
+  "title": "A chama acesa pelo orgulho",
+  "intro": "Imagine estar tão perto da luz da revelação que o parentesco lhe ofereceu um lugar na primeira fila, mas escolher o orgulho e o escárnio. Esta é a história de uma figura cuja riqueza e posição prometiam proteção, mas cuja hostilidade à verdade selou um destino imortalizado em um capítulo curto e pungente.",
+  "clues": [
+    "Eu era parente próximo do último Mensageiro, mas mesmo assim me tornei um de seus inimigos mais ferozes.",
+    "Usei minhas mãos, minha língua e meus bens para zombar, prejudicar e bloquear o chamado a Alá.",
+    "Fui avisado de que nem minhas riquezas, nem o que eu ganhasse, jamais me salvariam.",
+    "Na ruína, estou ao lado do meu cônjuge, o carregador de lenha que alimentou a hostilidade.",
+    "Uma sura inteira foi revelada a meu respeito, declarando que minha vida seria destruída em minhas mãos.",
+    "Sou conhecido como o Pai da Chama, destinado a um Fogo ardente."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayyah ibn Khalaf",
+        "Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Ato Notório",
+      "options": [
+        "Liderou um exército com elefantes contra a Caaba.",
+        "Discutiu com Ibrahim sobre dar a vida e a morte.",
+        "Opuseram-se persistentemente, zombaram e prejudicaram o Profeta Maomé.",
+        "Dormiu em uma caverna durante séculos para escapar da perseguição.",
+        "Casas escavadas nas montanhas em Al-Hijr"
+      ],
+      "answer": "Opuseram-se persistentemente, zombaram e prejudicaram o Profeta Maomé."
+    },
+    "location": {
+      "label": "Elemento chave da ruína",
+      "options": [
+        "Um bezerro de ouro que mugia",
+        "Um palácio de vidro com piso liso.",
+        "Uma corda de fibra de palmeira torcida",
+        "Um cajado que dividiu o mar",
+        "Uma arca construída sob instruções divinas"
+      ],
+      "answer": "Uma corda de fibra de palmeira torcida"
+    },
+    "outcome": {
+      "label": "Resultado Divino",
+      "options": [
+        "Foi-lhe concedido um reino de vento, gênios e pássaros.",
+        "Elevado vivo aos céus e honrado",
+        "Feito para dormir por cem anos e depois ressuscitado",
+        "Salvos do dilúvio junto com os outros fiéis a bordo da arca.",
+        "Condenados a entrar num fogo ardente, com riquezas de nenhum benefício."
+      ],
+      "answer": "Condenados a entrar num fogo ardente, com riquezas de nenhum benefício."
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

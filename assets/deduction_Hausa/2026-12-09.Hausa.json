@@ -1,0 +1,61 @@
+{
+  "title": "Gasar da ta koma ga hukunci",
+  "intro": "Kana tsaye a cikin kotu mai cike da jama'a inda iko ke buƙatar aminci da kallo. A gabanka, ɓangarori biyu suna shirin yin zanga-zanga a bainar jama'a - a gefe ɗaya, ikon mai fahariya, a ɗayan kuma, bawan Allah mai riƙe da gaskiya kawai. A kusa da kai ka tara manyan masu wasan kwaikwayo, waɗanda aka kira don kare mutuncin kotun. Ka kula sosai, domin cikin ɗan lokaci kaɗan, mafarki zai ruguje kuma tabbas zai maye gurbinsa.",
+  "clues": [
+    "Mun shahara a ƙasarmu saboda ƙwarewarmu ta ruɗani kuma an kira mu don yin gasa mai kyau.",
+    "Mun amince da yin taro a ranar bikin, domin dukkan mutane su shaida bikinmu.",
+    "Mun jefar da igiyoyinmu da sandunanmu, sai suka yi kama da suna tafiya da sauri a gaban idanun masu kallo.",
+    "Mun kalli sandar Musa tana hadiye abin da muka ƙirƙira, tana fallasa gaskiya.",
+    "Mun faɗi muna sujada muka yi imani da Ubangijin Musa da Haruna.",
+    "Mun fuskanci barazana daga mai mulki da cewa za a yanke mana hannuwa da ƙafafu, a kuma gicciye mu a kan gangar dabino, amma duk da haka mun ci gaba da dagewa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wanene Ni?",
+      "options": [
+        "Masu Sihiri na Fir'auna",
+        "Mutanen Kogo",
+        "Mutanen Giwa",
+        "Mazauna Ar-Rass",
+        "Sahabban Itace"
+      ],
+      "answer": "Masu Sihiri na Fir'auna"
+    },
+    "trial": {
+      "label": "Gwaji/Taron",
+      "options": [
+        "Mun yi tattaki tare da giwaye domin lalata Ka'aba",
+        "Ya yi barci a cikin kogo tsawon ƙarnoni domin guje wa tsanantawa",
+        "An ƙi matakin kuma girgizar ƙasa ta lalata su",
+        "Ya nemi a shimfiɗa teburi daga sama a matsayin shaida",
+        "Ya kalubalanci Musa da sihiri sannan ya yi imani da Allah"
+      ],
+      "answer": "Ya kalubalanci Musa da sihiri sannan ya yi imani da Allah"
+    },
+    "location": {
+      "label": "Babban Sinadari",
+      "options": [
+        "Kogo da kare suna tsaron ƙofar shiga",
+        "Raƙumi a matsayin alama daga Allah",
+        "Igiya da sandunan da suka yi kama da suna motsawa",
+        "Tsuntsayen Ababil suna ɗauke da duwatsu na yumbu",
+        "Teburin da aka shimfiɗa tare da abinci daga sama"
+      ],
+      "answer": "Igiya da sandunan da suka yi kama da suna motsawa"
+    },
+    "outcome": {
+      "label": "Sakamako",
+      "options": [
+        "An yi imani kuma an jure barazanar gicciyewa da haƙuri",
+        "An sa su yi barci a matsayin alama ga tsararraki",
+        "An mayar da su birrai saboda karya Asabar",
+        "An nutsar da su cikin teku yayin da suke bin muminai",
+        "An lalata su da wata babbar iska mai ƙarfi daga sama"
+      ],
+      "answer": "An yi imani kuma an jure barazanar gicciyewa da haƙuri"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

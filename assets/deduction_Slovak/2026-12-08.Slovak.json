@@ -1,0 +1,61 @@
+{
+  "title": "Modlitba z Paláca tyranie",
+  "intro": "Predstavte si, že ste v paláci absolútnej moci, kde vzdor znamená mučenie a smrť. Obklopená bohatstvom, aroganciou a otvorenou nedôverou, jedna verná duša pevne drží tajomstvo a odváži sa požiadať o domov ďaleko za hranicami svetskej nádhery.",
+  "clues": [
+    "Býval som v domácnosti tyrana, ktorý o sebe tvrdil, že je najvyšším pánom.",
+    "Videl som znamenia, ktoré ukázal Músov prorok, a moje srdce uverilo, zatiaľ čo palác to poprel.",
+    "Prosil som o milosť pre dieťa nájdené v rieke, aby skrze toto dieťa mohla prísť útecha.",
+    "Odmietol som falošné božstvo, ktoré sa okolo mňa hlásalo, a pevne som sa držal jedine Alaha ako svojho Pána.",
+    "Radšej som znášal muky a vyhrážky, než aby som sa zriekol svojej viery.",
+    "Modlil som sa: „Pane môj, postav mi blízko seba dom v raji a zachráň ma pred nespravodlivými ľuďmi.“"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Imranova manželka",
+        "Lutova manželka",
+        "Manželka faraóna (Asija)",
+        "Manželka Nuha",
+        "Manželka Abu Lahaba"
+      ],
+      "answer": "Manželka faraóna (Asija)"
+    },
+    "trial": {
+      "label": "Skúšobná verzia / udalosť",
+      "options": [
+        "Porušil sabat rybolovom a bol potrestaný",
+        "Mučení za vieru v Alaha počas života vo faraónovom paláci",
+        "Nahromadil poklad a pohltila ho zem",
+        "Vysmieval sa stavbe Archy a utopil sa",
+        "Požadoval stôl prestretý z neba ako dôkaz"
+      ],
+      "answer": "Mučení za vieru v Alaha počas života vo faraónovom paláci"
+    },
+    "location": {
+      "label": "Kľúčový prvok",
+      "options": [
+        "Archa postavená na vrchu",
+        "Dom v raji, za ktorý sa modlili blízko Alaha",
+        "Oheň prinášal chlad a pokoj",
+        "Prestretý stôl zoslaný z neba",
+        "Zlaté teľa uctievané v neprítomnosti"
+      ],
+      "answer": "Dom v raji, za ktorý sa modlili blízko Alaha"
+    },
+    "outcome": {
+      "label": "Výsledok",
+      "options": [
+        "Prekliaty menom v súre Al-Masad",
+        "Utopený v mori s prenasledujúcou armádou",
+        "Premenený za porušenie soboty",
+        "Uvedený Alahom ako príklad pre všetkých veriacich",
+        "Premenil sa na modlu uctievanú okrem Alaha"
+      ],
+      "answer": "Uvedený Alahom ako príklad pre všetkých veriacich"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

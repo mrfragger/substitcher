@@ -1,0 +1,61 @@
+{
+  "title": "Agirê ku ji hêla Serbilindiyê ve tê Pêxistin",
+  "intro": "Xeyal bike ku ewqas nêzîkî ronahiya wehyê bî ku xizmtî kursiyek rêza pêşîn pêşkêşî te dike, lê li şûna wê serbilindî û tinaz hildibijêrî. Ev çîroka kesayetiyek e ku dewlemendî û statuya wî soza parastinê dida, lê dijminatiya wî ya li hember rastiyê çarenûsek ku di beşek kurt û tûj de hatiye nemirandin mohr kiriye.",
+  "clues": [
+    "Ez ji xûnên herî nêzîk bi Qasidê dawî re bûm, lê ez bûm yek ji dijminên herî hov.",
+    "Min dest, ziman û dewlemendiya xwe bi kar anîn da ku tinazên xwe bi Xwedê bikim, zirarê bidimê û banga Xwedê asteng bikim.",
+    "Ji min re hatibû hişyarkirin ku ne dewlemendiya min û ne jî tiştê ku min qezenc kiriye qet min xilas nake.",
+    "Ez û hevjîna xwe, hilgirê darên agir ên ku dijminatiyê gur kir, di wêraniyê de ne.",
+    "Sûreyek tevahî li ser min hatiye daxistin ku tê de helakbûn li ser destên min îlan dike.",
+    "Ez wekî Bavê Agir têm nasîn, ku ji bo Agirê geş mehkûmî me."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Welîd ibn el-Muxîre",
+        "Utbe ibn Rebî'e",
+        "Umeyye ibn Xelef",
+        "Ebû Cehl",
+        "Ebû Leheb"
+      ],
+      "answer": "Ebû Leheb"
+    },
+    "trial": {
+      "label": "Kiryareke Navdar",
+      "options": [
+        "Artêşek bi fîlan re li dijî Kabeyê rêberî kir",
+        "Bi Îbrahîm re li ser dayîna jiyan û mirinê nîqaş kir.",
+        "Bi berdewamî li dijî Pêxember Muhammed derket, tinazên xwe pê kir û zirar da wî.",
+        "Ji bo rizgarbûna ji zilmê bi sedsalan di şikeftekê de razabû",
+        "Xanîyên li çiyayan li El-Hicrê hatine kolandin"
+      ],
+      "answer": "Bi berdewamî li dijî Pêxember Muhammed derket, tinazên xwe pê kir û zirar da wî."
+    },
+    "location": {
+      "label": "Hêmana Sereke ya Wêranbûnê",
+      "options": [
+        "Golekî zêrîn ku nizim bû",
+        "Qesreke cam bi erdekî nerm",
+        "Têlek ji têlên palmê yên pêçayî",
+        "Dara ku derya ji hev veqetand",
+        "Keştiyek ku bi talîmatên Xwedê hatiye çêkirin"
+      ],
+      "answer": "Têlek ji têlên palmê yên pêçayî"
+    },
+    "outcome": {
+      "label": "Encama Xwedayî",
+      "options": [
+        "Padîşahiyek ji bayê, cin û çûkan hat dayîn",
+        "Zindî ber bi asîmanan ve hat rakirin û bi rûmet hat dayîn",
+        "Sed salan hat razandin û dû re jî vejiya",
+        "Digel bawermendan di keştiyê de ji tofanê rizgar bû",
+        "Mahkûmkirî ku bikevin agirê geş, bêyî dewlemendiyek bê sûd"
+      ],
+      "answer": "Mahkûmkirî ku bikevin agirê geş, bêyî dewlemendiyek bê sûd"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

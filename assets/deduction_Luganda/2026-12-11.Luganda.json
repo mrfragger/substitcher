@@ -1,0 +1,61 @@
+{
+  "title": "Obugumiikiriza Obujjukirwa mu Kusaasira",
+  "intro": "Mu mannya agatabalika agatwalibwa okuyita mu kubikkulirwa, ekifaananyi kimu kyaka mu kasirise nga tewali mboozi mpanvu oba okulwanagana okw’ekitalo. Essibwamu ekitiibwa mu kwogerwako mu bufunze naye nga kwa maanyi wamu n’abaweereza abalala abanywevu, emmeeme eno ejjukirwa olw’okugumiikiriza n’obutuukirivu okusinga ebyamagero oba obwakabaka. Omulimu kwe kubikkula endagamuntu ekuumibwa mu bugumiikiriza n’okusaasira okw’obwakatonda.",
+  "clues": [
+    "Njogerwako mu Quran mu bufunze bwokka, nga sirina mboozi mpanvu ekwata ku nze.",
+    "Njjukirwa wamu ne Ismail ne Idris mu kitundu kye kimu.",
+    "Nnyogerwako ng’omu ku abo abaali bagumiikiriza era abagumiikiriza.",
+    "Nbalibwa mu baddu ba Allah abatuukirivu.",
+    "Allah ayogera nti nayingizibwa mu kusaasira kwe.",
+    "Erinnya lyange litegeeza oyo alina ekitundu oba obuvunaanyizibwa, era mmanyiddwa nga Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nze Ani?",
+      "options": [
+        "Abu Lahab Omuvuganya",
+        "Qarun Omugagga Omuwawaabirwa",
+        "Kamani Omuzimbi",
+        "Nabbi Dhul-Kifl",
+        "Namrud Omutyobooli"
+      ],
+      "answer": "Nabbi Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Okugezesebwa/Ekibaddewo",
+      "options": [
+        "Okukulembera eggye okulwanyisa Talut mu lutalo",
+        "Batenderezebwa olw’obugumiikiriza n’obutuukirivu ku mabbali ga bannabbi bannaabwe",
+        "Okuyomba ne Ibrahim ku by’obwakabaka n’obulamu n’okufa",
+        "Okumira ekyennyanja ekinene mu nnyanja",
+        "Okuzimba omunaala omuwanvu okutunuulira eggulu"
+      ],
+      "answer": "Batenderezebwa olw’obugumiikiriza n’obutuukirivu ku mabbali ga bannabbi bannaabwe"
+    },
+    "location": {
+      "label": "Ekintu Ekikulu",
+      "options": [
+        "Eggye ly’enjovu e Makkah",
+        "Empuku y’abasula",
+        "Ennyanja yayawukana ku lwa Musa",
+        "Omuliro gwetegekera Ibrahim",
+        "Ayogerwako wamu ne Ismail ne Idris"
+      ],
+      "answer": "Ayogerwako wamu ne Ismail ne Idris"
+    },
+    "outcome": {
+      "label": "Ebivudemu",
+      "options": [
+        "Okukolimirwa n’emikono egyasaanawo n’ennimi z’omuliro",
+        "Ayingizibwa mu kusaasira kwa Allah mu batuukirivu",
+        "Emira ensi n’eby’obugagga",
+        "Yabbira mu nnyanja n’abagenyi",
+        "Yasaanawo olw’okubwatuka okw’amaanyi okuva mu bbanga"
+      ],
+      "answer": "Ayingizibwa mu kusaasira kwa Allah mu batuukirivu"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

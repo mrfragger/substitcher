@@ -1,0 +1,61 @@
+{
+  "title": "Dolina dvaju vrtova",
+  "intro": "Zamislite da ulazite u dolinu blagoslovljenu obiljem sa svih strana, gdje opskrba teče bez teškoća, a zahvalnost je jedina tražena cijena. Ovo je priča o prosperitetnoj zajednici kojoj su dana dva bujna vrta kao znak božanske naklonosti, ali koja je ipak iskušana nezahvalnošću i okretanjem leđa.",
+  "clues": [
+    "Bili smo zajednica kojoj je dan jasan znak u našem prebivalištu.",
+    "Živjeli smo između dva vrta, jednog s naše desne, a drugog s lijeve strane.",
+    "Rečeno nam je da jedemo od opskrbe našeg Gospodara i da Mu budemo zahvalni.",
+    "Bili smo blagoslovljeni dobrom zemljom i Gospodarom koji najviše oprašta.",
+    "Okrenuli smo se, pa je poplava brane poslana protiv nas.",
+    "Naša dva vrta zamijenili su vrtovi gorkog voća, tamarisa i rijetkih stabala lotosa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tko sam ja?",
+      "options": [
+        "Narod Yunusa",
+        "Ljudi iz Tubbe",
+        "Ar-Rassovi drugovi",
+        "Narod Sabe",
+        "Ljudi iz Madyana"
+      ],
+      "answer": "Narod Sabe"
+    },
+    "trial": {
+      "label": "Probno ispitivanje / Događaj",
+      "options": [
+        "Snažan potres koji nas je zahvatio u zoru",
+        "Gromoglasna eksplozija koja nas je ostavila bez života u našim domovima",
+        "Utapanje u moru dok je progonio vjernike",
+        "Kamenje pečene gline padalo je na nas",
+        "Poplava brane poslana nakon skretanja"
+      ],
+      "answer": "Poplava brane poslana nakon skretanja"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Dva vrta s desne i lijeve strane",
+        "Drvena arka izgrađena pod božanskim nadzorom",
+        "Uzvišeni stupovi bez premca u zemljama",
+        "Zlatno tele koje je mukalo",
+        "Kuće uklesane u planine"
+      ],
+      "answer": "Dva vrta s desne i lijeve strane"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Pretvoreni smo u majmune zbog kršenja Sabata",
+        "Spašeni smo razdvajanjem mora",
+        "Naše vrtove zamijenilo je gorko voće, tamariski i nekoliko stabala lotosa.",
+        "Vojska ptica zasula je našu vojsku kamenjem",
+        "Godinama smo morali spavati u pećini"
+      ],
+      "answer": "Naše vrtove zamijenilo je gorko voće, tamariski i nekoliko stabala lotosa."
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

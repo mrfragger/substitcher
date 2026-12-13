@@ -1,0 +1,61 @@
+{
+  "title": "Yomg'ir yog'dirmagan shamol",
+  "intro": "Kuchli va mag'rur yurtda yolg'iz ovoz yolg'iz Zotga sig'inishga chaqirdi. Kuchli rahbarlar tomonidan rad etilgan va masxara qilingan bu shaxs qora bulutlar to'planayotgan bir paytda qat'iy turdi - ammo bu bulutlar rahm-shafqat ko'rsatmadi, faqat hal qiluvchi yakun keltirdi.",
+  "clues": [
+    "Men soxta xudolarga sig'inadigan qudratli va takabbur qavmga yuborildim.",
+    "Men qavmimni yolg'iz Allohga ibodat qilishga va Undan mag'firat so'rashga chaqirdim.",
+    "Qavmim meni masxara qildi, ahmoq va yolg'onchi deb atadi va dalilimni talab qildi.",
+    "Men Alloh mening guvohim ekanligini va men ular Unga sherik qilgan narsalardan pok ekanligimni e'lon qildim.",
+    "Men qavmimga Allohning iznisiz menga hech qanday zarar yetmasligini aytdim.",
+    "Men va men bilan birga imon keltirganlar rahm-shafqat bilan najot topdik, kuchli va bepusht shamol esa inkorchilarni vayron qildi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Abu Lahab",
+        "Xizr, Allohning bandasi",
+        "Idris payg'ambar",
+        "Payg'ambar al-Yasa'",
+        "Payg'ambar Hud"
+      ],
+      "answer": "Payg'ambar Hud"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Buyuk To'fondan omon qolish uchun kema qurish",
+        "Dengizda ulkan baliq tomonidan yutib yuborilish",
+        "Od qavmini yolg'iz Allohga ibodat qilishga va butlardan voz kechishga chaqirish",
+        "Butlarni sindirgani uchun olovga tashlanmoqda",
+        "Misrda qamoqda bo'lganingizda tushlarni ta'birlash"
+      ],
+      "answer": "Od qavmini yolg'iz Allohga ibodat qilishga va butlardan voz kechishga chaqirish"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Aniq belgi sifatida yuborilgan urg'ochi tuya",
+        "Yetti kecha va sakkiz kunduz davomida kuchli, bepusht shamol",
+        "Oltin taqinchoqlardan yasalgan buzoq",
+        "Pishgan loydan toshlarni ko'tarib yuradigan qushlar",
+        "Butun yer yuzini qamrab olgan toshqin"
+      ],
+      "answer": "Yetti kecha va sakkiz kunduz davomida kuchli, bepusht shamol"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Men va imonlilar rahm-shafqat bilan najot topdik, xalqim esa yo'q qilindi.",
+        "Shabbat kunini buzganim uchun maymunga aylandim",
+        "Tongda kuchli portlash meni qamrab oldi",
+        "Meni xazinalarim bilan yer yutib yubordi",
+        "Men qo'shinim bilan dengizda cho'kib ketdim"
+      ],
+      "answer": "Men va imonlilar rahm-shafqat bilan najot topdik, xalqim esa yo'q qilindi."
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

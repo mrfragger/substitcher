@@ -1,0 +1,728 @@
+{
+  "harf": {
+    "word": "أسوة",
+    "display": "أُسْوَةٌ",
+    "hint": "An excellent model or pattern worth imitating",
+    "verseRef": "60:6",
+    "arabicVerse": "لَقَدْ كَانَ لَكُمْ فِيهِمْ أُسْوَةٌ حَسَنَةٌۭ لِّمَن كَانَ يَرْجُوا۟ ٱللَّهَ وَٱلْيَوْمَ ٱلْـَٔاخِرَ ۚ وَمَن يَتَوَلَّ فَإِنَّ ٱللَّهَ هُوَ ٱلْغَنِىُّ ٱلْحَمِيدُ",
+    "verse": "60:6 - There has certainly been for you in them an excellent pattern for anyone whose hope is in Allāh and the Last Day. And whoever turns away - then indeed, Allāh is the Free of need, the Praiseworthy."
+  },
+  "scramble": {
+    "verseRef": "31:5",
+    "reference": "Surah Luqman (31:5)",
+    "segments": [
+      "أُولَٰئِكَ عَلَىٰ",
+      "هُدًى مِّن",
+      "رَّبِّهِمْ",
+      "وَأُولَٰئِكَ هُمُ",
+      "الْمُفْلِحُونَ"
+    ],
+    "translations": [
+      "Those (are) on",
+      "guidance from",
+      "their Lord and those",
+      "[they]",
+      "(are) the successful"
+    ],
+    "hint": "Describes those guided by their Lord as the truly successful",
+    "arabic": "أُو۟لَـٰٓئِكَ عَلَىٰ هُدًۭى مِّن رَّبِّهِمْ ۖ وَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+    "words": [
+      "أُو۟لَـٰٓئِكَ عَلَىٰ",
+      "هُدًۭى مِّن",
+      "رَّبِّهِمْ ۖ وَأُو۟لَـٰٓئِكَ",
+      "هُمُ",
+      "ٱلْمُفْلِحُونَ"
+    ],
+    "verseEn": "Those are on [right] guidance from their Lord, and it is those who are the successful."
+  },
+  "roothive": {
+    "center": "د",
+    "outer": [
+      "ه",
+      "ي",
+      "و",
+      "م",
+      "ت",
+      "ا"
+    ],
+    "root": {
+      "letters": "هدي",
+      "display": "ه د ي",
+      "translit": "h-d-y",
+      "meaning": "The core idea is leading someone gently toward what is right and good. From this grow meanings of giving direction and of accepting it to stay on the right path.",
+      "occurrences": 316,
+      "lemmaCount": 11
+    },
+    "words": [
+      {
+        "w": "ادم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "آدَم",
+            "gloss": "adam",
+            "type": "proper noun",
+            "root": "أدم",
+            "count": 25,
+            "ref": "2:31",
+            "pos": 2,
+            "alt": [
+              "children of adam",
+              "adam disobeyed"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "امد",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَمَدَّ",
+            "gloss": "extend",
+            "type": "verb",
+            "root": "مدد",
+            "count": 10,
+            "ref": "17:20",
+            "pos": 2,
+            "form": 4
+          },
+          {
+            "lemma": "أَمَد",
+            "gloss": "distance",
+            "type": "noun",
+            "root": "أمد",
+            "count": 4,
+            "ref": "3:30",
+            "pos": 19,
+            "alt": [
+              "time",
+              "term"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ايد",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَيَّدَ",
+            "gloss": "supports",
+            "type": "verb",
+            "root": "أيد",
+            "count": 9,
+            "ref": "3:13",
+            "pos": 20,
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "دام",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "دامُ",
+            "gloss": "as long as remain",
+            "type": "verb",
+            "root": "دوم",
+            "count": 7,
+            "ref": "11:107",
+            "pos": 4,
+            "alt": [
+              "as long as remains"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "ديه",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "دِيَة",
+            "gloss": "blood money",
+            "type": "noun",
+            "root": "ودي",
+            "count": 2,
+            "ref": "4:92",
+            "pos": 16
+          }
+        ]
+      },
+      {
+        "w": "مهد",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَهْد",
+            "gloss": "bed",
+            "type": "noun",
+            "root": "مهد",
+            "count": 5,
+            "ref": "20:53",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "هاد",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "هاد",
+            "gloss": "guide",
+            "type": "active participle",
+            "root": "هدي",
+            "count": 7,
+            "ref": "13:7",
+            "pos": 15
+          },
+          {
+            "lemma": "هادُ",
+            "gloss": "are jews",
+            "type": "verb",
+            "root": "هود",
+            "count": 11,
+            "ref": "2:62",
+            "pos": 5,
+            "alt": [
+              "were jews",
+              "became jews"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "هدي",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "هَدَى",
+            "gloss": "guide",
+            "type": "verb",
+            "root": "هدي",
+            "count": 144,
+            "ref": "2:142",
+            "pos": 16,
+            "alt": [
+              "guides",
+              "guided"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "هُدًى",
+            "gloss": "guidance",
+            "type": "noun",
+            "root": "هدي",
+            "count": 85,
+            "ref": "2:2",
+            "pos": 6,
+            "alt": [
+              "guide",
+              "as guidance"
+            ]
+          },
+          {
+            "lemma": "هَدْي",
+            "gloss": "offering",
+            "type": "noun",
+            "root": "هدي",
+            "count": 7,
+            "ref": "5:95",
+            "pos": 24
+          }
+        ]
+      },
+      {
+        "w": "هود",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "هُود",
+            "gloss": "hud",
+            "type": "proper noun",
+            "root": "هود",
+            "count": 10,
+            "ref": "2:111",
+            "pos": 8,
+            "alt": [
+              "jews",
+              "jew"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "واد",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "واد",
+            "gloss": "valley",
+            "type": "noun",
+            "root": "ودي",
+            "count": 7,
+            "ref": "26:225",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "اهدي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "أَهْدَى",
+            "gloss": "better guided",
+            "type": "noun",
+            "root": "هدي",
+            "count": 7,
+            "ref": "4:51",
+            "pos": 16,
+            "alt": [
+              "best guided",
+              "better guide"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اييد",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَيْيد",
+            "gloss": "possessor of strength",
+            "type": "noun",
+            "root": "أيد",
+            "count": 2,
+            "ref": "38:17",
+            "pos": 9,
+            "alt": [
+              "strength"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "دايم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "دائِم",
+            "gloss": "everlasting",
+            "type": "active participle",
+            "root": "دوم",
+            "count": 2,
+            "ref": "13:35",
+            "pos": 11,
+            "alt": [
+              "constant"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مهاد",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مِهاد",
+            "gloss": "resting place",
+            "type": "noun",
+            "root": "مهد",
+            "count": 7,
+            "ref": "7:41",
+            "pos": 4,
+            "alt": [
+              "bed"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مهتد",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مُهْتَد",
+            "gloss": "guided one",
+            "type": "active participle",
+            "root": "هدي",
+            "count": 3,
+            "ref": "57:26",
+            "pos": 11
+          }
+        ]
+      },
+      {
+        "w": "موده",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَوَدَّة",
+            "gloss": "love",
+            "type": "noun",
+            "root": "ودد",
+            "count": 8,
+            "ref": "4:73",
+            "pos": 12,
+            "alt": [
+              "any affection",
+              "affection"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "هادي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "هادِي",
+            "gloss": "guide",
+            "type": "active participle",
+            "root": "هدي",
+            "count": 3,
+            "ref": "7:186",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "هديه",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "هَدِيَّة",
+            "gloss": "gift",
+            "type": "noun",
+            "root": "هدي",
+            "count": 2,
+            "ref": "27:35",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "ودود",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "وَدُود",
+            "gloss": "most loving",
+            "type": "adjective",
+            "root": "ودد",
+            "count": 2,
+            "ref": "11:90",
+            "pos": 9
+          }
+        ]
+      },
+      {
+        "w": "يهود",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "يَهُود",
+            "gloss": "jew",
+            "type": "proper noun",
+            "root": "هود",
+            "count": 9,
+            "ref": "3:67",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "اهتدي",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "اهْتَدَى",
+            "gloss": "guided",
+            "type": "verb",
+            "root": "هدي",
+            "count": 40,
+            "ref": "10:35",
+            "pos": 22,
+            "alt": [
+              "is guided",
+              "accepts guidance"
+            ],
+            "form": 8
+          }
+        ]
+      },
+      {
+        "w": "اوتاد",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَوْتاد",
+            "gloss": "pegs",
+            "type": "noun",
+            "root": "وتد",
+            "count": 3,
+            "ref": "78:7",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "اوديه",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَوْدِيَة",
+            "gloss": "valleys",
+            "type": "noun",
+            "root": "ودي",
+            "count": 2,
+            "ref": "13:17",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "مايده",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مائِدَة",
+            "gloss": "table spread",
+            "type": "noun",
+            "root": "ميد",
+            "count": 2,
+            "ref": "5:112",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "ممدود",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مَمْدُود",
+            "gloss": "extensive",
+            "type": "passive participle",
+            "root": "مدد",
+            "count": 2,
+            "ref": "56:30",
+            "pos": 2,
+            "alt": [
+              "extended"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مهتدي",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "مُهْتَدي",
+            "gloss": "guided-ones",
+            "type": "active participle",
+            "root": "هدي",
+            "count": 17,
+            "ref": "2:16",
+            "pos": 11,
+            "alt": [
+              "rightly guided",
+              "guided"
+            ]
+          },
+          {
+            "lemma": "مُهْتَدِي",
+            "gloss": "guided one",
+            "type": "active participle",
+            "root": "هدي",
+            "count": 1,
+            "ref": "7:178",
+            "pos": 5
+          }
+        ]
+      }
+    ],
+    "otherFamily": [],
+    "maxScore": 64,
+    "featuredRoot": "هدي"
+  },
+  "connections": {
+    "categories": [
+      {
+        "name": "حَيَوَانَاتٌ ذُكِرَتْ فِي الْقُرْآنِ",
+        "nameEn": "Animals mentioned in the Qur'an",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "نَاقَةٌ",
+            "en": "(is) a she-camel",
+            "ref": "7:73",
+            "verse": "وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَـٰلِحًۭا ۗ قَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَـٰهٍ غَيْرُهُۥ ۖ قَدْ جَآءَتْكُم بَيِّنَةٌۭ مِّن رَّبِّكُمْ ۖ هَـٰذِهِۦ نَاقَةُ ٱللَّهِ لَكُمْ ءَايَةًۭ ۖ فَذَرُوهَا تَأْكُلْ فِىٓ أَرْضِ ٱللَّهِ ۖ وَلَا تَمَسُّوهَا بِسُوٓءٍۢ فَيَأْخُذَكُمْ عَذَابٌ أَلِيمٌۭ",
+            "verseEn": "And to the Thamūd [We sent] their brother Ṣāliḥ. He said, \"O my people, worship Allāh; you have no deity other than Him. There has come to you clear evidence from your Lord. This is the she-camel of Allāh [sent] to you as a sign. So leave her to eat within Allāh's land and do not touch her with harm, lest there seize you a painful punishment."
+          },
+          {
+            "ar": "الْخَيْلَ",
+            "en": "And horses",
+            "ref": "16:8",
+            "verse": "وَٱلْخَيْلَ وَٱلْبِغَالَ وَٱلْحَمِيرَ لِتَرْكَبُوهَا وَزِينَةًۭ ۚ وَيَخْلُقُ مَا لَا تَعْلَمُونَ",
+            "verseEn": "And [He created] the horses, mules and donkeys for you to ride and [as] adornment. And He creates that which you do not know."
+          },
+          {
+            "ar": "الْهُدْهُدَ",
+            "en": "the hoopoe",
+            "ref": "27:20",
+            "verse": "وَتَفَقَّدَ ٱلطَّيْرَ فَقَالَ مَا لِىَ لَآ أَرَى ٱلْهُدْهُدَ أَمْ كَانَ مِنَ ٱلْغَآئِبِينَ",
+            "verseEn": "And he took attendance of the birds and said, \"Why do I not see the hoopoe - or is he among the absent?"
+          },
+          {
+            "ar": "كَلْبُهُم",
+            "en": "while their dog",
+            "ref": "18:18",
+            "verse": "وَتَحْسَبُهُمْ أَيْقَاظًۭا وَهُمْ رُقُودٌۭ ۚ وَنُقَلِّبُهُمْ ذَاتَ ٱلْيَمِينِ وَذَاتَ ٱلشِّمَالِ ۖ وَكَلْبُهُم بَـٰسِطٌۭ ذِرَاعَيْهِ بِٱلْوَصِيدِ ۚ لَوِ ٱطَّلَعْتَ عَلَيْهِمْ لَوَلَّيْتَ مِنْهُمْ فِرَارًۭا وَلَمُلِئْتَ مِنْهُمْ رُعْبًۭا",
+            "verseEn": "And you would think them awake, while they were asleep. And We turned them to the right and to the left, while their dog stretched his forelegs at the entrance. If you had looked at them, you would have turned from them in flight and been filled by them with terror."
+          }
+        ]
+      },
+      {
+        "name": "أَنْبِيَاءُ مَذْكُورُونَ فِي الْقُرْآنِ",
+        "nameEn": "Prophets named in the Qur'an",
+        "color": "green",
+        "items": [
+          {
+            "ar": "إِبْرَاهِيمُ",
+            "en": "Ibrahim",
+            "ref": "6:74",
+            "verse": "۞ وَإِذْ قَالَ إِبْرَٰهِيمُ لِأَبِيهِ ءَازَرَ أَتَتَّخِذُ أَصْنَامًا ءَالِهَةً ۖ إِنِّىٓ أَرَىٰكَ وَقَوْمَكَ فِى ضَلَـٰلٍۢ مُّبِينٍۢ",
+            "verseEn": "And [mention, O Muḥammad], when Abraham said to his father Āzar, \"Do you take idols as deities? Indeed, I see you and your people to be in manifest error.\""
+          },
+          {
+            "ar": "مُوسَىٰ",
+            "en": "O Musa",
+            "ref": "20:19",
+            "verse": "قَالَ أَلْقِهَا يَـٰمُوسَىٰ",
+            "verseEn": "[Allāh] said, \"Throw it down, O Moses.\""
+          },
+          {
+            "ar": "بِعِيسَى",
+            "en": "Isa",
+            "ref": "5:46",
+            "verse": "وَقَفَّيْنَا عَلَىٰٓ ءَاثَـٰرِهِم بِعِيسَى ٱبْنِ مَرْيَمَ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ ۖ وَءَاتَيْنَـٰهُ ٱلْإِنجِيلَ فِيهِ هُدًۭى وَنُورٌۭ وَمُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ وَهُدًۭى وَمَوْعِظَةًۭ لِّلْمُتَّقِينَ",
+            "verseEn": "And We sent, following in their footsteps, Jesus, the son of Mary, confirming that which came before him in the Torah; and We gave him the Gospel, in which was guidance and light and confirming that which preceded it of the Torah as guidance and instruction for the righteous."
+          },
+          {
+            "ar": "وَيَعْقُوبَ",
+            "en": "and Yaqub",
+            "ref": "19:49",
+            "verse": "فَلَمَّا ٱعْتَزَلَهُمْ وَمَا يَعْبُدُونَ مِن دُونِ ٱللَّهِ وَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۖ وَكُلًّۭا جَعَلْنَا نَبِيًّۭا",
+            "verseEn": "So when he had left them and those they worshipped other than Allāh, We gave him Isaac and Jacob, and each [of them] We made a prophet."
+          }
+        ]
+      },
+      {
+        "name": "أَعْدَادٌ مَذْكُورَةٌ فِي الْقُرْآنِ",
+        "nameEn": "Numbers mentioned in the Qur'an",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "سَبْعَ",
+            "en": "seven",
+            "ref": "2:29",
+            "verse": "هُوَ ٱلَّذِى خَلَقَ لَكُم مَّا فِى ٱلْأَرْضِ جَمِيعًۭا ثُمَّ ٱسْتَوَىٰٓ إِلَى ٱلسَّمَآءِ فَسَوَّىٰهُنَّ سَبْعَ سَمَـٰوَٰتٍۢ ۚ وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌۭ",
+            "verseEn": "It is He who created for you all of that which is on the earth. Then He directed Himself to the heaven, [His being above all creation], and made them seven heavens, and He is Knowing of all things."
+          },
+          {
+            "ar": "ثَمَانِيَةَ",
+            "en": "and eight",
+            "ref": "69:7",
+            "verse": "سَخَّرَهَا عَلَيْهِمْ سَبْعَ لَيَالٍۢ وَثَمَـٰنِيَةَ أَيَّامٍ حُسُومًۭا فَتَرَى ٱلْقَوْمَ فِيهَا صَرْعَىٰ كَأَنَّهُمْ أَعْجَازُ نَخْلٍ خَاوِيَةٍۢ",
+            "verseEn": "Which He [i.e., Allāh] imposed upon them for seven nights and eight days in succession, so you would see the people therein fallen as if they were hollow trunks of palm trees."
+          },
+          {
+            "ar": "بِأَرْبَعَةِ",
+            "en": "four",
+            "ref": "24:13",
+            "verse": "لَّوْلَا جَآءُو عَلَيْهِ بِأَرْبَعَةِ شُهَدَآءَ ۚ فَإِذْ لَمْ يَأْتُوا۟ بِٱلشُّهَدَآءِ فَأُو۟لَـٰٓئِكَ عِندَ ٱللَّهِ هُمُ ٱلْكَـٰذِبُونَ",
+            "verseEn": "Why did they [who slandered] not produce for it four witnesses? And when they do not produce the witnesses, then it is they, in the sight of Allāh, who are the liars."
+          },
+          {
+            "ar": "عَشْرًا",
+            "en": "ten",
+            "ref": "20:103",
+            "verse": "يَتَخَـٰفَتُونَ بَيْنَهُمْ إِن لَّبِثْتُمْ إِلَّا عَشْرًۭا",
+            "verseEn": "They will murmur among themselves, \"You remained not but ten [days in the world].\""
+          }
+        ]
+      },
+      {
+        "name": "الأَقَارِبُ وَأَفْرَادُ الأُسْرَةِ",
+        "nameEn": "Family members and relatives",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "وَزَوْجُكَ",
+            "en": "and your wife",
+            "ref": "7:19",
+            "verse": "وَيَـٰٓـَٔادَمُ ٱسْكُنْ أَنتَ وَزَوْجُكَ ٱلْجَنَّةَ فَكُلَا مِنْ حَيْثُ شِئْتُمَا وَلَا تَقْرَبَا هَـٰذِهِ ٱلشَّجَرَةَ فَتَكُونَا مِنَ ٱلظَّـٰلِمِينَ",
+            "verseEn": "And \"O Adam, dwell, you and your wife, in Paradise and eat from wherever you will but do not approach this tree, lest you be among the wrongdoers.\""
+          },
+          {
+            "ar": "بَنَاتِي",
+            "en": "(are) my daughters",
+            "ref": "11:78",
+            "verse": "وَجَآءَهُۥ قَوْمُهُۥ يُهْرَعُونَ إِلَيْهِ وَمِن قَبْلُ كَانُوا۟ يَعْمَلُونَ ٱلسَّيِّـَٔاتِ ۚ قَالَ يَـٰقَوْمِ هَـٰٓؤُلَآءِ بَنَاتِى هُنَّ أَطْهَرُ لَكُمْ ۖ فَٱتَّقُوا۟ ٱللَّهَ وَلَا تُخْزُونِ فِى ضَيْفِىٓ ۖ أَلَيْسَ مِنكُمْ رَجُلٌۭ رَّشِيدٌۭ",
+            "verseEn": "And his people came hastening to him, and before [this] they had been doing evil deeds. He said, \"O my people, these are my daughters; they are purer for you. So fear Allāh and do not disgrace me concerning my guests. Is there not among you a man of reason?\""
+          },
+          {
+            "ar": "إِخْوَةٌ",
+            "en": "brothers and sisters",
+            "ref": "4:11",
+            "verse": "يُوصِيكُمُ ٱللَّهُ فِىٓ أَوْلَـٰدِكُمْ ۖ لِلذَّكَرِ مِثْلُ حَظِّ ٱلْأُنثَيَيْنِ ۚ فَإِن كُنَّ نِسَآءًۭ فَوْقَ ٱثْنَتَيْنِ فَلَهُنَّ ثُلُثَا مَا تَرَكَ ۖ وَإِن كَانَتْ وَٰحِدَةًۭ فَلَهَا ٱلنِّصْفُ ۚ وَلِأَبَوَيْهِ لِكُلِّ وَٰحِدٍۢ مِّنْهُمَا ٱلسُّدُسُ مِمَّا تَرَكَ إِن كَانَ لَهُۥ وَلَدٌۭ ۚ فَإِن لَّمْ يَكُن لَّهُۥ وَلَدٌۭ وَوَرِثَهُۥٓ أَبَوَاهُ فَلِأُمِّهِ ٱلثُّلُثُ ۚ فَإِن كَانَ لَهُۥٓ إِخْوَةٌۭ فَلِأُمِّهِ ٱلسُّدُسُ ۚ مِنۢ بَعْدِ وَصِيَّةٍۢ يُوصِى بِهَآ أَوْ دَيْنٍ ۗ ءَابَآؤُكُمْ وَأَبْنَآؤُكُمْ لَا تَدْرُونَ أَيُّهُمْ أَقْرَبُ لَكُمْ نَفْعًۭا ۚ فَرِيضَةًۭ مِّنَ ٱللَّهِ ۗ إِنَّ ٱللَّهَ كَانَ عَلِيمًا حَكِيمًۭا",
+            "verseEn": "Allāh instructs you concerning your children [i.e., their portions of inheritance]: for the male, what is equal to the share of two females. But if there are [only] daughters, two or more, for them is two thirds of one's estate. And if there is only one, for her is half. And for one's parents, to each one of them is a sixth of his estate if he left children. But if he had no children and the parents [alone] inherit from him, then for his mother is one third. And if he had brothers [and/or sisters], for his mother is a sixth, after any bequest he [may have] made or debt. Your parents or your children - you know not which of them are nearest to you in benefit. [These shares are] an obligation [imposed] by Allāh. Indeed, Allāh is ever Knowing and Wise."
+          },
+          {
+            "ar": "أُمِّكَ",
+            "en": "your mother",
+            "ref": "20:38",
+            "verse": "إِذْ أَوْحَيْنَآ إِلَىٰٓ أُمِّكَ مَا يُوحَىٰٓ",
+            "verseEn": "When We inspired to your mother what We inspired,"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "title": "D'Gebied aus dem Palais vun der Tyrannei",
+  "intro": "Stellt Iech vir an engem Palais vun absoluter Muecht, wou Trotz Folter an Doud bedeit. Ëmgi vu Räichtum, Arroganz an oppenem Ongleewe hält eng trei Séil am Geheimen fest a traut sech, no engem Heem ze froen, dat wäit iwwer weltlëche Pracht erausgeet.",
+  "clues": [
+    "Ech hunn am Stot vum Tyrann gelieft, deen behaapt huet, den héchsten Här ze sinn.",
+    "Ech hunn d'Zeeche gesinn, déi duerch de Musa gewisen goufen, a mäin Häerz huet gegleeft, während de Palais et ofgeleent huet.",
+    "Ech hunn ëm Gnod fir dat Puppelchen, dat am Floss fonnt gouf, gebiet, datt Trouscht duerch dëst Kand kéint kommen.",
+    "Ech hunn déi falsch Göttlechkeet, déi ronderëm mech verkënnegt gouf, verworf an hunn nëmmen un Allah als mäin Här festgehalen.",
+    "Ech hunn Qualen a Drohungen ausgehalen, anstatt mäi Glawen opzeginn.",
+    "Ech hunn gebiet: Mäin Här, bau mir bei dir en Haus am Paradäis, a rett mech virun den ongerechte Leit."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "D'Fra vum Imran",
+        "D'Fra vum Lut",
+        "D'Fra vum Pharao (Asiyah)",
+        "D'Fra vum Nuh",
+        "D'Fra vum Abu Lahab"
+      ],
+      "answer": "D'Fra vum Pharao (Asiyah)"
+    },
+    "trial": {
+      "label": "Prozess / Event",
+      "options": [
+        "Huet de Sabbat duerch Fëscherei gebrach a gouf bestrooft",
+        "Gefoltert well hien un Allah gegleeft huet, während hien am Palais vum Pharao gelieft huet",
+        "Schatz gesammelt a gouf vun der Äerd verschléckt",
+        "Huet sech iwwer de Bau vun der Ark verspott an ass erdronk",
+        "Huet en Dësch aus dem Himmel als Beweis gefuerdert"
+      ],
+      "answer": "Gefoltert well hien un Allah gegleeft huet, während hien am Palais vum Pharao gelieft huet"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "D'Ark, déi um Bierg gebaut gouf",
+        "En Haus am Paradäis, fir dat bei Allah gebiet gouf",
+        "D'Feier huet kill a friddlech gemaach",
+        "Den Dëschdeckel, deen vum Himmel erofgeschéckt gouf",
+        "Dat gëllent Kalb, dat an der Absenz veréiert gouf"
+      ],
+      "answer": "En Haus am Paradäis, fir dat bei Allah gebiet gouf"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Verfluch mam Numm a Surah Al-Masad",
+        "Am Mier mat der verfollegender Arméi erdronk",
+        "Transforméiert wéinst Verletzung vum Sabbat",
+        "Vum Allah als Beispill fir all Gleeweger virgestallt",
+        "An en Idol verwandelt, deen nieft Allah veréiert gëtt"
+      ],
+      "answer": "Vum Allah als Beispill fir all Gleeweger virgestallt"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

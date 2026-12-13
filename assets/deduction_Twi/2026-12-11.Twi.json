@@ -1,0 +1,61 @@
+{
+  "title": "Boasetɔ a Wɔkae Wɔ Mmɔborohunu Mu",
+  "intro": "Wɔ edin a enni ano a wɔde fa adiyisɛm so no mu no, onipa biako hyerɛn komm a asɛm tenten anaa akasakasa a ɛyɛ nwonwa biara nni mu. Wɔhyɛɛ saa ɔkra yi anuonyam wɔ asɛm tiawa bi a wɔkaa ho asɛm tiawa nanso tumi wom mu ka asomfo afoforo a wogyina pintinn ho, na wɔkae ɔkra yi wɔ boasetɔ ne trenee ho mmom sen anwonwade anaa ahenni ahorow. Adwuma no ne sɛ wobehu nipasu bi a wɔakora so wɔ boasetɔ ne ɔsoro mmɔborohunu mu.",
+  "clues": [
+    "Wɔaka me ho asɛm wɔ Kur’aan mu tiawa bi pɛ, a wonni me ho asɛm tenten biara a ɛkɔ akyiri.",
+    "Wɔkae me ne Ismail ne Idris boom wɔ nkyekyem koro no ara mu.",
+    "Wɔka me ho asɛm sɛ meka wɔn a na wɔwɔ abotare na wogyinaa pintinn no ho.",
+    "Wokan me ka Allah nkoa ateneneefoo no ho.",
+    "Allah ka se wogyee me too Ne mmɔborɔhunu mu.",
+    "Me din kyerɛ nea ɔwɔ kyɛfa anaa asɛyɛde bi, na wonim me sɛ Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Meyɛ Henanom?",
+      "options": [
+        "Abu Lahab a ɔyɛ Ɔsɔretiafoɔ",
+        "Qarun Ɔdefoɔ Ɔhoahoafoɔ",
+        "Haman Ɔdansifo no",
+        "Ɔkɔmhyɛni Dhul-Kifl",
+        "Namrud Ɔtirimɔdenfoɔ"
+      ],
+      "answer": "Ɔkɔmhyɛni Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Sɔhwɛ/Asɛm a esii",
+      "options": [
+        "Asraafo dɔm bi a wodi anim tiaa Talut wɔ ɔko mu",
+        "Wɔkamfo wɔn wɔ boasetɔ ne trenee a wɔka ne mfɛfo adiyifo ho",
+        "Ɔne Ibrahim gye akyinnye wɔ ahenni ne nkwa ne owu ho",
+        "Mpataa kɛse bi a ɔwɔ po mu amene no",
+        "Abantenten a ɛkorɔn a wɔresi de ahwɛ ɔsoro"
+      ],
+      "answer": "Wɔkamfo wɔn wɔ boasetɔ ne trenee a wɔka ne mfɛfo adiyifo ho"
+    },
+    "location": {
+      "label": "Ade Titiriw",
+      "options": [
+        "Asono asraafo a wɔwɔ Makkah",
+        "Wɔn a wɔada no ɔbodan",
+        "Ɛpo no mu paapaee maa Musa",
+        "Ogya no siesiee ne ho maa Ibrahim",
+        "Wɔkaa Ismail ne Idris ho asɛm"
+      ],
+      "answer": "Wɔkaa Ismail ne Idris ho asɛm"
+    },
+    "outcome": {
+      "label": "Nsunsuansoɔ",
+      "options": [
+        "Wɔde nsa a ɛreyera ne ogyaframa adome no",
+        "Wogyee no to Allah mmoborohunu mu wo ateneneefoo no mu",
+        "Asase a ademude amene no",
+        "Wɔmenee wɔn wɔ po mu ne ahɔhoyɛfo",
+        "Wɔsɛee no denam ɔtopae kɛse bi a efi soro so"
+      ],
+      "answer": "Wogyee no to Allah mmoborohunu mu wo ateneneefoo no mu"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

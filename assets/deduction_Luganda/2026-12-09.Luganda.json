@@ -1,0 +1,61 @@
+{
+  "title": "Empaka Ezaafuuka Okukakasa",
+  "intro": "Oyimiridde mu kkooti ejjudde abantu ng’obuyinza bwetaagisa obwesigwa n’okulaba. Mu maaso go, enjuyi bbiri zeetegekera okulwana mu lujjudde — ku ludda olumu, obuyinza bw’omufuzi eyeewaana, ku ludda olulala, omuddu wa Allah yekka ng’akutte amazima gokka. Okwetoloola kukungaanya abayimbi abamanyiddwa ennyo, abayitibwa okulwanirira ekitiibwa kya kkooti. Weetegereze bulungi, kubanga mu kaseera kamu, okwefuula kujja kugwa era obukakafu bujja kutwala ekifo kyabwo.",
+  "clues": [
+    "Twamanyika nnyo mu nsi yaffe olw’obukugu bwe twalina mu kwefuula era ne bayitibwa okugenda mu mpaka ennene.",
+    "Twakkaanya olukiiko ku lunaku lw’embaga, abantu bonna basobole okulaba okwolesebwa kwaffe.",
+    "Twasuula wansi emiguwa gyaffe n’emiggo gyaffe, era nga birabika nga bitambula mangu mu maaso g’abaali balaba.",
+    "Twatunula ng’abakozi ba Musa bamira bye twali tuyiiya, nga babikkula amazima.",
+    "Twagwa wansi mu kuvunnama ne tulangirira okukkiriza mu Mukama wa Musa ne Harun.",
+    "Twatiisibwatiisibwa omufuzi okusala emikono n’ebigere n’okukomererwa ku bikonge by’enkindu, naye ne tusigala nga tuli banywevu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nze Ani?",
+      "options": [
+        "Abalogo ba Falaawo",
+        "Abantu b'Empuku",
+        "Abantu b'Enjovu",
+        "Abatuuze b’e Ar-Rass",
+        "Abaswahaba b’Enku"
+      ],
+      "answer": "Abalogo ba Falaawo"
+    },
+    "trial": {
+      "label": "Okugezesebwa/Ekibaddewo",
+      "options": [
+        "Batambudde n’enjovu okusaanyaawo Kaaba",
+        "Yasula mu mpuku okumala ebyasa bingi okusobola okuwona okuyigganyizibwa",
+        "Baagaana ekipimo ekyo era ne basaanawo musisi",
+        "Yasaba emmeeza eyabunye okuva mu ggulu ng’obukakafu",
+        "Yasoomooza Musa n’obulogo olwo n’akkiriza Allah"
+      ],
+      "answer": "Yasoomooza Musa n’obulogo olwo n’akkiriza Allah"
+    },
+    "location": {
+      "label": "Ekintu Ekikulu",
+      "options": [
+        "Empuku n’embwa nga bikuuma omulyango gwayo",
+        "Engamiya enkazi ng’akabonero okuva eri Allah",
+        "Emiguwa n’emiggo egyalabika nga gitambula",
+        "Ebinyonyi by’e Ababil nga bitisse amayinja ag’ebbumba",
+        "Emmeeza eyabunye n’emmere okuva mu ggulu"
+      ],
+      "answer": "Emiguwa n’emiggo egyalabika nga gitambula"
+    },
+    "outcome": {
+      "label": "Ebivudemu",
+      "options": [
+        "Yakkiriza era n’agumira okutiisibwatiisibwa okw’okukomererwa n’obugumiikiriza",
+        "Baakolebwa okwebaka ng’akabonero okumala emirembe",
+        "Baafuulibwa enkima olw’okumenya Ssabbiiti",
+        "Babbira mu nnyanja nga bagoberera abakkiriza",
+        "Basaanawo olw’okubwatuka okw’amaanyi okuva mu bbanga"
+      ],
+      "answer": "Yakkiriza era n’agumira okutiisibwatiisibwa okw’okukomererwa n’obugumiikiriza"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

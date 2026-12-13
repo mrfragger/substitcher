@@ -1,0 +1,61 @@
+{
+  "title": "Údolí dvou zahrad",
+  "intro": "Představte si, že vstupujete do údolí požehnaného hojností ze všech stran, kde zásoby plynou bez strádání a vděčnost je jedinou požadovanou cenou. Toto je příběh prosperující komunity, která dostala na znamení božské přízně dvě bujné zahrady, ale zároveň je zkoušena nevděčností a odvracením se od ní.",
+  "clues": [
+    "Byli jsme komunitou, které bylo dáno jasné znamení v místě našeho bydliště.",
+    "Bydleli jsme mezi dvěma zahradami, jednou po naší pravici a druhou po levici.",
+    "Bylo nám řečeno, abychom jedli z toho, co nám dal náš Pán, a byli Mu vděční.",
+    "Byli jsme požehnáni dobrou zemí a nejodpouštějícím Pánem.",
+    "Odvrátili jsme se, a tak se proti nám obrátila přívalová voda z přehrady.",
+    "Naše dvě zahrady jsme nahradili zahradami s hořkým ovocem, tamaryšky a řídkými lotosovými stromy."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Lidé z Yunusu",
+        "Lidé z Tubby",
+        "Společníci Ar-Rassu",
+        "Lidé ze Saby",
+        "Lidé z Madyanu"
+      ],
+      "answer": "Lidé ze Saby"
+    },
+    "trial": {
+      "label": "Zkušební verze / událost",
+      "options": [
+        "Mocné zemětřesení, které nás zachvátilo za úsvitu",
+        "Hromový výbuch, který nás nechal bez života v našich domovech",
+        "Topí se v moři při pronásledování věřících",
+        "Pršely na nás kameny z vypálené hlíny",
+        "Záplava přehrady vyslaná po odvrácení"
+      ],
+      "answer": "Záplava přehrady vyslaná po odvrácení"
+    },
+    "location": {
+      "label": "Klíčový prvek",
+      "options": [
+        "Dvě zahrady vpravo a vlevo",
+        "Dřevěná archa postavená pod božským dohledem",
+        "Vznešené pilíře, které v zemi nemají obdoby",
+        "Zlaté tele, které bučelo",
+        "Domy vytesané do hor"
+      ],
+      "answer": "Dvě zahrady vpravo a vlevo"
+    },
+    "outcome": {
+      "label": "Výsledek",
+      "options": [
+        "Byli jsme proměněni v opice za porušení Sabatu",
+        "Byli jsme zachráněni rozdělením moře",
+        "Naše zahrady byly nahrazeny hořkým ovocem, tamaryšky a několika málo lotosovými stromy",
+        "Armáda ptáků házela na naši armádu kameny",
+        "Byli jsme nuceni spát v jeskyni po mnoho let"
+      ],
+      "answer": "Naše zahrady byly nahrazeny hořkým ovocem, tamaryšky a několika málo lotosovými stromy"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

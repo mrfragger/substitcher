@@ -94,7 +94,6 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
   String? _chainSummary;
   bool _chainStopRequested = false;
   bool _chainSkipWait = false;
-  bool _firstAyahCopied = false;
   int _chainSecondsLeft = 0;
   String? _chainNextRange;
   final TextEditingController _chainPauseController =
@@ -581,9 +580,6 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
       }
 
       var ok = await _runConversion();
-      if (!ok && _firstAyahCopied && !_chainStopRequested) {
-        ok = await _runConversion();
-      }
       while (ok && mounted && !_chainStopRequested) {
         final ranges = QuranPipelineService.ranges;
         final i = ranges.indexOf(_rangeOfPath(_csvPath) ?? '');
@@ -627,7 +623,6 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
   }
 
   Future<bool> _runConversion() async {
-    _firstAyahCopied = false;
 
     if (_useSuraAyah && (_suraColumn == null || _ayaColumn == null)) {
       _showError('Please select Sura and Aya columns');
@@ -743,9 +738,8 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
       setState(() {
         _isProcessing = false;
         _processingStatus = '001001.mp3 was missing, copied';
-        _firstAyahCopied = true;
       });
-      _toast(e.message, color: Colors.teal, duration: const Duration(seconds: 10));
+      _toast(e.message, color: Colors.teal, duration: const Duration(seconds: 20));
     } catch (e) {
       setState(() {
         _isProcessing = false;
@@ -1202,7 +1196,7 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
       _toast(
         'Quran Verse by Verse not complete. Missing .opus/.vtt for: ${missing.join(', ')}',
         color: Colors.red,
-        duration: const Duration(seconds: 10),
+        duration: const Duration(seconds: 20),
       );
       return;
     }
@@ -1214,7 +1208,7 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
         'Copy the unsplit vtts from the zsourcevtt folder into the root first, '
         'or tick "Override split check" to run anyway.',
         color: Colors.red,
-        duration: const Duration(seconds: 10),
+        duration: const Duration(seconds: 20),
       );
       return;
     }
@@ -1278,12 +1272,12 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
       _toast(
           'No audiobook path was passed to this screen. Pass '
           'currentAudiobookPath: ... where AnkiConverterScreen is opened.',
-          color: Colors.red, duration: const Duration(seconds: 10));
+          color: Colors.red, duration: const Duration(seconds: 20));
       return;
     }
     if (!isQuranVerseByVersePath(audiobook)) {
       _toast('Not a Quran Verse by Verse file: $audiobook',
-          color: Colors.red, duration: const Duration(seconds: 10));
+          color: Colors.red, duration: const Duration(seconds: 20));
       return;
     }
 
@@ -1330,12 +1324,12 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
             ? 'Split vtts copied into $copied language folders'
             : 'Copied $copied language folders, ${failed.length} failed: ${failed.join(', ')}',
         color: failed.isEmpty ? Colors.green : Colors.orange,
-        duration: const Duration(seconds: 10),
+        duration: const Duration(seconds: 20),
       );
     } catch (e) {
       if (mounted) setState(() => _quranStatus = 'Error: $e');
       _toast('Split Current failed: $e',
-          color: Colors.red, duration: const Duration(seconds: 10));
+          color: Colors.red, duration: const Duration(seconds: 20));
     } finally {
       _quranElapsedTimer?.cancel();
       if (mounted) {

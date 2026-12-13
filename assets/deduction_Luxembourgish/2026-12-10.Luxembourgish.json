@@ -1,0 +1,61 @@
+{
+  "title": "D'Dall vun den zwee Gäert",
+  "intro": "Stellt Iech vir, Dir gitt an en Dall eran, dat vu jidder Säit geseent ass, wou d'Versuergung ouni Nout fléisst an Dankbarkeet deen eenzege Präis ass, deen gefrot gëtt. Dëst ass d'Geschicht vun enger räicher Communautéit, déi zwee üppig Gäert als Zeeche vu gëttlecher Gunst kritt huet, awer duerch Ondankbarkeet an Ofwendung op d'Prouf gestallt gouf.",
+  "clues": [
+    "Mir waren eng Gemeinschaft, déi e kloert Zeechen an eisem Wunnuert kritt huet.",
+    "Mir hunn tëscht zwéi Gäert gewunnt, een op eiser rietser an een op eiser lénkser.",
+    "Eis gouf gesot, mir solle vun der Versuergung vun eisem Här iessen a him dankbar sinn.",
+    "Mir ware mat engem gudde Land an engem ganz verzeiende Här geseent.",
+    "Mir hunn eis ewechgedréit, sou datt d'Iwwerschwemmung vum Damm géint eis geschéckt gouf.",
+    "Mir hunn eis zwee Gäert duerch Gäert mat batteren Uebst, Tamarisken a spuersame Lotusbeem ersat."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "D'Leit vum Yunus",
+        "D'Leit vun Tubba",
+        "D'Begleeder vun Ar-Rass",
+        "D'Leit vu Saba",
+        "D'Leit vu Madyan"
+      ],
+      "answer": "D'Leit vu Saba"
+    },
+    "trial": {
+      "label": "Prozess / Event",
+      "options": [
+        "Dat mächtegt Äerdbiewen, dat eis am Sonnenopgang erfaasst huet",
+        "Den Donnerschlag, deen eis an eisen Haiser liewelos hannerlooss huet",
+        "Am Mier erdrénken, während se d'Gleeweger verfollegen",
+        "Steng aus gebakenem Leem sinn op eis erofgereent",
+        "D'Iwwerschwemmung vum Damm, déi no der Ofdréiung geschéckt gouf"
+      ],
+      "answer": "D'Iwwerschwemmung vum Damm, déi no der Ofdréiung geschéckt gouf"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "Déi zwee Gäert riets a lénks",
+        "Eng hëlze Ark, déi ënner göttlecher Opsiicht gebaut gouf",
+        "Héich Säulen, déi an de Länner net ze vergläichen sinn",
+        "E gëllent Kalb, dat gekrasch huet",
+        "Haiser, déi an d'Bierger gemeisselt sinn"
+      ],
+      "answer": "Déi zwee Gäert riets a lénks"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Mir goufen an Affen verwandelt, well mir de Sabbat gebrach hunn",
+        "Mir goufe gerett duerch d'Trennung vum Mier",
+        "Eis Gäert goufen duerch batter Friichten, Tamarisken a puer Lotusbeem ersat.",
+        "Eng Arméi vu Vigel huet eis Arméi mat Steng beschoss",
+        "Mir goufen vill Jore laang an enger Höhl schlofe gelooss"
+      ],
+      "answer": "Eis Gäert goufen duerch batter Friichten, Tamarisken a puer Lotusbeem ersat."
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

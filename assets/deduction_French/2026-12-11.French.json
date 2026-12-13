@@ -1,0 +1,61 @@
+{
+  "title": "La patience dont on se souvient dans la miséricorde",
+  "intro": "Parmi les innombrables noms révélés, une figure brille discrètement, sans long récit ni confrontation spectaculaire. Honorée par une brève mais puissante mention aux côtés d'autres serviteurs fidèles, cette âme est reconnue pour sa persévérance et sa droiture, plutôt que pour des miracles ou des royaumes. Il s'agit de découvrir une identité préservée par la patience et la miséricorde divine.",
+  "clues": [
+    "Je suis mentionné brièvement dans le Coran, sans long récit détaillé à mon sujet.",
+    "Je suis mentionné aux côtés d'Ismaïl et d'Idris dans le même passage.",
+    "On me décrit comme faisant partie de ceux qui ont fait preuve de patience et d'endurance.",
+    "Je suis compté parmi les serviteurs vertueux d'Allah.",
+    "Allah mentionne que j'ai été admis dans Sa miséricorde.",
+    "Mon nom signifie celui qui a une part ou une responsabilité, et je suis connu sous le nom de Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Abou Lahab l'adversaire",
+        "Qarun le riche vantard",
+        "Haman le Bâtisseur",
+        "Prophète Dhul-Kifl",
+        "Namrud le Tyran"
+      ],
+      "answer": "Prophète Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Essai/Événement",
+      "options": [
+        "À la tête d'une armée contre Talut au combat",
+        "Loué pour sa patience et sa droiture aux côtés de ses confrères prophètes",
+        "Se disputer avec Ibrahim au sujet de la royauté, de la vie et de la mort",
+        "Être avalé par un grand poisson dans la mer",
+        "Construire une haute tour pour contempler le ciel"
+      ],
+      "answer": "Loué pour sa patience et sa droiture aux côtés de ses confrères prophètes"
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "L'armée d'éléphants à La Mecque",
+        "La grotte des dormeurs",
+        "La mer s'ouvrit pour Musa",
+        "Le feu préparé pour Ibrahim",
+        "Mentionné aux côtés d'Ismail et d'Idris"
+      ],
+      "answer": "Mentionné aux côtés d'Ismail et d'Idris"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "Maudits par des mains périssantes et les flammes",
+        "Admis à la miséricorde d'Allah parmi les vertueux",
+        "Englouti par la terre avec ses trésors",
+        "Noyés en mer avec des hôtes",
+        "Détruit par une puissante explosion venue du ciel"
+      ],
+      "answer": "Admis à la miséricorde d'Allah parmi les vertueux"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

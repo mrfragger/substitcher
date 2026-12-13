@@ -1,0 +1,61 @@
+{
+  "title": "Kärsivällisyys muistetaan armossa",
+  "intro": "Lukemattomien ilmestysten kautta välittyvien nimien joukossa yksi hahmo loistaa hiljaa ilman pitkää tarinaa tai dramaattista yhteenottoa. Lyhyesti mutta voimakkaasti mainiten muiden horjumattomien palvelijoiden rinnalla, tämä sielu muistetaan kestävyydestä ja vanhurskaudesta pikemminkin kuin ihmeistä tai valtakunnista. Tehtävänä on paljastaa kärsivällisyydessä ja jumalallisessa armossa säilynyt identiteetti.",
+  "clues": [
+    "Minut mainitaan Koraanissa vain lyhyesti, ilman pitkää ja yksityiskohtaista tarinaa minusta.",
+    "Minut muistetaan samassa kohdassa yhdessä Ismailin ja Idrisin kanssa.",
+    "Minua kuvaillaan kärsivälliseksi ja pitkämieliseksi.",
+    "Minut luetaan Allahin vanhurskaiden palvelijoiden joukkoon.",
+    "Allah mainitsee, että minut otettiin Hänen armoonsa.",
+    "Nimeni tarkoittaa sitä, jolla on osa tai vastuu, ja minut tunnetaan nimellä Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Vastustaja Abu Lahab",
+        "Qarun, varakas kerskuilija",
+        "Haman, rakentaja",
+        "Profeetta Dhul-Kifl",
+        "Namrud Tyranni"
+      ],
+      "answer": "Profeetta Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Armeijan johtaminen Talutia vastaan ​​taistelussa",
+        "Ylistettiin kärsivällisyydestä ja vanhurskaudesta muiden profeettojen rinnalla",
+        "Väitellessäni Ibrahimin kanssa kuninkuudesta, elämästä ja kuolemasta",
+        "Suuren kalan nielaisu meressä",
+        "Korkean tornin rakentaminen taivaan katselua varten"
+      ],
+      "answer": "Ylistettiin kärsivällisyydestä ja vanhurskaudesta muiden profeettojen rinnalla"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Norsujen armeija Mekassa",
+        "Nukkujien luola",
+        "Meri jakautui Musan edessä",
+        "Ibrahimia varten valmistettu tuli",
+        "Mainittu Ismailin ja Idrisin rinnalla"
+      ],
+      "answer": "Mainittu Ismailin ja Idrisin rinnalla"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Kirottu sammuvilla käsillä ja liekillä",
+        "Päästetty Allahin armoon vanhurskaiden joukossa",
+        "Maan nielaisema aarteineen",
+        "Hukkui mereen isäntien kanssa",
+        "Tuhoutui mahtavan taivaanräjähdyksen seurauksena"
+      ],
+      "answer": "Päästetty Allahin armoon vanhurskaiden joukossa"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Il-Konkors li Spiċċa f’Konvinzjoni",
+  "intro": "Inti wieqaf f'qorti iffullata fejn il-poter jitlob lealtà u spettaklu. Quddiemek, żewġ naħat jippreparaw għal konfront pubbliku — fuq naħa waħda, l-awtorità ta' ħakkiem ftaħar, fuq l-oħra, qaddej waħdieni ta' Alla armat biss bil-verità. Madwarek jinġabru artisti ċċelebrati, imsejħa biex jiddefendu l-unur tal-qorti. Oqgħod attent sew, għax f'mument wieħed, l-illużjoni se tiġġarraf u ċ-ċertezza se tieħu postha.",
+  "clues": [
+    "Konna magħrufin f'pajjiżna għall-ħila tagħna fl-illużjoni u ġejna msejħa għal kompetizzjoni kbira.",
+    "Qbilna li niltaqgħu f'jum ta' festa, sabiex in-nies kollha jkunu jistgħu jaraw il-wirja tagħna.",
+    "Wrejna l-ħbula u l-bsaten tagħna, u dehru li jiċċaqalqu malajr quddiem għajnejn dawk li kienu qed jarawna.",
+    "Rajna l-istaff ta' Musa belgħu dak li konna ivvintajna, u kixfu l-verità.",
+    "Inżilna fl-art u ddikjarajna li nemmnu fil-Mulej ta’ Mosè u Ħarun.",
+    "Il-ħakkiem heddedna li jaqtagħna idejna u saqajna u li jissawwabna fuq zkuk tal-palm, iżda bqajna sodi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "Il-Maġi tal-Fargħun",
+        "In-Nies tal-Għar",
+        "In-Nies tal-Iljunfant",
+        "L-Abitanti ta' Ar-Rass",
+        "Il-Kumpanji tal-Injam"
+      ],
+      "answer": "Il-Maġi tal-Fargħun"
+    },
+    "trial": {
+      "label": "Prova/Avveniment",
+      "options": [
+        "Immarċjaw mal-iljunfanti biex jeqirdu l-Kaaba",
+        "Raqad f’għar għal sekli sħaħ biex jaħrab mill-persekuzzjoni",
+        "Irrifjutaw il-miżura u nqerdu minn terremot",
+        "Talab mejda mifruxa mis-sema bħala prova",
+        "Sfida lil Musa bis-seħer imbagħad emmen f'Allah"
+      ],
+      "answer": "Sfida lil Musa bis-seħer imbagħad emmen f'Allah"
+    },
+    "location": {
+      "label": "Element Ewlieni",
+      "options": [
+        "Għar u kelb jgħasses id-daħla tiegħu",
+        "Ġemela bħala sinjal mingħand Alla",
+        "Ħbula u bsaten li dehru li jiċċaqalqu",
+        "Għasafar ta’ Ababil iġorru ġebel tat-tafal",
+        "Mejda mħejjija b’ikel mis-sema"
+      ],
+      "answer": "Ħbula u bsaten li dehru li jiċċaqalqu"
+    },
+    "outcome": {
+      "label": "Riżultat",
+      "options": [
+        "Emmen u ssaporta t-theddid ta’ kruċifissjoni bil-paċenzja",
+        "Ġew rieqda bħala sinjal għal ġenerazzjonijiet sħaħ",
+        "Inbidlu f’xadini talli kisru s-Sabat",
+        "Għerqu fil-baħar waqt li kienu qed jiġru wara dawk li jemmnu",
+        "Ġew meqruda minn splużjoni qawwija mis-sema"
+      ],
+      "answer": "Emmen u ssaporta t-theddid ta’ kruċifissjoni bil-paċenzja"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "An Ghaoth Nár Iompair Báisteach",
+  "intro": "I dtír lán le neart agus bród snoite, d’éiligh guth uaigneach adhradh a thabhairt d’Aon Duine amháin. Diúltaithe agus magadh déanta ag ceannairí cumhachtacha, sheas an figiúr seo go daingean agus scamaill dhorcha ag bailiú – ach ní raibh aon trócaire sna scamaill sin, ach deireadh cinntitheach amháin.",
+  "clues": [
+    "Cuireadh mé chuig pobal cumhachtach agus uaibhreach a bhí ag adhradh déithe bréige.",
+    "Ghlaoigh mé ar mo mhuintir adhradh a thabhairt d’Allah ina aonar agus maithiúnas a lorg uaidh.",
+    "Rinne mo mhuintir magadh fúm, ag glaoch orm gur amadán agus bréagadóir mé, agus d’éiligh siad mo chruthúnas.",
+    "D’fhógair mé gurb é Allah m’Fhinné agus go bhfuil mé saor ó gach a gceanglaíonn siad leis.",
+    "Dúirt mé le mo mhuintir nach bhféadfadh aon dochar a dhéanamh dom ach amháin le cead Allah.",
+    "Sábháladh mise agus iadsan a chreid liom trí thrócaire, agus scrios gaoth fhoréigneach lom na séantóirí."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, Seirbhíseach Allah",
+        "An Fáidh Idris",
+        "Fáidh Al-Yasa'",
+        "Fáidh Hud"
+      ],
+      "answer": "Fáidh Hud"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Ag tógáil na hÁirce chun maireachtáil ón Tuilte Mór",
+        "Á shlogadh ag iasc mór sa bhfarraige",
+        "Ag glaoch ar mhuintir 'Ad adhradh a dhéanamh d'Allah ina aonar agus na hiodail a thréigean",
+        "A bheith caite isteach sa tine as idols a bhriseadh",
+        "Ag léirmhíniú aislingí agus tú i bpríosún san Éigipt"
+      ],
+      "answer": "Ag glaoch ar mhuintir 'Ad adhradh a dhéanamh d'Allah ina aonar agus na hiodail a thréigean"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "Camall baineann a seoladh mar chomhartha soiléir",
+        "Gaoth lom fhoréigneach ar feadh seacht n-oíche agus ocht lá",
+        "Lao déanta as seodra óir",
+        "Éin ag iompar clocha cré bácáilte",
+        "Tuile a chlúdaigh an domhan ar fad"
+      ],
+      "answer": "Gaoth lom fhoréigneach ar feadh seacht n-oíche agus ocht lá"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Sábháladh mise agus na creidmhigh trí thrócaire agus gearradh amach mo mhuintir",
+        "Rinneadh apaí díom mar gheall ar an tSabóid a shárú.",
+        "Rug pléascadh mór orm ag breacadh an lae.",
+        "Shlog an talamh mé le mo chuid seoda",
+        "Báthadh mé féin agus mo chuid arm sa bhfarraige"
+      ],
+      "answer": "Sábháladh mise agus na creidmhigh trí thrócaire agus gearradh amach mo mhuintir"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

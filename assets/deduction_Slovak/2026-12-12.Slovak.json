@@ -1,0 +1,61 @@
+{
+  "title": "Vietor, ktorý nepriniesol dážď",
+  "intro": "V krajine týčiacej sa sily a vytesanej hrdosti osamelý hlas volal po uctievaní jediného Jediného. Odmietnutá a vysmievaná mocnými vodcami, táto postava stála pevne, zatiaľ čo sa zhromažďovali temné mraky – ale tie mraky neprinášali žiadne milosrdenstvo, len rozhodný cieľ.",
+  "clues": [
+    "Bol som poslaný k mocnému a arogantnému ľudu, ktorý uctieval falošných bohov.",
+    "Vyzval som svoj ľud, aby uctievali jedine Alaha a prosili Neho o odpustenie.",
+    "Moji ľudia sa mi posmievali, nazývali ma hlúpym a klamárom a požadovali odo mňa dôkaz.",
+    "Vyhlásil som, že Alah je môj svedok a že som zbavený toho, čo k Nemu priraďujú.",
+    "Povedal som svojmu ľudu, že sa ma nemôže dotknúť nič zlé, iba ak s Alahovým dovolením.",
+    "Ja a tí, ktorí so mnou verili, boli sme zachránení milosrdenstvom, zatiaľ čo prudký, neplodný vietor zničil tých, ktorí popierali."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Abú Laháb",
+        "Khidr, služobník Alaha",
+        "Prorok Idris",
+        "Prorok Al-Yása",
+        "Prorok Hud"
+      ],
+      "answer": "Prorok Hud"
+    },
+    "trial": {
+      "label": "Skúšobná verzia/udalosť",
+      "options": [
+        "Stavba archy pre prežitie Veľkej potopy",
+        "Byť prehltnutý veľkou rybou v mori",
+        "Výzva obyvateľom Adu, aby uctievali iba Alaha a opustili modly",
+        "Byť hodený do ohňa za rozbitie modiel",
+        "Výklad snov počas väzenia v Egypte"
+      ],
+      "answer": "Výzva obyvateľom Adu, aby uctievali iba Alaha a opustili modly"
+    },
+    "location": {
+      "label": "Kľúčový prvok",
+      "options": [
+        "Ťava poslaná ako jasné znamenie",
+        "Prudký, neúrodný vietor sedem nocí a osem dní",
+        "Teľa vyrobené zo zlatých šperkov",
+        "Vtáky nesúce kamene z pálenej hliny",
+        "Potopa, ktorá pokryla celú zem"
+      ],
+      "answer": "Prudký, neúrodný vietor sedem nocí a osem dní"
+    },
+    "outcome": {
+      "label": "Výsledok",
+      "options": [
+        "Ja a veriaci sme boli zachránení milosrdenstvom, zatiaľ čo môj ľud bol odrezaný",
+        "Premenil som sa na opice za porušenie Sabatu",
+        "Za úsvitu ma zachvátil silný výbuch",
+        "Zem ma pohltila aj s mojimi pokladmi",
+        "Utopil som sa s mojou armádou v mori"
+      ],
+      "answer": "Ja a veriaci sme boli zachránení milosrdenstvom, zatiaľ čo môj ľud bol odrezaný"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

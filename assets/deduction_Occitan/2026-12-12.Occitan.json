@@ -1,0 +1,61 @@
+{
+  "title": "Lo Vent Que Portava Pas de Pluèja",
+  "intro": "Dins una tèrra de fòrça torrejanta e d'orgulh talhat, una votz sola cridava l'adoracion d'Un sol. Rebutada e escarnida per de dirigents poderoses, aquela figura se mantenguèt ferma del temps que de nívols escurs s'amassavan — mas aqueles nívols portèron pas de pietat, sonque una fin decisiva.",
+  "clues": [
+    "Foguèri mandat a un pòble poderós e arrogant qu'adorava de dieus falses.",
+    "Cridèri mon pòble a adorar Allah sol e a li demandar lo perdon.",
+    "Mon pòble se trufèt de ieu, me nomenant fòl e mentireire, e demandèt ma pròva.",
+    "Declarèri qu'Allah es mon Testimòni e que soi liure de çò qu'associan amb El.",
+    "Diguèri a mon pòble que cap de mal me podiá tocar levat amb la permission d'Allah.",
+    "Ieu e los que cresián amb ieu foguèrem salvats per la misericòrdia, del temps qu'un vent èrm violent destruguèt los negaires."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui soi ieu?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, lo Servidor d'Allah",
+        "Lo profèta Idris",
+        "Profèta Al-Yasa'",
+        "Profèta Hud"
+      ],
+      "answer": "Profèta Hud"
+    },
+    "trial": {
+      "label": "Ensag/Eveniment",
+      "options": [
+        "Bastir l'Arca per subreviure al Grand Diluvi",
+        "Èsser engolit per un grand peis dins la mar",
+        "Cridant lo pòble d'Ad a adorar Allah sol e abandonar las idòlas",
+        "Èsser getat dins un fuòc per trencar d'idòlas",
+        "Interpretar de sòmis del temps qu'èra empresonat en Egipte"
+      ],
+      "answer": "Cridant lo pòble d'Ad a adorar Allah sol e abandonar las idòlas"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Una camèla mandada coma signe clar",
+        "Un vent èrm violent pendent sèt nuèches e uèch jorns",
+        "Un vedèl fabricat a partir de joièls d'aur",
+        "Aucèls que pòrtan de pèiras d'argila fornada",
+        "Un deluvi que cobriguèt tota la tèrra"
+      ],
+      "answer": "Un vent èrm violent pendent sèt nuèches e uèch jorns"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Ieu e los cresents foguèrem salvats per la misericòrdia del temps que mon pòble foguèt talhat",
+        "Foguèri convertit en simis per aver violat lo sabbat",
+        "Foguèri pres per un poderós buf a l'alba",
+        "Foguèri engolida per la tèrra amb mos tresaurs",
+        "Foguèri afogat amb mon armada dins la mar"
+      ],
+      "answer": "Ieu e los cresents foguèrem salvats per misericòrdia del temps que mon pòble foguèt talhat"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

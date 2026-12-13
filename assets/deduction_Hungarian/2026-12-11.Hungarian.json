@@ -1,0 +1,61 @@
+{
+  "title": "A türelemre az irgalmasságban emlékeznek",
+  "intro": "A kinyilatkoztatásokban szereplő számtalan név közül egyetlen alak ragyog csendben, hosszú történet vagy drámai konfrontáció nélkül. Rövid, mégis erőteljes említéssel tisztelik más állhatatos szolgákkal együtt, és erre a lélekre inkább a kitartás és az igazságosság, mint a csodák vagy a királyságok miatt emlékeznek. A feladat az, hogy feltárja a türelemben és az isteni irgalmasságban megőrzött identitást.",
+  "clues": [
+    "A Korán csak röviden említ engem, hosszú, részletes történet nélkül.",
+    "Rám is Iszmáillal és Idrisszel együtt emlékeznek ugyanabban a részben.",
+    "Úgy jellemeznek, mint akik türelmesek és kitartóak voltak.",
+    "Allah igaz szolgái közé tartozom.",
+    "Allah megemlíti, hogy az Ő kegyelmébe fogadott engem.",
+    "A nevem azt jelenti, aki osztozik vagy felelős, és Dhul-Kiflként ismertek."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Abu Lahab, az ellenfél",
+        "Qarun, a gazdag hencegő",
+        "Hámán, az építőmester",
+        "Dhul-Kifl próféta",
+        "Namrud, a zsarnok"
+      ],
+      "answer": "Dhul-Kifl próféta"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Hadsereg vezetése Talut ellen csatában",
+        "Dicsérték türelméért és igazságosságáért a többi prófétával együtt",
+        "Ibrahimmal vitatkozva a királyságról, az életről és a halálról",
+        "Egy nagy hal lenyelte a tengerben",
+        "Magas tornyot építve, hogy az eget nézhesd"
+      ],
+      "answer": "Dicsérték türelméért és igazságosságáért a többi prófétával együtt"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "Az elefánthadsereg Mekkában",
+        "Az alvók barlangja",
+        "A tenger kettévált Mózes előtt",
+        "A tűz Ibrahimnak készült",
+        "Ismail és Idris mellett említik"
+      ],
+      "answer": "Ismail és Idris mellett említik"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Elpusztuló kezekkel és lánggal átkozott",
+        "Allah irgalmába fogadtatva az igazak között",
+        "A föld kincsekkel nyelte el",
+        "Tengerbe fulladva a házigazdákkal",
+        "Egy hatalmas égi robbanás pusztította el"
+      ],
+      "answer": "Allah irgalmába fogadtatva az igazak között"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

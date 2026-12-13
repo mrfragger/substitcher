@@ -1,0 +1,61 @@
+{
+  "title": "Umlilo Ovutha Ukuziqhenya",
+  "intro": "Cabanga nje ukuthi useduze kakhulu nokukhanya kwesambulo kangangokuthi ubudlelwano bomndeni bunikeza isihlalo sangaphambili, kodwa esikhundleni salokho ukhetha ukuqhosha nokuhleka usulu. Lena indaba yomuntu onengcebo nesimo sakhe sathembisa isivikelo, kodwa ubutha bakhe ngeqiniso buqinisekisa isiphetho esingasoze safa esahlukweni esifushane nesihlaba umxhwele.",
+  "clues": [
+    "Ngangisondelene kakhulu neSithunywa sokugcina, kodwa ngaba ngomunye wezitha eziqine kakhulu.",
+    "Ngisebenzise izandla zami, ulimi lwami, nengcebo yami ukuhlekisa, ukulimaza, nokuvimba ukubizwa ku-Allah.",
+    "Ngaxwayiswa ukuthi ingcebo yami noma lokho engikuzuzile ngeke kungisindise.",
+    "Ngishade nomyeni wami, umthwali wezinkuni owabangela ubutha, ngishade naye.",
+    "Kwambulwa iSurah yonke ngami, imemezela ukuthi ngizobhubha ezandleni zami.",
+    "Ngaziwa njengoBaba weLangabi, omiselwe uMlilo ovuthayo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ngingubani mina?",
+      "options": [
+        "UWalid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayyah ibn Khalaf",
+        "U-Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Isenzo Esidumile",
+      "options": [
+        "Wahola ibutho elinezindlovu ngokumelene neKaaba",
+        "Waphikisana no-Ibrahim ngokunikeza ukuphila nokufa",
+        "Waphikiswa njalo, wahleka usulu, futhi wamlimaza uMprofethi uMuhammad",
+        "Ngalala emhumeni amakhulu eminyaka ukuze ngibalekele ukushushiswa",
+        "Izindlu eziqoshwe ezintabeni e-Al-Hijr"
+      ],
+      "answer": "Waphikiswa njalo, wahleka usulu, futhi wamlimaza uMprofethi uMuhammad"
+    },
+    "location": {
+      "label": "Isici Esiyinhloko Sokubhujiswa",
+      "options": [
+        "Ithole legolide elikhalayo",
+        "Isigodlo sengilazi esinephansi elibushelelezi",
+        "Intambo yefibre yesundu esontekile",
+        "Intonga eyahlukanisa ulwandle",
+        "Umkhumbi owakhiwa ngesiqondiso saphezulu"
+      ],
+      "answer": "Intambo yefibre yesundu esontekile"
+    },
+    "outcome": {
+      "label": "Umphumela Waphezulu",
+      "options": [
+        "Wanikezwa umbuso womoya, ama-jinn, nezinyoni",
+        "Wavuselwa ezulwini ephila futhi wahlonishwa",
+        "Wenziwa walala iminyaka eyikhulu wabe esevuswa",
+        "Wasindiswa kanye namakholwa asemkhunjini kusukela kuzamcolo",
+        "Ugwetshwe ukungena eMlilweni ovuthayo, ingcebo engenanzuzo"
+      ],
+      "answer": "Ugwetshwe ukungena eMlilweni ovuthayo, ingcebo engenanzuzo"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

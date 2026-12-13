@@ -1,0 +1,61 @@
+{
+  "title": "Mag'rurlik tomonidan yoqilgan olov",
+  "intro": "Vahiy nuriga shunchalik yaqin ekanligingizni tasavvur qiling-a, qarindoshlik birinchi qatorda o'rin egallagan, ammo buning o'rniga mag'rurlik va masxara qilishni tanlagan. Bu boyligi va mavqei himoya va'da qilgan, ammo haqiqatga nisbatan dushmanligi qisqa, o'tkir bobda abadiylashtirilgan taqdirni muhrlagan shaxsning hikoyasidir.",
+  "clues": [
+    "Men oxirgi Xabarchi bilan eng yaqin qon aloqalaridan biri edim, ammo shunga qaramay, men eng ashaddiy dushmanlardan biriga aylandim.",
+    "Men qo'llarim, tilim va mol-mulkimni masxara qilish, zarar yetkazish va Allohga da'vatni to'sish uchun ishlatdim.",
+    "Meni na boyligim, na topgan pulim hech qachon qutqara olmasligi haqida ogohlantirishdi.",
+    "Men dushmanlikni avj olayotgan o'tin tashuvchi turmush o'rtog'im bilan halokatga uchraganman.",
+    "Men haqimda butun bir sura nozil bo'ldi, unda qo'llarimga halok bo'ldi deb e'lon qilindi.",
+    "Men alangali olovga mo'ljallangan Olov Otasi sifatida tanilganman."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Valid ibn al-Mug'ira",
+        "Utba ibn Rabi'a",
+        "Umayya ibn Xalaf",
+        "Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Noto'g'ri ish",
+      "options": [
+        "Ka'baga qarshi fillar bilan qo'shin boshqardi",
+        "Ibrohim bilan hayot va o'lim berish haqida bahslashdi",
+        "Payg'ambar Muhammadga qarshilik ko'rsatgan, uni masxara qilgan va unga zarar yetkazgan",
+        "Ta'qiblardan qochish uchun asrlar davomida g'orda uxlagan",
+        "Al-Hijr tog'lariga o'yilgan uylar"
+      ],
+      "answer": "Payg'ambar Muhammadga qarshilik ko'rsatgan, uni masxara qilgan va unga zarar yetkazgan"
+    },
+    "location": {
+      "label": "Vayronagarchilikning asosiy elementi",
+      "options": [
+        "Bo'kirgan oltin buzoq",
+        "Silliq polli shisha saroy",
+        "Buralgan palma tolasidan yasalgan arqon",
+        "Dengizni ikkiga bo'lib tashlagan tayoq",
+        "Ilohiy ko'rsatma asosida qurilgan kema"
+      ],
+      "answer": "Buralgan palma tolasidan yasalgan arqon"
+    },
+    "outcome": {
+      "label": "Ilohiy natija",
+      "options": [
+        "Shamol, jinlar va qushlar shohligi berildi",
+        "Osmonga tiriklayin ko'tarildi va sharaflandi",
+        "Yuz yil uxlab, keyin tirildi",
+        "To'fondan kemadagi imonlilar bilan qutqarildi",
+        "Hech qanday foyda keltirmaydigan boylik bilan alangali olovga kirishga mahkum qilingan."
+      ],
+      "answer": "Hech qanday foyda keltirmaydigan boylik bilan alangali olovga kirishga mahkum qilingan."
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

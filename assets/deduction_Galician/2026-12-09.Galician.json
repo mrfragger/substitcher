@@ -1,0 +1,61 @@
+{
+  "title": "O concurso que se converteu en condena",
+  "intro": "Estás nun xulgado cheo de xente onde o poder esixe lealdade e espectáculo. Ante ti, dous bandos prepáranse para un enfrontamento público: por un lado, a autoridade dun gobernante fanfarrón, polo outro, un servo solitario de Alá armado só coa verdade. Ao teu redor reúnense artistas célebres, convocados para defender a honra do xulgado. Observa atentamente, porque nun só instante, a ilusión colapsará e a certeza ocupará o seu lugar.",
+  "clues": [
+    "Eramos recoñecidos na nosa terra pola nosa habilidade na ilusión e fomos convocados para unha gran competición.",
+    "Acordamos unha reunión nun día de festival, para que todo o mundo puidese presenciar a nosa exhibición.",
+    "Lanzamos as nosas cordas e os nosos bastóns, e pareceron moverse rapidamente ante os ollos dos espectadores.",
+    "Vimos como o persoal de Musa tragaba o que fabricamos, expoñendo a verdade.",
+    "Postrámonos e declaramos crer no Señor de Moisés e Harún.",
+    "O gobernante ameazounos con cortarnos as mans e os pés e crucificarnos en troncos de palmeira, pero permanecemos firmes."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quen son eu?",
+      "options": [
+        "Os magos do faraón",
+        "A xente da cova",
+        "A xente do elefante",
+        "Os habitantes de Ar-Rass",
+        "Os compañeiros do bosque"
+      ],
+      "answer": "Os magos do faraón"
+    },
+    "trial": {
+      "label": "Proba/Evento",
+      "options": [
+        "Marchou cos elefantes para destruír a Kaaba",
+        "Durmiu nunha cova durante séculos para escapar da persecución",
+        "Rexeitaron a medida e foron destruídos por un terremoto",
+        "Esixiu unha mesa posta do ceo como proba",
+        "Desafiou a Moisés con bruxería e logo creu en Alá"
+      ],
+      "answer": "Desafiou a Moisés con bruxería e logo creu en Alá"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "Unha cova e un can vixilando a súa entrada",
+        "Unha cameloa como sinal de Alá",
+        "Cordas e bastóns que parecían moverse",
+        "Aves de Ababil levando pedras de arxila",
+        "Unha mesa posta con comida do ceo"
+      ],
+      "answer": "Cordas e bastóns que parecían moverse"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Creu e soportou as ameazas de crucifixión con paciencia",
+        "Foron feitos durmir como sinal para xeracións",
+        "Convertíronse en monos por romper o sábado",
+        "Afogáronse no mar mentres perseguían os crentes",
+        "Foron destruídos por unha poderosa explosión do ceo"
+      ],
+      "answer": "Creu e soportou as ameazas de crucifixión con paciencia"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Rehimdarlykda ýatda galýan sabyr",
+  "intro": "Wahy arkaly getirilen sansyz atlaryň arasynda bir keşp uzyn hekaýa ýa-da dramatiki gapma-garşylyk bolmazdan sessiz-üýnsüz ýalpyldap durýar. Beýleki berk hyzmatkärler bilen birlikde gysga, ýöne güýçli agzalyp geçilýän bu jan gudratlar ýa-da patyşalyklar däl-de, çydamlylygy we dogrulygy bilen ýatlanylýar. Wezipe sabyrlylykda we ilahi rehimde saklanan kimligi açmakdyr.",
+  "clues": [
+    "Gurhanda meniň hakda uzak we jikme-jik hekaýa ýok, diňe gysga wagtlap agzalýar.",
+    "Men şol bir parçada Ysmaýyl we Idris bilen bilelikde ýatlanýaryn.",
+    "Men sabyrly we çydamly adamlaryň biri hökmünde häsiýetlendirilýärin.",
+    "Men Allanyň salyh bendeleriniň arasynda hasaplanýaryn.",
+    "Allatagala meniň Öz rehmetine kabul edilendigimi aýdýar.",
+    "Meniň adym paýy ýa-da jogapkärçiligi bolan adamy aňladýar we men Zul-Kifl hökmünde tanalýaryn."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kim?",
+      "options": [
+        "Garşydaş Abu Lahab",
+        "Baýlyk bilen öwünýän Karun",
+        "Gurluşykçy Haman",
+        "Zul-Kifl pygamber",
+        "Zalym Namrud"
+      ],
+      "answer": "Zul-Kifl pygamber"
+    },
+    "trial": {
+      "label": "Synag/Waka",
+      "options": [
+        "Taluta garşy söweşde goşuna ýolbaşçylyk etmek",
+        "Pygamberler bilen birlikde sabyrlylygy we dogrulygy üçin öwgüli",
+        "Ibrahim bilen patyşalyk, ýaşaýyş we ölüm barada jedelleşmek",
+        "Deňizde uly balygyň tarapyndan ýuwutulmak",
+        "Jennete seretmek üçin beýik diň gurmak"
+      ],
+      "answer": "Pygamberler bilen birlikde sabyrlylygy we dogrulygy üçin öwgüli"
+    },
+    "location": {
+      "label": "Esasy element",
+      "options": [
+        "Mekkedäki pil goşuny",
+        "Uklap ýatanlaryň gowagy",
+        "Musa üçin deňiz iki bölege bölündi",
+        "Ibrahim üçin ot taýýarlandy",
+        "Ismail we Idris bilen birlikde agzalýar"
+      ],
+      "answer": "Ismail we Idris bilen birlikde agzalýar"
+    },
+    "outcome": {
+      "label": "Netije",
+      "options": [
+        "Halyp bolýan eller we ot bilen näletlenen",
+        "Allanyň rehmetine salyhlaryň arasynda goşuldy",
+        "Ýer hazynalar bilen ýuwudyldy",
+        "Deňizde eýeleri bilen gark boldy",
+        "Asmandan güýçli partlama bilen weýran edildi"
+      ],
+      "answer": "Allanyň rehmetine salyhlaryň arasynda goşuldy"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

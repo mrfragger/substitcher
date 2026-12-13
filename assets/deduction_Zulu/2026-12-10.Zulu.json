@@ -1,0 +1,61 @@
+{
+  "title": "Isigodi Sezingadi Ezimbili",
+  "intro": "Cabanga ngokungena esigodini esibusiswe ngokunala nxazonke, lapho ukudla kugeleza khona ngaphandle kobunzima futhi ukubonga kuyindleko kuphela eceliwe. Lena indaba yomphakathi ochumayo onikezwe izingadi ezimbili eziluhlaza njengophawu lomusa waphezulu, kodwa ovivinywa ukungabongi nokuphenduka.",
+  "clues": [
+    "Sasiwumphakathi onikezwe uphawu olucacile endaweni yethu yokuhlala.",
+    "Sasihlala phakathi kwezingadi ezimbili, enye ngakwesokudla kwethu kanti enye ngakwesokunxele sethu.",
+    "Satshelwa ukuthi sidle esiphakelweni seNkosi yethu futhi simbonge.",
+    "Sabusiswa ngezwe elihle kanye neNkosi Ethethelela Kakhulu.",
+    "Saphenduka, ngakho-ke isikhukhula sedamu sathunyelwa kithi.",
+    "Sashintsha izingadi zethu ezimbili ngezingadi zezithelo ezibabayo, ama-tamariske, kanye nezihlahla ze-lote ezingandile."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ngingubani mina?",
+      "options": [
+        "Abantu baseYunus",
+        "Abantu baseTubba",
+        "Abangane baka-Ar-Rass",
+        "Abantu baseSaba",
+        "Abantu baseMadyan"
+      ],
+      "answer": "Abantu baseSaba"
+    },
+    "trial": {
+      "label": "Icala / Umcimbi",
+      "options": [
+        "Ukuzamazama komhlaba okukhulu okwasibamba ekuseni",
+        "Ukuqhuma okukhulu okwasishiya singenampilo emakhaya ethu",
+        "Ukuminza olwandle ngenkathi exosha amakholwa",
+        "Amatshe obumba olubhakiwe awela phezu kwethu",
+        "Isikhukhula sedamu esithunyelwe ngemuva kokufulathela"
+      ],
+      "answer": "Isikhukhula sedamu esithunyelwe ngemuva kokufulathela"
+    },
+    "location": {
+      "label": "Isici Esiyinhloko",
+      "options": [
+        "Izingadi ezimbili ngakwesokudla nakwesobunxele",
+        "Umkhumbi wokhuni owakhiwa ngaphansi kokubhekwa nguNkulunkulu",
+        "Izinsika eziphakeme azinakuqhathaniswa emazweni",
+        "Ithole legolide elikhalayo",
+        "Izindlu eziqoshwe ezintabeni"
+      ],
+      "answer": "Izingadi ezimbili ngakwesokudla nakwesobunxele"
+    },
+    "outcome": {
+      "label": "Umphumela",
+      "options": [
+        "Saguqulwa saba yizinkawu ngenxa yokwephula iSabatha",
+        "Sasindiswa ngokuhlukana kolwandle",
+        "Izingadi zethu zathathelwa indawo yizithelo ezibabayo, ama-tamariske kanye nezihlahla ezimbalwa ze-lote.",
+        "Ibutho lezinyoni lashaya ibutho lethu ngamatshe",
+        "Sasilaliswe emhumeni iminyaka eminingi"
+      ],
+      "answer": "Izingadi zethu zathathelwa indawo yizithelo ezibabayo, ama-tamariske kanye nezihlahla ezimbalwa ze-lote."
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

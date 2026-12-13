@@ -1,0 +1,61 @@
+{
+  "title": "Ukwihangana kwibukwa mu mbabazi .",
+  "intro": "Mu mazina atagira uko angana yatwawe biciye mu guhishurirwa, igishushanyo kimwe kirakayangana mu gacerere ata nkuru ndende canke uguhangana kw’agatangaza. Uwo mutima wubahwa mu kuvugwa muri make ariko mu buryo bukomeye iruhande y’abandi basavyi bashikamye, wibukwa kubera ukwihangana n’ubugororotsi aho kwibukwa kubera ibitangaro canke ubwami. Igikorwa ni uguhishura akaranga karindwa mu kwihangana no mu mbabazi z’Imana.",
+  "clues": [
+    "Nvugwa muri Korowani muri make gusa, ata nkuru ndende y’ido n’ido ivuga kuri jewe.",
+    "Ndibuka ndi kumwe na Ismail na Idris mu gice kimwe.",
+    "Ndadondorwa ko ndi mu bantu bihanganye kandi bihangana.",
+    "Ndaharurwa mu bakozi ba Allah b’abagororotsi.",
+    "Allah avuga ko nemerewe mu mbabazi ziwe.",
+    "Izina ryanje risobanura uwufise umugabane canke inshingano, kandi nzi nka Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Jewe ndi nde?",
+      "options": [
+        "Abu Lahab umurwanya",
+        "Qarun umutunzi wirata",
+        "Hamani umwubatsi",
+        "Umuhanuzi Zul-Kifl",
+        "Namurudi umunyagitugu"
+      ],
+      "answer": "Umuhanuzi Zul-Kifl"
+    },
+    "trial": {
+      "label": "Igerageza/Ivyabaye",
+      "options": [
+        "Kuyobora ingabo zirwanya Taluti mu rugamba .",
+        "Yashimagijwe kubera ukwihangana n’ubugororotsi ari kumwe n’abahanuzi bagenziwe .",
+        "Gutongana na Ibrahimu ku bijanye n'ubwami n'ubuzima n'urupfu .",
+        "Kumirwa n'ifi nini yo mu kiyaga .",
+        "Kubaka umunara muremure wo kuraba mw’ijuru ."
+      ],
+      "answer": "Yashimagijwe kubera ukwihangana n’ubugororotsi ari kumwe n’abahanuzi bagenziwe ."
+    },
+    "location": {
+      "label": "Ikintu nyamukuru",
+      "options": [
+        "Ingabo z'inzovu i Makka",
+        "Isenga ry'abasinziriye .",
+        "Ikiyaga kiratandukana kija kuri Musa .",
+        "Umuriro wateguriwe Ibrahimu .",
+        "Ivugwa iruhande ya Ismail na Idris ."
+      ],
+      "answer": "Ivugwa iruhande ya Ismail na Idris ."
+    },
+    "outcome": {
+      "label": "Ingaruka",
+      "options": [
+        "Ivumwe n'ibiganza biriko birazimangana n'urubeya .",
+        "Kwemererwa mu mbabazi za Allah mu bagororotsi",
+        "Bamizwe n'isi n'ubutunzi .",
+        "Yarohamye mu kiyaga hamwe n'abashitsi .",
+        "Yasambuwe n’igisasu gikomeye kivuye mw’ijuru ."
+      ],
+      "answer": "Kwemererwa mu mbabazi za Allah mu bagororotsi"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

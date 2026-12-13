@@ -1,0 +1,617 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "كُتُبٌ سَمَاوِيَّةٌ مَذْكُورَةٌ فِي الْقُرْآنِ",
+        "nameEn": "Revealed scriptures mentioned in the Qur'an",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "وَالتَّوْرَاةَ",
+            "en": "and the Taurat",
+            "ref": "3:48",
+            "verse": "وَيُعَلِّمُهُ ٱلْكِتَـٰبَ وَٱلْحِكْمَةَ وَٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ",
+            "verseEn": "And He will teach him writing and wisdom and the Torah and the Gospel"
+          },
+          {
+            "ar": "الْإِنجِيلِ",
+            "en": "(of) the Injeel",
+            "ref": "5:47",
+            "verse": "وَلْيَحْكُمْ أَهْلُ ٱلْإِنجِيلِ بِمَآ أَنزَلَ ٱللَّهُ فِيهِ ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَـٰٓئِكَ هُمُ ٱلْفَـٰسِقُونَ",
+            "verseEn": "And let the People of the Gospel judge by what Allāh has revealed therein. And whoever does not judge by what Allāh has revealed - then it is those who are the defiantly disobedient."
+          },
+          {
+            "ar": "زَبُورًا",
+            "en": "Zaboor",
+            "ref": "17:55",
+            "verse": "وَرَبُّكَ أَعْلَمُ بِمَن فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۗ وَلَقَدْ فَضَّلْنَا بَعْضَ ٱلنَّبِيِّـۧنَ عَلَىٰ بَعْضٍۢ ۖ وَءَاتَيْنَا دَاوُۥدَ زَبُورًۭا",
+            "verseEn": "And your Lord is most knowing of whoever is in the heavens and the earth. And We have made some of the prophets exceed others [in various ways], and to David We gave the book [of Psalms]."
+          },
+          {
+            "ar": "وَالْقُرْآنَ",
+            "en": "and the Quran",
+            "ref": "15:87",
+            "verse": "وَلَقَدْ ءَاتَيْنَـٰكَ سَبْعًۭا مِّنَ ٱلْمَثَانِى وَٱلْقُرْءَانَ ٱلْعَظِيمَ",
+            "verseEn": "And We have certainly given you, [O Muḥammad], seven of the often repeated [verses] and the great Qur’ān."
+          }
+        ]
+      },
+      {
+        "name": "أَلْوَانٌ مَذْكُورَةٌ فِي الْقُرْآن",
+        "nameEn": "Colors mentioned in the Qur'an",
+        "color": "green",
+        "items": [
+          {
+            "ar": "بَيْضَاءَ",
+            "en": "white",
+            "ref": "20:22",
+            "verse": "وَٱضْمُمْ يَدَكَ إِلَىٰ جَنَاحِكَ تَخْرُجْ بَيْضَآءَ مِنْ غَيْرِ سُوٓءٍ ءَايَةً أُخْرَىٰ",
+            "verseEn": "And draw in your hand to your side; it will come out white without disease - another sign,"
+          },
+          {
+            "ar": "مُخْضَرَّةً",
+            "en": "green",
+            "ref": "22:63",
+            "verse": "أَلَمْ تَرَ أَنَّ ٱللَّهَ أَنزَلَ مِنَ ٱلسَّمَآءِ مَآءًۭ فَتُصْبِحُ ٱلْأَرْضُ مُخْضَرَّةً ۗ إِنَّ ٱللَّهَ لَطِيفٌ خَبِيرٌۭ",
+            "verseEn": "Do you not see that Allāh has sent down rain from the sky and the earth becomes green? Indeed, Allāh is Subtle and Aware."
+          },
+          {
+            "ar": "مُصْفَرًّا",
+            "en": "turn yellow",
+            "ref": "30:51",
+            "verse": "وَلَئِنْ أَرْسَلْنَا رِيحًۭا فَرَأَوْهُ مُصْفَرًّۭا لَّظَلُّوا۟ مِنۢ بَعْدِهِۦ يَكْفُرُونَ",
+            "verseEn": "But if We should send a [bad] wind and they saw [their crops] turned yellow, they would remain thereafter disbelievers."
+          },
+          {
+            "ar": "مُدْهَامَّتَانِ",
+            "en": "Dark green",
+            "ref": "55:64",
+            "verse": "مُدْهَآمَّتَانِ",
+            "verseEn": "Dark green [in color]."
+          }
+        ]
+      },
+      {
+        "name": "مَلَابِسُ وَأَقْمِشَةٌ مَذْكُورَةٌ فِي الْقُرْآنِ",
+        "nameEn": "Garments and fabrics mentioned in the Qur'an",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "حَرِيرٌ",
+            "en": "(will be of) silk",
+            "ref": "22:23",
+            "verse": "إِنَّ ٱللَّهَ يُدْخِلُ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ جَنَّـٰتٍۢ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ يُحَلَّوْنَ فِيهَا مِنْ أَسَاوِرَ مِن ذَهَبٍۢ وَلُؤْلُؤًۭا ۖ وَلِبَاسُهُمْ فِيهَا حَرِيرٌۭ",
+            "verseEn": "Indeed, Allāh will admit those who believe and do righteous deeds to gardens beneath which rivers flow. They will be adorned therein with bracelets of gold and pearl, and their garments therein will be silk."
+          },
+          {
+            "ar": "وَثِيَابَكَ",
+            "en": "And your clothing",
+            "ref": "74:4",
+            "verse": "وَثِيَابَكَ فَطَهِّرْ",
+            "verseEn": "And your clothing purify."
+          },
+          {
+            "ar": "إِسْتَبْرَقٍ",
+            "en": "brocade",
+            "ref": "55:54",
+            "verse": "مُتَّكِـِٔينَ عَلَىٰ فُرُشٍۭ بَطَآئِنُهَا مِنْ إِسْتَبْرَقٍۢ ۚ وَجَنَى ٱلْجَنَّتَيْنِ دَانٍۢ",
+            "verseEn": "[They are] reclining on beds whose linings are of silk brocade, and the fruit of the two gardens is hanging low."
+          },
+          {
+            "ar": "بِخُمُرِهِنَّ",
+            "en": "their head covers",
+            "ref": "24:31",
+            "verse": "وَقُل لِّلْمُؤْمِنَـٰتِ يَغْضُضْنَ مِنْ أَبْصَـٰرِهِنَّ وَيَحْفَظْنَ فُرُوجَهُنَّ وَلَا يُبْدِينَ زِينَتَهُنَّ إِلَّا مَا ظَهَرَ مِنْهَا ۖ وَلْيَضْرِبْنَ بِخُمُرِهِنَّ عَلَىٰ جُيُوبِهِنَّ ۖ وَلَا يُبْدِينَ زِينَتَهُنَّ إِلَّا لِبُعُولَتِهِنَّ أَوْ ءَابَآئِهِنَّ أَوْ ءَابَآءِ بُعُولَتِهِنَّ أَوْ أَبْنَآئِهِنَّ أَوْ أَبْنَآءِ بُعُولَتِهِنَّ أَوْ إِخْوَٰنِهِنَّ أَوْ بَنِىٓ إِخْوَٰنِهِنَّ أَوْ بَنِىٓ أَخَوَٰتِهِنَّ أَوْ نِسَآئِهِنَّ أَوْ مَا مَلَكَتْ أَيْمَـٰنُهُنَّ أَوِ ٱلتَّـٰبِعِينَ غَيْرِ أُو۟لِى ٱلْإِرْبَةِ مِنَ ٱلرِّجَالِ أَوِ ٱلطِّفْلِ ٱلَّذِينَ لَمْ يَظْهَرُوا۟ عَلَىٰ عَوْرَٰتِ ٱلنِّسَآءِ ۖ وَلَا يَضْرِبْنَ بِأَرْجُلِهِنَّ لِيُعْلَمَ مَا يُخْفِينَ مِن زِينَتِهِنَّ ۚ وَتُوبُوٓا۟ إِلَى ٱللَّهِ جَمِيعًا أَيُّهَ ٱلْمُؤْمِنُونَ لَعَلَّكُمْ تُفْلِحُونَ",
+            "verseEn": "And tell the believing women to reduce [some] of their vision and guard their private parts and not expose their adornment except that which [necessarily] appears thereof and to wrap [a portion of] their headcovers over their chests and not expose their adornment [i.e., beauty] except to their husbands, their fathers, their husbands' fathers, their sons, their husbands' sons, their brothers, their brothers' sons, their sisters' sons, their women, that which their right hands possess [i.e., slaves], or those male attendants having no physical desire, or children who are not yet aware of the private aspects of women. And let them not stamp their feet to make known what they conceal of their adornment. And turn to Allāh in repentance, all of you, O believers, that you might succeed."
+          }
+        ]
+      },
+      {
+        "name": "سُوَرُ الْقُرْآنِ",
+        "nameEn": "Surahs of the Qur'an",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "الْفُرْقَانَ",
+            "en": "the Criterion",
+            "ref": "3:4",
+            "verse": "مِن قَبْلُ هُدًۭى لِّلنَّاسِ وَأَنزَلَ ٱلْفُرْقَانَ ۗ إِنَّ ٱلَّذِينَ كَفَرُوا۟ بِـَٔايَـٰتِ ٱللَّهِ لَهُمْ عَذَابٌۭ شَدِيدٌۭ ۗ وَٱللَّهُ عَزِيزٌۭ ذُو ٱنتِقَامٍ",
+            "verseEn": "Before, as guidance for the people. And He revealed the Criterion [i.e., the Qur’ān]. Indeed, those who disbelieve in the verses of Allāh will have a severe punishment, and Allāh is Exalted in Might, the Owner of Retribution."
+          },
+          {
+            "ar": "الْأَعْرَافِ",
+            "en": "the heights",
+            "ref": "7:46",
+            "verse": "وَبَيْنَهُمَا حِجَابٌۭ ۚ وَعَلَى ٱلْأَعْرَافِ رِجَالٌۭ يَعْرِفُونَ كُلًّۢا بِسِيمَىٰهُمْ ۚ وَنَادَوْا۟ أَصْحَـٰبَ ٱلْجَنَّةِ أَن سَلَـٰمٌ عَلَيْكُمْ ۚ لَمْ يَدْخُلُوهَا وَهُمْ يَطْمَعُونَ",
+            "verseEn": "And between them will be a partition [i.e., wall], and on [its] elevations are men who recognize all by their mark. And they call out to the companions of Paradise, \"Peace be upon you.\" They have not [yet] entered it, but they long intensely."
+          },
+          {
+            "ar": "الْكَهْفِ",
+            "en": "the cave",
+            "ref": "18:16",
+            "verse": "وَإِذِ ٱعْتَزَلْتُمُوهُمْ وَمَا يَعْبُدُونَ إِلَّا ٱللَّهَ فَأْوُۥٓا۟ إِلَى ٱلْكَهْفِ يَنشُرْ لَكُمْ رَبُّكُم مِّن رَّحْمَتِهِۦ وَيُهَيِّئْ لَكُم مِّنْ أَمْرِكُم مِّرْفَقًۭا",
+            "verseEn": "[The youths said to one another], \"And when you have withdrawn from them and that which they worship other than Allāh, retreat to the cave. Your Lord will spread out for you of His mercy and will prepare for you from your affair facility.\""
+          },
+          {
+            "ar": "بِالْحَجِّ",
+            "en": "[of] the Pilgrimage",
+            "ref": "22:27",
+            "verse": "وَأَذِّن فِى ٱلنَّاسِ بِٱلْحَجِّ يَأْتُوكَ رِجَالًۭا وَعَلَىٰ كُلِّ ضَامِرٍۢ يَأْتِينَ مِن كُلِّ فَجٍّ عَمِيقٍۢ",
+            "verseEn": "And proclaim to the people the ḥajj [pilgrimage]; they will come to you on foot and on every lean camel; they will come from every distant pass -"
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "يكور",
+    "display": "يُكَوِّرُ",
+    "hint": "The divine act of winding night over day described in Az-Zumar",
+    "verseRef": "39:5",
+    "arabicVerse": "خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ بِٱلْحَقِّ ۖ يُكَوِّرُ ٱلَّيْلَ عَلَى ٱلنَّهَارِ وَيُكَوِّرُ ٱلنَّهَارَ عَلَى ٱلَّيْلِ ۖ وَسَخَّرَ ٱلشَّمْسَ وَٱلْقَمَرَ ۖ كُلٌّۭ يَجْرِى لِأَجَلٍۢ مُّسَمًّى ۗ أَلَا هُوَ ٱلْعَزِيزُ ٱلْغَفَّـٰرُ",
+    "verse": "39:5 - He created the heavens and earth in truth. He wraps the night over the day and wraps the day over the night and has subjected the sun and the moon, each running [its course] for a specified term. Unquestionably, He is the Exalted in Might, the Perpetual Forgiver."
+  },
+  "scramble": {
+    "verseRef": "2:183",
+    "reference": "Surah Al-Baqarah (2:183)",
+    "segments": [
+      "يَا أَيُّهَا الَّذِينَ",
+      "آمَنُوا كُتِبَ عَلَيْكُمُ",
+      "الصِّيَامُ كَمَا",
+      "كُتِبَ عَلَى الَّذِينَ",
+      "مِن قَبْلِكُمْ لَعَلَّكُمْ",
+      "تَتَّقُونَ"
+    ],
+    "translations": [
+      "O you who believe[d]",
+      "Is prescribed for you [the] fasting",
+      "as was prescribed",
+      "to those",
+      "from before you",
+      "so that you may (become) righteous"
+    ],
+    "hint": "The command prescribing fasting in Ramadan to attain God-consciousness",
+    "arabic": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+    "words": [
+      "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟",
+      "كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ",
+      "كَمَا كُتِبَ",
+      "عَلَى ٱلَّذِينَ",
+      "مِن قَبْلِكُمْ",
+      "لَعَلَّكُمْ تَتَّقُونَ"
+    ],
+    "verseEn": "O you who have believed, decreed upon you is fasting as it was decreed upon those before you that you may become righteous -"
+  },
+  "roothive": {
+    "center": "ب",
+    "outer": [
+      "ي",
+      "غ",
+      "ا",
+      "و",
+      "ت",
+      "ه"
+    ],
+    "root": {
+      "letters": "غيب",
+      "display": "غ ي ب",
+      "translit": "gh-y-b",
+      "meaning": "The core idea is being hidden or absent from sight and knowledge. It grows into unseen realities, someone absent, a hidden bottom of a well, and talking about a person behind their back.",
+      "occurrences": 60,
+      "lemmaCount": 6
+    },
+    "words": [
+      {
+        "w": "ابي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَبَى",
+            "gloss": "refused",
+            "type": "verb",
+            "root": "أبي",
+            "count": 13,
+            "ref": "2:34",
+            "pos": 9,
+            "alt": [
+              "refuse"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "باب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "باب",
+            "gloss": "gates",
+            "type": "noun",
+            "root": "بوب",
+            "count": 27,
+            "ref": "6:44",
+            "pos": 8,
+            "alt": [
+              "gate",
+              "doors"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "باغ",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "باغ",
+            "gloss": "disobedient",
+            "type": "active participle",
+            "root": "بغي",
+            "count": 3,
+            "ref": "2:173",
+            "pos": 16,
+            "alt": [
+              "desiring"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بغي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بَغَى",
+            "gloss": "oppresses",
+            "type": "verb",
+            "root": "بغي",
+            "count": 25,
+            "ref": "6:164",
+            "pos": 4,
+            "alt": [
+              "seek",
+              "desire"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "بَغْي",
+            "gloss": "grudging",
+            "type": "noun",
+            "root": "بغي",
+            "count": 11,
+            "ref": "2:90",
+            "pos": 10,
+            "alt": [
+              "jealousy",
+              "out of envy"
+            ]
+          },
+          {
+            "lemma": "بَغِيّ",
+            "gloss": "unchaste",
+            "type": "noun",
+            "root": "بغي",
+            "count": 2,
+            "ref": "19:20",
+            "pos": 11
+          }
+        ]
+      },
+      {
+        "w": "بهت",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بُهِتَ",
+            "gloss": "became dumbfounded",
+            "type": "verb",
+            "root": "بهت",
+            "count": 2,
+            "ref": "2:258",
+            "pos": 36,
+            "alt": [
+              "bewilder"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "بوا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بَوَّأَ",
+            "gloss": "to post",
+            "type": "verb",
+            "root": "بوأ",
+            "count": 6,
+            "ref": "3:121",
+            "pos": 5,
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "بيت",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بَيْت",
+            "gloss": "houses",
+            "type": "noun",
+            "root": "بيت",
+            "count": 65,
+            "ref": "3:96",
+            "pos": 3,
+            "alt": [
+              "house",
+              "homes"
+            ]
+          },
+          {
+            "lemma": "بَيَّتَ",
+            "gloss": "plan by night",
+            "type": "verb",
+            "root": "بيت",
+            "count": 4,
+            "ref": "4:81",
+            "pos": 7,
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "غيب",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "غَيْب",
+            "gloss": "unseen",
+            "type": "noun",
+            "root": "غيب",
+            "count": 49,
+            "ref": "2:33",
+            "pos": 14
+          }
+        ]
+      },
+      {
+        "w": "وهب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "وَهَبَ",
+            "gloss": "grant",
+            "type": "verb",
+            "root": "وهب",
+            "count": 22,
+            "ref": "3:38",
+            "pos": 7,
+            "alt": [
+              "has granted",
+              "gives"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "اواب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَوّاب",
+            "gloss": "repeatedly turning",
+            "type": "noun",
+            "root": "أوب",
+            "count": 6,
+            "ref": "38:17",
+            "pos": 11,
+            "alt": [
+              "one who repeatedly turned",
+              "repeatedly turned"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بغته",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "بَغْتَة",
+            "gloss": "suddenly",
+            "type": "noun",
+            "root": "بغت",
+            "count": 13,
+            "ref": "6:31",
+            "pos": 11,
+            "alt": [
+              "unexpectedly"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بيات",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "بَيات",
+            "gloss": "night",
+            "type": "noun",
+            "root": "بيت",
+            "count": 3,
+            "ref": "7:4",
+            "pos": 7
+          }
+        ]
+      },
+      {
+        "w": "تواب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "تَوّاب",
+            "gloss": "oft-returning",
+            "type": "active participle",
+            "root": "توب",
+            "count": 12,
+            "ref": "4:16",
+            "pos": 13,
+            "alt": [
+              "oft-forgiving"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "توبه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "تَوْبَة",
+            "gloss": "repentance",
+            "type": "noun",
+            "root": "توب",
+            "count": 7,
+            "ref": "4:92",
+            "pos": 54
+          }
+        ]
+      },
+      {
+        "w": "غايب",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "غائِب",
+            "gloss": "absent",
+            "type": "active participle",
+            "root": "غيب",
+            "count": 3,
+            "ref": "7:7",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "غيوب",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "غُيُوب",
+            "gloss": "unseen",
+            "type": "noun",
+            "root": "غيب",
+            "count": 4,
+            "ref": "5:109",
+            "pos": 15
+          }
+        ]
+      },
+      {
+        "w": "وهاب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "وَهّاب",
+            "gloss": "bestower",
+            "type": "noun",
+            "root": "وهب",
+            "count": 3,
+            "ref": "3:8",
+            "pos": 15
+          }
+        ]
+      },
+      {
+        "w": "ابتغي",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "ابْتَغَى",
+            "gloss": "seeks",
+            "type": "verb",
+            "root": "بغي",
+            "count": 34,
+            "ref": "3:85",
+            "pos": 2,
+            "alt": [
+              "seek",
+              "seeking"
+            ],
+            "form": 8
+          }
+        ]
+      },
+      {
+        "w": "غايبه",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "غائِبَة",
+            "gloss": "hidden",
+            "type": "active participle",
+            "root": "غيب",
+            "count": 1,
+            "ref": "27:75",
+            "pos": 3
+          }
+        ]
+      },
+      {
+        "w": "غيابت",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "غَيابَت",
+            "gloss": "bottom",
+            "type": "noun",
+            "root": "غيب",
+            "count": 2,
+            "ref": "12:10",
+            "pos": 9
+          }
+        ]
+      }
+    ],
+    "otherFamily": [
+      {
+        "lemma": "يَغْتَب",
+        "gloss": "backbite",
+        "type": "verb",
+        "root": "غيب",
+        "count": 1,
+        "ref": "49:12",
+        "pos": 15,
+        "form": 8
+      }
+    ],
+    "maxScore": 44,
+    "featuredRoot": "غيب"
+  }
+}

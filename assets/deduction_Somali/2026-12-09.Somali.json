@@ -1,0 +1,61 @@
+{
+  "title": "Tartanka oo isu beddelay Xukun",
+  "intro": "Waxaad taagan tahay maxkamad dad badan ku badan yihiin halkaas oo awooddu u baahan tahay daacadnimo iyo muuqaal. Hortaada, laba dhinac ayaa isu diyaarinaya isku dhac dadweyne - dhinac, awoodda taliye faan badan, dhinaca kalena, addoon keliya oo Alle ah oo hubaysan oo keliya oo runta ku hubaysan. Agagaarkaaga waxaad isugu keentaa fannaaniin caan ah, oo loo yeeray inay difaacaan sharafta maxkamadda. Si dhow ula soco, waayo daqiiqad keliya, khiyaaliga ayaa burburi doona hubantiguna wuu geli doonaa meesheeda.",
+  "clues": [
+    "Waxaan caan ku ahayn dhulkeenna xirfadda aan u leenahay khiyaaliga, waxaana naloogu yeeray tartan weyn.",
+    "Waxaan ku heshiinay kulan maalin ciid ah, si dadka oo dhan ay u arkaan bandhiggeenna.",
+    "Waxaan tuurnay xadhkahayagii iyo ushayadii, waxayna u muuqdeen inay si degdeg ah u socdaan hortooda dadka daawanaya.",
+    "Waxaan daawanaynay iyadoo usha Muuse ay liqayso wixii aan been abuurnay, iyadoo soo bandhigaysa runta.",
+    "Waxaan ku dhacnay sujuud oo aan ku dhawaaqnay inaan rumaysannahay Rabbigii Muuse iyo Haaruun.",
+    "Waxaa naloogu hanjabay in taliyuhu uu naga jari doono gacmaha iyo cagaha, isla markaana uu iskutallaabta ku qodi doono jirridaha timirta, haddana waan sii adkaysannay."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Sixiroolayaashii Fircoon",
+        "Dadka Godka ku nool",
+        "Dadka Maroodiga",
+        "Dadka deggan Ar-Rass",
+        "Asxaabta Kaynta"
+      ],
+      "answer": "Sixiroolayaashii Fircoon"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "La socday maroodi si loo burburiyo Kacbada",
+        "Qarniyo badan ayuu god ku seexday si uu uga baxsado cadaadiskii",
+        "Waxay diideen cabirkii waxaana burburiyay dhulgariirkii",
+        "Dalbaday miis samada laga soo gooyay oo caddayn u ah",
+        "Wuxuu Muuse ku xujeeyay sixir ka dibna wuxuu rumaystay Alle"
+      ],
+      "answer": "Wuxuu Muuse ku xujeeyay sixir ka dibna wuxuu rumaystay Alle"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "God iyo ey ilaalinaya albaabkiisa",
+        "Hashii oo calaamad u ah Alle",
+        "Xadhkaha iyo ulaha u muuqday inay dhaqaaqayaan",
+        "Shimbiraha Ababil oo sita dhagaxyo dhoobo ah",
+        "Miis lagu dul fidiyay cunto samada ka timid"
+      ],
+      "answer": "Xadhkaha iyo ulaha u muuqday inay dhaqaaqayaan"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Aaminsan oo u adkaystay hanjabaadaha iskutallaabta iyagoo dulqaad leh",
+        "Waxaa la seexiyay calaamad ahaan jiilal badan",
+        "Waxaa loo beddelay daanyeerro markii ay jebiyeen Sabtida",
+        "Waxaa lagu qarqiyay badda iyagoo eryanaya mu'miniinta",
+        "Waxaa cirka ka soo dhacay qarax xooggan oo cirka ka dhacay"
+      ],
+      "answer": "Aaminsan oo u adkaystay hanjabaadaha iskutallaabta iyagoo dulqaad leh"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

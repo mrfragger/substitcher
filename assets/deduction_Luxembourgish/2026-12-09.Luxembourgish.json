@@ -1,0 +1,61 @@
+{
+  "title": "De Kampf, deen zu enger Verurteelung gefouert huet",
+  "intro": "Dir stinn an engem iwwerfëllte Geriicht, wou Muecht Loyalitéit a Spektakel verlaangt. Virun Iech bereede sech zwou Säiten op eng ëffentlech Konfrontatioun vir - op der enger Säit d'Autoritéit vun engem prahleresche Herrscher, op der anerer Säit en eenzege Knecht vum Allah, nëmme mat der Wourecht bewaffnet. Ronderëm Iech versammelen sech gefeiert Kënschtler, déi geruff gi fir d'Éier vum Geriicht ze verdeedegen. Kuckt genau no, well an engem eenzege Moment wäert d'Illusioun zesummebriechen an d'Sécherheet wäert hir Plaz anhuelen.",
+  "clues": [
+    "Mir ware bekannt an eisem Land fir eis Fäegkeet an der Illusioun a goufe fir e grousse Concours geruff.",
+    "Mir hunn eis op eng Versammlung un engem Dag vum Festival ausgemaach, fir datt all d'Leit eis Presentatioun kéinte gesinn.",
+    "Mir hunn eis Seeler a Stäb erofgehäit, an et huet ausgesinn, wéi wann se sech virun den Ae vun den Zuschauer séier beweegt hätten.",
+    "Mir hunn zougekuckt, wéi d'Mataarbechter vum Musa dat verschléckt hunn, wat mir erfonnt haten, an d'Wourecht opgedeckt hunn.",
+    "Mir sinn an der Prostratioun erofgefall a hunn de Glawen un den Här vu Musa an Harun erkläert.",
+    "Mir goufe vum Herrscher mat Ofschneiden vun Hänn a Féiss a Kräizegung u Palmenstämm menacéiert, awer mir si standhaft bliwwen."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "D'Magier vum Pharao",
+        "D'Leit vun der Höhl",
+        "D'Leit vum Elefant",
+        "D'Awunner vun Ar-Rass",
+        "D'Begleeder vum Bësch"
+      ],
+      "answer": "D'Magier vum Pharao"
+    },
+    "trial": {
+      "label": "Prozess/Evenement",
+      "options": [
+        "Mat Elefanten marschéiert fir de Kaaba ze zerstéieren",
+        "Joerhonnerte laang an enger Hiel geschlof fir d'Verfollegung z'entkommen",
+        "Hunn d'Moossnam refuséiert a goufe vum Äerdbiewen zerstéiert",
+        "Huet en Dësch aus dem Himmel als Beweis gefuerdert",
+        "Huet de Musa mat Zauberer erausgefuerdert an duerno un Allah gegleeft"
+      ],
+      "answer": "Huet de Musa mat Zauberer erausgefuerdert an duerno un Allah gegleeft"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "Eng Höhl an en Hond, deen hiren Entrée bewaacht",
+        "E Kamel als Zeeche vun Allah",
+        "Seeler a Stäb, déi sech beweegen schéngen",
+        "Vullen vun Ababil droen Steng aus Leem",
+        "En Dësch gedeckt mat Iessen aus dem Himmel"
+      ],
+      "answer": "Seeler a Stäb, déi sech beweegen schéngen"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Huet Gedold un d'Gefore vun der Kräizegung gegleeft an ausgehalen",
+        "Goufen als Zeechen fir Generatiounen zum Schlof gemaach",
+        "Goufen an Affen verwandelt, well se de Sabbat gebrach hunn",
+        "Goufen am Mier erdronk, wéi se d'Gleeweger verfollegt hunn",
+        "Goufen duerch e mächtege Stuerm vum Himmel zerstéiert"
+      ],
+      "answer": "Huet Gedold un d'Gefore vun der Kräizegung gegleeft an ausgehalen"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

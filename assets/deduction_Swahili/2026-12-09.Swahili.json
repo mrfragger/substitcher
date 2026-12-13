@@ -1,0 +1,61 @@
+{
+  "title": "Shindano Lililogeuka Kuwa la Kuhukumiwa",
+  "intro": "Unasimama katika mahakama iliyojaa watu ambapo mamlaka yanahitaji uaminifu na tamasha. Mbele yako, pande mbili zinajiandaa kwa pambano la hadharani — upande mmoja, mamlaka ya mtawala mwenye majivuno, kwa upande mwingine, mtumishi pekee wa Mwenyezi Mungu aliyejihami kwa ukweli pekee. Unakusanyika karibu na wewe wasanii mashuhuri, walioitwa kutetea heshima ya mahakama. Tazama kwa makini, kwani katika muda mfupi tu, udanganyifu utaanguka na uhakika utachukua nafasi yake.",
+  "clues": [
+    "Tulikuwa maarufu katika nchi yetu kwa ujuzi wetu wa udanganyifu na tuliitwa kwa shindano kubwa.",
+    "Tulikubaliana kukutana siku ya tamasha, ili watu wote waweze kushuhudia onyesho letu.",
+    "Tulitupa kamba na fimbo zetu chini, na zilionekana kusonga mbele kwa kasi mbele ya watazamaji.",
+    "Tulitazama fimbo ya Musa ikimeza kile tulichokuwa tumebuni, ikifichua ukweli.",
+    "Tulianguka chini kwa kusujudu na kutangaza imani yetu kwa Mola wa Musa na Harun.",
+    "Tulitishwa na mtawala kwa kukatwa mikono na miguu na kusulubiwa kwenye vigogo vya mitende, lakini tulibaki imara."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Wachawi wa Farao",
+        "Watu wa Pango",
+        "Watu wa Tembo",
+        "Wakazi wa Ar-Rass",
+        "Masahaba wa Wood"
+      ],
+      "answer": "Wachawi wa Farao"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Aliandamana na tembo ili kuiangamiza Kaaba",
+        "Alilala pangoni kwa karne nyingi ili kuepuka mateso",
+        "Walikataa kipimo hicho na wakaangamizwa na tetemeko la ardhi",
+        "Alidai meza iliyopangwa kutoka mbinguni kama uthibitisho",
+        "Alimpinga Musa kwa uchawi kisha akaamini katika Mwenyezi Mungu"
+      ],
+      "answer": "Alimpinga Musa kwa uchawi kisha akaamini katika Mwenyezi Mungu"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Pango na mbwa akilinda mlango wake",
+        "Ngamia jike kama ishara kutoka kwa Mwenyezi Mungu",
+        "Kamba na fimbo zilizoonekana kusogea",
+        "Ndege wa Ababil wakibeba mawe ya udongo",
+        "Meza iliyopambwa kwa chakula kutoka mbinguni"
+      ],
+      "answer": "Kamba na fimbo zilizoonekana kusogea"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Aliamini na kuvumilia vitisho vya kusulubiwa kwa uvumilivu",
+        "Zilifanywa zilale kama ishara kwa vizazi",
+        "Waligeuzwa kuwa nyani kwa kuvunja Sabato",
+        "Walizama baharini walipokuwa wakiwafuatilia waumini",
+        "Waliangamizwa na mlipuko mkubwa kutoka angani"
+      ],
+      "answer": "Aliamini na kuvumilia vitisho vya kusulubiwa kwa uvumilivu"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

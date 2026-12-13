@@ -1,0 +1,61 @@
+{
+  "title": "Nkova wa Tijarateni Timbirhi",
+  "intro": "Anakanya u nghena enkoveni lowu katekisiweke hi ku tala ematlhelo hinkwawo, laha mphakelo wu khulukaka handle ka ku nonon’hweriwa naswona ku nkhensa ku nga ntsengo wun’we ntsena lowu komberiwaka. Lexi i xitori xa vaaki lava humelelaka lava nyikiweke tijarateni timbirhi leti tlhumeke tanihi xikombiso xa ku tsakeriwa hi Xikwembu, kambe va ringiwa hi ku pfumala ku tlangela ni ku fularhela.",
+  "clues": [
+    "A hi ri vaaki lava nyikiweke mfungho lowu nga erivaleni endhawini ya hina yo tshama eka yona.",
+    "A hi tshama exikarhi ka tijarateni timbirhi, yin’wana evokweni ra hina ra xinene kasi rin’wana hi tlhelo ra ximatsi.",
+    "Hi byeriwe ku dya eka lunghiselelo ra Hosi ya hina hi yi tlangela.",
+    "Hi katekisiwile hi tiko lerinene ni Hosi leyi Rivalelaka Ngopfu.",
+    "Hi hundzukile, kutani ndhambi ya damu yi rhumeriwe ku lwisana na hina.",
+    "Hi endle leswaku tijarateni ta hina timbirhi ti siviwa hi tijarateni ta mihandzu yo bava, tamarisk ni mirhi ya lote leyi nga talaka."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Xana Ndzi mani?",
+      "options": [
+        "Vanhu va Yunus",
+        "Vanhu va le Tubba",
+        "Vaseketeri va Ar-Rass",
+        "Vanhu va le Saba",
+        "Vanhu va le Madyan"
+      ],
+      "answer": "Vanhu va le Saba"
+    },
+    "trial": {
+      "label": "Xikambelo / Xiendlakalo",
+      "options": [
+        "Ku tsekatseka lokukulu ka misava loku hi khomeke loko ri xa",
+        "Ku buluka lokukulu loku hi siyeke hi nga hanyi emakaya ya hina",
+        "Ku nwela elwandle loko a ri karhi a hlongorisa vapfumeri",
+        "Maribye ya vumba lebyi bakiweke ma hi nele",
+        "Ndhambi ya damu yi rhumele endzhaku ko hundzuluka"
+      ],
+      "answer": "Ndhambi ya damu yi rhumele endzhaku ko hundzuluka"
+    },
+    "location": {
+      "label": "Xiphemu xa Nkoka",
+      "options": [
+        "Tijarateni timbirhi leti nga etlhelo ra xinene ni ra ximatsi",
+        "Areka ya mapulanga leyi akiweke ehansi ka ku rindza ka Xikwembu",
+        "Tiphuphu leti tlakukeke leti nga ringanisiwiki na nchumu ematikweni",
+        "Rhole ra nsuku leri a ri rhelela",
+        "Tindlu leti vatliweke etintshaveni"
+      ],
+      "answer": "Tijarateni timbirhi leti nga etlhelo ra xinene ni ra ximatsi"
+    },
+    "outcome": {
+      "label": "Mbuyelo",
+      "options": [
+        "Hi hundzuriwile hi va tindlopfu hikwalaho ko tlula Savata",
+        "Hi ponisiwile hi ku hambana ka lwandle",
+        "Tijarateni ta hina ti siviwe hi mihandzu yo bava, ti tamarisk na mirhi yitsongo ya lote",
+        "Vuthu ra swinyenyana ri hoxe vuthu ra hina hi maribye",
+        "Hi endliwe leswaku hi etlela ebakweni ku ringana malembe yo tala"
+      ],
+      "answer": "Tijarateni ta hina ti siviwe hi mihandzu yo bava, ti tamarisk na mirhi yitsongo ya lote"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

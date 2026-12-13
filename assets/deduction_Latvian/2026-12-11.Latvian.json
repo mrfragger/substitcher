@@ -1,0 +1,61 @@
+{
+  "title": "Pacietība, kas tiek pieminēta žēlsirdībā",
+  "intro": "Starp neskaitāmiem vārdiem, kas tiek nesti caur atklāsmēm, viena figūra klusi mirdz bez gara stāsta vai dramatiskas konfrontācijas. Īsi, bet spēcīgi pieminēta līdzās citiem uzticamiem kalpiem, šī dvēsele tiek atcerēta par izturību un taisnīgumu, nevis par brīnumiem vai valstībām. Uzdevums ir atklāt identitāti, kas saglabāta pacietībā un dievišķā žēlastībā.",
+  "clues": [
+    "Korānā esmu pieminēts tikai īsi, bez gara un detalizēta stāsta par mani.",
+    "Mani atceras kopā ar Ismaīlu un Idrisu vienā un tajā pašā fragmentā.",
+    "Mani raksturo kā vienu no tiem, kas bija pacietīgi un neatlaidīgi.",
+    "Esmu pieskaitīts pie taisnīgajiem Allāha kalpiem.",
+    "Allāhs piemin, ka esmu uzņemts Viņa žēlastībā.",
+    "Mans vārds nozīmē to, kam ir daļa vai atbildība, un esmu pazīstams kā Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Abu Lahabs, pretinieks",
+        "Koruns, bagātais lielītājs",
+        "Hamans Celtnieks",
+        "Pravietis Dhul-Kifls",
+        "Namruds Tirāns"
+      ],
+      "answer": "Pravietis Dhul-Kifls"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Vadīt armiju kaujā pret Talutu",
+        "Slavēts par pacietību un taisnīgumu līdzās citiem praviešiem",
+        "Strīds ar Ibrahimu par karaļvaru, dzīvību un nāvi",
+        "Lielas zivs norīšana jūrā",
+        "Augsta torņa uzcelšana, lai skatītos debesīs"
+      ],
+      "answer": "Slavēts par pacietību un taisnīgumu līdzās citiem praviešiem"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Ziloņu armija Mekā",
+        "Guļošo ala",
+        "Jūra pašķīrās Musas priekšā",
+        "Ibrahim sagatavotā uguns",
+        "Pieminēts līdzās Ismailam un Idrisam"
+      ],
+      "answer": "Pieminēts līdzās Ismailam un Idrisam"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Nolādēts ar iznīkstošām rokām un liesmām",
+        "Ielaists Allāha žēlastībā starp taisnīgajiem",
+        "Zeme aprijusi dārgumus",
+        "Noslīka jūrā kopā ar saimniekiem",
+        "Iznīcināts ar spēcīgu sprādzienu no debesīm"
+      ],
+      "answer": "Ielaists Allāha žēlastībā starp taisnīgajiem"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

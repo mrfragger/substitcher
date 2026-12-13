@@ -1,0 +1,61 @@
+{
+  "title": "Mamello e Hopoloa ka Mohau",
+  "intro": "Har'a mabitso a mangata a fetisetsoang ka tšenolo, motho a le mong o khanya ka khutso ntle le pale e telele kapa ntoa e matla. Ka tlhompho e khutšoanyane empa e le matla hammoho le bahlanka ba bang ba tiileng, moea ona o hopoloa ka mamello le ho loka ho fapana le mehlolo kapa mebuso. Mosebetsi ke ho senola boitsebiso bo bolokiloeng ka mamello le mohau oa bomolimo.",
+  "clues": [
+    "Ho buuoa ka 'na ka bokhutšoanyane feela ho Quran, ntle le pale e telele e qaqileng ka 'na.",
+    "Ke hopoloa hammoho le Ismail le Idris temaneng e le 'ngoe.",
+    "Ke hlalosoa ke le har'a ba neng ba e-na le mamello le mamello.",
+    "Ke baloa har'a bahlanka ba lokileng ba Allah.",
+    "Allah o bolela hore ke ile ka amoheloa mohaung oa Hae.",
+    "Lebitso la ka le bolela ea nang le karolo kapa boikarabello, 'me ke tsejoa ke le Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke mang?",
+      "options": [
+        "Abu Lahab Mohanyetsi",
+        "Qarun Moithorisi ea Ruileng",
+        "Hamane Moahi",
+        "Moprofeta Dhul-Kifl",
+        "Namrud Mohatelli"
+      ],
+      "answer": "Moprofeta Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Nyeoe/Ketsahalo",
+      "options": [
+        "Ho etella pele lebotho khahlanong le Talut ntoeng",
+        "O rorisoa ka mamello le ho loka hammoho le baprofeta-'moho le eena",
+        "Ho ngangisana le Ibrahim ka borena le bophelo le lefu",
+        "Ho metsoa ke tlhapi e kgolo lewatleng",
+        "Ho haha ​​tora e telele ho sheba leholimo"
+      ],
+      "answer": "O rorisoa ka mamello le ho loka hammoho le baprofeta-'moho le eena"
+    },
+    "location": {
+      "label": "Karolo ea Bohlokoa",
+      "options": [
+        "Lebotho la litlou Makkah",
+        "Lehaha la ba robetseng",
+        "Leoatle le ile la arohana bakeng sa Musa",
+        "Mollo o lokiseditswe Ibrahim",
+        "E boletsoe hammoho le Ismail le Idris"
+      ],
+      "answer": "E boletsoe hammoho le Ismail le Idris"
+    },
+    "outcome": {
+      "label": "Sephetho",
+      "options": [
+        "Ho rohakoa ka matsoho a timelang le malakabe a timelang",
+        "Ho amoheloa mohaung oa Allah har'a ba lokileng",
+        "Ho metsoa ke lefats'e ka matlotlo",
+        "Ho khangoa ke metsi leoatleng le baeti",
+        "E sentsoe ke ho phatloha ho matla ho tsoang leholimong"
+      ],
+      "answer": "Ho amoheloa mohaung oa Allah har'a ba lokileng"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

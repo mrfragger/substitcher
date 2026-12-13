@@ -1,0 +1,61 @@
+{
+  "title": "Gleann an Dá Ghairdín",
+  "intro": "Samhlaigh go bhfuil tú ag dul isteach i ngleann atá beannaithe le flúirse ar gach taobh, áit a shreabhann soláthar gan chruachás agus nach bhfuil ach buíochas mar an t-aon phraghas a iarrtar. Seo scéal faoi phobal rathúil a fuair dhá ghairdín fhlúirseacha mar chomhartha fabhar diaga, ach a cuireadh faoi thástáil ag míbhuíochas agus ag casadh uathu.",
+  "clues": [
+    "Ba phobal muid a raibh comhartha soiléir tugtha dóibh inár n-áit chónaithe.",
+    "Bhí cónaí orainn idir dhá ghairdín, ceann ar ár dheis agus ceann ar ár gclé.",
+    "Dúradh linn ithe ó sholáthar ár dTiarna agus a bheith buíoch dó.",
+    "Bhí talamh maith agus Tiarna an-mhaithiúnach againn.",
+    "D’iompaíomar uainn, agus mar sin cuireadh tuile an damba inár n-aghaidh.",
+    "Cuireadh gairdíní de thorthaí searbha, tamariskí, agus crainn lote gann in áit ár ndá ghairdín."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Muintir Yunus",
+        "Muintir Tubba",
+        "Compánaigh Ar-Rass",
+        "Muintir Saba",
+        "Muintir Madyan"
+      ],
+      "answer": "Muintir Saba"
+    },
+    "trial": {
+      "label": "Triail / Imeacht",
+      "options": [
+        "An crith talún ollmhór a ghabh sinn ag breacadh an lae",
+        "An pléascadh toirneach a d’fhág gan bheatha sinn inár dtithe",
+        "Báthadh sa bhfarraige agus iad ag tóraíocht na gcreidmheach",
+        "Thit clocha cré bácáilte anuas orainn",
+        "An tuile a seoladh ón damba tar éis casadh ar shiúl"
+      ],
+      "answer": "An tuile a seoladh ón damba tar éis casadh ar shiúl"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "An dá ghairdín ar dheis agus ar chlé",
+        "Áirc adhmaid tógtha faoi fhaire diaga",
+        "Piléir arda gan sárú sna tailte",
+        "Lao órga a bhí ag gol",
+        "Tithe snoite sna sléibhte"
+      ],
+      "answer": "An dá ghairdín ar dheis agus ar chlé"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Rinneadh apaí dínn as an tSabóid a bhriseadh",
+        "Sábháladh sinn trí dheighilt na farraige",
+        "Cuireadh torthaí searbha, tamariskí agus cúpla crann lote in áit ár ngairdíní",
+        "Chaith arm éan clocha ar ár n-arm",
+        "Cuireadh iallach orainn codladh i bpluais ar feadh blianta fada"
+      ],
+      "answer": "Cuireadh torthaí searbha, tamariskí agus cúpla crann lote in áit ár ngairdíní"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

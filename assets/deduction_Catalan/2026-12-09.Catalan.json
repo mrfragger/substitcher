@@ -1,0 +1,61 @@
+{
+  "title": "El concurs que va acabar en convicció",
+  "intro": "Et trobes en una cort plena de gent on el poder exigeix ​​lleialtat i espectacle. Davant teu, dos bàndols es preparen per a un enfrontament públic: d'una banda, l'autoritat d'un governant fanfarró, de l'altra, un servent solitari d'Al·là armat només amb la veritat. Al teu voltant es reuneixen artistes cèlebres, convocats per defensar l'honor de la cort. Observa atentament, perquè en un sol instant, la il·lusió s'esfondrarà i la certesa ocuparà el seu lloc.",
+  "clues": [
+    "Érem reconeguts a la nostra terra per la nostra habilitat en la il·lusió i vam ser convocats per a un gran concurs.",
+    "Vam acordar una reunió el dia de festival, perquè tothom pogués presenciar la nostra exhibició.",
+    "Vam llançar les cordes i els bastons, i semblava que es movien ràpidament davant dels ulls dels espectadors.",
+    "Vam veure com el personal de Musa s'empassava el que havíem inventat, exposant la veritat.",
+    "Vam caure prostrats i vam declarar la nostra fe en el Senyor de Musa i Harun.",
+    "El governant ens va amenaçar amb tallar-nos les mans i els peus i crucificar-nos en troncs de palmera, però vam romandre ferms."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui sóc jo?",
+      "options": [
+        "Els mags del faraó",
+        "La gent de la cova",
+        "La gent de l'elefant",
+        "Els habitants d'Ar-Rass",
+        "Els Companys del Bosc"
+      ],
+      "answer": "Els mags del faraó"
+    },
+    "trial": {
+      "label": "Prova/Esdeveniment",
+      "options": [
+        "Va marxar amb elefants per destruir la Kaaba",
+        "Va dormir en una cova durant segles per escapar de la persecució",
+        "Van rebutjar la mesura i van ser destruïts pel terratrèmol",
+        "Va exigir una taula parada del cel com a prova",
+        "Va desafiar Musa amb bruixeria i després va creure en Al·là"
+      ],
+      "answer": "Va desafiar Musa amb bruixeria i després va creure en Al·là"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Una cova i un gos que guarda la seva entrada",
+        "Una camella com a senyal d'Al·là",
+        "Cordes i bastons que semblaven moure's",
+        "Ocells d'Ababil portant pedres d'argila",
+        "Una taula parada amb menjar del cel"
+      ],
+      "answer": "Cordes i bastons que semblaven moure's"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Va creure i va suportar les amenaces de crucifixió amb paciència",
+        "Van ser fets dormir com a senyal per generacions",
+        "Es van convertir en simis per trencar el Sàbat",
+        "Es van ofegar al mar mentre perseguien els creients",
+        "Van ser destruïts per una poderosa explosió del cel"
+      ],
+      "answer": "Va creure i va suportar les amenaces de crucifixió amb paciència"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

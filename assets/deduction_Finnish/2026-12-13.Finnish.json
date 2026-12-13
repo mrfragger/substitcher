@@ -1,0 +1,61 @@
+{
+  "title": "Ylpeyden sytyttämä liekki",
+  "intro": "Kuvittele olevasi niin lähellä ilmestyksen valoa, että sukulaisuus tarjosi eturivin paikan, mutta valitsisit sen sijaan ylpeyden ja pilkan. Tämä on tarina henkilöstä, jonka vauraus ja asema lupasivat suojelusta, mutta jonka vihamielisyys totuutta kohtaan sinetöi kohtalon, joka on ikuistettu lyhyessä, läpitunkevassa luvussa.",
+  "clues": [
+    "Minulla oli viimeiseen Sanansaattajaan lähimmät verisiteet, mutta minusta tuli yksi hänen raivokkaimmista vihollisistaan.",
+    "Käytin käsiäni, kieltäni ja vaurauttani pilkatakseni, vahingoittaakseni ja estääkseni Allahin kutsumisen.",
+    "Minua varoitettiin, etteivät rikkauteni eivätkä ansaitsemani rahat koskaan pelastaisi minua.",
+    "Olen pariutunut raunioihin puolisoni, vihamielisyyttä lietsoneen polttopuun kantajan, kanssa.",
+    "Kokonainen suura lähetettiin minusta, julistaen tuhon minun käsiini.",
+    "Minut tunnetaan Liekin Isänä, joka on tarkoitettu roihuavaan tuleen."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayya ibn Khalaf",
+        "Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Pahamaineinen teko",
+      "options": [
+        "Johti norsujen kanssa armeijaa Kaabaa vastaan",
+        "Väitteli Ibrahimin kanssa elämän ja kuoleman antamisesta",
+        "Vastusti jatkuvasti, pilkkasi ja vahingoitti profeetta Muhammedia",
+        "Nukkui luolassa vuosisatoja paetakseen vainoa",
+        "Al-Hijrin vuoristoon hakatut talot"
+      ],
+      "answer": "Vastusti jatkuvasti, pilkkasi ja vahingoitti profeetta Muhammedia"
+    },
+    "location": {
+      "label": "Raunion keskeinen elementti",
+      "options": [
+        "Kultainen vasikka, joka ammui",
+        "Lasipalatsi, jossa on sileä lattia",
+        "Kierretystä palmukuidusta tehty köysi",
+        "Sauva, joka halkaisi meren",
+        "Jumalan ohjeiden alaisena rakennettu arkki"
+      ],
+      "answer": "Kierretystä palmukuidusta tehty köysi"
+    },
+    "outcome": {
+      "label": "Jumalallinen lopputulos",
+      "options": [
+        "Myönnettiin tuulen, džinnien ja lintujen valtakunta",
+        "Herätetty elossa taivaisiin ja kunnioitettu",
+        "Nukutettiin sadaksi vuodeksi ja sitten herätettiin kuolleista",
+        "Pelastui uskovien kanssa arkissa vedenpaisumuksesta",
+        "Tuomittu astumaan roihuavaan tuleen, rikkauksista ei ole mitään hyötyä"
+      ],
+      "answer": "Tuomittu astumaan roihuavaan tuleen, rikkauksista ei ole mitään hyötyä"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

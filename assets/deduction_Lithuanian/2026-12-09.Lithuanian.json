@@ -1,0 +1,61 @@
+{
+  "title": "Konkursas, kuris virto nuosprendžiu",
+  "intro": "Stovite perpildytame teisme, kur valdžia reikalauja lojalumo ir reginio. Prieš jus dvi pusės ruošiasi viešai akistatai – vienoje pusėje – pasigyrimo kupino valdovo autoritetas, kitoje – vienišas Alacho tarnas, ginkluotas tik tiesa. Aplink jus renkasi garsūs atlikėjai, pakviesti ginti dvaro garbės. Atidžiai stebėkite, nes akimirksniu iliuzija sugrius, o jos vietą užims tikrumas.",
+  "clues": [
+    "Savo šalyje buvome garsūs iliuzijų kūrimo įgūdžiais ir buvome pakviesti į dideles varžybas.",
+    "Susitarėme susitikti festivalio dieną, kad visi galėtų pamatyti mūsų pasirodymą.",
+    "Numetėme virves ir lazdas, ir jie, regis, greitai judėjo stebėtojų akyse.",
+    "Stebėjome, kaip Musos personalas prarijo mūsų prasimanymus, atskleisdamas tiesą.",
+    "Mes parpuolėme kniūbsčia ir paskelbėme tikėjimą Musos ir Haruno Viešpačiu.",
+    "Valdovas grasino mums nupjauti rankas ir kojas bei nukryžiuoti ant palmių kamienų, tačiau mes likome tvirti."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Faraono magai",
+        "Olos žmonės",
+        "Dramblio žmonės",
+        "Ar-Raso gyventojai",
+        "Miško palydovai"
+      ],
+      "answer": "Faraono magai"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Žygiavo su drambliais, kad sunaikintų Kaabą",
+        "Šimtmečius miegojo oloje, kad išvengtų persekiojimo",
+        "Atmetė priemonę ir buvo sunaikinti žemės drebėjimo",
+        "Reikalavo iš dangaus padengto stalo kaip įrodymo",
+        "Iššaukė Musą burtininkavimu, tada patikėjo Alachu"
+      ],
+      "answer": "Iššaukė Musą burtais, tada patikėjo Alachu"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Ola ir šuo, saugantis jos įėjimą",
+        "Kupranugarė kaip Alacho ženklas",
+        "Virvės ir lazdos, kurios, regis, judėjo",
+        "Ababilo paukščiai neša molio akmenis",
+        "Stalas, padengtas maistu iš dangaus"
+      ],
+      "answer": "Virvės ir lazdos, kurios, regis, judėjo"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Kantriai tikėjo ir ištvėrė nukryžiavimo grėsmes",
+        "Buvo užmigdyti kaip ženklas kartoms",
+        "Buvo paversti beždžionėmis už sabato laužymą",
+        "Buvo nuskendę jūroje, persekiodami tikinčiuosius",
+        "Buvo sunaikinti galingo smūgio iš dangaus"
+      ],
+      "answer": "Kantriai tikėjo ir ištvėrė nukryžiavimo grėsmes"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

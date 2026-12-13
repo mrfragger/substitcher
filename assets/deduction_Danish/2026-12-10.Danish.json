@@ -1,0 +1,61 @@
+{
+  "title": "De to havers dal",
+  "intro": "Forestil dig at træde ind i en dal velsignet med overflod på alle sider, hvor forsyninger flyder uden modgang, og taknemmelighed er den eneste pris, der kræves. Dette er historien om et velstående samfund, der får to frodige haver som et tegn på guddommelig gunst, men som alligevel bliver prøvet af utaknemmelighed og bortvisning.",
+  "clues": [
+    "Vi var et fællesskab, der fik et tydeligt tegn i vores bolig.",
+    "Vi boede mellem to haver, en til højre og en til venstre.",
+    "Vi blev beordret til at spise af vor Herres forsyning og være taknemmelige over for Ham.",
+    "Vi var velsignet med et godt land og en mest tilgivende Herre.",
+    "Vi vendte os væk, så dæmningens oversvømmelse blev sendt imod os.",
+    "Vi fik erstattet vores to haver med haver med bitre frugter, tamarisker og sparsomme lotustræer."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Yunus' folk",
+        "Tubbas folk",
+        "Ar-Rass' ledsagere",
+        "Sabas folk",
+        "Madyans folk"
+      ],
+      "answer": "Sabas folk"
+    },
+    "trial": {
+      "label": "Prøve / Begivenhed",
+      "options": [
+        "Det voldsomme jordskælv, der ramte os ved daggry",
+        "Det tordnende brag, der efterlod os livløse i vores hjem",
+        "Druknede i havet under forfølgelse af de troende",
+        "Sten af ​​brændt ler regnede ned over os",
+        "Oversvømmelsen af ​​dæmningen sendt efter at have drejet væk"
+      ],
+      "answer": "Oversvømmelsen af ​​dæmningen sendt efter at have drejet væk"
+    },
+    "location": {
+      "label": "Nøgleelement",
+      "options": [
+        "De to haver til højre og venstre",
+        "En træark bygget under guddommelig overvågning",
+        "Høje søjler uden sidestykke i landene",
+        "En guldkalv, der lød",
+        "Huse hugget ind i bjergene"
+      ],
+      "answer": "De to haver til højre og venstre"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Vi blev forvandlet til aber, fordi vi brød sabbatten",
+        "Vi blev reddet gennem havets deling",
+        "Vores haver blev erstattet med bitre frugter, tamarisker og få lotustræer",
+        "En hær af fugle kastede sten over vores hær",
+        "Vi blev tvunget til at sove i en hule i mange år"
+      ],
+      "answer": "Vores haver blev erstattet med bitre frugter, tamarisker og få lotustræer"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

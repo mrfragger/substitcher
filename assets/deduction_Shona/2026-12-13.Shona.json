@@ -1,0 +1,61 @@
+{
+  "title": "Moto Wakabatidzwa neKudada",
+  "intro": "Fungidzira uri pedyo nechiedza chezvakazarurwa zvekuti hukama hwepedyo hwakaita kuti munhu agare pamberi, asi uchisarudza kudada nekuseka. Iyi inyaya yemunhu ane pfuma nechinzvimbo zvaivimbisa dziviriro, asi ruvengo rwake kuchokwadi rwakasimbisa mugumo usingafi muchitsauko chipfupi, chinobaya mwoyo.",
+  "clues": [
+    "Ndaiva neukama hwepedyo neMutumwa wekupedzisira, asi ndakava mumwe wevavengi vanotyisa zvikuru.",
+    "Ndakashandisa maoko angu, rurimi rwangu, nepfuma yangu kuseka, kukuvadza, uye kuvharira kudanwa kuna Allah.",
+    "Ndakanyeverwa kuti pfuma yangu kana zvandaiwana hazvingambondiponesi.",
+    "Ndava mudambudziko guru nemukadzi wangu, mutakuri wehuni aikurudzira ruvengo.",
+    "Surah yese yakazarurwa pamusoro pangu, ichizivisa kuti ndaparara mumaoko angu.",
+    "Ndinozivikanwa saBaba veMurazvo, vakarongerwa Moto unopfuta."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayyah ibn Khalaf",
+        "Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Chiito Chinozivikanwa",
+      "options": [
+        "Akatungamira hondo ine nzou kurwisa Kaaba",
+        "Akakakavadzana naIbrahim nezvekupa hupenyu nerufu",
+        "Akaramba achipikisa, achiseka, uye achikuvadza Muporofita Muhammad",
+        "Ndakarara mubako kwemazana emakore kuti ndisatambudzwa",
+        "Dzimba dzakavezwa mumakomo paAl-Hijr"
+      ],
+      "answer": "Akaramba achipikisa, achiseka, uye achikuvadza Muporofita Muhammad"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha Chekuparadzwa",
+      "options": [
+        "Mhuru yegoridhe yakakotama",
+        "Imba yegirazi ine pasi rakatsetseka",
+        "Tambo yeshinda yemuchindwe yakamonyoroka",
+        "Tsvimbo yakaparadzanisa gungwa",
+        "Areka yakavakwa pasi pemirairo yaMwari"
+      ],
+      "answer": "Tambo yeshinda yemuchindwe yakamonyoroka"
+    },
+    "outcome": {
+      "label": "Mugumisiro waMwari",
+      "options": [
+        "Akapihwa umambo hwemhepo, majini, neshiri",
+        "Akamutswa ari mupenyu kudenga uye akakudzwa",
+        "Akaradzikwa makore zana ndokuzomutswa",
+        "Akaponeswa nevatendi vari muareka kubva mumafashamo",
+        "Anotongerwa kupinda muMoto unopfuta, usina pfuma yaanobatsira"
+      ],
+      "answer": "Anotongerwa kupinda muMoto unopfuta, usina pfuma yaanobatsira"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

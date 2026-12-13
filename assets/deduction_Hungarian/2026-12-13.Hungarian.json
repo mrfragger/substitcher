@@ -1,0 +1,61 @@
+{
+  "title": "A büszkeség által lobbantott láng",
+  "intro": "Képzeljük el, milyen közel állni a kinyilatkoztatás fényéhez, hogy a rokonság az első sorban kínál helyet, mégis a büszkeséget és a gúnyt választjuk. Ez egy olyan személy története, akinek vagyona és státusza védelmet ígért, de akinek az igazsággal szembeni ellenségeskedése megpecsételte sorsát, amelyet egy rövid, átható fejezetben örökítünk meg.",
+  "clues": [
+    "A legközelebbi vérrokonságban álltam az utolsó Hírvivővel, mégis az egyik legádázabb ellensége lettem.",
+    "A kezeimet, a nyelvemet és a vagyonomat használtam, hogy kigúnyoljam, ártsak és megakadályozzam Allah hívását.",
+    "Figyelmeztettek, hogy sem a vagyonom, sem a keresetem nem fog megmenteni.",
+    "Tönkrement párban vagyok a házastársammal, a tűzifa hordozójával, aki ellenségeskedést szított.",
+    "Egy egész szúra nyilatkoztatott ki rólam, azt hirdetve, hogy veszni fogok a kezemben.",
+    "A Láng Atyjaként vagyok ismert, akinek a sorsa a lángoló Tűz."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umajja ibn Khalaf",
+        "Abu Dzsahl",
+        "Abu Laháb"
+      ],
+      "answer": "Abu Laháb"
+    },
+    "trial": {
+      "label": "Hírhedt tett",
+      "options": [
+        "Elefántokból álló sereget vezetett a Kába ellen",
+        "Ibrahimmal vitatkozott az élet és a halál adásáról",
+        "Állandóan ellenezte, gúnyolta és bántalmazta Mohamed prófétát",
+        "Évszázadokon át egy barlangban aludt, hogy elkerülje az üldöztetést",
+        "Al-Hijr hegyeibe faragott házak"
+      ],
+      "answer": "Állandóan ellenezte, gúnyolta és bántalmazta Mohamed prófétát"
+    },
+    "location": {
+      "label": "A romlás kulcseleme",
+      "options": [
+        "Egy aranyborjú, amely bőgött",
+        "Egy üvegpalota sima padlóval",
+        "Csavart pálmarostból készült kötél",
+        "Egy személyzet, amely kettéválasztotta a tengert",
+        "Egy isteni utasításra épített bárka"
+      ],
+      "answer": "Csavart pálmarostból készült kötél"
+    },
+    "outcome": {
+      "label": "Isteni kimenetel",
+      "options": [
+        "Szél, dzsinnek és madarak királyságát adományozták",
+        "Élve felemelték a mennyekbe és megtisztelték",
+        "Száz évig aludtak, majd feltámadtak",
+        "Megmenekült a hívőkkel a bárkán az özönvíz elől",
+        "Arra ítéltettek, hogy belépjen a lángoló Tűzbe, gazdagsággal, aminek nincs haszna"
+      ],
+      "answer": "Arra ítéltettek, hogy belépjen a lángoló Tűzbe, gazdagsággal, aminek nincs haszna"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

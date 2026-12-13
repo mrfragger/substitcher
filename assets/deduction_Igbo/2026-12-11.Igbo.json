@@ -1,0 +1,61 @@
+{
+  "title": "Ndidi E chetara n'Ebere",
+  "intro": "N'ime ọtụtụ aha ndị a na-ekpughe, otu onye na-enwu nwayọ nwayọ n'enweghị akụkọ ogologo ma ọ bụ esemokwu dị egwu. A na-asọpụrụ ya na mkpirikpi ma dị ike ya na ndị ohu ndị ọzọ na-eguzosi ike, a na-echeta mkpụrụ obi a maka ntachi obi na ezi omume kama ọrụ ebube ma ọ bụ alaeze. Ọrụ ya bụ ikpughe njirimara echekwara na ndidi na ebere Chineke.",
+  "clues": [
+    "A kpọrọ m aha n'ime Quran naanị obere oge, na-enweghị akụkọ zuru ezu gbasara m.",
+    "A na-echeta mụ na Ismail na Idris n'otu akụkụ ahụ.",
+    "A kọwara m dị ka onye so ná ndị nwere ndidi na ntachi obi.",
+    "A na-agụ m n'ime ndị ohu Allah ziri ezi.",
+    "Allah kwuru na e tinyere m n'ime ebere Ya.",
+    "Aha m pụtara onye nwere òkè ma ọ bụ ibu ọrụ, a makwaara m dị ka Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ònye ka m bụ?",
+      "options": [
+        "Abu Lahab Onye Mmegide",
+        "Qarun, onye bara ọgaranya na-etu ọnụ",
+        "Haman Onye Na-ewu Ụlọ",
+        "Onye Amụma Dhul-Kifl",
+        "Namrud onye ọchịchị aka ike"
+      ],
+      "answer": "Onye Amụma Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Nnwale/Ihe Omume",
+      "options": [
+        "Idu ndị agha megide Talut n'agha",
+        "A toro ya maka ndidi na ezi omume ya na ndị amụma ibe ya",
+        "Na-arụrịta ụka na Ibrahim gbasara eze na ndụ na ọnwụ",
+        "Ịla azụ̀ dị ukwuu n'oké osimiri n'iyi",
+        "Ịrụ ụlọ elu dị elu iji lee eluigwe anya"
+      ],
+      "answer": "A toro ya maka ndidi na ezi omume ya na ndị amụma ibe ya"
+    },
+    "location": {
+      "label": "Isi Ihe",
+      "options": [
+        "Ndị agha enyí nọ na Makka",
+        "Ọgba nke ndị na-ehi ụra",
+        "Oké osimiri kewara maka Mozis",
+        "Ọkụ ahụ a kwadebere maka Ibrahim",
+        "A kpọtụrụ aha ya na Ismail na Idris"
+      ],
+      "answer": "A kpọtụrụ aha ya na Ismail na Idris"
+    },
+    "outcome": {
+      "label": "Nsonaazụ",
+      "options": [
+        "A bụrụ onye a bụrụ ọnụ site n'aka na ire ọkụ na-ala n'iyi",
+        "E tinyere ya n'ime ebere Allah n'etiti ndị ezi omume",
+        "Ala loro ya na akụ̀",
+        "Mmiri mịkọrọ n'oké osimiri ya na ndị ọbịa ya",
+        "E bibiri ya site n'oké ifufe si n'eluigwe"
+      ],
+      "answer": "E tinyere ya n'ime ebere Allah n'etiti ndị ezi omume"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

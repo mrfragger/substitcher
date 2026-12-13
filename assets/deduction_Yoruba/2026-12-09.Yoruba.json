@@ -1,0 +1,61 @@
+{
+  "title": "Idije ti o yipada si Idalẹjọ",
+  "intro": "O dúró ní ààfin tí ó kún fún èrò níbi tí agbára ti ń béèrè fún ìdúróṣinṣin àti ìran. Níwájú rẹ, àwọn ẹgbẹ́ méjì ń múra sílẹ̀ fún ìdìtẹ̀ gbogbogbòò — ní apá kan, àṣẹ aláṣẹ onígbèéraga, ní apá kejì, ìránṣẹ́ Allah kan ṣoṣo tí ó ní ohun ìjà òtítọ́ nìkan. Yí ọ ká àwọn òṣèré olókìkí jọ, tí a pè láti gbèjà ọlá ilé ẹjọ́. Máa ṣọ́ra dáadáa, nítorí pé ní ìṣẹ́jú kan, ìtànjẹ yóò wó lulẹ̀, ìdánilójú yóò sì gba ipò rẹ̀.",
+  "clues": [
+    "A gbajúmọ̀ ní ilẹ̀ wa fún ìmọ̀ wa nípa àlá, wọ́n sì pè wá fún ìdíje ńlá kan.",
+    "A gbà láti pàdé ní ọjọ́ àjọyọ̀ kan, kí gbogbo ènìyàn lè rí ìfihàn wa.",
+    "A ju okùn àti ọ̀pá wa sílẹ̀, ó sì dà bíi pé wọ́n ń yára rìn níwájú àwọn tó ń wò ó.",
+    "A wo bí ọ̀pá Musa ṣe gbé ohun tí a ṣe mì, tí ó sì tú òtítọ́ palẹ̀.",
+    "A wolẹ ni oribalẹ, a si kede igbagbọ ninu Oluwa Musa ati Harun.",
+    "Alákòóso halẹ̀ mọ́ wa pé a ó gé ọwọ́ àti ẹsẹ̀ wa, a ó sì kàn wá mọ́ igi ọ̀pẹ, síbẹ̀ a dúró ṣinṣin."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Àwọn Onídán Fáráò",
+        "Àwọn Ènìyàn Ihò Àpáta",
+        "Àwọn Ènìyàn Erin",
+        "Àwọn olùgbé Ar-Rass",
+        "Àwọn alábàákẹ́gbẹ́ Igbó"
+      ],
+      "answer": "Àwọn Onídán Fáráò"
+    },
+    "trial": {
+      "label": "Ìdánwò/Ìṣẹ̀lẹ̀",
+      "options": [
+        "Mo rìn pẹ̀lú àwọn erin láti pa Kaaba run",
+        "Mo sùn sinu ihò kan fun ọpọlọpọ ọrundun lati sa kuro ninu inunibini",
+        "Wọ́n kọ̀ ọ́, ìsẹ̀lẹ̀ ilẹ̀ sì pa wọ́n run",
+        "Ó béèrè fún tábìlì tí a tẹ́ sílẹ̀ láti ọ̀run gẹ́gẹ́ bí ẹ̀rí",
+        "Ó fi iṣẹ́ ajẹ́ pe Musa níjà lẹ́yìn náà ó gbàgbọ́ nínú Allah."
+      ],
+      "answer": "Ó fi iṣẹ́ ajẹ́ pe Musa níjà lẹ́yìn náà ó gbàgbọ́ nínú Allah."
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Àpáta kan àti ajá kan tí ń ṣọ́ ẹnu ọ̀nà rẹ̀",
+        "Rakunmi gẹ́gẹ́ bí àmì láti ọ̀dọ̀ Allah",
+        "Àwọn okùn àti ọ̀pá tí ó dàbí ẹni pé wọ́n ń gbéra",
+        "Àwọn ẹyẹ Ábábílì tí wọ́n gbé òkúta amọ̀",
+        "Tábìlì tí a tẹ́ sórí tábìlì pẹ̀lú oúnjẹ láti ọ̀run"
+      ],
+      "answer": "Àwọn okùn àti ọ̀pá tí ó dàbí ẹni pé wọ́n ń gbéra"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "Ó gbàgbọ́, ó sì fara da ìhalẹ̀ mọ́ àgbélébùú pẹ̀lú sùúrù",
+        "A mú wọn sùn gẹ́gẹ́ bí àmì fún ìrandíran",
+        "Wọ́n sọ wọ́n di ọ̀bọ fún rírú òfin ọjọ́ ìsinmi",
+        "Wọ́n rì sínú òkun nígbà tí wọ́n ń lé àwọn onígbàgbọ́ kiri",
+        "A pa wá run nípasẹ̀ ìró ńlá láti ọ̀run"
+      ],
+      "answer": "Ó gbàgbọ́, ó sì fara da ìhalẹ̀ mọ́ àgbélébùú pẹ̀lú sùúrù"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

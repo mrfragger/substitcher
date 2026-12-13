@@ -1,0 +1,61 @@
+{
+  "title": "Sebir di Dilovaniyê de Hat Bibîranîn",
+  "intro": "Di nav bêhejmar navên ku bi rêya wehyê hatine hilgirtin de, kesayetiyek bêyî çîrokeke dirêj an rûbirûbûneke dramatîk bi bêdengî dibiriqe. Ev giyan, ku bi kurtasî lê bi hêz li kêleka xizmetkarên din ên bêwestan tê bibîranîn, ji bo sebir û rastdariyê bêtir ji mûcîze an padîşahiyan tê bîranîn. Kar ew e ku nasnameyeke ku di sebir û dilovaniya îlahî de hatiye parastin, were eşkerekirin.",
+  "clues": [
+    "Di Quranê de tenê bi kurtî behsa min tê kirin, bêyî ku çîrokeke dirêj û berfireh li ser min were vegotin.",
+    "Ez û Îsmaîl û Îdrîs di heman beşê de tên bibîranîn.",
+    "Ez wekî yek ji wan kesan têm wesifandin ku sebir û tehemûlkar bûn.",
+    "Ez ji bendeyên Xwedê yên qenc têm hesibandin.",
+    "Xwedê behs dike ku ez ketim nav dilovaniya Wî.",
+    "Navê min tê wateya ew kesê ku xwedî pişk an berpirsiyariyek e, û ez bi navê Dhul-Kifl têm nasîn."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Ebû Leheb ê Dijber",
+        "Qarûnê Dewlemendê Pesnêwer",
+        "Hamanê Avaker",
+        "Pêxemberê Zul-Kifl",
+        "Nemrûdê Zordar"
+      ],
+      "answer": "Pêxemberê Zul-Kifl"
+    },
+    "trial": {
+      "label": "Ceribandin/Bûyer",
+      "options": [
+        "Di şer de li dijî Talût pêşengiya artêşekê dike",
+        "Ji bo sebir û rastgoyîyê li kêleka pêxemberên din tê pesindan",
+        "Li ser padîşahî, jiyan û mirinê bi Îbrahîm re nîqaş dikin",
+        "Ji aliyê masiyek mezin ve di deryayê de tê daqurtandin",
+        "Ji bo temaşekirina bihuştê bircêkî bilind ava dikin"
+      ],
+      "answer": "Ji bo sebir û rastgoyîyê li kêleka pêxemberên din tê pesindan"
+    },
+    "location": {
+      "label": "Hêmana Sereke",
+      "options": [
+        "Artêşa fîlan li Mekkeyê",
+        "Şikefta xewlevanan",
+        "Derya ji bo Mûsa ji hev vebû",
+        "Agir ji bo Îbrahîm hatiye amadekirin",
+        "Li kêleka Îsmaîl û Îdrîs hate behskirin"
+      ],
+      "answer": "Li kêleka Îsmaîl û Îdrîs hate behskirin"
+    },
+    "outcome": {
+      "label": "Netîce",
+      "options": [
+        "Bi destên têkçûyî û agirê nifirkirî",
+        "Di nav qencîkaran de bikeve nav dilovaniya Xwedê",
+        "Erdê bi xezîneyan daqurtand",
+        "Bi mêvandaran re di deryayê de xeniqî",
+        "Bi teqînek mezin ji ezman ve hate wêrankirin"
+      ],
+      "answer": "Di nav qencîkaran de bikeve nav dilovaniya Xwedê"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

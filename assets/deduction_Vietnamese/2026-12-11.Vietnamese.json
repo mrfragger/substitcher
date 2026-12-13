@@ -1,0 +1,61 @@
+{
+  "title": "Lòng kiên nhẫn được ghi nhớ trong lòng thương xót",
+  "intro": "Trong vô số những cái tên được lưu truyền qua mặc khải, có một nhân vật tỏa sáng lặng lẽ mà không cần một câu chuyện dài hay cuộc đối đầu kịch tính. Được tôn vinh trong một lời nhắc ngắn gọn nhưng đầy sức mạnh bên cạnh những người tôi tớ trung thành khác, linh hồn này được nhớ đến vì sự kiên trì và công chính hơn là phép lạ hay vương quốc. Nhiệm vụ là khám phá ra một bản sắc được gìn giữ trong lòng kiên nhẫn và lòng thương xót thiêng liêng.",
+  "clues": [
+    "Tôi chỉ được nhắc đến một cách ngắn gọn trong kinh Quran, mà không có một câu chuyện dài và chi tiết nào về bản thân mình.",
+    "Tôi được nhắc đến cùng với Ismail và Idris trong cùng một đoạn văn.",
+    "Tôi được mô tả là một người kiên nhẫn và chịu đựng.",
+    "Tôi tự hào là một trong những người tôi tớ chính trực của Allah.",
+    "Allah đã nói rằng tôi được hưởng lòng thương xót của Ngài.",
+    "Tên tôi có nghĩa là người được chia phần hoặc có trách nhiệm, và tôi được biết đến với cái tên Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tôi là ai?",
+      "options": [
+        "Abu Lahab kẻ đối đầu",
+        "Qarun kẻ giàu có khoe khoang",
+        "Haman người thợ xây",
+        "Tiên tri Dhul-Kifl",
+        "Namrud bạo chúa"
+      ],
+      "answer": "Tiên tri Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Thử nghiệm/Sự kiện",
+      "options": [
+        "Dẫn dắt một đội quân chống lại Talut trong trận chiến.",
+        "Được ca ngợi về lòng kiên nhẫn và sự công chính cùng với các vị tiên tri khác.",
+        "Tranh luận với Ibrahim về vương quyền, sự sống và cái chết.",
+        "Bị một con cá lớn nuốt chửng dưới biển",
+        "Xây dựng một tòa tháp cao để ngắm nhìn bầu trời."
+      ],
+      "answer": "Được ca ngợi về lòng kiên nhẫn và sự công chính cùng với các vị tiên tri khác."
+    },
+    "location": {
+      "label": "Yếu tố chính",
+      "options": [
+        "Đội quân voi tại Mecca",
+        "Hang động của những người ngủ say",
+        "Biển rẽ lối cho Musa",
+        "Ngọn lửa đã được chuẩn bị cho Ibrahim",
+        "Được nhắc đến cùng với Ismail và Idris"
+      ],
+      "answer": "Được nhắc đến cùng với Ismail và Idris"
+    },
+    "outcome": {
+      "label": "Kết quả",
+      "options": [
+        "Bị nguyền rủa với đôi tay tàn lụi và ngọn lửa.",
+        "Được hưởng lòng thương xót của Allah trong số những người công chính.",
+        "Bị đất mẹ nuốt chửng cùng với kho báu",
+        "Chìm đắm dưới biển cùng vô số vật chủ",
+        "Bị phá hủy bởi một vụ nổ mạnh từ trên trời."
+      ],
+      "answer": "Được hưởng lòng thương xót của Allah trong số những người công chính."
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

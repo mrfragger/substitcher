@@ -1,0 +1,61 @@
+{
+  "title": "Intlambo Yeegadi Ezimbini",
+  "intro": "Khawuthelekelele ungena kwintlambo esikelelwe yintabalala macala onke, apho ukutya kuhamba khona ngaphandle kobunzima kwaye umbulelo kuphela kwexabiso elifunekayo. Eli libali loluntu oluchumayo olunikwe iigadi ezimbini eziluhlaza njengophawu lobubele bukaThixo, kodwa luvavanywa kukungabi nambulelo nokujika.",
+  "clues": [
+    "Sasiluluntu olunikwe uphawu olucacileyo kwindawo yethu yokuhlala.",
+    "Sasihlala phakathi kweegadi ezimbini, enye ingasekunene kwethu enye ingasekhohlo.",
+    "Saxelelwa ukuba sitye kwizibonelelo zeNkosi yethu size simbulele.",
+    "Sibusisiwe ngelizwe elihle kunye neNkosi Exolelayo.",
+    "Sajika, ngoko ke isikhukula sedama sathunyelwa kuthi.",
+    "Satshintsha iigadi zethu ezimbini ngegadi yeziqhamo ezikrakra, iitamarisk, kunye nemithi yelote enqabileyo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "Abantu baseYunus",
+        "Abantu baseTubba",
+        "Amaqabane ase-Ar-Rass",
+        "Abantu baseSaba",
+        "Abantu baseMadyan"
+      ],
+      "answer": "Abantu baseSaba"
+    },
+    "trial": {
+      "label": "Ityala / Isiganeko",
+      "options": [
+        "Inyikima enkulu eyasibamba ekuzeni kokusa",
+        "Ukuqhuma okukhulu okwasishiya singenabomi emakhayeni ethu",
+        "Ukuntywiliselwa elwandle ngelixa esukela amakholwa",
+        "Amatye odongwe olubhakiweyo atsho phezu kwethu",
+        "Isikhukula sedama esithunyelwe emva kokujika"
+      ],
+      "answer": "Isikhukula sedama esithunyelwe emva kokujika"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "Iigadi ezimbini ngasekunene nangasekhohlo",
+        "Umkhombe womthi owakhiwe phantsi kweliso likaThixo",
+        "Iintsika eziphakamileyo azinakuthelekiswa nanto kumazwe",
+        "Ithole legolide elikhalayo",
+        "Izindlu eziqoshwe kwiintaba"
+      ],
+      "answer": "Iigadi ezimbini ngasekunene nangasekhohlo"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "Saguqulwa saba ziinkawu ngenxa yokuphula iSabatha",
+        "Sasindiswa ngexesha lokuqhekeka kolwandle",
+        "Iigadi zethu zatshintshwa ziziqhamo ezikrakra, imitamariske kunye nemithi embalwa yelote.",
+        "Ibutho leentaka lidubule umkhosi wethu ngamatye",
+        "Sasilaliswe emqolombeni iminyaka emininzi"
+      ],
+      "answer": "Iigadi zethu zatshintshwa ziziqhamo ezikrakra, imitamariske kunye nemithi embalwa yelote."
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

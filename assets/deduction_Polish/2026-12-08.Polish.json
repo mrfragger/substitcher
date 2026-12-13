@@ -1,0 +1,61 @@
+{
+  "title": "Modlitwa z wnętrza Pałacu Tyranii",
+  "intro": "Wyobraź sobie, że znajdujesz się w pałacu absolutnej władzy, gdzie nieposłuszeństwo oznacza tortury i śmierć. Otoczona bogactwem, arogancją i jawną niewiarą, jedna wierna dusza trwa wiernie w ukryciu i śmie prosić o dom daleko wykraczający poza ziemski splendor.",
+  "clues": [
+    "Mieszkałem w domu tyrana, który twierdził, że jest najwyższym panem.",
+    "Widziałem znaki pokazane przez Mojżesza, a moje serce uwierzyło, podczas gdy pałac zaprzeczył.",
+    "Błagałem o litość dla niemowlęcia znalezionego w rzece, aby ukojenie przyszło za pośrednictwem tego dziecka.",
+    "Odrzuciłem fałszywą boskość głoszoną wokół mnie i zaufałem jedynie Allahowi jako mojemu Panu.",
+    "Wolałem znosić cierpienia i groźby, niż wyrzec się wiary.",
+    "Modliłem się: Panie mój, zbuduj mi dom w Raju, blisko Ciebie, i uchroń mnie przed ludźmi niesprawiedliwymi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Żona Imrana",
+        "Żona Luta",
+        "Żona faraona (Asiyah)",
+        "Żona Nuha",
+        "Żona Abu Lahaba"
+      ],
+      "answer": "Żona faraona (Asiyah)"
+    },
+    "trial": {
+      "label": "Próba / Wydarzenie",
+      "options": [
+        "Złamał szabat łowiąc ryby i został ukarany",
+        "Torturowany za wiarę w Allaha, gdy mieszkał w pałacu faraona",
+        "Zgromadził skarby i został pochłonięty przez ziemię",
+        "Naśmiewał się z budowy Arki i utonął",
+        "Zażądał stołu nakrytego z nieba jako dowodu"
+      ],
+      "answer": "Torturowany za wiarę w Allaha, gdy mieszkał w pałacu faraona"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Arka zbudowana na górze",
+        "Dom w Raju, o który modlono się w pobliżu Allaha",
+        "Ogień sprawił, że zrobiło się chłodno i spokojnie",
+        "Stół zastawiony zesłany z nieba",
+        "Złoty cielec czczony w czasie nieobecności"
+      ],
+      "answer": "Dom w Raju, o który modlono się w pobliżu Allaha"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Przeklęty po imieniu w Surze Al-Masad",
+        "Utonął w morzu z armią goniącą",
+        "Przemieniony za naruszenie szabatu",
+        "Ustanowiony przez Allaha jako przykład dla wszystkich wierzących",
+        "Zamieniony w bożka czczonego obok Allaha"
+      ],
+      "answer": "Ustanowiony przez Allaha jako przykład dla wszystkich wierzących"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Ñaan bu bawoo ci biir Palais bu Tyranny",
+  "intro": "Xalaatal sa bopp ci biir palaasu kàttan gu mat sëkk, nga xamni def nga fitnaal ak dee. Ndax alal, réy-réy, ak gëm-gëm bu leer, benn ruuh bu gëm dafay tëye ci nëbbëtu, ba noppi di ñaan dëkkuwaay bu sori lool ci taaru àdduna.",
+  "clues": [
+    "Maa ngi dëkkoon ci këru jaay doole jiy wax ni mooy kilifa gi gëna mag.",
+    "Ma gis firnde yi Musa wane, sama xol gëm, waaye kër buur ba weddi.",
+    "Ma ñaan Yàlla mu yërëm xale bu ndaw biñ fekk ci dex gi, ngir mu mëna am mbégte ci xale boobu.",
+    "Dama bañ gëm-gëmu Yàlla bu baaxul bi ñu doon wax ci sama wet, ba noppi ma jàpp ni Yàlla rek mooy sama Boroom.",
+    "Maa ngi muñ fitna ak fitna, moo gën ma bàyyi sama ngëm.",
+    "Maa ngi ñaan: Sama Boroom, tabaxal ma ci wetu Sa kër ab kër ci Aljanna, te musal ma ci nit ñu tooñ ñi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Man Kan laa?",
+      "options": [
+        "Jabaru Imran",
+        "Jabaru Lut",
+        "Soxna Firawna (Asiyah)",
+        "Jabar Nuh",
+        "Jabar Abu Lahab"
+      ],
+      "answer": "Soxna Firawna (Asiyah)"
+    },
+    "trial": {
+      "label": "Jàngat / Xew-xew",
+      "options": [
+        "Dafa yàqu bisu noflaay bi ci napp, ñu yar ko",
+        "Ñu daan ko sonal ndax dafa gëmoon Yàlla fekk mu dëkkoon ci kër Firawna",
+        "Dañu dajale alal, suuf si wann ko",
+        "ñaawal tabax gaal gi mu féey",
+        "Laaj nañu taabal bu tasaaroo ci asamaan ngir firnde"
+      ],
+      "answer": "Ñu daan ko sonal ndax dafa gëmoon Yàlla fekk mu dëkkoon ci kër Firawna"
+    },
+    "location": {
+      "label": "Ëlëm bu am solo",
+      "options": [
+        "Ark bi ñu tabax ci kaw tundu wi",
+        "ab keur ci Aljanna di ñaanal ci wetu Yallah",
+        "Safara si dafa seddal ba noppi am jàmm",
+        "Taabal ji tasaaroo ci asamaan",
+        "Naat bu wurus bi ñuy jaamu ci absence"
+      ],
+      "answer": "ab keur ci aljanna di ñaan ci wetu yalla"
+    },
+    "outcome": {
+      "label": "Njureef",
+      "options": [
+        "Al-Masad",
+        "Ñu daanu ci géej gi ànd ak larme bi ko topp",
+        "Ñu soppi ko ndax dafa xañ Sabbat",
+        "Yalla defal ko muy royukaay ci bépp ngëm",
+        "Soppiku nekk xër bu ñuy jaamu ginaaw Yàlla"
+      ],
+      "answer": "Yàlla defal ko muy royukaay ci bépp gëm"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

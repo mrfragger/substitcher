@@ -1,0 +1,61 @@
+{
+  "title": "Pazientzia Errukian Gogoratua",
+  "intro": "Errebelazio bidez eramandako izen ugarien artean, figura batek distira egiten du istorio luzerik edo konfrontazio dramatikorik gabe. Beste zerbitzari sendo batzuekin batera aipamen labur baina indartsu batean ohoratuta, arima hau erresistentzia eta zuzentasunagatik gogoratzen da, mirariak edo erreinuak baino gehiago. Zeregina pazientzian eta jainkozko errukian gordetako identitate bat aurkitzea da.",
+  "clues": [
+    "Koranean laburki aipatzen naute, nire inguruko istorio luze eta zehatzik gabe.",
+    "Ismail eta Idrisekin batera gogoratzen naute pasarte berean.",
+    "Pazientzia eta iraupena izan zutenen artean nagoela deskribatzen naute.",
+    "Allahren zerbitzari zintzoen artean zenbatzen naiz.",
+    "Ala-k aipatzen du Bere errukian onartu nindutela.",
+    "Nire izenak zati edo erantzukizuna duena esan nahi du, eta Dhul-Kifl bezala ezagutzen naiz."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Abu Lahab aurkaria",
+        "Qarun aberats harroputz",
+        "Haman eraikitzailea",
+        "Dhul-Kifl profeta",
+        "Namrud tiranoa"
+      ],
+      "answer": "Dhul-Kifl profeta"
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Taluten aurkako guduan armada bat gidatzen",
+        "Pazientzia eta zuzentasunagatik goraipatua, beste profeta batzuekin batera",
+        "Ibrahimekin erregetzaz, bizitzaz eta heriotzaz eztabaidatzen",
+        "Itsasoko arrain handi batek irentsi izana",
+        "Dorre altu bat eraikitzen zerura begiratzeko"
+      ],
+      "answer": "Pazientzia eta zuzentasunagatik goraipatua, beste profeta batzuekin batera"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Elefanteen armada Mekan",
+        "Loti daudenen kobazuloa.",
+        "Itsasoa zabaldu zen Musarentzat",
+        "Sua Ibrahimentzat prestatuta",
+        "Ismail eta Idrisekin batera aipatua"
+      ],
+      "answer": "Ismail eta Idrisekin batera aipatua"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Esku hilgarriekin eta sugarrez madarikatua",
+        "Alaren errukian onartua zintzoen artean",
+        "Lurrak altxorrez irentsia",
+        "Itsasoan itota ostalariekin batera",
+        "Zeruko eztanda indartsu batek suntsitu zuen"
+      ],
+      "answer": "Alaren errukian onartua zintzoen artean"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

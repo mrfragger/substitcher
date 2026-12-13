@@ -1,0 +1,61 @@
+{
+  "title": "Konkurs, który zakończył się przekonaniem",
+  "intro": "Stoisz na zatłoczonym dworze, gdzie władza wymaga lojalności i widowiska. Przed tobą dwie strony szykują się do publicznego starcia – po jednej stronie autorytet chełpliwego władcy, po drugiej samotny sługa Allaha uzbrojony jedynie w prawdę. Wokół ciebie gromadzą się znani artyści, wezwani do obrony honoru dworu. Uważaj, bo w jednej chwili iluzja runie, a jej miejsce zajmie pewność.",
+  "clues": [
+    "W naszym kraju słynęliśmy ze zdolności do iluzji i zostaliśmy wezwani na wielki konkurs.",
+    "Umówiliśmy się na spotkanie w dniu festiwalu, tak aby wszyscy ludzie mogli zobaczyć nasz występ.",
+    "Rzuciliśmy liny i kije, a one zdawały się poruszać bardzo szybko na oczach gapiów.",
+    "Oglądaliśmy, jak laska Musy pochłonęła to, co wymyśliliśmy, ujawniając prawdę.",
+    "Upadliśmy na twarz, oddaliśmy pokłon i wyznaliśmy wiarę w Pana Mojżesza i Haruna.",
+    "Władca groził nam obcięciem rąk i stóp oraz ukrzyżowaniem na pniach palm, jednak pozostaliśmy niezłomni."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Magowie Faraona",
+        "Ludzie jaskini",
+        "Ludzie Słonia",
+        "Mieszkańcy Ar-Rass",
+        "Towarzysze Lasu"
+      ],
+      "answer": "Magowie Faraona"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Maszerował ze słoniami, aby zniszczyć Kaabę",
+        "Spał przez stulecia w jaskini, aby uniknąć prześladowań",
+        "Odrzucili tę propozycję i zostali zniszczeni przez trzęsienie ziemi",
+        "Zażądał stołu nakrytego z nieba jako dowodu",
+        "Wyzwał Mojżesza za pomocą czarów, a potem uwierzył w Allaha"
+      ],
+      "answer": "Wyzwał Mojżesza za pomocą czarów, a potem uwierzył w Allaha"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Jaskinia i pies pilnujący jej wejścia",
+        "Wielbłądzica jako znak od Allaha",
+        "Liny i kije, które zdawały się poruszać",
+        "Ptaki Ababilu niosące kamienie z gliny",
+        "Stół zastawiony jedzeniem z nieba"
+      ],
+      "answer": "Liny i kije, które zdawały się poruszać"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Wierzył i znosił groźby ukrzyżowania z cierpliwością",
+        "Zostali uśpieni jako znak dla pokoleń",
+        "Zostali zamienieni w małpy za łamanie szabatu",
+        "Utonęli w morzu, ścigając wierzących",
+        "Zostały zniszczone przez potężny wybuch z nieba"
+      ],
+      "answer": "Wierzył i znosił groźby ukrzyżowania z cierpliwością"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

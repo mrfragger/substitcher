@@ -1,0 +1,61 @@
+{
+  "title": "La paciencia recordada en la misericordia",
+  "intro": "Entre los innumerables nombres revelados, una figura brilla con discreción, sin una larga historia ni un enfrentamiento dramático. Honrada con una breve pero significativa mención junto a otros siervos fieles, esta alma es recordada por su perseverancia y rectitud, más que por milagros o reinos. La tarea consiste en descubrir una identidad preservada en la paciencia y la misericordia divina.",
+  "clues": [
+    "En el Corán solo se me menciona brevemente, sin una larga y detallada historia sobre mí.",
+    "En ese mismo pasaje se me recuerda junto con Ismail e Idris.",
+    "Se me describe como una persona paciente y perseverante.",
+    "Soy contado entre los siervos justos de Alá.",
+    "Allah menciona que fui admitido en Su misericordia.",
+    "Mi nombre significa \"el que tiene una porción o responsabilidad\", y soy conocido como Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "Abu Lahab el adversario",
+        "Qarun el fanfarrón rico",
+        "Amán el Constructor",
+        "Profeta Dhul-Kifl",
+        "Namrud el Tirano"
+      ],
+      "answer": "Profeta Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Prueba/Evento",
+      "options": [
+        "Dirigir un ejército contra Talut en batalla",
+        "Elogiado por su paciencia y rectitud junto con otros profetas.",
+        "Discutiendo con Ibrahim sobre la realeza, la vida y la muerte.",
+        "Ser tragado por un gran pez en el mar",
+        "Construir una torre alta para contemplar el cielo."
+      ],
+      "answer": "Elogiado por su paciencia y rectitud junto con otros profetas."
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "El ejército de elefantes en La Meca",
+        "La cueva de los durmientes",
+        "El mar se abrió para Musa.",
+        "El fuego preparado para Ibrahim",
+        "Mencionado junto con Ismail e Idris."
+      ],
+      "answer": "Mencionado junto con Ismail e Idris."
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Maldito con manos perecederas y llamas",
+        "Admitidos en la misericordia de Alá entre los justos.",
+        "Engullidos por la tierra con tesoros",
+        "Ahogados en el mar con sus anfitriones",
+        "Destruido por una poderosa explosión del cielo."
+      ],
+      "answer": "Admitidos en la misericordia de Alá entre los justos."
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

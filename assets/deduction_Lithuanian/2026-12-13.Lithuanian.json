@@ -1,0 +1,61 @@
+{
+  "title": "Išdidumo kurstoma liepsna",
+  "intro": "Įsivaizduokite, kad esate taip arti apreiškimo šviesos, jog giminystė siūlo vietą pirmoje eilėje, tačiau vietoj to renkatės išdidumą ir pašaipą. Tai istorija apie asmenybę, kurios turtas ir statusas žadėjo apsaugą, tačiau kurios priešiškumas tiesai užantspaudavo likimą, įamžintą trumpame, veriančiame skyriuje.",
+  "clues": [
+    "Buvau artimiausiai susijęs su paskutiniu Pasiuntiniu, tačiau tapau vienu aršiausių priešų.",
+    "Savo rankomis, liežuviu ir turtais tyčiojausi, kenkiau ir blokavau Alacho šauksmą.",
+    "Mane perspėjo, kad nei mano turtai, nei tai, ką uždirbsiu, manęs niekada neišgelbės.",
+    "Esu suporuotas su savo sutuoktiniu, malkų nešėju, kuris kurstė priešiškumą.",
+    "Apie mane buvo apreikšta visa sura, skelbianti: „Žuvis mano rankoms.“",
+    "Esu žinomas kaip Liepsnos Tėvas, lemtas liepsnojančiai Ugniai."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umaija ibn Khalafas",
+        "Abu Džahlas",
+        "Abu Lahabas"
+      ],
+      "answer": "Abu Lahabas"
+    },
+    "trial": {
+      "label": "Liūdnai pagarsėjęs poelgis",
+      "options": [
+        "Vedė armiją su drambliais prieš Kaabą",
+        "Ginčavo su Ibrahimu dėl gyvenimo ir mirties dovanojimo",
+        "Nuolat priešinosi, tyčiojosi ir žalojo pranašą Muhammadą",
+        "Šimtmečius miegojo oloje, kad išvengtų persekiojimo",
+        "Kalnuose iškalti namai Al-Hijr rajone"
+      ],
+      "answer": "Nuolat priešinosi, tyčiojosi ir žalojo pranašą Muhammadą"
+    },
+    "location": {
+      "label": "Pagrindinis griuvėsių elementas",
+      "options": [
+        "Auksinis veršis, kuris baubė",
+        "Stikliniai rūmai lygiomis grindimis",
+        "Susukta palmių pluošto virvė",
+        "Personalas, kuris perskyrė jūrą",
+        "Arka, pastatyta pagal Dievo nurodymus"
+      ],
+      "answer": "Susukta palmių pluošto virvė"
+    },
+    "outcome": {
+      "label": "Dieviškasis rezultatas",
+      "options": [
+        "Suteikta vėjo, džinų ir paukščių karalystė",
+        "Prikeltas gyvai į dangų ir pagerbtas",
+        "Užmigdytas šimtui metų, o paskui prisikėlęs",
+        "Išgelbėtas su tikinčiaisiais laive nuo tvano",
+        "Pasmerktas įžengti į liepsnojančią ugnį, be jokios naudos iš turtų"
+      ],
+      "answer": "Pasmerktas įžengti į liepsnojančią ugnį, be jokios naudos iš turtų"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

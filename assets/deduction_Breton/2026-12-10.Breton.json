@@ -1,0 +1,61 @@
+{
+  "title": "Traoñienn an daou liorzh",
+  "intro": "Soñjit mont e-barzh ur saonenn benniget gant fonnusted a bep tu, ma red ar pourvezioù hep poan ha ma'z eo ar priz nemetañ goulennet gant an anaoudegezh. Setu istor ur gumuniezh pinvidik roet dezhi daou liorzh frondus evel sin a drugarez doueel, met amprouet gant an dic'hras hag an distro.",
+  "clues": [
+    "Ur gumuniezh bet roet deomp ur sin sklaer en hor lec'h annez e oamp.",
+    "Bevañ a raemp etre daou liorzh, unan a-zehou hag unan a-gleiz.",
+    "Lavaret e oa bet deomp debriñ eus pourvezadur hon Aotrou ha bezañ a-drugarez dezhañ.",
+    "Benniget omp bet gant ur vro vat hag un Aotrou Pardonus-kenañ.",
+    "Distreiñ a reomp, setu ma oa bet kaset dour-beuz ar barrad a-enep deomp.",
+    "Erlec'hiet hon eus hon daou liorzh gant liorzhoù frouezh c'hwerv, tamariskoù ha gwez lote stank."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Piv on-me ?",
+      "options": [
+        "Pobl Yunus",
+        "Pobl Tubba",
+        "Kompagnuned Ar-Rass",
+        "Pobl Saba",
+        "Pobl Madyan"
+      ],
+      "answer": "Pobl Saba"
+    },
+    "trial": {
+      "label": "Prosez / Darvoud",
+      "options": [
+        "Ar c'hren-douar galloudus a dap ac'hanomp da greisteiz",
+        "An taol-arnev en deus lezet ac'hanomp divuhez en hon tiez",
+        "O beuziñ er mor en ur redek war-lerc'h ar feizidi",
+        "Mein pri poazhet a gouezhas warnomp",
+        "Liñvadenn ar stankell kaset goude bezañ distroet"
+      ],
+      "answer": "Liñvadenn ar stankell kaset goude bezañ distroet"
+    },
+    "location": {
+      "label": "Elfenn bennañ",
+      "options": [
+        "An daou liorzh a-zehoù hag a-gleiz",
+        "Un arc'h koad savet dindan evezh doueel",
+        "Pileroù uhel hep par er broioù",
+        "Ur c'halc'h aour a izelae",
+        "Tiez kizellet er menezioù"
+      ],
+      "answer": "An daou liorzh a-zehoù hag a-gleiz"
+    },
+    "outcome": {
+      "label": "Disoc'h",
+      "options": [
+        "Treuzfurmet omp bet e marmouzed evit bezañ torret ar sabad",
+        "Saveteet omp bet dre zisparti ar mor",
+        "Erlec'hiet e voe hor liorzhoù gant frouezh c'hwerv, tamariskoù ha nebeut a wez lote",
+        "Un arme a evned a daolas mein war hon arme",
+        "Lakaet omp bet da gousket en ur c'hev e-pad meur a vloaz"
+      ],
+      "answer": "Erlec'hiet e voe hor liorzhoù gant frouezh c'hwerv, tamariskoù ha nebeut a wez lote"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

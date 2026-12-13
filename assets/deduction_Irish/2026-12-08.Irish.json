@@ -1,0 +1,61 @@
+{
+  "title": "An Urnaí ó Phálás na Tíorántachta",
+  "intro": "Samhlaigh tú féin i bpálás lánchumhachta, áit a gciallaíonn dúshlán céasadh agus bás. Timpeallaithe ag saibhreas, uabhar, agus easpa creidimh oscailte, seasann anam dílis amháin go daingean i ngan fhios agus leomhann sé baile i bhfad níos faide ná glóir an tsaoil a iarraidh.",
+  "clues": [
+    "Bhí cónaí orm i dteaghlach an tíoránaigh a mhaígh gurbh é an tiarna ba uasal é.",
+    "Chonaic mé na comharthaí a léiríodh trí Mhúsa, agus chreid mo chroí ach shéan an pálás.",
+    "D’impigh mé trócaire ar son an naíonáin a fuarthas san abhainn, go dtiocfadh sólás tríd an leanbh sin.",
+    "Dhiúltaigh mé don diagacht bhréagach a fógraíodh timpeall orm agus chloígh mé go daingean le Allah amháin mar mo Thiarna.",
+    "D’fhulaing mé céasadh agus bagairtí seachas mo chreideamh a thréigean.",
+    "Ghuigh mé: A Thiarna, tóg teach dom in aice leat i bParthas, agus sábháil mé ó na daoine éagóracha."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Bean chéile Imran",
+        "Bean chéile Lut",
+        "Bean chéile an Fharó (Asiyah)",
+        "Bean chéile Nuh",
+        "Bean chéile Abu Lahab"
+      ],
+      "answer": "Bean chéile an Fharó (Asiyah)"
+    },
+    "trial": {
+      "label": "Triail / Imeacht",
+      "options": [
+        "Bhris sé an tSabóid trí iascaireacht agus gearradh pionós air.",
+        "Céasadh é as a chreidiúint in Allah agus é ina chónaí i bpálás an Pharaoh.",
+        "Bhailigh sé seoda agus shlog an talamh é",
+        "Rinne sé magadh faoi thógáil na hÁirce agus bádh é.",
+        "D'éiligh siad tábla leathadh ó neamh mar chruthúnas"
+      ],
+      "answer": "Céasadh é as a chreidiúint in Allah agus é ina chónaí i bpálás an Pharaoh."
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "An Áirc tógtha ar an sliabh",
+        "Teach i bParthas a guíodh in aice le Allah",
+        "Rinne an tine fionnuar agus síochánta",
+        "An leathadh boird a seoladh anuas ó neamh",
+        "An lao órga a adhradh in éagmais"
+      ],
+      "answer": "Teach i bParthas a guíodh in aice le Allah"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Mallacht de réir ainm i Surah Al-Masad",
+        "Báite sa bhfarraige leis an arm a bhí ag leanúint",
+        "Claochlaithe as an tSabóid a shárú",
+        "Leag Allah amach mar shampla do na creidmhigh uile",
+        "Iompú ina íodal a adhraítear seachas Allah"
+      ],
+      "answer": "Leag Allah amach mar shampla do na creidmhigh uile"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "El Valle de los Dos Jardines",
+  "intro": "Imagina entrar en un valle bendecido con abundancia por doquier, donde la provisión fluye sin dificultades y la gratitud es el único precio a pagar. Esta es la historia de una comunidad próspera a la que se le otorgaron dos exuberantes jardines como señal del favor divino, pero que fue puesta a prueba por la ingratitud y el rechazo.",
+  "clues": [
+    "Éramos una comunidad que recibió una señal clara en nuestro lugar de residencia.",
+    "Vivíamos entre dos jardines, uno a nuestra derecha y otro a nuestra izquierda.",
+    "Se nos dijo que comiéramos de la provisión de nuestro Señor y que le estuviéramos agradecidos.",
+    "Fuimos bendecidos con una buena tierra y un Señor sumamente misericordioso.",
+    "Nos dimos la vuelta, por lo que la crecida de la presa se dirigió contra nosotros.",
+    "Nuestros dos jardines fueron reemplazados por jardines de fruta amarga, tamariscos y escasos árboles de loto."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "El pueblo de Yunus",
+        "La gente de Tubba",
+        "Los Compañeros de Ar-Rass",
+        "El pueblo de Saba",
+        "El pueblo de Madyan"
+      ],
+      "answer": "El pueblo de Saba"
+    },
+    "trial": {
+      "label": "Prueba / Evento",
+      "options": [
+        "El poderoso terremoto que nos sorprendió al amanecer",
+        "La explosión atronadora que nos dejó sin vida en nuestros hogares.",
+        "Ahogándose en el mar mientras perseguían a los creyentes.",
+        "Una lluvia de piedras de arcilla cocida cayó sobre nosotros.",
+        "La inundación de la presa se produjo después de dar la vuelta."
+      ],
+      "answer": "La inundación de la presa se produjo después de dar la vuelta."
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "Los dos jardines a la derecha y a la izquierda.",
+        "Un arca de madera construida bajo la mirada divina.",
+        "Altas columnas sin parangón en las tierras",
+        "Un becerro dorado que mugía",
+        "Casas excavadas en las montañas"
+      ],
+      "answer": "Los dos jardines a la derecha y a la izquierda."
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Nos transformamos en monos por quebrantar el sábado.",
+        "Nos salvamos gracias a la separación del mar.",
+        "Nuestros jardines fueron reemplazados por fruta amarga, tamariscos y algunos árboles de loto.",
+        "Un ejército de pájaros apedreó a nuestro ejército.",
+        "Nos obligaron a dormir en una cueva durante muchos años."
+      ],
+      "answer": "Nuestros jardines fueron reemplazados por fruta amarga, tamariscos y algunos árboles de loto."
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

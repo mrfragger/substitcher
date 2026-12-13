@@ -1,0 +1,61 @@
+{
+  "title": "La valle dei due giardini",
+  "intro": "Immaginate di entrare in una valle benedetta dall'abbondanza, dove il sostentamento scorre senza difficoltà e l'unico prezzo richiesto è la gratitudine. Questa è la storia di una comunità prospera a cui sono stati donati due rigogliosi giardini come segno di favore divino, ma che è stata messa alla prova dall'ingratitudine e dal rifiuto di tutto.",
+  "clues": [
+    "Eravamo una comunità a cui era stato dato un segno chiaro nel nostro luogo di dimora.",
+    "Abitavamo tra due giardini, uno alla nostra destra e uno alla nostra sinistra.",
+    "Ci è stato detto di nutrirci dei doni del Signore e di essergli grati.",
+    "Siamo stati benedetti con una terra fertile e un Signore misericordioso.",
+    "Ci siamo voltati dall'altra parte, e così la piena della diga si è riversata contro di noi.",
+    "Abbiamo fatto sostituire i nostri due giardini con giardini di frutti amari, tamerici e qualche albero di loto sparso."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "Il popolo di Yunus",
+        "Il popolo di Tubba",
+        "I compagni di Ar-Rass",
+        "Il popolo di Saba",
+        "Il popolo di Madyan"
+      ],
+      "answer": "Il popolo di Saba"
+    },
+    "trial": {
+      "label": "Prova/Evento",
+      "options": [
+        "Il potente terremoto che ci ha colti all'alba",
+        "L'esplosione fragorosa che ci ha lasciati senza vita nelle nostre case",
+        "Annegare in mare mentre inseguiva i credenti",
+        "Pietre di argilla cotta ci piovvero addosso",
+        "L'inondazione della diga inviata dopo essersi voltata"
+      ],
+      "answer": "L'inondazione della diga inviata dopo essersi voltata"
+    },
+    "location": {
+      "label": "Elemento chiave",
+      "options": [
+        "I due giardini a destra e a sinistra",
+        "Un'arca di legno costruita sotto la protezione divina",
+        "Colonne imponenti senza eguali in queste terre",
+        "Un vitello dorato che muggiva",
+        "Case scavate nella montagna"
+      ],
+      "answer": "I due giardini a destra e a sinistra"
+    },
+    "outcome": {
+      "label": "Risultato",
+      "options": [
+        "Fummo trasformati in scimmie per aver violato il sabato.",
+        "Siamo stati salvati grazie alla separazione delle acque del mare.",
+        "I nostri giardini sono stati sostituiti da frutti amari, tamerici e pochi alberi di loto.",
+        "Un esercito di uccelli ha bersagliato il nostro esercito con pietre",
+        "Siamo stati costretti a dormire in una grotta per molti anni"
+      ],
+      "answer": "I nostri giardini sono stati sostituiti da frutti amari, tamerici e pochi alberi di loto."
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

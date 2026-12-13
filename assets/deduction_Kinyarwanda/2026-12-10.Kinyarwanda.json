@@ -1,0 +1,61 @@
+{
+  "title": "Ikibaya cy'Ubusitani Bubiri",
+  "intro": "Tekereza winjiye mu kibaya gifite ubutunzi bwinshi impande zose, aho ibyo kurya bitemba nta ngorane kandi gushima ari cyo giciro cyonyine gisabwa. Iyi ni inkuru y'umuryango ukize wahawe ubusitani bubiri bwiza nk'ikimenyetso cy'ubuntu bw'Imana, ariko bugeragejwe no kutishimira no kwisubiraho.",
+  "clues": [
+    "Twari umuryango twahawe ikimenyetso gisobanutse neza mu rugo rwacu.",
+    "Twari dutuye hagati y’ubusitani bubiri, bumwe iburyo bwacu n’ubundi ibumoso bwacu.",
+    "Twabwiwe kurya ku byo Umwami wacu yaduhaye no kumushimira.",
+    "Twahawe umugisha wo kubona igihugu cyiza n'Imana Ibabarira cyane.",
+    "Twarahindukiye, maze umwuzure w'urugomero woherezwa kuri twe.",
+    "Twasimbuje ubusitani bwacu bubiri n'ubusitani bw'imbuto zisharira, imikindo, n'ibiti bya lote bito cyane."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndi nde?",
+      "options": [
+        "Abantu ba Yunus",
+        "Abaturage ba Tubba",
+        "Abagenzi ba Ar-Rass",
+        "Abaturage ba Saba",
+        "Abaturage ba Madyan"
+      ],
+      "answer": "Abaturage ba Saba"
+    },
+    "trial": {
+      "label": "Urubanza / Igikorwa",
+      "options": [
+        "Umutingito ukomeye wadufashe mu gitondo",
+        "Inkuba yadusize turi bazima mu ngo zacu",
+        "Kurohama mu nyanja mu gihe bakurikiranaga abizera",
+        "Amabuye y'ibumba ryatetse yaduguyeho",
+        "Umwuzure w'urugomero woherejwe nyuma yo guhindukira"
+      ],
+      "answer": "Umwuzure w'urugomero woherejwe nyuma yo guhindukira"
+    },
+    "location": {
+      "label": "Ikintu cy'ingenzi",
+      "options": [
+        "Ubusitani bubiri iburyo n'ibumoso",
+        "Inkuge y'ibiti yubatswe imbere y'Imana",
+        "Inkingi ndende ntagereranywa mu bihugu",
+        "Inyana y'izahabu yavugije ijwi",
+        "Amazu yashushanyijwe mu misozi"
+      ],
+      "answer": "Ubusitani bubiri iburyo n'ibumoso"
+    },
+    "outcome": {
+      "label": "Ibisubizo",
+      "options": [
+        "Twahinduwe nk'inkende kubera kwica Isabato",
+        "Twakijijwe binyuze mu gucikamo kabiri kw'inyanja",
+        "Ubusitani bwacu bwasimbuwe n'imbuto zisharira, imikindo n'ibiti bike bya lote",
+        "Ingabo z'inyoni zateye ingabo zacu amabuye",
+        "Twategetswe kurara mu buvumo imyaka myinshi"
+      ],
+      "answer": "Ubusitani bwacu bwasimbuwe n'imbuto zisharira, imikindo n'ibiti bike bya lote"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

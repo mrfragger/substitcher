@@ -1,0 +1,61 @@
+{
+  "title": "Rugăciunea din interiorul Palatului Tiraniei",
+  "intro": "Imaginează-ți că ești într-un palat al puterii absolute, unde sfidarea înseamnă tortură și moarte. Înconjurat de bogăție, aroganță și neîncredere fățișă, un suflet credincios stă ferm în secret și îndrăznește să ceară o casă mult dincolo de splendoarea lumească.",
+  "clues": [
+    "Am locuit chiar în casa tiranului care pretindea a fi cel mai înalt stăpân.",
+    "Am văzut semnele arătate prin Moise și inima mea a crezut, în timp ce palatul a tăgăduit.",
+    "Am implorat milă pentru pruncul găsit în râu, ca alinare să vină prin acel copil.",
+    "Am respins falsa divinitate proclamată în jurul meu și m-am ținut cu tărie doar de Allah ca Domn al meu.",
+    "Am îndurat chinuri și amenințări decât să-mi renunț la credință.",
+    "M-am rugat: Doamne, zidește-mi lângă Tine o casă în Rai și mântuiește-mă de oamenii nedrepți."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cine sunt eu?",
+      "options": [
+        "Soția lui Imran",
+        "Soția lui Lut",
+        "Soția faraonului (Asiyah)",
+        "Soția lui Nuh",
+        "Soția lui Abu Lahab"
+      ],
+      "answer": "Soția faraonului (Asiyah)"
+    },
+    "trial": {
+      "label": "Proces / Eveniment",
+      "options": [
+        "A încălcat Sabatul pescuind și a fost pedepsit",
+        "Torturat pentru că a crezut în Allah în timp ce locuia în palatul faraonului",
+        "A strâns o comoară și a fost înghițită de pământ",
+        "A batjocorit construirea Arcei și s-a înecat",
+        "A cerut o masă pregătită din cer ca dovadă"
+      ],
+      "answer": "Torturat pentru că a crezut în Allah în timp ce locuia în palatul faraonului"
+    },
+    "location": {
+      "label": "Element cheie",
+      "options": [
+        "Arca construită pe munte",
+        "O casă în Paradis rugată lângă Allah",
+        "Focul a făcut răcoare și pace",
+        "Masa pregătită trimisă din ceruri",
+        "Vițelul de aur venerat în absență"
+      ],
+      "answer": "O casă în Paradis rugată lângă Allah"
+    },
+    "outcome": {
+      "label": "Rezultat",
+      "options": [
+        "Blestemat pe nume în Sura Al-Masad",
+        "Înecat în mare cu armata care îl urmărea",
+        "Transformați pentru încălcarea Sabatului",
+        "Pus de Allah ca exemplu pentru toți credincioșii",
+        "Transformat într-un idol venerat în afară de Allah"
+      ],
+      "answer": "Pus de Allah ca exemplu pentru toți credincioșii"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

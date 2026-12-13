@@ -1,0 +1,61 @@
+{
+  "title": "Isengesho ryo mu Ngoro y'Ubutegetsi bw'igitugu",
+  "intro": "Tekereza uri mu ngoro y’ubutegetsi busesuye, aho kwigomeka bisobanura iyicarubozo n’urupfu. Umuntu umwe w’indahemuka yishingikiriza mu ibanga, akikijwe n’ubutunzi, ubwibone, no kutizera ku mugaragaro, maze agatinyuka gusaba urugo rurenze kure ubwiza bw’isi.",
+  "clues": [
+    "Nabaga mu rugo rw'umunyagitugu wiyitaga umwami wo hejuru.",
+    "Nabonye ibimenyetso byagaragajwe binyuze kuri Musa, maze umutima wanjye uremera mu gihe ingoro yahakanaga.",
+    "Nasabye imbabazi umwana wabonetse mu ruzi, kugira ngo ihumure ribonerwe muri uwo mwana.",
+    "Nanze imana y'ikinyoma yavugwaga hafi yanjye, mfata Imana yonyine nk'Umwami wanjye.",
+    "Nahanganye n'imibabaro n'iterabwoba aho kwihakana ukwizera kwanjye.",
+    "Nasenze nti: Mwami wanjye, nyubakire inzu hafi yawe muri Paradizo, kandi unkize abantu b’abagiranabi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndi nde?",
+      "options": [
+        "Umugore wa Imran",
+        "Umugore wa Lut",
+        "Umugore wa Farawo (Asiya)",
+        "Umugore wa Nuh",
+        "Umugore wa Abu Lahab"
+      ],
+      "answer": "Umugore wa Farawo (Asiya)"
+    },
+    "trial": {
+      "label": "Urubanza / Igikorwa",
+      "options": [
+        "Yarenze ku Isabato aroba kandi yahanishijwe igihano",
+        "Yababajwe no kwizera Imana ubwo yabaga mu ngoro ya Farawo",
+        "Ubutunzi bwari bwarakubitswe maze bumirwa n'isi",
+        "Yashinyaguriye iyubakwa ry'Inkuge maze ararohama",
+        "Yasabye ameza aturutse mu ijuru nk'ikimenyetso"
+      ],
+      "answer": "Yababajwe no kwizera Imana ubwo yabaga mu ngoro ya Farawo"
+    },
+    "location": {
+      "label": "Ikintu cy'ingenzi",
+      "options": [
+        "Inkuge yubatswe ku musozi",
+        "Inzu iri muri Paradizo yasengerwaga hafi ya Allah",
+        "Umuriro watumye habaho gukonja no gutuza",
+        "Ameza yashyizwe hasi yoherejwe ava mu ijuru",
+        "Inyana y'izahabu yasengwaga idahari"
+      ],
+      "answer": "Inzu iri muri Paradizo yasengerwaga hafi ya Allah"
+    },
+    "outcome": {
+      "label": "Ibisubizo",
+      "options": [
+        "Izina ryavumwe muri Surah Al-Masad",
+        "Yarohamye mu nyanja hamwe n'ingabo zari zimukurikiye",
+        "Yahinduwe kubera kwica Isabato",
+        "Imana yashyizeho urugero ku bemera bose",
+        "Yahinduwe ikigirwamana gisengwa kitari Allah"
+      ],
+      "answer": "Imana yashyizeho urugero ku bemera bose"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

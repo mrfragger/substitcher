@@ -1,0 +1,61 @@
+{
+  "title": "Az ima a Zsarnokság Palotájából",
+  "intro": "Képzeld el magad egy abszolút hatalommal bíró palotában, ahol a dac kínzást és halált jelent. Gazdagsággal, arroganciával és nyílt hitetlenséggel körülvéve egy hűséges lélek szilárdan kitart titokban, és mer otthont kérni, messze a földi pompán túl.",
+  "clues": [
+    "Annak a zsarnoknak a házában éltem, aki a legfőbb úrnak vallotta magát.",
+    "Láttam a Mózes által mutatott jeleket, és a szívem hitt, míg a palota tagadott.",
+    "Irgalomért könyörögtem a folyóban talált csecsemőért, hogy vigasz jöhessen általa.",
+    "Elutasítottam a körülöttem hirdetett hamis istenséget, és egyedül Allahhoz ragaszkodtam Uramként.",
+    "Inkább kínzást és fenyegetéseket tűrtem el, mintsem hogy megtagadjam a hitemet.",
+    "Így imádkoztam: Uram, építs nekem házat a Paradicsomban, magad közelében, és ments meg az igazságtalan emberektől."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Imrán felesége",
+        "Lut felesége",
+        "A fáraó felesége (Ászija)",
+        "Nuh felesége",
+        "Abu Laháb felesége"
+      ],
+      "answer": "A fáraó felesége (Ászija)"
+    },
+    "trial": {
+      "label": "Próba / Esemény",
+      "options": [
+        "Megszegte a szombatot azzal, hogy halászott, és megbüntették",
+        "Megkínozták, mert hitt Allahban, miközben a fáraó palotájában élt",
+        "Kincset gyűjtött, és elnyelte a föld",
+        "Gúnyolta a bárka építését és vízbe fulladt",
+        "Bizonyítékként mennyből terített asztalt követelt"
+      ],
+      "answer": "Megkínozták, mert hitt Allahban, miközben a fáraó palotájában élt"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "A hegyen épült bárka",
+        "Egy ház a Paradicsomban, Allah közelében imádkozott",
+        "A tűz hűvös és békés volt",
+        "A mennyből küldött asztalterítés",
+        "Az aranyborjút távollétében imádták"
+      ],
+      "answer": "Egy ház a Paradicsomban, Allah közelében imádkozott"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Név szerint átkozott a Szúra Al-Maszadban",
+        "Tengerbe fulladva az üldöző sereggel",
+        "Átalakult a szombat megszegése miatt",
+        "Allah által példaként állítva minden hívő számára",
+        "Allah mellett imádott bálvánnyá vált"
+      ],
+      "answer": "Allah által példaként állítva minden hívő számára"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

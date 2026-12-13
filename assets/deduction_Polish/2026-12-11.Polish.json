@@ -1,0 +1,61 @@
+{
+  "title": "Cierpliwość zapamiętana w miłosierdziu",
+  "intro": "Wśród niezliczonych imion objawionych, jedna postać jaśnieje cicho, bez długiej historii i dramatycznych konfrontacji. Uhonorowana krótką, lecz mocną wzmianką obok innych niezłomnych sług, dusza ta jest wspominana za wytrwałość i prawość, a nie za cuda czy królestwa. Zadaniem jest odkrycie tożsamości zachowanej w cierpliwości i boskim miłosierdziu.",
+  "clues": [
+    "Wspomniano o mnie w Koranie tylko krótko, bez podania szczegółowej historii na mój temat.",
+    "Wspominają mnie razem z Ismailem i Idrisem w tym samym fragmencie.",
+    "Opisywano mnie jako osobę cierpliwą i wytrwałą.",
+    "Jestem zaliczany do sprawiedliwych sług Allaha.",
+    "Allah wspomina, że ​​zostałem dopuszczony do Jego łaski.",
+    "Moje imię oznacza „ten, który ma część lub odpowiedzialność”, a znany jestem jako Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Abu Lahab, przeciwnik",
+        "Qarun, bogaty samochwał",
+        "Haman Budowniczy",
+        "Prorok Dhul-Kifl",
+        "Namrud Tyran"
+      ],
+      "answer": "Prorok Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Prowadzenie armii przeciwko Talutowi w bitwie",
+        "Chwalony za cierpliwość i prawość, podobnie jak inni prorocy",
+        "Kłótnia z Ibrahimem o królewskość, życie i śmierć",
+        "Zostać połkniętym przez wielką rybę w morzu",
+        "Zbudowanie wysokiej wieży, aby spojrzeć w niebo"
+      ],
+      "answer": "Chwalony za cierpliwość i prawość, podobnie jak inni prorocy"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Armia słoni w Mekce",
+        "Jaskinia Śpiących",
+        "Morze rozstąpiło się przed Musą",
+        "Ogień przygotowany dla Ibrahima",
+        "Wspomniany obok Ismaila i Idrisa"
+      ],
+      "answer": "Wspomniany obok Ismaila i Idrisa"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Przeklęty ginącymi rękami i płomieniem",
+        "Dopuszczony do łaski Allaha wśród sprawiedliwych",
+        "Pochłonięty przez ziemię wraz ze skarbami",
+        "Utonął w morzu z gospodarzami",
+        "Zniszczony przez potężny wybuch z nieba"
+      ],
+      "answer": "Dopuszczony do łaski Allaha wśród sprawiedliwych"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

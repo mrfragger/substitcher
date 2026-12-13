@@ -1,0 +1,61 @@
+{
+  "title": "Te Inoi mai i roto i te Whare Ariki o te Tūkino",
+  "intro": "Whakaarohia koe i roto i tētahi whare rangatira o te mana tino kaha, ko te tikanga o te whakakeke ko te whakamamae me te mate. E karapotia ana e te taonga, te whakapehapeha, me te kore whakapono, kotahi te wairua pono e pupuri ana i te mea ngaro, e maia ana ki te tono mō tētahi kāinga kei tua atu i te ataahua o te ao.",
+  "clues": [
+    "I noho ahau i roto i te whare o te kaitukino i mea ko ia te ariki teitei rawa.",
+    "I kite ahau i ngā tohu i whakakitea mai i roto i a Mohi, ā i whakapono tōku ngākau, ko te whare ia i whakakahore.",
+    "I inoi ahau kia arohaina te pēpi i kitea i roto i te awa, kia puta mai te whakamarie mā roto i taua tamaiti.",
+    "I whakakahoretia e au te atuatanga rūpahu i kauwhautia i tōku taha, ā, i piri pono ahau ki a Allah anake hei Ariki mōku.",
+    "I whakamanawanui ahau i te whakamamae me ngā whakawehi, kaua ki te whakarērea taku whakapono.",
+    "I inoi ahau: E te Ariki, hanga he whare mōku ki tōu taha i Pararaiha, ā, whakaorangia ahau i te hunga kino."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Te wahine a Imran",
+        "Te wahine a Ruta",
+        "Te Wahine a Parao (Āhiah)",
+        "Te Wahine a Noa",
+        "Te Wahine a Abu Lahab"
+      ],
+      "answer": "Te Wahine a Parao (Āhiah)"
+    },
+    "trial": {
+      "label": "Whakamātautau / Takahanga",
+      "options": [
+        "I takahi i te Hāpati mā te hī ika, ā, i whiua",
+        "I whakamamaetia mō te whakapono ki a Allah i a ia e noho ana i te whare o Parao",
+        "Taonga i kohia, ā, i horomia e te whenua",
+        "I tawai ki te hanganga o te Āraka, ā, i toremitia",
+        "I tono kia horahia he tēpu i te rangi hei taunakitanga"
+      ],
+      "answer": "I whakamamaetia mō te whakapono ki a Allah i a ia e noho ana i te whare o Parao"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "Te Āraka i hangaia ki runga i te maunga",
+        "He whare i Pararaiha i inoihia kia tata ki a Allah",
+        "Nā te ahi i whakamatao, i rangimārie hoki",
+        "Ko te tēpu i horahia iho i te rangi",
+        "I karakiatia te kuao kau koura i te ngaro"
+      ],
+      "answer": "He whare i Pararaiha i inoihia kia tata ki a Allah"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I kanga te ingoa i roto i te Surah Al-Masad",
+        "I toremi ki te moana me te ope taua e whai ana",
+        "I whakaputa ketia mō te takahi i te Hāpati",
+        "I whakatakotoria e te Atua hei tauira mā te hunga whakapono katoa",
+        "I hurihia hei whakapakoko e karakiatia ana i tua atu i a Allah"
+      ],
+      "answer": "I whakatakotoria e te Atua hei tauira mā te hunga whakapono katoa"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

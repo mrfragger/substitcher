@@ -1,0 +1,61 @@
+{
+  "title": "Empewo Eyatwala Nkuba",
+  "intro": "Mu nsi ey’amaanyi amangi n’amalala agayoleddwa, eddoboozi ery’omu lyokka lyayita okusinza Omu yekka. Nga egaanibwa era ng’asekererwa abakulembeze ab’amaanyi, ffiga eno yayimirira nga nnywevu ng’ebire ebiddugavu bikuŋŋaana — naye ebire ebyo tebyalina kusaasira kwonna, enkomerero esalawo yokka.",
+  "clues": [
+    "Nnasindikibwa eri abantu ab’amaanyi era ab’amalala abaali basinza bakatonda ab’obulimba.",
+    "Nayita abantu bange okusinza Allah yekka n’okumusaba okusonyiyibwa.",
+    "Abantu bange bansekerera, nga bampita omusirusiru era omulimba, era ne basaba obukakafu bwange.",
+    "Nalangirira nti Allah ye Mujulirwa wange era ndi wa ddembe ku bye bamugattako.",
+    "Nagamba abantu bange nti tewali kabi kayinza kunkwatako okuggyako nga Allah akkiriza.",
+    "Nze n’abo abakkiriza wamu nange twalokolebwa olw’okusaasira, ate empewo ey’amaanyi etaliimu bimera n’esaanyaawo abeegaana."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nze Ani?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, Omuddu wa Allah",
+        "Nabbi Idris",
+        "Nabbi Al-Yasa'.",
+        "Nabbi Hud"
+      ],
+      "answer": "Nabbi Hud"
+    },
+    "trial": {
+      "label": "Okugezesebwa/Ekibaddewo",
+      "options": [
+        "Okuzimba Essanduuko okusobola okuwona Amataba Amanene",
+        "Okumira ekyennyanja ekinene mu nnyanja",
+        "Okuyita abantu ba ‘Ad okusinza Allah yekka n’okusuula ebifaananyi",
+        "Okusuulibwa mu muliro olw’okumenya ebifaananyi",
+        "Okuvvuunula ebirooto ng’asibiddwa e Misiri"
+      ],
+      "answer": "Okuyita abantu ba ‘Ad okusinza Allah yekka n’okusuula ebifaananyi"
+    },
+    "location": {
+      "label": "Ekintu Ekikulu",
+      "options": [
+        "Engamiya enkazi eyasindikibwa ng’akabonero akategeerekeka obulungi",
+        "Empewo ey’amaanyi etaliimu bimera okumala ekiro musanvu n’ennaku munaana",
+        "Ennyana ekoleddwa mu by’okwewunda ebya zaabu",
+        "Ebinyonyi nga bitisse amayinja ag’ebbumba erifumbiddwa",
+        "Amataba agaabikka ensi yonna"
+      ],
+      "answer": "Empewo ey’amaanyi etaliimu bimera okumala ekiro musanvu n’ennaku munaana"
+    },
+    "outcome": {
+      "label": "Ebivudemu",
+      "options": [
+        "Nze n’abakkiriza twalokoka olw’okusaasira ate ng’abantu bange basazeeko",
+        "Nafuulibwa enkima olw’okumenya Ssabbiiti",
+        "Nakwatibwa okubwatuka okw’amaanyi ku makya",
+        "Namira ensi n’eby’obugagga byange",
+        "Nabbira n’eggye lyange mu nnyanja"
+      ],
+      "answer": "Nze n’abakkiriza twalokoka olw’okusaasira ate ng’abantu bange basazeeko"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

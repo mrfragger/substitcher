@@ -1,0 +1,61 @@
+{
+  "title": "La flama encesa per l'orgull",
+  "intro": "Imagineu-vos estar tan a prop de la llum de la revelació que el parentiu us oferia un seient a primera fila, però triant l'orgull i la burla en comptes d'això. Aquesta és la història d'una figura la riquesa i l'estatus de la qual prometien protecció, però l'hostilitat de la qual envers la veritat segellava un destí immortalitzat en un capítol breu i penetrant.",
+  "clues": [
+    "Jo era un dels vincles de sang més propers al Missatger final, però vaig convertir-me en un dels enemics més ferotges.",
+    "Vaig fer servir les mans, la llengua i la riquesa per burlar-me, perjudicar i bloquejar la crida a Al·là.",
+    "Em van advertir que ni les meves riqueses ni el que guanyava em salvarien mai.",
+    "Estic emparellat en la ruïna amb el meu cònjuge, el portador de llenya que alimentava l'hostilitat.",
+    "Una sura sencera va ser revelada sobre mi, declarant que peririen a les meves mans.",
+    "Sóc conegut com el Pare de la Flama, destinat a un Foc ardent."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui sóc jo?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayyah ibn Khalaf",
+        "Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Fet notori",
+      "options": [
+        "Va liderar un exèrcit amb elefants contra la Kaaba",
+        "Va discutir amb Ibrahim sobre donar la vida i la mort",
+        "Es va oposar persistentment al profeta Mahoma, el va burlar i el va perjudicar",
+        "Va dormir en una cova durant segles per escapar de la persecució",
+        "Cases esculpides a les muntanyes d'Al-Hijr"
+      ],
+      "answer": "Es va oposar persistentment al profeta Mahoma, el va burlar i el va perjudicar"
+    },
+    "location": {
+      "label": "Element clau de la ruïna",
+      "options": [
+        "Un vedell d'or que va mugir",
+        "Un palau de vidre amb un terra llis",
+        "Una corda de fibra de palma retorçada",
+        "Un bastó que va obrir el mar",
+        "Una arca construïda sota instruccions divines"
+      ],
+      "answer": "Una corda de fibra de palma retorçada"
+    },
+    "outcome": {
+      "label": "Resultat diví",
+      "options": [
+        "Concedit un regne de vent, djins i ocells",
+        "Elevat viu als cels i honorat",
+        "Fet a dormir durant cent anys i després ressuscitat",
+        "Salvats amb els creients a bord de l'arca del diluvi",
+        "Condemnat a entrar en un Foc ardent, amb riquesa sense cap benefici"
+      ],
+      "answer": "Condemnat a entrar en un Foc ardent, amb riquesa sense cap benefici"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Əminliyə Doğru Yarışma",
+  "intro": "Siz hakimiyyətin sədaqət və tamaşa tələb etdiyi izdihamlı bir məhkəmədə dayanırsınız. Qarşınızda iki tərəf ictimai qarşıdurmaya hazırlaşır - bir tərəfdə lovğa bir hökmdarın hakimiyyəti, digər tərəfdə isə yalnız həqiqətlə silahlanmış Allahın tək qulu. Ətrafınızda məhkəmənin şərəfini müdafiə etmək üçün çağırılan məşhur ifaçılar toplaşır. Diqqətlə izləyin, çünki bir anda illüziya dağılacaq və əminlik onun yerini alacaq.",
+  "clues": [
+    "Biz öz ölkəmizdə illüziya bacarığımızla məşhur idik və böyük bir yarışa çağırılmışdıq.",
+    "Bütün insanların sərgimizi izləyə bilməsi üçün festival günü görüşmək barədə razılığa gəldik.",
+    "Biz iplərimizi və əsalarımızı yerə atdıq və onlar tamaşaçıların gözü qarşısında sürətlə hərəkət edirdilər.",
+    "Biz Musanın əsasının uydurduğumuz şeyləri udub həqiqəti üzə çıxardığını gördük.",
+    "Biz səcdəyə qapandıq və Musa və Harunun Rəbbinə iman gətirdik.",
+    "Hökmdar bizi əl-ayaqlarımızı kəsməklə və xurma gövdələrinə çarmıxa çəkməklə hədələdi, amma biz səbr etdik."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Fironun sehrbazları",
+        "Mağara Əhli",
+        "Fil xalqı",
+        "Ər-Rass sakinləri",
+        "Meşə Əhli"
+      ],
+      "answer": "Fironun sehrbazları"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Kəbəni dağıtmaq üçün fillərlə birlikdə yürüş etdi",
+        "Təqiblərdən qaçmaq üçün əsrlər boyu mağarada yatıb",
+        "Tədbiri rədd etdi və zəlzələ nəticəsində məhv oldu",
+        "Sübut olaraq göydən açılmış bir süfrə tələb etdi",
+        "Musanı sehrlə sınağa çəkdi və sonra Allaha iman gətirdi"
+      ],
+      "answer": "Musanı sehrlə sınağa çəkdi və sonra Allaha iman gətirdi"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Mağara və onun girişini qoruyan it",
+        "Allahdan bir möcüzə olaraq dişi dəvə",
+        "Hərəkət edən kimi görünən iplər və çubuqlar",
+        "Gil daşları daşıyan Əbabil quşları",
+        "Cənnətdən gələn yeməklərlə dolu süfrə"
+      ],
+      "answer": "Hərəkət edən kimi görünən iplər və çubuqlar"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Çarmıxa çəkilmə təhdidlərinə səbirlə inandı və dözdü",
+        "Nəsillər üçün bir əlamət olaraq yatmağa məhkum edildilər",
+        "Şənbə gününü pozduqları üçün meymuna çevrildilər",
+        "Möminləri təqib edərkən dənizdə boğuldular",
+        "Göydən gələn güclü bir partlayışla məhv edildi"
+      ],
+      "answer": "Çarmıxa çəkilmə təhdidlərinə səbirlə inandı və dözdü"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

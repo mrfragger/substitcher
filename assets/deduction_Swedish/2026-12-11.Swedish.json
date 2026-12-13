@@ -1,0 +1,61 @@
+{
+  "title": "Tålamodet ihågkommet i barmhärtighet",
+  "intro": "Bland otaliga namn som förts fram genom uppenbarelse, lyser en figur tyst utan en lång historia eller dramatisk konfrontation. Hedrad i ett kort men kraftfullt omnämnande tillsammans med andra ståndaktiga tjänare, är denna själ ihågkommen för uthållighet och rättfärdighet snarare än mirakel eller kungadömen. Uppgiften är att avslöja en identitet som bevaras i tålamod och gudomlig barmhärtighet.",
+  "clues": [
+    "Jag nämns bara kortfattat i Koranen, utan en lång detaljerad berättelse om mig.",
+    "Jag är ihågkommen tillsammans med Ismail och Idris i samma avsnitt.",
+    "Jag beskrivs som en av dem som var tålmodiga och uthålliga.",
+    "Jag räknas bland Allahs rättfärdiga tjänare.",
+    "Allah nämner att jag blev upptagen i Hans nåd.",
+    "Mitt namn betyder den med en del eller ett ansvar, och jag är känd som Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Abu Lahab, motståndaren",
+        "Qarun, den rike skrytsamme",
+        "Haman, byggaren",
+        "Profeten Dhul-Kifl",
+        "Namrud Tyrannen"
+      ],
+      "answer": "Profeten Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Test/Evenemang",
+      "options": [
+        "Att leda en armé mot Talut i strid",
+        "Prisad för tålamod och rättfärdighet tillsammans med andra profeter",
+        "Att argumentera med Ibrahim om kungadöme och liv och död",
+        "Att bli uppslukad av en stor fisk i havet",
+        "Bygga ett högt torn för att se upp mot himlen"
+      ],
+      "answer": "Prisad för tålamod och rättfärdighet tillsammans med andra profeter"
+    },
+    "location": {
+      "label": "Nyckelelement",
+      "options": [
+        "Elefantarmén i Mecka",
+        "De sovandes grotta",
+        "Havet delade sig för Musa",
+        "Elden förberedd för Ibrahim",
+        "Nämns tillsammans med Ismail och Idris"
+      ],
+      "answer": "Nämns tillsammans med Ismail och Idris"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Förbannad med förgängliga händer och lågor",
+        "Upptagen i Allahs nåd bland de rättfärdiga",
+        "Uppslukade av jorden med skatter",
+        "Drunknade i havet med värdar",
+        "Förstört av en mäktig explosion från himlen"
+      ],
+      "answer": "Upptagen i Allahs nåd bland de rättfärdiga"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

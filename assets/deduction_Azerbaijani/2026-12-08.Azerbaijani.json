@@ -1,0 +1,61 @@
+{
+  "title": "Zülm Sarayının İçindən Dua",
+  "intro": "Özünüzü mütləq güc sarayında təsəvvür edin, burada itaətsizlik işgəncə və ölüm deməkdir. Sərvət, təkəbbür və açıq inamsızlıqla əhatə olunmuş bir sadiq ruh sirrində möhkəm dayanır və dünyəvi əzəmətdən daha yüksək bir ev istəməyə cəsarət edir.",
+  "clues": [
+    "Mən ən yüksək ağa olduğunu iddia edən tiranın evində yaşayırdım.",
+    "Musanın göstərdiyi əlamətləri gördüm və ürəyim inandı, saray isə inkar etdi.",
+    "Çayda tapılan körpə üçün mərhəmət dilədim ki, o körpə vasitəsilə təsəlli tapılsın.",
+    "Ətrafımda elan edilən yalançı ilahiliyi rədd etdim və Rəbbim olaraq yalnız Allaha möhkəm bağlandım.",
+    "İmanımdan imtina etmək əvəzinə, əzab və təhdidlərə dözdüm.",
+    "Mən dua etdim: Ey Rəbbim, mənim üçün Öz yanında Cənnətdə bir ev tik və məni zalım tayfanın əlindən xilas et."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "İmranın həyat yoldaşı",
+        "Lutun arvadı",
+        "Fironun (Asiya) arvadı",
+        "Nuhun həyat yoldaşı",
+        "Əbu Ləhəbin həyat yoldaşı"
+      ],
+      "answer": "Fironun (Asiya) arvadı"
+    },
+    "trial": {
+      "label": "Sınaq / Tədbir",
+      "options": [
+        "Şənbə gününü balıq tutaraq pozdu və cəzalandırıldı",
+        "Fironun sarayında yaşayarkən Allaha inandığına görə işgəncə verildi",
+        "Xəzinə yığılıb yer üzünə uduldu",
+        "Gəminin tikilməsinə istehza etdi və boğuldu",
+        "Sübut olaraq göydən açılmış bir süfrə tələb etdi"
+      ],
+      "answer": "Fironun sarayında yaşayarkən Allaha inandığına görə işgəncə verildi"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Dağın üzərində gəmi tikildi",
+        "Cənnətdə Allahın yanında dua edilən bir ev",
+        "Atəş sərin və dinc etdi",
+        "Göydən göndərilən süfrə",
+        "Qızıl buzov yoxluqda ibadət edildi"
+      ],
+      "answer": "Cənnətdə Allahın yanında dua edilən bir ev"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Məsəd surəsində adı ilə lənətlənmiş",
+        "Təqib edən ordu ilə birlikdə dənizdə boğuldu",
+        "Şənbə gününü pozduğuna görə dəyişdirilib",
+        "Allah tərəfindən bütün möminlər üçün bir nümunə olaraq göstərilmişdir",
+        "Allahdan başqa ibadət edilən bir bütə çevrildi"
+      ],
+      "answer": "Allah tərəfindən bütün möminlər üçün bir nümunə olaraq göstərilmişdir"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Divu dārzu ieleja",
+  "intro": "Iedomājieties, ka ieejat ielejā, kas ir svētīta ar pārpilnību no visām pusēm, kur pārtika plūst bez grūtībām un pateicība ir vienīgā prasītā cena. Šis ir stāsts par pārtikušu kopienu, kurai kā dievišķās labvēlības zīmi doti divi sulīgi dārzi, tomēr to pārbauda nepateicība un novēršanās.",
+  "clues": [
+    "Mēs bijām kopiena, kurai mūsu mājvietā bija dota skaidra zīme.",
+    "Mēs dzīvojām starp diviem dārziem, vienu pa labi un otru pa kreisi.",
+    "Mums tika teikts ēst no mūsu Kunga sagādātā un būt Viņam pateicīgiem.",
+    "Mēs tikām svētīti ar labu zemi un Vispiedodošo Kungu.",
+    "Mēs novērsāmies, tāpēc dambja plūdi tika sūtīti pret mums.",
+    "Mūsu divus dārzus nomainīja dārzi, kuros auga rūgti augļi, tamariski un reti lotoskoki."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Junusa ļaudis",
+        "Tubbas iedzīvotāji",
+        "Ar-Rasa biedri",
+        "Sabas iedzīvotāji",
+        "Madjanas iedzīvotāji"
+      ],
+      "answer": "Sabas iedzīvotāji"
+    },
+    "trial": {
+      "label": "Izmēģinājums / pasākums",
+      "options": [
+        "Varenā zemestrīce, kas mūs pārņēma rītausmā",
+        "Pērkona dārdiens, kas mūs atstāja bez dzīvības mūsu mājās",
+        "Slīkšana jūrā, vajājot ticīgos",
+        "Uz mums krita cepta māla akmeņi",
+        "Dambja plūdi tika nosūtīti pēc pagrieziena prom"
+      ],
+      "answer": "Dambja plūdi tika nosūtīti pēc pagrieziena prom"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Divi dārzi labajā un kreisajā pusē",
+        "Koka šķirsts, kas celts dievišķā uzraudzībā",
+        "Augsti pīlāri, kuriem nav līdzvērtīgu zemju",
+        "Zelta teļš, kas bļāva",
+        "Kalnos izcirstas mājas"
+      ],
+      "answer": "Divi dārzi labajā un kreisajā pusē"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Mēs tikām pārvērsti par pērtiķiem par sabata pārkāpšanu",
+        "Mēs tikām izglābti, pāršķeļot jūru",
+        "Mūsu dārzus nomainīja rūgti augļi, tamariski un daži lotosa koki",
+        "Putnu armija apmētāja mūsu armiju ar akmeņiem",
+        "Mums daudzus gadus lika gulēt alā"
+      ],
+      "answer": "Mūsu dārzus nomainīja rūgti augļi, tamariski un daži lotosa koki"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

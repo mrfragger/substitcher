@@ -1,0 +1,61 @@
+{
+  "title": "İki Bağ Vadisi",
+  "intro": "Təsəvvür edin ki, hər tərəfi bolluqla dolu, ruzi çətinlik çəkmədən axıb gedən və tək qiymətin minnətdarlıq olduğu bir vadiyə girirsiniz. Bu, ilahi lütf əlaməti olaraq iki sulu bağça verilən, lakin nankorluq və üz döndərmə ilə sınanan firavan bir cəmiyyətin hekayəsidir.",
+  "clues": [
+    "Biz, yaşadığımız yerdə açıq-aydın bir nişanə verilmiş bir ümmət idik.",
+    "Biz iki bağın arasında yaşayırdıq, biri sağımızda, digəri isə solumuzda.",
+    "Bizə Rəbbimizin ruzisindən yeyib Ona şükür etməyimiz deyilmişdi.",
+    "Bizə gözəl bir diyar və çox bağışlayan bir Rəbb bəxş edilmişdi.",
+    "Biz üz döndərdik, ona görə də bəndin daşması bizə qarşı göndərildi.",
+    "İki bağçamızı acı meyvəli, yulğunlu və seyrək sidr ağaclı bağlarla əvəz etdik."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Yunus qövmü",
+        "Tubba xalqı",
+        "Ər-Rass səhabələri",
+        "Səba xalqı",
+        "Mədyən xalqı"
+      ],
+      "answer": "Səba xalqı"
+    },
+    "trial": {
+      "label": "Sınaq / Tədbir",
+      "options": [
+        "Sübh tezdən bizi bürüyən güclü zəlzələ",
+        "Bizi evlərimizdə cansız qoyan gurultulu partlayış",
+        "Möminləri təqib edərkən dənizdə boğulmaq",
+        "Bişmiş gil daşları üstümüzə yağdı",
+        "Bəndin daşqını üz döndərildikdən sonra göndərildi"
+      ],
+      "answer": "Bəndin daşqını üz döndərildikdən sonra göndərildi"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Sağda və solda iki bağ",
+        "İlahi nəzarət altında tikilmiş taxta sandıq",
+        "Torpaqlarda misilsiz uca sütunlar",
+        "Böyüyən qızıl buzov",
+        "Dağlara oyulmuş evlər"
+      ],
+      "answer": "Sağda və solda iki bağ"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Şənbə gününü pozduğumuz üçün meymuna çevrildik",
+        "Dənizin ayrılması ilə xilas olduq",
+        "Bağlarımız acı meyvələr, tamarisklər və bir neçə nilufər ağacı ilə əvəz olundu",
+        "Bir quş ordusu ordumuzu daşla vurdu",
+        "Biz illərdir mağarada yatmağa məcbur edildik"
+      ],
+      "answer": "Bağlarımız acı meyvələr, tamarisklər və bir neçə nilufər ağacı ilə əvəz olundu"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

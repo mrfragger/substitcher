@@ -1,0 +1,61 @@
+{
+  "title": "Tlhōlisano e Ileng ea Fetohela Kholisehong",
+  "intro": "U eme lekhotleng le tletseng batho moo matla a hlokang botšepehi le pono. Ka pel'a hao, mahlakore a mabeli a itokisetsa ntoa ea phatlalatsa - ka lehlakoreng le leng, bolaoli ba 'musi ea ithorisang, ka lehlakoreng le leng, mohlanka a le mong oa Allah ea hlometseng ka 'nete feela. U bokana ho uena baetsi ba tummeng, ba bitselitsoeng ho sireletsa tlhompho ea lekhotla. Shebella haufi-ufi, hobane ka motsotsoana o le mong, thetso e tla putlama 'me bonnete bo tla nka sebaka sa eona.",
+  "clues": [
+    "Re ne re tumme naheng ea habo rona ka bokhoni ba rona ba ho iqapela lintho tse fosahetseng 'me re ile ra bitsetsoa tlholisanong e kholo.",
+    "Re ile ra lumellana ka kopano ka letsatsi la mokete, e le hore batho bohle ba ka bona pontšo ea rona.",
+    "Re ile ra lahlela lithapo le melamu ea rona fatše, 'me tsa bonahala li tsamaea ka potlako ka pel'a mahlo a bashebelli.",
+    "Re ile ra shebella ha lere la Musa le ntse le metsa seo re neng re se qapile, le pepesa 'nete.",
+    "Re ile ra itihela fatše ka ho khumama 'me ra bolela tumelo ho Morena oa Musa le Harun.",
+    "Re ile ra tšosoa ke ’musi ka ho re khaola matsoho le maoto le ho thakhisoa likutung tsa palema, empa ra lula re tiile."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke mang?",
+      "options": [
+        "Baloi ba Faro",
+        "Batho ba Lehaheng",
+        "Batho ba Tlou",
+        "Baahi ba Ar-Rass",
+        "Metsoalle ea Moru"
+      ],
+      "answer": "Baloi ba Faro"
+    },
+    "trial": {
+      "label": "Nyeoe/Ketsahalo",
+      "options": [
+        "O ile a tsamaea le litlou ho ea timetsa Kaaba",
+        "A robala lehaheng ka makholo a lilemo ho baleha mahloriso",
+        "Ba ile ba hana tekanyo eo 'me ba timetsoa ke tšisinyeho ea lefatše",
+        "O ile a batla tafole e tolokiloeng leholimong e le bopaki",
+        "O ile a phephetsa Musa ka boloi eaba o lumela ho Allah"
+      ],
+      "answer": "O ile a phephetsa Moshe ka boloi eaba o lumela ho Allah"
+    },
+    "location": {
+      "label": "Karolo ea Bohlokoa",
+      "options": [
+        "Lehaha le ntja e lebelang monyako oa lona",
+        "Kamele e tšehali e le pontšo e tsoang ho Allah",
+        "Lithapo le mare tse neng li bonahala li sisinyeha",
+        "Linonyana tsa Ababil li jere majoe a letsopa",
+        "Tafole e nang le lijo tse tsoang leholimong"
+      ],
+      "answer": "Lithapo le mare tse neng li bonahala li sisinyeha"
+    },
+    "outcome": {
+      "label": "Sephetho",
+      "options": [
+        "O ile a lumela 'me a mamella litšokelo tsa ho thakhisoa ka mamello",
+        "Li ne li entsoe hore li robale e le pontšo bakeng sa meloko",
+        "Ba ile ba fetoloa litšoene ka lebaka la ho roba Sabatha",
+        "Ba ile ba khangoa ke metsi leoatleng ha ba ntse ba lelekisa balumeli",
+        "Ba ile ba timetsoa ke ho phatloha ho matla ho tsoang leholimong"
+      ],
+      "answer": "O ile a lumela 'me a mamella litšokelo tsa ho thakhisoa ka mamello"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

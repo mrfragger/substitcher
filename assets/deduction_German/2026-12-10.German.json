@@ -1,0 +1,61 @@
+{
+  "title": "Das Tal der zwei Gärten",
+  "intro": "Stellen Sie sich vor, Sie betreten ein Tal, das von Fülle umgeben ist, wo alles im Überfluss vorhanden ist und Dankbarkeit der einzige Preis ist. Dies ist die Geschichte einer wohlhabenden Gemeinschaft, der zwei üppige Gärten als Zeichen göttlicher Gunst geschenkt wurden, die aber durch Undankbarkeit und Abkehr von der Natur auf die Probe gestellt wird.",
+  "clues": [
+    "Wir waren eine Gemeinschaft, der in ihrem Wohnort ein klares Zeichen gegeben wurde.",
+    "Wir wohnten zwischen zwei Gärten, einem zu unserer Rechten und einem zu unserer Linken.",
+    "Uns wurde gesagt, wir sollen von der Versorgung unseres Herrn essen und ihm dankbar sein.",
+    "Wir wurden mit einem guten Land und einem allvergebenden Herrn gesegnet.",
+    "Wir haben uns abgewandt, und so wurde die Flutwelle des Staudamms gegen uns gerichtet.",
+    "Unsere beiden Gärten wurden durch Gärten mit Bitterfrüchten, Tamarisken und vereinzelten Lote-Bäumen ersetzt."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Das Volk von Yunus",
+        "Das Volk von Tubba",
+        "Die Gefährten von Ar-Rass",
+        "Die Menschen von Saba",
+        "Das Volk von Madyan"
+      ],
+      "answer": "Die Menschen von Saba"
+    },
+    "trial": {
+      "label": "Prüfung / Veranstaltung",
+      "options": [
+        "Das gewaltige Erdbeben, das uns im Morgengrauen erschütterte",
+        "Die donnernde Explosion, die uns leblos in unseren Häusern zurückließ",
+        "Ertrinken im Meer bei der Verfolgung der Gläubigen",
+        "Steine ​​aus gebranntem Lehm regneten auf uns herab.",
+        "Die Flut des Staudamms, die nach der Abwendung ausgelöst wurde"
+      ],
+      "answer": "Die Flut des Staudamms, die nach der Abwendung ausgelöst wurde"
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Die beiden Gärten rechts und links",
+        "Eine hölzerne Arche, erbaut unter göttlichem Schutz",
+        "Erhabene Säulen, die in der ganzen Welt ihresgleichen suchen",
+        "Ein goldenes Kalb, das muhte",
+        "In die Berge gehauene Häuser"
+      ],
+      "answer": "Die beiden Gärten rechts und links"
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Wir wurden in Affen verwandelt, weil wir den Sabbat gebrochen hatten.",
+        "Wir wurden durch die Teilung des Meeres gerettet.",
+        "Unsere Gärten wurden durch Bitterobst, Tamarisken und einige wenige Lote-Bäume ersetzt.",
+        "Ein Heer von Vögeln bewarf unser Heer mit Steinen",
+        "Wir mussten viele Jahre lang in einer Höhle schlafen."
+      ],
+      "answer": "Unsere Gärten wurden durch Bitterobst, Tamarisken und einige wenige Lote-Bäume ersetzt."
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

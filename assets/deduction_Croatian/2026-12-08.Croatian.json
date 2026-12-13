@@ -1,0 +1,61 @@
+{
+  "title": "Molitva iz Palače tiranije",
+  "intro": "Zamislite se u palači apsolutne moći, gdje prkos znači mučenje i smrt. Okružena bogatstvom, arogancijom i otvorenim nevjerovanjem, jedna vjerna duša čvrsto se drži u tajnosti i usuđuje se zatražiti dom daleko izvan svjetovnog sjaja.",
+  "clues": [
+    "Živio sam u samom kućanstvu tiranina koji je tvrdio da je najviši gospodar.",
+    "Vidio sam znakove koje je pokazao Musa, i moje srce je vjerovalo, dok je palača poricala.",
+    "Molio sam za milost za dojenče pronađeno u rijeci, da utjeha dođe kroz to dijete.",
+    "Odbacio sam lažno božanstvo koje se proglašavalo oko mene i čvrsto se držao jedinog Allaha kao svog Gospodara.",
+    "Radije sam podnio muke i prijetnje nego da se odreknem svoje vjere.",
+    "Molio sam se: \"Gospodaru moj, sagradi mi kuću blizu Sebe u Džennetu i spasi me od nepravednih ljudi.\""
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tko sam ja?",
+      "options": [
+        "Imranova supruga",
+        "Lutova žena",
+        "Faraonova žena (Asija)",
+        "Nuhova žena",
+        "Žena Ebu Lehaba"
+      ],
+      "answer": "Faraonova žena (Asija)"
+    },
+    "trial": {
+      "label": "Probno ispitivanje / Događaj",
+      "options": [
+        "Prekršio je subotu ribolovom i bio je kažnjen",
+        "Mučen zbog vjerovanja u Alaha dok je živio u faraonovoj palači",
+        "Zgomilao blago i progutala ga je zemlja",
+        "Ismijavao je gradnju Arke i utopio se",
+        "Zahtijevao je stol postavljen s neba kao dokaz"
+      ],
+      "answer": "Mučen zbog vjerovanja u Alaha dok je živio u faraonovoj palači"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Arka izgrađena na gori",
+        "Kuća u Džennetu za koju se moli blizu Allaha",
+        "Vatra je stvarala hladnoću i mir",
+        "Stol poslan s neba",
+        "Zlatno tele obožavano u odsutnosti"
+      ],
+      "answer": "Kuća u Džennetu za koju se moli blizu Allaha"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Proklet po imenu u suri El-Masad",
+        "Utopio se u moru s vojskom koja ga je progonila",
+        "Preobraženi zbog kršenja subote",
+        "Postavljen od Allaha kao primjer svim vjernicima",
+        "Pretvoren u idola kojeg obožavaju osim Allaha"
+      ],
+      "answer": "Postavljen od Allaha kao primjer svim vjernicima"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

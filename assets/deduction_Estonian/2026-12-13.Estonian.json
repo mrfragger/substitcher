@@ -1,0 +1,61 @@
+{
+  "title": "Uhkusest süüdatud leek",
+  "intro": "Kujutage ette, et olete ilmutuse valgusele nii lähedal, et sugulus pakub esireas kohta, kuid valite selle asemel uhkuse ja pilkamise. See on lugu tegelasest, kelle rikkus ja staatus lubasid kaitset, kuid kelle vaenulikkus tõe suhtes pitseeris saatuse, mis on jäädvustatud lühikeses ja läbinägelikus peatükis.",
+  "clues": [
+    "Mul olid viimase Sõnumitoojaga kõige lähedasemad veresidemed, kuid ometi sai minust üks ägedamaid vaenlasi.",
+    "Kasutasin oma käsi, keelt ja rikkust, et Allahi poole pöördumist pilgata, kahjustada ja blokeerida.",
+    "Mind hoiatati, et ei mu rikkus ega see, mida ma teenin, ei päästa mind kunagi.",
+    "Olen varemetes paaris oma abikaasaga, küttepuude vedajaga, kes õhutas vaenulikkust.",
+    "Minu kohta ilmutati terve suura, mis kuulutas, et mu käed peavad hukkuma.",
+    "Mind tuntakse Leegi Isana, kes on määratud lõõmavasse Tulesse."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayyah ibn Khalaf",
+        "Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Kurikuulus tegu",
+      "options": [
+        "Juhtis elevantidest koosnevat armeed Kaaba vastu",
+        "Vaidles Ibrahimiga elu ja surma andmise üle",
+        "Püsivalt vastustas, pilkas ja kahjustas prohvet Muhamedi",
+        "Magas sajandeid koopas, et tagakiusamise eest pääseda",
+        "Al-Hijri mägedesse raiutud majad"
+      ],
+      "answer": "Püsivalt vastustas, pilkas ja kahjustas prohvet Muhamedi"
+    },
+    "location": {
+      "label": "Hävingu põhielement",
+      "options": [
+        "Kuldvasikas, mis ammus",
+        "Klaasist palee sileda põrandaga",
+        "Keeratud palmikiududest köis",
+        "Personali, mis mere lahutas",
+        "Jumaliku juhise järgi ehitatud laev"
+      ],
+      "answer": "Keeratud palmikiust köis"
+    },
+    "outcome": {
+      "label": "Jumalik tulemus",
+      "options": [
+        "Antud tuule, džinnide ja lindude kuningriik",
+        "Taevasse üles tõstetud ja austatud",
+        "Magama pandi sajaks aastaks ja siis üles äratati",
+        "Päästetud koos usklikega laeval veeuputuse ajal",
+        "Hukkamõistetud astuma lõõmavasse tulle, rikkusest kasu pole"
+      ],
+      "answer": "Hukkamõistetud astuma lõõmavasse tulle, rikkusest kasu pole"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

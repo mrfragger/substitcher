@@ -1,0 +1,61 @@
+{
+  "title": "Ifufe nke Na-ebughị Mmiri ozuzo",
+  "intro": "N'ala nke nwere ike dị elu na nganga a kpụrụ akpụ, otu olu na-akpọ oku maka ife naanị otu onye ofufe. N'ịbụ onye ndị ndu dị ike jụrụ ma chịa ọchị, onye a guzosiri ike mgbe igwe ojii gbara ọchịchịrị na-ezukọta - mana igwe ojii ndị ahụ enweghị ebere, naanị njedebe dị mkpa.",
+  "clues": [
+    "E zigara m n'ebe ndị dị ike ma dị mpako nọ, bụ́ ndị na-efe chi ụgha.",
+    "Akpọrọ m ndị m ka ha fee Allah naanị ya ma rịọ Ya mgbaghara.",
+    "Ndị m na-akwa m emo, na-akpọ m onye nzuzu na onye ụgha, ma na-achọ ihe akaebe m.",
+    "Ekwupụtara m na Allah bụ Onyeàmà m, enweghịkwa m ihe ha na-akpakọrịta.",
+    "Agwara m ndị m na ihe ọjọọ ọ bụla agaghị eme m ma ọ bụrụ na Chineke enyeghị m ikike.",
+    "E ji ebere zọpụta mụ na ndị kwere na mụ onwe m, ebe oké ifufe na-enweghị ike bibiri ndị na-agọnarị."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ònye ka m bụ?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, onye ozi Allah",
+        "Onye Amụma Idris",
+        "Onye Amụma Al-Yasa'",
+        "Onye Amụma Hud"
+      ],
+      "answer": "Onye Amụma Hud"
+    },
+    "trial": {
+      "label": "Nnwale/Ihe Omume",
+      "options": [
+        "Iwuli Ụgbọ ahụ iji lanarị Oké Iju Mmiri ahụ",
+        "Ịla azụ̀ dị ukwuu n'oké osimiri n'iyi",
+        "Ịkpọ ndị 'Ad ka ha fee Allah naanị ya ma hapụ arụsị",
+        "Ịtụba n'ime ọkụ maka imebi arụsị",
+        "Ịkọwa nrọ mgbe a tụrụ ya mkpọrọ n'Ijipt"
+      ],
+      "answer": "Ịkpọ ndị 'Ad ka ha fee Allah naanị ya ma hapụ arụsị"
+    },
+    "location": {
+      "label": "Isi Ihe",
+      "options": [
+        "E zigara nne kamel dị ka ihe ịrịba ama doro anya",
+        "Ifufe dị ike nke na-enweghị ihe ubi ruo abalị asaa na ụbọchị asatọ",
+        "Nwa ehi e ji ihe ịchọ mma ọlaedo kpụọ",
+        "Nnụnụ ndị na-ebu nkume ụrọ e ji ụrọ mee",
+        "Iju mmiri nke kpuchiri ụwa dum"
+      ],
+      "answer": "Ifufe dị ike nke na-enweghị ihe ubi ruo abalị asaa na ụbọchị asatọ"
+    },
+    "outcome": {
+      "label": "Nsonaazụ",
+      "options": [
+        "E ji ebere zọpụta mụ na ndị kwere ekwe ebe e bibiri ndị m",
+        "A gbanwere m ka m bụrụ enwe maka imebi iwu ụbọchị izu ike",
+        "Oké ifufe jidere m n'isi ụtụtụ",
+        "Ala loda m na akụ̀ m",
+        "E riri m na ndị agha m n'oké osimiri"
+      ],
+      "answer": "E ji ebere zọpụta mụ na ndị kwere ekwe ebe e bibiri ndị m"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

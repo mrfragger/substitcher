@@ -1,0 +1,61 @@
+{
+  "title": "Kantrybė prisimenama su gailestingumu",
+  "intro": "Tarp nesuskaičiuojamų vardų, perteiktų apreiškime, viena figūra tyliai šviečia be ilgos istorijos ar dramatiškų konfrontacijų. Pagerbta trumpu, bet įtaigiu paminėjimu kartu su kitais ištikimais tarnais, ši siela prisimenama dėl ištvermės ir teisumo, o ne dėl stebuklų ar karalysčių. Užduotis – atskleisti tapatybę, išsaugotą kantrybėje ir dieviškoje gailestingybėje.",
+  "clues": [
+    "Korane esu paminėtas tik trumpai, be ilgos ir išsamios istorijos apie mane.",
+    "Esu prisimenamas kartu su Ismailu ir Idrisu toje pačioje ištraukoje.",
+    "Esu apibūdinamas kaip vienas iš tų, kurie buvo kantrūs ir ištvermingi.",
+    "Esu priskirtas prie teisiųjų Alacho tarnų.",
+    "Alachas mini, kad buvau priimtas į Jo malonę.",
+    "Mano vardas reiškia tą, kuris turi dalį ar atsakomybę, ir aš esu žinomas kaip Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Abu Lahabas, priešininkas",
+        "Karunas, turtingas gyrūnas",
+        "Hamanas Statytojas",
+        "Pranašas Dhul-Kifl",
+        "Namrudas Tironas"
+      ],
+      "answer": "Pranašas Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Vadovaujant armijai mūšyje prieš Talutą",
+        "Kartu su kitais pranašais giriamas už kantrybę ir teisumą",
+        "Ginčas su Ibrahimu apie karalystę, gyvenimą ir mirtį",
+        "Būti prarytam didelės žuvies jūroje",
+        "Pastatydamas aukštą bokštą, kad pažvelgtum į dangų"
+      ],
+      "answer": "Kartu su kitais pranašais giriamas už kantrybę ir teisumą"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Dramblių armija Mekoje",
+        "Miegančiųjų ola",
+        "Jūra prasiskyrė prieš Musą",
+        "Ibrahimui paruošta ugnis",
+        "Minimas kartu su Ismailu ir Idrisu"
+      ],
+      "answer": "Minimas kartu su Ismailu ir Idrisu"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Prakeiktas žūstančiomis rankomis ir liepsna",
+        "Įleistas į Alacho malonę tarp teisiųjų",
+        "Praryta žemės lobių",
+        "Nuskendo jūroje su šeimininkais",
+        "Sunaikintas galingo smūgio iš dangaus"
+      ],
+      "answer": "Įleistas į Alacho malonę tarp teisiųjų"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

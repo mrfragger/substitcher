@@ -1,0 +1,61 @@
+{
+  "title": "Tålmodigheden husket i barmhjertighed",
+  "intro": "Blandt utallige navne, der er blevet båret gennem åbenbaring, skinner én figur stille uden en lang historie eller dramatisk konfrontation. Denne sjæl, der hædres i en kort, men kraftfuld omtale sammen med andre standhaftige tjenere, huskes for udholdenhed og retfærdighed snarere end mirakler eller kongeriger. Opgaven er at afdække en identitet, der er bevaret i tålmodighed og guddommelig barmhjertighed.",
+  "clues": [
+    "Jeg er kun nævnt kort i Koranen, uden en lang detaljeret historie om mig.",
+    "Jeg huskes sammen med Ismail og Idris i samme passage.",
+    "Jeg beskrives som en af ​​dem, der var tålmodige og udholdende.",
+    "Jeg regnes blandt Allahs retfærdige tjenere.",
+    "Allah nævner, at jeg blev optaget i Hans nåde.",
+    "Mit navn betyder den med en del eller et ansvar, og jeg er kendt som Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Abu Lahab, modstanderen",
+        "Qarun den velhavende praler",
+        "Haman, Bygmestren",
+        "Profeten Dhul-Kifl",
+        "Namrud Tyrannen"
+      ],
+      "answer": "Profeten Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Prøve/begivenhed",
+      "options": [
+        "Leder en hær mod Talut i kamp",
+        "Rost for tålmodighed og retfærdighed sammen med andre profeter",
+        "At diskutere med Ibrahim om kongedømme og liv og død",
+        "At blive slugt af en stor fisk i havet",
+        "Bygge et højt tårn for at se op mod himlen"
+      ],
+      "answer": "Rost for tålmodighed og retfærdighed sammen med andre profeter"
+    },
+    "location": {
+      "label": "Nøgleelement",
+      "options": [
+        "Elefanthæren i Mekka",
+        "De sovendes hule",
+        "Havet skilte sig for Musa",
+        "Ilden forberedt til Ibrahim",
+        "Nævnt sammen med Ismail og Idris"
+      ],
+      "answer": "Nævnt sammen med Ismail og Idris"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Forbandet med fortabte hænder og flammer",
+        "Optaget i Allahs nåde blandt de retfærdige",
+        "Opslugt af jorden med skatte",
+        "Druknet i havet med værter",
+        "Ødelagt af et voldsomt vindstød fra himlen"
+      ],
+      "answer": "Optaget i Allahs nåde blandt de retfærdige"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

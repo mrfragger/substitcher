@@ -1,0 +1,61 @@
+{
+  "title": "Kilpailu, joka johti tuomioon",
+  "intro": "Seisot täpötäydessä hovissa, jossa valta vaatii uskollisuutta ja spektaakkelia. Edessäsi kaksi osapuolta valmistautuu julkiseen yhteenottoon – toisella puolella kerskuvan hallitsijan auktoriteetti, toisella puolella Allahin yksinäinen palvelija, aseistautuneena vain totuudella. Ympärillesi kokoontuu kuuluisia esiintyjiä, jotka on kutsuttu puolustamaan hovin kunniaa. Seuraa tilannetta tarkasti, sillä yhdessä hetkessä illuusio romahtaa ja varmuus ottaa tilalle.",
+  "clues": [
+    "Meidät tunnettiin maassamme illuusiotaidoistamme ja meidät kutsuttiin suureen kilpailuun.",
+    "Sovimme tapaamisen juhlapäivänä, jotta kaikki pääsisivät näkemään esityksemme.",
+    "Heitimme köydet ja sauvat alas, ja ne näyttivät liikkuvan nopeasti katsojien silmien edessä.",
+    "Katselimme, kuinka Musan sauva nielaisi sepittelymme paljastaen totuuden.",
+    "Me lankesimme maahan ja julistimme uskovamme Musan ja Harunin Herraan.",
+    "Hallitsija uhkasi meitä käsien ja jalkojen katkaisemisella ja ristiinnaulitsemisella palmunrunkoihin, mutta me pysyimme lujina."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Faaraon taikurit",
+        "Luolan ihmiset",
+        "Norsun kansa",
+        "Ar-Rassin asukkaat",
+        "Metsän seuralaiset"
+      ],
+      "answer": "Faaraon taikurit"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Marssivat norsujen kanssa tuhoamaan Kaaban",
+        "Nukkui luolassa vuosisatoja paetakseen vainoa",
+        "Hylättiin toimenpide ja tuhoutui maanjäristyksessä",
+        "Vaati taivaasta katettua pöytää todisteeksi",
+        "Haastoi Musan noituudella ja uskoi sitten Allahiin"
+      ],
+      "answer": "Haastoi Musan noituudella ja uskoi sitten Allahiin"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Luola ja koira vartioi sen suuaukkoa",
+        "Naaraskameli merkkinä Allahilta",
+        "Köydet ja sauvat, jotka näyttivät liikkuvan",
+        "Ababilin linnut kantavat savikiviä",
+        "Pöytä katettu taivaallisella ruoalla"
+      ],
+      "answer": "Köydet ja sauvat, jotka näyttivät liikkuvan"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Uskoi ja kesti ristiinnaulitsemisen uhkaukset kärsivällisesti",
+        "Ne tehtiin nukkumaan merkkinä sukupolvien ajan",
+        "Muututtiin apinoiksi sapatin rikkomisesta",
+        "Hukkuivat mereen ajaessaan takaa uskovia",
+        "Tuhoutuivat mahtavan taivaalta tulleen räjähdyksen seurauksena"
+      ],
+      "answer": "Uskoi ja kesti ristiinnaulitsemisen uhkaukset kärsivällisesti"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

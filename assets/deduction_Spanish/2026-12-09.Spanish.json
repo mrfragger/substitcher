@@ -1,0 +1,61 @@
+{
+  "title": "La contienda que se convirtió en convicción",
+  "intro": "Te encuentras en una corte abarrotada donde el poder exige lealtad y espectáculo. Ante ti, dos bandos se preparan para un enfrentamiento público: por un lado, la autoridad de un gobernante jactancioso; por el otro, un solitario siervo de Alá armado únicamente con la verdad. A tu alrededor se congregan artistas célebres, convocados para defender el honor de la corte. Observa con atención, pues en un instante la ilusión se desvanecerá y la certeza tomará su lugar.",
+  "clues": [
+    "Éramos famosos en nuestra tierra por nuestra habilidad en el arte de la ilusión y fuimos convocados para un gran concurso.",
+    "Acordamos reunirnos en un día de festival para que todos pudieran presenciar nuestra exhibición.",
+    "Lanzamos nuestras cuerdas y bastones, y parecieron moverse rápidamente ante los ojos de los espectadores.",
+    "Observamos cómo el personal de Musa se tragaba lo que habíamos inventado, dejando al descubierto la verdad.",
+    "Nos postramos y declaramos nuestra fe en el Señor de Musa y Harun.",
+    "El gobernante nos amenazó con cortarnos las manos y los pies y crucificarnos en troncos de palmera, pero nos mantuvimos firmes."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "Los magos del faraón",
+        "La gente de la cueva",
+        "El pueblo del elefante",
+        "Los habitantes de Ar-Rass",
+        "Los Compañeros del Bosque"
+      ],
+      "answer": "Los magos del faraón"
+    },
+    "trial": {
+      "label": "Prueba/Evento",
+      "options": [
+        "Marcharon con elefantes para destruir la Kaaba.",
+        "Durmió en una cueva durante siglos para escapar de la persecución.",
+        "Rechazaron la medida y fueron destruidos por el terremoto.",
+        "Exigió una mesa puesta desde el cielo como prueba.",
+        "Desafió a Musa con hechicería y luego creyó en Alá."
+      ],
+      "answer": "Desafió a Musa con hechicería y luego creyó en Alá."
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "Una cueva y un perro custodiando su entrada.",
+        "Una camella como señal de Alá",
+        "Cuerdas y bastones que parecían moverse",
+        "Aves de Ababil transportando piedras de arcilla",
+        "Una mesa repleta de manjares celestiales"
+      ],
+      "answer": "Cuerdas y bastones que parecían moverse"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Creyó y soportó con paciencia las amenazas de crucifixión.",
+        "Fueron obligados a dormir como señal para las generaciones venideras.",
+        "Se convirtieron en monos por quebrantar el sábado.",
+        "Se ahogaron en el mar mientras perseguían a los creyentes.",
+        "Fueron destruidos por una poderosa explosión del cielo."
+      ],
+      "answer": "Creyó y soportó con paciencia las amenazas de crucifixión."
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

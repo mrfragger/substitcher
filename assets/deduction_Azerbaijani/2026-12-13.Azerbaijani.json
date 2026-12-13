@@ -1,0 +1,61 @@
+{
+  "title": "Qürurun Yandırdığı Alov",
+  "intro": "Təsəvvür edin ki, qohumluq ön sırada yer təklif edirdi, amma bunun əvəzinə qürur və istehzanı seçirdi. Bu, sərvəti və statusu qorunma vəd edən, lakin həqiqətə qarşı düşmənçiliyi qısa, kəskin bir fəsildə əbədiləşdirilmiş bir taleyi möhürləyən bir şəxsiyyətin hekayəsidir.",
+  "clues": [
+    "Mən son Elçi ilə ən yaxın qan qohumluğuna malik idim, amma ən qatı düşmənlərdən birinə çevrildim.",
+    "Əllərimdən, dilimdən və var-dövlətimdən istifadə edərək Allaha dəvəti lağa qoydum, zərər verdim və qarşısını aldım.",
+    "Mənə xəbərdarlıq edildi ki, nə sərvətim, nə də qazandığım pul məni xilas edə bilməz.",
+    "Mən düşmənçiliyi qızışdıran odun daşıyan həyat yoldaşımla birlikdə məhv olmuşam.",
+    "Mənim haqqımda bütöv bir surə nazil oldu və əllərimə həlak olmağı əmr etdi.",
+    "Mən alovlu bir atəşə məhkum olan Alov Atası kimi tanınıram."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Vəlid ibn əl-Muğirə",
+        "Ütbə ibn Rəbiə",
+        "Üməyyə ibn Xələf",
+        "Əbu Cəhil",
+        "Əbu Ləhəb"
+      ],
+      "answer": "Əbu Ləhəb"
+    },
+    "trial": {
+      "label": "Bədnam Əməl",
+      "options": [
+        "Kəbəyə qarşı fillərlə bir orduya rəhbərlik etdi",
+        "İbrahimlə ölüm və həyat vermək barədə mübahisə etdi",
+        "Məhəmməd peyğəmbərə qarşı israrla müqavimət göstərmiş, onu lağa qoymuş və ona zərər vermişdir.",
+        "Təqiblərdən qaçmaq üçün əsrlər boyu mağarada yatıb",
+        "Əl-Hicr dağlarında oyulmuş evlər"
+      ],
+      "answer": "Məhəmməd peyğəmbərə qarşı israrla müqavimət göstərmiş, onu lağa qoymuş və ona zərər vermişdir."
+    },
+    "location": {
+      "label": "Xarabalığın əsas elementi",
+      "options": [
+        "Böyüyən qızıl buzov",
+        "Hamar döşəməli şüşə saray",
+        "Bükülmüş xurma lifindən bir ip",
+        "Dənizi iki yerə bölən bir əsa",
+        "İlahi göstərişlə tikilmiş bir gəmi"
+      ],
+      "answer": "Bükülmüş xurma lifindən bir ip"
+    },
+    "outcome": {
+      "label": "İlahi Nəticə",
+      "options": [
+        "Külək, cin və quşlar səltənəti bəxş edildi",
+        "Göylərə diri-diri qaldırıldı və şərəfləndirildi",
+        "Yüz il yuxuya gedildi, sonra dirildi",
+        "Daşqından xilas olan möminlərlə birlikdə gəmidə",
+        "Heç bir faydası olmayan sərvətlə alovlanan oda girməyə məhkumdurlar."
+      ],
+      "answer": "Heç bir faydası olmayan sərvətlə alovlanan oda girməyə məhkumdurlar."
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

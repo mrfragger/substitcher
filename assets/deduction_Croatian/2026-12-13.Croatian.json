@@ -1,0 +1,61 @@
+{
+  "title": "Plamen zapaljen ponosom",
+  "intro": "Zamislite da ste toliko blizu svjetlu otkrivenja da vam je srodstvo nudilo mjesto u prvom redu, a ipak ste umjesto toga odabrali ponos i ruganje. Ovo je priča o osobi čije je bogatstvo i status obećavalo zaštitu, ali čije je neprijateljstvo prema istini zapečatilo sudbinu ovjekovječenu u kratkom, prodornom poglavlju.",
+  "clues": [
+    "Bio sam u najbližoj krvnoj vezi s posljednjim Glasnikom, a ipak sam postao jedan od najžešćih neprijatelja.",
+    "Koristio sam svoje ruke, svoj jezik i svoje bogatstvo da ismijavam, nanosim štetu i blokiram poziv Allahu.",
+    "Upozorili su me da me ni moje bogatstvo ni ono što zaradim nikada neće spasiti.",
+    "U propasti sam sparen sa svojim suprugom, nosačem drva za ogrjev koji je potaknuo neprijateljstvo.",
+    "O meni je objavljena cijela sura koja proglašava propast mojim rukama.",
+    "Poznat sam kao Otac Plamena, predodređen za plamteću Vatru."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tko sam ja?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utba ibn Rabi'ah",
+        "Umaja ibn Halef",
+        "Ebu Džehl",
+        "Ebu Lehab"
+      ],
+      "answer": "Ebu Lehab"
+    },
+    "trial": {
+      "label": "Zloglasno djelo",
+      "options": [
+        "Predvodio je vojsku sa slonovima protiv Kabe",
+        "Svađao se s Ibrahimom o davanju života i smrti",
+        "Uporno se protivio, ismijavao i nanosio štetu proroku Muhammedu",
+        "Stoljećima je spavao u špilji kako bi izbjegao progon",
+        "Uklesane kuće u planinama kod Al-Hijra"
+      ],
+      "answer": "Uporno se protivio, ismijavao i nanosio štetu proroku Muhammedu"
+    },
+    "location": {
+      "label": "Ključni element propasti",
+      "options": [
+        "Zlatno tele koje je mukalo",
+        "Staklena palača s glatkim podom",
+        "Uže od uvijenih palminih vlakana",
+        "Štap koji je razdvojio more",
+        "Arka izgrađena po božanskim uputama"
+      ],
+      "answer": "Uže od uvijenih palminih vlakana"
+    },
+    "outcome": {
+      "label": "Božanski ishod",
+      "options": [
+        "Darovano kraljevstvo vjetra, džina i ptica",
+        "Živ uzdignut do neba i počašćen",
+        "Uspavan sto godina, a zatim uskrsnuo",
+        "Spašen s vjernicima na arci od potopa",
+        "Osuđen na ulazak u goruću vatru, bez bogatstva koje neće imati koristi."
+      ],
+      "answer": "Osuđen na ulazak u goruću vatru, bez bogatstva koje neće imati koristi."
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

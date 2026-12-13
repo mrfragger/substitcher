@@ -1,0 +1,61 @@
+{
+  "title": "Losambo oyo euti na kati ya Palais de Tyrannie",
+  "intro": "Kanisá naino na kati ya ndako ya mokonzi oyo ezali na nguya mpenza, epai koboya koboya elimboli minyoko mpe liwa. Lokola ezingami na bozwi, lolendo, mpe kozanga kondima polele, molimo moko ya sembo esimbaka makasi na kobombana mpe ezali na mpiko ya kosenga ndako oyo eleki mosika nkembo ya mokili.",
+  "clues": [
+    "Nazalaki kofanda na ndako mpenza ya mobulu oyo azalaki koloba ete azali nkolo oyo aleki likoló.",
+    "Namonaki bilembo bimonisami na nzela ya Musa, mpe motema na ngai endimaki ntango ndako ya mokonzi ewanganaki.",
+    "Nabondelaki mawa mpo na bebe oyo azwamaki na ebale, ete libondisi ekoki koya na nzela ya mwana wana.",
+    "Naboyaki bonzambe ya lokuta oyo esakolamaki nzinganzinga na ngai mpe nasimbaki makasi na Allah se moko lokola Nkolo na ngai.",
+    "Nayikaki mpiko na minyoko mpe kobangisama na esika ya kotika kondima na ngai.",
+    "Nasambelaki: Nkolo na ngai, tongela ngai pene na Yo ndako na Paradis, mpe bikisa ngai na bato bazangi bosembo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nazali Nani?",
+      "options": [
+        "Mwasi ya Imran",
+        "Mwasi ya Luta",
+        "Mwasi ya Farao (Asiyah) .",
+        "Mwasi ya Nuh",
+        "Mwasi ya Abu Lahab"
+      ],
+      "answer": "Mwasi ya Farao (Asiyah) ."
+    },
+    "trial": {
+      "label": "Momekano / Likambo",
+      "options": [
+        "Abukaki Sabata na koboma mbisi mpe azwaki etumbu",
+        "Banyokolamaki mpo na kondima Allah tango azalaki kofanda na ndako ya mokonzi ya Faraon",
+        "Abombaki bomengo mpe mabele emelaki ye",
+        "Asɛkaki kotonga Sanduku mpe ezindaki",
+        "Asɛngaki mesa oyo epalangani uta na likoló lokola elembeteli"
+      ],
+      "answer": "Banyokolamaki mpo na kondima Allah tango azalaki kofanda na ndako ya mokonzi ya Faraon"
+    },
+    "location": {
+      "label": "Elemento ya ntina",
+      "options": [
+        "Sanduku etongamaki likolo ya ngomba",
+        "Ndako moko na Paradis basambelaki pene na Allah",
+        "Mɔtɔ yango esalaki malili mpe kimya",
+        "Mesa oyo epalangani etindamaki na nse uta na likoló",
+        "Mwana ya ngɔmbɛ ya wolo azalaki kosambela ntango azalaki te"
+      ],
+      "answer": "Ndako moko na Paradis basambelaki pene na Allah"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Alakelami mabe na nkombo na Surah Al-Masad",
+        "Azindaki na mbu elongo na basoda oyo bazalaki kolanda ye",
+        "Babongwanaki mpo abukaki Sabata",
+        "Epesameli na Allah lokola ndakisa mpo na bandimi banso",
+        "Ebongwanaki ekeko oyo basambelaka longola Allah"
+      ],
+      "answer": "Epesameli na Allah lokola ndakisa mpo na bandimi banso"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

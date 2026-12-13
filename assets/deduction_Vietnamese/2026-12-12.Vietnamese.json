@@ -1,0 +1,61 @@
+{
+  "title": "Cơn gió không mang theo mưa",
+  "intro": "Trong một vùng đất của sức mạnh to lớn và niềm kiêu hãnh được khắc ghi, một tiếng nói đơn độc kêu gọi sự tôn thờ chỉ một mình Người. Bị những nhà lãnh đạo quyền lực từ chối và chế giễu, nhân vật này vẫn đứng vững khi những đám mây đen kéo đến — nhưng những đám mây ấy không mang đến lòng thương xót, chỉ mang đến một kết cục dứt khoát.",
+  "clues": [
+    "Tôi được phái đến một dân tộc hùng mạnh và kiêu ngạo, những người thờ cúng các thần giả.",
+    "Tôi kêu gọi người dân của mình chỉ thờ phượng Allah và cầu xin sự tha thứ từ Ngài.",
+    "Người dân của tôi chế nhạo tôi, gọi tôi là kẻ ngốc và kẻ nói dối, và đòi tôi chứng minh.",
+    "Tôi tuyên bố rằng Allah là chứng nhân của tôi và tôi không bị ràng buộc bởi bất cứ điều gì họ gán cho Ngài.",
+    "Tôi đã nói với người dân của mình rằng không điều gì có thể làm hại tôi nếu không có sự cho phép của Allah.",
+    "Tôi và những người cùng tin với tôi đã được cứu rỗi bởi lòng thương xót, trong khi một cơn gió dữ dội, khô cằn đã tiêu diệt những kẻ chối bỏ."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tôi là ai?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, người tôi tớ của Allah",
+        "Tiên tri Idris",
+        "Tiên tri Al-Yasa'",
+        "Tiên tri Hud"
+      ],
+      "answer": "Tiên tri Hud"
+    },
+    "trial": {
+      "label": "Thử nghiệm/Sự kiện",
+      "options": [
+        "Xây dựng con tàu Noah để sống sót qua trận Đại hồng thủy",
+        "Bị một con cá lớn nuốt chửng dưới biển",
+        "Kêu gọi người dân 'Ad chỉ thờ phượng Allah và từ bỏ thần tượng.",
+        "Bị ném vào lửa vì tội phá hủy tượng thần",
+        "Giải mã giấc mơ khi bị giam cầm ở Ai Cập"
+      ],
+      "answer": "Kêu gọi người dân 'Ad chỉ thờ phượng Allah và từ bỏ thần tượng."
+    },
+    "location": {
+      "label": "Yếu tố chính",
+      "options": [
+        "Một con lạc đà cái được gửi đến như một dấu hiệu rõ ràng.",
+        "Một cơn gió dữ dội, hoang vắng kéo dài bảy đêm tám ngày.",
+        "Một con bê được tạo hình từ đồ trang sức bằng vàng.",
+        "Chim mang theo những viên đá bằng đất nung",
+        "Một trận lụt bao phủ toàn bộ trái đất."
+      ],
+      "answer": "Một cơn gió dữ dội, hoang vắng kéo dài bảy đêm tám ngày."
+    },
+    "outcome": {
+      "label": "Kết quả",
+      "options": [
+        "Tôi và những người tin Chúa đã được cứu rỗi nhờ lòng thương xót, trong khi dân tộc tôi thì bị diệt vong.",
+        "Tôi bị biến thành vượn vì tội vi phạm ngày Sa-bát.",
+        "Tôi bị một luồng gió mạnh cuốn đi lúc bình minh.",
+        "Tôi bị đất nuốt chửng cùng với kho báu của mình.",
+        "Tôi và toàn bộ quân đội của mình đã chết đuối dưới biển."
+      ],
+      "answer": "Tôi và những người tin Chúa đã được cứu rỗi nhờ lòng thương xót, trong khi dân tộc tôi thì bị diệt vong."
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

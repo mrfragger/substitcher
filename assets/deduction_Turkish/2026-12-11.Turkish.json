@@ -1,0 +1,61 @@
+{
+  "title": "Merhamette Hatırlanan Sabır",
+  "intro": "Vahiy yoluyla aktarılan sayısız isim arasında, uzun bir öyküye veya dramatik bir çatışmaya gerek kalmadan sessizce parlayan bir figür vardır. Diğer sadık kulların yanında kısa ama güçlü bir şekilde anılan bu ruh, mucizeler veya krallıklar yerine, dayanıklılığı ve doğruluğuyla hatırlanır. Görev, sabır ve ilahi merhamet içinde korunmuş bir kimliği ortaya çıkarmaktır.",
+  "clues": [
+    "Kur'an'da benden sadece kısaca bahsediliyor, hakkımda uzun ve detaylı bir hikaye anlatılmıyor.",
+    "Aynı pasajda İsmail ve İdris ile birlikte anılıyorum.",
+    "Sabırlı ve dayanıklı kişiler arasında olduğum söyleniyor.",
+    "Ben Allah'ın salih kullarından sayılırım.",
+    "Allah, benim kendi rahmetine kabul edildiğimi belirtmektedir.",
+    "Benim adım \"bir paya veya sorumluluğa sahip olan\" anlamına gelir ve ben Zül-Kifl olarak bilinirim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Muhalif Ebu Lahab",
+        "Zenginlikten Övünen Karun",
+        "İnşaatçı Haman",
+        "Peygamber Zül-Kifl",
+        "Tiran Namrud"
+      ],
+      "answer": "Peygamber Zül-Kifl"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "Talut'a karşı savaşta bir orduya önderlik etmek",
+        "Diğer peygamberlerle birlikte sabır ve doğruluklarıyla övüldüler.",
+        "İbrahim ile krallık, yaşam ve ölüm üzerine tartışmak",
+        "Denizde büyük bir balık tarafından yutulmak",
+        "Gökyüzünü seyretmek için yüksek bir kule inşa etmek"
+      ],
+      "answer": "Diğer peygamberlerle birlikte sabır ve doğruluklarıyla övüldüler."
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Mekke'deki fil ordusu",
+        "Uyuyanların Mağarası",
+        "Deniz Musa için yarıldı.",
+        "İbrahim için hazırlanan ateş",
+        "İsmail ve İdris ile birlikte anıldı."
+      ],
+      "answer": "İsmail ve İdris ile birlikte anıldı."
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Yok olmaya mahkum eller ve alevlerle lanetlenmiş",
+        "Salihler arasında Allah'ın rahmetine kabul edilmişlerdir.",
+        "Hazinelerle dolu toprak tarafından yutuldu",
+        "Ev sahipleriyle birlikte denizde boğuldu",
+        "Gökyüzünden gelen müthiş bir patlamayla yok edildi."
+      ],
+      "answer": "Salihler arasında Allah'ın rahmetine kabul edilmişlerdir."
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

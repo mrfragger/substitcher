@@ -1,0 +1,61 @@
+{
+  "title": "Cuộc tranh luận dẫn đến kết án",
+  "intro": "Bạn đang đứng giữa một sân đấu đông đúc, nơi quyền lực đòi hỏi lòng trung thành và sự phô trương. Trước mặt bạn, hai phe đang chuẩn bị cho một cuộc đối đầu công khai — một bên là quyền lực của một kẻ cai trị kiêu ngạo, bên kia là một người tôi tớ đơn độc của Allah, chỉ được trang bị bằng chân lý. Xung quanh bạn là những nghệ sĩ nổi tiếng, được triệu tập để bảo vệ danh dự của triều đình. Hãy quan sát kỹ, vì chỉ trong một khoảnh khắc, ảo ảnh sẽ sụp đổ và sự thật sẽ thay thế nó.",
+  "clues": [
+    "Chúng tôi nổi tiếng ở quê nhà về tài năng ảo thuật và đã được triệu tập tham gia một cuộc thi lớn.",
+    "Chúng tôi đã thống nhất gặp nhau vào một ngày lễ hội để mọi người có thể chứng kiến ​​màn trình diễn của chúng tôi.",
+    "Chúng tôi ném dây thừng và gậy xuống, và chúng dường như di chuyển nhanh chóng trước mắt những người xem.",
+    "Chúng tôi đã chứng kiến ​​nhân viên của Musa tin vào những gì chúng tôi bịa đặt, qua đó phơi bày sự thật.",
+    "Chúng tôi phủ phục và tuyên xưng đức tin vào Đức Chúa tể của Musa và Harun.",
+    "Chúng tôi bị nhà vua đe dọa sẽ chặt tay chân và đóng đinh trên thân cây cọ, nhưng chúng tôi vẫn kiên định."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tôi là ai?",
+      "options": [
+        "Các pháp sư của Pharaoh",
+        "Người dân hang động",
+        "Người dân của Voi",
+        "Cư dân của Ar-Rass",
+        "Những Người Bạn Đồng Hành của Rừng"
+      ],
+      "answer": "Các pháp sư của Pharaoh"
+    },
+    "trial": {
+      "label": "Thử nghiệm/Sự kiện",
+      "options": [
+        "Họ diễu hành cùng voi để phá hủy Kaaba.",
+        "Ngủ trong hang động hàng thế kỷ để trốn tránh sự đàn áp.",
+        "Họ bác bỏ biện pháp đó và bị phá hủy bởi động đất.",
+        "Đòi bằng chứng là một bàn tiệc thịnh soạn từ trên trời rơi xuống.",
+        "Ông ta thách thức Musa bằng phép thuật rồi sau đó tin vào Allah."
+      ],
+      "answer": "Ông ta thách thức Musa bằng phép thuật rồi sau đó tin vào Allah."
+    },
+    "location": {
+      "label": "Yếu tố chính",
+      "options": [
+        "Một hang động và một con chó canh giữ lối vào.",
+        "Con lạc đà cái là dấu hiệu từ Allah.",
+        "Dây thừng và gậy có vẻ như đang di chuyển",
+        "Những con chim Ababil mang theo những viên đá bằng đất sét",
+        "Một bàn ăn thịnh soạn với những món ăn ngon tuyệt vời."
+      ],
+      "answer": "Dây thừng và gậy có vẻ như đang di chuyển"
+    },
+    "outcome": {
+      "label": "Kết quả",
+      "options": [
+        "Tin tưởng và kiên nhẫn chịu đựng những lời đe dọa đóng đinh trên thập tự giá.",
+        "Họ bị buộc phải ngủ như một dấu hiệu cho các thế hệ mai sau.",
+        "Bị biến thành vượn vì tội vi phạm ngày Sa-bát.",
+        "Họ đã chết đuối trên biển khi đang truy đuổi những người tin đạo.",
+        "Chúng đã bị phá hủy bởi một vụ nổ mạnh từ trên trời."
+      ],
+      "answer": "Tin tưởng và kiên nhẫn chịu đựng những lời đe dọa đóng đinh trên thập tự giá."
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

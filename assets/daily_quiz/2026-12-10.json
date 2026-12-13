@@ -1,0 +1,830 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "جَمَاعَاتٌ بَشَرِيَّةٌ",
+        "nameEn": "Human groups and collectives",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "ٱلذُّكْرَانَ",
+            "en": "the males",
+            "ref": "26:165",
+            "verse": "أَتَأْتُونَ ٱلذُّكْرَانَ مِنَ ٱلْعَـٰلَمِينَ",
+            "verseEn": "Do you approach males among the worlds"
+          },
+          {
+            "ar": "أَهْلِى",
+            "en": "and my family",
+            "ref": "26:169",
+            "verse": "رَبِّ نَجِّنِى وَأَهْلِى مِمَّا يَعْمَلُونَ",
+            "verseEn": "My Lord, save me and my family from [the consequence of] what they do.\""
+          },
+          {
+            "ar": "ٱلْبَنَاتِ",
+            "en": "[the] daughters",
+            "ref": "37:153",
+            "verse": "أَصْطَفَى ٱلْبَنَاتِ عَلَى ٱلْبَنِينَ",
+            "verseEn": "Has He chosen daughters over sons?"
+          },
+          {
+            "ar": "ٱلْمَنصُورُونَ",
+            "en": "(would be) the victorious",
+            "ref": "37:172",
+            "verse": "إِنَّهُمْ لَهُمُ ٱلْمَنصُورُونَ",
+            "verseEn": "[That] indeed, they would be those given victory"
+          }
+        ]
+      },
+      {
+        "name": "الرَّسَالَةُ وَالتَّصْدِيقُ وَالتَّكْذِيبُ",
+        "nameEn": "Messengers, signs and responses to truth",
+        "color": "green",
+        "items": [
+          {
+            "ar": "رَسُولٌ",
+            "en": "a Messenger",
+            "ref": "26:178",
+            "verse": "إِنِّى لَكُمْ رَسُولٌ أَمِينٌۭ",
+            "verseEn": "Indeed, I am to you a trustworthy messenger."
+          },
+          {
+            "ar": "ٱلْكَٰذِبِينَ",
+            "en": "the liars",
+            "ref": "26:186",
+            "verse": "وَمَآ أَنتَ إِلَّا بَشَرٌۭ مِّثْلُنَا وَإِن نَّظُنُّكَ لَمِنَ ٱلْكَـٰذِبِينَ",
+            "verseEn": "You are but a man like ourselves, and indeed, we think you are among the liars."
+          },
+          {
+            "ar": "ءَايَةً",
+            "en": "a sign",
+            "ref": "26:197",
+            "verse": "أَوَلَمْ يَكُن لَّهُمْ ءَايَةً أَن يَعْلَمَهُۥ عُلَمَـٰٓؤُا۟ بَنِىٓ إِسْرَٰٓءِيلَ",
+            "verseEn": "And has it not been a sign to them that it is recognized by the scholars of the Children of Israel?"
+          },
+          {
+            "ar": "مُؤْمِنِينَ",
+            "en": "(be) believers",
+            "ref": "26:199",
+            "verse": "فَقَرَأَهُۥ عَلَيْهِم مَّا كَانُوا۟ بِهِۦ مُؤْمِنِينَ",
+            "verseEn": "And he had recited it to them [perfectly], they would [still] not have been believers in it."
+          }
+        ]
+      },
+      {
+        "name": "الظُّلْمُ وَوَعِيدُ الْعَذَابِ",
+        "nameEn": "Terms of wrongdoing and its promised punishment",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "مُفْسِدِينَ",
+            "en": "spreading corruption",
+            "ref": "26:183",
+            "verse": "وَلَا تَبْخَسُوا۟ ٱلنَّاسَ أَشْيَآءَهُمْ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+            "verseEn": "And do not deprive people of their due and do not commit abuse on earth, spreading corruption."
+          },
+          {
+            "ar": "ٱلْعَذَابَ",
+            "en": "the punishment",
+            "ref": "26:201",
+            "verse": "لَا يُؤْمِنُونَ بِهِۦ حَتَّىٰ يَرَوُا۟ ٱلْعَذَابَ ٱلْأَلِيمَ",
+            "verseEn": "They will not believe in it until they see the painful punishment."
+          },
+          {
+            "ar": "يُوعَدُونَ",
+            "en": "promised",
+            "ref": "26:206",
+            "verse": "ثُمَّ جَآءَهُم مَّا كَانُوا۟ يُوعَدُونَ",
+            "verseEn": "And then there came to them that which they were promised?"
+          },
+          {
+            "ar": "ظَٰلِمِينَ",
+            "en": "unjust",
+            "ref": "26:209",
+            "verse": "ذِكْرَىٰ وَمَا كُنَّا ظَـٰلِمِينَ",
+            "verseEn": "As a reminder; and never have We been unjust."
+          }
+        ]
+      },
+      {
+        "name": "أَفْعَالٌ مُضَارِعَةٌ فِي الْقُرْآنِ",
+        "nameEn": "Verbs in the imperfect tense (المضارع) in the Qur'an",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "يَشْعُرُونَ",
+            "en": "perceive",
+            "ref": "26:202",
+            "verse": "فَيَأْتِيَهُم بَغْتَةًۭ وَهُمْ لَا يَشْعُرُونَ",
+            "verseEn": "And it will come to them suddenly while they perceive [it] not."
+          },
+          {
+            "ar": "يَسْتَعْجِلُونَ",
+            "en": "they wish to hasten",
+            "ref": "26:204",
+            "verse": "أَفَبِعَذَابِنَا يَسْتَعْجِلُونَ",
+            "verseEn": "So for Our punishment are they impatient?"
+          },
+          {
+            "ar": "تَنَزَّلُ",
+            "en": "They descend",
+            "ref": "26:222",
+            "verse": "تَنَزَّلُ عَلَىٰ كُلِّ أَفَّاكٍ أَثِيمٍۢ",
+            "verseEn": "They descend upon every sinful liar."
+          },
+          {
+            "ar": "أُنَبِّئُكُمْ",
+            "en": "I inform you",
+            "ref": "26:221",
+            "verse": "هَلْ أُنَبِّئُكُمْ عَلَىٰ مَن تَنَزَّلُ ٱلشَّيَـٰطِينُ",
+            "verseEn": "Shall I inform you upon whom the devils descend?"
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "جهر",
+    "display": "جَهَرَ",
+    "hint": "Making speech open and public rather than hidden",
+    "verseRef": "13:10",
+    "arabicVerse": "سَوَآءٌۭ مِّنكُم مَّنْ أَسَرَّ ٱلْقَوْلَ وَمَن جَهَرَ بِهِۦ وَمَنْ هُوَ مُسْتَخْفٍۭ بِٱلَّيْلِ وَسَارِبٌۢ بِٱلنَّهَارِ",
+    "verse": "13:10 - It is the same [to Him] concerning you whether one conceals [his] speech or publicizes it and whether one is hidden by night or conspicuous [among others] by day."
+  },
+  "scramble": {
+    "verseRef": "11:41",
+    "reference": "Surah Hud (11:41)",
+    "segments": [
+      "وقال اركبوا",
+      "فيها بسم الله",
+      "مجراها ومرساها",
+      "إن ربي",
+      "لغفور رحيم"
+    ],
+    "translations": [
+      "And he said Embark in it",
+      "in the name of Allah",
+      "(is) its course and its anchorage",
+      "Indeed my Lord",
+      "(is) certainly Oft-Forgiving Most Merciful"
+    ],
+    "hint": "Prophet Nuh's words when boarding the Ark invoking Allah's name",
+    "arabic": "۞ وَقَالَ ٱرْكَبُوا۟ فِيهَا بِسْمِ ٱللَّهِ مَجْر۪ىٰهَا وَمُرْسَىٰهَآ ۚ إِنَّ رَبِّى لَغَفُورٌۭ رَّحِيمٌۭ",
+    "words": [
+      "۞ وَقَالَ ٱرْكَبُوا۟ فِيهَا",
+      "بِسْمِ ٱللَّهِ",
+      "مَجْر۪ىٰهَا وَمُرْسَىٰهَآ ۚ",
+      "إِنَّ رَبِّى",
+      "لَغَفُورٌۭ رَّحِيمٌۭ"
+    ],
+    "verseEn": "And [Noah] said, \"Embark therein; in the name of Allāh [are] its course and its anchorage. Indeed, my Lord is Forgiving and Merciful.\""
+  },
+  "roothive": {
+    "center": "ا",
+    "outer": [
+      "و",
+      "ت",
+      "ي",
+      "م",
+      "س",
+      "ن"
+    ],
+    "root": {
+      "letters": "انس",
+      "display": "ا ن س",
+      "translit": "ʾ-n-s",
+      "meaning": "The core idea is warm familiarity and living together without fear. That is why it gives words for people as social beings and also for noticing a presence or seeking welcome before entering.",
+      "occurrences": 338,
+      "lemmaCount": 7
+    },
+    "words": [
+      {
+        "w": "اتم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَتَمَّ",
+            "gloss": "perfect",
+            "type": "verb",
+            "root": "تمم",
+            "count": 16,
+            "ref": "2:233",
+            "pos": 9,
+            "alt": [
+              "complete",
+              "completes"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اتي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "آتَى",
+            "gloss": "was given",
+            "type": "verb",
+            "root": "أتي",
+            "count": 271,
+            "ref": "2:136",
+            "pos": 16,
+            "alt": [
+              "is given",
+              "has been given"
+            ],
+            "form": 4
+          },
+          {
+            "lemma": "أَتَى",
+            "gloss": "comes",
+            "type": "verb",
+            "root": "أتي",
+            "count": 264,
+            "ref": "2:106",
+            "pos": 7,
+            "alt": [
+              "come",
+              "bring"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "آتِي",
+            "gloss": "come",
+            "type": "active participle",
+            "root": "أتي",
+            "count": 9,
+            "ref": "19:93",
+            "pos": 8,
+            "alt": [
+              "coming"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اسس",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَسَّسَ",
+            "gloss": "founded",
+            "type": "verb",
+            "root": "أسس",
+            "count": 3,
+            "ref": "9:108",
+            "pos": 6,
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "اسم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "اسْم",
+            "gloss": "name",
+            "type": "noun",
+            "root": "سمو",
+            "count": 39,
+            "ref": "5:4",
+            "pos": 23,
+            "alt": [
+              "names",
+              "name of allah"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "امن",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "آمَنَ",
+            "gloss": "believe",
+            "type": "verb",
+            "root": "أمن",
+            "count": 537,
+            "ref": "2:13",
+            "pos": 6,
+            "alt": [
+              "believed",
+              "believes"
+            ],
+            "form": 4
+          },
+          {
+            "lemma": "أَمِنَ",
+            "gloss": "entrusts",
+            "type": "verb",
+            "root": "أمن",
+            "count": 20,
+            "ref": "2:283",
+            "pos": 11,
+            "alt": [
+              "feel secure"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "آمِن",
+            "gloss": "secure",
+            "type": "active participle",
+            "root": "أمن",
+            "count": 16,
+            "ref": "2:126",
+            "pos": 8,
+            "alt": [
+              "safe",
+              "safely"
+            ]
+          },
+          {
+            "lemma": "أَمْن",
+            "gloss": "security",
+            "type": "noun",
+            "root": "أمن",
+            "count": 5,
+            "ref": "24:55",
+            "pos": 26
+          }
+        ]
+      },
+      {
+        "w": "امي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أُمِّيّ",
+            "gloss": "unlettered ones",
+            "type": "noun",
+            "root": "أمم",
+            "count": 6,
+            "ref": "2:78",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "انس",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "إِنس",
+            "gloss": "any man",
+            "type": "noun",
+            "root": "أنس",
+            "count": 18,
+            "ref": "55:39",
+            "pos": 6
+          },
+          {
+            "lemma": "آنَسَ",
+            "gloss": "saw",
+            "type": "verb",
+            "root": "أنس",
+            "count": 5,
+            "ref": "28:29",
+            "pos": 7,
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اوي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "آوَى",
+            "gloss": "took",
+            "type": "verb",
+            "root": "أوي",
+            "count": 9,
+            "ref": "12:69",
+            "pos": 5,
+            "form": 4
+          },
+          {
+            "lemma": "أَوَى",
+            "gloss": "could take refuge",
+            "type": "verb",
+            "root": "أوي",
+            "count": 5,
+            "ref": "11:80",
+            "pos": 8,
+            "alt": [
+              "retreated"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "مات",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "ماتَ",
+            "gloss": "die",
+            "type": "verb",
+            "root": "موت",
+            "count": 39,
+            "ref": "3:144",
+            "pos": 11,
+            "alt": [
+              "dies",
+              "died"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "ناس",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "ناس",
+            "gloss": "mankind",
+            "type": "noun",
+            "root": "أنس",
+            "count": 241,
+            "ref": "2:8",
+            "pos": 2,
+            "alt": [
+              "people",
+              "men"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اسوا",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَسْوَأ",
+            "gloss": "worst",
+            "type": "noun",
+            "root": "سوأ",
+            "count": 2,
+            "ref": "39:35",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "امات",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَماتَ",
+            "gloss": "causes death",
+            "type": "verb",
+            "root": "موت",
+            "count": 21,
+            "ref": "53:44",
+            "pos": 3,
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "امام",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "إِمام",
+            "gloss": "leaders",
+            "type": "noun",
+            "root": "أمم",
+            "count": 12,
+            "ref": "2:124",
+            "pos": 11,
+            "alt": [
+              "leader",
+              "guide"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "امين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَمِين",
+            "gloss": "trustworthy",
+            "type": "adjective",
+            "root": "أمن",
+            "count": 14,
+            "ref": "7:68",
+            "pos": 7,
+            "alt": [
+              "trusted",
+              "secure"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "انسي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "إِنسِيّ",
+            "gloss": "human being",
+            "type": "noun",
+            "root": "أنس",
+            "count": 1,
+            "ref": "19:26",
+            "pos": 18
+          },
+          {
+            "lemma": "أَنسَى",
+            "gloss": "made them forget",
+            "type": "verb",
+            "root": "نسي",
+            "count": 7,
+            "ref": "2:106",
+            "pos": 6,
+            "alt": [
+              "cause it to be forgotten",
+              "causes you to forget"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "ايمن",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَيْمَن",
+            "gloss": "right",
+            "type": "adjective",
+            "root": "يمن",
+            "count": 3,
+            "ref": "19:52",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "سيما",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "سِيما",
+            "gloss": "marks",
+            "type": "noun",
+            "root": "سوم",
+            "count": 6,
+            "ref": "2:273",
+            "pos": 18,
+            "alt": [
+              "mark"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ماوي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَأْوَى",
+            "gloss": "abode",
+            "type": "noun",
+            "root": "أوي",
+            "count": 22,
+            "ref": "3:151",
+            "pos": 15,
+            "alt": [
+              "refuge"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ممات",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَمات",
+            "gloss": "dying",
+            "type": "noun",
+            "root": "موت",
+            "count": 3,
+            "ref": "6:162",
+            "pos": 6,
+            "alt": [
+              "death"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "منام",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَنام",
+            "gloss": "dream",
+            "type": "noun",
+            "root": "نوم",
+            "count": 4,
+            "ref": "8:43",
+            "pos": 5,
+            "alt": [
+              "sleep"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نايم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "نائِم",
+            "gloss": "asleep",
+            "type": "active participle",
+            "root": "نوم",
+            "count": 2,
+            "ref": "7:97",
+            "pos": 9,
+            "alt": [
+              "were asleep"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "استوي",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "اسْتَوَى",
+            "gloss": "equal",
+            "type": "verb",
+            "root": "سوي",
+            "count": 35,
+            "ref": "2:29",
+            "pos": 10,
+            "alt": [
+              "established",
+              "established himself"
+            ],
+            "form": 8
+          }
+        ]
+      },
+      {
+        "w": "امانت",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَمانَت",
+            "gloss": "trust",
+            "type": "noun",
+            "root": "أمن",
+            "count": 2,
+            "ref": "2:283",
+            "pos": 17
+          }
+        ]
+      },
+      {
+        "w": "امنيت",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أُمْنِيَّت",
+            "gloss": "wishful thinking",
+            "type": "noun",
+            "root": "مني",
+            "count": 6,
+            "ref": "2:78",
+            "pos": 7,
+            "alt": [
+              "desire"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "انسان",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "إِنسان",
+            "gloss": "people",
+            "type": "noun",
+            "root": "أنس",
+            "count": 71,
+            "ref": "2:60",
+            "pos": 17,
+            "alt": [
+              "man",
+              "human beings"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ايمان",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "إِيمان",
+            "gloss": "faith",
+            "type": "verbal noun",
+            "root": "أمن",
+            "count": 45,
+            "ref": "3:173",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "استياس",
+        "family": false,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "اسْتَيْأَسَ",
+            "gloss": "gave up hope",
+            "type": "verb",
+            "root": "يأس",
+            "count": 2,
+            "ref": "12:110",
+            "pos": 3,
+            "form": 10
+          }
+        ]
+      },
+      {
+        "w": "مستانس",
+        "family": true,
+        "points": 6,
+        "senses": [
+          {
+            "lemma": "مُسْتَأْنِس",
+            "gloss": "seeking to remain",
+            "type": "active participle",
+            "root": "أنس",
+            "count": 1,
+            "ref": "33:53",
+            "pos": 25
+          }
+        ]
+      }
+    ],
+    "otherFamily": [
+      {
+        "lemma": "تَسْتَأْنِسُ",
+        "gloss": "have asked permission",
+        "type": "verb",
+        "root": "أنس",
+        "count": 1,
+        "ref": "24:27",
+        "pos": 10,
+        "form": 10
+      }
+    ],
+    "maxScore": 65,
+    "featuredRoot": "أنس"
+  }
+}

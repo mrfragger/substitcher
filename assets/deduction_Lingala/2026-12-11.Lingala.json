@@ -1,0 +1,61 @@
+{
+  "title": "Motema molai oyo Ekanisami na Mawa",
+  "intro": "Kati na bankombo ebele oyo ememami na nzela ya emoniseli, elilingi moko engɛngaka na kimia kozanga lisolo molai to bokutani ya kokamwa. Lokola akumisami na mokuse kasi na nguya elongo na basaleli mosusu ya molende, molimo oyo ekanisami mpo na koyika mpiko mpe bosembo na esika ya makamwisi to makonzi. Mosala ezali ya kobimisa bomoto oyo ebatelami na motema molai mpe na ngolu ya bonzambe.",
+  "clues": [
+    "Nalobelami na Coran kaka na mokuse, kozanga lisolo molai ya bozindo na ntina na ngai.",
+    "Nakanisami elongo na Ismail mpe Idris na mokapo moko.",
+    "Nalobelami lokola nazalaki kati na baoyo bazalaki na motema molai mpe koyika mpiko.",
+    "Natangami na kati ya basali ya sembo ya Allah.",
+    "Allah alobeli ete nandimamaki na ngolu na Ye.",
+    "Nkombo na ngai elimboli oyo azali na eteni to mokumba, mpe eyebani na nkombo Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nazali Nani?",
+      "options": [
+        "Abu Lahab Motelemeli",
+        "Qarun Mokumisami ya Bozwi",
+        "Hamane Motongi",
+        "Mosakoli Dhul-Kifl",
+        "Namrud Mokonzi ya Mokonzi"
+      ],
+      "answer": "Mosakoli Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Momekano/Evenement",
+      "options": [
+        "Kokamba limpinga moko mpo na kobundisa Talut na etumba",
+        "Bakumisami mpo na motema molai mpe bosembo elongo na baninga basakoli",
+        "Koswana na Ibrahim mpo na bokonzi mpe bomoi mpe liwa",
+        "Komela mbisi monene na mbu",
+        "Kotonga linɔ́ngi molai mpo na kotala likoló"
+      ],
+      "answer": "Bakumisami mpo na motema molai mpe bosembo elongo na baninga basakoli"
+    },
+    "location": {
+      "label": "Elemento ya ntina",
+      "options": [
+        "Armée ya ba ngando na Makkah",
+        "Libulu ya bato oyo balali",
+        "Mbu ekabwanaki mpo na Musa",
+        "Mɔtɔ yango ebongisamaki mpo na Ibrahim",
+        "Alobelami pembeni ya Ismail mpe Idris"
+      ],
+      "answer": "Alobelami pembeni ya Ismail mpe Idris"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Alakelami mabe na maboko mpe na lolemo oyo ezali kobeba",
+        "Kondimama na ngolu ya Allah na kati ya bayengebene",
+        "Emelami na mabele na biloko ya motuya",
+        "Bazindaki na mbu elongo na bayambi",
+        "Ebebisamaki na mopɛpɛ makasi oyo eutaki na likoló"
+      ],
+      "answer": "Kondimama na ngolu ya Allah na kati ya bayengebene"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

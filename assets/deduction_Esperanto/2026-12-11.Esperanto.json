@@ -1,0 +1,61 @@
+{
+  "title": "La Pacienco Memorita en Kompato",
+  "intro": "Inter sennombraj nomoj portataj per revelacio, unu figuro brilas kviete sen longa rakonto aŭ drama konflikto. Honorata per mallonga sed potenca mencio kune kun aliaj firmaj servistoj, ĉi tiu animo estas memorata pro eltenivo kaj justeco prefere ol pro mirakloj aŭ regnoj. La tasko estas malkovri identecon konservitan en pacienco kaj dia kompato.",
+  "clues": [
+    "Mi estas menciita en la Korano nur mallonge, sen longa detala rakonto pri mi.",
+    "Mi estas memorata kune kun Ismail kaj Idris en la sama pasejo.",
+    "Mi estas priskribita kiel inter tiuj, kiuj estis paciencaj kaj eltenemaj.",
+    "Mi estas kalkulita inter la justaj servistoj de Alaho.",
+    "Alaho mencias, ke mi estis akceptita en Lian kompaton.",
+    "Mia nomo signifas tiun kun parto aŭ respondeco, kaj mi estas konata kiel Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kiu Mi Estas?",
+      "options": [
+        "Abu Lahab la Kontraŭulo",
+        "Qarun la Riĉa Fanfaronanto",
+        "Haman la Konstruanto",
+        "Profeto Dhul-Kifl",
+        "Namrud la Tirano"
+      ],
+      "answer": "Profeto Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Testo/Okazaĵo",
+      "options": [
+        "Gvidante armeon kontraŭ Talut en batalo",
+        "Laŭdata pro pacienco kaj justeco kune kun kunprofetoj",
+        "Kverelante kun Ibrahim pri reĝeco kaj vivo kaj morto",
+        "Estante englutita de granda fiŝo en la maro",
+        "Konstruante altan turon por rigardi la ĉielon"
+      ],
+      "answer": "Laŭdata pro pacienco kaj justeco kune kun kunprofetoj"
+    },
+    "location": {
+      "label": "Ŝlosila Elemento",
+      "options": [
+        "La elefanta armeo ĉe Mekao",
+        "La kaverno de la dormantoj",
+        "La maro disiĝis por Musa",
+        "La fajro preparita por Ibrahim",
+        "Menciita kune kun Ismail kaj Idris"
+      ],
+      "answer": "Menciita kune kun Ismail kaj Idris"
+    },
+    "outcome": {
+      "label": "Rezulto",
+      "options": [
+        "Malbenita per pereantaj manoj kaj flamo",
+        "Akceptita en la kompaton de Alaho inter la justuloj",
+        "Englutita de la tero kun trezoroj",
+        "Dronis en la maro kun gastigantoj",
+        "Detruita de potenca eksplodo el la ĉielo"
+      ],
+      "answer": "Akceptita en la kompaton de Alaho inter la justuloj"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

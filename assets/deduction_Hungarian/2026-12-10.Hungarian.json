@@ -1,0 +1,61 @@
+{
+  "title": "A Két Kert Völgye",
+  "intro": "Képzeljük el, hogy belépünk egy minden oldalról bőséggel áldott völgybe, ahol az ellátás nehézség nélkül áramlik, és a hála az egyetlen ár, amit kérnek. Ez egy virágzó közösség története, amely két buja kertet kapott az isteni kegyelem jeléül, mégis próbára teszi a hálátlanság és az elfordulás.",
+  "clues": [
+    "Egy olyan közösség voltunk, amelynek egyértelmű jelet adott a lakóhelyünkön.",
+    "Két kert között laktunk, az egyik jobbra, a másik balra.",
+    "Azt mondták nekünk, hogy együnk az Úr ajándékából, és legyünk hálásak Neki.",
+    "Jó földdel és egy rendkívül megbocsátó Úrral áldottak meg minket.",
+    "Elfordultunk, így a gát áradása ellenünk irányult.",
+    "Két kertünket keserű gyümölcsökkel, tamariszkuszokkal és ritkás lótuszfákkal teli kertekkel helyettesítettük."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Yunus népe",
+        "Tubba népe",
+        "Ar-Rass társai",
+        "Saba népe",
+        "Madyan népe"
+      ],
+      "answer": "Saba népe"
+    },
+    "trial": {
+      "label": "Próba / Esemény",
+      "options": [
+        "A hatalmas földrengés, amely hajnalban elfogott minket",
+        "A mennydörgő robbanás, amely élettelenné tett minket otthonainkban",
+        "A tengerben fulladva, miközben a hívőket üldözi",
+        "Égett agyag kövek hullottak ránk",
+        "A gát áradása elfordulás után történt"
+      ],
+      "answer": "A gát áradása elfordulás után történt"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "A két kert jobbra és balra",
+        "Egy fa bárka, amelyet isteni felügyelet alatt építettek",
+        "Magas oszlopok, melyeknek párja nincs a földeken",
+        "Egy aranyborjú, amely bőgött",
+        "Hegyekbe vájt házak"
+      ],
+      "answer": "A két kert jobbra és balra"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Majmokká változtunk, mert megszegtük a szombatot",
+        "A tenger kettéválása által mentettünk meg minket",
+        "Kertjeinket keserű gyümölcsök, tamariszkuszok és néhány lótuszfa váltotta fel",
+        "Madársereg dobálta meg kövekkel a seregünket",
+        "Sok éven át egy barlangban aludtunk"
+      ],
+      "answer": "Kertjeinket keserű gyümölcsök, tamariszkuszok és néhány lótuszfa váltotta fel"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

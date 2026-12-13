@@ -1,0 +1,61 @@
+{
+  "title": "Flamma Superbia Accensa",
+  "intro": "Finge te tam prope lucem revelationis esse ut cognatio locum in prima ordine offerret, tamen superbiam et derisum potius eligere. Haec est historia personae cuius divitiae et status tutelam pollicebantur, sed cuius inimicitia erga veritatem fatum brevi ac pertinaci capitulo immortalizatum obsignavit.",
+  "clues": [
+    "Inter vinculos sanguineos arctissimos Nuntio ultimo eram, attamen unus ex acerrimis hostibus factus sum.",
+    "Manus meas, linguam meam, et divitias meas ad irridendum, laedendum, et obstruendum vocationem ad Allah usus sum.",
+    "Monitus sum neque divitias meas neque quae meruit me umquam servaturum esse.",
+    "In ruina coniunctus sum cum coniuge meo, lignorum baiulo qui inimicitiam aluit.",
+    "Tota Surah de me revelata est, declarans peream manibus meis.",
+    "Pater Flammae notus sum, ad Ignem ardentem destinatus."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayyah ibn Khalaf",
+        "Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Factum Infame",
+      "options": [
+        "Exercitum cum elephantis contra Kaabam duxit",
+        "Cum Ibrahim de vita et morte tradenda disputavit.",
+        "Pertinaciter Prophetam Muhammadum oppugnavit, derisit, et laesit",
+        "In spelunca per saecula dormivit ut persecutionem vitaret",
+        "Domus sculptae in montibus apud Al-Hijr"
+      ],
+      "answer": "Pertinaciter Prophetam Muhammadum oppugnavit, derisit, et laesit"
+    },
+    "location": {
+      "label": "Elementum Clave Ruini",
+      "options": [
+        "Vitulus aureus qui mugivit",
+        "Palatium vitreum pavimento levi",
+        "Funis e fibra palmae tortae",
+        "Baculus qui mare divisit",
+        "Arca sub divina instructione constructa"
+      ],
+      "answer": "Funis e fibra palmae tortae"
+    },
+    "outcome": {
+      "label": "Exitus Divinum",
+      "options": [
+        "Regnum venti, jinn, et avium concessum",
+        "Vivus ad caelum evectus et honoratus",
+        "Ad somnum centum annos coactus, deinde resuscitatus",
+        "Servati cum fidelibus in arca a diluvio",
+        "Damnati ad ignem ardentem ingrediendum, cum divitiis nullius prodesse"
+      ],
+      "answer": "Damnati ad ignem ardentem ingrediendum, cum divitiis nullius prodesse"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

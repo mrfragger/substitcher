@@ -1,0 +1,61 @@
+{
+  "title": "Le concours qui a mené à la condamnation",
+  "intro": "Vous vous tenez dans une cour bondée où le pouvoir exige loyauté et spectacle. Devant vous, deux camps se préparent à un affrontement public : d'un côté, l'autorité d'un souverain arrogant, de l'autre, un serviteur solitaire d'Allah, armé de la seule vérité. Autour de vous se rassemblent des artistes renommés, convoqués pour défendre l'honneur de la cour. Observez attentivement, car en un instant, l'illusion s'effondrera et la certitude prendra sa place.",
+  "clues": [
+    "Nous étions réputés dans notre pays pour notre talent en matière d'illusion et nous fûmes convoqués pour un grand concours.",
+    "Nous avons convenu d'une réunion un jour de fête, afin que tout le monde puisse assister à notre exposition.",
+    "Nous avons jeté nos cordes et nos bâtons, et ils ont semblé se déplacer rapidement sous les yeux des spectateurs.",
+    "Nous avons vu le personnel de Musa avaler sans broncher nos mensonges, révélant ainsi la vérité.",
+    "Nous nous sommes prosternés et avons proclamé notre foi au Seigneur de Moïse et d'Aaron.",
+    "Le souverain nous a menacés de nous couper les mains et les pieds et de nous crucifier sur des troncs de palmiers, mais nous sommes restés fermes."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Les Magiciens du Pharaon",
+        "Le peuple de la caverne",
+        "Le peuple de l'éléphant",
+        "Les habitants d'Ar-Rass",
+        "Les Compagnons du Bois"
+      ],
+      "answer": "Les Magiciens du Pharaon"
+    },
+    "trial": {
+      "label": "Essai/Événement",
+      "options": [
+        "Ils ont marché avec des éléphants pour détruire la Kaaba",
+        "Il a dormi dans une grotte pendant des siècles pour échapper aux persécutions.",
+        "Ils ont rejeté la mesure et ont été détruits par le tremblement de terre.",
+        "Il a exigé une table dressée par le ciel comme preuve",
+        "Il a défié Moïse par la sorcellerie puis a cru en Allah"
+      ],
+      "answer": "Il a défié Moïse par la sorcellerie puis a cru en Allah"
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "Une grotte et un chien qui en garde l'entrée",
+        "Une chamelle comme signe d'Allah",
+        "Des cordes et des bâtons qui semblaient bouger",
+        "Oiseaux d'Ababil transportant des pierres d'argile",
+        "Une table garnie de mets célestes"
+      ],
+      "answer": "Des cordes et des bâtons qui semblaient bouger"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "Il a cru et enduré avec patience les menaces de crucifixion",
+        "Ils furent conçus pour dormir, signe pour des générations.",
+        "Ils furent transformés en singes pour avoir enfreint le sabbat.",
+        "Ils se sont noyés en mer en poursuivant les croyants.",
+        "Ont été détruits par une puissante explosion venue du ciel"
+      ],
+      "answer": "Il a cru et enduré avec patience les menaces de crucifixion"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

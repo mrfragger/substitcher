@@ -1,0 +1,61 @@
+{
+  "title": "Tuul, mis vihma ei kandnud",
+  "intro": "Kõrge jõu ja uhkusega maal kutsus üksildane hääl üles kummardama ühte ja sama. Võimsate juhtide poolt hüljatud ja pilgatud kuju seisis kindlalt, samal ajal kui kogunesid tumedad pilved – kuid need pilved ei kandnud halastust, vaid ainult otsustavat lõppu.",
+  "clues": [
+    "Mind saadeti vägeva ja ülbe rahva juurde, kes kummardasid valejumalaid.",
+    "Ma kutsusin oma rahvast üles kummardama üksnes Allahi ja otsima Temalt andestust.",
+    "Mu rahvas pilkas mind, nimetades mind rumalaks ja valetajaks ning nõudis minult tõendeid.",
+    "Ma kuulutasin, et Allah on minu tunnistaja ja ma olen vaba sellest, mida nad Temaga seostavad.",
+    "Ma ütlesin oma rahvale, et mind ei saa miski puudutada ilma Allahi loata.",
+    "Mina ja need, kes minuga koos uskusid, päästeti halastusest, aga tugev viljatuul hävitas salgajad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, Allahi teener",
+        "Prohvet Idris",
+        "Prohvet Al-Yasa",
+        "Prohvet Hud"
+      ],
+      "answer": "Prohvet Hud"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Laeva ehitamine, et see suure veeuputuse üle elaks",
+        "Meres suure kala poolt alla neelamine",
+        "Kutsudes 'Adi elanikke kummardama ainult Allahi ja hülgama ebajumalad",
+        "Tulle viskamine ebajumalate purustamise eest",
+        "Unenägude tõlgendamine Egiptuse vangistuses olles"
+      ],
+      "answer": "Kutsudes 'Adi elanikke kummardama ainult Allahi ja hülgama ebajumalad"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Selge märgina saadetud emane kaamel",
+        "Seitse ööd ja kaheksa päeva kestev äge viljatu tuul",
+        "Kullasehttest meisterdatud vasikas",
+        "Linnud kannavad küpsetatud savikive",
+        "Veeuputus, mis kattis kogu maa"
+      ],
+      "answer": "Seitse ööd ja kaheksa päeva kestev äge viljatu tuul"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Mina ja usklikud päästeti halastuse läbi, samal ajal kui minu rahvas lõigati ära",
+        "Mind muudeti ahviks hingamispäeva rikkumise pärast",
+        "Koidikul haaras mind võimas plahvatus",
+        "Maa neelas mind koos mu aaretega alla",
+        "Mind uppus koos oma armeega merre"
+      ],
+      "answer": "Mina ja usklikud päästeti halastuse läbi, samal ajal kui minu rahvas lõigati ära"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

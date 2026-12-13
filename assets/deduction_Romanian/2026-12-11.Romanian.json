@@ -1,0 +1,61 @@
+{
+  "title": "Răbdarea amintită în milă",
+  "intro": "Printre nenumăratele nume transmise prin revelație, o figură strălucește în liniște, fără o poveste lungă sau o confruntare dramatică. Onorat într-o mențiune scurtă, dar puternică, alături de alți slujitori statornici, acest suflet este amintit pentru rezistență și dreptate, mai degrabă decât pentru miracole sau regate. Sarcina este de a descoperi o identitate păstrată în răbdare și milă divină.",
+  "clues": [
+    "Sunt menționat în Coran doar pe scurt, fără o poveste lungă și detaliată despre mine.",
+    "Sunt amintit împreună cu Ismail și Idris în același pasaj.",
+    "Sunt descris ca fiind printre cei care au fost răbdători și perseverenți.",
+    "Sunt numărat printre slujitorii drepți ai lui Allah.",
+    "Allah menționează că am fost admis în mila Sa.",
+    "Numele meu înseamnă cel cu o parte sau responsabilitate și sunt cunoscut sub numele de Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cine sunt eu?",
+      "options": [
+        "Abu Lahab, adversarul",
+        "Qarun, lăudărosul bogat",
+        "Haman Constructorul",
+        "Profetul Dhul-Kifl",
+        "Namrud Tiranul"
+      ],
+      "answer": "Profetul Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Proces/Eveniment",
+      "options": [
+        "Conducând o armată împotriva lui Talut în luptă",
+        "Lăudat pentru răbdare și dreptate alături de alți profeți",
+        "Certând cu Ibrahim despre regalitate, viață și moarte",
+        "Fiind înghițit de un pește mare în mare",
+        "Construind un turn înalt ca să privești cerul"
+      ],
+      "answer": "Lăudat pentru răbdare și dreptate alături de alți profeți"
+    },
+    "location": {
+      "label": "Element cheie",
+      "options": [
+        "Armata de elefanți de la Mecca",
+        "Peștera celor adormiți",
+        "Marea s-a despărțit pentru Musa",
+        "Focul pregătit pentru Ibrahim",
+        "Menționat alături de Ismail și Idris"
+      ],
+      "answer": "Menționat alături de Ismail și Idris"
+    },
+    "outcome": {
+      "label": "Rezultat",
+      "options": [
+        "Blestemat cu mâini pieritoare și flăcări",
+        "Admiși în mila lui Allah printre cei drepți",
+        "Înghițit de pământ cu comori",
+        "Înecat în mare cu gazde",
+        "Distrus de o explozie puternică din cer"
+      ],
+      "answer": "Admiși în mila lui Allah printre cei drepți"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

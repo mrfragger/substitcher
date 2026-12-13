@@ -1,0 +1,61 @@
+{
+  "title": "Euririk ekarri ez zuen haizea",
+  "intro": "Indar izugarri eta harrotasun zizelkatuaren lurralde batean, ahots bakarti batek Bakarra gurtzera deitu zuen. Buruzagi boteretsuek arbuiatu eta iseka egin zioten, baina figura honek tinko eutsi zion hodei ilunak biltzen ziren bitartean — baina hodei horiek ez zuten errukirik ekarri, amaiera erabakigarria baizik.",
+  "clues": [
+    "Jainko faltsuak gurtzen zituen herri boteretsu eta harroputzengana bidali ninduten.",
+    "Nire herria Ala bakarrik gurtzera eta Hari barkamena eskatzera deitu nuen.",
+    "Nire jendeak iseka egin zidan, ergela eta gezurtia deituz, eta nire frogak eskatuz.",
+    "Ala nire lekuko dela adierazi nuen eta Harekin lotzen duten guztitik libre nagoela.",
+    "Nire jendeari esan nion ez zidala kalterik jasango Alaren baimenarekin ez bada.",
+    "Ni eta nirekin sinetsi zutenak errukiari esker salbatu ginen, baina haize antzu bortitz batek ukatzaileak suntsitu zituen."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, Alaren zerbitzaria",
+        "Idris profeta",
+        "Al-Yasa profeta",
+        "Hud profeta"
+      ],
+      "answer": "Hud profeta"
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Uholde Handia gainditzeko Arka eraikitzea",
+        "Itsasoko arrain handi batek irentsi izana",
+        "'Ad-eko jendeari Ala bakarrik gurtzera eta idoloak alde batera uztera deitzea",
+        "Idoloak hausteagatik sutara botatzea",
+        "Egiptoko espetxean ametsak interpretatzea"
+      ],
+      "answer": "'Ad-eko jendeari Ala bakarrik gurtzera eta idoloak alde batera uztera deitzea"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Gamelu eme bat seinale argi gisa bidalia",
+        "Zazpi gau eta zortzi egunez haize antzu bortitza",
+        "Urrezko bitxiekin egindako txahal bat",
+        "Buztin egosizko harriak daramatzaten hegaztiak",
+        "Lur osoa estali zuen uholde batek"
+      ],
+      "answer": "Zazpi gau eta zortzi egunez haize antzu bortitza"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Ni eta sinestunak errukiaren bidez salbatu ginen, nire herria kanporatua izan zen bitartean",
+        "Tximino bihurtu ninduten Sabbath hausteagatik",
+        "Egunsentian eztanda handi batek harrapatu ninduen",
+        "Lurrak irentsi ninduen nire altxorrekin batera",
+        "Nire armadarekin batera itsasoan ito nintzen"
+      ],
+      "answer": "Ni eta sinestunak errukiaren bidez salbatu ginen, nire herria kanporatua izan zen bitartean"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

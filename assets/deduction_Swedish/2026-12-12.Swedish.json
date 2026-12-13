@@ -1,0 +1,61 @@
+{
+  "title": "Vinden som inte bar regn",
+  "intro": "I ett land med mäktig styrka och uthuggen stolthet ropade en ensam röst till dyrkan av En enda. Förkastad och hånad av mäktiga ledare stod denna gestalt fast medan mörka moln samlades – men dessa moln bar ingen nåd, bara ett avgörande slut.",
+  "clues": [
+    "Jag sändes till ett mäktigt och arrogant folk som dyrkade falska gudar.",
+    "Jag uppmanade mitt folk att dyrka Allah allena och att söka förlåtelse från Honom.",
+    "Mitt folk hånade mig, kallade mig dåraktig och lögnare och krävde bevis från mig.",
+    "Jag förklarade att Allah är mitt vittne och att jag är fri från det de förknippar med Honom.",
+    "Jag sade till mitt folk att ingen skada kunde drabba mig utan Allahs tillåtelse.",
+    "Jag och de som trodde med mig blev frälsta genom barmhärtighet, medan en våldsam, ofruktbar vind förintade förnekarna."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, Allahs tjänare",
+        "Profeten Idris",
+        "Profeten Al-Yasa'",
+        "Profeten Hud"
+      ],
+      "answer": "Profeten Hud"
+    },
+    "trial": {
+      "label": "Test/Evenemang",
+      "options": [
+        "Bygga Arken för att överleva den stora översvämningen",
+        "Att bli uppslukad av en stor fisk i havet",
+        "Uppmanar folket i 'Ad att dyrka Allah allena och överge avgudar",
+        "Att bli kastad i eld för att ha brutit sönder avgudabilder",
+        "Att tolka drömmar medan man är fängslad i Egypten"
+      ],
+      "answer": "Uppmanar folket i 'Ad att dyrka Allah allena och överge avgudar"
+    },
+    "location": {
+      "label": "Nyckelelement",
+      "options": [
+        "En honkamel sänd som ett tydligt tecken",
+        "En våldsam, karg vind i sju nätter och åtta dagar",
+        "En kalv tillverkad av guldsmycken",
+        "Fåglar som bär stenar av bakad lera",
+        "En översvämning som täckte hela jorden"
+      ],
+      "answer": "En våldsam, karg vind i sju nätter och åtta dagar"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Jag och de troende blev frälsta genom barmhärtighet medan mitt folk blev utrotat",
+        "Jag förvandlades till apor för att jag bröt mot sabbaten",
+        "Jag greps av en mäktig vindpust i gryningen",
+        "Jag slukades av jorden med mina skatter",
+        "Jag drunknade med min armé i havet"
+      ],
+      "answer": "Jag och de troende blev frälsta genom barmhärtighet medan mitt folk blev utrotat"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Veter, ki ni prinesel dežja",
+  "intro": "V deželi izjemne moči in izklesanega ponosa je osamljen glas pozival k čaščenju Enega samega. Mogočni voditelji so to osebnost zavrnili in zasmehovali, vendar je neomajno stala, medtem ko so se zgrinjali temni oblaki – toda ti oblaki niso nosili usmiljenja, temveč le odločen cilj.",
+  "clues": [
+    "Poslan sem bil k mogočnemu in arogantnemu ljudstvu, ki je častilo lažne bogove.",
+    "Svoje ljudstvo sem pozval, naj časti samo Alaha in prosi za odpuščanje pri Njem.",
+    "Moji ljudje so se mi posmehovali, imeli so me za neumnega in lažnivca ter zahtevali moj dokaz.",
+    "Izjavil sem, da je Alah moja priča in da sem prost tega, kar mu pridružujejo.",
+    "Svojemu ljudstvu sem rekel, da se me ne more dotakniti nič hudega, razen z Alahovim dovoljenjem.",
+    "Jaz in tisti, ki so verjeli z menoj, smo bili rešeni po usmiljenju, medtem ko je silovit, neploden veter uničil zanikalce."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, Alahov služabnik",
+        "Prerok Idris",
+        "Prerok Al-Jasa",
+        "Prerok Hud"
+      ],
+      "answer": "Prerok Hud"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "Gradnja barke za preživetje velikega potopa",
+        "Biti pogoltnjen s strani velike ribe v morju",
+        "Poziv prebivalcem Ada, naj častijo samo Alaha in opustijo malike",
+        "Biti vržen v ogenj zaradi razbijanja idolov",
+        "Razlaga sanj med zaporniškim ujetništvom v Egiptu"
+      ],
+      "answer": "Poziv prebivalcem Ada, naj častijo samo Alaha in opustijo malike"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Kamela, poslana kot jasno znamenje",
+        "Silovit, neploden veter sedem noči in osem dni",
+        "Tele, izdelano iz zlatega nakita",
+        "Ptice, ki nosijo kamne iz žgane gline",
+        "Poplava, ki je prekrila vso zemljo"
+      ],
+      "answer": "Silovit, neploden veter sedem noči in osem dni"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Jaz in verniki smo bili rešeni po usmiljenju, medtem ko je bilo moje ljudstvo odrezano",
+        "Spremenili so me v opice, ker sem kršil soboto.",
+        "Ob zori me je zajel močan sunek",
+        "Zemlja me je pogoltnila z mojimi zakladi",
+        "Z mojo vojsko sem se utopil v morju"
+      ],
+      "answer": "Jaz in verniki smo bili rešeni po usmiljenju, medtem ko je bilo moje ljudstvo odrezano"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

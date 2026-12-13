@@ -1,0 +1,61 @@
+{
+  "title": "Y Weddi o fewn Palas y Tyranni",
+  "intro": "Dychmygwch eich hun y tu mewn i balas o rym llwyr, lle mae herfeiddiad yn golygu artaith a marwolaeth. Wedi'i amgylchynu gan gyfoeth, balchder, ac anghrediniaeth agored, mae un enaid ffyddlon yn sefyll yn gadarn yn y cyfrinach ac yn meiddio gofyn am gartref ymhell y tu hwnt i ogoniant bydol.",
+  "clues": [
+    "Roeddwn i'n byw yn nhŷ'r teyrn a honnodd ei fod yn arglwydd uchaf.",
+    "Gwelais yr arwyddion a ddangoswyd trwy Musa, a chredodd fy nghalon tra gwadodd y palas.",
+    "Plediais am drugaredd dros y baban a ddarganfuwyd yn yr afon, y byddai cysur yn dod trwy'r plentyn hwnnw.",
+    "Gwrthodais y duwdod ffug a gyhoeddwyd o'm cwmpas a glynu'n glynu wrth Allah yn unig fel fy Arglwydd.",
+    "Dioddefais boen a bygythiadau yn hytrach na gwrthod fy ffydd.",
+    "Gweddïais: Fy Arglwydd, adeilada i mi yn agos atat ti ym Mharadwys, ac achub fi rhag y bobl anghyfiawn."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Pwy ydw i?",
+      "options": [
+        "Gwraig Imran",
+        "Gwraig Lut",
+        "Gwraig y Pharo (Asiyah)",
+        "Gwraig Nuh",
+        "Gwraig Abu Lahab"
+      ],
+      "answer": "Gwraig y Pharo (Asiyah)"
+    },
+    "trial": {
+      "label": "Treial / Digwyddiad",
+      "options": [
+        "Torrodd y Saboth trwy bysgota a chafodd ei gosbi",
+        "Cafodd ei arteithio am gredu yn Allah tra'n byw ym mhalas y Pharo",
+        "Casglodd drysor a chafodd ei lyncu gan y ddaear",
+        "Gwnaeth watwar am adeiladu'r Arch a boddi",
+        "Gofynnodd am daflen o'r nefoedd fel prawf"
+      ],
+      "answer": "Cafodd ei arteithio am gredu yn Allah tra'n byw ym mhalas y Pharo"
+    },
+    "location": {
+      "label": "Elfen Allweddol",
+      "options": [
+        "Yr Arch a adeiladwyd ar y mynydd",
+        "Tŷ ym Mharadwys a weddïwyd amdano ger Allah",
+        "Gwnaeth y tân yn oer ac yn heddychlon",
+        "Y bwrdd a anfonwyd i lawr o'r nefoedd",
+        "Y llo aur a addolwyd yn absenoldeb"
+      ],
+      "answer": "Tŷ ym Mharadwys a weddïwyd amdano ger Allah"
+    },
+    "outcome": {
+      "label": "Canlyniad",
+      "options": [
+        "Melltigedig wrth enw yn Surah Al-Masad",
+        "Boddi yn y môr gyda'r fyddin oedd yn ei hymlid",
+        "Wedi'i drawsnewid am dorri'r Saboth",
+        "Wedi'i osod gan Allah fel esiampl i bob credadun",
+        "Wedi'i droi'n eilun a addolwyd heblaw Allah"
+      ],
+      "answer": "Wedi'i osod gan Allah fel esiampl i bob credadun"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

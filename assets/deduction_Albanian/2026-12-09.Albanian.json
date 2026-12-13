@@ -1,0 +1,61 @@
+{
+  "title": "Gara që u shndërrua në bindje",
+  "intro": "Ti qëndron në një oborr të mbushur me njerëz ku pushteti kërkon besnikëri dhe spektakël. Përpara teje, dy palë përgatiten për një përballje publike - nga njëra anë, autoriteti i një sundimtari mburravec, nga ana tjetër, një shërbëtor i vetmuar i Allahut i armatosur vetëm me të vërtetën. Rreth teje mblidhen artistë të famshëm, të thirrur për të mbrojtur nderin e oborrit. Vëzhgo nga afër, sepse në një moment të vetëm, iluzioni do të shembet dhe siguria do të zërë vendin e saj.",
+  "clues": [
+    "Ne ishim të njohur në tokën tonë për aftësitë tona në iluzione dhe na thirrën për një garë të madhe.",
+    "Ne ramë dakord të takoheshim një ditë feste, në mënyrë që të gjithë njerëzit të mund të shihnin shfaqjen tonë.",
+    "Ne hodhëm litarët dhe shkopinjtë tanë, dhe ato dukeshin sikur lëviznin me shpejtësi para syve të spektatorëve.",
+    "Ne pamë teksa shkopi i Musait përpinte atë që kishim sajuar, duke zbuluar të vërtetën.",
+    "Ne ramë në sexhde dhe shpallëm besimin në Zotin e Musait dhe Harunit.",
+    "Sundimtari na kërcënoi me prerjen e duarve dhe të këmbëve dhe me kryqëzimin mbi trungjet e palmave, megjithatë ne qëndruam të palëkundur."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kush jam unë?",
+      "options": [
+        "Magjistarët e Faraonit",
+        "Njerëzit e Shpellës",
+        "Njerëzit e Elefantit",
+        "Banorët e Ar-Rass",
+        "Shokët e Pyllit"
+      ],
+      "answer": "Magjistarët e Faraonit"
+    },
+    "trial": {
+      "label": "Provë/Ngjarje",
+      "options": [
+        "Marshoi me elefantë për të shkatërruar Qaben",
+        "Fjeti në një shpellë për shekuj me radhë për t'i shpëtuar persekutimit",
+        "E hodhën poshtë masën dhe u shkatërruan nga tërmeti",
+        "Kërkoi një tryezë të shtruar nga qielli si provë",
+        "E sfidoi Musain me magji dhe pastaj besoi në Allahun"
+      ],
+      "answer": "E sfidoi Musain me magji dhe pastaj besoi në Allahun"
+    },
+    "location": {
+      "label": "Elementi kyç",
+      "options": [
+        "Një shpellë dhe një qen që ruan hyrjen e saj",
+        "Një deve si shenjë nga Allahu",
+        "Litarë dhe shkopinj që dukeshin sikur lëviznin",
+        "Zogjtë e Ababilit që mbajnë gurë prej balte",
+        "Një tryezë e shtruar me ushqim nga qielli"
+      ],
+      "answer": "Litarë dhe shkopinj që dukeshin sikur lëviznin"
+    },
+    "outcome": {
+      "label": "Rezultati",
+      "options": [
+        "Besoi dhe duroi kërcënimet e kryqëzimit me durim",
+        "U bënë të flinin si një shenjë për breza me radhë",
+        "U shndërruan në majmunë për shkak se shkelën të Shabatit",
+        "U mbytën në det ndërsa ndiqnin besimtarët",
+        "U shkatërruan nga një shpërthim i fuqishëm nga qielli"
+      ],
+      "answer": "Besoi dhe duroi kërcënimet e kryqëzimit me durim"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

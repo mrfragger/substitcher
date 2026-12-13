@@ -1,0 +1,61 @@
+{
+  "title": "A competição que resultou em condenação",
+  "intro": "Você está em uma corte lotada, onde o poder exige lealdade e espetáculo. Diante de você, dois lados se preparam para um confronto público: de um lado, a autoridade de um governante arrogante; do outro, um servo solitário de Alá, armado apenas com a verdade. Ao seu redor, reúnem-se artistas renomados, convocados para defender a honra da corte. Observe atentamente, pois em um instante, a ilusão ruirá e a certeza tomará o seu lugar.",
+  "clues": [
+    "Éramos renomados em nossa terra por nossa habilidade em ilusionismo e fomos convocados para uma grande competição.",
+    "Combinamos de nos encontrar em um dia de festa, para que todos pudessem assistir à nossa apresentação.",
+    "Lançamos nossas cordas e bastões, e eles pareceram se mover rapidamente diante dos olhos dos espectadores.",
+    "Assistimos à equipe de Musa engolir o que havíamos inventado, expondo a verdade.",
+    "Nos prostramos e declaramos nossa fé no Senhor de Moisés e Aarão.",
+    "Fomos ameaçados pelo governante com o corte das mãos e dos pés e com a crucificação em troncos de palmeiras, mas permanecemos firmes."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "Os Magos do Faraó",
+        "O Povo da Caverna",
+        "O Povo do Elefante",
+        "Os habitantes de Ar-Rass",
+        "Os Companheiros da Floresta"
+      ],
+      "answer": "Os Magos do Faraó"
+    },
+    "trial": {
+      "label": "Teste/Evento",
+      "options": [
+        "Marcharam com elefantes para destruir a Caaba.",
+        "Dormiu em uma caverna durante séculos para escapar da perseguição.",
+        "Rejeitaram a medida e foram destruídos pelo terremoto.",
+        "Exigiu uma mesa posta dos céus como prova.",
+        "Desafiou Moisés com feitiçaria e depois acreditou em Alá."
+      ],
+      "answer": "Desafiou Moisés com feitiçaria e depois acreditou em Alá."
+    },
+    "location": {
+      "label": "Elemento chave",
+      "options": [
+        "Uma caverna e um cão guardando sua entrada.",
+        "Uma camela como sinal de Alá",
+        "Cordas e bastões que pareciam se mover",
+        "Pássaros de Ababil carregando pedras de argila",
+        "Uma mesa farta com comida dos céus"
+      ],
+      "answer": "Cordas e bastões que pareciam se mover"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Acreditava e suportava com paciência as ameaças de crucificação.",
+        "Foram feitos para dormir como um sinal para as gerações futuras.",
+        "Foram transformados em macacos por violarem o sábado.",
+        "Foram afogados no mar enquanto perseguiam os crentes.",
+        "Foram destruídos por uma poderosa explosão vinda do céu."
+      ],
+      "answer": "Acreditava e suportava com paciência as ameaças de crucificação."
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

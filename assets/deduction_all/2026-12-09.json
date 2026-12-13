@@ -1,0 +1,61 @@
+{
+  "title": "The Contest That Turned to Conviction",
+  "intro": "You stand in a crowded court where power demands loyalty and spectacle. Before you, two sides prepare for a public showdown — on one side, the authority of a boastful ruler, on the other, a lone servant of Allah armed only with truth. Around you gather celebrated performers, summoned to defend the honor of the court. Watch closely, for in a single moment, illusion will collapse and certainty will take its place.",
+  "clues": [
+    "We were renowned in our land for our skill in illusion and were summoned for a great contest.",
+    "We agreed upon a meeting on a day of festival, so all the people could witness our display.",
+    "We threw down our ropes and staffs, and they appeared to move swiftly before the eyes of the onlookers.",
+    "We watched as the staff of Musa swallowed up what we had fabricated, exposing the truth.",
+    "We fell down in prostration and declared belief in the Lord of Musa and Harun.",
+    "We were threatened by the ruler with cutting of hands and feet and crucifixion on trunks of palm, yet we remained steadfast."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Who Am I?",
+      "options": [
+        "The Magicians of Pharaoh",
+        "The People of the Cave",
+        "The People of the Elephant",
+        "The Dwellers of Ar-Rass",
+        "The Companions of the Wood"
+      ],
+      "answer": "The Magicians of Pharaoh"
+    },
+    "trial": {
+      "label": "Trial/Event",
+      "options": [
+        "Marched with elephants to destroy the Kaaba",
+        "Slept in a cave for centuries to escape persecution",
+        "Rejected the measure and were destroyed by earthquake",
+        "Demanded a table spread from heaven as proof",
+        "Challenged Musa with sorcery then believed in Allah"
+      ],
+      "answer": "Challenged Musa with sorcery then believed in Allah"
+    },
+    "location": {
+      "label": "Key Element",
+      "options": [
+        "A cave and a dog guarding its entrance",
+        "A she-camel as a sign from Allah",
+        "Ropes and staffs that appeared to move",
+        "Birds of Ababil carrying stones of clay",
+        "A table spread with food from heaven"
+      ],
+      "answer": "Ropes and staffs that appeared to move"
+    },
+    "outcome": {
+      "label": "Outcome",
+      "options": [
+        "Believed and endured threats of crucifixion with patience",
+        "Were made to sleep as a sign for generations",
+        "Were turned into apes for breaking the Sabbath",
+        "Were drowned in the sea while pursuing the believers",
+        "Were destroyed by a mighty blast from the sky"
+      ],
+      "answer": "Believed and endured threats of crucifixion with patience"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

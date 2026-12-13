@@ -1,0 +1,61 @@
+{
+  "title": "Ynançlylyga öwrülen bäsleşik",
+  "intro": "Siz häkimiýetiň wepalylygy we tomaşa talap edýän köp adamly sudda dursuňyz. Siziň öňüňizde iki tarap jemgyýetçilik göreşine taýýarlanýar - bir tarapda öwünýän hökümdaryň ygtyýary, beýleki tarapda bolsa diňe hakykat bilen ýaraglanan Allanyň ýeke-täk hyzmatkäri. Siziň töweregiňizde suduň abraýyny goramak üçin çagyrylan meşhur artistler ýygnanýar. Üns beriň, sebäbi bir pursatda illýuziýa ýok bolar we ynam onuň ornuny alar.",
+  "clues": [
+    "Biz öz ýurdumyzda illýuziýadaky ussatlygymyz bilen meşhurdyk we uly bäsleşige çagyryldyk.",
+    "Biz festiwal güni duşuşyk geçirmek barada ylalaşdyk, şonuň üçin ähli adamlar biziň sergimizi görüp bilerler.",
+    "Biz halatlarymyzy we taýaglarymyzy ýere taşladyk we olar tomaşaçylaryň gözüniň öňünde çalt hereket edýän ýaly boldy.",
+    "Biz Musanyň taýagynyň biziň toslap aýdanlarymyzy ýuwudyp, hakykaty açyp görkezýändigini gördük.",
+    "Biz sežde edip, Musa bilen Harunyň Rebbine iman getirdik.",
+    "Hökümdar bize ellerimizi we aýaklarymyzy kesmek we palma agaçlarynyň süňklerine çarmha çekmek bilen haýbat atdy, ýöne biz berk durduk."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kim?",
+      "options": [
+        "Fyrownyň jadygöýleri",
+        "Gowagyň adamlary",
+        "Pil halky",
+        "Ar-Rassyň ýaşaýjylary",
+        "Tokaýyň ýoldaşlary"
+      ],
+      "answer": "Fyrownyň jadygöýleri"
+    },
+    "trial": {
+      "label": "Synag/Waka",
+      "options": [
+        "Käbäni ýok etmek üçin piller bilen ýöriş etdi",
+        "Zulmdan gaça durmak üçin asyrlaryň dowamynda gowakda ýatdy",
+        "Çäräni ret etdiler we ýer titremesi sebäpli weýran boldular",
+        "Subut hökmünde gökden ýazylyp goýlan stoly talap etdi",
+        "Musany jadygöýlik bilen garşylady, soňra Allatagala ynandy"
+      ],
+      "answer": "Musany jadygöýlik bilen garşylady, soňra Allatagala ynandy"
+    },
+    "location": {
+      "label": "Esasy element",
+      "options": [
+        "Gowak we onuň girelgesini goraýan it",
+        "Allanyň alamaty hökmünde düýe",
+        "Hereket edýän ýaly görünýän halatlar we taýaklar",
+        "Ababil guşlary toýun daşlaryny göterýärler",
+        "Jennetden gelen iýmit bilen ýazylan stol"
+      ],
+      "answer": "Hereket edýän ýaly görünýän halatlar we taýaklar"
+    },
+    "outcome": {
+      "label": "Netije",
+      "options": [
+        "Çarmyň haçlanmagy bilen bagly howplara ynanýardy we sabyrlylyk bilen çydaýardy",
+        "Nesiller üçin alamat hökmünde ukladylar",
+        "Sabat güni bozandyklary üçin maýmynlara öwrüldiler",
+        "Möminleri yzarlaýarka deňizde gark boldular",
+        "Asmandan güýçli partlama bilen ýok edildi"
+      ],
+      "answer": "Çarmyň haçlanmagy bilen bagly howplara sabyrlylyk bilen ynanýardy we olara çydaýardy"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Võistlus, mis muutus süüdimõistvaks kohtuotsuseks",
+  "intro": "Sa seisad rahvarohkes õukonnas, kus võim nõuab lojaalsust ja vaatemängu. Sinu ees valmistuvad kaks poolt avalikuks vastasseisuks – ühel pool hoopleva valitseja autoriteet, teisel pool Allahi üksildane teener, kelle relvastuses on vaid tõde. Sinu ümber kogunevad kuulsad esinejad, kes on kutsutud õukonna au kaitsma. Jälgi tähelepanelikult, sest üheainsa hetkega variseb illusioon kokku ja selle asemele tuleb kindlus.",
+  "clues": [
+    "Meid tunti oma maal illusioonide loomise oskuse poolest ja meid kutsuti suurde võistlusse.",
+    "Leppisime kokku, et kohtume festivalipäeval, et kõik inimesed saaksid meie etteastet näha.",
+    "Viskasime köied ja kepid maha ning need näisid pealtvaatajate silme all kiiresti liikuvat.",
+    "Me vaatasime pealt, kuidas Musa sau meie väljamõeldise alla neelas, tõe paljastades.",
+    "Me langesime kummardades maha ja kuulutasime usku Musa ja Haruni Issandasse.",
+    "Valitseja ähvardas meid käte ja jalgade maha lõikamise ning palmitüvedel ristilöömisega, kuid me jäime endale kindlaks."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Vaarao võlurid",
+        "Koopa rahvas",
+        "Elevandi rahvas",
+        "Ar-Rassi elanikud",
+        "Metsa kaaslased"
+      ],
+      "answer": "Vaarao võlurid"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Marssisid elevantidega Kaabat hävitama",
+        "Magas sajandeid koopas, et tagakiusamise eest pääseda",
+        "Lükkasid meetme tagasi ja hävisid maavärinas",
+        "Nõudis tõendina taevast kaetud lauda",
+        "Esitas Musale nõidusega väljakutse ja uskus siis Allahi"
+      ],
+      "answer": "Esitas Musale nõidusega väljakutse ja uskus siis Allahi"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Koobas ja selle sissepääsu valvav koer",
+        "Emane kaamel kui märk Allahilt",
+        "Köied ja kepid, mis näisid liikuvat",
+        "Ababili linnud kannavad savikive",
+        "Taeva toiduga kaetud laud"
+      ],
+      "answer": "Köied ja kepid, mis näisid liikuvat"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Uskus ja talus kannatlikult ristilöömise ähvardusi",
+        "Põlvkondade vältel märgina magama pandi",
+        "Muutusime ahvideks hingamispäeva rikkumise pärast",
+        "Uppusid merre usklike tagaajamise ajal",
+        "Hävitati võimsa taevast tulnud plahvatuse poolt"
+      ],
+      "answer": "Uskus ja talus kannatlikult ristilöömise ähvardusi"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

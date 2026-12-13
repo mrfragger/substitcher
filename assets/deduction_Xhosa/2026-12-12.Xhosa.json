@@ -1,0 +1,61 @@
+{
+  "title": "Umoya Ongazange Uzise Imvula",
+  "intro": "Kwilizwe elinamandla amakhulu nekratshi eliqingqiweyo, ilizwi elilodwa lalibiza ukunqulwa koyedwa. Engafunwa kwaye ehlekwa ziinkokeli ezinamandla, lo mntu wema eqinile ngelixa amafu amnyama ehlanganisana - kodwa loo mafu ayengenanceba, kodwa yayisiphelo esigqibeleleyo.",
+  "clues": [
+    "Ndathunyelwa kubantu abanamandla nabakhukhumeleyo ababenqula oothixo bobuxoki.",
+    "Ndibize abantu bam ukuba banqule uAllah kuphela baze bacele uxolelo kuYe.",
+    "Abantu bam bandigculela, besithi ndisisidenge nexoki, bafuna ubungqina bam.",
+    "Ndathi uAllah liNgqina lam kwaye andinanto bayidibanisa naye.",
+    "Ndibaxelele abantu bam ukuba akukho ngozi inokundichukumisa ngaphandle kwemvume ka-Allah.",
+    "Mna kunye nabo bakholwayo kunye nam sasindiswa ngenceba, ngelixa umoya onamandla ongenamanzi wabatshabalalisa abo babephika."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "U-Abu Lahab",
+        "UKhidr, uMkhonzi ka-Allah",
+        "Umprofeti uIdris",
+        "Umprofeti u-Al-Yasa'",
+        "Umprofeti uHud"
+      ],
+      "answer": "Umprofeti uHud"
+    },
+    "trial": {
+      "label": "Uvavanyo/Isiganeko",
+      "options": [
+        "Ukwakha iTyeya ukuze isinde kuMkhukula Omkhulu",
+        "Ukuginywa yintlanzi enkulu elwandle",
+        "Ukubiza abantu base-'Ad ukuba banqule uAllah yedwa baze balahle izithixo",
+        "Ukuphoswa emlilweni ngenxa yokuqhekeza izithixo",
+        "Ukutolika amaphupha ngelixa wayevalelwe entolongweni eJiphutha"
+      ],
+      "answer": "Ukubiza abantu base-'Ad ukuba banqule uAllah yedwa baze balahle izithixo"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "Inkamela eyimazi ithunyelwe njengomqondiso ocacileyo",
+        "Umoya onamandla ongenamanzi ubusuku obusixhenxe neentsuku ezisibhozo",
+        "Ithole elenziwe ngezinto zokuhombisa zegolide",
+        "Iintaka ezithwele amatye odongwe olubhakiweyo",
+        "Umkhukula owagubungela umhlaba wonke"
+      ],
+      "answer": "Umoya onamandla ongenamanzi ubusuku obusixhenxe neentsuku ezisibhozo"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "Mna kunye nabakholwayo sasindiswa ngenceba ngelixa abantu bam babenqunyulwa",
+        "Ndenziwa iinkawu ngenxa yokwaphula iSabatha",
+        "Ndabanjwa kukuqhuma okukhulu ekuzeni kokusa",
+        "Ndaginywa ngumhlaba nobutyebi bam",
+        "Ndatshoniswa nomkhosi wam elwandle"
+      ],
+      "answer": "Mna kunye nabakholwayo sasindiswa ngenceba ngelixa abantu bam babenqunyulwa"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

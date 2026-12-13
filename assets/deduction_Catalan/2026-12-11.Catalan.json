@@ -1,0 +1,61 @@
+{
+  "title": "La paciència recordada en la misericòrdia",
+  "intro": "Entre innombrables noms transmesos a través de la revelació, una figura brilla en silenci sense una llarga història ni una confrontació dramàtica. Honorada en una menció breu però poderosa juntament amb altres servents fidels, aquesta ànima és recordada per la seva perseverança i justícia en lloc de miracles o regnes. La tasca és descobrir una identitat preservada en la paciència i la misericòrdia divina.",
+  "clues": [
+    "A l'Alcorà només se'm menciona breument, sense una història llarga i detallada sobre mi.",
+    "Em recordo juntament amb Ismail i Idris en el mateix passatge.",
+    "Em descriuen com una de les persones pacients i perseverants.",
+    "Sóc considerat entre els servents justos d'Al·là.",
+    "Al·là esmenta que vaig ser admès a la Seva misericòrdia.",
+    "El meu nom significa aquell que té una porció o responsabilitat, i sóc conegut com a Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui sóc jo?",
+      "options": [
+        "Abu Lahab, l'oponent",
+        "Qarun, el ric fanfarró",
+        "Aman el Constructor",
+        "Profeta Dhul-Kifl",
+        "Namrud el Tirà"
+      ],
+      "answer": "Profeta Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Prova/Esdeveniment",
+      "options": [
+        "Liderant un exèrcit contra Talut en batalla",
+        "Lloat per la seva paciència i justícia juntament amb altres profetes",
+        "Discutint amb Ibrahim sobre la reialesa i la vida i la mort",
+        "Ser engolit per un gran peix al mar",
+        "Construint una torre alta per contemplar el cel"
+      ],
+      "answer": "Lloat per la seva paciència i justícia juntament amb altres profetes"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "L'exèrcit d'elefants a la Meca",
+        "La cova dels dorments",
+        "El mar es va obrir per a Musa",
+        "El foc preparat per a Ibrahim",
+        "Esmentat juntament amb Ismail i Idris"
+      ],
+      "answer": "Esmentat juntament amb Ismail i Idris"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Maleït amb mans i flames que pereixen",
+        "Admès a la misericòrdia d'Al·là entre els justos",
+        "Engolit per la terra amb tresors",
+        "Ofegat al mar amb hostes",
+        "Destruït per una poderosa explosió del cel"
+      ],
+      "answer": "Admès a la misericòrdia d'Al·là entre els justos"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

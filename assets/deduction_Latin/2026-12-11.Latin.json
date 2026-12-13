@@ -1,0 +1,61 @@
+{
+  "title": "Patientia in Misericordia Commemorata",
+  "intro": "Inter innumerabilia nomina per revelationem allata, una figura tacite splendet sine longa narratione aut dramatica contentione. Brevi sed potenti mentione cum aliis fidelibus servis honorata, haec anima propter patientiam et iustitiam potius quam miracula aut regna commemoratur. Munus est identitatem in patientia et divina misericordia servatam detegere.",
+  "clues": [
+    "In Alcorano breviter tantum memoror, sine longa historia de me et accurata.",
+    "Una cum Ismail et Idris in eodem loco memoror.",
+    "Inter eos qui patientes et perseverantes fuerunt, describor.",
+    "Inter iustos servos Dei numeratus sum.",
+    "Allah commemorat me in misericordiam Eius receptum esse.",
+    "Nomen meum significat eum qui partem vel responsabilitatem habet, et Dhul-Kifl cognoveror."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Abu Lahab Adversarius",
+        "Qarun Divites Iactator",
+        "Aman Aedificator",
+        "Propheta Dhul-Kifl",
+        "Namrud Tyrannus"
+      ],
+      "answer": "Propheta Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "Ducens exercitum contra Talut in proelio",
+        "Laudatus propter patientiam et iustitiam una cum aliis prophetis",
+        "Disputatio cum Ibrahim de regno et vita et morte",
+        "Ab magno pisce in mari deglutitus",
+        "Turrim altam aedificans ut caelum spectare possis"
+      ],
+      "answer": "Laudatus propter patientiam et iustitiam una cum aliis prophetis"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Exercitus elephantorum apud Meccam",
+        "Spelunca dormientium",
+        "Mare Musae disruptum est",
+        "Ignis Ibrahimo paratus",
+        "Cum Ismail et Idris commemoratus"
+      ],
+      "answer": "Cum Ismail et Idris commemoratus"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "Maledicti manibus pereuntibus et flamma",
+        "In misericordiam Dei inter iustos admissus",
+        "A terra cum thesauris absorptus",
+        "In mari cum hospitibus submersi",
+        "Ingenti caelorum flatu deleta"
+      ],
+      "answer": "In misericordiam Dei inter iustos admissus"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

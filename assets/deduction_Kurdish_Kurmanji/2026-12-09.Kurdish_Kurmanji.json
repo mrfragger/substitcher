@@ -1,0 +1,61 @@
+{
+  "title": "Pêşbirka ku Veguherî Baweriyê",
+  "intro": "Tu li dadgeheke qerebalix radiwestî ku desthilatdarî dilsozî û temaşekirinê dixwaze. Li ber te, du alî xwe ji bo rûbirûbûneke giştî amade dikin - li aliyekî, desthilatdariya hukumdarekî pesnê xwe dide, li aliyê din, xizmetkarekî tenê yê Xwedê ku tenê bi rastiyê çekdar e. Li dora te hunermendên navdar dicivin, ku ji bo parastina rûmeta dadgehê hatine gazîkirin. Bi baldarî temaşe bike, ji ber ku di kêliyekê de, xeyal dê hilweşe û teqez dê cihê wê bigire.",
+  "clues": [
+    "Em li welatê xwe bi jêhatîbûna xwe ya di xapandinê de navdar bûn û ji bo pêşbirkek mezin hatin gazîkirin.",
+    "Me li hev kir ku di roja cejnê de bicivin, da ku hemû kes bikaribe pêşandana me bibîne.",
+    "Me têl û daran avêtin xwarê, û ew li ber çavên temaşevanan bi lez diçûn.",
+    "Me temaşe kir çawa eşîra Mûsa tiştên ku me çêkiribûn daqurtandin û rastiyê eşkere kirin.",
+    "Em ketin secdeyê û me bawerî bi Xwedayê Mûsa û Harûn ragihand.",
+    "Serwer gef li me xwar ku em ê dest û lingên xwe jê bikin û li ser qurmên xurmê xaç bikin, lê dîsa jî em li ber xwe dan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Sêrbazên Fîrewn",
+        "Xelkê Şikeftê",
+        "Gelê Fîl",
+        "Niştecihên Ar-Rassê",
+        "Hevalbendên Daristanê"
+      ],
+      "answer": "Sêrbazên Fîrewn"
+    },
+    "trial": {
+      "label": "Ceribandin/Bûyer",
+      "options": [
+        "Bi fîlan re meşiyan da ku Kabeyê hilweşînin",
+        "Ji bo rizgarbûna ji zilmê bi sedsalan di şikeftekê de razabû",
+        "Pîvan red kirin û ji ber erdhejê wêran bûn",
+        "Sifreyek ji bihuştê wek delîl xwest",
+        "Bi sêrbaziyê êrîşî Mûsa kir û paşê baweriya xwe bi Xwedê anî"
+      ],
+      "answer": "Bi sêrbaziyê êrîşî Mûsa kir û paşê baweriya xwe bi Xwedê anî"
+    },
+    "location": {
+      "label": "Hêmana Sereke",
+      "options": [
+        "Şikeftek û kûçikek deriyê wê diparêzin",
+        "Deve wek nîşanek ji Xwedê",
+        "Têl û dar ku xuya bûn ku diçin û tên",
+        "Teyrên Ababil kevirên ji axê hildigirin",
+        "Sifreyek bi xwarinên ji bihuştê hatiye raxistin"
+      ],
+      "answer": "Têl û dar ku xuya bûn ku diçin û tên"
+    },
+    "outcome": {
+      "label": "Netîce",
+      "options": [
+        "Bi sebir tehdîdên xaçkirinê bawer kir û tehemûl kir",
+        "Ji bo nifşan wek nîşanek ji bo xewê hatine çêkirin",
+        "Ji ber şikandina Şemiyê bûn meymûn",
+        "Dema ku li pey bawermendan diketin, di deryayê de xeniqîn",
+        "Bi teqînek mezin ji ezman hatin wêrankirin"
+      ],
+      "answer": "Bi sebir tehdîdên xaçkirinê bawer kir û tehemûl kir"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

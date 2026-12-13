@@ -1,0 +1,61 @@
+{
+  "title": "Konkurransen som endte i overbevisning",
+  "intro": "Du står i en overfylt hoff der makt krever lojalitet og skue. Foran deg forbereder to sider seg på et offentlig oppgjør – på den ene siden autoriteten til en skrytende hersker, på den andre siden en enslig tjener av Allah bevæpnet kun med sannhet. Rundt deg samles berømte artister, innkalt til å forsvare hoffets ære. Følg nøye med, for i et øyeblikk vil illusjonen kollapse og sikkerheten ta dens plass.",
+  "clues": [
+    "Vi var kjent i landet vårt for våre illusjonsferdigheter og ble innkalt til en stor konkurranse.",
+    "Vi ble enige om et møte på en festivaldag, slik at alle kunne være vitne til oppvisningen vår.",
+    "Vi kastet ned tauene og stavene våre, og de så ut til å bevege seg raskt foran øynene på tilskuerne.",
+    "Vi så på mens Musas stab svelget det vi hadde fabrikkert, og avslørte sannheten.",
+    "Vi falt ned i utmattelse og erklærte troen på Musas og Haruns Herre.",
+    "Vi ble truet av herskeren med å hogge hender og føtter av og korsfeste oss på palmestammer, men vi forble standhaftige."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Faraos magikere",
+        "Folket i hulen",
+        "Elefantfolket",
+        "Beboerne i Ar-Rass",
+        "Skogens følgesvenner"
+      ],
+      "answer": "Faraos magikere"
+    },
+    "trial": {
+      "label": "Prøve/arrangement",
+      "options": [
+        "Marsjerte med elefanter for å ødelegge Kabaen",
+        "Sov i en hule i århundrer for å unnslippe forfølgelse",
+        "Avviste tiltaket og ble ødelagt av jordskjelv",
+        "Krevde et borddekket fra himmelen som bevis",
+        "Utfordret Musa med trolldom og trodde deretter på Allah"
+      ],
+      "answer": "Utfordret Musa med trolldom og trodde deretter på Allah"
+    },
+    "location": {
+      "label": "Nøkkelelement",
+      "options": [
+        "En hule og en hund som vokter inngangen",
+        "En hunnkamel som et tegn fra Allah",
+        "Tau og staver som så ut til å bevege seg",
+        "Ababils fugler som bærer leiresteiner",
+        "Et bord dekket med mat fra himmelen"
+      ],
+      "answer": "Tau og staver som så ut til å bevege seg"
+    },
+    "outcome": {
+      "label": "Utfall",
+      "options": [
+        "Trodde på og utholdt trusler om korsfestelse med tålmodighet",
+        "Ble laget for å sove som et tegn i generasjoner",
+        "Ble forvandlet til aper for å ha brutt sabbaten",
+        "Druknet i havet mens de forfulgte de troende",
+        "Ble ødelagt av et kraftig vindkast fra himmelen"
+      ],
+      "answer": "Trodde på og utholdt trusler om korsfestelse med tålmodighet"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

@@ -1,0 +1,775 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "أَفْعَالٌ يَوْمِيَّةٌ يَقُومُ بِهَا النَّاسُ",
+        "nameEn": "Everyday human actions",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "تَأْكُلُونَ",
+            "en": "you eat",
+            "ref": "37:91",
+            "verse": "فَرَاغَ إِلَىٰٓ ءَالِهَتِهِمْ فَقَالَ أَلَا تَأْكُلُونَ",
+            "verseEn": "Then he turned to their gods and said, \"Do you not eat?"
+          },
+          {
+            "ar": "يَخْتَصِمُونَ",
+            "en": "(are) disputing",
+            "ref": "26:96",
+            "verse": "قَالُوا۟ وَهُمْ فِيهَا يَخْتَصِمُونَ",
+            "verseEn": "They will say while they dispute therein,"
+          },
+          {
+            "ar": "أَتَبْنُونَ",
+            "en": "Do you construct",
+            "ref": "26:128",
+            "verse": "أَتَبْنُونَ بِكُلِّ رِيعٍ ءَايَةًۭ تَعْبَثُونَ",
+            "verseEn": "Do you construct on every elevation a sign, amusing yourselves,"
+          },
+          {
+            "ar": "تَأْمُرُونِّي",
+            "en": "you order me",
+            "ref": "39:64",
+            "verse": "قُلْ أَفَغَيْرَ ٱللَّهِ تَأْمُرُوٓنِّىٓ أَعْبُدُ أَيُّهَا ٱلْجَـٰهِلُونَ",
+            "verseEn": "Say, [O Muḥammad], \"Is it other than Allāh that you order me to worship, O ignorant ones?\""
+          }
+        ]
+      },
+      {
+        "name": "أَسْمَاءُ الْأَعْلَامِ: أَنْبِيَاءُ وَأَقْوَامٌ وَاللَّهُ",
+        "nameEn": "Named prophets, nations and Allah (proper names)",
+        "color": "green",
+        "items": [
+          {
+            "ar": "مُوسَىٰ",
+            "en": "Musa",
+            "ref": "37:120",
+            "verse": "سَلَـٰمٌ عَلَىٰ مُوسَىٰ وَهَـٰرُونَ",
+            "verseEn": "\"Peace upon Moses and Aaron.\""
+          },
+          {
+            "ar": "لُوطًا",
+            "en": "Lut",
+            "ref": "37:133",
+            "verse": "وَإِنَّ لُوطًۭا لَّمِنَ ٱلْمُرْسَلِينَ",
+            "verseEn": "And indeed, Lot was among the messengers."
+          },
+          {
+            "ar": "ٱللَّهَ",
+            "en": "Allah",
+            "ref": "26:126",
+            "verse": "فَٱتَّقُوا۟ ٱللَّهَ وَأَطِيعُونِ",
+            "verseEn": "So fear Allāh and obey me."
+          },
+          {
+            "ar": "ثَمُودُ",
+            "en": "Thamud",
+            "ref": "26:141",
+            "verse": "كَذَّبَتْ ثَمُودُ ٱلْمُرْسَلِينَ",
+            "verseEn": "Thamūd denied the messengers"
+          }
+        ]
+      },
+      {
+        "name": "أَفْعَالٌ بِضَمِيرِ مَفْعُولٍ مُتَّصِلٍ",
+        "nameEn": "Verbs with an attached object pronoun",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "وَأَطِيعُونِ",
+            "en": "and obey me",
+            "ref": "26:144",
+            "verse": "فَٱتَّقُوا۟ ٱللَّهَ وَأَطِيعُونِ",
+            "verseEn": "So fear Allāh and obey me."
+          },
+          {
+            "ar": "أَسْأَلُكُمْ",
+            "en": "I ask you",
+            "ref": "26:145",
+            "verse": "وَمَآ أَسْـَٔلُكُمْ عَلَيْهِ مِنْ أَجْرٍ ۖ إِنْ أَجْرِىَ إِلَّا عَلَىٰ رَبِّ ٱلْعَـٰلَمِينَ",
+            "verseEn": "And I do not ask you for it any payment. My payment is only from the Lord of the worlds."
+          },
+          {
+            "ar": "نَجَّيْنَاهُ",
+            "en": "We saved him",
+            "ref": "37:134",
+            "verse": "إِذْ نَجَّيْنَـٰهُ وَأَهْلَهُۥٓ أَجْمَعِينَ",
+            "verseEn": "[So mention] when We saved him and his family, all,"
+          },
+          {
+            "ar": "فَكَذَّبُوهُ",
+            "en": "So they denied him",
+            "ref": "26:139",
+            "verse": "فَكَذَّبُوهُ فَأَهْلَكْنَـٰهُمْ ۗ إِنَّ فِى ذَٰلِكَ لَـَٔايَةًۭ ۖ وَمَا كَانَ أَكْثَرُهُم مُّؤْمِنِينَ",
+            "verseEn": "And they denied him, so We destroyed them. Indeed in that is a sign, but most of them were not to be believers."
+          }
+        ]
+      },
+      {
+        "name": "أَلْفَاظُ المُقَارَنَةِ وَالنِّسْبَةِ",
+        "nameEn": "Words expressing comparison, likeness or relative standing",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "سَوَآءٌ",
+            "en": "(It is) same",
+            "ref": "26:136",
+            "verse": "قَالُوا۟ سَوَآءٌ عَلَيْنَآ أَوَعَظْتَ أَمْ لَمْ تَكُن مِّنَ ٱلْوَٰعِظِينَ",
+            "verseEn": "They said, \"It is all the same to us whether you advise or are not of the advisors."
+          },
+          {
+            "ar": "مِّثْلُنَا",
+            "en": "like us",
+            "ref": "26:154",
+            "verse": "مَآ أَنتَ إِلَّا بَشَرٌۭ مِّثْلُنَا فَأْتِ بِـَٔايَةٍ إِن كُنتَ مِنَ ٱلصَّـٰدِقِينَ",
+            "verseEn": "You are but a man like ourselves, so bring a sign, if you should be of the truthful.\""
+          },
+          {
+            "ar": "أَكْثَرُهُم",
+            "en": "most of them",
+            "ref": "26:158",
+            "verse": "فَأَخَذَهُمُ ٱلْعَذَابُ ۗ إِنَّ فِى ذَٰلِكَ لَـَٔايَةًۭ ۖ وَمَا كَانَ أَكْثَرُهُم مُّؤْمِنِينَ",
+            "verseEn": "And the punishment seized them. Indeed in that is a sign, but most of them were not to be believers."
+          },
+          {
+            "ar": "ٱلْأَوَّلِينَ",
+            "en": "the former (people)",
+            "ref": "37:168",
+            "verse": "لَوْ أَنَّ عِندَنَا ذِكْرًۭا مِّنَ ٱلْأَوَّلِينَ",
+            "verseEn": "\"If we had a message from [those of] the former peoples,"
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "أشهر",
+    "display": "أَشْهُرٍ",
+    "hint": "A plural time-unit; four of them are given as a grace period to journey freely",
+    "verseRef": "9:2",
+    "arabicVerse": "فَسِيحُوا۟ فِى ٱلْأَرْضِ أَرْبَعَةَ أَشْهُرٍۢ وَٱعْلَمُوٓا۟ أَنَّكُمْ غَيْرُ مُعْجِزِى ٱللَّهِ ۙ وَأَنَّ ٱللَّهَ مُخْزِى ٱلْكَـٰفِرِينَ",
+    "verse": "9:2 - So travel freely, [O disbelievers], throughout the land [during] four months but know that you cannot cause failure to Allāh and that Allāh will disgrace the disbelievers."
+  },
+  "scramble": {
+    "verseRef": "10:58",
+    "reference": "Surah Yunus (10:58)",
+    "segments": [
+      "قُلْ بِفَضْلِ اللَّهِ",
+      "وَبِرَحْمَتِهِ فَبِذَٰلِكَ",
+      "فَلْيَفْرَحُوا هُوَ",
+      "خَيْرٌ مِمَّا",
+      "يَجْمَعُونَ"
+    ],
+    "translations": [
+      "Say In the Bounty",
+      "(of) Allah and in His Mercy",
+      "so in that let them rejoice",
+      "It (is) better",
+      "than what they accumulate"
+    ],
+    "hint": "Rejoicing in Allah's grace and mercy as the true treasure",
+    "arabic": "قُلْ بِفَضْلِ ٱللَّهِ وَبِرَحْمَتِهِۦ فَبِذَٰلِكَ فَلْيَفْرَحُوا۟ هُوَ خَيْرٌۭ مِّمَّا يَجْمَعُونَ",
+    "words": [
+      "قُلْ بِفَضْلِ",
+      "ٱللَّهِ وَبِرَحْمَتِهِۦ",
+      "فَبِذَٰلِكَ فَلْيَفْرَحُوا۟",
+      "هُوَ خَيْرٌۭ",
+      "مِّمَّا يَجْمَعُونَ"
+    ],
+    "verseEn": "Say, \"In the bounty of Allāh and in His mercy - in that let them rejoice; it is better than what they accumulate.\""
+  },
+  "roothive": {
+    "center": "ك",
+    "outer": [
+      "ن",
+      "ا",
+      "ه",
+      "ر",
+      "ي",
+      "م"
+    ],
+    "root": {
+      "letters": "نكر",
+      "display": "ن ك ر",
+      "translit": "n-k-r",
+      "meaning": "The core idea is not knowing or not recognizing something unfamiliar. From this grow meanings like denial, disapproval of wrong, and making something strange or unrecognizable.",
+      "occurrences": 37,
+      "lemmaCount": 10
+    },
+    "words": [
+      {
+        "w": "ركن",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "رُكْن",
+            "gloss": "support",
+            "type": "noun",
+            "root": "ركن",
+            "count": 2,
+            "ref": "11:80",
+            "pos": 10
+          }
+        ]
+      },
+      {
+        "w": "كان",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "كانَ",
+            "gloss": "was",
+            "type": "verb",
+            "root": "كون",
+            "count": 1358,
+            "ref": "2:67",
+            "pos": 18,
+            "alt": [
+              "is",
+              "be"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "كرم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "كَرَّمْ",
+            "gloss": "have honored",
+            "type": "verb",
+            "root": "كرم",
+            "count": 2,
+            "ref": "17:62",
+            "pos": 5,
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "كره",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "كَرِهَ",
+            "gloss": "dislike",
+            "type": "verb",
+            "root": "كره",
+            "count": 17,
+            "ref": "8:8",
+            "pos": 6,
+            "alt": [
+              "disliked",
+              "disbelievers dislike"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "كَرَّة",
+            "gloss": "return",
+            "type": "noun",
+            "root": "كرر",
+            "count": 6,
+            "ref": "2:167",
+            "pos": 7,
+            "alt": [
+              "another chance",
+              "twice"
+            ]
+          },
+          {
+            "lemma": "كَرْه",
+            "gloss": "unwillingly",
+            "type": "noun",
+            "root": "كره",
+            "count": 5,
+            "ref": "4:19",
+            "pos": 10,
+            "alt": [
+              "force"
+            ]
+          },
+          {
+            "lemma": "كُرْه",
+            "gloss": "hardship",
+            "type": "noun",
+            "root": "كره",
+            "count": 3,
+            "ref": "2:216",
+            "pos": 5,
+            "alt": [
+              "hateful"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مكر",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَكَرَ",
+            "gloss": "plotted",
+            "type": "verb",
+            "root": "مكر",
+            "count": 22,
+            "ref": "8:30",
+            "pos": 2,
+            "form": 1
+          },
+          {
+            "lemma": "مَكْر",
+            "gloss": "plan",
+            "type": "noun",
+            "root": "مكر",
+            "count": 19,
+            "ref": "7:99",
+            "pos": 2,
+            "alt": [
+              "plot",
+              "planning"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نكر",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "نُكْر",
+            "gloss": "terrible",
+            "type": "adjective",
+            "root": "نكر",
+            "count": 3,
+            "ref": "18:74",
+            "pos": 16,
+            "alt": [
+              "evil"
+            ]
+          },
+          {
+            "lemma": "نُكُر",
+            "gloss": "terrible",
+            "type": "adjective",
+            "root": "نكر",
+            "count": 1,
+            "ref": "54:6",
+            "pos": 8
+          }
+        ]
+      },
+      {
+        "w": "اكرم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَكْرَمَ",
+            "gloss": "make comfortable",
+            "type": "verb",
+            "root": "كرم",
+            "count": 4,
+            "ref": "12:21",
+            "pos": 7,
+            "alt": [
+              "is generous to",
+              "has honored"
+            ],
+            "form": 4
+          },
+          {
+            "lemma": "أَكْرَم",
+            "gloss": "most noble of",
+            "type": "noun",
+            "root": "كرم",
+            "count": 2,
+            "ref": "49:13",
+            "pos": 13,
+            "alt": [
+              "most generous"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اكره",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أُكْرِهَ",
+            "gloss": "compel",
+            "type": "verb",
+            "root": "كره",
+            "count": 5,
+            "ref": "10:99",
+            "pos": 11,
+            "alt": [
+              "is forced"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اكمه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَكْمَه",
+            "gloss": "blind",
+            "type": "noun",
+            "root": "كمه",
+            "count": 2,
+            "ref": "3:49",
+            "pos": 25,
+            "alt": [
+              "born blind"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اكنن",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَكْنَن",
+            "gloss": "conceals",
+            "type": "verb",
+            "root": "كنن",
+            "count": 3,
+            "ref": "27:74",
+            "pos": 5,
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اكنه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَكِنَّة",
+            "gloss": "coverings",
+            "type": "noun",
+            "root": "كنن",
+            "count": 4,
+            "ref": "6:25",
+            "pos": 8
+          }
+        ]
+      },
+      {
+        "w": "انكر",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "أَنكَر",
+            "gloss": "harshest",
+            "type": "noun",
+            "root": "نكر",
+            "count": 1,
+            "ref": "31:19",
+            "pos": 8
+          }
+        ]
+      },
+      {
+        "w": "كاره",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "كارِه",
+            "gloss": "averse",
+            "type": "active participle",
+            "root": "كره",
+            "count": 7,
+            "ref": "7:88",
+            "pos": 21,
+            "alt": [
+              "ones who hate",
+              "disliked"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "كاهن",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "كاهِن",
+            "gloss": "soothsayer",
+            "type": "noun",
+            "root": "كهن",
+            "count": 2,
+            "ref": "69:42",
+            "pos": 3
+          }
+        ]
+      },
+      {
+        "w": "كريم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "كَرِيم",
+            "gloss": "noble",
+            "type": "adjective",
+            "root": "كرم",
+            "count": 30,
+            "ref": "4:31",
+            "pos": 12,
+            "alt": [
+              "dignified ones",
+              "honorable"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ماكر",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "ماكِر",
+            "gloss": "planners",
+            "type": "active participle",
+            "root": "مكر",
+            "count": 2,
+            "ref": "3:54",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "مكان",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَكان",
+            "gloss": "place",
+            "type": "noun",
+            "root": "كون",
+            "count": 27,
+            "ref": "4:20",
+            "pos": 5,
+            "alt": [
+              "position",
+              "side"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مكرم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُكْرَم",
+            "gloss": "honored",
+            "type": "passive participle",
+            "root": "كرم",
+            "count": 5,
+            "ref": "21:26",
+            "pos": 8,
+            "alt": [
+              "be honored"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مكين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَكِين",
+            "gloss": "firmly established",
+            "type": "noun",
+            "root": "مكن",
+            "count": 4,
+            "ref": "12:54",
+            "pos": 13,
+            "alt": [
+              "firm",
+              "safe"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "منكر",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مُنكَر",
+            "gloss": "unknown",
+            "type": "passive participle",
+            "root": "نكر",
+            "count": 18,
+            "ref": "5:79",
+            "pos": 5,
+            "alt": [
+              "wrongdoing",
+              "evil"
+            ]
+          },
+          {
+            "lemma": "مُنكِر",
+            "gloss": "knew him not",
+            "type": "active participle",
+            "root": "نكر",
+            "count": 3,
+            "ref": "12:58",
+            "pos": 9,
+            "alt": [
+              "rejecters",
+              "rejecting"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نكير",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "نَكِير",
+            "gloss": "denial",
+            "type": "noun",
+            "root": "نكر",
+            "count": 5,
+            "ref": "42:47",
+            "pos": 21
+          }
+        ]
+      },
+      {
+        "w": "ارايك",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَرائِك",
+            "gloss": "couches",
+            "type": "noun",
+            "root": "أرك",
+            "count": 5,
+            "ref": "18:31",
+            "pos": 24,
+            "alt": [
+              "thrones",
+              "adorned couches"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اكرام",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "إِكْرام",
+            "gloss": "honor",
+            "type": "verbal noun",
+            "root": "كرم",
+            "count": 2,
+            "ref": "55:27",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "اكراه",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "إِكْراه",
+            "gloss": "compulsion",
+            "type": "verbal noun",
+            "root": "كره",
+            "count": 2,
+            "ref": "2:256",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "اكمام",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَكْمام",
+            "gloss": "sheaths",
+            "type": "noun",
+            "root": "كمم",
+            "count": 2,
+            "ref": "41:47",
+            "pos": 10,
+            "alt": [
+              "coverings"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "منكره",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "مُنكِرَة",
+            "gloss": "refuse",
+            "type": "active participle",
+            "root": "نكر",
+            "count": 1,
+            "ref": "16:22",
+            "pos": 9
+          }
+        ]
+      }
+    ],
+    "otherFamily": [
+      {
+        "lemma": "يُنكِرُ",
+        "gloss": "deny",
+        "type": "verb",
+        "root": "نكر",
+        "count": 3,
+        "ref": "13:36",
+        "pos": 11,
+        "form": 4
+      }
+    ],
+    "maxScore": 61,
+    "featuredRoot": "نكر"
+  }
+}

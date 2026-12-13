@@ -1,0 +1,61 @@
+{
+  "title": "Soutěž, která se změnila v odsouzení",
+  "intro": "Stojíte u přeplněného soudu, kde moc vyžaduje loajalitu a podívanou. Před vámi se dvě strany připravují na veřejné zúčtování – na jedné straně autorita chvástavého vládce, na druhé straně osamělý služebník Alláha vyzbrojený pouze pravdou. Kolem vás se shromažďují slavní umělci, povoláni k obraně cti soudu. Sledujte pozorně, neboť v jediném okamžiku se iluze zhroutí a její místo zaujme jistota.",
+  "clues": [
+    "V naší zemi jsme byli proslulí svými iluzorními dovednostmi a byli jsme povoláni k velké soutěži.",
+    "Domluvili jsme se na schůzce v den festivalu, aby se všichni mohli podívat na naši show.",
+    "Odhodili jsme lana a hole a zdálo se, že se před očima přihlížejících rychle pohybují.",
+    "Sledovali jsme, jak Músovi zaměstnanci spolkli to, co jsme si vymysleli, a odhalili pravdu.",
+    "Padli jsme na zem a prohlásili jsme, že uvěřili v Pána Músy a Hárúna.",
+    "Vládce nám vyhrožoval useknutím rukou a nohou a ukřižováním na palmových kmenech, přesto jsme zůstali neochvějní."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Faraónovi kouzelníci",
+        "Lidé z jeskyně",
+        "Lidé slona",
+        "Obyvatelé Ar-Rassu",
+        "Společníci lesa"
+      ],
+      "answer": "Faraónovi kouzelníci"
+    },
+    "trial": {
+      "label": "Zkušební verze/událost",
+      "options": [
+        "Pochodovali se slony, aby zničili Kaabu",
+        "Spal v jeskyni po staletí, aby unikl pronásledování",
+        "Odmítli opatření a byli zničeni zemětřesením",
+        "Požadoval stůl prostřený z nebe jako důkaz",
+        "Vyzval Músu čarodějnictvím a poté uvěřil v Alláha"
+      ],
+      "answer": "Vyzval Músu čarodějnictvím a poté uvěřil v Alláha"
+    },
+    "location": {
+      "label": "Klíčový prvek",
+      "options": [
+        "Jeskyně a pes střežící její vchod",
+        "Velbloudice jako znamení od Alláha",
+        "Lana a hole, které se zdály být v pohybu",
+        "Ptáci z Ababilu nesoucí hliněné kameny",
+        "Stůl prostřený jídlem z nebes"
+      ],
+      "answer": "Lana a hole, které se zdály být v pohybu"
+    },
+    "outcome": {
+      "label": "Výsledek",
+      "options": [
+        "Věřil a snášel hrozby ukřižování s trpělivostí",
+        "Byli uspáváni jako znamení po generace",
+        "Byli proměněni v opice za porušení Sabatu",
+        "Utopili se v moři při pronásledování věřících",
+        "Byly zničeny mohutným výbuchem z nebe"
+      ],
+      "answer": "Věřil a snášel hrozby ukřižování s trpělivostí"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

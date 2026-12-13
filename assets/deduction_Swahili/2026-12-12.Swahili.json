@@ -1,0 +1,61 @@
+{
+  "title": "Upepo Ulioleta Mvua Bila Kunyesha",
+  "intro": "Katika nchi yenye nguvu kubwa na kiburi kilichochongwa, sauti ya pekee iliita ibada ya Mmoja pekee. Akikataliwa na kudhihakiwa na viongozi wenye nguvu, mtu huyu alisimama imara huku mawingu meusi yakikusanyika — lakini mawingu hayo hayakuwa na huruma, bali yalikuwa mwisho wa kukata tamaa.",
+  "clues": [
+    "Nilitumwa kwa watu wenye nguvu na wenye kiburi walioabudu miungu ya uongo.",
+    "Niliwaita watu wangu wamuabudu Mwenyezi Mungu pekee na kuomba msamaha kutoka kwake.",
+    "Watu wangu walinidhihaki, wakiniita mjinga na mwongo, na kudai uthibitisho wangu.",
+    "Nilitangaza kwamba Mwenyezi Mungu ni Shahidi wangu na mimi sijaachana na yale wanayomshirikisha nayo.",
+    "Niliwaambia watu wangu kwamba hakuna madhara yatakayonigusa isipokuwa kwa idhini ya Mwenyezi Mungu.",
+    "Mimi na wale walioamini pamoja nami tuliokolewa kwa rehema, huku upepo mkali usio na matunda ukiwaangamiza wale waliokataa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, Mtumishi wa Mwenyezi Mungu",
+        "Nabii Idris",
+        "Mtume Al-Yasa'",
+        "Nabii Hud"
+      ],
+      "answer": "Nabii Hud"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Kujenga Safina ili kuokoka Gharika Kuu",
+        "Kumezwa na samaki mkubwa baharini",
+        "Kuwaita watu wa 'Ad kumwabudu Mwenyezi Mungu pekee na kuacha masanamu",
+        "Kutupwa motoni kwa kuvunja sanamu",
+        "Kutafsiri ndoto akiwa gerezani Misri"
+      ],
+      "answer": "Kuwaita watu wa 'Ad kumwabudu Mwenyezi Mungu pekee na kuacha masanamu"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Ngamia jike aliyetumwa kama ishara iliyo wazi",
+        "Upepo mkali usio na upepo kwa usiku saba na siku nane",
+        "Ndama aliyetengenezwa kwa vito vya dhahabu",
+        "Ndege wakibeba mawe ya udongo uliookwa",
+        "Mafuriko yaliyoifunika dunia nzima"
+      ],
+      "answer": "Upepo mkali usio na upepo kwa usiku saba na siku nane"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Mimi na waumini tuliokolewa kwa rehema huku watu wangu wakikatiliwa mbali",
+        "Niligeuzwa kuwa nyani kwa kukiuka Sabato",
+        "Nilishikwa na mlipuko mkubwa alfajiri",
+        "Nilimezwa na dunia na hazina zangu",
+        "Nilizama baharini pamoja na jeshi langu"
+      ],
+      "answer": "Mimi na waumini tuliokolewa kwa rehema huku watu wangu wakikatiliwa mbali"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

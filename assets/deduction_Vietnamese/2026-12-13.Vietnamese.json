@@ -1,0 +1,61 @@
+{
+  "title": "Ngọn lửa bùng cháy bởi lòng kiêu hãnh",
+  "intro": "Hãy tưởng tượng bạn ở rất gần ánh sáng của sự mặc khải, đến nỗi tình thân mang lại cho bạn một chỗ ngồi hàng đầu, nhưng thay vào đó lại chọn sự kiêu ngạo và chế giễu. Đây là câu chuyện về một nhân vật mà sự giàu có và địa vị hứa hẹn sự bảo vệ, nhưng thái độ thù địch với sự thật đã định đoạt số phận của ông ta, được ghi lại trong một chương ngắn ngủi nhưng đầy sức mạnh.",
+  "clues": [
+    "Tôi có quan hệ huyết thống gần gũi nhất với Sứ giả cuối cùng, thế nhưng lại trở thành một trong những kẻ thù không đội trời chung.",
+    "Tôi đã dùng tay, lưỡi và của cải của mình để chế nhạo, làm tổn hại và ngăn cản lời kêu gọi đến với Allah.",
+    "Tôi đã được cảnh báo rằng cả của cải lẫn tiền bạc tôi kiếm được cũng không thể cứu được tôi.",
+    "Tôi bị ghép đôi trong sự đổ nát với người bạn đời của mình, kẻ chuyên gánh củi và là người đã châm ngọn lửa thù hận.",
+    "Toàn bộ một Surah đã được mặc khải về ta, tuyên bố rằng hãy chết dưới tay ta.",
+    "Ta được biết đến với danh hiệu Cha của Ngọn Lửa, định mệnh dành cho một ngọn lửa rực cháy."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tôi là ai?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayyah ibn Khalaf",
+        "Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Hành động khét tiếng",
+      "options": [
+        "Dẫn đầu một đội quân voi chiến tấn công Kaaba.",
+        "Đã tranh luận với Ibrahim về việc ban sự sống và cái chết.",
+        "Họ liên tục chống đối, chế nhạo và làm hại Nhà tiên tri Muhammad.",
+        "Ngủ trong hang động hàng thế kỷ để trốn tránh sự đàn áp.",
+        "Những ngôi nhà được chạm khắc vào sườn núi ở Al-Hijr"
+      ],
+      "answer": "Họ liên tục chống đối, chế nhạo và làm hại Nhà tiên tri Muhammad."
+    },
+    "location": {
+      "label": "Yếu tố then chốt của sự đổ nát",
+      "options": [
+        "Một con bê vàng biết kêu",
+        "Một cung điện bằng kính với sàn nhà nhẵn bóng.",
+        "Một sợi dây làm từ sợi cọ xoắn lại với nhau",
+        "Một cây gậy chia đôi biển cả",
+        "Một con thuyền được đóng theo chỉ dẫn của thần thánh."
+      ],
+      "answer": "Một sợi dây làm từ sợi cọ xoắn lại với nhau"
+    },
+    "outcome": {
+      "label": "Kết quả thần thánh",
+      "options": [
+        "Được ban cho một vương quốc của gió, thần linh và chim chóc.",
+        "Được đưa lên trời khi còn sống và được tôn vinh.",
+        "Bị ru ngủ trăm năm rồi được hồi sinh.",
+        "Được cứu sống cùng những người tin Chúa trên con tàu khỏi trận lụt.",
+        "Bị kết án phải bước vào ngọn lửa đang thiêu đốt, với của cải vô dụng."
+      ],
+      "answer": "Bị kết án phải bước vào ngọn lửa đang thiêu đốt, với của cải vô dụng."
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

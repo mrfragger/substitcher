@@ -1,0 +1,61 @@
+{
+  "title": "Tävlingen som slutade i fällande dom",
+  "intro": "Du står i en fullsatt domstol där makt kräver lojalitet och skådespel. Framför dig förbereder sig två sidor för en offentlig uppgörelse – på ena sidan en skrytsam härskares auktoritet, på den andra sidan en ensam Allahs tjänare beväpnad endast med sanningen. Runt omkring dig samlas hyllade artister, kallade att försvara hovets ära. Se noga, för i ett enda ögonblick kommer illusionen att kollapsa och säkerheten att ta dess plats.",
+  "clues": [
+    "Vi var kända i vårt land för vår skicklighet i illusioner och kallades till en stor tävling.",
+    "Vi kom överens om ett möte på en festivaldag, så att alla kunde bevittna vår uppvisning.",
+    "Vi kastade ner våra rep och stavar, och de tycktes röra sig snabbt inför åskådarnas ögon.",
+    "Vi såg hur Musas personal slukade det vi hade fabricerat och avslöjade sanningen.",
+    "Vi föll ner i utmattning och förklarade vår tro på Musas och Haruns Herre.",
+    "Vi hotades av härskaren med att hugga händer och fötter och korsfästa oss på palmstammar, men vi förblev orubbliga."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Faraos magiker",
+        "Grottans folk",
+        "Elefantens folk",
+        "Invånarna i Ar-Rass",
+        "Skogens följeslagare"
+      ],
+      "answer": "Faraos magiker"
+    },
+    "trial": {
+      "label": "Test/Evenemang",
+      "options": [
+        "Marscherade med elefanter för att förstöra Kaba",
+        "Sov i en grotta i århundraden för att undkomma förföljelse",
+        "Avvisade åtgärden och förstördes av jordbävningen",
+        "Krävde ett bord dukat från himlen som bevis",
+        "Utmanade Musa med trolldom och trodde sedan på Allah"
+      ],
+      "answer": "Utmanade Musa med trolldom och trodde sedan på Allah"
+    },
+    "location": {
+      "label": "Nyckelelement",
+      "options": [
+        "En grotta och en hund som vaktar dess ingång",
+        "En honkamel som ett tecken från Allah",
+        "Rep och stavar som tycktes röra sig",
+        "Ababils fåglar som bär lerstenar",
+        "Ett bord dukat med mat från himlen"
+      ],
+      "answer": "Rep och stavar som tycktes röra sig"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Trodde på och utstod hot om korsfästelse med tålamod",
+        "Skapades för att sova som ett tecken i generationer",
+        "Förvandlades till apor för att de bröt sabbaten",
+        "Drunknade i havet medan de förföljde de troende",
+        "Förstördes av en mäktig explosion från himlen"
+      ],
+      "answer": "Trodde på och utstod hot om korsfästelse med tålamod"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

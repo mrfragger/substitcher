@@ -1,0 +1,61 @@
+{
+  "title": "Yağmur Getirmeyen Rüzgar",
+  "intro": "Yüksek güç ve gururun hüküm sürdüğü bir diyarda, yalnız bir ses yalnızca Tek Olana tapınmayı savundu. Güçlü liderler tarafından reddedilen ve alay edilen bu kişi, karanlık bulutlar toplanırken dimdik durdu; ancak bu bulutlar merhamet değil, yalnızca kesin bir son taşıyordu.",
+  "clues": [
+    "Beni, sahte tanrılara tapan, güçlü ve kibirli bir halkın yanına gönderdiler.",
+    "Halkımı yalnızca Allah'a ibadet etmeye ve O'ndan bağışlanma dilemeye çağırdım.",
+    "Halkım benimle alay etti, beni aptal ve yalancı diye nitelendirdi ve kanıt istedi.",
+    "Allah şahidimdir ve onların Allah'a ortak koştuklarından uzağım.",
+    "Halkıma, Allah'ın izni olmadan hiçbir zararın bana dokunamayacağını söyledim.",
+    "Ben ve benimle birlikte iman edenler merhamet sayesinde kurtulduk, inkârcıları ise şiddetli ve çorak bir rüzgâr helak etti."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Ebu Lahab",
+        "Hızır, Allah'ın kulu",
+        "Peygamber İdris",
+        "Peygamber El-Yasa'",
+        "Peygamber Hud"
+      ],
+      "answer": "Peygamber Hud"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "Büyük Tufandan kurtulmak için Nuh'un Gemisi'nin inşası",
+        "Denizde büyük bir balık tarafından yutulmak",
+        "Ad halkını yalnızca Allah'a ibadet etmeye ve putlardan vazgeçmeye çağırıyor.",
+        "Putları kırdığı için ateşe atılmak",
+        "Mısır'da hapisteyken rüyaları yorumlamak"
+      ],
+      "answer": "Ad halkını yalnızca Allah'a ibadet etmeye ve putlardan vazgeçmeye çağırıyor."
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Dişi bir deve, net bir işaret olarak gönderildi.",
+        "Yedi gece sekiz gün süren şiddetli, verimsiz bir rüzgar.",
+        "Altın takılardan yapılmış bir buzağı.",
+        "Pişmiş kilden yapılmış taşları taşıyan kuşlar.",
+        "Tüm dünyayı kaplayan bir sel"
+      ],
+      "answer": "Yedi gece sekiz gün süren şiddetli, verimsiz bir rüzgar."
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Ben ve müminler merhamet sayesinde kurtulduk, halkım ise yok edildi.",
+        "Şabat gününü ihlal ettiğim için maymuna dönüştürüldüm.",
+        "Şafak vakti müthiş bir patlamayla sarsıldım.",
+        "Hazinelerimle birlikte yerin dibine gömüldüm.",
+        "Ordumla birlikte denizde boğuldum."
+      ],
+      "answer": "Ben ve müminler merhamet sayesinde kurtulduk, halkım ise yok edildi."
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

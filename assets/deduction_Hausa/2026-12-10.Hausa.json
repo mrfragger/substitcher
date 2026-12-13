@@ -1,0 +1,61 @@
+{
+  "title": "Kwarin Lambuna Biyu",
+  "intro": "Ka yi tunanin shiga kwarin da aka albarkace shi da yalwa a kowane gefe, inda abinci ke gudana ba tare da wahala ba kuma godiya ita ce kawai farashin da ake buƙata. Wannan labarin al'umma mai wadata ce da aka ba ta lambuna biyu masu kyau a matsayin alamar ni'imar Allah, amma an gwada ta da rashin godiya da kuma ƙin yarda.",
+  "clues": [
+    "Mun kasance al'umma da aka ba mu wata alama a fili a wurin zamanmu.",
+    "Mun zauna a tsakanin lambuna biyu, ɗaya a damanmu ɗaya kuma a hagunmu.",
+    "An gaya mana mu ci daga arzikin Ubangijinmu kuma mu gode masa.",
+    "Mun sami albarka da ƙasa mai kyau da kuma Ubangiji Mai gafara.",
+    "Mun juya baya, don haka aka aiko mana da ambaliyar ruwa ta madatsar ruwa.",
+    "Mun maye gurbin lambunan mu guda biyu da lambunan 'ya'yan itace masu ɗaci, tamarisk, da kuma ƙananan bishiyoyin lote."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wanene Ni?",
+      "options": [
+        "Mutanen Yunus",
+        "Mutanen Tubba",
+        "Sahabban Ar-Rass",
+        "Mutanen Saba",
+        "Mutanen Madyana"
+      ],
+      "answer": "Mutanen Saba"
+    },
+    "trial": {
+      "label": "Gwaji / Taro",
+      "options": [
+        "Girgizar ƙasa mai ƙarfi da ta kama mu da asuba",
+        "Ƙarar tsawa da ta bar mu babu rai a gidajenmu",
+        "Nutsewa cikin teku yayin da ake bin masu bi",
+        "Duwatsu na yumbu da aka gasa sun zubo mana",
+        "An aika da ambaliyar ruwa bayan an juya baya"
+      ],
+      "answer": "An aika da ambaliyar ruwa bayan an juya baya"
+    },
+    "location": {
+      "label": "Babban Sinadari",
+      "options": [
+        "Lambunan biyu a dama da hagu",
+        "Jirgin katako da aka gina a ƙarƙashin kulawar Allah",
+        "Ginshiƙai masu tsayi waɗanda ba a iya kwatanta su da su a ƙasashe ba",
+        "Ɗan maraƙi na zinariya wanda ya faɗi",
+        "Gidaje da aka sassaka a cikin tsaunuka"
+      ],
+      "answer": "Lambunan biyu a dama da hagu"
+    },
+    "outcome": {
+      "label": "Sakamako",
+      "options": [
+        "An mayar da mu birrai saboda karya Asabar",
+        "An cece mu ta hanyar rabuwar teku",
+        "An maye gurbin lambunanmu da 'ya'yan itatuwa masu ɗaci, tamarisk da kuma ƙananan bishiyoyin lote",
+        "Rundunar tsuntsaye ta jefi rundunarmu da duwatsu",
+        "An sa mu yi barci a cikin kogo tsawon shekaru da yawa"
+      ],
+      "answer": "An maye gurbin lambunanmu da 'ya'yan itatuwa masu ɗaci, tamarisk da kuma ƙananan bishiyoyin lote"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

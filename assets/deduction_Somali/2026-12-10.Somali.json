@@ -1,0 +1,61 @@
+{
+  "title": "Dooxada Laba Beerood",
+  "intro": "Bal qiyaas inaad gasho dooxo barakeysan oo dhinac walba leh, halkaas oo quudku uu ku qulqulo iyada oo aan dhib lahayn, mahadnaquna uu yahay qiimaha kaliya ee la weydiiyo. Tani waa sheekada bulsho barwaaqo ah oo la siiyay laba beerood oo qurux badan oo calaamad u ah nimcada rabbaaniga ah, haddana lagu tijaabiyay jaahilnimo iyo jeesasho.",
+  "clues": [
+    "Waxaan ahayn bulsho calaamad cad laga siiyay meesha aan deggannahay.",
+    "Waxaan ku noolayn laba beerood dhexdooda, mid midig naga xigta iyo mid bidix naga xigta.",
+    "Waxaa naloo sheegay inaan wax ka cunno rizqiga Rabbigeen oo aan u mahadnaqno.",
+    "Waxaa naloogu nimceeyay dhul wanaagsan iyo Rabbi cafis badan.",
+    "Waannu ka leexannay, sidaas darteed daadkii biyo-xidheenka ayaa naloo soo diray.",
+    "Labadii beerood ee aanu lahayn waxaa lagu beddelay beero miro qadhaadh, tamarisk, iyo geedo yaryar oo lote ah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Reer Yunus",
+        "Dadka Tubba",
+        "Asxaabta Ar-Rass",
+        "Dadka reer Saba",
+        "Dadka reer Madyan"
+      ],
+      "answer": "Dadka reer Saba"
+    },
+    "trial": {
+      "label": "Tijaabo / Dhacdo",
+      "options": [
+        "Dhulgariirkii weynaa ee na qabsaday waagii hore",
+        "Qaraxii onkodka ahaa ee naga dhigay kuwo aan nolol lahayn guryaheenna dhexdiisa",
+        "Ku qarqidda badda iyadoo la daba joogo mu'miniinta",
+        "Dhagaxyo dhoobo duban ah ayaa nagu soo da'ay",
+        "Daadadkii biyo-xidheenka ayaa la diray ka dib markii ay ka jeesteen"
+      ],
+      "answer": "Daadadkii biyo-xidheenka ayaa la diray ka dib markii ay ka jeesteen"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Labada beerood ee midig iyo bidix ku yaal",
+        "Sanduuq alwaax ah oo lagu dhisay ilaalin rabbaani ah",
+        "Tiirar dhaadheer oo aan la barbar dhigi karin dhulalka",
+        "Wuu yar oo dahab ah oo hoos u dhacay",
+        "Guryo lagu xardhay buuraha"
+      ],
+      "answer": "Labada beerood ee midig iyo bidix ku yaal"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Waxaa naloo beddelay daanyeerro markii aan jebinay Sabtida.",
+        "Waxaa nalooga badbaadiyay kala qaybsanaanta badda",
+        "Beeraheenna waxaa lagu beddelay miro qadhaadh, tamaris iyo geedo yar oo lote ah.",
+        "Ciidan shimbiro ah ayaa ciidankeenna ku tuuray dhagaxyo",
+        "Sannado badan ayaa naloogu qasbay inaan god ku seexanno"
+      ],
+      "answer": "Beeraheenna waxaa lagu beddelay miro qadhaadh, tamaris iyo geedo yar oo lote ah."
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

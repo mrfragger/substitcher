@@ -1,0 +1,61 @@
+{
+  "title": "Rahm-shafqatda eslab qolingan sabr",
+  "intro": "Vahiy orqali ko'tarilgan son-sanoqsiz nomlar orasida bitta obraz uzoq hikoya yoki dramatik qarama-qarshiliksiz jimgina porlaydi. Boshqa sodiq xizmatkorlar qatorida qisqa, ammo kuchli tilga olingan bu ruh mo''jizalar yoki shohliklar emas, balki chidamlilik va solihlik bilan esda qoladi. Vazifa sabr-toqat va ilohiy rahm-shafqatda saqlanib qolgan shaxsni ochib berishdir.",
+  "clues": [
+    "Qur'onda men haqimda uzoq va batafsil hikoyasiz qisqacha tilga olinganman.",
+    "Meni Ismoil va Idris bilan bir parchada eslashadi.",
+    "Meni sabrli va bardoshli insonlar qatorida deb ta'riflashadi.",
+    "Men Allohning solih bandalaridan biriman.",
+    "Alloh meni Uning rahmatiga kiritilganini eslatib o'tadi.",
+    "Mening ismim ulush yoki mas'uliyatga ega bo'lgan degan ma'noni anglatadi va men Zul-Kifl sifatida tanilganman."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Abu Lahab dushman",
+        "Qorun, boy va maqtanchoq",
+        "Quruvchi Xomon",
+        "Payg'ambar Zul-Kifl",
+        "Zolim Namrud"
+      ],
+      "answer": "Payg'ambar Zul-Kifl"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Talutga qarshi jangda qo'shin boshqarish",
+        "Payg'ambarlar bilan birga sabr-toqat va solihlik uchun maqtovga sazovor bo'ldi",
+        "Ibrohim bilan qirollik, hayot va o'lim haqida bahslashish",
+        "Dengizda ulkan baliq tomonidan yutib yuborilish",
+        "Osmonga qarash uchun baland minora qurish"
+      ],
+      "answer": "Payg'ambarlar bilan birga sabr-toqat va solihlik uchun maqtovga sazovor bo'ldi"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Makkadagi fil qo'shini",
+        "Uxlab yotganlar g'ori",
+        "Dengiz Muso uchun ikkiga bo'lindi",
+        "Ibrohim uchun olov tayyorlandi",
+        "Ismoil va Idris bilan birga tilga olingan"
+      ],
+      "answer": "Ismoil va Idris bilan birga tilga olingan"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Halok bo'layotgan qo'llar va alanga bilan la'natlangan",
+        "Solihlar qatorida Allohning rahmatiga kiritilgan",
+        "Yer xazinalar bilan yutib yuborilgan",
+        "Dengizda mezbonlar bilan cho'kib ketdi",
+        "Osmondan kuchli portlash bilan vayron qilingan"
+      ],
+      "answer": "Solihlar qatorida Allohning rahmatiga kiritilgan"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

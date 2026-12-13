@@ -1,0 +1,61 @@
+{
+  "title": "Tiranía Palacio ukhumanta Mañakuy",
+  "intro": "Piensariy, tukuy atiyniyoq palacio ukupi, chaypim desafioqa ñakarichiy hinaspa wañuy niyta munan. Qhapaq kaywan, hatunchakuyninwan, sut’i mana iñiywan ima muyurisqa, huk hunt’aq alma pakallapi hap’ipakun, hinaspan kay pachaq k’anchayninmanta aswan karu wasi mañakuyta atrevikun.",
+  "clues": [
+    "Ñuqaqa aswan hatun señor kani niq tiranopa wasinpipunim yacharqani.",
+    "Musawan rikuchisqa señalkunata rikurqani, sonqoytaq iñirqan palacio negashaqtin.",
+    "Mayupi tarisqa wawachamanta khuyapayakuyta mañakurqani, chay wawawan consuelo hamunanpaq.",
+    "Muyuriqniypi willasqa llulla dios kaynintan wikch’urqani, hinaspan Allahllamanta hap’ipakurqani Señorniy hina.",
+    "Iñiyniyta saqenaymantaqa ñak’arichiyta, amenazasqa kasqaytan aguantarqani.",
+    "Mañakurqanim: Señorniy, Paraisopi wasiyki qayllaykipi hatarichiway, mana chanin runakunamantataq qespichiway."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Pitaq kani?",
+      "options": [
+        "Imranpa Warmin",
+        "Lutpa Warmin",
+        "Faraonpa warmin (Asiyah) .",
+        "Nuhpa Warminqa",
+        "Abu Lahabpa Warmin"
+      ],
+      "answer": "Faraonpa warmin (Asiyah) ."
+    },
+    "trial": {
+      "label": "Juicio / Sucedimiento",
+      "options": [
+        "Challwaspa samana p'unchawta p'akirqan, muchuchisqataq karqan",
+        "Faraonpa palacionpi tiyachkaspa Allahpi iñisqanmanta ñakarichisqa",
+        "Tesorota huñuspa allpawan millp’usqa",
+        "Arca ruwakusqanmanta burlakuspan unupi chinkaykurqan",
+        "Hanaq pachamanta mast’arisqa mesata prueba hina mañakurqan"
+      ],
+      "answer": "Faraonpa palacionpi tiyachkaspa Allahpi iñisqanmanta ñakarichisqa"
+    },
+    "location": {
+      "label": "Elemento Clave nisqa",
+      "options": [
+        "Chay Arca orqo patapi ruwasqa",
+        "Paraisopi huk wasi mañakusqa Allah qayllapi",
+        "Ninaqa q’uñi, thak kayta ruwarqan",
+        "Hanaq pachamanta uraykamusqa mesa mast’arisqa",
+        "Quri torillo mana kachkaspa yupaycharqa"
+      ],
+      "answer": "Paraisopi huk wasi mañakusqa Allah qayllapi"
+    },
+    "outcome": {
+      "label": "Tukusqa",
+      "options": [
+        "Surah Al-Masad nisqapi sutiwan ñakasqa",
+        "Lamar qochapi unupi chinkaykuspa qatiq ejercitowan kuska",
+        "Sábado p’unchayta mana kasusqanraykun t’ikrakurqan",
+        "Allahpa churasqan llapa iñiqkunapaq ejemplo hina",
+        "Allahmanta hawa yupaychasqa idoloman tikrasqa"
+      ],
+      "answer": "Allahpa churasqan, llapa iñiqkunapaq ejemplo hina"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

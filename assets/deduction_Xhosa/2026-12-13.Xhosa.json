@@ -1,0 +1,61 @@
+{
+  "title": "Umlilo Obaswe Likratshi",
+  "intro": "Khawuthelekelele ukuba ukufutshane kangaka nokukhanya kwesityhilelo kangangokuba ulwalamano lunika isihlalo esiphambili, kodwa endaweni yoko ukhethe ikratshi nokugculela. Eli libali lomntu obutyebi bakhe nesikhundla sakhe sathembisa ukukhuselwa, kodwa ubutshaba bakhe ngenyaniso baqinisekisa ikamva elingenakufa kwisahluko esifutshane nesichukumisayo.",
+  "clues": [
+    "Ndandingumhlobo wegazi osondeleyo kuMthunywa wokugqibela, kodwa ndaba ngomnye weentshaba eziqatha.",
+    "Ndisebenzise izandla zam, ulwimi lwam, nobutyebi bam ukugculela, ukwenzakalisa, nokuthintela ubizo oluya ku-Allah.",
+    "Ndalunyukiswa ukuba ubutyebi bam kunye noko ndikufumeneyo akunakuze kundisindise.",
+    "Nditshatile nomyeni wam, umthwali weenkuni owabangela ubutshaba.",
+    "Kwatyhilwa iSurah yonke ngam, isithi nditshabalale ezandleni zam.",
+    "Ndibizwa ngokuba nguYise weLangatye, omiselwe uMlilo ovuthayo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "UWalid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayyah ibn Khalaf",
+        "U-Abu Jahl",
+        "U-Abu Lahab"
+      ],
+      "answer": "U-Abu Lahab"
+    },
+    "trial": {
+      "label": "Isenzo Esidumileyo",
+      "options": [
+        "Wakhokela umkhosi weendlovu nxamnye neKaaba",
+        "Waphikisana no-Ibrahim malunga nokunikela ubomi nokufa",
+        "Waqhubeka emchasa, emhlekisa, waza wamlimaza uMprofeti uMuhammad",
+        "Ndalala emqolombeni kangangeenkulungwane ukuze ndibalekele intshutshiso",
+        "Izindlu eziqingqiweyo ezintabeni e-Al-Hijr"
+      ],
+      "answer": "Waqhubeka emchasa, emhlekisa, waza wamlimaza uMprofeti uMuhammad"
+    },
+    "location": {
+      "label": "Into Ebalulekileyo Yokubhujiswa",
+      "options": [
+        "Ithole legolide elikhalayo",
+        "Ibhotwe leglasi elinomgangatho ogudileyo",
+        "Intambo yentambo yesundu ejijekileyo",
+        "Intonga eyahlula ulwandle",
+        "Umkhombe owakhiwe ngomyalelo kaThixo"
+      ],
+      "answer": "Intambo yentambo yesundu ejijekileyo"
+    },
+    "outcome": {
+      "label": "Isiphumo SikaThixo",
+      "options": [
+        "Unikwe ubukumkani bomoya, iijinn, neentaka",
+        "Wavuswa ephila ezulwini waza wazukiswa",
+        "Wenziwa walala iminyaka elikhulu waza wavuka",
+        "Wasindiswa kunye namakholwa akhwele umkhombe kwisikhukula",
+        "Ugwetyelwe ukungena eMlilweni ovuthayo, ubutyebi obungenanzuzo"
+      ],
+      "answer": "Ugwetyelwe ukungena eMlilweni ovuthayo, ubutyebi obungenanzuzo"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

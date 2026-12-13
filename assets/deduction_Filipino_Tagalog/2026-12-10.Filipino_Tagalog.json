@@ -1,0 +1,61 @@
+{
+  "title": "Ang Lambak ng Dalawang Hardin",
+  "intro": "Gunigunihin ang pagpasok sa isang lambak na pinagpala ng kasaganaan sa bawat panig, kung saan ang panustos ay dumadaloy nang walang kahirapan at ang pasasalamat ang tanging hinihinging kapalit. Ito ang kwento ng isang maunlad na komunidad na binigyan ng dalawang luntiang hardin bilang tanda ng banal na biyaya, ngunit nasubok sa pamamagitan ng kawalang-utang-na-loob at pagtalikod.",
+  "clues": [
+    "Kami ay isang komunidad na binigyan ng malinaw na karatula sa aming tirahan.",
+    "Nakatira kami sa pagitan ng dalawang hardin, isa sa aming kanan at isa sa aming kaliwa.",
+    "Sinabihan tayong kumain mula sa ipinagkakaloob ng ating Panginoon at magpasalamat sa Kanya.",
+    "Pinagpala tayo ng isang mabuting lupain at isang Panginoong Lubos na Mapagpatawad.",
+    "Tumalikod kami, kaya ang baha ng dam ay ipinadala laban sa amin.",
+    "Pinalitan ang dalawa naming hardin ng mga hardin ng mapait na prutas, mga tamarisko, at kalat-kalat na mga puno ng lote."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Sino Ako?",
+      "options": [
+        "Ang mga Tao ni Yunus",
+        "Ang mga Tao ng Tubba",
+        "Ang mga Kasamahan ng Ar-Rass",
+        "Ang mga Tao ng Saba",
+        "Ang mga Tao ng Madyan"
+      ],
+      "answer": "Ang mga Tao ng Saba"
+    },
+    "trial": {
+      "label": "Pagsubok / Kaganapan",
+      "options": [
+        "Ang malakas na lindol na yumanig sa atin noong madaling araw",
+        "Ang malakas na pagsabog na nag-iwan sa amin ng walang buhay sa aming mga tahanan",
+        "Nalulunod sa dagat habang hinahabol ang mga mananampalataya",
+        "Mga batong luwad ang bumuhos sa amin",
+        "Ang pagbaha ng dam ay ipinadala matapos tumalikod"
+      ],
+      "answer": "Ang pagbaha ng dam ay ipinadala matapos tumalikod"
+    },
+    "location": {
+      "label": "Pangunahing Elemento",
+      "options": [
+        "Ang dalawang hardin sa kanan at kaliwa",
+        "Isang arkang gawa sa kahoy na itinayo sa ilalim ng banal na pagbabantay",
+        "Matataas na haligi na walang kapantay sa mga lupain",
+        "Isang ginintuang guya na umungal",
+        "Mga bahay na inukit sa mga bundok"
+      ],
+      "answer": "Ang dalawang hardin sa kanan at kaliwa"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Tayo ay ginawang mga unggoy dahil sa paglabag sa Sabbath",
+        "Naligtas tayo sa pamamagitan ng paghahati ng dagat",
+        "Ang aming mga hardin ay napalitan ng mapait na prutas, mga tamarisko at ilang puno ng lote",
+        "Isang hukbo ng mga ibon ang nagbato sa ating hukbo",
+        "Pinatulog kami sa isang kuweba sa loob ng maraming taon"
+      ],
+      "answer": "Ang aming mga hardin ay napalitan ng mapait na prutas, mga tamarisko at ilang puno ng lote"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

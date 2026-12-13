@@ -1,0 +1,61 @@
+{
+  "title": "Bayê ku baran neanî",
+  "intro": "Li welatekî bi hêzeke bilind û serbilindiyeke bêhempa, dengekî tenê bang li Yekî tenê dikir ku biperizin. Ev kes, ku ji aliyê rêberên bihêz ve hatibû redkirin û tinazên xwe pê re kiribû, di demekê de ku ewrên tarî kom dibûn, li ser piyan ma - lê ew ewr rehmê bi xwe re neanîn, tenê dawiyek biryardar bi xwe re anîbûn.",
+  "clues": [
+    "Ez ji bo gelek kesên bihêz û xudperest ên ku ji xwedayên sexte re dihebînin, hatim şandin.",
+    "Min gazî gelê xwe kir ku tenê ji Xwedê re îbadet bikin û ji wî bexşandinê bixwazin.",
+    "Gelê min tinazên xwe bi min kirin, ji min re gotin ku ez bêaqil û derewîn im, û delîlên min xwestin.",
+    "Min ragihand ku Xwedê şahidê min e û ez ji tiştê ku ew pê re dikin şirîkan bêpar im.",
+    "Min ji gelê xwe re got ku bêyî destûra Xwedê ti ziyanek nagihêje min.",
+    "Ez û ewên ku bi min bawer kirin bi dilovaniyê hatin xilas kirin, di heman demê de bayekî zuwa û dijwar înkarkeran wêran kir."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Ebû Leheb",
+        "Xidir, Evdê Xwedê",
+        "Pêxember Îdrîs",
+        "Pêxember El-Yesa'",
+        "Pêxember Hûd"
+      ],
+      "answer": "Pêxember Hûd"
+    },
+    "trial": {
+      "label": "Ceribandin/Bûyer",
+      "options": [
+        "Avakirina Keştiyê ji bo xilasbûna ji Tofana Mezin",
+        "Ji aliyê masiyek mezin ve di deryayê de tê daqurtandin",
+        "Bang li gelê Ad kirin ku tenê ji Xwedê re îbadet bikin û dev ji pûtan berdin",
+        "Ji ber şikandina pûtan hatin avêtin nav agir",
+        "Şîrovekirina xewnan di dema girtina li Misrê de"
+      ],
+      "answer": "Bang li gelê Ad kirin ku tenê ji Xwedê re îbadet bikin û dev ji pûtan berdin"
+    },
+    "location": {
+      "label": "Hêmana Sereke",
+      "options": [
+        "Deveyekî mê wek nîşanek eşkere hatiye şandin",
+        "Bayekî bêkêr û dijwar ku heft şev û heşt rojan",
+        "Golikek ji zêrên zêrîn hatiye çêkirin",
+        "Çûkên ku kevirên ji axa pijyayî hildigirin",
+        "Tofanek ku tevahiya erdê nixumand"
+      ],
+      "answer": "Bayekî bêkêr û dijwar ku heft şev û heşt rojan"
+    },
+    "outcome": {
+      "label": "Netîce",
+      "options": [
+        "Ez û bawermend bi dilovaniyê hatin xilas kirin dema ku gelê min ji holê rabû",
+        "Ji ber binpêkirina roja Şemiyê ez veguherîm meymûnan",
+        "Ez di sibehê de bi teqînek mezin hatim girtin",
+        "Ez bi xezîneyên xwe re ji aliyê erdê ve hatim daqurtandin",
+        "Ez bi artêşa xwe re di deryayê de xeniqîm"
+      ],
+      "answer": "Ez û bawermend bi dilovaniyê hatin xilas kirin dema ku gelê min ji holê rabû"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

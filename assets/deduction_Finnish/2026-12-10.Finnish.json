@@ -1,0 +1,61 @@
+{
+  "title": "Kahden puutarhan laakso",
+  "intro": "Kuvittele astuvasi laaksoon, jota yltäkylläisyys siunaa joka puolelta, missä ruoka virtaa ilman vaikeuksia ja kiitollisuus on ainoa pyydetty hinta. Tämä on tarina vauraasta yhteisöstä, jolle annettiin kaksi rehevää puutarhaa jumalallisen suosion merkkinä, mutta jota koetellaan kiittämättömyydellä ja poispäin kääntymisellä.",
+  "clues": [
+    "Olimme yhteisö, jolle annettiin selkeä merkki asuinpaikassamme.",
+    "Asuimme kahden puutarhan välissä, toinen oikealla ja toinen vasemmalla puolellamme.",
+    "Meitä käskettiin syömään Herramme antimia ja olemaan Hänelle kiitollisia.",
+    "Meitä siunattiin hyvällä maalla ja anteeksiantavaisimmalla Herralla.",
+    "Käännyimme pois, joten padon tulva lähetettiin meitä vastaan.",
+    "Kaksi puutarhaamme korvattiin puutarhoilla, joissa kasvoi karvaita hedelmiä, tamariskipuita ja harvalukuisia lootuspuita."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Yunusin kansa",
+        "Tubban kansa",
+        "Ar-Rassin seuralaiset",
+        "Saban kansa",
+        "Madyanin kansa"
+      ],
+      "answer": "Saban kansa"
+    },
+    "trial": {
+      "label": "Koe / Tapahtuma",
+      "options": [
+        "Mahtava maanjäristys, joka valtasi meidät aamunkoitteessa",
+        "Jyrinä, joka jätti meidät elottomiksi kodeissamme",
+        "Hukkuminen mereen uskovia takaa ajaessa",
+        "Paistetun saven kivet satoivat päällemme",
+        "Padon tulva lähetettiin kääntymisen jälkeen"
+      ],
+      "answer": "Padon tulva lähetettiin kääntymisen jälkeen"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Kaksi puutarhaa oikealla ja vasemmalla",
+        "Puinen arkki, joka rakennettiin jumalallisen valvonnan alaisena",
+        "Ylevät pilarit, joilla ei ole vertaistaan ​​​​maissa",
+        "Kultainen vasikka, joka ammui",
+        "Vuorille kaiverretut talot"
+      ],
+      "answer": "Kaksi puutarhaa oikealla ja vasemmalla"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Meidät muutettiin apinoiksi, koska rikoimme sapatin",
+        "Meidät pelastettiin meren jakautumisen kautta",
+        "Puutarhamme korvautuivat karvailla hedelmillä, tamariskipuulla ja muutamalla lootuspuulla",
+        "Lintujen armeija heitteli armeijaamme kivillä",
+        "Meidät pakotettiin nukkumaan luolassa monien vuosien ajan"
+      ],
+      "answer": "Puutarhamme korvautuivat karvailla hedelmillä, tamariskipuulla ja muutamalla lootuspuulla"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

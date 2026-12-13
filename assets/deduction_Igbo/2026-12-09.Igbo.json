@@ -1,0 +1,61 @@
+{
+  "title": "Asọmpi ahụ nke ghọrọ ikpe mara",
+  "intro": "I guzoro n'ụlọikpe jupụtara ebe ike chọrọ iguzosi ike n'ihe na ihe ngosi. N'ihu gị, akụkụ abụọ na-akwado maka esemokwu ọha - n'otu akụkụ, ikike nke onye ọchịchị na-anya isi, n'aka nke ọzọ, ohu Allah nke ji naanị eziokwu. Gbaa gị gburugburu na-ezukọta ndị na-eme ihe nkiri a ma ama, a kpọrọ ha ka ha chebe nsọpụrụ nke ụlọ ikpe ahụ. Lelee nke ọma, n'ihi na n'otu oge, echiche efu ga-ada ada, obi ike ga-anọchikwa ya.",
+  "clues": [
+    "A maara anyị nke ọma n'ala anyị maka nkà anyị n'echiche efu, a kpọkwara anyị maka asọmpi dị ukwuu.",
+    "Anyị kwekọrịtara na anyị ga-enwe nzukọ n'ụbọchị ememme, ka mmadụ niile wee hụ ihe ngosi anyị.",
+    "Anyị tụfuru eriri na mkpara anyị, ha wee dị ka ha na-aga ngwa ngwa n'ihu ndị na-ekiri ihe na-emenụ.",
+    "Anyị lere anya ka mkpara Musa na-elo ihe anyị chepụtara, na-ekpughe eziokwu ahụ.",
+    "Anyị dara n'ala kpọọ isiala wee kwupụta na anyị kwenyere n'Onyenwe anyị Mozis na Harọn.",
+    "Onye ọchịchị ahụ yiri anyị egwu na a ga-egbutu aka na ụkwụ ma kpọgide anyị n'ogwe nkwụ, mana anyị nọgidere na-eguzosi ike."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ònye ka m bụ?",
+      "options": [
+        "Ndị Anwansi nke Fero",
+        "Ndị bi n'ọgba ahụ",
+        "Ndị nke Enyí",
+        "Ndị bi na Ar-Rass",
+        "Ndị Enyi nke Osisi"
+      ],
+      "answer": "Ndị Anwansi nke Fero"
+    },
+    "trial": {
+      "label": "Nnwale/Ihe Omume",
+      "options": [
+        "Soro enyí gaa ije ibibi Kaaba",
+        "Ehihiere n'ọgba ruo ọtụtụ narị afọ iji gbanahụ mkpagbu",
+        "A jụrụ ihe ahụ ma ala ọma jijiji bibie ya",
+        "Ọ chọrọ ka e si n'eluigwe kesaa tebụl dị ka ihe akaebe",
+        "O jiri anwansi maa Mozis aka wee kwere na Allah"
+      ],
+      "answer": "O jiri anwansi maa Musa aka wee kwere na Allah"
+    },
+    "location": {
+      "label": "Isi Ihe",
+      "options": [
+        "Ọgba na nkịta na-eche ọnụ ụzọ ya nche",
+        "Kamel dị ka ihe ịrịba ama sitere n'aka Allah",
+        "Eriri na mkpara ndị yiri ka ha na-agagharị",
+        "Nnụnụ Ababil na-ebu nkume ụrọ",
+        "Tebụl e tinyere nri sitere n'eluigwe n'elu tebụl"
+      ],
+      "answer": "Eriri na mkpara ndị yiri ka ha na-agagharị"
+    },
+    "outcome": {
+      "label": "Nsonaazụ",
+      "options": [
+        "Ekwere ma tachie obi n'ihe iyi egwu nke ịkpọgide n'obe site n'inwe ndidi",
+        "E mere ka ha hie ụra dị ka ihe ịrịba ama ruo ọtụtụ ọgbọ",
+        "A gbanwere ha ka ha bụrụ enwe maka imebi iwu ụbọchị izu ike",
+        "E liri m n'oké osimiri ka m na-achụ ndị kwere ekwe",
+        "E bibiri anyị site n'oké ifufe si n'eluigwe"
+      ],
+      "answer": "Ekwere ma tachie obi n'ihe iyi egwu nke ịkpọgide n'obe site n'inwe ndidi"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Ukhuphiswano Oluye Lwajika Lwaba Yinkolelo",
+  "intro": "Umi enkundleni exineneyo apho amandla afuna ukuthembeka nomboniso. Phambi kwakho, amacala amabini alungiselela ungquzulwano lwasesidlangalaleni - kwelinye icala, igunya lomlawuli oqhayisayo, kwelinye icala, umkhonzi ka-Allah oyedwa oxhobe ngenyaniso kuphela. Ungqonge abaculi abadumileyo, ababizelwe ukukhusela imbeko yenkundla. Bukela ngokusondeleyo, kuba ngephanyazo nje elinye, inkohliso iya kudilika kwaye ukuqiniseka kuya kuthatha indawo yayo.",
+  "clues": [
+    "Sasidume kwilizwe lethu ngobuchule bethu bokukhohlisa kwaye sabizelwa kukhuphiswano olukhulu.",
+    "Sivumelene ngentlanganiso ngomhla womnyhadala, ukuze bonke abantu bakwazi ukubona umboniso wethu.",
+    "Sazilahla phantsi iintambo zethu kunye neentonga zethu, zaza zabonakala zihamba ngokukhawuleza phambi kwababukeli.",
+    "Sibukele njengoko intonga kaMusa iginya into esasiyixokile, ityhila inyaniso.",
+    "Sawa phantsi saqubuda saza savakalisa ukukholelwa kwethu eNkosini kaMusa noHarun.",
+    "Sasongelwa ngumlawuli ngokusikwa izandla neenyawo nokubethelelwa esiqwini sesundu, kodwa sahlala siqinile."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "Izazi zikaFaro",
+        "Abantu Bomqolomba",
+        "Abantu Bendlovu",
+        "Abemi base-Ar-Rass",
+        "Amaqabane aseMthini"
+      ],
+      "answer": "Izazi zikaFaro"
+    },
+    "trial": {
+      "label": "Uvavanyo/Isiganeko",
+      "options": [
+        "Bahamba neendlovu ukuze batshabalalise iKaaba",
+        "Ndalala emqolombeni kangangeenkulungwane ukuze ndibalekele intshutshiso",
+        "Bayigatya loo milinganiselo baza batshatyalaliswa yinyikima",
+        "Wafuna itafile ebekwe ezulwini njengobungqina",
+        "Wacela umngeni kuMusa ngobugqwirha waza wakholelwa kuAllah"
+      ],
+      "answer": "Wacela umngeni kuMusa ngobugqwirha waza wakholelwa kuAllah"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "Umqolomba nenja elinde umnyango wawo",
+        "Inkamela eyimazi njengomqondiso ovela kuAllah",
+        "Iintambo kunye nabasebenzi ababebonakala ngathi bayashukuma",
+        "Iintaka zaseAbabil zithwele amatye odongwe",
+        "Itafile ebekwe ukutya okuvela ezulwini"
+      ],
+      "answer": "Iintambo kunye nabasebenzi ababebonakala ngathi bayashukuma"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "Wakholwa waza wanyamezela izisongelo zokubethelelwa emnqamlezweni ngomonde",
+        "Zenzelwe ukuba zilale njengophawu lwezizukulwana ngezizukulwana",
+        "Zenziwa iinkawu ngenxa yokuphula iSabatha",
+        "Batshoniswa elwandle ngelixa besukela amakholwa",
+        "Batshatyalaliswa kukuqhuma okukhulu okuvela esibhakabhakeni"
+      ],
+      "answer": "Wakholwa waza wanyamezela izisongelo zokubethelelwa emnqamlezweni ngomonde"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

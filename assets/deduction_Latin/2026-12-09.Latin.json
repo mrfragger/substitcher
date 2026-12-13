@@ -1,0 +1,61 @@
+{
+  "title": "Certamen Quod ad Convictionem Conversum Est",
+  "intro": "In aula plena statis, ubi potentia fidem spectaculumque postulat. Ante te, duae partes ad publicum certamen se parant — ex altera parte, auctoritas rectoris iactantis, ex altera, servus solus Allah, sola veritate armatus. Circum te congregantur histriones celebres, ad honorem aulae defendendum vocati. Observa diligenter, nam uno momento, illusio corruet et certitudo eius locum occupabit.",
+  "clues": [
+    "In terra nostra propter peritiam illusionum clari eramus et ad magnum certamen vocati sumus.",
+    "Conventum die festi constituimus, ut omnes spectaculum nostrum videre possent.",
+    "Funes et baculos deiecimus, quae ante oculos spectantium celeriter moveri visi sunt.",
+    "Observavimus dum baculus Musae quae finxeramus devoravit, veritatem patefaciens.",
+    "Prostrati, in Dominum Musae et Harunis fidem professi sumus.",
+    "A principe minati sumus manuum et pedum amputatione et crucifixione in truncis palmarum, attamen constantes mansimus."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Magi Pharaonis",
+        "Populus Speluncae",
+        "Populus Elephantis",
+        "Incolae Ar-Rass",
+        "Socii Silvae"
+      ],
+      "answer": "Magi Pharaonis"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "Cum elephantis ad Kaabam delendam processerunt",
+        "In spelunca per saecula dormivit ut persecutionem vitaret",
+        "Mensura reiecit et terrae motu deleti sunt",
+        "Mensam de caelo positam probationi postulavit",
+        "Musam magia provocavit, deinde in Deum credidit."
+      ],
+      "answer": "Musam magia provocavit, deinde in Deum credidit."
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Spelunca et canis introitum eius custodiens",
+        "Camela ut signum ab Allah",
+        "Funes et baculi qui moveri videbantur",
+        "Aves Ababilis portantes lapides fictiles",
+        "Mensa cibo de caelo instructa"
+      ],
+      "answer": "Funes et baculi qui moveri videbantur"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "Minas crucifixionis patienter credidit et sustinuit",
+        "Ad somnum facti sumus ut signum per generationes",
+        "In simias conversi sumus propter sabbatum violandum",
+        "In mari submersi sunt dum fideles persequebantur",
+        "Ingenti caelorum flatu deleti sunt"
+      ],
+      "answer": "Minas crucifixionis patienter credidit et sustinuit"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

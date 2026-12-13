@@ -1,0 +1,61 @@
+{
+  "title": "Tirania Jauregiko otoitza",
+  "intro": "Imajinatu zeure burua botere absolutuko jauregi batean, non desafioak tortura eta heriotza esan nahi duen. Aberastasunez, harrokeriaz eta sinesgaiztasunez inguratuta, arima leial batek sekretuan tinko eusten dio eta ausartzen da munduko handitasunaren haratago dagoen etxe bat eskatzera.",
+  "clues": [
+    "Jaun gorena zela aldarrikatzen zuen tiranoaren etxean bertan bizi nintzen.",
+    "Musaren bidez erakutsitako seinaleak ikusi nituen, eta nire bihotzak sinetsi zuen, jauregiak ukatu zuen bitartean.",
+    "Ibaian aurkitutako haurrarentzat erruki eskatu nuen, haur horren bidez erosotasuna etor zitezen.",
+    "Nire inguruan aldarrikatutako jainkotasun faltsua arbuiatu nuen eta Ala bakarrikri eutsi nion nire Jaun gisa.",
+    "Nire fedea ukatu baino, tortura eta mehatxuak jasan nituen.",
+    "Otoitz egin nuen: Jauna, eraiki iezadazu etxe bat Zure ondoan Paradisuan, eta salba nazazu bidegabeko jendeengandik."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Imranen emaztea.",
+        "Luten emaztea.",
+        "Faraoiaren emaztea (Asiyah)",
+        "Nuh-ren emaztea",
+        "Abu Lahaben emaztea"
+      ],
+      "answer": "Faraoiaren emaztea (Asiyah)"
+    },
+    "trial": {
+      "label": "Proba / Ekitaldia",
+      "options": [
+        "Sabbatua hautsi zuen arrantzan eginez eta zigortua izan zen",
+        "Faraoiaren jauregian bizi zirela Alarengan sinesteagatik torturatu zuten",
+        "Altxorra gorde eta lurrak irentsi egin zuen",
+        "Arkaren eraikuntza iseka egin eta ito egin zen",
+        "Zerutik mahai bat eskatu zuen froga gisa"
+      ],
+      "answer": "Faraoiaren jauregian bizi zirela Alarengan sinesteagatik torturatu zuten"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Mendiaren gainean eraikitako Arka",
+        "Paradisuko etxe bat Ala-ren ondoan otoitz egin zuen",
+        "Suak fresko eta baketsu bihurtu zuen",
+        "Zerutik bidalitako mahai-zerbitzua",
+        "Urrezko zekorra absentzian gurtzen zen"
+      ],
+      "answer": "Paradisuko etxe bat Ala-ren ondoan otoitz egin zuen"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Izenez madarikatua Surah Al-Masad-en",
+        "Itsasoan itota atzetik zihoan armadarekin batera",
+        "Sabbatua hausteagatik eraldatua",
+        "Ala-k sinestun guztientzat eredu gisa ezarria",
+        "Ala ez den idolo bihurtu zen"
+      ],
+      "answer": "Ala-k sinestun guztientzat eredu gisa ezarria"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

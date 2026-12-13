@@ -1,0 +1,61 @@
+{
+  "title": "Ir-Riħ li Ma Ġarrx Xita",
+  "intro": "F’art ta’ saħħa kbira u kburija mnaqqxa, vuċi waħedha sejħet għall-qima ta’ Wieħed biss. Miċħuda u mwaqqgħa għaċ-ċajt minn mexxejja qawwija, din il-figura baqgħet soda waqt li nġabru sħab skuri — iżda dawk is-sħab ma ġabu l-ebda ħniena, iżda tmiem deċiżiv biss.",
+  "clues": [
+    "Intbgħatt għand poplu setgħan u arroganti li kien iqim allat foloz.",
+    "Jiena appellajt lin-nies tiegħi biex iqimu lil Alla biss u biex ifittxu l-maħfra Mingħandu.",
+    "In-nies tiegħi żebilħuni, jgħiduli iblah u giddieb, u talbuni l-provi tiegħi.",
+    "Jiena ddikjarajt li Alla huwa x-Xhud tiegħi u jien ħieles minn dak li jassoċjaw miegħu.",
+    "Għedt lin-nies tiegħi li l-ebda ħsara ma tista’ tolqotni ħlief bil-permess ta’ Alla.",
+    "Jiena u dawk li emmnu miegħi ġejna salvati bil-ħniena, filwaqt li riħ qawwi u sterili qered lil dawk li kienu qed jiċħdu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, il-Qaddej ta’ Alla",
+        "Il-Profeta Idris",
+        "Il-Profeta Al-Yasa'",
+        "Profeta Hud"
+      ],
+      "answer": "Profeta Hud"
+    },
+    "trial": {
+      "label": "Prova/Avveniment",
+      "options": [
+        "Il-bini tal-Arka biex tibqa’ ħajja wara d-Dilluvju l-Kbir",
+        "Nibla’ minn ħuta kbira fil-baħar",
+        "Sejħa lin-nies ta' 'Ad biex iqimu lil Alla biss u jabbandunaw l-idoli",
+        "Mitfugħ fin-nar talli kiser l-idoli",
+        "Interpretazzjoni tal-ħolm waqt li kont il-ħabs fl-Eġittu"
+      ],
+      "answer": "Sejħa lin-nies ta' 'Ad biex iqimu lil Alla biss u jabbandunaw l-idoli"
+    },
+    "location": {
+      "label": "Element Ewlieni",
+      "options": [
+        "Ġemela mibgħuta bħala sinjal ċar",
+        "Riħ qawwi u sterili għal sebat iljieli u tmien ijiem",
+        "Għoġol magħmul minn ġojjelli tad-deheb",
+        "Għasafar li jġorru ġebel tat-tafal moħmi",
+        "Dilluvju li għatta l-art kollha"
+      ],
+      "answer": "Riħ qawwi u sterili għal sebat iljieli u tmien ijiem"
+    },
+    "outcome": {
+      "label": "Riżultat",
+      "options": [
+        "Jiena u l-fidili ġejna salvati bil-ħniena filwaqt li l-poplu tiegħi kien maqtugħ",
+        "Jien ġejt mibdul f’xadini talli kiser is-Sabat",
+        "Ġejt maħkum minn splużjoni qawwija mas-sebħ",
+        "Belagħni mill-art bit-teżori tiegħi",
+        "Għerqt mal-armata tiegħi fil-baħar"
+      ],
+      "answer": "Jiena u l-fidili ġejna salvati bil-ħniena filwaqt li l-poplu tiegħi kien maqtugħ"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

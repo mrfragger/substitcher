@@ -1,0 +1,61 @@
+{
+  "title": "Y Gystadleuaeth a Drodd yn Euogfarn",
+  "intro": "Rydych chi'n sefyll mewn llys gorlawn lle mae pŵer yn mynnu teyrngarwch a sioe. O'ch blaen, mae dwy ochr yn paratoi ar gyfer gwrthdaro cyhoeddus - ar un ochr, awdurdod llywodraethwr ymffrostgar, ar yr ochr arall, gwas unig i Allah wedi'i arfogi â gwirionedd yn unig. O'ch cwmpas mae perfformwyr enwog yn ymgynnull, wedi'u galw i amddiffyn anrhydedd y llys. Gwyliwch yn ofalus, oherwydd mewn un eiliad, bydd rhith yn chwalu a bydd sicrwydd yn cymryd ei le.",
+  "clues": [
+    "Roedden ni'n enwog yn ein gwlad am ein sgiliau mewn rhith a chawsom ein galw i gystadleuaeth fawr.",
+    "Cytunon ni ar gyfarfod ar ddiwrnod gŵyl, fel bod pawb yn gallu gweld ein harddangosfa.",
+    "Fe daflom ein rhaffau a'n ffyn i lawr, ac roedden nhw'n ymddangos yn symud yn gyflym o flaen llygaid y gwylwyr.",
+    "Gwylion ni wrth i staff Musa lyncu'r hyn roedden ni wedi'i ffugio, gan ddatgelu'r gwir.",
+    "Syrthiasom i lawr mewn ymostyngiad a datgan ein cred yn Arglwydd Musa a Harun.",
+    "Cawsom ein bygwth gan y llywodraethwr gyda thorri ein dwylo a'n traed a'n croeshoelio ar foncyffion palmwydd, ond fe wnaethon ni aros yn ddiysgog."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Pwy ydw i?",
+      "options": [
+        "Dewiniaid y Pharo",
+        "Pobl yr Ogof",
+        "Pobl yr Eliffant",
+        "Preswylwyr Ar-Rass",
+        "Cymdeithion y Coed"
+      ],
+      "answer": "Dewiniaid y Pharo"
+    },
+    "trial": {
+      "label": "Treial/Digwyddiad",
+      "options": [
+        "Gorymdeithio gydag eliffantod i ddinistrio'r Kaaba",
+        "Cysgodd mewn ogof am ganrifoedd i ddianc rhag erledigaeth",
+        "Gwrthododd y mesur a chawsant eu dinistrio gan ddaeargryn",
+        "Gofynnodd am daflen o'r nefoedd fel prawf",
+        "Heriodd Musa gyda dewiniaeth yna credodd yn Allah"
+      ],
+      "answer": "Heriodd Musa gyda dewiniaeth yna credodd yn Allah"
+    },
+    "location": {
+      "label": "Elfen Allweddol",
+      "options": [
+        "Ogof a chi yn gwarchod ei mynedfa",
+        "Camel benywaidd fel arwydd gan Allah",
+        "Rhaffau a ffyn a oedd yn ymddangos yn symud",
+        "Adar Ababil yn cario cerrig clai",
+        "Bwrdd wedi'i osod â bwyd o'r nefoedd"
+      ],
+      "answer": "Rhaffau a ffyn a oedd yn ymddangos yn symud"
+    },
+    "outcome": {
+      "label": "Canlyniad",
+      "options": [
+        "Credodd a dioddefodd fygythiadau croeshoeliad gydag amynedd",
+        "Gwnaed i gysgu fel arwydd am genedlaethau",
+        "Cawson nhw eu troi'n epaod am dorri'r Saboth",
+        "Boddwyd yn y môr wrth erlid y credinwyr",
+        "Cawsant eu dinistrio gan ffrwydrad nerthol o'r awyr"
+      ],
+      "answer": "Credodd a dioddefodd fygythiadau croeshoeliad gydag amynedd"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

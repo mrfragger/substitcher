@@ -1,0 +1,61 @@
+{
+  "title": "Durimi i kujtuar në mëshirë",
+  "intro": "Midis emrave të panumërt të përcjellë nëpërmjet zbulesës, një figurë shkëlqen në heshtje pa një histori të gjatë apo përballje dramatike. I nderuar në një përmendje të shkurtër por të fuqishme së bashku me shërbëtorë të tjerë të palëkundur, ky shpirt mbahet mend për qëndrueshmëri dhe drejtësi në vend të mrekullive apo mbretërive. Detyra është të zbulohet një identitet i ruajtur në durim dhe mëshirë hyjnore.",
+  "clues": [
+    "Unë përmendem në Kuran vetëm shkurtimisht, pa një histori të gjatë dhe të detajuar rreth meje.",
+    "Më kujtojnë së bashku me Ismailin dhe Idrisin në të njëjtin fragment.",
+    "Më përshkruajnë si ndër ata që ishin të durueshëm dhe të qëndrueshëm.",
+    "Unë numërohem ndër robërit e drejtë të Allahut.",
+    "Allahu përmend se unë u pranova në mëshirën e Tij.",
+    "Emri im do të thotë ai që ka një pjesë ose përgjegjësi, dhe unë njihem si Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kush jam unë?",
+      "options": [
+        "Ebu Lehebi Kundërshtari",
+        "Karuni, Mburveshësi i Pasur",
+        "Hamani Ndërtuesi",
+        "Profeti Dhul-Kifl",
+        "Nemrudi Tirani"
+      ],
+      "answer": "Profeti Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Provë/Ngjarje",
+      "options": [
+        "Udhëheqja e një ushtrie kundër Talutit në betejë",
+        "I lavdëruar për durimin dhe drejtësinë përkrah profetëve të tjerë",
+        "Duke debatuar me Ibrahimin rreth mbretërisë, jetës dhe vdekjes",
+        "Të gëlltitet nga një peshk i madh në det",
+        "Ndërtimi i një kulle të lartë për të parë qiellin"
+      ],
+      "answer": "I lavdëruar për durimin dhe drejtësinë përkrah profetëve të tjerë"
+    },
+    "location": {
+      "label": "Elementi kyç",
+      "options": [
+        "Ushtria e elefantëve në Mekë",
+        "Shpella e të fjeturve",
+        "Deti u nda për Musën",
+        "Zjarri i përgatitur për Ibrahimin",
+        "Përmendur së bashku me Ismailin dhe Idrisin"
+      ],
+      "answer": "Përmendur së bashku me Ismailin dhe Idrisin"
+    },
+    "outcome": {
+      "label": "Rezultati",
+      "options": [
+        "I mallkuar me duar dhe flakë që po prishen",
+        "I pranuar në mëshirën e Allahut midis të mirëve",
+        "I gëlltitur nga toka me thesare",
+        "U mbyt në det me pritësit",
+        "Shkatërrohet nga një shpërthim i fuqishëm nga qielli"
+      ],
+      "answer": "I pranuar në mëshirën e Allahut midis të mirëve"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Ang Nagliliyab na Pinagningas ng Kapalaluan",
+  "intro": "Gunigunihin ang pagiging napakalapit sa liwanag ng rebelasyon na ang pagkakamag-anak ay nag-alok ng upuan sa unahan, ngunit sa halip ay pinili ang pagmamataas at pangungutya. Ito ang kwento ng isang tao na ang kayamanan at katayuan ay nangangako ng proteksyon, ngunit ang poot sa katotohanan ay nagselyo ng isang kapalaran na imortalisa sa isang maikli at masakit na kabanata.",
+  "clues": [
+    "Ako ang pinakamalapit na kadugo ng huling Sugo, ngunit ako ang naging isa sa pinakamatinding kaaway.",
+    "Ginamit ko ang aking mga kamay, ang aking dila, at ang aking kayamanan upang mangutya, manakit, at hadlangan ang panawagan kay Allah.",
+    "Binalaan ako na kahit ang aking kayamanan o ang aking kinita ay hindi kailanman makapagliligtas sa akin.",
+    "Ipinagsama ako sa kapahamakan kasama ang aking asawa, ang tagapagdala ng panggatong na nagpasiklab ng poot.",
+    "Isang buong Surah ang ipinahayag tungkol sa akin, na nagpapahayag ng pagkawasak sa aking mga kamay.",
+    "Kilala ako bilang Ama ng Apoy, na nakatadhana para sa nagliliyab na Apoy."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Sino Ako?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayyah ibn Khalaf",
+        "Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Akdang Kilala",
+      "options": [
+        "Pinangunahan ang isang hukbo na may mga elepante laban sa Kaaba",
+        "Nakipagtalo kay Ibrahim tungkol sa pagbibigay ng buhay at kamatayan",
+        "Patuloy na tinutulan, kinutya, at sinaktan si Propeta Muhammad",
+        "Natulog sa isang kuweba nang maraming siglo upang makatakas sa pag-uusig",
+        "Mga inukit na bahay sa mga bundok sa Al-Hijr"
+      ],
+      "answer": "Patuloy na tinutulan, kinutya, at sinaktan si Propeta Muhammad"
+    },
+    "location": {
+      "label": "Pangunahing Elemento ng Pagkawasak",
+      "options": [
+        "Isang ginintuang guya na umungal",
+        "Isang palasyong salamin na may makinis na sahig",
+        "Isang lubid na gawa sa pilipit na hibla ng palma",
+        "Isang tungkod na naghati sa dagat",
+        "Isang arka na itinayo sa ilalim ng banal na tagubilin"
+      ],
+      "answer": "Isang lubid na gawa sa pilipit na hibla ng palma"
+    },
+    "outcome": {
+      "label": "Banal na Resulta",
+      "options": [
+        "Pinagkalooban ng kaharian ng hangin, jinn, at mga ibon",
+        "Ibinangon nang buhay sa kalangitan at pinarangalan",
+        "Pinatulog nang isandaang taon pagkatapos ay binuhay muli",
+        "Naligtas kasama ng mga mananampalataya sakay ng arka mula sa baha",
+        "Hinatulang pumasok sa nagliliyab na Apoy, na walang pakinabang na kayamanan"
+      ],
+      "answer": "Hinatulang pumasok sa nagliliyab na Apoy, na walang pakinabang na kayamanan"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

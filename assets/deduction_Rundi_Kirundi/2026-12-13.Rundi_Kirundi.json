@@ -1,0 +1,61 @@
+{
+  "title": "Umuriro waturiwe n'ubwibone",
+  "intro": "Ibaze ko uri hafi cane y’umuco w’ihishurirwa ku buryo ubucuti bwatanga icicaro co ku murongo w’imbere, yamara ugahitamwo ubwibone n’ugutwenga aho kubigira. Iyi ni inkuru y’umuntu ubutunzi bwiwe n’ikibanza ciwe vyasezeranye gukingirwa, ariko urwanko rwiwe ku kuri rwashizeko ikidodo ku bijanye n’iherezo ry’ubuzima ryari ridapfa mu kigabane kigufi kandi gitobekeranya.",
+  "clues": [
+    "Nari mu bafitaniye amaraso ya hafi cane n’Intumwa ya nyuma, yamara nacitse umwe mu bansi b’inkazi cane.",
+    "Nakoresheje ibiganza vyanje, ururimi rwanje, n’ubutunzi bwanje kugira ngo ntwenge, nkore nabi, no kubuza guhamagara Allah.",
+    "Naragabishijwe yuko ubutunzi bwanje canke ivyo nkora bitazokwigera binkiza.",
+    "Ndi kumwe n’uwo twubakanye, uwutwara inkwi yatumye haba urwanko.",
+    "Sura yose yarahishuriwe kuri jewe, imenyesha ukuzimangana kw’ibiganza vyanje.",
+    "Nzwi nka Se w’Urubeya, n’Umuriro ururumba."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Jewe ndi nde?",
+      "options": [
+        "Walidi mwene Mugira",
+        "Utuba mwene Rabiya",
+        "Umaya Ibinu Khalafu",
+        "Abu Yahli",
+        "Abu Lahabu"
+      ],
+      "answer": "Abu Lahabu"
+    },
+    "trial": {
+      "label": "Igikorwa kizwi cane",
+      "options": [
+        "Yarongoye ingabo zifise inzovu zirwanya Kaaba .",
+        "Yatonganye na Ibrahimu ku bijanye no gutanga ubuzima n'urupfu .",
+        "Yagumye arwanya, atwengera mw’ijigo, kandi akagirira nabi Umuhanuzi Muhamadi .",
+        "Yararyamye mu mwobo ibinjana n'ibindi kugira ngo ntibatotezwe .",
+        "Inzu zibajwe mu misozi i Al-Hijr"
+      ],
+      "answer": "Yagumye arwanya, atwengera mw’ijigo, kandi akagirira nabi Umuhanuzi Muhamadi ."
+    },
+    "location": {
+      "label": "Ikintu nyamukuru co gusenyuka",
+      "options": [
+        "Inyana y’inzahabu yavuze .",
+        "Ingoro y'ibirahuri ifise hasi haryoshe",
+        "Umugozi w'insinga z'ikiganza zigoramye",
+        "Inkoni yagabanya ikiyaga .",
+        "Ubwato bwakozwe bivuye ku nyigisho z’Imana ."
+      ],
+      "answer": "Umugozi w'insinga z'ikiganza zigoramye"
+    },
+    "outcome": {
+      "label": "Inyishu y'Imana",
+      "options": [
+        "Yarahawe ubwami bw’umuyaga, amajini n’inyoni .",
+        "Kuzurwa ari muzima mw’ijuru no guterwa iteka .",
+        "Yasinzirijwe imyaka ijana hanyuma akazurwa .",
+        "Yakijijwe hamwe n'abizera bari mu bwato mu mwuzure .",
+        "Yaciriwe urubanza rwo kwinjira mu muriro ururumba, afise ubutunzi ata co bumaze ."
+      ],
+      "answer": "Yaciriwe urubanza rwo kwinjira mu Muriro ururumba, afise ubutunzi ata co bumaze ."
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

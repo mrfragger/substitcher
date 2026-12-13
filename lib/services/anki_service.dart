@@ -854,13 +854,14 @@ class AnkiService {
         }
       }
 
-      // Filter out optional Bismillah (000) files, except for 001 (Surah Al-Fatiha)
+      // Not reported as missing: optional Bismillah (000) files, and 001001,
+      // which createAudiobook() replaces with the bundled copy.
       final isFirstAyah = RegExp(r'^001_?001$');
       final isAyahZero = RegExp(r'^\d{3}_?000$');
 
       final filtered = missing.where((f) {
         final n = path.basenameWithoutExtension(f);
-        return !isAyahZero.hasMatch(n) || isFirstAyah.hasMatch(n);
+        return !isFirstAyah.hasMatch(n) && !isAyahZero.hasMatch(n);
       }).toSet().toList()..sort();
 
       return filtered;

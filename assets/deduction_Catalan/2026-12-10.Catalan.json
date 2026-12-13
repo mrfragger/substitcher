@@ -1,0 +1,61 @@
+{
+  "title": "La Vall dels Dos Jardins",
+  "intro": "Imagineu-vos entrar en una vall beneïda per l'abundància per tots els costats, on les provisions flueixen sense dificultats i la gratitud és l'únic preu que es demana. Aquesta és la història d'una comunitat pròspera a qui se li van donar dos exuberants jardins com a signe del favor diví, però que va ser posada a prova per la ingratitud i l'allunyament.",
+  "clues": [
+    "Érem una comunitat amb un senyal clar al nostre lloc de residència.",
+    "Vivíem entre dos jardins, un a la dreta i l'altre a l'esquerra.",
+    "Ens van dir que mengéssim de la provisió del nostre Senyor i que li estiguéssim agraïts.",
+    "Vam ser beneïts amb una bona terra i un Senyor Molt Perdonador.",
+    "Ens vam girar, així que la inundació de la presa va ser enviada contra nosaltres.",
+    "Vam substituir els nostres dos jardins per jardins de fruits amargs, tamarius i lotus escassos."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui sóc jo?",
+      "options": [
+        "El poble de Yunus",
+        "La gent de Tubba",
+        "Els companys d'Ar-Rass",
+        "La gent de Saba",
+        "El poble de Madyan"
+      ],
+      "answer": "La gent de Saba"
+    },
+    "trial": {
+      "label": "Prova / Esdeveniment",
+      "options": [
+        "El poderós terratrèmol que ens va atrapar a l'alba",
+        "L'explosió tronadora que ens va deixar sense vida a casa nostra",
+        "Ofegant-se al mar mentre perseguia els creients",
+        "Pedres d'argila cuita van ploure sobre nosaltres",
+        "La inundació de la presa enviada després de girar-se"
+      ],
+      "answer": "La inundació de la presa enviada després de girar-se"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Els dos jardins a la dreta i a l'esquerra",
+        "Una arca de fusta construïda sota la vigilància divina",
+        "Pilars elevats sense parangó a les terres",
+        "Un vedell d'or que va mugir",
+        "Cases esculpides a les muntanyes"
+      ],
+      "answer": "Els dos jardins a la dreta i a l'esquerra"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Ens van transformar en simis per haver trencat el Sàbat",
+        "Ens vam salvar mitjançant la separació del mar",
+        "Els nostres jardins van ser substituïts per fruits amargs, tamarius i alguns arbres de lotus",
+        "Un exèrcit d'ocells va bombardejar el nostre exèrcit amb pedres",
+        "Ens van fer dormir en una cova durant molts anys"
+      ],
+      "answer": "Els nostres jardins van ser substituïts per fruits amargs, tamarius i alguns arbres de lotus"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

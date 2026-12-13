@@ -1,0 +1,61 @@
+{
+  "title": "Akansie a Ɛdanee Gyidi",
+  "intro": "Wogyina asɛnnibea a nnipa ahyɛ mu ma a tumi hwehwɛ sɛ wodi nokware na wohwɛ nneɛma a ɛyɛ nwonwa mu. Wɔ w’anim no, afanu mmienu siesie wɔn ho ma baguam ntɔkwaw — ɔfã baako no, sodifoɔ a ɔhoahoa ne ho tumi, ɔfa foforɔ no, Allah akoa a ɔyɛ ankonam a ɔkura nokorɛ nko ara. Boaboa nnwontofo a wɔagye din, a wɔafrɛ wɔn sɛ wɔmmɛbɔ asɛnnibea no anuonyam ho ban no atwa wo ho ahyia. Hwɛ yiye, efisɛ bere tiaa bi mu no, adwemmɔne bɛhwe ase na ahotoso besi n’ananmu.",
+  "clues": [
+    "Ná yɛagye din wɔ yɛn asase so wɔ yɛn ahokokwaw wɔ adwemmɔne mu na wɔfrɛɛ yɛn sɛ yɛmmra akansi kɛse bi ase.",
+    "Yɛpenee so sɛ yɛbɛyɛ nhyiam wɔ afahyɛ da bi, sɛnea ɛbɛyɛ a nnipa no nyinaa betumi ahu yɛn ɔyɛkyerɛ no.",
+    "Yɛtow yɛn nhama ne yɛn poma guu fam, na ɛte sɛ nea ɛretu ntɛmntɛm wɔ wɔn a wɔrehwɛ no ani so.",
+    "Yɛhwɛɛ sɛnea Musa poma no menee nea yɛayɛ no, na ɛdaa nokware no adi.",
+    "Yɛhwee ase wɔ kotow mu na yɛpaee mu kae sɛ yɛwɔ Musa ne Harun Awurade mu gyidi.",
+    "Sodifo no hunahunaa yɛn sɛ obetwitwa yɛn nsa ne yɛn nan na wɔabɔ yɛn asɛndua mu wɔ nsateaa dua so, nanso yɛkɔɔ so pintinn."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Meyɛ Henanom?",
+      "options": [
+        "Farao nkonyaayifo no",
+        "Nnipa a Wɔte Ɔbodan no mu",
+        "Nnipa a Wɔyɛ Asono",
+        "Wɔn a Wɔte Ar-Rass",
+        "Nnua no mu Ahokafoɔ"
+      ],
+      "answer": "Farao nkonyaayifo no"
+    },
+    "trial": {
+      "label": "Sɔhwɛ/Asɛm a esii",
+      "options": [
+        "Wɔne asono nantewee sɛ wɔrekɔsɛe Kaaba",
+        "Ɔdaa ɔbodan mu mfehaha pii sɛnea ɛbɛyɛ a obeguan ɔtaa",
+        "Wɔpoo susudua no na asasewosow sɛee wɔn",
+        "Wɔhwehwɛɛ pon a wɔatrɛw mu afi soro sɛ adanse",
+        "Ɔde nkonyaayi twaa Musa mpoa afei ogyee Allah dii"
+      ],
+      "answer": "Ɔde nkonyaayi twaa Musa mpoa afei ogyee Allah dii"
+    },
+    "location": {
+      "label": "Ade Titiriw",
+      "options": [
+        "Ɔbodan ne ɔkraman bi a ɔrewɛn n’abrannaa",
+        "Yoma abaa bi se Nsenkyerennee a efiri Allah ho",
+        "Nhama ne poma a ɛte sɛ nea ɛretu",
+        "Ababil nnomaa a wɔsoa dɔteɛ abo",
+        "Pono a aduan a efi soro atrɛw mu"
+      ],
+      "answer": "Nhama ne poma a ɛte sɛ nea ɛretu"
+    },
+    "outcome": {
+      "label": "Nsunsuansoɔ",
+      "options": [
+        "Wɔde boasetɔ gye dii na ogyinaa ahunahuna a ɛne sɛ wɔbɛbɔ wɔn asɛndua mu no ano",
+        "Wɔmaa wɔdaa sɛ sɛnkyerɛnne awo ntoatoaso pii",
+        "Wɔdan wɔn akraman esiane Homeda a wobuu so nti",
+        "Wɔmemee wɔ ɛpo mu bere a na wɔredi agyidifo no akyi no",
+        "Wɔsɛee wɔn denam ɔtopae kɛse bi a efi soro so"
+      ],
+      "answer": "Wɔde boasetɔ gye dii na ogyinaa ahunahuna a ɛne sɛ wɔbɛbɔ wɔn asɛndua mu no ano"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Lepnuma iekurtā liesma",
+  "intro": "Iedomājieties, ka atrodaties tik tuvu atklāsmes gaismai, ka radniecība piedāvā vietu pirmajā rindā, tomēr tā vietā izvēloties lepnumu un izsmieklu. Šis ir stāsts par personu, kuras bagātība un statuss solīja aizsardzību, bet kuras naidīgums pret patiesību apzīmogoja likteni, kas iemūžināts īsā, caururbjošā nodaļā.",
+  "clues": [
+    "Man bija visciešākās asins saites ar pēdējo Vēstnesi, tomēr es kļuvu par vienu no niknākajiem ienaidniekiem.",
+    "Es izmantoju savas rokas, mēli un bagātību, lai izsmietu, nodarītu ļaunumu un bloķētu Allāha piesaukšanu.",
+    "Mani brīdināja, ka ne mana bagātība, ne nopelnītais mani nekad neglābs.",
+    "Esmu sagrauts pārī ar savu dzīvesbiedru, malkas nesēju, kurš kurināja naidīgumu.",
+    "Par mani tika atklāta visa sura, pasludinot, ka manām rokām pienākas bojāeja.",
+    "Esmu pazīstams kā Liesmas Tēvs, lemts liesmojošai Ugunij."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Valīds ibn al-Mughira",
+        "Utba ibn Rabija",
+        "Umaija ibn Halafs",
+        "Abu Džahls",
+        "Abu Lahābs"
+      ],
+      "answer": "Abu Lahābs"
+    },
+    "trial": {
+      "label": "Bēdīgi slavens darbs",
+      "options": [
+        "Vadīja armiju ar ziloņiem pret Kaabu",
+        "Strīda ar Ibrahimu par dzīvības un nāves došanu",
+        "Pastāvīgi iebilda pret pravieti Muhamedu, izsmēja viņu un nodarīja viņam pāri",
+        "Gadsimtiem ilgi gulēja alā, lai izvairītos no vajāšanām",
+        "Kalnos izcirstas mājas Al-Hidžrā"
+      ],
+      "answer": "Pastāvīgi iebilda pret pravieti Muhamedu, izsmēja viņu un nodarīja viņam pāri"
+    },
+    "location": {
+      "label": "Sagraušanas galvenais elements",
+      "options": [
+        "Zelta teļš, kas bļāva",
+        "Stikla pils ar gludu grīdu",
+        "Savītas palmu šķiedras virve",
+        "Personāla loceklis, kas pāršķīra jūru",
+        "Šķirsts, kas celts pēc dievišķa norādījuma"
+      ],
+      "answer": "Savītas palmu šķiedras virve"
+    },
+    "outcome": {
+      "label": "Dievišķais iznākums",
+      "options": [
+        "Piešķirta vēja, džinu un putnu valstība",
+        "Augšupcelts debesīs un godināts",
+        "Liekts gulēt simts gadus un tad augšāmcelts",
+        "Glābts kopā ar ticīgajiem uz šķirsta no plūdiem",
+        "Nolemts ieiet liesmojošā ugunī, bez bagātības, kas viņam neko nedos."
+      ],
+      "answer": "Nolemts ieiet liesmojošā ugunī, bez bagātības, kas viņam neko nedos."
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

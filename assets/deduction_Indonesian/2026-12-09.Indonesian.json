@@ -1,0 +1,61 @@
+{
+  "title": "Kontes yang Berujung pada Hukuman",
+  "intro": "Anda berdiri di pengadilan yang penuh sesak di mana kekuasaan menuntut kesetiaan dan pertunjukan. Di hadapan Anda, dua pihak bersiap untuk konfrontasi publik — di satu sisi, otoritas seorang penguasa yang sombong, di sisi lain, seorang hamba Allah yang sendirian hanya bersenjata dengan kebenaran. Di sekitar Anda berkumpul para pemain terkenal, dipanggil untuk membela kehormatan pengadilan. Perhatikan baik-baik, karena dalam sekejap, ilusi akan runtuh dan kepastian akan menggantikannya.",
+  "clues": [
+    "Kami terkenal di negeri kami karena keahlian kami dalam ilusi dan dipanggil untuk mengikuti kontes besar.",
+    "Kami sepakat untuk mengadakan pertemuan pada hari festival, agar semua orang dapat menyaksikan pertunjukan kami.",
+    "Kami melemparkan tali dan tongkat kami, dan semuanya tampak bergerak cepat di depan mata para penonton.",
+    "Kami menyaksikan bagaimana staf Musa menelan mentah-mentah apa yang telah kami rekayasa, sehingga kebenaran terungkap.",
+    "Kami sujud dan menyatakan kepercayaan kepada Tuhan Musa dan Harun.",
+    "Kami diancam oleh penguasa akan dipotong tangan dan kaki serta disalib di batang pohon palem, namun kami tetap teguh."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Siapakah Saya?",
+      "options": [
+        "Para Penyihir Firaun",
+        "Orang-orang Gua",
+        "Orang-orang Gajah",
+        "Para Penghuni Ar-Rass",
+        "Para Sahabat Hutan"
+      ],
+      "answer": "Para Penyihir Firaun"
+    },
+    "trial": {
+      "label": "Percobaan/Acara",
+      "options": [
+        "Berbaris dengan gajah untuk menghancurkan Ka'bah",
+        "Tidur di dalam gua selama berabad-abad untuk menghindari penganiayaan.",
+        "Menolak kebijakan tersebut dan hancur akibat gempa bumi.",
+        "Meminta hidangan yang disiapkan dari surga sebagai bukti.",
+        "Ia menantang Musa dengan sihir lalu beriman kepada Allah."
+      ],
+      "answer": "Ia menantang Musa dengan sihir lalu beriman kepada Allah."
+    },
+    "location": {
+      "label": "Elemen Kunci",
+      "options": [
+        "Sebuah gua dan seekor anjing yang menjaga pintu masuknya",
+        "Unta betina sebagai tanda dari Allah",
+        "Tali dan tongkat yang tampak bergerak",
+        "Burung-burung Ababil membawa batu-batu tanah liat.",
+        "Meja yang dipenuhi dengan makanan dari surga"
+      ],
+      "answer": "Tali dan tongkat yang tampak bergerak"
+    },
+    "outcome": {
+      "label": "Hasil",
+      "options": [
+        "Percaya dan menanggung ancaman penyaliban dengan sabar.",
+        "Ditidurkan sebagai pertanda bagi generasi-generasi mendatang.",
+        "Mereka diubah menjadi kera karena melanggar hari Sabat.",
+        "Mereka tenggelam di laut saat mengejar orang-orang beriman.",
+        "Hancur akibat ledakan dahsyat dari langit."
+      ],
+      "answer": "Percaya dan menanggung ancaman penyaliban dengan sabar."
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

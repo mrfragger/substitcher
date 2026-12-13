@@ -1,0 +1,61 @@
+{
+  "title": "Ny rivotra izay tsy nitondra orana",
+  "intro": "Tao amin'ny tany iray feno hery goavana sy avonavona voasokitra, nisy feo manirery niantso ny hivavahana amin'ny Iray irery ihany. Nolavin'ireo mpitarika mahery sy noesoin'izy ireo mafy ity olona ity, ary nijoro mafy izy raha niangona ny rahona maizina — saingy tsy nitondra famindram-po ireo rahona ireo, fa fiafarana farany fotsiny.",
+  "clues": [
+    "Nirahina ho any amin'ny vahoaka mahery sy miavonavona izay nanompo andriamani-diso aho.",
+    "Niantso ny vahoakako aho mba hanompo an'i Allah irery ihany ary hangataka famelan-keloka Aminy.",
+    "Naneso ahy ny oloko, niantso ahy ho adala sy mpandainga, ary nangataka ny porofoko.",
+    "Nanambara aho fa i Allah no Vavolombelonako ary afaka amin'izay ampifandraisin'izy ireo Aminy aho.",
+    "Nilaza tamin'ny oloko aho fa tsy hisy loza hikasika ahy raha tsy noho ny fahazoan-dàlan'i Allah.",
+    "Izaho sy ireo izay nino niaraka tamiko dia voavonjy tamin'ny famindram-po, raha ny rivotra mahery tsy misy sakafo kosa nandringana ireo nandà."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, ilay mpanompon'Andriamanitra",
+        "Mpaminany Idris",
+        "Mpaminany Al-Yasa'",
+        "Mpaminany Hoda"
+      ],
+      "answer": "Mpaminany Hoda"
+    },
+    "trial": {
+      "label": "Fitsapana/Hetsika",
+      "options": [
+        "Fanamboarana ny Sambofiara mba ho tafavoaka velona tamin'ny Safodrano Lehibe",
+        "Voatelin'ny trondro goavambe any an-dranomasina",
+        "Miantso ny vahoakan'i 'Ad mba hanompo an'i Allah irery ihany ary handao ny sampy",
+        "Atsipy ao anaty afo mba hanapotehana ny sampy",
+        "Fandikana ny nofy raha mbola nigadra tany Ejipta"
+      ],
+      "answer": "Miantso ny vahoakan'i 'Ad mba hanompo an'i Allah irery ihany ary handao ny sampy"
+    },
+    "location": {
+      "label": "Singa fototra",
+      "options": [
+        "Ramevavavy nalefa ho famantarana mazava",
+        "Rivotra mahery vaika tsy misy zavamaniry nandritra ny fito alina sy valo andro",
+        "Ombilahy kely vita amin'ny firavaka volamena",
+        "Vorona mitondra vato vita amin'ny tanimanga masaka",
+        "Safodrano izay nandrakotra ny tany manontolo"
+      ],
+      "answer": "Rivotra mahery vaika tsy misy zavamaniry nandritra ny fito alina sy valo andro"
+    },
+    "outcome": {
+      "label": "vokatra",
+      "options": [
+        "Izaho sy ireo mpino dia voavonjy tamin'ny famindram-po raha ny oloko kosa dia noravana",
+        "Novaina ho rajako aho noho ny fandikana ny Sabata",
+        "Nosamborin'ny fipoahana mahery vaika aho tamin'ny maraina",
+        "Natelina tamin'ny tany niaraka tamin'ny haren'ny fanahiko aho",
+        "Nilentika tao an-dranomasina niaraka tamin'ny miaramilako aho"
+      ],
+      "answer": "Izaho sy ireo mpino dia voavonjy tamin'ny famindram-po raha ny oloko kosa dia noravana"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

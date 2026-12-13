@@ -1,0 +1,61 @@
+{
+  "title": "La Vallée des Deux Jardins",
+  "intro": "Imaginez pénétrer dans une vallée où l'abondance règne en maître, où les ressources abondent sans difficulté et où la gratitude est le seul prix à payer. Voici l'histoire d'une communauté prospère à qui l'on a offert deux jardins luxuriants en signe de faveur divine, mais qui a été mise à l'épreuve par l'ingratitude et le rejet.",
+  "clues": [
+    "Nous étions une communauté à qui un signe clair avait été donné dans notre lieu d'habitation.",
+    "Nous vivions entre deux jardins, l'un à notre droite et l'autre à notre gauche.",
+    "Il nous a été dit de nous nourrir des dons de notre Seigneur et de lui être reconnaissants.",
+    "Nous avons eu la chance de posséder une bonne terre et un Seigneur très miséricordieux.",
+    "Nous avons fait demi-tour, et le torrent du barrage s'est déversé sur nous.",
+    "Nos deux jardins ont été remplacés par des jardins de fruits amers, de tamaris et de quelques lotiers."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Le peuple de Yunus",
+        "Le peuple de Tubba",
+        "Les Compagnons d'Ar-Rass",
+        "Le peuple de Saba",
+        "Le peuple de Madyan"
+      ],
+      "answer": "Le peuple de Saba"
+    },
+    "trial": {
+      "label": "Essai / Événement",
+      "options": [
+        "Le puissant tremblement de terre qui nous a saisis à l'aube",
+        "L'explosion tonitruante qui nous a laissés sans vie dans nos maisons",
+        "Se noyer en mer en poursuivant les croyants",
+        "Des pierres d'argile cuite nous sont tombées dessus comme une pluie.",
+        "Le torrent du barrage envoyé après s'être détourné"
+      ],
+      "answer": "Le torrent du barrage envoyé après s'être détourné"
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "Les deux jardins de droite et de gauche",
+        "Une arche en bois construite sous la protection divine",
+        "Des piliers imposants, sans égal dans le pays",
+        "Un veau doré qui mugissait",
+        "Maisons creusées dans les montagnes"
+      ],
+      "answer": "Les deux jardins de droite et de gauche"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "Nous avons été transformés en singes pour avoir transgressé le sabbat.",
+        "Nous avons été sauvés par la séparation de la mer",
+        "Nos jardins ont été remplacés par des arbres fruitiers amers, des tamaris et quelques lotiers.",
+        "Une armée d'oiseaux a bombardé notre armée de pierres.",
+        "On nous a fait dormir dans une grotte pendant de nombreuses années."
+      ],
+      "answer": "Nos jardins ont été remplacés par des arbres fruitiers amers, des tamaris et quelques lotiers."
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

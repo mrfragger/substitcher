@@ -19,6 +19,7 @@ Opus chaptered audiobook player, encoder and editor with colored subtitles and f
 - Edit Metadata (chapters, author, title) of opus audiobook
 - Paste List of text to rename files, two surah lists
 - denoise audio with DeepFilterNet3 (36MB for runtime and model).  Old audio with static, hiss, keyboard clicking, fan noise removes all that noise and leaves just the speech. ~22x realtime speed on Mac M1.
+- if encounter an offset mp3 error then one or more mp3s are defective.  Fix by re-encoding just that directory with ` mkdir -p out && for f in *.mp3; do ffmpeg -nostdin -loglevel error -err_detect ignore_err -i "$f" -vn -f wav -     | lame -V2 --vbr-new --silent - "out/$f"; done`
 
 ![](images/encode.jpg)
 

@@ -1,0 +1,61 @@
+{
+  "title": "Elden tänd av stolthet",
+  "intro": "Tänk dig att vara så nära uppenbarelsens ljus att släktskap erbjöd en plats på första parkett, men ändå välja stolthet och hån istället. Detta är berättelsen om en person vars rikedom och status lovade beskydd, men vars fientlighet mot sanningen beseglade ett öde som förevigats i ett kort, genomträngande kapitel.",
+  "clues": [
+    "Jag var av de närmaste blodsbanden till den siste Budbäraren, men ändå blev jag en av de hårdaste fienderna.",
+    "Jag använde mina händer, min tunga och min rikedom för att håna, skada och blockera kallelsen till Allah.",
+    "Jag blev varnad för att varken mina rikedomar eller vad jag tjänade någonsin skulle kunna rädda mig.",
+    "Jag är i förfall parad med min make, vedbäraren som underblåste fientlighet.",
+    "En hel sura uppenbarades om mig, som förkunnade förgås i mina händer.",
+    "Jag är känd som Flammans Fader, ämnad för en flammande Eld."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayyah ibn Khalaf",
+        "Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Ökänd gärning",
+      "options": [
+        "Ledde en armé med elefanter mot Kaba",
+        "Grälade med Ibrahim om att ge liv och död",
+        "Ihållande motsatte sig, hånade och skadade profeten Muhammed",
+        "Sov i en grotta i århundraden för att undkomma förföljelse",
+        "Uthuggna hus i bergen vid Al-Hijr"
+      ],
+      "answer": "Ihållande motsatte sig, hånade och skadade profeten Muhammed"
+    },
+    "location": {
+      "label": "Nyckelelement i ruin",
+      "options": [
+        "En guldkalv som röjde",
+        "Ett glaspalats med slätt golv",
+        "Ett rep av tvinnad palmfiber",
+        "En stav som delade havet",
+        "En ark byggd under gudomlig instruktion"
+      ],
+      "answer": "Ett rep av tvinnad palmfiber"
+    },
+    "outcome": {
+      "label": "Gudomligt resultat",
+      "options": [
+        "Beviljades ett kungarike av vind, djinn och fåglar",
+        "Levande upphöjd till himlen och hedrad",
+        "Skapad för att sova i hundra år och sedan uppstånden",
+        "Frälst från syndafloden med de troende ombord på arken",
+        "Dömd att gå in i en flammande eld, med rikedom utan nytta"
+      ],
+      "answer": "Dömd att gå in i en flammande eld, med rikedom utan nytta"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

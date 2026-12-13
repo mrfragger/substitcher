@@ -1,0 +1,61 @@
+{
+  "title": "Turo Abien Bon no",
+  "intro": "Fa no sɛ wobɛhyɛn bon bi a wɔahyira so sɛ nneɛma pii wɔ afã biara, baabi a nsiesiei sen a ahokyere biara nni mu na aseda nkutoo ne bo a wɔsrɛ no. Eyi yɛ mpɔtam bi a wodi yiye a wɔmaa wɔn turo abien a ɛyɛ frɔmfrɔm sɛ ɔsoro adom ho sɛnkyerɛnne, nanso wɔde anisɔ a wonni ne wɔn a wɔdan wɔn ho sɔ hwɛe ho asɛm.",
+  "clues": [
+    "Ná yɛyɛ mpɔtam hɔfo a wɔama yɛn sɛnkyerɛnne a emu da hɔ wɔ yɛn tenabea.",
+    "Ná yɛte turo abien ntam, biako wɔ yɛn nifa na biako nso wɔ yɛn benkum.",
+    "Wɔka kyerɛɛ yɛn sɛ yenni yɛn Awurade nsiesiei no na yɛnda No ase.",
+    "Wɔhyiraa yɛn wɔ asase pa ne Awurade a Ɔde Bɔne Fafiri.",
+    "Yɛdan yɛn ho, enti wɔsomaa abura no mu nsuyiri no baa yɛn so.",
+    "Yɛmaa wɔde turo a nnuaba a ɛyɛ nwononwono, tamarisk, ne lote nnua a ɛnnɔɔso wom sii yɛn turo abien no ananmu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Meyɛ Henanom?",
+      "options": [
+        "Yunus Nkurɔfo",
+        "Nnipa a Wɔte Tubba",
+        "Ahokafoɔ a wɔwɔ Ar-Rass",
+        "Nnipa a Wɔte Saba",
+        "Nnipa a Wɔte Madyan"
+      ],
+      "answer": "Nnipa a Wɔte Saba"
+    },
+    "trial": {
+      "label": "Asɔhwɛ / Adeyɛ",
+      "options": [
+        "Asasewosow a ano yɛ den a ɛkyeree yɛn anɔpatutuutu no",
+        "Aprannaa a ɛpaee a ɛmaa yɛn nkwa nni yɛn afie mu",
+        "Nsuo a ɛmenee wɔ ɛpo mu berɛ a ɔredi agyidifoɔ no akyi",
+        "Abo a wɔde dɔte a wɔato tɔe guu yɛn so",
+        "Nsuyiri a ɛbaa abura no mu no somae bere a ɛdanee ne ho akyi"
+      ],
+      "answer": "Nsuyiri a ɛbaa abura no mu no somae bere a ɛdanee ne ho akyi"
+    },
+    "location": {
+      "label": "Ade Titiriw",
+      "options": [
+        "Turo abien a ɛwɔ nifa ne benkum so no",
+        "Nnua adaka a wɔde ɔsoro hwɛ ase",
+        "Adum a ɛkorɔn a ɛso bi nni wɔ nsase no so",
+        "Sikakɔkɔɔ nantwi ba a ɔhwee ase",
+        "Afie a wɔasen akɔ mmepɔw so"
+      ],
+      "answer": "Turo abien a ɛwɔ nifa ne benkum so no"
+    },
+    "outcome": {
+      "label": "Nsunsuansoɔ",
+      "options": [
+        "Wɔdanee yɛn yɛɛ akraman esiane Homeda a yebuu so nti",
+        "Wɔnam po no mu mpaapaemu so gyee yɛn nkwa",
+        "Wɔde nnuaba a ɛyɛ nwononwono, tamarisk ne lote nnua kakraa bi sii yɛn turo ahorow ananmu",
+        "Nnomaa dɔm bi de abo totow guu yɛn dɔm no so",
+        "Wɔmaa yɛdaa ɔbodan mu mfe pii"
+      ],
+      "answer": "Wɔde nnuaba a ɛyɛ nwononwono, tamarisk ne lote nnua kakraa bi sii yɛn turo ahorow ananmu"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

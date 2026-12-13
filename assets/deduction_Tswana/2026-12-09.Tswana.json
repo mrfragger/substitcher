@@ -1,0 +1,61 @@
+{
+  "title": "Kgaisano e e neng ya fetoga go nna motho yo o bonwang molato",
+  "intro": "O eme mo kgotleng e e tletseng batho mo maatla a batlang boikanyegi le go kgatlha. Fa pele ga gago, matlhakore a mabedi a ipaakanyetsa go tlhabana phatlalatsa — ka fa letlhakoreng le lengwe, taolo ya mmusi yo o ipelafatsang, ka fa letlhakoreng le lengwe, motlhanka yo o nosi wa ga Allah yo o tlhometseng fela ka boammaaruri. Go dikologa wena go phuthega badiragatsi ba ba ketekiwang, ba ba biditsweng go tla go sireletsa tlotlo ya kgotlatshekelo. Ela tlhoko ka kelotlhoko, ka gonne mo motsotsong o le mongwe fela, tsietso e tla phutlhama mme go tlhomamisega go tla tsaya sebaka sa yone.",
+  "clues": [
+    "Re ne re itsege mo lefatsheng la rona ka bokgoni jwa rona jwa go tsietsa mme re ne ra bidiwa go tla go dira kgaisano e kgolo.",
+    "Re ne ra dumalana gore re nne le pokano ka letsatsi la moletlo, gore batho botlhe ba kgone go bona pontsho ya rona.",
+    "Re ne ra latlhela dikgole le dithobane tsa rona fa fatshe, mme di ne di lebega di tsamaya ka bonako fa pele ga matlho a babogedi.",
+    "Re ne re lebile fa badiri ba ga Musa ba metsa se re neng re se itlhametse, ba senola boammaaruri.",
+    "Re ne ra wela fa fatshe ka go khubama mme ra bolela gore re dumela mo Moreneng wa ga Musa le Harun.",
+    "Re ne ra tshosediwa ke mmusi ka go re kgaola diatla le dinao le go bapolwa mo dikutung tsa mokolane, le fa go ntse jalo re ne ra nna re nitame."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Maselamose a ga Faro",
+        "Batho ba Logaga",
+        "Batho ba Tlou",
+        "Baagi ba Ar-Rass",
+        "Balekane ba Dikgong"
+      ],
+      "answer": "Maselamose a ga Faro"
+    },
+    "trial": {
+      "label": "Teko/Tiragalo",
+      "options": [
+        "Ba ne ba gwanta le ditlou go ya go senya Kaaba",
+        "O robetse mo logageng ka makgolokgolo a dingwaga gore a se ka a bogisiwa",
+        "Ba ganne tekanyetso mme ba senngwa ke thoromo ya lefatshe",
+        "O ne a batla tafole e e neng e anamisitswe go tswa kwa legodimong e le bosupi",
+        "O ne a gwetlha Musa ka boloi mme a bo a dumela mo go Allah"
+      ],
+      "answer": "O ne a gwetlha Musa ka boloi mme a bo a dumela mo go Allah"
+    },
+    "location": {
+      "label": "Elemente ya Botlhokwa",
+      "options": [
+        "Logaga le nša e e disang botseno jwa lone",
+        "Kamela e namagadi e le sesupo se se tswang kwa go Allah",
+        "Dithapo le dithobane tse di neng di lebega di tsamaya",
+        "Dinonyane tsa Ababil di tshotse matlapa a letsopa",
+        "Tafole e e neng e tletse ka dijo tse di tswang kwa legodimong"
+      ],
+      "answer": "Dithapo le dithobane tse di neng di lebega di tsamaya"
+    },
+    "outcome": {
+      "label": "Botso",
+      "options": [
+        "O ne a dumela le go itshokela matshosetsi a go bapolwa ka bopelotelele",
+        "Di ne tsa robala e le sesupo sa dikokomana",
+        "Ba fetotswe ditshwene ka ntlha ya go tlola Sabata",
+        "Ba ne ba nwela mo lewatleng fa ba ntse ba latelela badumedi",
+        "Di sentswe ke go thunya go go maatla go tswa kwa loaping"
+      ],
+      "answer": "O ne a dumela le go itshokela matshosetsi a go bapolwa ka bopelotelele"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

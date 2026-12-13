@@ -1,0 +1,61 @@
+{
+  "title": "Buýsanç tarapyndan ýakylan otly",
+  "intro": "Garyndaşlyk birinji hatarda orun hödürleýän, ýöne onuň ýerine gurur we gygyryşy saýlaýan wahy nuruna şeýle ýakyndygyňyzy göz öňüne getiriň. Bu, baýlygy we derejesi goragy wada beren, emma hakykata garşy duşmançylygy gysga, ýiti bapda ebedileşdirilen ykbaly möhürlän şahsyýetiň hekaýasydyr.",
+  "clues": [
+    "Men soňky Habarçy bilen iň ýakyn gan gatnaşygyndadym, ýöne iň gazaply duşmanlaryň birine öwrüldim.",
+    "Men elimden, dilimden we baýlygymdan peýdalanyp, Allaha çagyrmagyň öňüni aldym, zyýan ýetirdim we masgara etdim.",
+    "Baýlygymyň hem, gazananlarymyň hem meni hiç haçan halas etmejekdigi barada duýduryş berildi.",
+    "Men duşmançylygy güýçlendirýän odun daşaýjy aýalym bilen betbagtçylyga uçradym.",
+    "Meniň hakkymda tutuş bir süre nazil boldy, ol meniň elimde heläkçilik yglan etdi.",
+    "Men ýanyp duran oda niýetlenen, Odyň Atasy hökmünde tanalýaryn."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kim?",
+      "options": [
+        "Walid ibn al-Mugira",
+        "Utba ibn Rabia",
+        "Umeýýe ibn Halef",
+        "Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Meşhur iş",
+      "options": [
+        "Käbä garşy piller bilen goşun sürdi",
+        "Ibrahim bilen ýaşaýyş we ölüm bermek barada jedelleşdi",
+        "Muhammet pygambere yzygiderli garşy çykdy, onuň üstünden güldi we zyýan ýetirdi",
+        "Zulmdan gaça durmak üçin asyrlaryň dowamynda gowakda ýatdy",
+        "Al-Hijr daglarynda oýulyp gurlan öýler"
+      ],
+      "answer": "Muhammet pygambere yzygiderli garşy çykdy, onuň üstünden güldi we zyýan ýetirdi"
+    },
+    "location": {
+      "label": "Harabaçylygyň esasy elementi",
+      "options": [
+        "Möňürýän altyn göle",
+        "Tekiz polly aýna köşk",
+        "Burulyp ýasalan palma süýüminden ýasalan halat",
+        "Deňzi iki bölen taýak",
+        "Ylahy görkezme boýunça gurlan gämi"
+      ],
+      "answer": "Burulyp ýasalan palma süýüminden ýasalan halat"
+    },
+    "outcome": {
+      "label": "Ylahy netije",
+      "options": [
+        "Ýel, jyn we guşlaryň patyşalygy berildi",
+        "Diri göklere göterildi we hormatlandy",
+        "Ýüz ýyllap uklady, soňra direldi",
+        "Tufandan gämidäki imanlylar bilen halas boldy",
+        "Baýlygy peýdasyz, ýanýan oda girmäge höküm edilen"
+      ],
+      "answer": "Baýlygy peýdasyz, ýanýan oda girmäge höküm edilen"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

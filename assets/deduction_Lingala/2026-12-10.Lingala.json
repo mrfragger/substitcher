@@ -1,0 +1,61 @@
+{
+  "title": "Lobwaku ya Bilanga Mibale",
+  "intro": "Kanisa kokota na lobwaku oyo epambolami na ebele na ngambo nyonso, epai wapi bilei ezali kosopana kozanga mpasi mpe botondi ezali motuya bobele moko oyo basengi. Oyo ezali lisolo ya lisanga ya bomengo oyo epesami bilanga mibale ya kitoko lokola elembo ya boboto ya bonzambe, nzokande emekamaki na kozanga botondi mpe kobalukaka.",
+  "clues": [
+    "Tozalaki lisanga oyo bapesaki elembo ya polele na esika na biso ya kofanda.",
+    "Tozalaki kofanda kati na bilanga mibale, moko na lobɔkɔ na biso ya mobali mpe mosusu na lobɔkɔ na biso ya mwasi.",
+    "Bayebisaki biso kolia uta na bopesi ya Nkolo na biso mpe kozala na botondi epai na Ye.",
+    "Topambolamaki na mboka ya malamu mpe Nkolo oyo aleki kolimbisa.",
+    "Tobalukaki, yango wana mpela ya barrage etindamaki mpo na kobundisa biso.",
+    "Tosalaki ete bilanga na biso mibale ezwa esika ya bilanga ya mbuma ya bololo, tamaris, mpe banzete ya lote oyo ezalaki mingi te."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nazali Nani?",
+      "options": [
+        "Bato ya Yunus",
+        "Bato ya Tubba",
+        "Ba compagnons ya Ar-Rass",
+        "Bato ya Saba",
+        "Bato ya Madyan"
+      ],
+      "answer": "Bato ya Saba"
+    },
+    "trial": {
+      "label": "Momekano / Likambo",
+      "options": [
+        "Koningana ya mabele ya makasi oyo ekangaki biso na ntɔngɔntɔngɔ",
+        "Nkake oyo etikalaki biso na bomoi te na bandako na biso",
+        "Kozinda na mbu tango ozali kolanda bandimi",
+        "Mabanga ya mabele ya lima oyo batumbaki ebɛtaki mbula likoló na biso",
+        "Mpela ya barrage etindaki sima ya kobalukela"
+      ],
+      "answer": "Mpela ya barrage etindaki sima ya kobalukela"
+    },
+    "location": {
+      "label": "Elemento ya ntina",
+      "options": [
+        "Elanga mibale oyo ezali na lobɔkɔ ya mobali mpe ya mwasi",
+        "Masuwa ya mabaya oyo etongamaki na nse ya bokɛngi ya Nzambe",
+        "Makonzí milai oyo ekokani na mosusu te na mikili",
+        "Mwana ya ngɔmbɛ ya wolo oyo ekitanaki",
+        "Bandako oyo eyemami na bangomba"
+      ],
+      "answer": "Elanga mibale oyo ezali na lobɔkɔ ya mobali mpe ya mwasi"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Tobongwanaki na ba singes mpo tobukaki Sabata",
+        "Tobikisamaki na nzela ya bokabwani ya mbu",
+        "Bazwaki esika ya bilanga na biso na mbuma ya bololo, tamarisk mpe mwa banzete ya lote",
+        "Limpinga moko ya bandɛkɛ ebɛtaki limpinga na biso na mabanga",
+        "Basalaki ete tólala na kati ya libulu na boumeli ya bambula mingi"
+      ],
+      "answer": "Bazwaki esika ya bilanga na biso na mbuma ya bololo, tamarisk mpe mwa banzete ya lote"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

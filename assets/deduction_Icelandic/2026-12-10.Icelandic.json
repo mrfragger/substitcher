@@ -1,0 +1,61 @@
+{
+  "title": "Dalur tveggja garða",
+  "intro": "Ímyndaðu þér að ganga inn í dal sem er blessaður með gnægð á alla kanta, þar sem framboð flæðir án erfiðleika og þakklæti er eina verðið sem krafist er. Þetta er saga um blómlegt samfélag sem fékk tvo gróskumikla garða sem tákn um guðlega velvild, en er samt reynt af vanþakklæti og frávísun.",
+  "clues": [
+    "Við vorum samfélag sem fékk skýrt merki í búsetu okkar.",
+    "Við bjuggum á milli tveggja garða, annars hægra megin við okkur og hins vinstra megin.",
+    "Okkur var sagt að eta af mat Drottins okkar og vera honum þakklát.",
+    "Við vorum blessuð með góðu landi og Drottni sem fyrirgefur okkur mest.",
+    "Við snerum við, svo flóðið úr stíflunni sendist á móti okkur.",
+    "Við létum skipta út görðunum okkar tveimur fyrir görðum með beiskjum ávöxtum, tamariskum og dreifðum lotutrjám."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hver er ég?",
+      "options": [
+        "Fólkið í Yunus",
+        "Fólkið í Tubba",
+        "Félagar Ar-Rass",
+        "Fólkið á Saba",
+        "Fólkið í Madyan"
+      ],
+      "answer": "Fólkið á Saba"
+    },
+    "trial": {
+      "label": "Tilraun / Viðburður",
+      "options": [
+        "Öflugur jarðskjálfti sem greip okkur í dögun",
+        "Þrumuveður sem skildi okkur eftir líflaus í heimilum okkar",
+        "Að drukkna í sjónum á meðan þeir eltu trúaða",
+        "Steinar úr bökuðum leir rignuðu yfir okkur",
+        "Flóðið í stíflunni sendi eftir að hafa snúið frá"
+      ],
+      "answer": "Flóðið í stíflunni sendi eftir að hafa snúið frá"
+    },
+    "location": {
+      "label": "Lykilatriði",
+      "options": [
+        "Garðarnir tveir til hægri og vinstri",
+        "Tréörk smíðuð undir guðlegri eftirliti",
+        "Hávaxnir súlur sem eru óviðjafnanlegir í löndunum",
+        "Gullkálfur sem lægði",
+        "Hús höggvin inn í fjöllin"
+      ],
+      "answer": "Garðarnir tveir til hægri og vinstri"
+    },
+    "outcome": {
+      "label": "Niðurstaða",
+      "options": [
+        "Við vorum umbreytt í apa fyrir að brjóta hvíldardaginn",
+        "Við vorum bjargað í gegnum klofning hafsins",
+        "Garðar okkar voru skipt út fyrir beiskar ávextir, tamarisk og fáein lotutré.",
+        "Fuglaher köstaði steinum í herinn okkar",
+        "Við vorum látin sofa í helli í mörg ár"
+      ],
+      "answer": "Garðar okkar voru skipt út fyrir beiskar ávextir, tamarisk og fáein lotutré."
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

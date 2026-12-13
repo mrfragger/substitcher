@@ -1,0 +1,61 @@
+{
+  "title": "Strpljenje koje se pamti u milosrđu",
+  "intro": "Među bezbrojnim imenima koja su nošena otkrivenjem, jedna figura tiho sija bez duge priče ili dramatičnog sukoba. Poštovana u kratkom, ali snažnom spomenu uz druge postojane sluge, ova duša se pamti po izdržljivosti i pravednosti, a ne po čudima ili kraljevstvima. Zadatak je otkriti identitet sačuvan u strpljenju i božanskoj milosti.",
+  "clues": [
+    "U Kur'anu se spominjem samo kratko, bez duge i detaljne priče o meni.",
+    "Sjećam se mene zajedno s Ismailom i Idrisom u istom odlomku.",
+    "Opisan sam kao jedan od onih koji su bili strpljivi i izdržljivi.",
+    "Ubrojan sam među pravedne robove Allaha.",
+    "Allah spominje da sam uveden u Njegovu milost.",
+    "Moje ime znači onaj koji ima dio ili odgovornost, a poznat sam kao Zul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko sam ja?",
+      "options": [
+        "Ebu Lehab, protivnik",
+        "Karun, bogati hvalisavac",
+        "Haman Graditelj",
+        "Poslanik Zul-Kifl",
+        "Namrud Tiranin"
+      ],
+      "answer": "Poslanik Zul-Kifl"
+    },
+    "trial": {
+      "label": "Proba/Događaj",
+      "options": [
+        "Predvođenje vojske protiv Taluta u bitci",
+        "Hvaljen zbog strpljenja i pravednosti zajedno s drugim prorocima",
+        "Rasprava s Ibrahimom o kraljevstvu, životu i smrti",
+        "Biti progutan od strane velike ribe u moru",
+        "Gradnja visokog tornja za pogled u nebo"
+      ],
+      "answer": "Hvaljen zbog strpljenja i pravednosti zajedno s drugim prorocima"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Vojska slonova u Meki",
+        "Pećina spavača",
+        "More se razdvojilo za Musu",
+        "Vatra pripremljena za Ibrahima",
+        "Spomenut uz Ismaila i Idrisa"
+      ],
+      "answer": "Spomenut uz Ismaila i Idrisa"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Proklet propadajućim rukama i plamenom",
+        "Primljen u Allahovu milost među pravednicima",
+        "Progutana zemljom s blagom",
+        "Utopljen u moru s domaćinima",
+        "Uništeno snažnim udarom s neba"
+      ],
+      "answer": "Primljen u Allahovu milost među pravednicima"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

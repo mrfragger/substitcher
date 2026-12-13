@@ -1,0 +1,61 @@
+{
+  "title": "Api yang Dinyalakan oleh Kebanggaan",
+  "intro": "Bayangkan berada begitu dekat dengan cahaya wahyu sehingga persaudaraan menawarkan tempat duduk barisan hadapan, namun sebaliknya memilih kebanggaan dan ejekan. Ini adalah kisah seorang tokoh yang kekayaan dan statusnya menjanjikan perlindungan, tetapi permusuhannya terhadap kebenaran mengunci nasib yang diabadikan dalam bab yang pendek dan menusuk.",
+  "clues": [
+    "Aku mempunyai hubungan darah yang paling dekat dengan Utusan terakhir, namun aku menjadi salah seorang musuh yang paling sengit.",
+    "Aku menggunakan tanganku, lidahku, dan hartaku untuk mengejek, menyakiti, dan menghalangi seruan kepada Allah.",
+    "Saya telah diberi amaran bahawa kekayaan saya mahupun apa yang saya usahakan tidak akan dapat menyelamatkan saya.",
+    "Aku dipasangkan dalam kehancuran dengan pasanganku, pembawa kayu api yang membakar permusuhan.",
+    "Seluruh surah telah diturunkan tentangku, yang menyatakan kebinasaan di tanganku.",
+    "Aku dikenali sebagai Bapa Api, yang ditakdirkan untuk Api yang marak."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Siapakah Saya?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayyah bin Khalaf",
+        "Abu Jahal",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Akta Terkenal",
+      "options": [
+        "Mengetuai tentera bergajah untuk melawan Kaabah",
+        "Berdebat dengan Ibrahim tentang memberi hidup dan mati",
+        "Berterusan menentang, mengejek, dan menyakiti Nabi Muhammad",
+        "Tidur di dalam gua selama berabad-abad untuk melepaskan diri daripada penganiayaan",
+        "Rumah-rumah yang diukir di pergunungan di Al-Hijr"
+      ],
+      "answer": "Berterusan menentang, mengejek, dan menyakiti Nabi Muhammad"
+    },
+    "location": {
+      "label": "Unsur Utama Kehancuran",
+      "options": [
+        "Anak lembu emas yang meraung",
+        "Istana kaca dengan lantai yang licin",
+        "Tali daripada gentian sawit yang dipilin",
+        "Tongkat yang membelah laut",
+        "Sebuah bahtera yang dibina di bawah arahan ilahi"
+      ],
+      "answer": "Tali daripada gentian sawit yang dipilin"
+    },
+    "outcome": {
+      "label": "Hasil Ilahi",
+      "options": [
+        "Dikurniakan kerajaan angin, jin, dan burung",
+        "Dibangkitkan hidup-hidup ke syurga dan dihormati",
+        "Ditidurkan selama seratus tahun kemudian dibangkitkan semula",
+        "Diselamatkan bersama orang percaya di atas bahtera dari banjir",
+        "Dihukum masuk ke dalam api yang menyala-nyala, tanpa membawa harta yang bermanfaat"
+      ],
+      "answer": "Dihukum masuk ke dalam api yang menyala-nyala, tanpa membawa harta yang bermanfaat"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

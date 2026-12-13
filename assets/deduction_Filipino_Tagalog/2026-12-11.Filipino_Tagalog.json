@@ -1,0 +1,61 @@
+{
+  "title": "Ang Pasensyang Naaalala sa Awa",
+  "intro": "Sa hindi mabilang na mga pangalang dala ng rebelasyon, isang pigura ang tahimik na nagniningning nang walang mahabang kwento o dramatikong komprontasyon. Pinarangalan sa isang maikli ngunit makapangyarihang pagbanggit kasama ng iba pang matatag na lingkod, ang kaluluwang ito ay naaalala para sa pagtitiis at katuwiran sa halip na mga himala o kaharian. Ang gawain ay upang matuklasan ang isang pagkakakilanlan na napanatili sa pagtitiis at banal na awa.",
+  "clues": [
+    "Maikli lamang ang aking pagkakabanggit sa Quran, kung walang mahabang detalyadong kuwento tungkol sa akin.",
+    "Naaalala ako kasama sina Ismail at Idris sa iisang sipi.",
+    "Inilalarawan ako bilang kabilang sa mga taong matiyaga at nagtitiis.",
+    "Ako ay kabilang sa mga matuwid na lingkod ng Allah.",
+    "Binanggit ng Allah na ako ay pinasok sa Kanyang awa.",
+    "Ang ibig sabihin ng pangalan ko ay ang may bahagi o responsibilidad, at kilala ako bilang Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Sino Ako?",
+      "options": [
+        "Si Abu Lahab ang Kalaban",
+        "Si Qarun ang Mayayamang Mayabang",
+        "Si Haman na Tagapagtayo",
+        "Propeta Dhul-Kifl",
+        "Namrud ang Tirano"
+      ],
+      "answer": "Propeta Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Pagsubok/Kaganapan",
+      "options": [
+        "Nangunguna sa isang hukbo laban kay Talut sa labanan",
+        "Pinuri dahil sa pagtitiis at katuwiran kasama ng mga kapwa propeta",
+        "Ang pakikipagtalo kay Ibrahim tungkol sa pagkahari, buhay at kamatayan",
+        "Nilunok ng isang malaking isda sa dagat",
+        "Paggawa ng mataas na tore para masilayan ang langit"
+      ],
+      "answer": "Pinuri dahil sa pagtitiis at katuwiran kasama ng mga kapwa propeta"
+    },
+    "location": {
+      "label": "Pangunahing Elemento",
+      "options": [
+        "Ang hukbo ng mga elepante sa Makkah",
+        "Ang kweba ng mga natutulog",
+        "Nahati ang dagat para kay Musa",
+        "Ang apoy na inihanda para kay Ibrahim",
+        "Nabanggit kasama nina Ismail at Idris"
+      ],
+      "answer": "Nabanggit kasama nina Ismail at Idris"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Isinumpa ng mga kamay na namamatay at apoy",
+        "Pinapasok sa awa ng Allah kasama ng mga matutuwid",
+        "Nilamon ng lupa ng mga kayamanan",
+        "Nalunod sa dagat kasama ang mga host",
+        "Nawasak ng isang malakas na pagsabog mula sa langit"
+      ],
+      "answer": "Pinapasok sa awa ng Allah kasama ng mga matutuwid"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

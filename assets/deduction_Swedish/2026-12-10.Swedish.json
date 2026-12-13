@@ -1,0 +1,61 @@
+{
+  "title": "De två trädgårdarnas dal",
+  "intro": "Tänk dig att du kommer in i en dal välsignad med överflöd på alla sidor, där försörjning flödar utan svårigheter och tacksamhet är det enda pris som begärs. Detta är berättelsen om ett välmående samhälle som fått två frodiga trädgårdar som ett tecken på gudomlig ynnest, men som ändå prövas av otacksamhet och bortvändning.",
+  "clues": [
+    "Vi var ett samhälle som fick ett tydligt tecken i vår boning.",
+    "Vi bodde mellan två trädgårdar, en till höger och en till vänster.",
+    "Vi blev tillsagda att äta av vår Herres försörjning och vara tacksamma mot Honom.",
+    "Vi var välsignade med ett gott land och en mest förlåtande Herre.",
+    "Vi vände oss bort, så dammens flod skickades emot oss.",
+    "Vi lät ersätta våra två trädgårdar med trädgårdar med bitter frukt, tamarisker och glesa lotusträd."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Yunus folk",
+        "Tubbas folk",
+        "Ar-Rass följeslagare",
+        "Sabas folk",
+        "Madyans folk"
+      ],
+      "answer": "Sabas folk"
+    },
+    "trial": {
+      "label": "Test / Evenemang",
+      "options": [
+        "Den mäktiga jordbävningen som grep tag i oss i gryningen",
+        "Den dundrande smällen som lämnade oss livlösa i våra hem",
+        "Att drunkna i havet medan de förföljde de troende",
+        "Stenar av bränd lera regnade ner över oss",
+        "Översvämningen av dammen skickades efter att ha vänt bort"
+      ],
+      "answer": "Översvämningen av dammen skickades efter att ha vänt bort"
+    },
+    "location": {
+      "label": "Nyckelelement",
+      "options": [
+        "De två trädgårdarna till höger och vänster",
+        "En träark byggd under gudomlig bevakning",
+        "Höga pelare utan motstycke i länderna",
+        "En guldkalv som röjde",
+        "Hus uthuggna i bergen"
+      ],
+      "answer": "De två trädgårdarna till höger och vänster"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Vi förvandlades till apor för att vi bröt sabbaten",
+        "Vi räddades genom havets dela",
+        "Våra trädgårdar ersattes med bitter frukt, tamarisker och några få lotusträd",
+        "En armé av fåglar kastade stenar över vår armé",
+        "Vi tvingades sova i en grotta i många år"
+      ],
+      "answer": "Våra trädgårdar ersattes med bitter frukt, tamarisker och några få lotusträd"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

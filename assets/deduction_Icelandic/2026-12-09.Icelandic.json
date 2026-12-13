@@ -1,0 +1,61 @@
+{
+  "title": "Keppnin sem endaði í sannfæringu",
+  "intro": "Þú stendur í troðfullum hirð þar sem vald krefst hollustu og sjónarspils. Fyrir framan þig búa tvær hliðar sig undir opinbera uppgjör - annars vegar vald hrokafulls stjórnanda, hins vegar einmana þjónn Allah, vopnaður aðeins sannleikanum. Í kringum þig safnast saman frægir listamenn, kallaðir til að verja heiður hirðarinnar. Fylgist grannt með, því á einni stundu mun blekkingin hrynja og vissan taka við.",
+  "clues": [
+    "Við vorum þekkt í landi okkar fyrir hæfileika okkar í blekkingum og vorum kallaðir til mikillar keppni.",
+    "Við ákváðum að hittast á hátíðardegi svo að allir gætu séð sýninguna okkar.",
+    "Við köstuðum niður reipum okkar og stafum og þau virtust hreyfast hratt fyrir augum áhorfendanna.",
+    "Við horfðum á meðan starfsfólk Músa gleypti það sem við höfðum búið til og afhjúpaði sannleikann.",
+    "Við féllum niður í ákall og lýstum yfir trú á Drottin Músa og Harúns.",
+    "Stjórnandinn hótaði okkur með því að höggva hendur og fætur og krossfesta okkur á pálmastofnum, en við héldum samt sem áður staðföstum."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hver er ég?",
+      "options": [
+        "Töframenn Faraós",
+        "Fólkið í hellinum",
+        "Fólkið í Fílnum",
+        "Íbúar Ar-Rass",
+        "Félagar skógarins"
+      ],
+      "answer": "Töframenn Faraós"
+    },
+    "trial": {
+      "label": "Tilraun/Viðburður",
+      "options": [
+        "Gengu með fílum til að eyðileggja Kaaba",
+        "Svaf í helli í aldir til að flýja ofsóknir",
+        "Hafnuðu ráðstöfuninni og eyðilögðust í jarðskjálfta",
+        "Krafðist borðs af himni sem sönnun",
+        "Áskoraði Músa með galdri og trúði síðan á Allah"
+      ],
+      "answer": "Áskoraði Músa með galdri og trúði síðan á Allah"
+    },
+    "location": {
+      "label": "Lykilatriði",
+      "options": [
+        "Hellir og hundur sem gætir inngangsins",
+        "Úlfaldi sem tákn frá Allah",
+        "Reipi og stafir sem virtust hreyfast",
+        "Fuglar Ababils bera leirsteina",
+        "Borð þakið mat frá himnum"
+      ],
+      "answer": "Reipi og stafir sem virtust hreyfast"
+    },
+    "outcome": {
+      "label": "Niðurstaða",
+      "options": [
+        "Trúði og þoldi ógnir um krossfestingu með þolinmæði",
+        "Voru látnir sofa sem tákn kynslóð eftir kynslóð",
+        "Voru breyttir í apa fyrir að brjóta hvíldardaginn",
+        "Drukknuðu í sjónum á meðan þeir eltu trúaða",
+        "Voru eyðilagðir af öflugum vindhviðum af himni"
+      ],
+      "answer": "Trúði og þoldi ógnir um krossfestingu með þolinmæði"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

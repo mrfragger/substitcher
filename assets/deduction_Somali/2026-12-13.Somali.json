@@ -1,0 +1,61 @@
+{
+  "title": "Dabkii oo ay kicisay Kibir",
+  "intro": "Bal qiyaas inaad aad ugu dhowdahay iftiinka muujinta oo qaraabonimadu ay siisay kursi safka hore ah, haddana aad doorato kibir iyo jeesjees. Kani waa sheekada shakhsi hantidiisa iyo maqaamkiisuba ay ballan qaadeen ilaalin, laakiin cadowgiisa runta u arka uu ku shaabadeeyay qaddar aan dhimanayn cutub gaaban oo daloola.",
+  "clues": [
+    "Waxaan ahaa qof aad ugu dhow Rasuulka ugu dambeeya, haddana waxaan noqday mid ka mid ah cadawga ugu daran.",
+    "Gacmahayga, carrabkayga, iyo maalkaygaba waxaan u adeegsaday inaan ku jeesjeesto, wax yeeleeyo, oo aan joojiyo baaqa Alle.",
+    "Waxaa la ii digay in maalkayga iyo waxa aan kasbaday midna uusan waligii i badbaadin doonin.",
+    "Waxaan la mid ahay xaaskayga, oo ah qofka xaabada qaada ee colaadda hurinaya.",
+    "Suurad dhan ayaa iga soo degtay, iyadoo ku dhawaaqday inay gacantayda ku halaagtay.",
+    "Waxaa la ii yaqaan Aabbaha Ololka, oo loogu talagalay Dabka ololaya."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Cutbah ibnu Rabiica",
+        "Umayyah ibnu Khalaf",
+        "Abu Jahl",
+        "Abuu Lahab"
+      ],
+      "answer": "Abuu Lahab"
+    },
+    "trial": {
+      "label": "Ficil Caan ah",
+      "options": [
+        "Hoggaaminayay ciidan maroodi ah oo ka soo horjeeda Kacbada",
+        "Ibraahin ayaa kula dooday nolol iyo geeri",
+        "Si joogto ah ayuu uga soo horjeeday, ugu jeesjeesayay, uguna dhaawacay Nabi Muxamed",
+        "Qarniyo badan ayuu god ku seexday si uu uga baxsado cadaadiskii",
+        "Guryo lagu xardhay buuraha Al-Hijr"
+      ],
+      "answer": "Si joogto ah ayuu uga soo horjeeday, ugu jeesjeesayay, uguna dhaawacay Nabi Muxamed"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah ee Burburka",
+      "options": [
+        "Wuu yar oo dahab ah oo hoos u dhacay",
+        "Qasri galaas ah oo leh dabaq siman",
+        "Xadhig xaydh timireed oo qalloocan",
+        "Ul badda kala qaybisay",
+        "Markab lagu dhisay amar rabbaani ah"
+      ],
+      "answer": "Xadhig xaydh timireed oo qalloocan"
+    },
+    "outcome": {
+      "label": "Natiijada Rabbaaniga ah",
+      "options": [
+        "Waxaa la siiyay boqortooyo dabaysha, jinni, iyo shimbiro ah",
+        "Samada kor loogu qaaday isagoo nool oo sharaf leh",
+        "Waxaa la seexiyay boqol sano ka dibna waa la soo nooleeyay",
+        "Waxaa la badbaadiyay mu'miniinta saaran doonta daadka",
+        "Waxaa lagu xukumay inuu galo Dab ololaya, isagoo aan haysan wax faa'iido ah oo uu leeyahay."
+      ],
+      "answer": "Waxaa lagu xukumay inuu galo Dab ololaya, isagoo aan haysan wax faa'iido ah oo uu leeyahay."
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

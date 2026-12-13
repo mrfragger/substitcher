@@ -1,0 +1,61 @@
+{
+  "title": "Te Raorao o ngā Māra e Rua",
+  "intro": "Whakaarohia te tomo ki tētahi awaawa kua manaakitia ki te hua i ngā taha katoa, e rere ana te kai me te kore he uaua, ā, ko te whakawhetai anake te utu e tonoa ana. Koinei te kōrero mō tētahi hapori whai rawa i hoatu ki a rātou ngā māra matomato e rua hei tohu i te manaakitanga o te Atua, engari i whakamatautauria e te kore whakawhetai me te tahuri ke atu.",
+  "clues": [
+    "He hapori mātou i whakawhiwhia ki tētahi tohu mārama i roto i tō mātou kāinga.",
+    "I noho mātou i waenganui i ngā māra e rua, tētahi ki tō mātou taha matau, tētahi ki tō mātou taha maui.",
+    "I korerotia mai ki a tātou kia kai tātou i te kai a tō tātou Ariki, kia whakawhetai hoki ki a Ia.",
+    "I manaakitia tātou ki te whenua pai, me te Ariki Murunga Hara.",
+    "I tahuri atu mātou, nō reira i tukuna mai ai te waipuke o te tāhuna ki a mātou.",
+    "I whakakapia ā mātou māra e rua ki ngā māra hua kawa, ngā tamariska, me ngā rākau rōti torutoru noa iho."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Te Iwi o Yunus",
+        "Te Iwi o Tubba",
+        "Ngā Hoa o Ar-Rass",
+        "Te iwi o Saba",
+        "Te Iwi o Madyan"
+      ],
+      "answer": "Te iwi o Saba"
+    },
+    "trial": {
+      "label": "Whakamātautau / Takahanga",
+      "options": [
+        "Te rū nui i pā mai ki a tātou i te atatu",
+        "Te pahūtanga nui i mate ai mātou i roto i ō mātou kāinga",
+        "Te toremitanga i te moana i a ia e whai ana i te hunga whakapono",
+        "I uaina mai ngā kōhatu paru tunua ki runga i a mātou",
+        "I tukuna te waipuke o te tāhuna i muri i te tahuritanga atu"
+      ],
+      "answer": "I tukuna te waipuke o te tāhuna i muri i te tahuritanga atu"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "Ngā māra e rua i te taha matau me te taha maui",
+        "He āaka rakau i hangaia i raro i te tirotiro a te Atua",
+        "Ngā pou teitei kāore e rite ki ngā whenua katoa",
+        "He kuao kau koura i tangi",
+        "Ngā whare i whakairohia ki ngā maunga"
+      ],
+      "answer": "Ngā māra e rua i te taha matau me te taha maui"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I hurihia mātou hei makimaki mō te takahi i te Hāpati",
+        "I whakaorangia mātou i te wehenga o te moana",
+        "I whakakapia ā mātou māra ki ngā hua kawa, ki ngā tamariska me ētahi rākau rōti torutoru.",
+        "I whiua mai e te ope manu tā mātou ope ki ngā kōhatu",
+        "I meinga mātou kia moe i roto i tētahi ana mō ngā tau maha"
+      ],
+      "answer": "I whakakapia ā mātou māra ki ngā hua kawa, ki ngā tamariska me ētahi rākau rōti torutoru."
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

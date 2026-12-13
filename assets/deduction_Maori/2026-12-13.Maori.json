@@ -1,0 +1,61 @@
+{
+  "title": "Te mura i tahuna e te whakapehapeha",
+  "intro": "Whakaarohia te tata rawa atu ki te māramatanga o te whakakitenga, ā, nā te whanaungatanga i tuku te nohoanga ki mua, engari i whiriwhiria te whakapehapeha me te tawai. He kōrero tēnei mō tētahi tangata nāna i oati te taonga me te mana ki te tiaki, engari nā tōna mauahara ki te pono i hiritia he aituā i ora tonu i roto i tētahi upoko poto, koi.",
+  "clues": [
+    "Ko ahau tētahi o ngā whanaunga tata rawa atu ki te Karere whakamutunga, heoi i riro ahau hei tētahi o ngā hoariri tino nanakia.",
+    "I whakamahia e au ōku ringa, tōku arero, me ōku taonga ki te tawai, ki te whara, ki te aukati i te karanga ki a Allah.",
+    "I whakatūpatohia ahau e kore rawa aku taonga, me aku mahi katoa e whakaora i ahau.",
+    "Kua takarua māua ko taku hoa rangatira, te kaikawe wahie nāna i whakakā te mauahara.",
+    "I whakakitea mai tētahi Surah katoa mōku, e kī ana ka ngaro i ōku ringa.",
+    "E mōhiotia ana ahau ko te Matua o te Mura, kua whakaritea mō te Ahi mura."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayyah ibn Khalaf",
+        "Āpu Jahl",
+        "Āpu Rāhapi"
+      ],
+      "answer": "Āpu Rāhapi"
+    },
+    "trial": {
+      "label": "Te Ture Rongonui",
+      "options": [
+        "I ārahi i tētahi ope taua me ngā arewhana ki te whawhai ki te Kaaba",
+        "I tautohe rāua ko Ibrahim mō te homaitanga o te ora me te mate",
+        "I whakahē tonu, i tawai, i whara hoki i te Poropiti a Muhammad",
+        "I moe i roto i tētahi ana mō ngā rautau hei mawhiti i te whakatoi",
+        "Ngā whare whakairo ki ngā maunga i Al-Hijr"
+      ],
+      "answer": "I whakahē tonu, i tawai, i whara hoki i te Poropiti a Muhammad"
+    },
+    "location": {
+      "label": "Huānga Matua o te Whakangaromanga",
+      "options": [
+        "He kuao kau koura i tangi",
+        "He whare karāhe me te papa maeneene",
+        "He taura muka nikau miro",
+        "He tokotoko i wehe i te moana",
+        "He āka i hangaia i raro i te tohutohu a te Atua"
+      ],
+      "answer": "He taura muka nikau miro"
+    },
+    "outcome": {
+      "label": "Te Huanga Atua",
+      "options": [
+        "I tukuna he rangatiratanga o te hau, o te jinn, me ngā manu",
+        "I whakaarahia oratia ki te rangi, i whakahonoretia",
+        "I whakamoea mō te rau tau, kātahi ka whakaarahia ake",
+        "I whakaorangia me te hunga whakapono i runga i te āka i te waipuke",
+        "Ka whiua kia tomo ki te ahi mura, me te taonga kore painga"
+      ],
+      "answer": "Ka whiua kia tomo ki te ahi mura, me te taonga kore painga"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

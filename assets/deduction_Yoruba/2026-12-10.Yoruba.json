@@ -1,0 +1,61 @@
+{
+  "title": "Àfonífojì Ọgbà Méjì",
+  "intro": "Fojú inú wo bí a ṣe ń wọ inú àfonífojì kan tí a fi ọ̀pọ̀lọpọ̀ nǹkan kún, níbi tí ìpèsè ti ń ṣàn láìsí ìṣòro àti pé ọpẹ́ nìkan ni owó tí a béèrè. Ìtàn àwùjọ aláásìkí kan tí a fún ní ọgbà méjì tí ó ní ọ̀ṣọ́ gẹ́gẹ́ bí àmì ojúrere Ọlọ́run, síbẹ̀ tí àìmoore àti yíyípadà fi dán an wò.",
+  "clues": [
+    "Àwùjọ kan ni a fún ní àmì tó ṣe kedere ní ibùgbé wa.",
+    "A gbé láàárín ọgbà méjì, ọ̀kan ní ọ̀tún wa àti ọ̀kan ní òsì wa.",
+    "Wọ́n sọ fún wa pé kí a jẹ nínú ìpèsè Olúwa wa kí a sì dúpẹ́ lọ́wọ́ Rẹ̀.",
+    "A fi ilẹ̀ rere àti Olúwa Àforíjìn fún wa.",
+    "A yípadà, nítorí náà ni wọ́n ṣe rán ìkún omi ìdajì náà sí wa.",
+    "A fi àwọn ọgbà èso kíkorò, àwọn igi tamarisks, àti àwọn igi lote díẹ̀ rọ́pò ọgbà wa méjèèjì."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Àwọn ènìyàn Yunus",
+        "Àwọn ènìyàn Tubba",
+        "Àwọn alábágbé Ar-Rass",
+        "Àwọn ènìyàn Saba",
+        "Àwọn ènìyàn Madyan"
+      ],
+      "answer": "Àwọn ènìyàn Saba"
+    },
+    "trial": {
+      "label": "Ìdánwò / Ìṣẹ̀lẹ̀",
+      "options": [
+        "Ìsẹ̀lẹ̀ ńlá tó gbá wa ní òwúrọ̀",
+        "Ìró ààrá tó sán tí ó sọ wá di aláìlẹ́mìí nílé wa",
+        "Bí mo ṣe ń rì sínú òkun nígbà tí mo ń lé àwọn onígbàgbọ́ kiri",
+        "Òkúta amọ̀ tí a yan rọ̀ sórí wa",
+        "Ìkún omi ìdajì náà rán lẹ́yìn tí ó yípadà"
+      ],
+      "answer": "Ìkún omi ìdajì náà rán lẹ́yìn tí ó yípadà"
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Àwọn ọgbà méjì ní apá ọ̀tún àti apá òsì",
+        "Ọkọ̀ onígi tí a kọ́ lábẹ́ àbójútó Ọlọ́run",
+        "Àwọn òpó gíga tí kò lẹ́gbẹ́ ní ilẹ̀ náà",
+        "Ọmọ màlúù wúrà kan tí ó wó lulẹ̀",
+        "Àwọn ilé tí a gbẹ́ sínú àwọn òkè ńlá"
+      ],
+      "answer": "Àwọn ọgbà méjì ní apá ọ̀tún àti apá òsì"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "A yípadà sí ọ̀bọ nítorí pé a rú ọjọ́ ìsinmi",
+        "A gba wa là nípasẹ̀ ìpínyà òkun",
+        "A fi èso kíkorò, tamarisks àti igi lote díẹ̀ rọ́pò ọgbà wa",
+        "Ẹgbẹ́ àwọn ẹyẹ kan fi òkúta sọ ẹgbẹ́ ọmọ ogun wa",
+        "Wọ́n mú wa sùn nínú ihò àpáta fún ọ̀pọ̀ ọdún"
+      ],
+      "answer": "A fi èso kíkorò, tamarisks àti igi lote díẹ̀ rọ́pò ọgbà wa"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

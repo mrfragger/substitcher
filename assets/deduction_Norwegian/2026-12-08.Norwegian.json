@@ -1,0 +1,61 @@
+{
+  "title": "Bønnen fra innsiden av Tyranniets palass",
+  "intro": "Se for deg at du befinner deg i et palass med absolutt makt, hvor trass betyr tortur og død. Omgitt av rikdom, arroganse og åpen vantro, står én trofast sjel fast i hemmelighet og våger å be om et hjem langt hinsides verdslig prakt.",
+  "clues": [
+    "Jeg bodde i selve husstanden til tyrannen som hevdet å være den høyeste herren.",
+    "Jeg så tegnene vist gjennom Musa, og mitt hjerte trodde mens palasset nektet.",
+    "Jeg tryglet om nåde for spedbarnet som ble funnet i elven, at trøst måtte komme gjennom det barnet.",
+    "Jeg avviste den falske guddommen som ble forkynt rundt meg og holdt fast ved Allah alene som min Herre.",
+    "Jeg utholdt heller pine og trusler enn å gi avkall på troen min.",
+    "Jeg ba: Herre, bygg et hus for meg nær Deg i Paradis, og frels meg fra de urettferdige menneskene."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Imrans kone",
+        "Luts kone",
+        "Faraos kone (Asiyah)",
+        "Nuhs kone",
+        "Abu Lahabs kone"
+      ],
+      "answer": "Faraos kone (Asiyah)"
+    },
+    "trial": {
+      "label": "Prøve / Arrangement",
+      "options": [
+        "Brøt sabbaten ved å fiske og ble straffet",
+        "Torturert for å tro på Allah mens han bodde i faraos palass",
+        "Hamstret skatter og ble slukt av jorden",
+        "Hånet byggingen av Arken og druknet",
+        "Krevde et borddekket fra himmelen som bevis"
+      ],
+      "answer": "Torturert for å tro på Allah mens han bodde i faraos palass"
+    },
+    "location": {
+      "label": "Nøkkelelement",
+      "options": [
+        "Arken som ble bygget på fjellet",
+        "Et hus i paradiset som ble bedt om nær Allah",
+        "Ilden gjorde det kjølig og fredelig",
+        "Borddekket sendt ned fra himmelen",
+        "Gullkalven som ble tilbedt i fraværet"
+      ],
+      "answer": "Et hus i paradiset som ble bedt om nær Allah"
+    },
+    "outcome": {
+      "label": "Utfall",
+      "options": [
+        "Forbannet ved navn i Surah Al-Masad",
+        "Druknet i havet med den forfølgende hæren",
+        "Forvandlet for å ha brutt sabbaten",
+        "Fremsatt av Allah som eksempel for alle troende",
+        "Forvandlet til en avgud tilbedt foruten Allah"
+      ],
+      "answer": "Fremsatt av Allah som eksempel for alle troende"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

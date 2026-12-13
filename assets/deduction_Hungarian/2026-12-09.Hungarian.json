@@ -1,0 +1,61 @@
+{
+  "title": "A verseny, amely ítélethez vezetett",
+  "intro": "Egy zsúfolt udvarban állsz, ahol a hatalom hűséget és látványosságot követel. Előtted két oldal készül a nyilvános leszámolásra – az egyik oldalon egy hencegő uralkodó hatalma, a másikon Allah magányos szolgája, akit csak az igazság tart fenn. Körülötted ünnepelt előadók gyűlnek össze, akiket az udvar becsületének védelmére hívtak. Figyelj jól, mert egyetlen pillanat alatt az illúzió összeomlik, és helyét a bizonyosság veszi át.",
+  "clues": [
+    "Híresek voltunk országunkban az illúziókészítési képességünkről, és egy nagy versenyre hívtak minket.",
+    "Megbeszéltünk egy találkozót az ünnep egyik napján, hogy mindenki láthassa a műsorunkat.",
+    "Ledobtuk köteleinket és botjainkat, és azok gyorsan mozogni látszottak a bámészkodók szeme láttára.",
+    "Végignéztük, ahogy Mózes botja bekebelezte, amit kitaláltunk, leleplezve az igazságot.",
+    "Leborultunk, és kijelentettük, hogy hiszünk Mózes és Hárun Urában.",
+    "Az uralkodó azzal fenyegetett minket, hogy levágja a kezét és a lábát, és pálmafákon feszíti keresztre, mi mégis kitartottunk."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "A fáraó varázslói",
+        "A barlang népe",
+        "Az elefánt népe",
+        "Ar-Rass lakói",
+        "Az erdő társai"
+      ],
+      "answer": "A fáraó varázslói"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Elefántokkal vonultak a Kába lerombolására",
+        "Évszázadokon át egy barlangban aludt, hogy elkerülje az üldöztetést",
+        "Elutasították az intézkedést, és földrengés pusztította el őket",
+        "Bizonyítékként mennyből terített asztalt követelt",
+        "Varázslással kihívta Mózest, majd hitt Allahban"
+      ],
+      "answer": "Varázslással kihívta Mózest, majd hitt Allahban"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "Egy barlang és egy kutya őrzi a bejáratát",
+        "Egy nőstény teve Allah jeléül",
+        "Kötelek és botok, amelyek mozogni látszottak",
+        "Ababil madarai agyagköveket visznek",
+        "Mennyei ételekkel megterített asztal"
+      ],
+      "answer": "Kötelek és botok, amelyek mozogni látszottak"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Türelemmel hitte és elviselte a keresztre feszítés fenyegetéseit",
+        "Generációk óta jelként altattak el",
+        "Majmokká változtak, mert megszegték a szombatot",
+        "A hívők üldözése közben a tengerbe fulladtak",
+        "Egy hatalmas égi robbanás pusztította el őket"
+      ],
+      "answer": "Türelemmel hitte és elviselte a keresztre feszítés fenyegetéseit"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

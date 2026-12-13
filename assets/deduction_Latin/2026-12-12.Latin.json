@@ -1,0 +1,61 @@
+{
+  "title": "Ventus Qui Nullam Pluviam Ferebat",
+  "intro": "In terra roboris ingentis et superbiae sculptae, vox sola Unius venerationem postulabat. A ducibus potentibus reiecta et derisa, haec figura firma stetit dum nubes obscurae congregabantur — sed hae nubes nullam misericordiam, finem tantum decisivum portabant.",
+  "clues": [
+    "Missus sum ad populum fortem et arrogantem, qui deos falsos colebat.",
+    "Populum meum vocavi ut Allah solum colerent et ab Eo veniam peterent.",
+    "Populus meus me derisit, stultum et mendacem me appellantes, et probationes meas postulaverunt.",
+    "Declaravi Allah esse meum Testem et me liberum esse ab eis quae cum Eo associant.",
+    "Dixi populo meo nullum malum me tangere posse nisi Allah permittente.",
+    "Ego et qui mecum crediderunt misericordia salvi facti sumus, dum ventus vehemens et sterilis negatores exterminavit."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, Servus Dei",
+        "Idris propheta",
+        "Propheta Al-Yasa",
+        "Propheta Hud"
+      ],
+      "answer": "Propheta Hud"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "Arca aedificanda ut Diluvium Magnum superviveret",
+        "Ab magno pisce in mari deglutitus",
+        "Vocatio populi 'Ad ut solum Allah colant et idola relinquant",
+        "In ignem coniectus propter idola confringenda",
+        "Interpretatio somniorum dum in Aegypto carcerem habebant"
+      ],
+      "answer": "Vocatio populi 'Ad ut solum Allah colant et idola relinquant"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Camella missa ut signum manifestum",
+        "Ventus vehemens sterilis per septem noctes et octo dies",
+        "Vitulus ex aureis ornamentis factus",
+        "Aves portantes lapides ex argilla cocta",
+        "Diluvium quod totam terram implevit"
+      ],
+      "answer": "Ventus vehemens sterilis per septem noctes et octo dies"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "Ego et fideles misericordia servati sumus, dum populus meus abscissus est.",
+        "In simias conversus sum quod sabbatum violavi",
+        "Ingenti flatu aurora correptus sum",
+        "A terra absorbebar cum thesauris meis",
+        "Cum exercitu meo in mari submersus sum"
+      ],
+      "answer": "Ego et fideles misericordia servati sumus, dum populus meus abscissus est."
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

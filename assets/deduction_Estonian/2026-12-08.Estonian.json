@@ -1,0 +1,61 @@
+{
+  "title": "Palve türannia paleest",
+  "intro": "Kujuta ette end absoluutse võimu palees, kus vastuhakk tähendab piinamist ja surma. Ümbritsetuna rikkusest, ülbusest ja avalikust uskmatusest, hoiab üks ustav hing kindlalt oma saladuses ja julgeb paluda kodu, mis on palju kaugemal ilmalikust hiilgusest.",
+  "clues": [
+    "Ma elasin selle türanni majapidamises, kes väitis end olevat kõrgeim isand.",
+    "Ma nägin Moosese kaudu näidatud märke ja mu süda uskus, samal ajal kui palee eitas.",
+    "Ma anusin jõest leitud imikule halastust, et tema kaudu võiks lohutus tulla.",
+    "Ma hülgasin enda ümber kuulutatud valejumaluse ja hoidsin kindlalt kinni ainult Allahist kui oma Isandast.",
+    "Ma talusin pigem piina ja ähvardusi, kui et oma usust lahti ütleksin.",
+    "Ma palvetasin: Mu Issand, ehita mulle enda lähedale paradiisi maja ja päästa mind ülekohtuste inimeste eest."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Imrani naine",
+        "Luti naine",
+        "Vaarao naine (Asiyah)",
+        "Nuhi naine",
+        "Abu Lahabi naine"
+      ],
+      "answer": "Vaarao naine (Asiyah)"
+    },
+    "trial": {
+      "label": "Prooviversioon / üritus",
+      "options": [
+        "Rikkus hingamispäeva kalastades ja sai karistuse",
+        "Piinati vaarao palees elades Allahi uskumise eest",
+        "Kogus aarde ja maa neelas selle alla",
+        "Pilkas laeva ehitamist ja uppus",
+        "Nõudis tõendina taevast kaetud lauda"
+      ],
+      "answer": "Piinati vaarao palees elades Allahi uskumise eest"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Mäele ehitatud laev",
+        "Paradiisis asuva maja eest palvetati Allahi lähedal",
+        "Tuli tegi jahedaks ja rahulikuks",
+        "Taevast saadetud laud on kaetud",
+        "Kuldvasikat kummardati äraolekul"
+      ],
+      "answer": "Paradiisis asuva maja eest palvetati Allahi lähedal"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Surah Al-Masadis nimepidi neetud",
+        "Uppus merre koos jälitava armeega",
+        "Muutus hingamispäeva rikkumise pärast",
+        "Allahi poolt eeskujuks kõigile usklikele",
+        "Muutus Allahi kõrval kummardatavaks ebajumalaks"
+      ],
+      "answer": "Allahi poolt eeskujuks kõigile usklikele"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

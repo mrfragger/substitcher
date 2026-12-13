@@ -1,0 +1,61 @@
+{
+  "title": "Dolina Dwóch Ogrodów",
+  "intro": "Wyobraź sobie, że wkraczasz do doliny, która zewsząd obfituje, gdzie zaopatrzenie płynie bez trudu, a jedyną ceną jest wdzięczność. To historia zamożnej społeczności, która otrzymała dwa bujne ogrody na znak boskiej łaski, a jednak została wystawiona na próbę przez niewdzięczność i odwrócenie się od niej.",
+  "clues": [
+    "Byliśmy wspólnotą, której w miejscu zamieszkania dano jasny znak.",
+    "Mieszkaliśmy pomiędzy dwoma ogrodami, jednym po naszej prawej i jednym po lewej stronie.",
+    "Powiedziano nam, abyśmy korzystali z darów naszego Pana i byli Mu wdzięczni.",
+    "Zostaliśmy pobłogosławieni dobrą ziemią i Najbardziej Przebaczającym Panem.",
+    "Odwróciliśmy się, więc powódź ze zbiornika wodnego została skierowana przeciwko nam.",
+    "Nasze dwa ogrody zastąpiono ogrodami z gorzkimi owocami, tamaryszkami i rzadkimi drzewami lotosu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Ludzie Yunus",
+        "Ludzie z Tubby",
+        "Towarzysze Ar-Rassa",
+        "Ludzie Saby",
+        "Ludzie Madyanu"
+      ],
+      "answer": "Ludzie Saby"
+    },
+    "trial": {
+      "label": "Próba / Wydarzenie",
+      "options": [
+        "Potężne trzęsienie ziemi, które nas dotknęło o świcie",
+        "Gwałtowny wybuch, który pozbawił nas życia w naszych domach",
+        "Tonąc w morzu podczas pościgu za wierzącymi",
+        "Na nas spadły kamienie z wypalonej gliny",
+        "Powódź z tamy wysłana po odwróceniu"
+      ],
+      "answer": "Powódź z tamy wysłana po odwróceniu"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Dwa ogrody po prawej i lewej stronie",
+        "Drewniana arka zbudowana pod boskim nadzorem",
+        "Wysokie filary, których nie znajdziesz nigdzie indziej",
+        "Złoty cielec, który ryczał",
+        "Domy wykute w górach"
+      ],
+      "answer": "Dwa ogrody po prawej i lewej stronie"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Za łamanie szabatu zostaliśmy przemienieni w małpy",
+        "Zostaliśmy uratowani przez rozstąpienie się morza",
+        "Nasze ogrody zostały zastąpione gorzkimi owocami, tamaryszkami i kilkoma drzewami lotosu",
+        "Armia ptaków obrzuciła naszą armię kamieniami",
+        "Przez wiele lat zmuszano nas do spania w jaskini"
+      ],
+      "answer": "Nasze ogrody zostały zastąpione gorzkimi owocami, tamaryszkami i kilkoma drzewami lotosu"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

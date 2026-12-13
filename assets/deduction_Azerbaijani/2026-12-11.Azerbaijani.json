@@ -1,0 +1,61 @@
+{
+  "title": "Mərhəmətlə xatırlanan səbir",
+  "intro": "Vəhy vasitəsilə daşınan saysız-hesabsız adlar arasında bir fiqur uzun bir hekayə və ya dramatik qarşıdurma olmadan sakitcə parlayır. Digər səbirli bəndələrlə birlikdə qısa, lakin təsirli bir şəkildə xatırlanan bu ruh möcüzələr və ya səltənətlər əvəzinə dözümlülüyü və salehliyi ilə xatırlanır. Vəzifə səbir və ilahi mərhəmətdə qorunub saxlanılan bir şəxsiyyəti ortaya çıxarmaqdır.",
+  "clues": [
+    "Quranda mənim adım qısaca çəkilib, haqqımda uzun və ətraflı bir hekayə yoxdur.",
+    "Mən eyni parçada İsmayıl və İdrislə birlikdə xatırlanıram.",
+    "Məni səbirli və dözümlü insanlardan biri kimi təsvir edirlər.",
+    "Mən Allahın saleh bəndələrindən sayılıram.",
+    "Allah mənim Öz rəhmətinə daxil olduğumu qeyd edir.",
+    "Mənim adım payı və ya məsuliyyəti olan deməkdir və mən Zül-Kifl kimi tanınıram."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Əbu Ləhəb müxalif",
+        "Varlı və Məğrur Qarun",
+        "İnşaatçı Haman",
+        "Peyğəmbər Zül-Kifl",
+        "Zalım Nəmrud"
+      ],
+      "answer": "Peyğəmbər Zül-Kifl"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Taluta qarşı döyüşdə orduya rəhbərlik etmək",
+        "Digər peyğəmbərlərlə birlikdə səbr və salehliyə görə tərifləndi",
+        "İbrahimlə padşahlıq, həyat və ölüm haqqında mübahisə",
+        "Dənizdə böyük bir balığın udması",
+        "Göylərə baxmaq üçün hündür bir qüllə tikmək"
+      ],
+      "answer": "Digər peyğəmbərlərlə birlikdə səbr və salehliyə görə tərifləndi"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Məkkədəki fil ordusu",
+        "Yatanların mağarası",
+        "Musa üçün dəniz ayrıldı",
+        "İbrahim üçün atəş hazırlandı",
+        "İsmayıl və İdrislə yanaşı qeyd olunub"
+      ],
+      "answer": "İsmayıl və İdrislə yanaşı qeyd olunub"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Həlak olan əllər və alovla lənətlənmiş",
+        "Allahın mərhəmətinə salehlər arasında daxil edilmişdir",
+        "Xəzinələrlə yer üzü tərəfindən udulmuş",
+        "Dənizdə ev sahibləri ilə birlikdə boğuldu",
+        "Göydən gələn güclü bir partlayışla məhv edildi"
+      ],
+      "answer": "Allahın mərhəmətinə salehlər arasında daxil edilmişdir"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

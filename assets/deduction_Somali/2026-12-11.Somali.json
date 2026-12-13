@@ -1,0 +1,61 @@
+{
+  "title": "Dulqaadka lagu xasuusto naxariista",
+  "intro": "Magacyo aan la tirin karin oo muujinaya muujinta, hal shakhsi ayaa si aamusnaan ah u iftiimaya iyada oo aan lahayn sheeko dheer ama iska hor imaad riwaayadeed. Iyada oo lagu sharfay si kooban oo haddana xoog leh oo ay weheliyaan addoommo kale oo adag, naftan waxaa lagu xasuustaa dulqaad iyo xaqnimo halkii laga xasuusan lahaa mucjisooyin ama boqortooyooyin. Hawshu waa in la ogaado aqoonsi lagu ilaaliyo samir iyo naxariis rabbaani ah.",
+  "clues": [
+    "Qur'aanka waxaa laygu sheegay si kooban, iyada oo aan la ii sheegin sheeko dheer oo faahfaahsan oo aniga igu saabsan.",
+    "Waxaa la i xasuusanayaa isla tuducdan Ismaaciil iyo Idiris.",
+    "Waxaa laygu tilmaamaa inaan ka mid ahaa kuwii dulqaadka badnaa oo dulqaad badnaa.",
+    "Waxaa laygu tiriyaa addoommada Alle ee suuban.",
+    "Ilaahay wuxuu xusay in la i geliyay naxariistiisa.",
+    "Magacaygu wuxuu la macno yahay kan qayb ama mas'uuliyad leh, waxaana la ii yaqaan Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Abuu Lahab oo ka soo horjeeda",
+        "Qaruun oo ah taajir faan badan",
+        "Haamaan Dhismaha",
+        "Nabi Dhul-Kifl",
+        "Namrudkii Daaciga ahaa"
+      ],
+      "answer": "Nabi Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "Hoggaamin ciidan ka dhan ah Talut oo dagaal ku jira",
+        "Waxaa lagu ammaanay dulqaadka iyo xaqnimada ay la wadaagaan nebiyada kale",
+        "Isagoo Ibraahim kula doodaya boqornimo iyo nolol iyo geeri",
+        "Kalluun weyn oo badda ku jira oo liqay",
+        "Dhisidda munaarad dheer si aad u eegto samada"
+      ],
+      "answer": "Waxaa lagu ammaanay dulqaadka iyo xaqnimada ay la wadaagaan nebiyada kale"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Ciidanka maroodiga ee Makkah",
+        "Godka kuwa seexda",
+        "Badda ayaa u kala qaybisay Muuse",
+        "Dabkii loo diyaariyey Ibraahim",
+        "Waxaa lagu xusay Ismaaciil iyo Idris"
+      ],
+      "answer": "Waxaa lagu xusay Ismaaciil iyo Idris"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Habaaran gacmo iyo olol libdhaya",
+        "Naxariista Alle ayaa la geliyay kuwa xaqa ah dhexdooda",
+        "Dhulku wuxuu liqay khasnado",
+        "Badda ayay ku qarqeen martigeliyayaal",
+        "Waxaa burburiyay qarax xooggan oo cirka ka yimid"
+      ],
+      "answer": "Naxariista Alle ayaa la geliyay kuwa xaqa ah dhexdooda"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Afẹ́fẹ́ Tí Kò Rí Òjò",
+  "intro": "Ní ilẹ̀ alágbára gíga àti ìgbéraga tí a gbẹ́, ohùn kan ṣoṣo kan ń pè fún ìjọsìn Ẹni kan ṣoṣo. Nígbà tí àwọn aṣáájú alágbára kọ̀ ọ́ sílẹ̀ tí wọ́n sì fi ṣe ẹlẹ́yà, ẹni yìí dúró ṣinṣin nígbà tí àwọsánmà dúdú ń kóra jọ — ṣùgbọ́n àwọsánmà wọ̀nyẹn kò ní àánú, ó kàn jẹ́ òpin tí ó pinnu.",
+  "clues": [
+    "Wọ́n rán mi sí àwọn ènìyàn alágbára àti onígberaga tí wọ́n ń jọ́sìn àwọn ọlọ́run èké.",
+    "Mo pe awon eniyan mi lati sin Allah nikan soso ati lati wa idariji lowo Re.",
+    "Àwọn ènìyàn mi fi mí ṣe ẹlẹ́yà, wọ́n ń pè mí ní òmùgọ̀ àti òpùrọ́, wọ́n sì ń béèrè fún ẹ̀rí mi.",
+    "Mo kéde pé Allah ni ẹlẹ́rìí mi, mo sì bọ́ lọ́wọ́ ohun tí wọ́n ń bá a ṣe pọ̀.",
+    "Mo sọ fún àwọn ènìyàn mi pé kò sí ìpalára kankan tó lè kàn mí àyàfi tí Allāhu bá gbà láyè.",
+    "Èmi àti àwọn tí wọ́n gbàgbọ́ pẹ̀lú mi ni a gbà là nípasẹ̀ àánú, nígbà tí afẹ́fẹ́ líle kan tí ó gbẹ tí ó sì pa àwọn tí ó sẹ́ ìgbàgbọ́ run."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, Ìránṣẹ́ Allah",
+        "Wòlíì Idris",
+        "Wòlíì Al-Yasa'",
+        "Wòlíì Húdì"
+      ],
+      "answer": "Wòlíì Húdì"
+    },
+    "trial": {
+      "label": "Ìdánwò/Ìṣẹ̀lẹ̀",
+      "options": [
+        "Kíkọ́ Ọkọ̀ láti la Ìkún Omi Ńlá náà já",
+        "Bí ẹja ńlá kan nínú òkun bá gbé e mì",
+        "Pípè àwọn ènìyàn 'Ad láti jọ́sìn Allah nìkan ṣoṣo kí wọ́n sì fi àwọn ère sílẹ̀",
+        "Jíjẹ́ ẹni tí a jù sínú iná fún fífọ́ àwọn ère",
+        "Ìtumọ̀ àlá nígbà tí wọ́n wà ní ọgbà ẹ̀wọ̀n ní Íjíbítì"
+      ],
+      "answer": "Pípè àwọn ènìyàn 'Ad láti jọ́sìn Allah nìkan ṣoṣo kí wọ́n sì fi àwọn ère sílẹ̀"
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Rakunmi kan tí a rán gẹ́gẹ́ bí àmì tí ó hàn gbangba",
+        "Afẹ́fẹ́ líle kan fún òru méje àti ọjọ́ mẹ́jọ, afẹ́fẹ́ líle kan sì fẹ́ẹ́rẹ́fẹ́ fún òru méje àti ọjọ́ mẹ́jọ",
+        "Ọmọ màlúù tí a fi ohun ọ̀ṣọ́ wúrà ṣe",
+        "Àwọn ẹyẹ tí wọ́n gbé òkúta amọ̀ tí wọ́n yan",
+        "Ìkún omi tó bo gbogbo ayé"
+      ],
+      "answer": "Afẹ́fẹ́ líle kan fún òru méje àti ọjọ́ mẹ́jọ, afẹ́fẹ́ líle kan sì fẹ́ẹ́rẹ́fẹ́ fún òru méje àti ọjọ́ mẹ́jọ"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "A fi àánú gbà mí àti àwọn onígbàgbọ́ là nígbà tí a gé àwọn ènìyàn mi kúrò",
+        "Wọ́n sọ mí di ọ̀bọ fún rírú òfin ọjọ́ ìsinmi",
+        "Ìró ńlá kan gbá mi mú ní òwúrọ̀ kùtùkùtù",
+        "Ilẹ̀ gbé mi mì pẹ̀lú àwọn ìṣúra mi",
+        "Mo rì sínú omi pẹ̀lú àwọn ọmọ ogun mi"
+      ],
+      "answer": "A fi àánú gbà mí àti àwọn onígbàgbọ́ là nígbà tí a gé àwọn ènìyàn mi kúrò"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

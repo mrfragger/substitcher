@@ -1,0 +1,61 @@
+{
+  "title": "Natjecanje koje se pretvorilo u osudu",
+  "intro": "Stojite u prepunom dvoru gdje moć zahtijeva odanost i spektakl. Pred vama se dvije strane pripremaju za javni obračun - s jedne strane autoritet hvalisavog vladara, a s druge usamljeni Allahov sluga naoružan samo istinom. Oko vas se okupljaju slavni izvođači, pozvani da brane čast dvora. Pažljivo promatrajte, jer će se u jednom trenutku iluzija srušiti, a na njeno mjesto doći će sigurnost.",
+  "clues": [
+    "Bili smo poznati u našoj zemlji po svojoj vještini iluzije i bili smo pozvani na veliko natjecanje.",
+    "Dogovorili smo se za sastanak na dan festivala kako bi svi mogli vidjeti naš nastup.",
+    "Bacili smo užad i štapove, a oni su se činili kao da se brzo kreću pred očima promatrača.",
+    "Gledali smo kako Musino osoblje guta ono što smo izmislili, otkrivajući istinu.",
+    "Pali smo na sedždu i izjavili da vjerujemo u Gospodara Muse i Haruna.",
+    "Vladar nam je prijetio rezanjem ruku i nogu te raspećem na palminim deblima, ali smo ostali nepokolebljivi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tko sam ja?",
+      "options": [
+        "Faraonovi čarobnjaci",
+        "Ljudi iz pećine",
+        "Ljudi slona",
+        "Stanovnici Ar-Rass-a",
+        "Šumski drugovi"
+      ],
+      "answer": "Faraonovi čarobnjaci"
+    },
+    "trial": {
+      "label": "Suđenje/Događaj",
+      "options": [
+        "Marširali su sa slonovima kako bi uništili Kabu",
+        "Stoljećima je spavao u špilji kako bi izbjegao progon",
+        "Odbili su mjeru i uništeni su u potresu",
+        "Zahtijevao je stol postavljen s neba kao dokaz",
+        "Izazvao Musu čarobnjaštvom, a zatim povjerovao u Allaha"
+      ],
+      "answer": "Izazvao Musu čarobnjaštvom, a zatim povjerovao u Allaha"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Špilja i pas koji čuva njezin ulaz",
+        "Deva kao znak od Allaha",
+        "Užad i štapovi koji su se činili kao da se pomiču",
+        "Ptice iz Ababila koje nose glineno kamenje",
+        "Stol prekriven hranom s neba"
+      ],
+      "answer": "Užad i štapovi koji su se činili kao da se pomiču"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Strpljivo je vjerovao i podnosio prijetnje raspećem",
+        "Bili su uspavani kao znak generacijama",
+        "Pretvoreni su u majmune zbog kršenja Sabata",
+        "Utopili su se u moru dok su progonili vjernike",
+        "Uništila ih je snažna eksplozija s neba"
+      ],
+      "answer": "Strpljivo je vjerovao i podnosio prijetnje raspećem"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

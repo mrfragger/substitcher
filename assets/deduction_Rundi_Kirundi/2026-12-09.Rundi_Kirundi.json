@@ -1,0 +1,61 @@
+{
+  "title": "Amarushanwa Yahindutse Ukwemera",
+  "intro": "Uhagaze mu rugo rwuzuye abantu aho ububasha busaba ubudahemuka n’ugutangaza. Imbere yawe, hari impande zibiri ziteguriye guhura mu ruhame — ku ruhande rumwe, ubukuru bw’umutware yirata, ku rundi, umusavyi wa Allah ari wenyene afise ibirwanisho vy’ukuri gusa. Ikikuje mwebwe mukoranirize hamwe abahinga mu vyo gukora indirimbo bazwi cane, bahamagawe kugira ngo barwanire icubahiro c’urukiko. Nimwitegereze neza, kuko mu kanya gatoyi, ukwihenda kuzosenyuka maze ukudakeka kuzofata ikibanza caco.",
+  "clues": [
+    "Twari tuzwi cane mu gihugu cacu kubera ubuhinga bwacu bwo kwihenda kandi twahamagawe mu mahiganwa akomeye.",
+    "Twararemeranije ko twogira ikoraniro ku musi w’ibirori, kugira ngo abantu bose bashobore kwibonera ivyo twari twerekana.",
+    "Twarajugunye hasi imigozi n’inkoni zacu, maze bisa n’ibigenda vyihuta imbere y’amaso y’ababibona.",
+    "Twarabona ingene inkoni ya Musa imira ivyo twari twahinguye, igaragaza ukuri.",
+    "Twarapfukamye, dutangaza ko twemera Umukama wa Musa na Haruni.",
+    "Twarateye ubwoba n’uwo mutware ko azoduca ibiganza n’ibirenge yongere atubambe ku bitandara vy’imisukoni, yamara twagumye dushikamye."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Jewe ndi nde?",
+      "options": [
+        "Abapfumu ba Farawoni",
+        "Abantu bo mu mwobo",
+        "Abantu b'inzovu",
+        "Ababa i Ar-Rass",
+        "Abagenzi b'Igiti ."
+      ],
+      "answer": "Abapfumu ba Farawoni"
+    },
+    "trial": {
+      "label": "Igerageza/Ivyabaye",
+      "options": [
+        "Yagendeye n'inzovu kugira ngo asenye Kaaba .",
+        "Yararyamye mu mwobo ibinjana n'ibindi kugira ngo ntibatotezwe .",
+        "Banse ingero maze baratikizwa n’umutingito .",
+        "Yasavye ameza apfutse avuye mw’ijuru nk’ikimenyamenya .",
+        "Yarateye intambwe Musa n'ubupfumu hanyuma yemera Allah ."
+      ],
+      "answer": "Yarateye intambwe Musa n'ubupfumu hanyuma yemera Allah ."
+    },
+    "location": {
+      "label": "Ikintu nyamukuru",
+      "options": [
+        "Umwobo n'imbwa irinda ubwinjiriro bwawo .",
+        "Ingamiya y'ingore nk'ikimenyetso kivuye kuri Allah",
+        "Imigozi n’inkoni vyasa n’ibigendagenda .",
+        "Inyoni z'i Ababil zitwara amabuye y'ibumba",
+        "Imeza yasazwe n'ibifungurwa bivuye mw'ijuru ."
+      ],
+      "answer": "Imigozi n’inkoni vyasa n’ibigendagenda ."
+    },
+    "outcome": {
+      "label": "Ingaruka",
+      "options": [
+        "Yemera kandi yihanganiye iterabwoba ryo kubambwa n’ukwihangana .",
+        "Barasinziriye nk'ikimenyetso ku mayaruka .",
+        "Barahindutse inkende kubera guca ku Isabato .",
+        "Bararohamye mu kiyaga bariko bakurikirana abemera .",
+        "Baratikijwe n’igisasu gikomeye kivuye mw’ijuru ."
+      ],
+      "answer": "Yemera kandi yihanganiye iterabwoba ryo kubambwa n’ukwihangana ."
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "An Comórtas a D’iompaigh ina Chiontú",
+  "intro": "Seasann tú i gcúirt phlódaithe ina n-éilíonn cumhacht dílseacht agus radharc. Os do chomhair, ullmhaíonn dhá thaobh le haghaidh comhrac poiblí - ar thaobh amháin, údarás rialóra boastúil, ar an taobh eile, seirbhíseach aonair Allah armtha leis an bhfírinne amháin. Timpeall ort bailíonn taibheoirí cáiliúla, glaoite chun onóir na cúirte a chosaint. Féach go géar, mar i nóiméad amháin, tiocfaidh an seachmall as a chéile agus tógfaidh cinnteacht a háit.",
+  "clues": [
+    "Bhí cáil orainn inár dtír as ár scileanna sa bhréagadóireacht agus glaodh orainn le haghaidh comórtais mhóir.",
+    "D’aontaíomar cruinniú a bheith againn ar lá féile, ionas go bhféadfadh gach duine ár taispeántas a fheiceáil.",
+    "Chaith muid ár rópaí agus ár mbata síos, agus bhí an chuma orthu go raibh siad ag bogadh go gasta os comhair súile na ndaoine a bhí ag breathnú.",
+    "D’fhéachamar ar fhoireann Musa ag slogadh suas a raibh cruthaithe againn, ag nochtadh na fírinne.",
+    "Thit muid síos i umhlaíocht agus dhearbhaíomar creideamh i dTiarna Músa agus Harun.",
+    "Bhagair an rialóir orainn go ngearrfaí ár lámha agus ár gcosa agus go gcéasfaí sinn ar stoic pailme, ach d’fhanamar daingean."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Draíodóirí an Pharaoh",
+        "Muintir na hUaimhe",
+        "Muintir an Eilifint",
+        "Áitritheoirí Ar-Rass",
+        "Comhluadar na Coille"
+      ],
+      "answer": "Draíodóirí an Pharaoh"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Mháirseáil le heilifintí chun an Kaaba a scrios",
+        "Chodail i bpluais ar feadh na gcéadta bliain chun éalú ó ghéarleanúint",
+        "Dhiúltaigh siad don bheart agus scriosadh iad le crith talún",
+        "D'éiligh siad tábla leathadh ó neamh mar chruthúnas",
+        "Chuir sé dúshlán draíochta i gcoinne Músa agus chreid sé in Allah ansin."
+      ],
+      "answer": "Chuir sé dúshlán draíochta i gcoinne Músa agus chreid sé in Allah ansin."
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "Uaimh agus madra ag garda a bhealaigh isteach",
+        "Camall baineann mar chomhartha ó Allah",
+        "Rópaí agus bataí a raibh an chuma orthu go raibh siad ag bogadh",
+        "Éin Ababil ag iompar clocha cré",
+        "Bord lán le bia ó neamh"
+      ],
+      "answer": "Rópaí agus bataí a raibh an chuma orthu go raibh siad ag bogadh"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Chreid agus d’fhulaing bagairtí an chéasta le foighne",
+        "Rinneadh iad a chodladh mar chomhartha do na glúnta",
+        "Rinneadh apaí díobh as briseadh na Sabóide",
+        "Bádh iad sa bhfarraige agus iad ag tóraíocht na gcreidmheach",
+        "Scriosadh iad le pléasc mór ón spéir"
+      ],
+      "answer": "Chreid agus d’fhulaing bagairtí an chéasta le foighne"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

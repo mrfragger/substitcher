@@ -1,0 +1,61 @@
+{
+  "title": "Plamen, ki ga je zanetil ponos",
+  "intro": "Predstavljajte si, da ste tako blizu luči razodetja, da vam je sorodstvo ponujalo sedež v prvi vrsti, a ste namesto tega izbrali ponos in posmeh. To je zgodba o osebnosti, katere bogastvo in status sta obljubljala zaščito, a čigar sovražnost do resnice je zapečatila usodo, ovekovečeno v kratkem, prodornem poglavju.",
+  "clues": [
+    "Bil sem najtesneje povezan s zadnjim Poslancem, a sem postal eden najhujših sovražnikov.",
+    "Z rokami, jezikom in bogastvom sem se posmehoval, škodoval in blokiral klic k Alahu.",
+    "Opozorili so me, da me ne bo rešilo ne moje bogastvo ne to, kar sem zaslužil.",
+    "V uničenju sem s svojim zakoncem, nosilcem drv, ki je podžigal sovraštvo.",
+    "Razodeta je bila cela sura o meni, ki je napovedala pogubo v mojih rokah.",
+    "Znan sem kot Oče Plamena, usojen za plameneči Ogenj."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umaja ibn Kalaf",
+        "Abu Džahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Zloglasno dejanje",
+      "options": [
+        "Vodil je vojsko s sloni proti Kaabi",
+        "Prepiral se je z Ibrahimom o dajanju življenja in smrti",
+        "Vztrajno je nasprotoval, zasmehoval in škodoval preroku Mohamedu",
+        "Stoletja spal v jami, da bi se izognil preganjanju",
+        "Vklesane hiše v gorah pri Al-Hijrju"
+      ],
+      "answer": "Vztrajno je nasprotoval, zasmehoval in škodoval preroku Mohamedu"
+    },
+    "location": {
+      "label": "Ključni element propada",
+      "options": [
+        "Zlato tele, ki je mukalo",
+        "Steklena palača z gladkimi tlemi",
+        "Vrv iz zvitih palmovih vlaken",
+        "Palica, ki je razdelila morje",
+        "Barka, zgrajena po božjem navodilu"
+      ],
+      "answer": "Vrv iz zvitih palmovih vlaken"
+    },
+    "outcome": {
+      "label": "Božanski izid",
+      "options": [
+        "Podeljeno kraljestvo vetra, džinov in ptic",
+        "Živ dvignjen v nebesa in počaščen",
+        "Zaspali za sto let, nato pa vstali od mrtvih",
+        "Rešeni z verniki na barki pred potopom",
+        "Obsojen na vstop v plameneči ogenj, brez bogastva, ki bi mu koristilo."
+      ],
+      "answer": "Obsojen na vstop v plameneči ogenj, brez bogastva, ki bi mu koristilo."
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

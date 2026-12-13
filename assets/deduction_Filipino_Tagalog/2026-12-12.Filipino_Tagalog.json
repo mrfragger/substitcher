@@ -1,0 +1,61 @@
+{
+  "title": "Ang Hangin na Walang Dala na Ulan",
+  "intro": "Sa isang lupain ng matayog na lakas at inukit na pagmamataas, isang nag-iisang tinig ang nananawagan para sa pagsamba sa Nag-iisa. Tinanggihan at kinukutya ng mga makapangyarihang pinuno, ang pigurang ito ay nanindigan habang nagtitipon ang madilim na ulap — ngunit ang mga ulap na iyon ay walang dalang awa, tanging isang tiyak na wakas lamang.",
+  "clues": [
+    "Isinugo ako sa isang makapangyarihan at mayabang na bayang sumasamba sa mga huwad na diyos.",
+    "Nanawagan ako sa aking mga kababayan na sambahin lamang si Allah at humingi ng tawad sa Kanya.",
+    "Kinukutya ako ng aking mga tao, tinatawag akong hangal at sinungaling, at hiningi ang aking patunay.",
+    "Ipinahayag ko na si Allah ang aking Saksi at ako ay malaya sa anumang kanilang iniuugnay sa Kanya.",
+    "Sinabi ko sa aking mga kababayan na walang anumang pinsala ang makakaapekto sa akin maliban sa pahintulot ng Allah.",
+    "Ako at ang mga sumampalataya kasama ko ay naligtas sa pamamagitan ng awa, habang isang malakas na hanging tuyot ang sumira sa mga nagtatakwil."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Sino Ako?",
+      "options": [
+        "Abu Lahab",
+        "Si Khidr, ang Lingkod ni Allah",
+        "Propeta Idris",
+        "Propeta Al-Yasa'",
+        "Propeta Hud"
+      ],
+      "answer": "Propeta Hud"
+    },
+    "trial": {
+      "label": "Pagsubok/Kaganapan",
+      "options": [
+        "Paggawa ng Arko upang Makaligtas sa Malaking Baha",
+        "Nilunok ng isang malaking isda sa dagat",
+        "Ang panawagan sa mga tao ng 'Ad na sambahin lamang si Allah at talikuran ang mga diyus-diyusan",
+        "Itinapon sa apoy dahil sa pagdurog sa mga idolo",
+        "Pagbibigay-kahulugan sa mga panaginip habang nakakulong sa Ehipto"
+      ],
+      "answer": "Ang panawagan sa mga tao ng 'Ad na sambahin lamang si Allah at talikuran ang mga diyus-diyusan"
+    },
+    "location": {
+      "label": "Pangunahing Elemento",
+      "options": [
+        "Isang babaeng kamelyo na ipinadala bilang isang malinaw na tanda",
+        "Isang malakas na hanging tuyot sa loob ng pitong gabi at walong araw",
+        "Isang guya na gawa sa gintong alahas",
+        "Mga ibong may dalang mga batong gawa sa luwad",
+        "Isang baha na bumalot sa buong mundo"
+      ],
+      "answer": "Isang malakas na hanging tuyot sa loob ng pitong gabi at walong araw"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Ako at ang mga mananampalataya ay naligtas sa pamamagitan ng awa habang ang aking bayan ay naputol",
+        "Ginawa akong mga unggoy dahil sa paglabag sa Sabbath",
+        "Dinatnan ako ng isang malakas na pagsabog sa bukang-liwayway",
+        "Nilamon ako ng lupa kasama ng aking mga kayamanan",
+        "Nalunod ako kasama ang aking hukbo sa dagat"
+      ],
+      "answer": "Ako at ang mga mananampalataya ay naligtas sa pamamagitan ng awa habang ang aking bayan ay naputol"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

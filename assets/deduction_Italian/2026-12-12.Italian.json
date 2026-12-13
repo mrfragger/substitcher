@@ -1,0 +1,61 @@
+{
+  "title": "Il vento che non portava pioggia",
+  "intro": "In una terra di immensa forza e orgoglio scolpito, una voce solitaria invocava il culto di un solo Dio. Rifiutata e derisa da potenti leader, questa figura rimase salda mentre si addensavano nubi oscure, ma quelle nubi non portavano pietà, solo una fine inesorabile.",
+  "clues": [
+    "Sono stato mandato in un popolo potente e arrogante che adorava falsi dèi.",
+    "Ho esortato il mio popolo ad adorare solo Allah e a chiedere perdono a Lui.",
+    "Il mio popolo mi derideva, chiamandomi sciocco e bugiardo, e mi chiedeva di fornire delle prove.",
+    "Ho dichiarato che Allah è il mio testimone e che sono libero da ciò che Gli associano.",
+    "Ho detto alla mia gente che nessun male mi avrebbe potuto toccare se non con il permesso di Allah.",
+    "Io e coloro che credevano con me fummo salvati per misericordia, mentre un vento impetuoso e sterile distrusse i negazionisti."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, il servo di Allah",
+        "Il profeta Idris",
+        "Profeta Al-Yasa'",
+        "Profeta Hud"
+      ],
+      "answer": "Profeta Hud"
+    },
+    "trial": {
+      "label": "Prova/Evento",
+      "options": [
+        "Costruire l'Arca per sopravvivere al Diluvio Universale",
+        "Essere inghiottito da un grosso pesce nel mare",
+        "Invitando il popolo di 'Ad ad adorare solo Allah e ad abbandonare gli idoli",
+        "Essere gettati nel fuoco per aver distrutto gli idoli",
+        "Interpretare i sogni durante la prigionia in Egitto"
+      ],
+      "answer": "Invitando il popolo di 'Ad ad adorare solo Allah e ad abbandonare gli idoli"
+    },
+    "location": {
+      "label": "Elemento chiave",
+      "options": [
+        "Una cammella inviata come segno inequivocabile",
+        "Un vento violento e sterile per sette notti e otto giorni",
+        "Un vitello realizzato con gioielli d'oro",
+        "Uccelli che trasportano pietre di argilla cotta",
+        "Un diluvio che ha ricoperto tutta la terra"
+      ],
+      "answer": "Un vento violento e sterile per sette notti e otto giorni"
+    },
+    "outcome": {
+      "label": "Risultato",
+      "options": [
+        "Io e i credenti siamo stati salvati per misericordia mentre il mio popolo è stato tagliato fuori",
+        "Sono stato trasformato in scimmia per aver violato il sabato",
+        "All'alba fui colto da una forte raffica",
+        "Sono stato inghiottito dalla terra con i miei tesori",
+        "Sono annegato con il mio esercito in mare"
+      ],
+      "answer": "Io e i credenti siamo stati salvati per misericordia mentre il mio popolo è stato tagliato fuori"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

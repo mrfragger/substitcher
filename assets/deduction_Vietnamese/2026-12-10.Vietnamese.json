@@ -1,0 +1,61 @@
+{
+  "title": "Thung lũng hai khu vườn",
+  "intro": "Hãy tưởng tượng bạn bước vào một thung lũng được ban phước lành với sự sung túc ở mọi phía, nơi mọi thứ đều dồi dào mà không cần vất vả và lòng biết ơn là điều kiện duy nhất. Đây là câu chuyện về một cộng đồng thịnh vượng được ban tặng hai khu vườn tươi tốt như một dấu hiệu của ân huệ thiêng liêng, nhưng lại bị thử thách bởi sự vô ơn và sự quay lưng.",
+  "clues": [
+    "Chúng tôi là một cộng đồng đã nhận được một dấu hiệu rõ ràng ngay tại nơi ở của mình.",
+    "Chúng tôi sống giữa hai khu vườn, một khu bên tay phải và một khu bên tay trái.",
+    "Chúng ta được dạy phải ăn những gì Chúa ban cho và biết ơn Ngài.",
+    "Chúng ta đã được ban phước với một vùng đất tốt lành và một Đức Chúa Trời vô cùng khoan dung.",
+    "Chúng tôi quay lưng đi, nên dòng nước lũ từ đập tràn về phía chúng tôi.",
+    "Hai khu vườn của chúng tôi đã được thay thế bằng những khu vườn trồng cây có vị đắng, cây me và một vài cây sồi nhỏ."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tôi là ai?",
+      "options": [
+        "Người dân của Yunus",
+        "Người dân Tubba",
+        "Những người bạn đồng hành của Ar-Rass",
+        "Người dân Saba",
+        "Người dân Madyan"
+      ],
+      "answer": "Người dân Saba"
+    },
+    "trial": {
+      "label": "Thử nghiệm / Sự kiện",
+      "options": [
+        "Trận động đất mạnh đã ập đến chúng ta lúc bình minh.",
+        "Tiếng nổ long trời lở đất đã cướp đi sinh mạng của chúng tôi ngay tại nhà.",
+        "Chết đuối trên biển khi đang đuổi theo những người có đức tin",
+        "Những viên đá đất nung rơi như mưa xuống chúng tôi.",
+        "Lũ lụt từ đập tràn ra sau khi bị chặn lại."
+      ],
+      "answer": "Lũ lụt từ đập tràn ra sau khi bị chặn lại."
+    },
+    "location": {
+      "label": "Yếu tố chính",
+      "options": [
+        "Hai khu vườn ở bên phải và bên trái.",
+        "Một con thuyền gỗ được đóng dưới sự giám sát của thần thánh.",
+        "Những cột trụ cao vút, vô song trên vùng đất này.",
+        "Một con bê vàng biết kêu",
+        "Những ngôi nhà được chạm khắc vào sườn núi."
+      ],
+      "answer": "Hai khu vườn ở bên phải và bên trái."
+    },
+    "outcome": {
+      "label": "Kết quả",
+      "options": [
+        "Chúng ta bị biến thành vượn vì tội vi phạm ngày Sa-bát.",
+        "Chúng tôi đã được cứu sống nhờ biển rẽ đôi.",
+        "Vườn của chúng tôi đã bị thay thế bằng cây ăn trái đắng, cây me và một vài cây sồi.",
+        "Một đàn chim đã ném đá vào quân đội của chúng ta.",
+        "Chúng tôi bị bắt phải ngủ trong hang động nhiều năm liền."
+      ],
+      "answer": "Vườn của chúng tôi đã bị thay thế bằng cây ăn trái đắng, cây me và một vài cây sồi."
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

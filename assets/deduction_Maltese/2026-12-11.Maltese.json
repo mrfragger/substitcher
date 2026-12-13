@@ -1,0 +1,61 @@
+{
+  "title": "Il-Paċenzja Mfakkra fil-Ħniena",
+  "intro": "Fost għadd kbir ta’ ismijiet li nġarru permezz tar-rivelazzjoni, figura waħda tiddi bil-kwiet mingħajr storja twila jew konfrontazzjoni drammatika. Onorata f’sempliċi aċċenn qasir iżda qawwi flimkien ma’ qaddejja sodi oħra, din ir-ruħ hija mfakkra għar-reżistenza u t-tjieba aktar milli għall-mirakli jew is-saltniet. Il-kompitu hu li tiġi skoperta identità ppreservata fil-paċenzja u l-ħniena divina.",
+  "clues": [
+    "Fil-Koran nissemma fil-qosor biss, mingħajr storja twila u dettaljata dwari.",
+    "Niftakar flimkien ma' Ismail u Idris fl-istess silta.",
+    "Jiena deskritt bħala wieħed minn dawk li kienu paċenzjużi u perseveranti.",
+    "Jiena magħdud fost il-qaddejja twajbin ta’ Alla.",
+    "Alla jsemmi li ġejt aċċettat fil-ħniena Tiegħu.",
+    "Ismi jfisser dak li għandu porzjon jew responsabbiltà, u jien magħruf bħala Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "Abu Lahab l-Avversarju",
+        "Qarun il-Ftaħar Sinjur",
+        "Haman il-Bennej",
+        "Il-Profeta Dhul-Kifl",
+        "Namrud it-Tirann"
+      ],
+      "answer": "Il-Profeta Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Prova/Avveniment",
+      "options": [
+        "Mexxi armata kontra Talut fil-battalja",
+        "Imfaħħar għall-paċenzja u t-tjieba flimkien ma’ profeti sħabu",
+        "Jargumenta ma' Ibrahim dwar is-saltna u l-ħajja u l-mewt",
+        "Nibla’ minn ħuta kbira fil-baħar",
+        "Nibnu torri għoli biex inħarsu lejn is-sema"
+      ],
+      "answer": "Imfaħħar għall-paċenzja u t-tjieba flimkien ma’ profeti sħabu"
+    },
+    "location": {
+      "label": "Element Ewlieni",
+      "options": [
+        "L-armata tal-iljunfanti f’Mekka",
+        "L-għar tal-irqad",
+        "Il-baħar infetaħ għal Musa",
+        "In-nar imħejji għal Ibrahim",
+        "Imsemmi flimkien ma' Ismail u Idris"
+      ],
+      "answer": "Imsemmi flimkien ma' Ismail u Idris"
+    },
+    "outcome": {
+      "label": "Riżultat",
+      "options": [
+        "Misħut b'idejn u fjamma li jitħassru",
+        "Ammessi fil-ħniena ta’ Alla fost il-ġusti",
+        "Mibela’ mill-art bit-teżori",
+        "Għerqet fil-baħar mal-ostji",
+        "Meqrud minn splużjoni qawwija mis-sema"
+      ],
+      "answer": "Ammessi fil-ħniena ta’ Alla fost il-ġusti"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

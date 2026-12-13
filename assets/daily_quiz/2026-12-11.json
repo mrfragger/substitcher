@@ -1,0 +1,569 @@
+{
+  "harf": {
+    "word": "كلمة",
+    "display": "كَلِمَةً",
+    "hint": "A spoken utterance leaving mouths, described as grievous in the Cave chapter",
+    "verseRef": "18:5",
+    "arabicVerse": "مَّا لَهُم بِهِۦ مِنْ عِلْمٍۢ وَلَا لِـَٔابَآئِهِمْ ۚ كَبُرَتْ كَلِمَةًۭ تَخْرُجُ مِنْ أَفْوَٰهِهِمْ ۚ إِن يَقُولُونَ إِلَّا كَذِبًۭا",
+    "verse": "18:5 - They have no knowledge of it, nor had their fathers. Grave is the word that comes out of their mouths; they speak not except a lie."
+  },
+  "scramble": {
+    "verseRef": "30:19",
+    "reference": "Surah Ar-Rum (30:19)",
+    "segments": [
+      "يُخْرِجُ الْحَيَّ",
+      "مِنَ الْمَيِّتِ",
+      "وَيُخْرِجُ الْمَيِّتَ",
+      "مِنَ الْحَيِّ",
+      "وَيُحْيِي الْأَرْضَ بَعْدَ",
+      "مَوْتِهَا وَكَذَلِكَ تُخْرَجُونَ"
+    ],
+    "translations": [
+      "He brings forth the living from",
+      "the dead and He brings forth the dead",
+      "from the living",
+      "and He gives life (to) the earth",
+      "after its death",
+      "and thus you will be brought forth"
+    ],
+    "hint": "Allah's power to bring life from death and resurrect creation",
+    "arabic": "يُخْرِجُ ٱلْحَىَّ مِنَ ٱلْمَيِّتِ وَيُخْرِجُ ٱلْمَيِّتَ مِنَ ٱلْحَىِّ وَيُحْىِ ٱلْأَرْضَ بَعْدَ مَوْتِهَا ۚ وَكَذَٰلِكَ تُخْرَجُونَ",
+    "words": [
+      "يُخْرِجُ ٱلْحَىَّ مِنَ",
+      "ٱلْمَيِّتِ وَيُخْرِجُ ٱلْمَيِّتَ",
+      "مِنَ ٱلْحَىِّ",
+      "وَيُحْىِ ٱلْأَرْضَ",
+      "بَعْدَ مَوْتِهَا ۚ",
+      "وَكَذَٰلِكَ تُخْرَجُونَ"
+    ],
+    "verseEn": "He brings the living out of the dead and brings the dead out of the living and brings to life the earth after its lifelessness. And thus will you be brought out."
+  },
+  "roothive": {
+    "center": "ق",
+    "outer": [
+      "و",
+      "ت",
+      "ن",
+      "ل",
+      "ي",
+      "ا"
+    ],
+    "root": {
+      "letters": "قول",
+      "display": "ق و ل",
+      "translit": "q-w-l",
+      "meaning": "It means to speak or say something aloud. Its forms grow into words for the act, the speaker, what is said, and even invented speech.",
+      "occurrences": 1722,
+      "lemmaCount": 6
+    },
+    "words": [
+      {
+        "w": "اقل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَقَلّ",
+            "gloss": "lesser",
+            "type": "noun",
+            "root": "قلل",
+            "count": 2,
+            "ref": "18:39",
+            "pos": 16
+          }
+        ]
+      },
+      {
+        "w": "تقي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "تَقِيّ",
+            "gloss": "righteous",
+            "type": "noun",
+            "root": "وقي",
+            "count": 4,
+            "ref": "19:13",
+            "pos": 6,
+            "alt": [
+              "god fearing"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "قال",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "قالَ",
+            "gloss": "said",
+            "type": "verb",
+            "root": "قول",
+            "count": 1618,
+            "ref": "2:8",
+            "pos": 4,
+            "alt": [
+              "say",
+              "says"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "قتل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "قَتَلَ",
+            "gloss": "kills",
+            "type": "verb",
+            "root": "قتل",
+            "count": 83,
+            "ref": "2:154",
+            "pos": 4,
+            "alt": [
+              "killed",
+              "are slain"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "قَتْل",
+            "gloss": "kill",
+            "type": "verbal noun",
+            "root": "قتل",
+            "count": 10,
+            "ref": "5:30",
+            "pos": 4,
+            "alt": [
+              "killing"
+            ]
+          },
+          {
+            "lemma": "قُتِّلُ",
+            "gloss": "be killed",
+            "type": "verb",
+            "root": "قتل",
+            "count": 4,
+            "ref": "5:33",
+            "pos": 12,
+            "alt": [
+              "kill",
+              "were killing"
+            ],
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "قول",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "قَوْل",
+            "gloss": "word",
+            "type": "verbal noun",
+            "root": "قول",
+            "count": 92,
+            "ref": "2:59",
+            "pos": 4,
+            "alt": [
+              "saying",
+              "speech"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "قوي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "قَوِيّ",
+            "gloss": "all-strong",
+            "type": "noun",
+            "root": "قوي",
+            "count": 11,
+            "ref": "8:52",
+            "pos": 15
+          }
+        ]
+      },
+      {
+        "w": "قيل",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "قِيل",
+            "gloss": "statement",
+            "type": "noun",
+            "root": "قول",
+            "count": 4,
+            "ref": "4:122",
+            "pos": 21,
+            "alt": [
+              "saying",
+              "word"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "لقي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "لَقَّى",
+            "gloss": "is granted",
+            "type": "verb",
+            "root": "لقي",
+            "count": 6,
+            "ref": "25:75",
+            "pos": 6,
+            "alt": [
+              "be met",
+              "surely, receive"
+            ],
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "واق",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "واق",
+            "gloss": "defender",
+            "type": "active participle",
+            "root": "وقي",
+            "count": 3,
+            "ref": "13:34",
+            "pos": 14,
+            "alt": [
+              "protector"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "وقت",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "وَقْت",
+            "gloss": "time",
+            "type": "noun",
+            "root": "وقت",
+            "count": 3,
+            "ref": "7:187",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "وقي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "وَقَى",
+            "gloss": "protect",
+            "type": "verb",
+            "root": "وقي",
+            "count": 16,
+            "ref": "40:9",
+            "pos": 4,
+            "alt": [
+              "is saved"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "اتقي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "اتَّقَى",
+            "gloss": "fears",
+            "type": "verb",
+            "root": "وقي",
+            "count": 166,
+            "ref": "2:189",
+            "pos": 19,
+            "alt": [
+              "fear",
+              "fears allah"
+            ],
+            "form": 8
+          },
+          {
+            "lemma": "أَتْقَى",
+            "gloss": "most righteous of",
+            "type": "noun",
+            "root": "وقي",
+            "count": 2,
+            "ref": "49:13",
+            "pos": 16,
+            "alt": [
+              "righteous"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "القي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَلْقَى",
+            "gloss": "throw",
+            "type": "verb",
+            "root": "لقي",
+            "count": 71,
+            "ref": "4:94",
+            "pos": 13,
+            "alt": [
+              "throws",
+              "threw"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "تقول",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "تَقَوَّلَ",
+            "gloss": "fabricated",
+            "type": "verb",
+            "root": "قول",
+            "count": 2,
+            "ref": "69:44",
+            "pos": 2,
+            "form": 5
+          }
+        ]
+      },
+      {
+        "w": "تقوي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "تَقْوَى",
+            "gloss": "righteousness",
+            "type": "noun",
+            "root": "وقي",
+            "count": 17,
+            "ref": "9:109",
+            "pos": 5,
+            "alt": [
+              "piety"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "تلقي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "تَلَقَّى",
+            "gloss": "receive",
+            "type": "verb",
+            "root": "لقي",
+            "count": 4,
+            "ref": "50:17",
+            "pos": 2,
+            "form": 5
+          }
+        ]
+      },
+      {
+        "w": "قاتل",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "قاتَلَ",
+            "gloss": "may fight",
+            "type": "verb",
+            "root": "قتل",
+            "count": 54,
+            "ref": "2:246",
+            "pos": 18,
+            "alt": [
+              "fight",
+              "fighting"
+            ],
+            "form": 3
+          }
+        ]
+      },
+      {
+        "w": "قانت",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "قانِت",
+            "gloss": "devoutly obedient",
+            "type": "active participle",
+            "root": "قنت",
+            "count": 8,
+            "ref": "2:116",
+            "pos": 14,
+            "alt": [
+              "obedient",
+              "humbly obedient"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "قايل",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "قائِل",
+            "gloss": "speaker",
+            "type": "active participle",
+            "root": "قول",
+            "count": 5,
+            "ref": "12:10",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "قتال",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "قِتال",
+            "gloss": "fighting",
+            "type": "noun",
+            "root": "قتل",
+            "count": 13,
+            "ref": "2:217",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "قليل",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "قَلِيل",
+            "gloss": "little",
+            "type": "adjective",
+            "root": "قلل",
+            "count": 70,
+            "ref": "2:41",
+            "pos": 16,
+            "alt": [
+              "few",
+              "small"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "يقين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "يَقِين",
+            "gloss": "certainly",
+            "type": "noun",
+            "root": "يقن",
+            "count": 8,
+            "ref": "4:157",
+            "pos": 34,
+            "alt": [
+              "certain"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اقتتل",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "اقْتَتَلَ",
+            "gloss": "fought each other",
+            "type": "verb",
+            "root": "قتل",
+            "count": 4,
+            "ref": "2:253",
+            "pos": 26,
+            "form": 8
+          }
+        ]
+      },
+      {
+        "w": "التقي",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "الْتَقَى",
+            "gloss": "met",
+            "type": "verb",
+            "root": "لقي",
+            "count": 7,
+            "ref": "3:155",
+            "pos": 6,
+            "form": 8
+          }
+        ]
+      },
+      {
+        "w": "اقاويل",
+        "family": true,
+        "points": 6,
+        "senses": [
+          {
+            "lemma": "أَقاوِيل",
+            "gloss": "sayings",
+            "type": "noun",
+            "root": "قول",
+            "count": 1,
+            "ref": "69:44",
+            "pos": 5
+          }
+        ]
+      }
+    ],
+    "otherFamily": [],
+    "maxScore": 55,
+    "featuredRoot": "قول"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Lūgšana no Tirānijas pils iekšienes",
+  "intro": "Iztēlojieties sevi absolūtas varas pilī, kur nepakļaušanās nozīmē spīdzināšanu un nāvi. Bagātības, augstprātības un atklātas neticības ieskauta, viena uzticīga dvēsele stingri turas noslēpumā un uzdrošinās lūgt mājas, kas atrodas tālu aiz pasaulīgā krāšņuma.",
+  "clues": [
+    "Es dzīvoju tā tirāna mājsaimniecībā, kurš apgalvoja, ka ir augstākais kungs.",
+    "Es redzēju zīmes, ko rādīja Musa, un mana sirds ticēja, kamēr pils noliedza.",
+    "Es lūdzu žēlastību upē atrastajam zīdainim, lai mierinājums varētu nākt caur šo bērnu.",
+    "Es noraidīju apkārt sludināto viltus dievišķību un stingri turējos pie Allāha kā sava Kunga.",
+    "Es labāk izturēju mokas un draudus, nekā atteikos no savas ticības.",
+    "Es lūdzu: Kungs, uzcel man māju Paradīzē Sevis tuvumā un glāb mani no netaisnīgajiem cilvēkiem."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Imrana sieva",
+        "Luta sieva",
+        "Faraona sieva (Asija)",
+        "Nū sieva",
+        "Abu Lahaba sieva"
+      ],
+      "answer": "Faraona sieva (Asija)"
+    },
+    "trial": {
+      "label": "Izmēģinājums / pasākums",
+      "options": [
+        "Pārkāpa sabatu, zvejojot, un tika sodīts",
+        "Spīdzināts par ticību Allāham, dzīvojot faraona pilī",
+        "Krāva dārgumus un tos aprija zeme",
+        "Izsmēja šķirsta būvniecību un noslīka",
+        "Pieprasīja no debesīm klātu galdu kā pierādījumu"
+      ],
+      "answer": "Spīdzināts par ticību Allāham, dzīvojot faraona pilī"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Arka celta kalnā",
+        "Māja Paradīzē, par kuru lūdza Dievu netālu no Allāha",
+        "Ugunskurs radīja vēsu un mierīgu",
+        "Galds klāts no debesīm,",
+        "Zelta teļš pielūgts prombūtnē"
+      ],
+      "answer": "Māja Paradīzē, par kuru lūdza Dievu netālu no Allāha"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Nolādēts vārdā Surah Al-Masad",
+        "Noslīka jūrā kopā ar vajājošo armiju",
+        "Pārveidots par sabata pārkāpšanu",
+        "Allāha dots kā piemērs visiem ticīgajiem",
+        "Pārvērtās par elku, ko pielūdz bez Allāha"
+      ],
+      "answer": "Allāha dots kā piemērs visiem ticīgajiem"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

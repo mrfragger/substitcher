@@ -1,0 +1,61 @@
+{
+  "title": "Umthandazo ovela ngaphakathi kweSigodlo Sobushiqela",
+  "intro": "Zibone usesigodlweni samandla aphelele, lapho ukuhlubuka kusho ukuhlushwa nokufa. Uzungezwe yingcebo, ukuzikhukhumeza, nokungakholwa okusobala, umphefumulo owodwa othembekile ubambelela ngokuqinile ngasese futhi unesibindi sokucela ikhaya elingaphezu kakhulu kobuhle bezwe.",
+  "clues": [
+    "Bengihlala endlini yombusi owayethi uyinkosi ephakeme kakhulu.",
+    "Ngabona izibonakaliso eziboniswa ngoMusa, futhi inhliziyo yami yakholwa kuyilapho isigodlo siphika.",
+    "Ngacela umusa ngosana olutholakale emfuleni, ukuze induduzo ifike ngalowo mntwana.",
+    "Ngalahla ubunkulunkulu bamanga obabumenyezelwa nxazonke zami futhi ngabambelela ngokuqinile ku-Allah kuphela njengeNkosi yami.",
+    "Ngabekezelela ukuhlushwa nokusongelwa kunokuba ngilahle ukholo lwami.",
+    "Ngathandaza ngathi: Nkosi yami, ngakhele indlu eduze kwakho ePharadesi, futhi ungisindise kubantu abangalungile."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ngingubani mina?",
+      "options": [
+        "Umka-Imran",
+        "UmkaLut",
+        "UmkaFaro (u-Asiyah)",
+        "UmkaNuh",
+        "Umka-Abu Lahab"
+      ],
+      "answer": "UmkaFaro (u-Asiyah)"
+    },
+    "trial": {
+      "label": "Icala / Umcimbi",
+      "options": [
+        "Wephula iSabatha ngokudoba futhi wajeziswa",
+        "Wahlushwa ngokukholwa ku-Allah ngesikhathi ehlala esigodlweni sikaFaro",
+        "Ingcebo egciniwe futhi yagwinywa umhlaba",
+        "Wahleka usulu ukwakhiwa koMphongolo futhi waminza",
+        "Wafuna itafula elibekwe ezulwini njengobufakazi"
+      ],
+      "answer": "Wahlushwa ngokukholwa ku-Allah ngesikhathi ehlala esigodlweni sikaFaro"
+    },
+    "location": {
+      "label": "Isici Esiyinhloko",
+      "options": [
+        "Umphongolo owakhiwe phezu kwentaba",
+        "Indlu ePharadesi ethandazelwe eduze kuka-Allah",
+        "Umlilo wenza kwaba nokuthula futhi kwaphola",
+        "Itafula elibekwe phansi elithunyelwe livela ezulwini",
+        "Ithole legolide elikhulekelwa lingekho"
+      ],
+      "answer": "Indlu ePharadesi ethandazelwe eduze kuka-Allah"
+    },
+    "outcome": {
+      "label": "Umphumela",
+      "options": [
+        "Uqalekisiwe ngegama kuSurah Al-Masad",
+        "Ngicwile olwandle nebutho elibaxoshayo",
+        "Uguqulwe ngokwephula iSabatha",
+        "Ibekwe ngu-Allah njengesibonelo kubo bonke abakholwayo",
+        "Yaphenduka isithombe esikhonzwa ngaphandle kuka-Allah"
+      ],
+      "answer": "Ibekwe ngu-Allah njengesibonelo kubo bonke abakholwayo"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

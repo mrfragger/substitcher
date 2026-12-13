@@ -1,0 +1,61 @@
+{
+  "title": "La contesa che si è trasformata in condanna",
+  "intro": "Vi trovate in una corte affollata dove il potere esige lealtà e sfarzo. Davanti a voi, due fazioni si preparano a uno scontro pubblico: da una parte, l'autorità di un sovrano arrogante, dall'altra, un servo solitario di Allah armato solo della verità. Intorno a voi si radunano artisti celebri, chiamati a difendere l'onore della corte. Osservate attentamente, perché in un solo istante l'illusione crollerà e la certezza prenderà il suo posto.",
+  "clues": [
+    "Nella nostra terra eravamo rinomati per la nostra abilità nell'arte dell'illusione e fummo convocati per una grande competizione.",
+    "Abbiamo concordato un incontro in un giorno di festa, in modo che tutti potessero assistere alla nostra esibizione.",
+    "Gettammo a terra corde e bastoni, che sembrarono muoversi rapidamente davanti agli occhi degli astanti.",
+    "Abbiamo assistito impotenti alla reazione dello staff di Musa, che ha ingoiato tutto ciò che avevamo inventato, svelando la verità.",
+    "Ci prostrammo a terra e dichiarammo la nostra fede nel Signore di Mosè e di Aronne.",
+    "Il sovrano ci minacciò di tagliarci mani e piedi e di crocifiggerci su tronchi di palma, eppure rimanemmo saldi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "I maghi del faraone",
+        "Il popolo della caverna",
+        "Il popolo dell'elefante",
+        "Gli abitanti di Ar-Rass",
+        "I compagni del bosco"
+      ],
+      "answer": "I maghi del faraone"
+    },
+    "trial": {
+      "label": "Prova/Evento",
+      "options": [
+        "Marciarono con gli elefanti per distruggere la Kaaba",
+        "Ha dormito in una grotta per secoli per sfuggire alle persecuzioni.",
+        "Respinsero la misura e furono distrutti dal terremoto",
+        "Pretese una tavola imbandita dal cielo come prova",
+        "Sfido Mosè con la stregoneria, poi credette in Allah"
+      ],
+      "answer": "Sfido Mosè con la stregoneria, poi credette in Allah"
+    },
+    "location": {
+      "label": "Elemento chiave",
+      "options": [
+        "Una grotta e un cane a guardia del suo ingresso.",
+        "Una cammella come segno di Allah",
+        "Corde e bastoni che sembravano muoversi",
+        "Uccelli di Ababil che trasportano pietre d'argilla",
+        "Una tavola imbandita con cibo paradisiaco."
+      ],
+      "answer": "Corde e bastoni che sembravano muoversi"
+    },
+    "outcome": {
+      "label": "Risultato",
+      "options": [
+        "Ha creduto e sopportato con pazienza le minacce di crocifissione.",
+        "Fummo costretti a dormire come segno per generazioni",
+        "Furono trasformati in scimmie per aver violato il sabato.",
+        "Sono annegati in mare mentre inseguivano i credenti",
+        "Furono distrutti da una potente esplosione dal cielo"
+      ],
+      "answer": "Ha creduto e sopportato con pazienza le minacce di crocifissione."
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Te Whakataetae i Huri hei Whakapono",
+  "intro": "Kei te tū koe i roto i tētahi marae kī tonu i te tangata, e hiahiatia ana te pono me te whakaaturanga e te mana. Kei mua i a koe, e rua ngā taha e whakarite ana mō tētahi pakanga tūmatanui — i tētahi taha, ko te mana o tētahi rangatira whakapehapeha, i tētahi taha, he pononga takitahi a Allah e mau ana i te pono anake. Kei te taha o koe e huihui ana ngā kaiwhakaari rongonui, e karangatia ana hei tiaki i te honore o te marae. Kia mataara, nā te mea i roto i tētahi wā poto, ka hinga te mānukanuka, ā, ka whakakapia e te tino mohio.",
+  "clues": [
+    "I rongonui mātou i tō mātou whenua mō tō mātou pūkenga ki te mahi maminga, ā, i karangatia mātou mō tētahi whakataetae nui.",
+    "I whakaae mātou kia tū he hui i tētahi rā hakari, kia kite ai te iwi katoa i tā mātou whakaaturanga.",
+    "I panga iho e mātou ā mātou taura me ā mātou tokotoko, ā, te āhua nei i tere haere i mua i ngā kanohi o te hunga mātakitaki.",
+    "I mātakitaki mātou i te tokotoko a Mōsa e horomia ana ā mātou mea i tito, e huraina ana te pono.",
+    "I takoto mātou ki raro, ka whakapuaki i te whakapono ki te Ariki o Mohi rāua ko Harun.",
+    "I whakawehihia mātou e te rangatira ki te tapahi i ō mātou ringa me ō mātou waewae, me te ripeka i runga i te nikau, heoi i u tonu mātou."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Ngā Tohunga o Parao",
+        "Te Iwi o te Ana",
+        "Te Iwi o te Arewhana",
+        "Ngā Kainoho o Ar-Rass",
+        "Ngā Hoa o te Ngāhere"
+      ],
+      "answer": "Ngā Tohunga o Parao"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "I haere tahi me ngā arewhana ki te whakangaro i te Kaaba",
+        "I moe i roto i tētahi ana mō ngā rautau hei mawhiti i te whakatoi",
+        "I whakakahoretia te kaupapa, ā, i whakangaromia e te rū whenua",
+        "I tono kia horahia he tēpu i te rangi hei taunakitanga",
+        "I werohia a Mohi ki te makutu, kātahi ka whakapono ki a Allah"
+      ],
+      "answer": "I werohia a Mohi ki te makutu, kātahi ka whakapono ki a Allah"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "He ana me te kurī e tiaki ana i tōna tomokanga",
+        "He kamera uha hei tohu mai i a Allah",
+        "Ngā taura me ngā tokotoko i te āhua nei e neke ana",
+        "Ngā manu a Āpaira e kawe ana i ngā kōhatu paru",
+        "He tēpu kua horahia ki te kai mai i te rangi"
+      ],
+      "answer": "Ngā taura me ngā tokotoko i te āhua nei e neke ana"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I whakapono, i whakamanawanui hoki ki ngā tūmomo whakawehi o te ripeka me te manawanui",
+        "I meinga kia moe hei tohu mō ngā whakatupuranga",
+        "I hurihia hei makimaki mō te takahi i te Hāpati",
+        "I toremi ki te moana i a rātou e whai ana i te hunga whakapono",
+        "I whakangaromia e te pahūtanga nui mai i te rangi"
+      ],
+      "answer": "I whakapono, i whakamanawanui hoki ki ngā tūmomo whakawehi o te ripeka me te manawanui"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

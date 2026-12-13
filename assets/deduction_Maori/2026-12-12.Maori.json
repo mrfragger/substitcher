@@ -1,0 +1,61 @@
+{
+  "title": "Te Hau Kāore i Kawea te Ua",
+  "intro": "I te whenua o te kaha nui me te whakapehapeha whakairo, ka karanga te reo takitahi kia karakia ki te Kotahi anake. Ahakoa i whakakahoretia, i tawaihia hoki e ngā rangatira whai mana, i tū pakari tēnei ahua i te mea e huihui ana ngā kapua pouri - engari kāore he aroha i kawea mai e aua kapua, he mutunga whakatau anake.",
+  "clues": [
+    "I tonoa ahau ki tētahi iwi kaha, whakakake, e karakia ana ki ngā atua teka.",
+    "I karanga ahau i tōku iwi kia karakia ki a Allah anake, kia rapu murunga hara i a Ia.",
+    "I tawai mai taku iwi ki ahau, i mea he kuware ahau, he teka, ā, i tono mai kia whakaaturia mai e ahau.",
+    "I kī ahau ko Allah taku Kaiwhakaatu, ā, e wātea ana ahau i ngā mea e honoa ana e rātou ki a Ia.",
+    "I mea atu ahau ki tōku iwi, kāore he kino e pā ki ahau engari mā te whakaaetanga a Allah.",
+    "I whakaorangia ahau, me te hunga i whakapono tahi me ahau, i te aroha noa; ko te hau pakaka ia i whakangaro i te hunga whakakahore."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Āpu Rāhapi",
+        "Khidr, te pononga a Allah",
+        "Poropiti Idris",
+        "Poropiti Al-Yasa'",
+        "Poropiti a Hūta"
+      ],
+      "answer": "Poropiti a Hūta"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te hanga i te Āraka hei oranga mō te Waipuke Nui",
+        "Te horomia e te ika nui i te moana",
+        "Te karanga i te iwi o 'Ad kia karakia ki a Allah anake, kia whakarērea hoki ngā whakapakoko",
+        "Te maka ki te ahi hei wawahi i ngā whakapakoko",
+        "Te whakamārama i ngā moemoeā i a ia e mauheretia ana i Ihipa"
+      ],
+      "answer": "Te karanga i te iwi o 'Ad kia karakia ki a Allah anake, kia whakarērea hoki ngā whakapakoko"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "He kamera uha i tukuna mai hei tohu mārama",
+        "He hau pakoko nui mō ngā pō e whitu me ngā rā e waru",
+        "He kuao kau i hangaia ki ngā whakapaipai koura",
+        "Ngā manu e kawe ana i ngā kōhatu o te uku tunua",
+        "He waipuke i taupokina ai te whenua katoa"
+      ],
+      "answer": "He hau pakoko nui mō ngā pō e whitu me ngā rā e waru"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I whakaorangia ahau me te hunga whakapono e te aroha noa, i tapahia atu hoki tōku iwi",
+        "I hurihia ahau hei makimaki mō te takahi i te Hāpati",
+        "I hopukia ahau e te pahūtanga nui i te atatu",
+        "I horomia ahau e te whenua me aku taonga",
+        "I toremi ahau me taku ope taua ki te moana"
+      ],
+      "answer": "I whakaorangia ahau me te hunga whakapono e te aroha noa, i tapahia atu hoki tōku iwi"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

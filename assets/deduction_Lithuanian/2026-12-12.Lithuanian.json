@@ -1,0 +1,61 @@
+{
+  "title": "Vėjas, kuris neatnešė lietaus",
+  "intro": "Didvyriškos jėgos ir išdidumo šalyje vienišas balsas kvietė garbinti Vienintelį. Galingų lyderių atstumta ir išjuokta, ši figūra tvirtai stovėjo, kol kaupėsi tamsūs debesys – bet tie debesys nenešė jokio gailestingumo, tik ryžtingą pabaigą.",
+  "clues": [
+    "Buvau pasiųstas pas galingą ir išdidų tautą, kuri garbino netikrus dievus.",
+    "Aš pašaukiau savo žmones garbinti tik Alachą ir prašyti Jo atleidimo.",
+    "Mano žmonės tyčiojosi iš manęs, vadino mane kvailiu ir melagiu, ir reikalavo mano įrodymų.",
+    "Aš pareiškiau, kad Alachas yra mano Liudytojas ir esu laisvas nuo to, ką jie Jam sieja.",
+    "Pasakiau savo žmonėms, kad man negali nutikti nieko blogo, nebent Alacho leidimas būtų duotas.",
+    "Aš ir tie, kurie kartu su manimi tikėjo, buvome išgelbėti gailestingumo, o smarkus vėjas sunaikino neigėjus."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Abu Lahabas",
+        "Khidr, Alacho tarnas",
+        "Pranašas Idrisas",
+        "Pranašas Al-Yasa",
+        "Pranašas Hudas"
+      ],
+      "answer": "Pranašas Hudas"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Arkos statyba, kad išgyventų Didįjį tvaną",
+        "Būti prarytam didelės žuvies jūroje",
+        "Raginimas Ado žmonėms garbinti tik Alachą ir atsisakyti stabų",
+        "Įmetimas į ugnį už stabų sudaužymą",
+        "Sapnų aiškinimas įkalinimo metu Egipte"
+      ],
+      "answer": "Raginimas Ado žmonėms garbinti tik Alachą ir atsisakyti stabų"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Kupranugarė, siųsta kaip aiškus ženklas",
+        "Septynias naktis ir aštuonias dienas siautė smarkus nevaldomas vėjas",
+        "Iš auksinių papuošalų pagamintas veršelis",
+        "Paukščiai neša kepto molio akmenis",
+        "Potvynis, kuris apėmė visą žemę"
+      ],
+      "answer": "Septynias naktis ir aštuonias dienas siautė smarkus nevaldomas vėjas"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Aš ir tikintieji buvome išgelbėti gailestingumo, o mano žmonės buvo iškirsti",
+        "Buvau paverstas beždžione už sabatos pažeidimą",
+        "Auštant mane pagavo galingas sprogimas",
+        "Mane prarijo žemė su mano lobiais",
+        "Aš su savo armija nuskendau jūroje"
+      ],
+      "answer": "Aš ir tikintieji buvome išgelbėti gailestingumo, o mano žmonės buvo iškirsti"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

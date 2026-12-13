@@ -1,0 +1,61 @@
+{
+  "title": "Mphikizano Lowu Hundzukeke Eka Ku Tiyiseka",
+  "intro": "U yima ehubyeni leyi taleke hi vanhu laha matimba ma lavaka ku tshembeka ni ku hlamarisa. Emahlweni ka wena, matlhelo mambirhi ma tilulamisela ku lwisana erivaleni — eka tlhelo rin’we, vulawuri bya mufumi la tikukumuxaka, eka tlhelo rin’wana, nandza la nga yexe wa Allah la hlomeke hi ntiyiso ntsena. Etlhelo ka wena hlengeletani vayimbeleri lava dumeke, lava vitaniweke ku sirhelela ku xiximeka ka khoto. Languta swinene, hikuva hi nkarhi wun’we, ku tikhoma ku ta wa naswona ku tiyiseka ku ta teka ndhawu ya kona.",
+  "clues": [
+    "A hi dume etikweni ra hina hikwalaho ka vutshila bya hina byo endla swilo leswi nga riki swa xiviri naswona hi vitaniwile leswaku hi ya eka mphikizano lowukulu.",
+    "Hi pfumelelane hi nhlangano hi siku ra nkhuvo, leswaku vanhu hinkwavo va ta kota ku vona nkombiso wa hina.",
+    "Hi lahlele tintambhu ni tinhonga ta hina ehansi, naswona a swi vonaka swi famba hi rivilo emahlweni ka mahlo ya vahlaleri.",
+    "Hi langutile loko nhonga ya Musa yi mita leswi hi swi vumbeke, swi paluxa ntiyiso.",
+    "Hi wele ehansi hi nkhinsama kutani hi tivisa ku pfumela eka Hosi ya Musa na Haruni.",
+    "Hi xungetiwe hi mufumi hi ku tsemiwa mavoko ni milenge ni ku vambiwa emirhini ya ncindzu, hambiswiritano hi tshame hi tiyile."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Xana Ndzi mani?",
+      "options": [
+        "Vaendli va masalamusi va Faro",
+        "Vanhu va le Bako",
+        "Vanhu va Ndlopfu",
+        "Vaaki va le Ar-Rass",
+        "Vaseketeri va Tihunyi"
+      ],
+      "answer": "Vaendli va masalamusi va Faro"
+    },
+    "trial": {
+      "label": "Xikambelo/Xiendlakalo",
+      "options": [
+        "U mache na tindlopfu ku ya herisa Kaaba",
+        "U etlele ebakweni ku ringana malembe-xidzana yo tala leswaku a balekela nxaniso",
+        "Va ale goza leri kutani va lovisiwa hi ku tsekatseka ka misava",
+        "U lave tafula leri hangalasiweke ri huma etilweni tanihi vumbhoni",
+        "U tlhontlhe Musa hi vungoma kutani a pfumela eka Allah"
+      ],
+      "answer": "U tlhontlhe Musa hi vungoma kutani a pfumela eka Allah"
+    },
+    "location": {
+      "label": "Xiphemu xa Nkoka",
+      "options": [
+        "Bako ni mbyana leyi rindzaka nyangwa wa yona",
+        "Kamela ya xisati tanihi xikombiso lexi humaka eka Allah",
+        "Tintambhu ni tinhonga leti a ti vonaka ti famba-famba",
+        "Tinyenyana ta Ababil ti rhwale maribye ya vumba",
+        "Tafula leri andlariweke hi swakudya leswi humaka etilweni"
+      ],
+      "answer": "Tintambhu ni tinhonga leti a ti vonaka ti famba-famba"
+    },
+    "outcome": {
+      "label": "Mbuyelo",
+      "options": [
+        "U pfumerile ni ku tiyisela minxungeto ya ku vambiwa hi ku lehisa mbilu",
+        "Va endliwe va etlela tanihi xikombiso ku ringana switukulwana",
+        "Va hundzuriwile tindlopfu hikwalaho ko tlula Savata",
+        "Va nwile elwandle loko va ri karhi va hlongorisa vapfumeri",
+        "Va lovisiwile hi ku buluka lokukulu loku humaka empfhukeni"
+      ],
+      "answer": "U pfumerile ni ku tiyisela minxungeto ya ku vambiwa hi ku lehisa mbilu"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

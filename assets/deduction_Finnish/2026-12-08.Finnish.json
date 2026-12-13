@@ -1,0 +1,61 @@
+{
+  "title": "Rukous tyrannian palatsista",
+  "intro": "Kuvittele itsesi ehdottoman vallan palatsissa, jossa uhmakkuus tarkoittaa kidutusta ja kuolemaa. Vaurauden, ylimielisyyden ja avoimen epäuskon ympäröimänä yksi uskollinen sielu pitää lujana salaisuutensa ja uskaltaa pyytää kotia paljon maallisen loiston tuolla puolen.",
+  "clues": [
+    "Asuin tyrannin taloudessa, joka väitti olevansa korkein herra.",
+    "Näin Mooseksen kautta näytetyt merkit, ja sydämeni uskoi, kun taas palatsi kielsi.",
+    "Rukoilin armoa joesta löydetylle vauvalle, että lohtu voisi tulla tuon lapsen kautta.",
+    "Hylkäsin ympärilläni julistetun väärän jumaluuden ja pidin kiinni vain Allahista Herranani.",
+    "Kestäin mieluummin piinaa ja uhkauksia kuin luopuisin uskostani.",
+    "Rukoilin: Herrani, rakenna minulle lähellesi talo paratiisiin ja pelasta minut vääriltä ihmisiltä."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Imranin vaimo",
+        "Lutin vaimo",
+        "Faaraon vaimo (Asiyah)",
+        "Nuhin vaimo",
+        "Abu Lahabin vaimo"
+      ],
+      "answer": "Faaraon vaimo (Asiyah)"
+    },
+    "trial": {
+      "label": "Koe / Tapahtuma",
+      "options": [
+        "Rikkoi sapatin kalastamalla ja sai rangaistuksen",
+        "Kidutettu uskottuaan Allahiin asuessaan faaraon palatsissa",
+        "Hamstrasi aarteen ja maa nielaisi sen",
+        "Pilkkasi arkin rakentamista ja hukkui",
+        "Vaati taivaasta katettua pöytää todisteeksi"
+      ],
+      "answer": "Kidutettu uskottuaan Allahiin asuessaan faaraon palatsissa"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Arkki rakennettiin vuorelle",
+        "Paratiisissa sijaitseva talo, jonka puolesta rukoiltiin Allahin lähellä",
+        "Tuli teki viileästä ja rauhallisesta",
+        "Taivaasta lähetetty pöytäkatto",
+        "Kultaista vasikkaa palvottiin poissa ollessa"
+      ],
+      "answer": "Paratiisissa sijaitseva talo, jonka puolesta rukoiltiin Allahin lähellä"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Kirottu nimeltä suurassa Al-Masad",
+        "Hukkui mereen takaa-ajavan armeijan kanssa",
+        "Muuttui sapatin rikkomisesta",
+        "Allahin asettama esimerkki kaikille uskoville",
+        "Muuttui Allahin rinnalla palvotuksi epäjumalaksi"
+      ],
+      "answer": "Allahin asettama esimerkki kaikille uskoville"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

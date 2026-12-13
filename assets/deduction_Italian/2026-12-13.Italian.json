@@ -1,0 +1,61 @@
+{
+  "title": "La fiamma accesa dall'orgoglio",
+  "intro": "Immaginate di essere così vicini alla luce della rivelazione da avere la possibilità di assistere in prima fila grazie ai legami familiari, eppure di scegliere invece l'orgoglio e la derisione. Questa è la storia di una figura la cui ricchezza e posizione sociale promettevano protezione, ma la cui ostilità verso la verità ha segnato un destino immortalato in un capitolo breve e penetrante.",
+  "clues": [
+    "Ero il parente più stretto dell'ultimo Messaggero, eppure divenni uno dei suoi più acerrimi nemici.",
+    "Ho usato le mie mani, la mia lingua e le mie ricchezze per deridere, danneggiare e ostacolare la chiamata ad Allah.",
+    "Mi avevano avvertito che né le mie ricchezze né ciò che avevo guadagnato mi avrebbero mai salvato.",
+    "Sono legato nella rovina con il mio coniuge, colui che portava la legna da ardere e che ha alimentato l'ostilità.",
+    "Un'intera Sura fu rivelata riguardo a me, dichiarando che perirò per mano mia.",
+    "Sono conosciuto come il Padre della Fiamma, destinato a un Fuoco ardente."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayyah ibn Khalaf",
+        "Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Atto famigerato",
+      "options": [
+        "Guidò un esercito con gli elefanti contro la Kaaba",
+        "Discusse con Ibrahim sulla vita e sulla morte.",
+        "Si opposero, derisero e danneggiarono costantemente il profeta Maometto.",
+        "Ha dormito in una grotta per secoli per sfuggire alle persecuzioni.",
+        "Case scavate nella montagna ad Al-Hijr"
+      ],
+      "answer": "Si opposero, derisero e danneggiarono costantemente il profeta Maometto."
+    },
+    "location": {
+      "label": "Elemento chiave della rovina",
+      "options": [
+        "Un vitello dorato che muggiva",
+        "Un palazzo di vetro con un pavimento liscio",
+        "Una corda di fibra di palma intrecciata",
+        "Un bastone che divise il mare",
+        "Un'arca costruita su istruzione divina"
+      ],
+      "answer": "Una corda di fibra di palma intrecciata"
+    },
+    "outcome": {
+      "label": "Esito divino",
+      "options": [
+        "Gli fu concesso un regno di vento, jinn e uccelli",
+        "Risuscitato vivo al cielo e onorato",
+        "Fatto dormire per cento anni e poi resuscitato",
+        "Salvati insieme ai credenti a bordo dell'arca dal diluvio",
+        "Condannato a entrare in un fuoco ardente, con ricchezze di nessun beneficio"
+      ],
+      "answer": "Condannato a entrare in un fuoco ardente, con ricchezze di nessun beneficio"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

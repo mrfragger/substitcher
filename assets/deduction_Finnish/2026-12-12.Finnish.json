@@ -1,0 +1,61 @@
+{
+  "title": "Tuuli joka ei tuonut sadetta",
+  "intro": "Kohoavan voiman ja siveän ylpeyden maassa yksinäinen ääni vaati palvomaan yhtä ainoaa. Voimakkaiden johtajien torjumana ja pilkkaamana tämä hahmo seisoi lujana synkkien pilvien kerääntyessä – mutta nuo pilvet eivät kantaneet mukanaan armoa, vain ratkaisevan lopun.",
+  "clues": [
+    "Minut lähetettiin mahtavan ja ylimielisen kansan luo, joka palvoi vääriä jumalia.",
+    "Kutsuin ihmisiäni palvomaan yksin Allahia ja pyytämään anteeksiantoa Häneltä.",
+    "Kansani pilkkasi minua, haukkui minua tyhmäksi ja valehtelijaksi ja vaati todisteitani.",
+    "Julistin, että Allah on todistajani ja olen vapaa siitä, mitä he yhdistävät Häneen.",
+    "Sanoin kansalleni, ettei mikään paha voisi koskettaa minua ilman Allahin lupaa.",
+    "Minä ja ne, jotka uskoivat minun kanssani, pelastuimme armosta, kun taas raju karu tuuli tuhosi kieltäjät."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, Allahin palvelija",
+        "Profeetta Idris",
+        "Profeetta Al-Yasa",
+        "Profeetta Hud"
+      ],
+      "answer": "Profeetta Hud"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Arkin rakentaminen selviytymään suuresta vedenpaisumuksesta",
+        "Suuren kalan nielaisu meressä",
+        "Kehotus 'Adin asukkaille palvoa yksin Allahia ja hylkäämään epäjumalat",
+        "Heitetään tuleen epäjumalien rikkomisesta",
+        "Unien tulkinta Egyptin vankilassa"
+      ],
+      "answer": "Kehotus 'Adin asukkaille palvoa yksin Allahia ja hylkäämään epäjumalat"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Selkeänä merkkinä lähetetty naaraskameli",
+        "Raju karu tuuli seitsemän yötä ja kahdeksan päivää",
+        "Kultakoruista tehty vasikka",
+        "Linnut kantavat paistettuja savikiviä",
+        "Tulva, joka peitti koko maan"
+      ],
+      "answer": "Raju karu tuuli seitsemän yötä ja kahdeksan päivää"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Minä ja uskovat pelastuimme armosta, kun taas kansani erotettiin",
+        "Minut muutettiin apinoiksi, koska rikoin sapattia",
+        "Aamunkoitteessa minut valtasi mahtava räjähdys",
+        "Maa nielaisi minut aarteineen",
+        "Minut hukkui armeijani kanssa mereen"
+      ],
+      "answer": "Minä ja uskovat pelastuimme armosta, kun taas kansani erotettiin"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

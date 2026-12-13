@@ -1,0 +1,61 @@
+{
+  "title": "Vallis Duorum Hortorum",
+  "intro": "Finge te ingredi vallem abundantia undique beatam, ubi commeatus sine labore fluunt et gratia solum pretium petitur. Haec est historia communitatis prosperae, cui duo horti amoeni in signum divini favoris dati sunt, tamen ingratitudine et aversione probata.",
+  "clues": [
+    "Communitas eramus cui signum clarum in habitatione nostra datum est.",
+    "Inter duos hortos habitabamus, unum a dextra nostra, alterum a sinistra.",
+    "Iussi sumus ut ex provisione Domini nostri ederemus et ei gratias ageremus.",
+    "Benedicti sumus terra bona et Domino ignoscentissimo.",
+    "Avertimus nos, itaque inundatio aggeris in nos missa est.",
+    "Duos hortos nostros hortis fructuum amarorum, tamaricarum, et loti ridae substituti sumus."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Populus Yunus",
+        "Populus Tubbae",
+        "Socii Ar-Rass",
+        "Populus Sabae",
+        "Populus Madyani"
+      ],
+      "answer": "Populus Sabae"
+    },
+    "trial": {
+      "label": "Iudicium / Eventum",
+      "options": [
+        "Ingens terrae motus qui nos prima luce cepit",
+        "Fragor tonitrualis qui nos in domibus nostris exanimos reliquit",
+        "In mari submergitur dum fideles persequitur",
+        "Lapides ex argilla cocta nobis pluerunt",
+        "Inundatio aggeris missa post aversionem"
+      ],
+      "answer": "Inundatio aggeris missa post aversionem"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Duo horti a dextra et a sinistra",
+        "Arca lignea sub divina custodia constructa",
+        "Columnae excelsae in terris incomparabiles",
+        "Vitulus aureus qui mugivit",
+        "Domus in montes sculptae"
+      ],
+      "answer": "Duo horti a dextra et a sinistra"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "In simias transformati sumus propter sabbatum violandum",
+        "Per disiunctionem maris servati sumus",
+        "Horti nostri fructibus amaris, tamariscis et paucis arboribus loti substituti sunt.",
+        "Exercitus avium exercitum nostrum lapidibus iactavit",
+        "In spelunca per multos annos dormire coacti sumus"
+      ],
+      "answer": "Horti nostri fructibus amaris, tamariscis et paucis arboribus loti substituti sunt."
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Mframa a Na Osu Ntɔ",
+  "intro": "Wɔ asase a ahoɔden a ɛkorɔn ne ahantan a wɔasen so no, ɛnne bi a ɛyɛ ankonam frɛɛ sɛ wɔnsom Obiako nkutoo. Akannifoɔ a wɔwɔ tumi poo no na wɔdii no ho fɛw, saa onipa yi gyinaa pintinn berɛ a mununkum tuntum boaboaa wɔn ho ano — nanso saa mununkum no nni mmɔborohunu biara, na ɛyɛ awieeɛ a ɛyɛ gyinaesie nko ara.",
+  "clues": [
+    "Wɔsomaa me kɔɔ nnipa a wɔyɛ den na wɔyɛ ahantan a wɔsom atoro anyame nkyɛn.",
+    "Mefrɛɛ me nkurofoɔ sɛ wɔnsom Allah nko ara na wɔnhwehwɛ bɔne fafiri mfiri Ne hɔ.",
+    "Me nkurɔfo dii me ho fɛw, frɛɛ me ɔkwasea ne ɔtorofo, na wɔhwehwɛɛ me adanse.",
+    "Mepaee mu kaa se Allah ye me Danseni na mede me ho afiri dee wode bata No ho.",
+    "Meka kyeree me nkurofoo se, bone biara ntumi nka me gyese Allah ho kwan.",
+    "Wɔnam mmɔborohunu so gyee me ne wɔn a wɔne me dii dii no nkwa, bere a mframa a ano yɛ den sɛee wɔn a wɔpow no."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Meyɛ Henanom?",
+      "options": [
+        "Abu Lahab na ɔkyerɛwee",
+        "Khidr, Allah Akoa",
+        "Odiyifo Idris",
+        "Ɔkɔmhyɛni Al-Yasa'.",
+        "Odiyifo Hud"
+      ],
+      "answer": "Odiyifo Hud"
+    },
+    "trial": {
+      "label": "Sɔhwɛ/Asɛm a esii",
+      "options": [
+        "Adaka no a wɔresi na ama wɔanya nkwa wɔ Nsuyiri Kɛse no mu",
+        "Mpataa kɛse bi a ɔwɔ po mu amene no",
+        "Wɔfrɛɛ ‘Ad nkurofoɔ sɛ wɔnsom Allah nko ara na wɔnnyae abosom",
+        "Wɔtow no gu ogya mu esiane sɛ wɔabubu abosom nti",
+        "Dae a wɔkyerɛ ase bere a wɔde no ato afiase wɔ Misraim no"
+      ],
+      "answer": "Wɔfrɛɛ ‘Ad nkurofoɔ sɛ wɔnsom Allah nko ara na wɔnnyae abosom"
+    },
+    "location": {
+      "label": "Ade Titiriw",
+      "options": [
+        "Yomabere bi a wɔsomaa no sɛ sɛnkyerɛnne a emu da hɔ",
+        "Mframa a ano yɛ den a ɛyɛ kwae a ɛbɔe anadwo ason ne nnawɔtwe",
+        "Nantwi ba a wɔde sika kɔkɔɔ agude ayɛ",
+        "Nnomaa a wɔsoa abo a wɔde dɔte a wɔato",
+        "Nsuyiri a ɛkataa asase nyinaa so"
+      ],
+      "answer": "Mframa a ano yɛ den a ɛyɛ kwae a ɛbɔe anadwo ason ne nnawɔtwe"
+    },
+    "outcome": {
+      "label": "Nsunsuansoɔ",
+      "options": [
+        "Wɔnam mmɔborɔhunu so gyee me ne agyidifoɔ no nkwa berɛ a wɔtwaa me nkurɔfoɔ no",
+        "Wɔdanee me akraman esiane Homeda a mibuu so nti",
+        "Ɔtopae a ano yɛ den bi kyeree me anɔpatutuutu",
+        "Asase de m’ademude menee me",
+        "Me ne m’asraafo no memee wɔ po no mu"
+      ],
+      "answer": "Wɔnam mmɔborɔhunu so gyee me ne agyidifoɔ no nkwa berɛ a wɔtwaa me nkurɔfoɔ no"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

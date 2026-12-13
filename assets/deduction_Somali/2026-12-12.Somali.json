@@ -1,0 +1,61 @@
+{
+  "title": "Dabaysha aan Roobka qaadin",
+  "intro": "Dhul xoog badan iyo kibir xardhan, cod keli ah ayaa ku baaqay in la caabudo Hal keliya. Iyadoo ay diideen oo ay ku jeesjeeseen hoggaamiyeyaasha awoodda leh, qofkan ayaa istaagay iyadoo daruuraha mugdiga ahi ay soo urureen - laakiin daruurahaasi ma aysan lahayn naxariis, laakiin waxay ahaayeen dhammaad go'aan qaadasho leh.",
+  "clues": [
+    "Waxaa la ii diray dad xoog badan oo kibir badan oo caabudi jiray ilaahyo been ah.",
+    "Waxaan dadkayga ugu yeeray inay caabudaan Alle kaligiis oo ay cafis weydiistaan.",
+    "Dadkaygu way igu jeesjeeseen, iyagoo igu tilmaamay nacas iyo beenaale, waxayna iga dalbadeen caddeyn.",
+    "Waxaan ku dhawaaqay in Alle uu yahay Markhaatigeyga, waana ka xoroobay waxa ay la wadaajinayaan.",
+    "Waxaan u sheegay dadkayga inaysan wax dhibaato ah i taaban karin haddii aan Alle idmin.",
+    "Aniga iyo kuwii ila rumaysnaa waxaa naloo badbaadiyay naxariis, halka dabayl xoog leh oo aan waxba galabsan ay burburisay kuwii beeniyey."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Abuu Lahab",
+        "Khidr, Addoonkii Alle",
+        "Nabi Idriis",
+        "Nabi Al-Yasa'",
+        "Nabi Huud"
+      ],
+      "answer": "Nabi Huud"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "Dhisidda Doonta si aad uga badbaado Daadadkii Weynaa",
+        "Kalluun weyn oo badda ku jira oo liqay",
+        "Baaq u diraya dadka reer Cad inay caabudaan Alle kaligiis oo ay ka tagaan sanamyada",
+        "In lagu tuuro dab si loo jebiyo sanamyada",
+        "Fasiraadda riyooyinka intii lagu xidhnaa Masar"
+      ],
+      "answer": "Baaq u diraya dadka reer Cad inay caabudaan Alle kaligiis oo ay ka tagaan sanamyada"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Hashii loo diray calaamad cad",
+        "Dabaylo xooggan oo aan cidla ahayn oo socotay toddoba habeen iyo siddeed maalmood",
+        "Wub laga sameeyay dahab dahab ah",
+        "Shimbiro sita dhagaxyo dhoobo la dubay ah",
+        "Daad baa dhulka oo dhan qariyey"
+      ],
+      "answer": "Dabaylo xooggan oo aan cidla ahayn oo socotay toddoba habeen iyo siddeed maalmood"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Aniga iyo mu'miniinta waxaa naloo badbaadiyay naxariis halka dadkaygii la jaray.",
+        "Waxaa la ii rogay daanyeerro markii aan jebiyay Sabtida.",
+        "Waxaa i qabsaday qarax xooggan waaberigii",
+        "Dhulku wuxuu laayay khasnadahayga",
+        "Waxaa badda kula qaraqmay ciidankeyga"
+      ],
+      "answer": "Aniga iyo mu'miniinta waxaa naloo badbaadiyay naxariis halka dadkaygii la jaray."
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

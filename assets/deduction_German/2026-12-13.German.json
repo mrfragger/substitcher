@@ -1,0 +1,61 @@
+{
+  "title": "Die Flamme, entfacht durch Stolz",
+  "intro": "Man stelle sich vor, man sei der Offenbarung so nah, dass die Verwandtschaft einen Platz in der ersten Reihe biete, und doch wähle man Stolz und Spott. Dies ist die Geschichte einer Gestalt, deren Reichtum und Status Schutz versprachen, deren Feindseligkeit gegenüber der Wahrheit aber ein Schicksal besiegelte, das in einem kurzen, eindringlichen Kapitel verewigt wurde.",
+  "clues": [
+    "Ich war mit dem letzten Boten am engsten blutsverwandt, wurde aber dennoch zu einem seiner erbittertsten Feinde.",
+    "Ich habe meine Hände, meine Zunge und meinen Reichtum benutzt, um den Ruf zu Allah zu verspotten, zu schädigen und zu blockieren.",
+    "Mir wurde gesagt, dass weder mein Reichtum noch mein Verdienst mich jemals retten würden.",
+    "Ich bin im Elend vereint mit meinem Ehepartner, dem Holzträger, der die Feindseligkeit schürte.",
+    "Eine ganze Sure wurde über mich offenbart, die das Verderben durch meine Hände verkündet.",
+    "Ich bin bekannt als der Vater der Flamme, ausersehen für ein loderndes Feuer."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayya ibn Khalaf",
+        "Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Berüchtigte Tat",
+      "options": [
+        "Führte eine Armee mit Elefanten gegen die Kaaba",
+        "Er stritt mit Ibrahim über das Geben von Leben und Tod.",
+        "Sie widersetzten sich beharrlich dem Propheten Muhammad, verspotteten ihn und schadeten ihm.",
+        "Schläften jahrhundertelang in einer Höhle, um der Verfolgung zu entgehen.",
+        "In die Berge von Al-Hijr gehauene Häuser"
+      ],
+      "answer": "Sie widersetzten sich beharrlich dem Propheten Muhammad, verspotteten ihn und schadeten ihm."
+    },
+    "location": {
+      "label": "Schlüsselelement des Ruins",
+      "options": [
+        "Ein goldenes Kalb, das muhte",
+        "Ein gläserner Palast mit glattem Boden",
+        "Ein Seil aus gedrehten Palmfasern",
+        "Ein Stab, der das Meer teilte",
+        "Eine Arche, erbaut nach göttlicher Anweisung"
+      ],
+      "answer": "Ein Seil aus gedrehten Palmfasern"
+    },
+    "outcome": {
+      "label": "Göttliches Ergebnis",
+      "options": [
+        "Ihm wurde ein Reich des Windes, der Dschinn und der Vögel gewährt.",
+        "Lebendig in den Himmel erhoben und geehrt",
+        "Hundert Jahre lang schlafen gelassen und dann wiedererweckt",
+        "Gerettet mit den Gläubigen an Bord der Arche vor der Flut",
+        "Verdammt, in ein loderndes Feuer zu treten, ohne Reichtum und Nutzen"
+      ],
+      "answer": "Verdammt, in ein loderndes Feuer zu treten, ohne Reichtum und Nutzen"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

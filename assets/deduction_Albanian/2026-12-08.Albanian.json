@@ -1,0 +1,61 @@
+{
+  "title": "Lutja nga brenda Pallatit të Tiranisë",
+  "intro": "Imagjino veten brenda një pallati me pushtet absolut, ku sfida do të thotë torturë dhe vdekje. I rrethuar nga pasuria, arroganca dhe mosbesimi i hapur, një shpirt besnik qëndron i vendosur në fshehtësi dhe guxon të kërkojë një shtëpi shumë përtej shkëlqimit të kësaj bote.",
+  "clues": [
+    "Unë jetoja në shtëpinë e tiranit që pretendonte të ishte zoti më i lartë.",
+    "Pashë shenjat e treguara nëpërmjet Musait dhe zemra ime besoi, ndërsa pallati mohoi.",
+    "U luta për mëshirë për foshnjën e gjetur në lumë, që ngushëllimi të vinte nëpërmjet asaj fëmije.",
+    "E hodha poshtë hyjninë e rreme të shpallur përreth meje dhe iu përmbava vetëm Allahut si Zotit tim.",
+    "Durova tortura dhe kërcënime në vend që të hiqja dorë nga besimi im.",
+    "Unë iu luta: Zoti im, më ndërto një shtëpi pranë Teje në Xhennet dhe më shpëto nga njerëzit zullumqarë."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kush jam unë?",
+      "options": [
+        "Gruaja e Imranit",
+        "Gruaja e Lutit",
+        "Gruaja e Faraonit (Asiah)",
+        "Gruaja e Nuhut",
+        "Gruaja e Ebu Lehebit"
+      ],
+      "answer": "Gruaja e Faraonit (Asiah)"
+    },
+    "trial": {
+      "label": "Provë / Ngjarje",
+      "options": [
+        "Shkeli Sabatin duke peshkuar dhe u ndëshkua",
+        "U torturua për besimin në Allah ndërsa jetonte në pallatin e Faraonit",
+        "Mblodhi thesar dhe u gëlltit nga toka",
+        "Tallte ndërtimin e Arkës dhe u mbyt",
+        "Kërkoi një tryezë të shtruar nga qielli si provë"
+      ],
+      "answer": "U torturua për besimin në Allah ndërsa jetonte në pallatin e Faraonit"
+    },
+    "location": {
+      "label": "Elementi kyç",
+      "options": [
+        "Arka e ndërtuar mbi mal",
+        "Një shtëpi në Parajsë u lut për të qenë pranë Allahut",
+        "Zjarri e bëri të freskët dhe të qetë",
+        "Shtresa e tryezës e dërguar nga qielli",
+        "Viçi i artë i adhuruar në mungesë"
+      ],
+      "answer": "Një shtëpi në Parajsë u lut për të qenë pranë Allahut"
+    },
+    "outcome": {
+      "label": "Rezultati",
+      "options": [
+        "I mallkuar me emër në Suren El-Mesad",
+        "U mbyt në det me ushtrinë që e ndiqte",
+        "I transformuar për shkelje të Shabatit",
+        "I vendosur nga Allahu si shembull për të gjithë besimtarët",
+        "U shndërrua në një idhull të adhuruar përveç Allahut"
+      ],
+      "answer": "I vendosur nga Allahu si shembull për të gjithë besimtarët"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

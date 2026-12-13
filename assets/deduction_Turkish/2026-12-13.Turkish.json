@@ -1,0 +1,61 @@
+{
+  "title": "Gururun Tutuşturduğu Alev",
+  "intro": "Vahiy ışığına o kadar yakın olduğunuzu, akrabalık bağlarının size en ön sıradan bir yer sunduğunu, ancak bunun yerine gurur ve alaycılığı seçtiğinizi hayal edin. Bu, zenginliği ve statüsü koruma vaat eden, ancak gerçeğe karşı düşmanlığı kısa ve etkileyici bir bölümde ölümsüzleştirilen bir kaderi mühürleyen bir figürün hikayesidir.",
+  "clues": [
+    "Son Haberci ile en yakın kan bağına sahiptim, yine de en azılı düşmanlarından biri oldum.",
+    "Ellerimi, dilimi ve servetimi kullanarak Allah'a yapılan çağrıyı alaya aldım, zarar verdim ve engelledim.",
+    "Bana ne zenginliğimin ne de kazandığım paranın beni kurtaramayacağı söylendi.",
+    "Eşimle birlikte yıkımın eşiğindeyim; o, düşmanlığı körükleyen odun taşıyıcısıydı.",
+    "Hakkımda koca bir sure indirildi ve bu surede ellerimin helak olacağı belirtildi.",
+    "Ben, alevlerin babası olarak bilinirim, yakıcı bir ateş için yaratılmışım."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umeyye ibn Halef",
+        "Ebu Cehl",
+        "Ebu Lahab"
+      ],
+      "answer": "Ebu Lahab"
+    },
+    "trial": {
+      "label": "Rezil Eylem",
+      "options": [
+        "Kâbe'ye karşı fillerden oluşan bir orduya önderlik etti.",
+        "İbrahim ile hayat ve ölüm konusunda tartıştım.",
+        "Hz. Muhammed'e sürekli olarak karşı çıktı, alay etti ve zarar verdi.",
+        "Zulümden kaçmak için yüzyıllarca bir mağarada uyudu.",
+        "El-Hijr'deki dağlara oyulmuş evler"
+      ],
+      "answer": "Hz. Muhammed'e sürekli olarak karşı çıktı, alay etti ve zarar verdi."
+    },
+    "location": {
+      "label": "Yıkımın Temel Unsuru",
+      "options": [
+        "Böğüren altın bir buzağı",
+        "Pürüzsüz zeminli cam bir saray",
+        "Bükülmüş palmiye lifinden yapılmış bir ip",
+        "Denizi ikiye ayıran bir asa",
+        "Tanrı'nın talimatıyla inşa edilmiş bir gemi."
+      ],
+      "answer": "Bükülmüş palmiye lifinden yapılmış bir ip"
+    },
+    "outcome": {
+      "label": "İlahi Sonuç",
+      "options": [
+        "Rüzgarın, cinlerin ve kuşların krallığı kendisine bahşedildi.",
+        "Göklere diri diri yükseltildi ve onurlandırıldı",
+        "Yüz yıl uyutulduktan sonra diriltildi",
+        "Nuh tufanından Nuh'un Gemisi'ndeki inananlarla birlikte kurtuldular",
+        "Hiçbir faydası olmayan servetle, alev alev yanan bir ateşe girmeye mahkum edilmiş."
+      ],
+      "answer": "Hiçbir faydası olmayan servetle, alev alev yanan bir ateşe girmeye mahkum edilmiş."
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

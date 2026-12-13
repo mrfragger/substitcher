@@ -1,0 +1,61 @@
+{
+  "title": "Munamato kubva mukati meMuzinda weDhiranny",
+  "intro": "Fungidzira uri mukati memuzinda une simba guru, uko kupandukira zvinoreva kutambudzwa nerufu. Wakakomberedzwa nepfuma, kuzvikudza, uye kusatenda pachena, mweya mumwe chete wakatendeka unoramba wakasimba muchivande uye unoshinga kukumbira musha unopfuura kubwinya kwenyika.",
+  "clues": [
+    "Ndaigara mumhuri yemudzvinyiriri aizviti ndiye ishe wepamusoro-soro.",
+    "Ndakaona zviratidzo zvairatidzwa kuburikidza naMusa, uye moyo wangu wakatenda nepo imba yamambo yakaramba.",
+    "Ndakakumbira nyasha pamusoro pemwana akawanikwa murwizi, kuti nyaradzo iuye kuburikidza nemwana iyeye.",
+    "Ndakaramba humwari hwenhema hwaitaurwa hwakandipoteredza ndikaramba ndakabatirira kuna Allah chete saIshe wangu.",
+    "Ndakatsungirira kutambudzwa nekutyisidzirwa pane kuramba kutenda kwangu.",
+    "Ndakanyengetera ndichiti: Ishe wangu, ndivakirei imba iri muParadhiso pedyo nemi, uye mundinunure kubva kuvanhu vasina kururama."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Mudzimai waImran",
+        "Mudzimai waLuti",
+        "Mudzimai waFarao (Asiyah)",
+        "Mudzimai waNuh",
+        "Mudzimai waAbu Lahab"
+      ],
+      "answer": "Mudzimai waFarao (Asiyah)"
+    },
+    "trial": {
+      "label": "Kutongwa / Chiitiko",
+      "options": [
+        "Akaputsa Sabata nekubata hove uye akarangwa",
+        "Akatambudzwa nekuda kwekutenda muna Allah paaigara mumuzinda waFarao",
+        "Pfuma yakachengetwa ndokumedzwa nenyika",
+        "Akaseka kuvakwa kweAreka ndokunyudzwa",
+        "Akakumbira tafura yakawaridzwa kubva kudenga seuchapupu"
+      ],
+      "answer": "Akatambudzwa nekuda kwekutenda muna Allah paaigara mumuzinda waFarao"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Areka yakavakwa pamusoro pegomo",
+        "Imba muParadhiso yakanamatira pedyo naAllah",
+        "Moto wakaita kuti kutonhora uye rugare",
+        "Tafura yakaparadzirwa yakatumirwa kubva kudenga",
+        "Mhuru yegoridhe yainamatwa pasina"
+      ],
+      "answer": "Imba muParadhiso yakanamatira pedyo naAllah"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Akatukwa nezita muSurah Al-Masad",
+        "Akanyura mugungwa neuto raimutevera",
+        "Akachinjwa nekuda kwekutyora Sabata",
+        "Yakagadzwa naAllah semuenzaniso kune vese vanotenda",
+        "Yakashandurwa kuita chifananidzo chinonamatwa kunze kwaAllah"
+      ],
+      "answer": "Yakagadzwa naAllah semuenzaniso kune vese vanotenda"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

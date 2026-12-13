@@ -1,0 +1,61 @@
+{
+  "title": "O Vale dos Dois Jardins",
+  "intro": "Imagine entrar em um vale abençoado com abundância por todos os lados, onde a provisão flui sem dificuldades e a gratidão é o único preço a se pagar. Esta é a história de uma comunidade próspera que recebeu dois jardins exuberantes como sinal de graça divina, mas que foi posta à prova pela ingratidão e pela rejeição.",
+  "clues": [
+    "Éramos uma comunidade que recebeu um sinal claro em nossa morada.",
+    "Morávamos entre dois jardins, um à nossa direita e outro à nossa esquerda.",
+    "Fomos instruídos a comer da provisão de nosso Senhor e a sermos gratos a Ele.",
+    "Fomos abençoados com uma boa terra e um Senhor Misericordioso.",
+    "Nos afastamos, e a enchente da represa veio contra nós.",
+    "Nossos dois jardins foram substituídos por jardins de frutos amargos, tamariscos e algumas árvores de lótus."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "O povo de Yunus",
+        "O povo de Tumba",
+        "Os Companheiros de Ar-Rass",
+        "O povo de Sabá",
+        "O povo de Madyan"
+      ],
+      "answer": "O povo de Sabá"
+    },
+    "trial": {
+      "label": "Julgamento/Evento",
+      "options": [
+        "O poderoso terremoto que nos atingiu ao amanhecer",
+        "A explosão estrondosa que nos deixou sem vida em nossas casas.",
+        "Afogando-se no mar enquanto perseguiam os crentes",
+        "Pedras de barro cozido caíram sobre nós como chuva.",
+        "A inundação da barragem foi liberada após a virada."
+      ],
+      "answer": "A inundação da barragem foi liberada após a virada."
+    },
+    "location": {
+      "label": "Elemento chave",
+      "options": [
+        "Os dois jardins, à direita e à esquerda.",
+        "Uma arca de madeira construída sob proteção divina.",
+        "Pilares imponentes, inigualáveis ​​em toda a região.",
+        "Um bezerro de ouro que mugia",
+        "Casas escavadas nas montanhas"
+      ],
+      "answer": "Os dois jardins, à direita e à esquerda."
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Fomos transformados em macacos por violarmos o sábado.",
+        "Fomos salvos pela abertura do mar.",
+        "Nossos jardins foram substituídos por frutos amargos, tamariscos e algumas árvores de lótus.",
+        "Um exército de pássaros bombardeou nosso exército com pedras.",
+        "Fomos obrigados a dormir em uma caverna por muitos anos."
+      ],
+      "answer": "Nossos jardins foram substituídos por frutos amargos, tamariscos e algumas árvores de lótus."
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

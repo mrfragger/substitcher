@@ -1,0 +1,61 @@
+{
+  "title": "Ang Kompetisyon nga Nahimong Kombiksyon",
+  "intro": "Nagbarog ka sa usa ka puno sa tawo nga korte diin ang gahum nanginahanglan og pagkamaunongon ug talan-awon. Sa imong atubangan, duha ka kilid ang nangandam alang sa usa ka publikong panagsangka — sa usa ka kilid, ang awtoridad sa usa ka hambogiro nga magmamando, sa pikas, usa ka nag-inusarang alagad ni Allah nga nasangkapan lamang sa kamatuoran. Nagtapok sa imong palibot ang mga bantogang artista, nga gitawag aron panalipdan ang dungog sa korte. Bantayi pag-ayo, kay sa usa ka gutlo, ang ilusyon mahugno ug ang kasiguroan mopuli niini.",
+  "clues": [
+    "Nailhan kami sa among yuta tungod sa among kahanas sa ilusyon ug gitawag kami alang sa usa ka dakong sangka.",
+    "Nagkasabot mi nga magkita sa adlaw sa pista, aron ang tanang tawo makasaksi sa among pasundayag.",
+    "Among gilabay ang among mga pisi ug mga sungkod, ug kini daw kusog nga naglihok atubangan sa mga nagtan-aw.",
+    "Among gitan-aw samtang ang sungkod ni Musa milamoy sa among hinimo-himo, nga nagbutyag sa kamatuoran.",
+    "Mihapa kami ug mituo sa Ginoo ni Musa ug Harun.",
+    "Gihulga kami sa magmamando pinaagi sa pagputol sa among mga kamot ug tiil ug paglansang sa krus sa mga punoan sa palma, apan nagpabilin kami nga lig-on."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kinsa Ako?",
+      "options": [
+        "Ang mga Salamangkero ni Paraon",
+        "Ang mga Tawo sa Langob",
+        "Ang mga Tawo sa Elepante",
+        "Ang mga lumulupyo sa Ar-Rass",
+        "Ang mga Kauban sa Kakahoyan"
+      ],
+      "answer": "Ang mga Salamangkero ni Paraon"
+    },
+    "trial": {
+      "label": "Pagsulay/Hingpit",
+      "options": [
+        "Nagmartsa uban sa mga elepante aron gub-on ang Kaaba",
+        "Natulog sa usa ka langob sulod sa mga siglo aron makalikay sa paglutos",
+        "Gisalikway ang lakang ug nangaguba sa linog",
+        "Nangayo og lamesa nga giandam gikan sa langit isip pruweba",
+        "Gihagit si Musa gamit ang salamangka unya mituo kang Allah"
+      ],
+      "answer": "Gihagit si Musa gamit ang salamangka unya mituo kang Allah"
+    },
+    "location": {
+      "label": "Pangunang Elemento",
+      "options": [
+        "Usa ka langob ug usa ka iro nga nagbantay sa entrada niini",
+        "Usa ka bayeng kamelyo isip timaan gikan sa Allah",
+        "Mga pisi ug mga sungkod nga daw naglihok",
+        "Mga langgam ni Ababil nga nagdala og mga bato nga lapok",
+        "Usa ka lamesa nga puno sa pagkaon gikan sa langit"
+      ],
+      "answer": "Mga pisi ug mga sungkod nga daw naglihok"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Nagtuo ug nag-antos sa mga hulga sa paglansang sa krus uban ang pailub",
+        "Gihimo aron matulog isip timaan sa mga henerasyon",
+        "Nahimong mga unggoy tungod sa paglapas sa Adlawng Igpapahulay",
+        "Nangalumos sa dagat samtang gigukod ang mga tumutuo",
+        "Nalaglag sa kusog nga pagbuto gikan sa langit"
+      ],
+      "answer": "Nagtuo ug nag-antos sa mga hulga sa paglansang sa krus uban ang pailub"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

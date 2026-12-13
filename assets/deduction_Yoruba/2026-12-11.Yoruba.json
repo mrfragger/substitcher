@@ -1,0 +1,61 @@
+{
+  "title": "Sùúrù Tí A Ń Rántí Nínú Àánú",
+  "intro": "Láàrín àìmọye orúkọ tí a fi ìfihàn hàn, ẹni kan tàn yòò láìsí ìtàn gígùn tàbí ìjà onígbàlódé. A fi ọlá fún un ní ìsọ̀rọ̀ kúkúrú ṣùgbọ́n alágbára pẹ̀lú àwọn ìránṣẹ́ ìdúróṣinṣin mìíràn, a sì rántí ọkàn yìí fún ìfaradà àti òdodo dípò iṣẹ́ ìyanu tàbí ìjọba. Iṣẹ́ náà ni láti tú àṣírí ẹni tí a fi sùúrù àti àánú Ọlọ́run pamọ́.",
+  "clues": [
+    "Wọ́n dárúkọ mi nínú Al-Quran fún ìgbà díẹ̀, láìsí ìtàn gígùn nípa mi.",
+    "Wọ́n rántí mi pẹ̀lú Ismail àti Idris nínú ìtàn kan náà.",
+    "Wọ́n pè mí ní ọ̀kan lára ​​àwọn tó ní sùúrù àti ìfaradà.",
+    "Wọ́n kà mí sí ọ̀kan lára ​​àwọn ìránṣẹ́ òdodo ti Allah.",
+    "Allah sọ pé wọ́n gbà mí sínú àánú Rẹ̀.",
+    "Orúkọ mi túmọ̀ sí èyí tí ó ní ìpín tàbí ẹrù-iṣẹ́ kan, a sì mọ̀ mí sí Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Abu Lahab alatako",
+        "Qarun, Alága Ọlọ́rọ̀",
+        "Hamani Olùkọ́lé",
+        "Wòlíì Dhul-Kifl",
+        "Namrud alátakò"
+      ],
+      "answer": "Wòlíì Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Ìdánwò/Ìṣẹ̀lẹ̀",
+      "options": [
+        "Ṣíṣáájú ẹgbẹ́ ọmọ ogun lòdì sí Talut ní ogun",
+        "A yin ín fún sùúrù àti òdodo pẹ̀lú àwọn wòlíì ẹlẹgbẹ́ rẹ̀ fún un",
+        "Àríyànjiyàn pẹ̀lú Ibrahim nípa ìjọba àti ìyè àti ikú",
+        "Bí ẹja ńlá kan nínú òkun bá gbé e mì",
+        "Kíkọ́ ilé gogoro gíga kan láti wo ọ̀run"
+      ],
+      "answer": "A yin ín fún sùúrù àti òdodo pẹ̀lú àwọn wòlíì ẹlẹgbẹ́ rẹ̀ fún un"
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Ẹgbẹ́ ọmọ ogun erin ní Makkah",
+        "Ihò àwọn tó ń sùn",
+        "Òkun pín sí méjì fún Mósè",
+        "Iná tí a pèsè sílẹ̀ fún Ibrahim",
+        "Wọ́n dárúkọ rẹ̀ pẹ̀lú Ismail àti Idris"
+      ],
+      "answer": "Wọ́n dárúkọ rẹ̀ pẹ̀lú Ismail àti Idris"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "Ègún pẹ̀lú ọwọ́ àti ọwọ́ iná tí ń parẹ́",
+        "Wọ́n gbà á sínú àánú Allāhu láàrín àwọn olódodo",
+        "Ilẹ̀ gbé e mì pẹ̀lú àwọn ìṣúra",
+        "Mo rì sínú òkun pẹ̀lú àwọn olùgbàlejò",
+        "Afẹ́fẹ́ ńlá láti ojú ọ̀run pa á run"
+      ],
+      "answer": "Wọ́n gbà á sínú àánú Allāhu láàrín àwọn olódodo"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

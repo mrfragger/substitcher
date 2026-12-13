@@ -1,0 +1,61 @@
+{
+  "title": "Sala kutoka ndani ya Jumba la Udhalimu",
+  "intro": "Jifikirie ndani ya jumba lenye mamlaka kamili, ambapo ukaidi unamaanisha mateso na kifo. Ukiwa umezungukwa na utajiri, kiburi, na kutoamini waziwazi, roho moja mwaminifu hushikilia imara kwa siri na kuthubutu kuomba makao yaliyo mbali zaidi ya fahari ya kidunia.",
+  "clues": [
+    "Niliishi katika nyumba ya mtawala mtawala aliyedai kuwa bwana mkuu.",
+    "Niliona ishara zilizoonyeshwa kupitia Musa, na moyo wangu uliamini huku ikulu ikikana.",
+    "Niliomba rehema kwa ajili ya mtoto mchanga aliyepatikana mtoni, ili faraja ipate kutoka kwa mtoto huyo.",
+    "Nilikataa uungu wa uongo uliotangazwa karibu nami na nikamshikilia Mwenyezi Mungu pekee kama Mola wangu.",
+    "Nilivumilia mateso na vitisho badala ya kuikana imani yangu.",
+    "Niliomba: Mola wangu, nijengee nyumba karibu nawe Peponi, na uniokoe na watu madhalimu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Mke wa Imran",
+        "Mke wa Lut",
+        "Mke wa Farao (Asiyah)",
+        "Mke wa Nuh",
+        "Mke wa Abu Lahab"
+      ],
+      "answer": "Mke wa Farao (Asiyah)"
+    },
+    "trial": {
+      "label": "Kesi / Tukio",
+      "options": [
+        "Alivunja Sabato kwa kuvua samaki na akaadhibiwa",
+        "Aliteswa kwa kumwamini Mwenyezi Mungu alipokuwa akiishi katika jumba la Farao",
+        "Alijilimbikizia hazina na akamezwa na ardhi",
+        "Alidhihaki ujenzi wa Safina na akazama",
+        "Alidai meza iliyopangwa kutoka mbinguni kama uthibitisho"
+      ],
+      "answer": "Aliteswa kwa kumwamini Mwenyezi Mungu alipokuwa akiishi katika jumba la Farao"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Sanduku lililojengwa juu ya mlima",
+        "Nyumba Peponi iliyoombewa karibu na Mwenyezi Mungu",
+        "Moto ulipunguza joto na utulivu",
+        "Meza iliyopangwa iliyotumwa kutoka mbinguni",
+        "Ndama wa dhahabu aliyeabudiwa bila kuwepo"
+      ],
+      "answer": "Nyumba Peponi iliyoombewa karibu na Mwenyezi Mungu"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Amelaaniwa kwa jina katika Surah Al-Masad",
+        "Kuzama baharini pamoja na jeshi linalowafuatilia",
+        "Alibadilishwa kwa kuvunja Sabato",
+        "Imetolewa na Mwenyezi Mungu kama mfano kwa waumini wote",
+        "Imegeuzwa kuwa sanamu inayoabudiwa badala ya Mwenyezi Mungu"
+      ],
+      "answer": "Imetolewa na Mwenyezi Mungu kama mfano kwa waumini wote"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

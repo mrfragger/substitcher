@@ -1,0 +1,61 @@
+{
+  "title": "Ny Lohasahan'ny Zaridaina Roa",
+  "intro": "Alaivo sary an-tsaina hoe miditra ao amin'ny lohasaha iray feno fitahiana amin'ny lafiny rehetra ianao, izay mikoriana tsy misy fahasahiranana ny sakafo ary ny fankasitrahana no hany vidiny takiana. Ity no tantaran'ny vondrom-piarahamonina iray miroborobo izay nomena zaridaina roa maitso mavana ho mariky ny fankasitrahan'Andriamanitra, nefa nosedraina tamin'ny tsy fankasitrahana sy ny fialana.",
+  "clues": [
+    "Fiaraha-monina iray nomena famantarana mazava tao an-tranonay izahay.",
+    "Nipetraka teo anelanelan'ny zaridaina roa izahay, ny iray teo ankavananay ary ny iray teo ankavianay.",
+    "Nasaina nihinana tamin'ny fanomezan'ny Tompontsika isika ary naneho fankasitrahana Azy.",
+    "Notahina tamin'ny tany soa sy Tompo Mpamela Heloka Be isika.",
+    "Nihodina izahay, ka dia nalefa namely anay ny tondra-drano avy amin'ny tohodrano.",
+    "Nosoloina zaridaina misy voankazo mangidy, tamariska ary hazo lote vitsy ny zaridainanay roa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Ny Vahoakan'i Yunus",
+        "Ny vahoakan'i Tubba",
+        "Ireo mpiara-dia amin'i Ar-Rass",
+        "Ny vahoakan'i Saba",
+        "Ny Vahoakan'i Madyana"
+      ],
+      "answer": "Ny vahoakan'i Saba"
+    },
+    "trial": {
+      "label": "Fitsapana / Hetsika",
+      "options": [
+        "Ilay horohoron-tany mahery vaika izay namely antsika tamin'ny maraina",
+        "Ilay fipoahana mafy izay namela anay tsy nanana aina tao an-tranonay",
+        "Maty an-drano tao an-dranomasina raha nanenjika ireo mpino",
+        "Vato tanimanga no nilatsaka taminay",
+        "Nirotsaka ny rano avy amin'ny tohodrano rehefa avy nivily lalana"
+      ],
+      "answer": "Nirotsaka ny rano avy amin'ny tohodrano rehefa avy nivily lalana"
+    },
+    "location": {
+      "label": "Singa fototra",
+      "options": [
+        "Ireo zaridaina roa eo ankavanana sy eo ankavia",
+        "Fiara hazo naorina teo ambany fiahian'Andriamanitra",
+        "Andry avo tsy manan-tsahala eto an-tany",
+        "Ombilahy kely volamena izay nibedy",
+        "Trano voasokitra teny an-tendrombohitra"
+      ],
+      "answer": "Ireo zaridaina roa eo ankavanana sy eo ankavia"
+    },
+    "outcome": {
+      "label": "vokatra",
+      "options": [
+        "Niova ho rajako izahay noho ny fandikana ny Sabata",
+        "Voavonjy tamin'ny fisarahan'ny ranomasina isika",
+        "Nosoloina voankazo mangidy, tamariska ary hazo lota vitsivitsy ny zaridainanay",
+        "Nisy tafika vorona nitora-bato ny tafikay",
+        "Nasaina natory tao anaty lava-bato nandritra ny taona maro izahay"
+      ],
+      "answer": "Nosoloina voankazo mangidy, tamariska ary hazo lota vitsivitsy ny zaridainanay"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

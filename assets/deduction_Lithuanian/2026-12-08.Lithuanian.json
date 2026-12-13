@@ -1,0 +1,61 @@
+{
+  "title": "Malda iš Tironijos rūmų",
+  "intro": "Įsivaizduokite save absoliučios valdžios rūmuose, kur nepaklusnumas reiškia kankinimus ir mirtį. Apsupta turtų, arogancijos ir atviro netikėjimo, viena ištikima siela tvirtai laikosi paslapties ir išdrįsta prašyti namų, esančių toli už žemiškos spindesio ribų.",
+  "clues": [
+    "Aš gyvenau tirono, kuris skelbėsi esąs aukščiausias valdovas, namuose.",
+    "Mačiau per Mozę rodomus ženklus ir mano širdis tikėjo, o rūmai neigė.",
+    "Meldžiau pasigailėjimo upėje rastam kūdikiui, kad per jį ateitų paguoda.",
+    "Aš atmečiau aplink mane skelbiamą klaidingą dievybę ir tvirtai laikiausi tik Alacho kaip savo Viešpaties.",
+    "Verčiau ištvėriau kankinimus ir grasinimus, nei išsižadėjau savo tikėjimo.",
+    "Aš meldžiausi: Viešpatie, pastatyk man namus šalia Tavęs Rojuje ir išgelbėk mane nuo neteisiųjų."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Imrano žmona",
+        "Luto žmona",
+        "Faraono žmona (Asija)",
+        "Nuho žmona",
+        "Abu Lahabo žmona"
+      ],
+      "answer": "Faraono žmona (Asija)"
+    },
+    "trial": {
+      "label": "Bandomasis / Įvykis",
+      "options": [
+        "Sulaužė šabą žvejodamas ir buvo nubaustas",
+        "Kankintas už tai, kad gyvendamas faraono rūmuose tikėjo Alachu",
+        "Sukaupė lobį ir jį prarijo žemė",
+        "Išjuokė Arkos statybą ir nuskendo",
+        "Reikalavo iš dangaus padengto stalo kaip įrodymo"
+      ],
+      "answer": "Kankintas už tai, kad gyvendamas faraono rūmuose tikėjo Alachu"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Arka pastatyta ant kalno",
+        "Rojuje esantis namas, už kurį meldėsi netoli Alacho",
+        "Ugnis suteikė vėsos ir ramybės",
+        "Stalas padengtas iš dangaus",
+        "Auksinis veršis garbinamas nedalyvaujant"
+      ],
+      "answer": "Rojuje esantis namas, už kurį meldėsi netoli Alacho"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Prakeiktas vardu Suroje Al-Masad",
+        "Nuskendo jūroje su persekiojančia armija",
+        "Perkeistas už sabato pažeidimą",
+        "Alacho nustatytas kaip pavyzdys visiems tikintiesiems",
+        "Virto stabu, garbinamu šalia Alacho"
+      ],
+      "answer": "Alacho nustatytas kaip pavyzdys visiems tikintiesiems"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

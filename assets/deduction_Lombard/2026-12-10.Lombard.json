@@ -1,0 +1,61 @@
+{
+  "title": "La Val di Duu Giardin",
+  "intro": "Figürates de entrà en una vall benedeta de abundanza de tüt i lat, indué la pruvisiun la curr senza dificultà e la gratitudin l’è l’ünich prezi dumandà. Chesta l’è la storia de una comunità prospera che g’ha ricevü dü giardin lüssuregh cuma segn de favur divin, ma testà del ingratitudin e del voltà via.",
+  "clues": [
+    "Erum una comunità che g’haveva un segn ciar in de la noster abitaziun.",
+    "Vivem intra dü giardin, vun a destra e vun a mancina.",
+    "G’he l’era dit de magnà de la provision del noster Signur e de vèss grati a Luu.",
+    "Sem stà benedì cunt una bona terra e cunt un Signur Püsee Perdonant.",
+    "G’hem voltà via, inscì l’inondaziun de la diga l’è stada mandada cuntra de nun.",
+    "G’hem sostituì i noster dü giardin cun di giardin de früta amara, tamarisc e scars arbur de lote."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sun mi?",
+      "options": [
+        "El popul de Yunus",
+        "La gent de Tubba",
+        "I cumpagn de Ar-Rass",
+        "El popul de Saba",
+        "El popul de Madyan"
+      ],
+      "answer": "El popul de Saba"
+    },
+    "trial": {
+      "label": "Prova / Event",
+      "options": [
+        "El fort terremot che g’ha ciapà a l’alba",
+        "L’esplosiun che g’ha lassà senza vida en cà",
+        "Anegar in del mar mentre perseguiva i credent",
+        "I sass de argila al forn piovevan sü de noi",
+        "L’inondaziun de la diga mandada dopu avegh voltà via"
+      ],
+      "answer": "L’inondaziun de la diga mandada dopu avegh voltà via"
+    },
+    "location": {
+      "label": "Element chiave",
+      "options": [
+        "I dü giardin a destra e a mancina",
+        "Un'arca de legn costruida sotta la vigilanza divina",
+        "Pilaster volt senza pari in di terr",
+        "Un vitell d’or che s’è sbassà",
+        "Cà sculpì in di muntagn"
+      ],
+      "answer": "I dü giardin a destra e a mancina"
+    },
+    "outcome": {
+      "label": "Resultad",
+      "options": [
+        "Sem stad trasfurmà en scimie perché g’hem violad el Sabat",
+        "Num sem stà salvà travers de la divisiun del mar",
+        "I noster giardin sun stà sostituì cun früta amara, tamarisc e pooch arbur de lote",
+        "Un esercit de usèi g’ha slanzà di sass el noster esercit",
+        "G’hem fad durmì in d’una caverna per tanti ànn"
+      ],
+      "answer": "I noster giardin sun stà sostituì cun früta amara, tamarisc e pooch arbur de lote"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

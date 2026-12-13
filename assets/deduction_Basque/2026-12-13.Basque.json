@@ -1,0 +1,61 @@
+{
+  "title": "Harrotasunak piztutako sugarra",
+  "intro": "Imajinatu errebelazioaren argitik hain gertu egotea, non ahaidetasunak lehen ilarako eserlekua eskaintzen dizun, baina harrotasuna eta iseka aukeratuz. Hau da aberastasunak eta estatusak babesa agintzen zion pertsonaia baten istorioa, baina egiarekiko etsaitasunak kapitulu labur eta zorrotz batean hilezkortutako patua zigilatu zuena.",
+  "clues": [
+    "Azken Mezulariarekin odol-lotura estuenetakoa nintzen, baina etsai gogorrenetako bat bihurtu nintzen.",
+    "Nire eskuak, nire mihia eta nire aberastasuna erabili nituen Ala-ri egindako deia iseka egiteko, kalte egiteko eta blokeatzeko.",
+    "Abisatu ninduten ez nire aberastasunek ez irabazitakoak ez nindutela inoiz salbatuko.",
+    "Hondamendian parekatuta nago nire ezkontidearekin, egurra eramaten zuen eta etsaitasuna piztu zuenarekin.",
+    "Sura oso bat agerian utzi zen nire inguruan, nire eskuetan hilko zirela adieraziz.",
+    "Suaren Aita bezala ezagutzen naiz, Su bizigarri baterako patua dudana."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayyah ibn Khalaf",
+        "Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Ekintza ospetsua",
+      "options": [
+        "Elefanteekin armada bat gidatu zuen Kaabaren aurka",
+        "Bizitza eta heriotza emateari buruz eztabaidatu zuen Ibrahimekin",
+        "Mahoma profetaren aurka, iseka egin eta kalte egin zion etengabe",
+        "Mendeetan zehar kobazulo batean lo egin zuen jazarpenari ihes egiteko",
+        "Al-Hijr-eko mendietan zizelkatutako etxeak"
+      ],
+      "answer": "Mahoma profetaren aurka, iseka egin eta kalte egin zion etengabe"
+    },
+    "location": {
+      "label": "Hondamendiaren elementu gakoa",
+      "options": [
+        "Urrezko txahal bat marru egin zuena",
+        "Zoru leuna duen beirazko jauregi bat",
+        "Palmondo-zuntz bihurrituzko soka bat",
+        "Itsasoa zatitu zuen langile batek",
+        "Jainkozko agindupean eraikitako arka bat"
+      ],
+      "answer": "Palmondo-zuntz bihurrituzko soka bat"
+    },
+    "outcome": {
+      "label": "Jainkozko Emaitza",
+      "options": [
+        "Haizearen, jinn-en eta hegaztien erreinua eman zioten",
+        "Zeruraino bizirik altxatua eta ohoratua",
+        "Ehun urtez lo eginarazi eta gero berpiztu egin zuten",
+        "Uholdeetatik arkan sinestunekin batera salbatu ziren",
+        "Su bizian sartzera kondenatua, onurarik gabeko aberastasunarekin"
+      ],
+      "answer": "Su bizian sartzera kondenatua, onurarik gabeko aberastasunarekin"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Dyffryn y Ddwy Ardd",
+  "intro": "Dychmygwch fynd i mewn i ddyffryn sydd wedi'i fendithio â digonedd ar bob ochr, lle mae darpariaeth yn llifo heb galedi a diolchgarwch yw'r unig bris a ofynnir. Dyma stori cymuned ffyniannus a gafodd ddwy ardd ffrwythlon fel arwydd o ffafr ddwyfol, ond eto'n cael ei phrofi gan anniolchgarwch a throi cefn.",
+  "clues": [
+    "Roedden ni'n gymuned a gafodd arwydd clir yn ein man preswylio.",
+    "Roedden ni'n byw rhwng dwy ardd, un ar ein dde ac un ar ein chwith.",
+    "Dywedwyd wrthym am fwyta o ddarpariaeth ein Harglwydd a bod yn ddiolchgar iddo.",
+    "Fe'n bendithiwyd â thir da ac Arglwydd Mwyaf Maddeuol.",
+    "Trowyd cefn arnom, felly anfonwyd llifogydd yr argae yn ein herbyn.",
+    "Cawsom erddi o ffrwythau chwerw, tamariskau, a choed lote prin yn lle ein dwy ardd."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Pwy ydw i?",
+      "options": [
+        "Pobl Yunus",
+        "Pobl Tubba",
+        "Cymdeithion Ar-Rass",
+        "Pobl Saba",
+        "Pobl Madyan"
+      ],
+      "answer": "Pobl Saba"
+    },
+    "trial": {
+      "label": "Treial / Digwyddiad",
+      "options": [
+        "Y daeargryn nerthol a’n cipiodd ar wawr",
+        "Y ffrwydrad taranllyd a'n gadawodd yn ddi-fywyd yn ein cartrefi",
+        "Boddi yn y môr wrth fynd ar ôl y credinwyr",
+        "Glawiodd cerrig o glai wedi'i bobi i lawr arnom ni",
+        "Llifogydd yr argae a anfonwyd ar ôl troi i ffwrdd"
+      ],
+      "answer": "Llifogydd yr argae a anfonwyd ar ôl troi i ffwrdd"
+    },
+    "location": {
+      "label": "Elfen Allweddol",
+      "options": [
+        "Y ddwy ardd ar y dde a'r chwith",
+        "Arch bren wedi'i hadeiladu dan oruchwyliaeth ddwyfol",
+        "Pileri uchel heb eu hail yn y tiroedd",
+        "Llo aur a oedd yn llefain",
+        "Tai wedi'u cerfio i'r mynyddoedd"
+      ],
+      "answer": "Y ddwy ardd ar y dde a'r chwith"
+    },
+    "outcome": {
+      "label": "Canlyniad",
+      "options": [
+        "Fe'n trawsnewidiwyd yn epaod am dorri'r Saboth",
+        "Fe'n hachubwyd trwy hollti'r môr",
+        "Cafodd ein gerddi eu disodli gan ffrwythau chwerw, tamarisgau ac ychydig o goed lotes",
+        "Taflodd byddin o adar ein byddin â cherrig",
+        "Fe'n gorfodwyd i gysgu mewn ogof am flynyddoedd lawer"
+      ],
+      "answer": "Cafodd ein gerddi eu disodli gan ffrwythau chwerw, tamarisgau ac ychydig o goed lotes"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

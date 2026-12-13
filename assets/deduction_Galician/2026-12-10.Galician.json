@@ -1,0 +1,61 @@
+{
+  "title": "O Val dos Dous Xardíns",
+  "intro": "Imaxina entrar nun val bendicido pola abundancia por todos os lados, onde a provisión flúe sen dificultades e a gratitude é o único prezo que se pide. Esta é a historia dunha comunidade próspera á que se lle deron dous exuberantes xardíns como sinal do favor divino, pero que foi posta a proba pola ingratitude e o afastamento.",
+  "clues": [
+    "Éramos unha comunidade á que se lle deu un sinal claro no noso lugar de residencia.",
+    "Vivíamos entre dous xardíns, un á nosa dereita e outro á nosa esquerda.",
+    "Dixéronnos que comésemos da provisión do noso Señor e que lle estivésemos agradecidos.",
+    "Fomos bendicidos cunha boa terra e un Señor Máis Perdonador.",
+    "Demos a volta, polo que a inundación da presa foi enviada contra nós.",
+    "Substituímos os nosos dous xardíns por xardíns de froitos amargos, tamariscos e lotos escasos."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quen son eu?",
+      "options": [
+        "A xente de Yunus",
+        "A xente de Tubba",
+        "Os compañeiros de Ar-Rass",
+        "A xente de Saba",
+        "A xente de Madyan"
+      ],
+      "answer": "A xente de Saba"
+    },
+    "trial": {
+      "label": "Proba / Evento",
+      "options": [
+        "O poderoso terremoto que nos colleu ao amencer",
+        "A tronante explosión que nos deixou sen vida nas nosas casas",
+        "Afogándose no mar mentres perseguía aos crentes",
+        "Pedras de arxila cocida choveron sobre nós",
+        "A inundación da presa enviada despois de virarse"
+      ],
+      "answer": "A inundación da presa enviada despois de virarse"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "Os dous xardíns á dereita e á esquerda",
+        "Unha arca de madeira construída baixo a vixilancia divina",
+        "Altos piares sen parangón nas terras",
+        "Un becerro de ouro que muxiu",
+        "Casas esculpidas nas montañas"
+      ],
+      "answer": "Os dous xardíns á dereita e á esquerda"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Transformáronnos en monos por quebrantar o sábado",
+        "Salvámonos a través da separación do mar",
+        "Os nosos xardíns foron substituídos por froitos amargos, tamariscos e algunhas árbores de loto",
+        "Un exército de paxaros arruinou o noso exército con pedras",
+        "Fixéronnos durmir nunha cova durante moitos anos"
+      ],
+      "answer": "Os nosos xardíns foron substituídos por froitos amargos, tamariscos e algunhas árbores de loto"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

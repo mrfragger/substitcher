@@ -1,0 +1,61 @@
+{
+  "title": "Ny faharetana tsaroana amin'ny famindram-po",
+  "intro": "Anisan'ireo anarana tsy tambo isaina nentin'ny fanambarana, misy olona iray mamirapiratra mangina tsy misy tantara lava na fifandonana mampientam-po. Nohajaina tamin'ny firesahana fohy nefa mahery vaika niaraka tamin'ireo mpanompo mahatoky hafa, ity fanahy ity dia tsaroana noho ny faharetana sy ny fahamarinana fa tsy fahagagana na fanjakana. Ny andraikitra dia ny mamantatra ny maha-izy azy voatahiry ao amin'ny faharetana sy ny famindram-pon'Andriamanitra.",
+  "clues": [
+    "Voatonona fohifohy ihany aho ao amin'ny CORAN, tsy misy tantara lava amin'ny antsipiriany momba ahy.",
+    "Tsaroana miaraka amin'i Ismail sy Idris aho ao amin'io andalana io ihany.",
+    "Voalaza fa anisan'ireo izay nanam-paharetana sy niaritra aho.",
+    "Anisan'ireo mpanompon'i Allah marina aho.",
+    "Nilaza i Allah fa nampidirina tao amin'ny famindram-pony aho.",
+    "Ny anarako dia midika hoe ilay manana anjara na andraikitra, ary fantatra amin'ny anarana hoe Dhul-Kifl aho."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Abu Lahab ilay Mpanohitra",
+        "Qarun ilay Mpanankarena Mirehareha",
+        "Hamana ilay Mpanorina",
+        "Mpaminany Dhul-Kifl",
+        "Namrud ilay Mpandringana"
+      ],
+      "answer": "Mpaminany Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Fitsapana/Hetsika",
+      "options": [
+        "Nitarika tafika hiady amin'i Talut tamin'ny ady",
+        "Noderaina noho ny faharetana sy ny fahamarinana niaraka tamin'ireo mpaminany hafa",
+        "Nifamaly tamin'i Ibrahim momba ny fanjakana sy ny fiainana ary ny fahafatesana",
+        "Voatelin'ny trondro goavambe any an-dranomasina",
+        "Manangana tilikambo avo be mba hijerena ny lanitra"
+      ],
+      "answer": "Noderaina noho ny faharetana sy ny fahamarinana niaraka tamin'ireo mpaminany hafa"
+    },
+    "location": {
+      "label": "Singa fototra",
+      "options": [
+        "Ny tafiky ny elefanta tao Makka",
+        "Ny lava-bato misy ireo matory",
+        "Nisaraka ho an'i Musa ny ranomasina",
+        "Ny afo nomanina ho an'i Ibrahim",
+        "Voatonona miaraka amin'i Ismail sy Idris"
+      ],
+      "answer": "Voatonona miaraka amin'i Ismail sy Idris"
+    },
+    "outcome": {
+      "label": "vokatra",
+      "options": [
+        "Voaozona amin'ny tanana ho faty sy lelafo",
+        "Nampidirina tao amin'ny famindram-pon'i Allah ho isan'ireo olo-marina",
+        "Voatelina tamin'ny harena ny tany",
+        "Nilentika tao an-dranomasina niaraka tamin'ny mpampiantrano",
+        "Rava tamin'ny fipoahana mahery vaika avy any an-danitra"
+      ],
+      "answer": "Nampidirina tao amin'ny famindram-pon'i Allah ho isan'ireo olo-marina"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

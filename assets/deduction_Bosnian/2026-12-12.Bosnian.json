@@ -1,0 +1,61 @@
+{
+  "title": "Vjetar koji nije donio kišu",
+  "intro": "U zemlji ogromne snage i uklesanog ponosa, usamljeni glas pozivao je na obožavanje Jednog jedinog. Odbačena i ismijavana od strane moćnih vođa, ova figura je čvrsto stajala dok su se tamni oblaci skupljali - ali ti oblaci nisu nosili milost, samo odlučujući cilj.",
+  "clues": [
+    "Bio sam poslan moćnom i arogantnom narodu koji je obožavao lažne bogove.",
+    "Pozvao sam svoj narod da obožava samo Allaha i da od Njega traži oprost.",
+    "Moj narod mi se rugao, nazivajući me glupim i lažovom, i zahtijevao je moj dokaz.",
+    "Izjavio sam da je Allah moj svjedok i da sam oslobođen onoga što Mu pridružuju.",
+    "Rekao sam svom narodu da me nikakva šteta ne može pogoditi osim uz Allahovu dozvolu.",
+    "Ja i oni koji su vjerovali sa mnom spašeni smo milošću, dok je siloviti, neplodni vjetar uništio one koji su poricali."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko sam ja?",
+      "options": [
+        "Ebu Lehab",
+        "Khidr, Allahov sluga",
+        "Poslanik Idris",
+        "Poslanik El-Jasa",
+        "Poslanik Hud"
+      ],
+      "answer": "Poslanik Hud"
+    },
+    "trial": {
+      "label": "Proba/Događaj",
+      "options": [
+        "Izgradnja Arke za preživljavanje Velikog potopa",
+        "Biti progutan od strane velike ribe u moru",
+        "Poziv stanovnicima Ada da obožavaju samo Allaha i napuste idole",
+        "Bacanje u vatru zbog razbijanja idola",
+        "Tumačenje snova tokom zatočeništva u Egiptu"
+      ],
+      "answer": "Poziv stanovnicima Ada da obožavaju samo Allaha i napuste idole"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Kamila poslana kao jasan znak",
+        "Silovit neplodan vjetar sedam noći i osam dana",
+        "Tele napravljeno od zlatnog nakita",
+        "Ptice koje nose kamenje od pečene gline",
+        "Potop koji je prekrio cijelu zemlju"
+      ],
+      "answer": "Silovit neplodan vjetar sedam noći i osam dana"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Ja i vjernici smo spašeni milošću, dok je moj narod bio odsječen.",
+        "Pretvoren sam u majmune zbog kršenja Sabata.",
+        "U zoru me je zahvatila snažna eksplozija",
+        "Progutala me zemlja sa mojim blagom",
+        "Utopio sam se sa svojom vojskom u moru"
+      ],
+      "answer": "Ja i vjernici smo spašeni milošću, dok je moj narod bio odsječen."
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

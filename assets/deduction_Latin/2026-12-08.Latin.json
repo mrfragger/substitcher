@@ -1,0 +1,61 @@
+{
+  "title": "Precatio ex Palatio Tyrannidis",
+  "intro": "Finge te intra palatium potestatis absolutae, ubi contumacia tormenta et mortem significat. Circumdata opibus, arrogantia, et aperta incredulitate, una anima fidelis firmiter in clam manet et audet petere domum longe ultra mundanum splendorem.",
+  "clues": [
+    "In ipsa domo tyranni qui se summum dominum esse profitebatur, habitavi.",
+    "Signa per Musam manifestata vidi, et cor meum credidit, dum regia negabat.",
+    "Pro infante in flumine invento misericordiam imploravi, ut solacium per illum puerum veniret.",
+    "Falsam divinitatem circa me praedicatam reiecī et soli Allah ut Domino meo firmiter adhaesī.",
+    "Potius tormenta et minas pertuli quam fidem meam abicere.",
+    "Oravi: Domine mi, aedifica mihi iuxta te domum in Paradiso, et salva me ab hominibus iniquis."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Uxor Imrani",
+        "Uxor Lut",
+        "Uxor Pharaonis (Asiyah)",
+        "Uxor Nuh",
+        "Uxor Abu Lahab"
+      ],
+      "answer": "Uxor Pharaonis (Asiyah)"
+    },
+    "trial": {
+      "label": "Iudicium / Eventum",
+      "options": [
+        "Sabbatum piscando violavit et punitus est",
+        "Torturatus quod in Deum credidit dum in palatio Pharaonis habitabat.",
+        "Thesaurum congessit et a terra absorbebatur",
+        "Arcae constructionem derisit et submersus est",
+        "Mensam de caelo positam probationi postulavit"
+      ],
+      "answer": "Torturatus quod in Deum credidit dum in palatio Pharaonis habitabat."
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Arca super montem aedificata",
+        "Domus in Paradiso iuxta Deum precata est",
+        "Ignis frigidum et pacificum reddidit",
+        "Mensa parata de caelo missa",
+        "Vitulus aureus absente adoratus"
+      ],
+      "answer": "Domus in Paradiso iuxta Deum precata est"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "Maledictus nomine in Surah Al-Masad",
+        "In mari cum exercitu persequente submersus",
+        "Transformatus propter violationem Sabbati",
+        "Ab Allah propositum in exemplum omnibus credentibus",
+        "In idolum praeter Deum adoratum conversus est"
+      ],
+      "answer": "Ab Allah propositum in exemplum omnibus credentibus"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

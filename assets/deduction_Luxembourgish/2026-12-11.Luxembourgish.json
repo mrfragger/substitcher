@@ -1,0 +1,61 @@
+{
+  "title": "D'Gedold, déi a Barmhäerzegkeet erënnert gëtt",
+  "intro": "Ënnert den onzählege Nimm, déi duerch Offenbarung verbreet sinn, glänzt eng Figur roueg ouni eng laang Geschicht oder dramatesch Konfrontatioun. Dës Séil, déi zesumme mat anere standhafte Dénger an enger kuerzer awer mächteger Erwähnung geéiert gëtt, gëtt fir Ausdauer a Gerechtegkeet an Erënnerung behalen, anstatt fir Wonner oder Kinnekräicher. D'Aufgab ass et, eng Identitéit opzedecken, déi a Gedold a gëttlecher Barmhäerzegkeet erhale bliwwen ass.",
+  "clues": [
+    "Ech ginn am Koran nëmme kuerz ernimmt, ouni eng laang detailléiert Geschicht iwwer mech.",
+    "Ech ginn zesumme mam Ismail an dem Idris an der selwechter Passage erënnert.",
+    "Ech ginn als ee vun deenen beschriwwen, déi gedëlleg an ausdauernd waren.",
+    "Ech ginn zu de gerechte Dénger vun Allah gezielt.",
+    "Allah erwähnt, datt ech a Seng Barmhäerzegkeet opgeholl gouf.",
+    "Mäin Numm bedeit dee mat engem Deel oder enger Verantwortung, an ech sinn als Dhul-Kifl bekannt."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "Abu Lahab, den Géigner",
+        "Qarun, de räiche Prahler",
+        "Haman de Baumeeschter",
+        "Prophet Dhul-Kifl",
+        "Namrud den Tyrann"
+      ],
+      "answer": "Prophet Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Prozess/Evenement",
+      "options": [
+        "Eng Arméi géint Talut an der Schluecht féieren",
+        "Gelueft fir Gedold a Gerechtegkeet zesumme mat anere Prophéiten",
+        "Mam Ibrahim iwwer Kinnekräich a Liewen an Doud streiden",
+        "Vun engem grousse Fësch am Mier verschléckt ginn",
+        "En héijen Tuerm bauen fir an den Himmel ze kucken"
+      ],
+      "answer": "Gelueft fir Gedold a Gerechtegkeet zesumme mat anere Prophéiten"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "D'Elefantenarméi zu Mekka",
+        "D'Höhl vun de Schlofer",
+        "D'Mier huet sech fir de Musa opgemaach",
+        "D'Feier, dat fir den Ibrahim virbereet gouf",
+        "Nieft dem Ismail an dem Idris ernimmt"
+      ],
+      "answer": "Nieft dem Ismail an dem Idris ernimmt"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Verfluch mat vergänglechen Hänn a Flam",
+        "An d'Gnod vu Allah ënner de Gerechten zougelooss",
+        "Vun der Äerd mat Schätz verschléckt",
+        "Am Mier mat Gastgeber erdronk",
+        "Zerstéiert duerch e mächtege Stuerm vum Himmel"
+      ],
+      "answer": "An d'Gnod vu Allah ënner de Gerechten zougelooss"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

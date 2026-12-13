@@ -1,0 +1,61 @@
+{
+  "title": "Ibidda Boonsaan Boba'e",
+  "intro": "Mee ifa mul’ataatti baay’ee dhihoo ta’uu kee yaadi, firummaan teessoo tarree duraa dhiyeessu, ta’us garuu kanaa mannaa of tuulummaa fi qoosaa filachuu. Kun seenaa nama qabeenyi fi sadarkaan isaa eegumsa waadaa gale, garuu diinummaan dhugaa irratti qabu hiree boqonnaa gabaabaa fi nama bocame keessatti hin duune kan mallatteessedha.",
+  "clues": [
+    "Ani Ergamaa isa dhumaa wajjin hidhata dhiigaa isa dhiyoo ture, ta’us diina cimaa keessaa tokko ta’e.",
+    "Harka koo, arraba koo fi qabeenya kootti fayyadamee waamicha gara Rabbiitti qoosuu, miidhuu fi ugguruun ture.",
+    "Qabeenyi koos taʼe wanti ani argadhe gonkumaa akka na hin oolchine akeekkachiifame.",
+    "Hiriyaa gaaʼelaa koo isa muka ibiddaa baattuu diinummaaf bobaʼaa taʼe wajjin wal-qixa taʼeera.",
+    "Suuraan guutuun waa’ee koo buufame, harka kootti badiisa labse.",
+    "Ani Abbaa Abiddaa jedhamuun beekama, hiree Ibidda boba'aa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ani Eenyu?",
+      "options": [
+        "Waliid ibnu al-Mughira jedhamtu",
+        "Utbaa ibnu Rabi'aa",
+        "Umayyaa ibnu Khalaaf",
+        "Abuu Jahl",
+        "Abuu Lahaab"
+      ],
+      "answer": "Abuu Lahaab"
+    },
+    "trial": {
+      "label": "Gocha maqaa gaarii hin qabne",
+      "options": [
+        "Waraana saree waliin Kaaba irratti geggeesse",
+        "Jireenyaa fi du'a kennuu irratti Ibraahim waliin falme",
+        "Nabi Muhaammad cimsanii mormaa, qoosaa, miidhuu",
+        "Ari'atama jalaa miliquuf jaarraa hedduuf holqa keessa rafe",
+        "Manneen bocaman gara gaarreen Al-Hijr"
+      ],
+      "answer": "Nabi Muhaammad cimsanii mormaa, qoosaa, miidhuu"
+    },
+    "location": {
+      "label": "Qaama Ijoo Diigama",
+      "options": [
+        "Re'ee warqee kan gadi bu'e",
+        "Masaraa geejjibaa kan lafti isaa sirri ta'e",
+        "Funyoo fiber meexxii qaxxaamuree",
+        "Ulee galaana addaan baasu",
+        "Taabotni qajeelfama waaqayyootiin ijaarame"
+      ],
+      "answer": "Funyoo fiber meexxii qaxxaamuree"
+    },
+    "outcome": {
+      "label": "Bu’aa Waaqummaa",
+      "options": [
+        "Mootummaa qilleensaa, jinnii fi simbirrootaa kenneef",
+        "Lubbuun gara samiitti ol kaafamee kabajame",
+        "Waggaa dhibbaaf akka rafu godhame sana booda du'aa ka'e",
+        "Amantoota doonii irra turan waliin bishaan badiisaa irraa fayye",
+        "Ibidda boba’aa seenuuf itti murtaa’e, qabeenya faayidaa hin qabne"
+      ],
+      "answer": "Ibidda boba’aa keessa seenuuf kan itti murtaa’e, qabeenya faayidaa hin qabne"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

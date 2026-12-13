@@ -1,0 +1,61 @@
+{
+  "title": "The Patience Remembered in Mercy",
+  "intro": "Among countless names carried through revelation, one figure shines quietly without a long story or dramatic confrontation. Honored in a brief yet powerful mention alongside other steadfast servants, this soul is remembered for endurance and righteousness rather than miracles or kingdoms. The task is to uncover an identity preserved in patience and divine mercy.",
+  "clues": [
+    "I am mentioned in the Quran only briefly, without a long detailed story about me.",
+    "I am remembered together with Ismail and Idris in the same passage.",
+    "I am described as being among those who were patient and enduring.",
+    "I am counted among the righteous servants of Allah.",
+    "Allah mentions that I was admitted into His mercy.",
+    "My name means the one with a portion or responsibility, and I am known as Dhul-Kifl."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Who Am I?",
+      "options": [
+        "Abu Lahab the Opponent",
+        "Qarun the Wealthy Boaster",
+        "Haman the Builder",
+        "Prophet Dhul-Kifl",
+        "Namrud the Tyrant"
+      ],
+      "answer": "Prophet Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Trial/Event",
+      "options": [
+        "Leading an army against Talut in battle",
+        "Praised for patience and righteousness alongside fellow prophets",
+        "Arguing with Ibrahim about kingship and life and death",
+        "Being swallowed by a great fish in the sea",
+        "Building a high tower to look at the heaven"
+      ],
+      "answer": "Praised for patience and righteousness alongside fellow prophets"
+    },
+    "location": {
+      "label": "Key Element",
+      "options": [
+        "The elephant army at Makkah",
+        "The cave of the sleepers",
+        "The sea parted for Musa",
+        "The fire prepared for Ibrahim",
+        "Mentioned alongside Ismail and Idris"
+      ],
+      "answer": "Mentioned alongside Ismail and Idris"
+    },
+    "outcome": {
+      "label": "Outcome",
+      "options": [
+        "Cursed with perishing hands and flame",
+        "Admitted into Allah's mercy among the righteous",
+        "Swallowed by the earth with treasures",
+        "Drowned in the sea with hosts",
+        "Destroyed by a mighty blast from the sky"
+      ],
+      "answer": "Admitted into Allah's mercy among the righteous"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

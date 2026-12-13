@@ -1,0 +1,61 @@
+{
+  "title": "A szél, amely nem hozott esőt",
+  "intro": "Egy hatalmas erő és faragott büszkeség földjén egy magányos hang követelte az egyetlen Egyetlen imádatát. A hatalmas vezetők által elutasított és kigúnyolt alak szilárdan állt, miközben sötét felhők gyülekeztek – de ezek a felhők nem hoztak kegyelmet, csak egy döntő véget.",
+  "clues": [
+    "Egy hatalmas és arrogáns néphez küldtek, akik hamis isteneket imádtak.",
+    "Arra szólítottam fel a népemet, hogy egyedül Allahot imádják, és Tőle kérjenek bocsánatot.",
+    "A népem gúnyolt engem, bolondnak és hazugnak nevezett, és bizonyítékot követelt tőlem.",
+    "Kijelentettem, hogy Allah a tanúm, és mentes vagyok attól, amit Vele társítanak.",
+    "Azt mondtam a népemnek, hogy semmi baj nem érhet, csak Allah engedélyével.",
+    "Én és azok, akik velem együtt hittek, irgalmasságból üdvözültünk, míg a tagadókat heves, kopár szél pusztította."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Abu Laháb",
+        "Khidr, Allah szolgája",
+        "Idrisz próféta",
+        "Al-Jásza próféta",
+        "Hud próféta"
+      ],
+      "answer": "Hud próféta"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "A bárka építése, hogy túlélje a nagy özönvizet",
+        "Egy nagy hal lenyelte a tengerben",
+        "Felszólítja 'Ad lakosait, hogy egyedül Allahot imádják és hagyják el a bálványokat",
+        "Tűzbe vetik őket bálványok összetöréséért",
+        "Álmok értelmezése egyiptomi fogságban"
+      ],
+      "answer": "Felszólítja 'Ad lakosait, hogy egyedül Allahot imádják és hagyják el a bálványokat"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "Egy nőstény teve, amelyet egyértelmű jelként küldtek",
+        "Heves, kopár szél fúj hét éjjel és nyolc napon át",
+        "Arany ékszerekből készült borjú",
+        "Madarak, akik égetett agyagköveket cipelnek",
+        "Egy özönvíz, amely az egész földet elborította"
+      ],
+      "answer": "Heves, kopár szél fúj hét éjjel és nyolc napon át"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Engem és a hívőket irgalom mentett meg, míg népemet kivágták",
+        "Majommá változtam a szombat megszegése miatt",
+        "Hajnalban hatalmas robbanás ragadott el",
+        "Elnyelt a föld a kincseimmel együtt",
+        "A seregemmel együtt a tengerbe fulladtam"
+      ],
+      "answer": "Engem és a hívőket irgalom mentett meg, míg népemet kivágták"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

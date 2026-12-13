@@ -1,0 +1,61 @@
+{
+  "title": "Gobarar da Alfahari Ya Ƙunƙasa",
+  "intro": "Ka yi tunanin kasancewa kusa da hasken wahayi har danginka ya ba ka matsayi a gaba, amma ka zaɓi girman kai da izgili. Wannan labarin wani mutum ne wanda dukiyarsa da matsayinsa suka yi alƙawarin kariya, amma ƙiyayyarsa ga gaskiya ta rufe ƙaddarar da ta dawwama a cikin ɗan gajeren babi mai zurfi.",
+  "clues": [
+    "Ni na fi kusanci da Manzo na ƙarshe, duk da haka na zama ɗaya daga cikin maƙiya mafi tsanani.",
+    "Na yi amfani da hannuna, harshena, da dukiyara don yin izgili, cutarwa, da kuma toshe kiran zuwa ga Allah.",
+    "An yi mini gargaɗi cewa dukiyata ko abin da na samu ba za su taɓa ceton ni ba.",
+    "Na haɗu da matata, mai ɗaukar itace wanda ke ƙara rura wutar ƙiyayya.",
+    "An saukar da Sura gaba ɗaya game da ni, tana bayyana halaka a hannuna.",
+    "An san ni da Uban Wuta, wanda aka ƙaddara ni da Wuta mai ci."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wanene Ni?",
+      "options": [
+        "Walid bn Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayyah bin Khalaf",
+        "Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Shahararriyar Aikin",
+      "options": [
+        "Ya jagoranci rundunar sojoji da giwaye a kan Ka'aba",
+        "An yi jayayya da Ibrahim game da rai da mutuwa",
+        "Ya ci gaba da adawa, yi wa Annabi Muhammadu ba'a, da kuma cutar da shi",
+        "Ya yi barci a cikin kogo tsawon ƙarnoni domin guje wa tsanantawa",
+        "An sassaka gidaje a cikin tsaunuka a Al-Hijr"
+      ],
+      "answer": "Ya ci gaba da adawa, yi wa Annabi Muhammadu ba'a, da kuma cutar da shi"
+    },
+    "location": {
+      "label": "Muhimmin Siffa ta Rushewa",
+      "options": [
+        "Ɗan maraƙi na zinariya wanda ya faɗi",
+        "Fadar gilashi mai santsi a ƙasa",
+        "Igiya mai lanƙwasa ta zare ta dabino",
+        "Sanda da ta raba teku",
+        "Jirgin da aka gina ƙarƙashin umarnin Allah"
+      ],
+      "answer": "Igiya mai lanƙwasa ta zare ta dabino"
+    },
+    "outcome": {
+      "label": "Sakamakon Allahntaka",
+      "options": [
+        "An ba shi mulkin iska, aljanu, da tsuntsaye",
+        "An tashe shi da rai zuwa sama kuma an girmama shi",
+        "An yi masa barci na tsawon shekaru ɗari sannan aka tashe shi",
+        "An cece su tare da masu bi a cikin jirgin ruwa daga ambaliyar ruwa",
+        "An hukunta shi da shiga Wuta mai zafi, ba tare da wani amfani ba"
+      ],
+      "answer": "An hukunta shi da shiga Wuta mai zafi, ba tare da wani amfani ba"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

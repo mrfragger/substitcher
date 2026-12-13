@@ -1,0 +1,61 @@
+{
+  "title": "Umthandazo ovela ngaphakathi kwiNdlu yoBuzwilakhe",
+  "intro": "Zibone ungaphakathi kwibhotwe elinamandla apheleleyo, apho ukuchasa kuthetha ukuthuthunjiswa nokufa. Ujikelezwe bubutyebi, ukuzikhukhumeza, nokungakholelwa okuvulekileyo, umphefumlo omnye othembekileyo ubambelela ngokuqinileyo ngasese kwaye unesibindi sokucela ikhaya elingaphaya kobuqaqawuli behlabathi.",
+  "clues": [
+    "Bendihlala kanye endlwini yaloo mlawuli ungqongqo owayesithi uyinkosi ephezulu.",
+    "Ndabona imiqondiso eboniswa nguMusa, intliziyo yam yakholwa ngelixa ibhotwe laliphika.",
+    "Ndacela inceba ngosana olufunyenwe emlanjeni, ukuze intuthuzelo ifumaneke ngaloo mntwana.",
+    "Ndayilahla imfundiso yobuxoki eyayibhengezwa ngam, ndaza ndabambelela ku-Allah kuphela njengeNkosi yam.",
+    "Ndinyamezele ukuthuthunjiswa nokusongelwa endaweni yokulahla ukholo lwam.",
+    "Ndathandaza ndisithi: Nkosi yam, ndakhele indlu eParadesi kufutshane nawe, undisindise kubantu abangalunganga."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "Umfazi ka-Imran",
+        "Umfazi kaLut",
+        "Umfazi kaFaro (uAsiya)",
+        "Umfazi kaNuh",
+        "Umfazi ka-Abu Lahab"
+      ],
+      "answer": "Umfazi kaFaro (uAsiya)"
+    },
+    "trial": {
+      "label": "Ityala / Isiganeko",
+      "options": [
+        "Waphula iSabatha ngokuloba waza wohlwaywa",
+        "Uhlushwa ngenxa yokukholelwa ku-Allah ngelixa wayehlala kwibhotwe likaFaro",
+        "Ubutyebi obugciniweyo waza waginywa ngumhlaba",
+        "Wahlekisa ngokwakhiwa kweTyeya waza wafa",
+        "Wafuna itafile ebekwe ezulwini njengobungqina"
+      ],
+      "answer": "Uhlushwa ngenxa yokukholelwa ku-Allah ngelixa wayehlala kwibhotwe likaFaro"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "Ityeya yakhiwe phezu kwentaba",
+        "Indlu eParadesi yathandazelwa kufutshane noAllah",
+        "Umlilo wenze kwaphola kwaye kwaba noxolo",
+        "Itafile esasazekileyo ithunyelwe phantsi ivela ezulwini",
+        "Ithole legolide elinqulwa kungekho mntu"
+      ],
+      "answer": "Indlu eParadesi yathandazelwa kufutshane noAllah"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "Uqalekisiwe ngegama kwiSurah Al-Masad",
+        "Nditshonile elwandle kunye nomkhosi ondisukelayo",
+        "Uguqulwe ngenxa yokwaphula iSabatha",
+        "Umiselwe nguAllah njengomzekelo kubo bonke abakholwayo",
+        "Yaguqulwa yaba sisithixo esinqulwa ngaphandle kuka-Allah"
+      ],
+      "answer": "Umiselwe nguAllah njengomzekelo kubo bonke abakholwayo"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

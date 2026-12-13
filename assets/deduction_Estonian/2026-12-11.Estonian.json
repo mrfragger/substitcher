@@ -1,0 +1,61 @@
+{
+  "title": "Kannatlikkust mäletatakse halastusega",
+  "intro": "Lugematute ilmutuste kaudu edasi antud nimede seas särab üks tegelane vaikselt, ilma pika loo või dramaatilise vastasseisuta. Seda hinge, keda austatakse lühikese, kuid võimsa mainimisega koos teiste vankumatute teenijatega, mäletatakse pigem vastupidavuse ja õigluse kui imede või kuningriikide poolest. Ülesanne on paljastada identiteet, mis on säilitatud kannatlikkuses ja jumalikus halastuses.",
+  "clues": [
+    "Koraanis mainitakse mind vaid lühidalt, ilma pika ja detailse loota minu kohta.",
+    "Mind mäletatakse koos Ismaili ja Idrisega samas lõigus.",
+    "Mind kirjeldatakse kui ühte neist, kes olid kannatlikud ja vastupidavad.",
+    "Mind arvatakse Allahi õiglaste sulaste hulka.",
+    "Allah mainib, et mind võeti vastu Tema halastuse alla.",
+    "Minu nimi tähendab seda, kellel on osa või vastutus, ja mind tuntakse kui Dhul-Kifli."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Vastane Abu Lahab",
+        "Qarun, rikas ja hoopleja",
+        "Haman, ehitaja",
+        "Prohvet Dhul-Kifl",
+        "Namrud Türann"
+      ],
+      "answer": "Prohvet Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Armee juhtimine lahingus Taluti vastu",
+        "Kiideti kannatlikkuse ja õigluse eest koos teiste prohvetitega",
+        "Vaidlemine Ibrahimiga kuningavõimu, elu ja surma üle",
+        "Meres suure kala poolt alla neelamine",
+        "Kõrge torni ehitamine taeva poole vaatamiseks"
+      ],
+      "answer": "Kiideti kannatlikkuse ja õigluse eest koos kaasprohvetitega"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Elevantide armee Mekas",
+        "Magajate koobas",
+        "Meri lahknes Musa ees",
+        "Ibrahimile ettevalmistatud tuli",
+        "Mainitud koos Ismaili ja Idrisega"
+      ],
+      "answer": "Mainitud koos Ismaili ja Idrisega"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Neetud hukkuvate käte ja leegiga",
+        "Allahi halastusse vastu võetud õigete seas",
+        "Maa aaretega alla neelatud",
+        "Uppusid merre koos võõrustajatega",
+        "Hävitatud võimsa taevast tulnud plahvatuse poolt"
+      ],
+      "answer": "Allahi halastusse vastu võetud õigete seas"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

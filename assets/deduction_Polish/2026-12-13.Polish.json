@@ -1,0 +1,61 @@
+{
+  "title": "Płomień rozpalony dumą",
+  "intro": "Wyobraź sobie, że jesteś tak blisko światła objawienia, że ​​pokrewieństwo oferuje miejsce w pierwszym rzędzie, a zamiast tego wybierasz dumę i kpiny. To historia postaci, której bogactwo i status obiecywały ochronę, ale której wrogość wobec prawdy przypieczętowała los uwieczniony w krótkim, przenikliwym rozdziale.",
+  "clues": [
+    "Byłem najbliżej związany krwią z ostatnim Posłańcem, a mimo to stałem się jednym z jego najzacieklejszych wrogów.",
+    "Użyłem swoich rąk, języka i majątku, aby drwić, szkodzić i blokować wezwanie do Allaha.",
+    "Ostrzegano mnie, że ani moje bogactwo, ani to, co zarabiam, nigdy mnie nie uratuje.",
+    "Jestem sparowany w ruinie z moim małżonkiem, nosicielem drewna na opał, który podsycał wrogość.",
+    "Cała sura została mi objawiona, głosząc moją zgubę.",
+    "Znany jestem jako Ojciec Płomienia, przeznaczony do płonącego ognia."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utba ibn Rabi'ah",
+        "Umajja ibn Chalaf",
+        "Abu Dżahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Niesławny czyn",
+      "options": [
+        "Poprowadził armię ze słoniami przeciwko Kaabie",
+        "Pokłócił się z Ibrahimem o dawanie życia i śmierci",
+        "Uporczywie sprzeciwiał się, wyśmiewał i krzywdził Proroka Mahometa",
+        "Spał przez stulecia w jaskini, aby uniknąć prześladowań",
+        "Wykute w górach domy w Al-Hijr"
+      ],
+      "answer": "Uporczywie sprzeciwiał się, wyśmiewał i krzywdził Proroka Mahometa"
+    },
+    "location": {
+      "label": "Kluczowy element ruiny",
+      "options": [
+        "Złoty cielec, który ryczał",
+        "Szklany pałac z gładką podłogą",
+        "Lina ze skręconego włókna palmowego",
+        "Laska, która rozdzieliła morze",
+        "Arka zbudowana według boskiego nakazu"
+      ],
+      "answer": "Lina ze skręconego włókna palmowego"
+    },
+    "outcome": {
+      "label": "Boski wynik",
+      "options": [
+        "Otrzymał królestwo wiatru, dżinów i ptaków",
+        "Wskrzeszony żywy do niebios i uhonorowany",
+        "Uśpiony na sto lat, a potem wskrzeszony",
+        "Ocaleni z wierzącymi na pokładzie arki przed potopem",
+        "Skazany na wejście w płonący ogień, bez żadnego pożytku z bogactwa"
+      ],
+      "answer": "Skazany na wejście w płonący ogień, bez żadnego pożytku z bogactwa"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

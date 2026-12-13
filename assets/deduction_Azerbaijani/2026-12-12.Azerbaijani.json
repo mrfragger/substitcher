@@ -1,0 +1,61 @@
+{
+  "title": "Yağış gətirməyən külək",
+  "intro": "Möhtəşəm güc və qürur diyarında tənha bir səs tək olana ibadət etməyə çağırırdı. Güclü liderlər tərəfindən rədd edilən və istehza edilən bu fiqur, qara buludlar toplanarkən möhkəm dayandı - lakin bu buludlar mərhəmət daşımırdı, yalnız qəti bir sonluq gətirirdi.",
+  "clues": [
+    "Məni yalançı tanrılara ibadət edən qüdrətli və təkəbbürlü bir qövmə göndərdilər.",
+    "Mən qövmümü yalnız Allaha ibadət etməyə və Ondan bağışlanma diləməyə çağırdım.",
+    "Qövmüm məni lağa qoydu, axmaq və yalançı adlandırdı və dəlil tələb etdi.",
+    "Mən elan etdim ki, Allah mənim Şahidimdir və mən onların Ona şərik qoşduqlarından uzaqam.",
+    "Mən qövmümə Allahın izni olmadan mənə heç bir zərər toxuna bilməyəcəyini söylədim.",
+    "Mən və mənimlə birlikdə iman gətirənlər mərhəmətlə xilas olduq, şiddətli və qısır bir külək isə inkar edənləri məhv etdi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Əbu Ləhəb",
+        "Allahın qulu Xızır",
+        "İdris peyğəmbər",
+        "Peyğəmbər Əl-Yəsa",
+        "Hud peyğəmbər"
+      ],
+      "answer": "Hud peyğəmbər"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Böyük Daşqından sağ çıxmaq üçün gəminin tikilməsi",
+        "Dənizdə böyük bir balığın udması",
+        "Ad qövmünü yalnız Allaha ibadət etməyə və bütləri tərk etməyə çağırmaq",
+        "Bütləri sındırdığına görə oda atılmaq",
+        "Misirdə həbsdə olarkən yuxuları yozmaq"
+      ],
+      "answer": "Ad qövmünü yalnız Allaha ibadət etməyə və bütləri tərk etməyə çağırmaq"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Açıq-aydın bir əlamət olaraq göndərilən dişi dəvə",
+        "Yeddi gecə və səkkiz gün davam edən şiddətli, qısır külək",
+        "Qızıl zərgərlikdən düzəldilmiş buzov",
+        "Bişmiş gil daşları daşıyan quşlar",
+        "Bütün yer üzünü bürüyən bir sel"
+      ],
+      "answer": "Yeddi gecə və səkkiz gün davam edən şiddətli, qısır külək"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Mən və möminlər mərhəmətlə xilas olduq, xalqım isə kəsildi.",
+        "Şənbə gününü pozduğum üçün meymuna çevrildim",
+        "Sübh tezdən güclü bir partlayış məni bürüdü",
+        "Xəzinələrimlə birlikdə yer üzü tərəfindən uduldum",
+        "Mən ordumla birlikdə dənizdə boğuldum"
+      ],
+      "answer": "Mən və möminlər mərhəmətlə xilas olduq, xalqım isə məhv edildi."
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

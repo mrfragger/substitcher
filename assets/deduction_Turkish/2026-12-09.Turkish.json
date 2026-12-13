@@ -1,0 +1,61 @@
+{
+  "title": "İktidara Dönüşen Yarışma",
+  "intro": "Gücün sadakat ve gösteri talep ettiği kalabalık bir mahkeme salonunda duruyorsunuz. Önünüzde, iki taraf halka açık bir hesaplaşmaya hazırlanıyor; bir yanda kibirli bir hükümdarın otoritesi, diğer yanda ise yalnızca hakikatle donanmış yalnız bir Allah kulu. Etrafınızda, mahkemenin onurunu savunmak için çağrılan ünlü sanatçılar toplanıyor. Dikkatlice izleyin, çünkü tek bir anda yanılsama çökecek ve yerini kesinlik alacak.",
+  "clues": [
+    "Ülkemizde illüzyon alanındaki yeteneğimizle ünlüydük ve büyük bir yarışmaya çağrıldık.",
+    "Festival gününde buluşma konusunda anlaştık, böylece herkes gösterimizi izleyebilecekti.",
+    "İplerimizi ve sopalarımızı yere attık ve etraftakilerin gözleri önünde hızla hareket ediyor gibi göründüler.",
+    "Musa'nın çalışanlarının uydurduğumuz şeyleri nasıl yuttuklarını ve gerçeği nasıl ortaya çıkardıklarını izledik.",
+    "Bizler yere kapanarak Musa ve Harun'un Rabbine iman ettiğimizi ilan ettik.",
+    "Hükümdar tarafından ellerimizin ve ayaklarımızın kesilmesi ve palmiye gövdelerine çarmıha gerilmekle tehdit edildik, yine de metanetimizi koruduk."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Firavun'un Büyücüleri",
+        "Mağara Halkı",
+        "Fil Halkı",
+        "Ar-Rass Sakinleri",
+        "Ormanın Yoldaşları"
+      ],
+      "answer": "Firavun'un Büyücüleri"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "Kabe'yi yıkmak için fillerle yürüdüler.",
+        "Zulümden kaçmak için yüzyıllarca bir mağarada uyudu.",
+        "Önerilen tedbiri reddettiler ve depremde yıkıldılar.",
+        "Cennetten indirilmiş bir sofra düzeni talep etti, bunun kanıtı olarak.",
+        "Musa'ya büyücülükle meydan okuduktan sonra Allah'a iman etti."
+      ],
+      "answer": "Musa'ya büyücülükle meydan okuduktan sonra Allah'a iman etti."
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Bir mağara ve girişini koruyan bir köpek.",
+        "Allah'tan bir işaret olarak dişi deve.",
+        "Hareket ediyormuş gibi görünen ipler ve sopalar.",
+        "Ababil kuşları kil taşları taşıyor.",
+        "Cennetten gelen yiyeceklerle donatılmış bir sofra."
+      ],
+      "answer": "Hareket ediyormuş gibi görünen ipler ve sopalar."
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Çarmıha gerilme tehditlerine inandı ve sabırla katlandı.",
+        "Nesiller boyu sürecek bir işaret olarak uyumaya mahkum edildiler.",
+        "Şabat gününü ihlal ettiğimiz için maymuna dönüştürüldük.",
+        "Müminleri kovalarken denizde boğuldular.",
+        "Gökyüzünden gelen müthiş bir patlamayla yok edildiler."
+      ],
+      "answer": "Çarmıha gerilme tehditlerine inandı ve sabırla katlandı."
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

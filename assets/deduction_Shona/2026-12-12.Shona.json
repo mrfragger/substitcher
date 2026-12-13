@@ -1,0 +1,61 @@
+{
+  "title": "Mhepo Isina Kuunza Mvura",
+  "intro": "Munyika ine simba guru uye kuzvikudza kwakavezwa, inzwi rimwe chete raidaidzira kunamatwa kweMumwe chete. Akarambwa uye asekwa nevatungamiriri vane simba, munhu uyu akamira akasimba apo makore matema akaungana - asi makore iwayo haana tsitsi, asi mugumo chaiwo.",
+  "clues": [
+    "Ndakatumwa kuvanhu vane simba uye vanozvikudza vainamata vamwari venhema.",
+    "Ndakadana vanhu vangu kuti vanamate Allah chete uye kuti vakumbire ruregerero kubva kwaari.",
+    "Vanhu vangu vakandiseka, vachinditi benzi uye murevi wenhema, uye vachida humbowo hwangu.",
+    "Ndakazivisa kuti Allah ndiye Chapupu changu uye handina chandinosanganisa nacho navo.",
+    "Ndakaudza vanhu vangu kuti hapana chakaipa chingandibata kunze kwekunge Allah abvumira.",
+    "Ini neavo vakatenda pamwe chete neni takaponeswa netsitsi, asi mhepo ine simba isingabereki yakaparadza vairamba."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, Muranda waAllah",
+        "Muprofita Idris",
+        "Muporofita Al-Yasa'",
+        "Muporofita Hud"
+      ],
+      "answer": "Muporofita Hud"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Kuvaka Areka kuti ipone paMafashamo Makuru",
+        "Kumedzwa nehove huru mugungwa",
+        "Kudana vanhu ve'Ad kuti vanamate Allah chete uye vasiye zvifananidzo",
+        "Kukandwa mumoto nekuda kwekuputsa zvifananidzo",
+        "Kududzira hope ari mujeri muIjipita"
+      ],
+      "answer": "Kudana vanhu ve'Ad kuti vanamate Allah chete uye vasiye zvifananidzo"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Ngamera hadzi yakatumirwa sechiratidzo chakajeka",
+        "Mhepo ine simba isingabereki kwehusiku hunomwe nemazuva masere",
+        "Mhuru yakagadzirwa nezvishongo zvegoridhe",
+        "Shiri dzakatakura matombo evhu rakabikwa",
+        "Mafashamo akafukidza nyika yese"
+      ],
+      "answer": "Mhepo ine simba isingabereki kwehusiku hunomwe nemazuva masere"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Ini nevatendi takaponeswa netsitsi asi vanhu vangu vakaparadzwa",
+        "Ndakaitwa tsoko nekuda kwekutyora Sabata",
+        "Ndakabatwa nekuputika kukuru mangwanani-ngwanani",
+        "Ndakamedzwa nenyika nepfuma yangu",
+        "Ndakanyura mugungwa pamwe chete neuto rangu"
+      ],
+      "answer": "Ini nevatendi takaponeswa netsitsi asi vanhu vangu vakaparadzwa"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

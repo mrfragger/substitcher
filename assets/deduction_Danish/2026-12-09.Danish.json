@@ -1,0 +1,61 @@
+{
+  "title": "Konkurrencen der endte i overbevisning",
+  "intro": "Du står i en overfyldt retssal, hvor magt kræver loyalitet og skuespil. Foran dig forbereder to sider sig på et offentligt opgør – på den ene side en pralende herskers autoritet, på den anden side en ensom Allahs tjener, kun bevæbnet med sandhed. Omkring dig samles berømte kunstnere, indkaldt til at forsvare hoffets ære. Hold nøje øje, for i et øjeblik vil illusionen bryde sammen, og visheden vil tage dens plads.",
+  "clues": [
+    "Vi var berømte i vores land for vores evner inden for illusion og blev indkaldt til en stor konkurrence.",
+    "Vi aftalte et møde på en festivaldag, så alle kunne se vores opvisning.",
+    "Vi kastede vores reb og stave ned, og de bevægede sig tilsyneladende hurtigt for øjnene af tilskuerne.",
+    "Vi så til, mens Musas personale slugte det, vi havde fabrikeret, og afslørede sandheden.",
+    "Vi faldt ned i udmattelse og erklærede tro på Musa's og Haruns Herre.",
+    "Vi blev truet af herskeren med at hugge hænder og fødder af og korsfæste os på palmestammer, men vi forblev standhaftige."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Faraos magikere",
+        "Folkene i hulen",
+        "Elefantens folk",
+        "Ar-Rass' beboere",
+        "Skovens ledsagere"
+      ],
+      "answer": "Faraos magikere"
+    },
+    "trial": {
+      "label": "Prøve/begivenhed",
+      "options": [
+        "Marcherede med elefanter for at ødelægge Kaabaen",
+        "Sov i en hule i århundreder for at undslippe forfølgelse",
+        "Afviste forslaget og blev ødelagt af jordskælv",
+        "Krævede et borddækning fra himlen som bevis",
+        "Udfordrede Musa med trolddom og troede derefter på Allah"
+      ],
+      "answer": "Udfordrede Musa med trolddom og troede derefter på Allah"
+    },
+    "location": {
+      "label": "Nøgleelement",
+      "options": [
+        "En hule og en hund, der bevogter dens indgang",
+        "En hunkamel som et tegn fra Allah",
+        "Reb og stave, der så ud til at bevæge sig",
+        "Ababils fugle, der bærer lersten",
+        "Et bord dækket med mad fra himlen"
+      ],
+      "answer": "Reb og stave, der så ud til at bevæge sig"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Troede på og udholdt trusler om korsfæstelse med tålmodighed",
+        "Blev skabt til at sove som et tegn i generationer",
+        "Blev forvandlet til aber for at bryde sabbatten",
+        "Druknede i havet, mens de forfulgte de troende",
+        "Blev ødelagt af et voldsomt vindstød fra himlen"
+      ],
+      "answer": "Troede på og udholdt trusler om korsfæstelse med tålmodighed"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

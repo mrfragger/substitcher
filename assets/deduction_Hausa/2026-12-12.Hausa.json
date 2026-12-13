@@ -1,0 +1,61 @@
+{
+  "title": "Iskar Da Ba Ta Dauke Da Ruwan Sama Ba",
+  "intro": "A cikin ƙasar da take da ƙarfi da girman kai, wata murya kaɗai ta yi kira ga bauta wa Mutum ɗaya shi kaɗai. Shugabanni masu ƙarfi sun ƙi shi kuma sun yi masa ba'a, wannan mutum ya tsaya cak yayin da gajimare masu duhu suka taru - amma waɗannan gajimare ba su da tausayi, sai dai ƙarshen da aka yanke.",
+  "clues": [
+    "An aika ni zuwa ga mutane masu ƙarfi da girman kai waɗanda ke bauta wa allolin ƙarya.",
+    "Na kira mutanena su bauta wa Allah shi kaɗai kuma su nemi gafara daga gare Shi.",
+    "Mutanena suna yi mini ba'a, suna kiran ni wawa kuma maƙaryaci, kuma suna neman hujjata.",
+    "Na bayyana cewa Allah shine shaidata kuma na barranta daga abin da suke yi masa tarayya da shi.",
+    "Na gaya wa mutanena cewa babu wata cuta da za ta iya taɓa ni sai da izinin Allah.",
+    "Ni da waɗanda suka yi imani tare da ni an cece su ta wurin rahama, yayin da iska mai ƙarfi ta lalata masu ƙarya."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wanene Ni?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, Bawan Allah",
+        "Annabi Idris",
+        "Annabi Al-Yasa'",
+        "Annabi Hud"
+      ],
+      "answer": "Annabi Hud"
+    },
+    "trial": {
+      "label": "Gwaji/Taron",
+      "options": [
+        "Gina Jirgin Ruwa don tsira daga Babban Ambaliyar Ruwa",
+        "Babban kifi a cikin teku ya haɗiye shi",
+        "Kiran mutanen Ad da su bauta wa Allah shi kaɗai su kuma bar gumaka",
+        "Ana jefa shi cikin wuta don karya gumaka",
+        "Fassarar mafarkai yayin da ake tsare da su a Masar"
+      ],
+      "answer": "Kiran mutanen Ad da su bauta wa Allah shi kaɗai su kuma bar gumaka"
+    },
+    "location": {
+      "label": "Babban Sinadari",
+      "options": [
+        "Raƙumi da aka aika a matsayin alama bayyananna",
+        "Iska mai ƙarfi da babu ruwa na tsawon dare bakwai da kwana takwas",
+        "Ɗan maraƙi da aka ƙera da kayan ado na zinariya",
+        "Tsuntsaye suna ɗauke da duwatsu na yumbu da aka gasa",
+        "Ambaliyar ruwa ta mamaye duniya duka"
+      ],
+      "answer": "Iska mai ƙarfi da babu ruwa na tsawon dare bakwai da kwana takwas"
+    },
+    "outcome": {
+      "label": "Sakamako",
+      "options": [
+        "Ni da muminai an cece su ta hanyar rahama yayin da aka yanke mutanena",
+        "An mayar da ni birrai saboda karya dokar Asabar",
+        "An yi mini wani babban buguwa da asubahi, sai na ji ƙara mai ƙarfi ta kama ni",
+        "Ƙasa ta haɗiye ni da taskokina",
+        "An nutsar da ni cikin teku tare da rundunar sojoji na"
+      ],
+      "answer": "Ni da muminai an cece su ta hanyar rahama yayin da aka yanke mutanena"
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

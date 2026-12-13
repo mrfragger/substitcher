@@ -1,0 +1,61 @@
+{
+  "title": "Ang Paligsahan na Nauwi sa Paniniwala",
+  "intro": "Nakatayo ka sa isang masikip na korte kung saan ang kapangyarihan ay humihingi ng katapatan at palabas. Sa harap mo, dalawang panig ang naghahanda para sa isang pampublikong paghaharap — sa isang panig, ang awtoridad ng isang mayabang na pinuno, sa kabilang panig, isang nag-iisang lingkod ni Allah na armado lamang ng katotohanan. Sa paligid mo ay nagtitipon ang mga bantog na tagapagtanghal, na tinawag upang ipagtanggol ang karangalan ng korte. Manood nang mabuti, dahil sa isang sandali, ang ilusyon ay babagsak at ang katiyakan ang papalit dito.",
+  "clues": [
+    "Kilala kami sa aming lupain dahil sa aming husay sa ilusyon at tinawag kami para sa isang malaking paligsahan.",
+    "Napagkasunduan namin ang isang pagpupulong sa isang araw ng kapistahan, para masaksihan ng lahat ng tao ang aming pagtatanghal.",
+    "Ibinaba namin ang aming mga lubid at tungkod, at tila mabilis ang mga ito na gumalaw sa paningin ng mga nanonood.",
+    "Pinanood namin habang nilalamon ng tungkod ni Musa ang aming mga gawa-gawa, na naglalantad sa katotohanan.",
+    "Nagpatirapa kami at ipinahayag ang paniniwala sa Panginoon nina Musa at Harun.",
+    "Pinagbantaan kami ng pinuno ng paghiwa sa mga kamay at paa at pagpapako sa krus sa mga puno ng palma, ngunit nanatili kaming matatag."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Sino Ako?",
+      "options": [
+        "Ang mga Salamangkero ng Paraon",
+        "Ang mga Tao ng Kweba",
+        "Ang mga Tao ng Elepante",
+        "Ang mga Naninirahan sa Ar-Rass",
+        "Ang mga Kasamahan ng Kagubatan"
+      ],
+      "answer": "Ang mga Salamangkero ng Paraon"
+    },
+    "trial": {
+      "label": "Pagsubok/Kaganapan",
+      "options": [
+        "Nagmartsa kasama ang mga elepante upang sirain ang Kaaba",
+        "Natulog sa isang kuweba nang maraming siglo upang makatakas sa pag-uusig",
+        "Tinanggihan ang panukala at nawasak ng lindol",
+        "Humingi ng mesa na inihanda mula sa langit bilang patunay",
+        "Hinamon si Musa ng pangkukulam pagkatapos ay naniwala kay Allah"
+      ],
+      "answer": "Hinamon si Musa ng pangkukulam pagkatapos ay naniwala kay Allah"
+    },
+    "location": {
+      "label": "Pangunahing Elemento",
+      "options": [
+        "Isang kweba at isang aso na nagbabantay sa pasukan nito",
+        "Isang babaeng kamelyo bilang isang tanda mula kay Allah",
+        "Mga lubid at tungkod na tila gumagalaw",
+        "Mga ibon ni Ababil na may dalang mga batong luwad",
+        "Isang mesa na puno ng pagkaing galing sa langit"
+      ],
+      "answer": "Mga lubid at tungkod na tila gumagalaw"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Naniwala at nagtiis ng mga banta ng pagpapako sa krus nang may pagtitiis",
+        "Pinatulog bilang tanda sa mga henerasyon",
+        "Ginawang mga unggoy dahil sa paglabag sa Sabbath",
+        "Nalunod sa dagat habang hinahabol ang mga mananampalataya",
+        "Nawasak ng isang malakas na pagsabog mula sa langit"
+      ],
+      "answer": "Naniwala at nagtiis ng mga banta ng pagpapako sa krus nang may pagtitiis"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

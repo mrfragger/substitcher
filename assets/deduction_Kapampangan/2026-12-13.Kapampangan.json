@@ -1,0 +1,61 @@
+{
+  "title": "Ing api a sinlag ning kayabangan",
+  "intro": "Isipan mu na malapit ka keng sulu ning kapahayagan na ing kamag-anak mag-alok yang luklukan keng mumunang pila, pero pilinan me ing kayabangan ampo ing pamaglibak. Iti ing istorya ning metung a tau a ing kayang pibandian at katayuan mangaku yang proteksyun, dapot ing kayang pamakipaglaban king katutwan tinatakan ne ing kapalaran a e mamamate king metung a makuyad, makatusok a kapitulu.",
+  "clues": [
+    "Aku ing pekamalapit a maki kaugnayan king tauling Sugo, oneng meging metung ku kareng pekamasikan a kalaban.",
+    "ginamit ku la reng gamat ku, dila ku, ampo ing pibandian ku para magmura, manakit, ampo mag-block keng pamanyaus kang Allah.",
+    "Mibabala kanaku king e ra ku aligtas ding pibandian ku o ding sablang bage a kinua ku.",
+    "mekapares ku keng kasiran keng asawa ku, ing magdalang dutung a magsilbing pamipatepate.",
+    "Metung a mabilug a Surah ing mibulalag tungkul kanaku, a magsalitang mate ku kareng gamat ku.",
+    "Kilala ku bilang Ibpa ning Api, makatalaga para keng milalablab a Api."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ninu Aku?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayyah ibn Khalaf",
+        "Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Notorious Deed",
+      "options": [
+        "menimuna yang army a maki elepante laban keng kaaba",
+        "makipagdebate ya kang ibrahim tungkul keng pamamie bie ampo kamatayan",
+        "alang patugut yang lalaban, linait, ampo linabag keng propetang muhammad",
+        "matudtud ya keng kueba kilub ning dakal a siglu para makatakas keng pamaglupig",
+        "Meukit lang bale keng bunduk keng Al-Hijr"
+      ],
+      "answer": "alang patugut yang lalaban, linait, ampo linabag keng propetang muhammad"
+    },
+    "location": {
+      "label": "Key element ning pangasira",
+      "options": [
+        "Metung a gintung baka a mibaba",
+        "metung a palasyung salamin a maki makinis a sapin",
+        "metung a lubid a gawa keng palma a makabalut",
+        "metung a tungkud a mekapaglawe keng dagat",
+        "Metung a daung a mitalakad lalam ning banal a turu"
+      ],
+      "answer": "metung a lubid a gawa keng palma a makabalut"
+    },
+    "outcome": {
+      "label": "Divinung Bunga",
+      "options": [
+        "mirinan yang kayarian ning angin, jinn, ampo ayup",
+        "Mitalakad yang mabie king banua at miparangal",
+        "Metudtud ya kilub ning dinalan a banua kaybat sinubling mebie",
+        "Miligtas kareng talasalpantaya a makasake keng daung ibat keng albug",
+        "Miparusan yang lungub keng milalablab a api, alang pibandian a alang pakinabang"
+      ],
+      "answer": "Miparusan yang lungub keng milalablab a api, alang pibandian a alang pakinabang"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

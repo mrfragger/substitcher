@@ -1,0 +1,61 @@
+{
+  "title": "La Konkurso Kiu Turniĝis al Konvinkiĝo",
+  "intro": "Vi staras en plena kortego, kie potenco postulas lojalecon kaj spektaklon. Antaŭ vi, du flankoj prepariĝas por publika konflikto — unuflanke, la aŭtoritato de fanfarona reganto, aliflanke, sola servisto de Alaho armita nur per vero. Ĉirkaŭ vi kolektiĝas famaj artistoj, alvokitaj por defendi la honoron de la kortego. Observu atente, ĉar en ununura momento, iluzio kolapsos kaj certeco anstataŭos ĝin.",
+  "clues": [
+    "Ni estis famaj en nia lando pro nia lerteco en iluzio kaj estis alvokitaj por granda konkurso.",
+    "Ni konsentis pri kunveno je festivala tago, por ke ĉiuj homoj povu atesti nian prezentaĵon.",
+    "Ni ĵetis niajn ŝnurojn kaj bastonojn, kaj ili ŝajnis moviĝi rapide antaŭ la okuloj de la ĉeestantoj.",
+    "Ni rigardis, kiel la stabo de Musa englutis tion, kion ni fabrikis, malkaŝante la veron.",
+    "Ni falis teren kaj deklaris kredon je la Sinjoro de Moise kaj Harun.",
+    "La reganto minacis nin per tranĉado de manoj kaj piedoj kaj krucumado sur palmotrunkoj, tamen ni restis firmaj."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kiu Mi Estas?",
+      "options": [
+        "La Magiistoj de Faraono",
+        "La Homoj de la Kaverno",
+        "La Popolo de la Elefanto",
+        "La loĝantoj de Ar-Rass",
+        "La Kunuloj de la Arbaro"
+      ],
+      "answer": "La Magiistoj de Faraono"
+    },
+    "trial": {
+      "label": "Testo/Okazaĵo",
+      "options": [
+        "Marŝis kun elefantoj por detrui la Kaaba-on",
+        "Dormis en kaverno dum jarcentoj por eviti persekuton",
+        "Malakceptis la mezuron kaj estis detruitaj per tertremo",
+        "Postulis tablon kovritan el la ĉielo kiel pruvon",
+        "Defiis Moseon per sorĉado kaj poste kredis je Alaho"
+      ],
+      "answer": "Defiis Moseon per sorĉado kaj poste kredis je Alaho"
+    },
+    "location": {
+      "label": "Ŝlosila Elemento",
+      "options": [
+        "Kaverno kaj hundo gardanta ĝian enirejon",
+        "Kamelo kiel signo de Alaho",
+        "Ŝnuroj kaj bastonoj kiuj ŝajnis moviĝi",
+        "Birdoj de Ababil portantaj ŝtonojn el argilo",
+        "Tablo kovrita per manĝaĵoj el la ĉielo"
+      ],
+      "answer": "Ŝnuroj kaj bastonoj kiuj ŝajnis moviĝi"
+    },
+    "outcome": {
+      "label": "Rezulto",
+      "options": [
+        "Kredis kaj eltenis minacojn de krucumo kun pacienco",
+        "Estis igitaj dormi kiel signo por generacioj",
+        "Estis transformitaj en simiojn pro rompado de la Ŝabato",
+        "Dronis en la maro dum persekutado de la kredantoj",
+        "Estis detruitaj de potenca eksplodo el la ĉielo"
+      ],
+      "answer": "Kredis kaj eltenis minacojn de krucumo kun pacienco"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

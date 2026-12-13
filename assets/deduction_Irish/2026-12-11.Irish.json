@@ -1,0 +1,61 @@
+{
+  "title": "An Foighne a Cuimhnítear i dTrócaire",
+  "intro": "I measc na n-ainmneacha gan áireamh a iompraítear trí nochtadh, lonraíonn figiúr amháin go ciúin gan scéal fada ná aghaidh dhrámatúil. Nuair a luaitear an t-anam seo go hachomair ach go cumhachtach in éineacht le seirbhísigh dhílse eile, cuimhnítear air as seasmhacht agus fíréantacht seachas míorúiltí nó ríochtaí. Is é an tasc céannacht a nochtadh atá caomhnaithe i bhfoighne agus i dtrócaire dhiaga.",
+  "clues": [
+    "Ní luaitear mé sa Choran ach go hachomair, gan scéal fada mionsonraithe fúm.",
+    "Cuimhnítear orm in éineacht le Ismail agus Idris sa sliocht céanna.",
+    "Déantar cur síos orm mar dhuine de na daoine a bhí foighneach agus seasmhach.",
+    "Táim san áireamh i measc seirbhísigh fíréanta Allah.",
+    "Luann Allah gur ligeadh isteach ina thrócaire mé.",
+    "Ciallaíonn m'ainm an té a bhfuil cuid nó freagracht air, agus tugtar Dhul-Kifl orm."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Abu Lahab an Comhraic",
+        "Qarun an Saibhir Mhaslach",
+        "Haman an Tógálaí",
+        "Fáidh Dhul-Kifl",
+        "Namrud an Tíoránach"
+      ],
+      "answer": "Fáidh Dhul-Kifl"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Ag treorú arm i gcoinne Talut sa chath",
+        "Moladh as foighne agus fíréantacht in éineacht le fáithe eile",
+        "Ag argóint le hIbrahim faoi ríogacht agus faoi bheatha agus bás",
+        "Á shlogadh ag iasc mór sa bhfarraige",
+        "Ag tógáil túir ard le breathnú ar neamh"
+      ],
+      "answer": "Moladh as foighne agus fíréantacht in éineacht le fáithe eile"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "Arm na n-eilifintí ag Mecca",
+        "Uaimh na gcodladh",
+        "Scaoil an fharraige do Mhúsa",
+        "An tine ullmhaithe d'Ibrahim",
+        "Luaitear in éineacht le Ismail agus Idris"
+      ],
+      "answer": "Luaitear in éineacht le Ismail agus Idris"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Mallacht le lámha agus lasair ag dul in éag",
+        "Ligthe isteach i dtrócaire Allah i measc na bhfíréan",
+        "Slogtha ag an talamh le seoda",
+        "Báite sa bhfarraige le hóstach",
+        "Scriosta ag pléascadh mór ón spéir"
+      ],
+      "answer": "Ligthe isteach i dtrócaire Allah i measc na bhfíréan"
+    }
+  },
+  "verseRef": "21:85",
+  "arabic": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّۭ مِّنَ ٱلصَّـٰبِرِينَ",
+  "verse": "And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient. (21:85)"
+}

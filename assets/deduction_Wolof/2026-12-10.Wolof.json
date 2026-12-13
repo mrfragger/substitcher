@@ -1,0 +1,61 @@
+{
+  "title": "Vallée de deux jardins",
+  "intro": "Xalaatal sudoon danga dugg ci vale bu bari ay xéewal ci bépp wet, fu dundin di wal te du am benn jafe-jafe, te ngërëm rek lañuy laaj. Lii dafay nettali jaar-jaaru askan wu am xaalis, ñu jox leen ñaari jardin yu naat ngir wane ni Yàlla baaxe leen, waaye ñu natt ko ndax ñàkka ngërëm ak dellu ginaaw.",
+  "clues": [
+    "Nun askan wi lañu jox firnde bu leer ci sunu dëkkuwaay.",
+    "Nu dëkkoon ci diggante ñaari jardin, benn ci sunu ndeyjoor, beneen ci sunu càmmoñ.",
+    "Wax na ñu lekk ci ndigalu sunu Boroom te sant ko.",
+    "Nu barkeel ci réew mu baax ak Boroom buy Baale.",
+    "Nu dellu ginaaw, ñu yónnee mbënd mi ci barage bi.",
+    "Nu wecci sunu ñaari jardin yi ak jardini meññeef yu wex, tamarisk ak garabi lote yu néew doole."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Man Kan laa?",
+      "options": [
+        "waa Yunus",
+        "Waa Tuuba",
+        "Sahaba Ar-Rass",
+        "Waa Saba",
+        "Waa Madyan"
+      ],
+      "answer": "Waa Saba"
+    },
+    "trial": {
+      "label": "Jàngat / Xew-xew",
+      "options": [
+        "Suuf suy yëngu bu am doole bi nu jàpp ci fajar",
+        "Dënd ak dënd bu metti bi nu ñàkk dundu ci sunuy kër",
+        "Dafay féey ci géej gi, di topp gëmkat yi",
+        "Xeer yuñ defaree ban buñ lakk dañu nu wàcci",
+        "Mbëndu barab bi dafa yónnee ginaaw bimu wëlbatiku"
+      ],
+      "answer": "Mbëndu barab bi dafa yónnee ginaaw bimu wëlbatiku"
+    },
+    "location": {
+      "label": "Ëlëm bu am solo",
+      "options": [
+        "Ñaari jardin yi ci ndeyjoor ak cammoy",
+        "Ark dénk buñu tabax ci ndigalu Yàlla",
+        "Ponk yu kawe yu amul fenn ci réew mi",
+        "Naat bu wurus buy yuuxu",
+        "Kër yuñ yatt ci tundu yi"
+      ],
+      "answer": "Ñaari jardin yi ci ndeyjoor ak cammoy"
+    },
+    "outcome": {
+      "label": "Njureef",
+      "options": [
+        "Dañu soppi nu nekk ay maymu ndax dañu sàggane bisu noflaay bi",
+        "Nu mucc ci xaaju géej gi",
+        "Sunuy jardin ñu ngi ko wecci ak ay meññeef yu wex, tamarisk ak garabi lote yu néew",
+        "Ay picc yu bari sànni sunuy xeer",
+        "Dañu nu nelawal ci lëmu doj ay at yu bari"
+      ],
+      "answer": "Sunuy jardin ñu ngi ko wecci ak ay meññeef yu wex, tamarisk ak garabi lote yu néew"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

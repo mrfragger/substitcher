@@ -1,0 +1,61 @@
+{
+  "title": "Ishonchga aylangan musobaqa",
+  "intro": "Siz hokimiyat sadoqat va tomoshani talab qiladigan gavjum sudda turibsiz. Oldingizda ikki tomon ommaviy to'qnashuvga tayyorgarlik ko'rmoqda — bir tomonda maqtanchoq hukmdorning hokimiyati, ikkinchi tomonda esa faqat haqiqat bilan qurollangan Allohning yolg'iz xizmatkori. Atrofingizda sud sharafini himoya qilish uchun chaqirilgan taniqli ijrochilar to'planmoqda. Diqqat bilan kuzatib boring, chunki bir lahzada xayol barbod bo'ladi va aniqlik uning o'rnini egallaydi.",
+  "clues": [
+    "Biz o'z yurtimizda illyuziya mahoratimiz bilan mashhur edik va katta musobaqaga chaqirildik.",
+    "Biz festival kuni uchrashuvga kelishib oldik, toki barcha odamlar bizning namoyishimizni ko'rishlari mumkin bo'lsin.",
+    "Biz arqonlarimiz va tayoqlarimizni tashladik va ular tomoshabinlarning ko'zi oldida tez harakatlanayotgandek tuyuldi.",
+    "Biz Musoning tayog'i biz to'qib chiqargan narsani yutib yuborganini va haqiqatni fosh qilganini kuzatdik.",
+    "Biz sajda qildik va Muso va Horunning Parvardigoriga iymon keltirdik.",
+    "Hukmdor bizni qo'l-oyoqlarimizni kesish va kaftlarimizga xochga mixlash bilan qo'rqitdi, ammo biz sobit qoldik."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Fir'avnning sehrgarlari",
+        "G'or ahli",
+        "Fil xalqi",
+        "Ar-Rass aholisi",
+        "O'rmon egalari"
+      ],
+      "answer": "Fir'avnning sehrgarlari"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Ka'bani vayron qilish uchun fillar bilan yurish qildi",
+        "Ta'qiblardan qochish uchun asrlar davomida g'orda uxlagan",
+        "O'lchovni rad etdi va zilzila natijasida vayron bo'ldi",
+        "Dalil sifatida osmondan dasturxon yozilishini talab qildi",
+        "Musoga sehr bilan qarshi chiqdi va keyin Allohga ishondi"
+      ],
+      "answer": "Musoga sehr bilan qarshi chiqdi va keyin Allohga ishondi"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "G'or va uning kirish qismini qo'riqlayotgan it",
+        "Allohdan oyat-mo''jiza sifatida urg'ochi tuya",
+        "Harakatlanayotganday tuyulgan arqonlar va tayoqlar",
+        "Loydan tosh ko'tarib yurgan Ababil qushlari",
+        "Jannatdan tushgan taomlar bilan bezatilgan dasturxon"
+      ],
+      "answer": "Harakatlanayotganday tuyulgan arqonlar va tayoqlar"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Sabr bilan xochga mixlash tahdidlariga ishongan va ularga chidagan",
+        "Avlodlar uchun belgi sifatida uxlash uchun yaratilgan",
+        "Shabbat kunini buzganliklari uchun maymunlarga aylantirildilar",
+        "Mo'minlarni ta'qib qilayotganlarida dengizda g'arq bo'lishdi",
+        "Osmondan kuchli portlash bilan vayron qilindi"
+      ],
+      "answer": "Sabr bilan xochga mixlash tahdidlariga ishongan va ularga chidagan"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

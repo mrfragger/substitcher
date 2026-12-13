@@ -1,0 +1,61 @@
+{
+  "title": "Tekmovanje, ki se je sprevrglo v obsodbo",
+  "intro": "Stojiš na prenatrpanem dvoru, kjer moč zahteva zvestobo in spektakel. Pred tabo se dve strani pripravljata na javni obračun – na eni strani avtoriteta bahavega vladarja, na drugi pa osamljeni Alahov služabnik, oborožen le z resnico. Okoli tebe se zbirajo slavni izvajalci, poklicani, da branijo čast dvora. Pozorno opazuj, kajti v trenutku se bo iluzija zrušila in na njeno mesto bo prišla gotovost.",
+  "clues": [
+    "V naši deželi smo bili znani po svoji spretnosti v iluziji in poklicani smo bili na veliko tekmovanje.",
+    "Dogovorili smo se za srečanje na dan festivala, da bi si vsi lahko ogledali našo predstavo.",
+    "Vrgli smo dol vrvi in ​​palice in zdelo se je, da se hitro premikajo pred očmi opazovalcev.",
+    "Gledali smo, kako je Musajevo osebje pogoltnilo, kar smo si izmislili, in razkrilo resnico.",
+    "Padli smo na tla in izjavili vero v Gospodarja Muse in Haruna.",
+    "Vladar nam je grozil z odsekavanjem rok in nog ter križanjem na palmovih deblih, vendar smo ostali neomajni."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Faraonovi čarovniki",
+        "Ljudje iz jame",
+        "Ljudje slona",
+        "Prebivalci Ar-Rass-a",
+        "Gozdni tovariši"
+      ],
+      "answer": "Faraonovi čarovniki"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "S sloni so korakali, da bi uničili Kaabo",
+        "Stoletja spal v jami, da bi se izognil preganjanju",
+        "Zavrnili so ukrep in jih je uničil potres.",
+        "Zahteval je mizo, pogrnjeno z neba, kot dokaz",
+        "Izzval je Musa s čarovništvom, nato pa je verjel v Alaha"
+      ],
+      "answer": "Izzval je Musa s čarovništvom, nato pa je verjel v Alaha"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Jama in pes, ki varuje njen vhod",
+        "Kamela kot znamenje od Alaha",
+        "Vrvi in ​​palice, ki so se zdele premikajoče",
+        "Ptice iz Ababila, ki nosijo glinene kamne",
+        "Miza, pogrnjena z nebeško hrano"
+      ],
+      "answer": "Vrvi in ​​palice, ki so se zdele premikajoče"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Verjel in potrpežljivo prenašal grožnje s križanjem",
+        "So bili uspavani kot znak za generacije",
+        "Spremenili so se v opice zaradi kršenja sobote",
+        "Utopili so se v morju, medtem ko so zasledovali vernike",
+        "Uničila jih je mogočna eksplozija z neba"
+      ],
+      "answer": "Verjel in potrpežljivo prenašal grožnje s križanjem"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

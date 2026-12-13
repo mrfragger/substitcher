@@ -1,0 +1,61 @@
+{
+  "title": "An Lasair Lastha ag Bród",
+  "intro": "Samhlaigh a bheith chomh gar do sholas an nochta gur thairg gaol suíochán sa chéad ró duit, ach bród agus magadh a roghnú ina ionad. Seo scéal faoi dhuine a raibh a shaibhreas agus a stádas ag gealladh cosaint, ach a raibh a naimhdeas i leith na fírinne ina chúis le cinniúint a cuireadh i gcaibidil ghearr, ghéar.",
+  "clues": [
+    "Ba mise ar dhuine de na naisc fola is dlúithe leis an Teachtaire deiridh, ach fós féin, ba naimhde ba fíochmhaire mé.",
+    "D'úsáid mé mo lámha, mo theanga, agus mo shaibhreas chun magadh a dhéanamh faoin nglao ar Allah, chun dochar a dhéanamh dó, agus chun é a bhac.",
+    "Tugadh rabhadh dom nach sábhálfadh mo shaibhreas ná an méid a thuill mé mé choíche.",
+    "Táim péireáilte i bhfothrach le mo chéile, iompróir an adhmaid tine a chuir breosla le naimhdeas.",
+    "Nochtadh Surah iomlán fúm, ag dearbhú go raibh an bás i mo lámha.",
+    "Is aithne dom mar Athair na Lasrach, atá i ndán do Thine lasrach."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayyah ibn Khalaf",
+        "Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Gníomhas Clúiteach",
+      "options": [
+        "Threoraigh arm le heilifintí i gcoinne an Kaaba",
+        "Díospóireacht le Ibrahim faoi bheatha agus bás a thabhairt",
+        "Ag cur i gcoinne, ag magadh faoi, agus ag déanamh dochair don Fháidh Muhammad go leanúnach",
+        "Chodail i bpluais ar feadh na gcéadta bliain chun éalú ó ghéarleanúint",
+        "Tithe snoite sna sléibhte ag Al-Hijr"
+      ],
+      "answer": "Ag cur i gcoinne, ag magadh faoi, agus ag déanamh dochair don Fháidh Muhammad go leanúnach"
+    },
+    "location": {
+      "label": "Príomhghné den Fhothrach",
+      "options": [
+        "Lao órga a bhí ag gol",
+        "Pálás gloine le hurlár réidh",
+        "Rópa de shnáithín pailme casta",
+        "Foireann a scar an fharraige",
+        "Áirc a tógadh faoi threoir dhiaga"
+      ],
+      "answer": "Rópa de shnáithín pailme casta"
+    },
+    "outcome": {
+      "label": "Toradh Diaga",
+      "options": [
+        "Bronnadh ríocht gaoithe, jinn agus éan orthu",
+        "Ardaithe beo go dtí na flaithis agus onóir tugtha dóibh",
+        "Déanta chun codlata ar feadh céad bliain agus ansin aiséirí",
+        "Sábháilte leis na creidmhigh ar bord na háirce ón tuile",
+        "Daoradh chun dul isteach i dtine lasrach, le saibhreas gan tairbhe"
+      ],
+      "answer": "Daoradh chun dul isteach i dtine lasrach, le saibhreas gan tairbhe"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

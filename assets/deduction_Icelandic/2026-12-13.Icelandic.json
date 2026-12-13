@@ -1,0 +1,61 @@
+{
+  "title": "Eldurinn sem kviknaði af stolti",
+  "intro": "Ímyndaðu þér að vera svo nálægt ljósi opinberunarinnar að skyldleiki bauð upp á sæti í fremstu röð, en samt velja stolt og háð í staðinn. Þetta er saga persónu sem auður og staða lofaði vernd, en fjandskapur hennar gagnvart sannleikanum innsiglaði örlög sem eru ódauðleg í stuttum, skarpskyggnum kafla.",
+  "clues": [
+    "Ég var eitt af nánustu blóðböndum síðasta sendiboðans, en samt varð ég einn af hörðustu óvinum hans.",
+    "Ég notaði hendur mínar, tungu og auð til að hæðast að, skaða og loka fyrir kallið til Allah.",
+    "Mér var varað við því að hvorki auður minn né það sem ég aflað mér myndi nokkurn tíma bjarga mér.",
+    "Ég er í rúst með maka mínum, eldiviðarberanum sem kyndi undir fjandskap.",
+    "Heil súra var opinberuð um mig, þar sem hún lýsir yfir því að ég farist í höndum mínum.",
+    "Ég er þekktur sem Faðir Logans, ætlaður logandi eldi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hver er ég?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Útbah ibn Rabi'ah",
+        "Umayyah ibn Khalaf",
+        "Abú Jahl",
+        "Abú Lahab"
+      ],
+      "answer": "Abú Lahab"
+    },
+    "trial": {
+      "label": "Alræmt verk",
+      "options": [
+        "Leið her með fílum gegn Kaaba",
+        "Deildist við Ibrahim um að gefa líf og dauða",
+        "Stöðugt andmælt, spottaði og skaðaði spámanninn Múhameð",
+        "Svaf í helli í aldir til að flýja ofsóknir",
+        "Húsin höggvin inn í fjöllin við Al-Hijr"
+      ],
+      "answer": "Stöðugt andmælt, spottaði og skaðaði spámanninn Múhameð"
+    },
+    "location": {
+      "label": "Lykilþáttur rústarinnar",
+      "options": [
+        "Gullkálfur sem lægði",
+        "Glerhöll með sléttu gólfi",
+        "Reipi úr snúnum lófaþráðum",
+        "Stafurinn sem klauf hafið",
+        "Örk smíðuð samkvæmt guðlegri leiðsögn"
+      ],
+      "answer": "Reipi úr snúnum lófaþráðum"
+    },
+    "outcome": {
+      "label": "Guðleg niðurstaða",
+      "options": [
+        "Gefið ríki vinds, djinna og fugla",
+        "Lifandi reistur upp til himins og heiðraður",
+        "Látinn sofa í hundrað ár og reis síðan upp",
+        "Bjargað frá flóðinu ásamt trúuðum um borð í örkinni",
+        "Dæmdur til að ganga inn í logandi eld, með engum ávinningi af auðæfum"
+      ],
+      "answer": "Dæmdur til að ganga inn í logandi eld, með engum ávinningi af auðæfum"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}

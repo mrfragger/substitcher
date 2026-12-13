@@ -1,0 +1,61 @@
+{
+  "title": "Dviejų sodų slėnis",
+  "intro": "Įsivaizduokite, kad įžengiate į slėnį, palaimintą iš visų pusių, kur maistas teka be vargo, o dėkingumas yra vienintelė prašoma kaina. Tai istorija apie klestinčią bendruomenę, kuriai kaip dieviškosios malonės ženklą buvo suteikti du vešlūs sodai, tačiau ji buvo išbandyta nedėkingumu ir nusigręžimu.",
+  "clues": [
+    "Mes buvome bendruomenė, gavusi aiškų ženklą savo gyvenamojoje vietoje.",
+    "Gyvenome tarp dviejų sodų, vieno dešinėje, kito kairėje.",
+    "Mums buvo liepta valgyti iš mūsų Viešpaties dovanos ir būti Jam dėkingiems.",
+    "Mus palaimino gera žemė ir Atleidžiantis Viešpats.",
+    "Mes nusisukome, todėl užtvankos potvynis buvo pasiųstas prieš mus.",
+    "Mūsų du sodus pakeitė sodai, kuriuose augo karčios uogos, tamariskai ir reti lotosmedžiai."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Junuso žmonės",
+        "Tubbos žmonės",
+        "Ar-Rasso kompanionai",
+        "Sabos žmonės",
+        "Madjano žmonės"
+      ],
+      "answer": "Sabos žmonės"
+    },
+    "trial": {
+      "label": "Bandomasis / Įvykis",
+      "options": [
+        "Galingas žemės drebėjimas, kuris mus užklupo auštant",
+        "Griausmingas sprogimas, kuris paliko mus be gyvybės ženklų namuose",
+        "Skęstant jūroje, persekiojant tikinčiuosius",
+        "Ant mūsų krito iškepto molio akmenys",
+        "Užtvankos potvynis išsiųstas nusisukus"
+      ],
+      "answer": "Užtvankos potvynis išsiųstas nusisukus"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Du sodai dešinėje ir kairėje",
+        "Medinis arkas, pastatytas dieviškai prižiūrint",
+        "Aukšti stulpai, neturintys lygių žemėse",
+        "Auksinis veršis, kuris baubė",
+        "Namai iškalti kalnuose"
+      ],
+      "answer": "Du sodai dešinėje ir kairėje"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Mes buvome paversti beždžionėmis už tai, kad laužėme šabą",
+        "Mus išgelbėjo jūros perskyrimas",
+        "Mūsų sodus pakeitė karčiai vaisiai, tamariskas ir keli lotoso medžiai",
+        "Paukščių armija apmėtė mūsų armiją akmenimis",
+        "Daugelį metų buvome priversti miegoti oloje"
+      ],
+      "answer": "Mūsų sodus pakeitė karčiai vaisiai, tamariskas ir keli lotoso medžiai"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

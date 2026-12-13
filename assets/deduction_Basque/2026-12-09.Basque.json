@@ -1,0 +1,61 @@
+{
+  "title": "Kondena bihurtu zen lehiaketa",
+  "intro": "Jendez gainezka dagoen auzitegi batean zaude, non botereak leialtasuna eta ikuskizuna eskatzen dituen. Zure aurrean, bi aldeak aurrez aurre prestatzen ari dira jendaurrean — alde batetik, agintari harroputz baten autoritatea, bestetik, egiaz bakarrik armatuta dagoen Alaren zerbitzari bakarti bat. Zure inguruan artista ospetsuak biltzen dira, auzitegiaren ohorea defendatzeko deituak. Adi egon, une batean, ilusioa eroriko baita eta ziurtasuna haren lekua hartuko baitu.",
+  "clues": [
+    "Gure lurraldean ilusioetan genuen trebetasunagatik ospetsuak ginen eta lehiaketa handi baterako deitu gintuzten.",
+    "Jaialdi egunean bilera bat egitea adostu genuen, jende guztiak gure ikuskizuna ikusi ahal izateko.",
+    "Sokak eta makilak bota genituen, eta azkar mugitzen ari zirela zirudien begira zeudenen begien aurrean.",
+    "Musako langileek guk asmatutakoa irentsi zutela ikusi genuen, egia agerian utziz.",
+    "Ahozpeztu eta Musa eta Harunen Jaunarengan sinesten dugula aldarrikatu genuen.",
+    "Agintariak eskuak eta oinak moztearekin eta palmondo-enborretan gurutziltzatzearekin mehatxatu gintuen, baina tinko eutsi genion."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Faraoiaren magoak.",
+        "Kobazuloko jendea",
+        "Elefantearen Jendea",
+        "Ar-Rass-eko biztanleak",
+        "Basoko Lagunak."
+      ],
+      "answer": "Faraoiaren magoak."
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Elefanteekin batera Kaaba suntsitzeko abiatu ziren",
+        "Mendeetan zehar kobazulo batean lo egin zuen jazarpenari ihes egiteko",
+        "Neurria baztertu eta lurrikarak suntsitu zituen",
+        "Zerutik mahai bat eskatu zuen froga gisa",
+        "Musa sorginkeriaz erronka egin zion eta gero Alagan sinetsi zuen"
+      ],
+      "answer": "Musa sorginkeriaz erronka egin zion eta gero Alagan sinetsi zuen"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Kobazulo bat eta txakur bat sarrera zaintzen",
+        "Gamelu eme bat Alaren seinale gisa",
+        "Mugitzen ari zirela ziruditen sokak eta makilak",
+        "Ababileko hegaztiak buztinezko harriak daramatzate",
+        "Zeruko janariarekin apaindutako mahaia"
+      ],
+      "answer": "Mugitzen ari zirela ziruditen sokak eta makilak"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Pazientziaz sinetsi eta gurutziltzaketaren mehatxuak jasan zituen",
+        "Belaunaldiz belaunaldi seinale gisa lo egitera behartu zituzten",
+        "Sabbatua hausteagatik tximino bihurtu ziren",
+        "Itsasoan ito ziren sinestunen atzetik zihoazela",
+        "Zerutik etorritako eztanda handi batek suntsitu zituen"
+      ],
+      "answer": "Pazientziaz sinetsi eta gurutziltzaketaren mehatxuak jasan zituen"
+    }
+  },
+  "verseRef": "20:70",
+  "arabic": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًۭا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ",
+  "verse": "So the magicians fell down in prostration. They said, \"We have believed in the Lord of Aaron and Moses.\" (20:70)"
+}

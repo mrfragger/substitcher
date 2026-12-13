@@ -1,0 +1,405 @@
+{
+  "harf": {
+    "word": "ينهى",
+    "display": "يَنْهَىٰ",
+    "hint": "To block or prevent another from prayer and goodness",
+    "verseRef": "96:9",
+    "arabicVerse": "أَرَءَيْتَ ٱلَّذِى يَنْهَىٰ",
+    "verse": "96:9 - Have you seen the one who forbids"
+  },
+  "scramble": {
+    "verseRef": "43:9",
+    "reference": "Az-Zukhruf (43:9)",
+    "segments": [
+      "وَلَئِن سَأَلْتَهُم",
+      "مَّنْ خَلَقَ",
+      "السَّمَاوَاتِ وَالْأَرْضَ",
+      "لَيَقُولُنَّ خَلَقَهُنَّ",
+      "الْعَزِيزُ الْعَلِيمُ"
+    ],
+    "translations": [
+      "And if you ask them",
+      "Who created",
+      "the heavens and the earth",
+      "They will surely say Created them",
+      "the All-Mighty the All-Knower"
+    ],
+    "hint": "Even the disbelievers admit who created the heavens and earth - a sign of Allah's might and knowledge",
+    "arabic": "وَلَئِن سَأَلْتَهُم مَّنْ خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ لَيَقُولُنَّ خَلَقَهُنَّ ٱلْعَزِيزُ ٱلْعَلِيمُ",
+    "words": [
+      "وَلَئِن سَأَلْتَهُم",
+      "مَّنْ خَلَقَ",
+      "ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ",
+      "لَيَقُولُنَّ خَلَقَهُنَّ",
+      "ٱلْعَزِيزُ ٱلْعَلِيمُ"
+    ],
+    "verseEn": "And if you should ask them, \"Who has created the heavens and the earth?\" they would surely say, \"They were created by the Exalted in Might, the Knowing,\""
+  },
+  "roothive": {
+    "center": "ب",
+    "outer": [
+      "ا",
+      "م",
+      "ن",
+      "ع",
+      "ث",
+      "و"
+    ],
+    "root": {
+      "letters": "بعث",
+      "display": "ب ع ث",
+      "translit": "b-ʿ-th",
+      "meaning": "The core idea is sending forth or raising up into action. From being dispatched on a mission it grows to being raised from sleep and death to new life.",
+      "occurrences": 67,
+      "lemmaCount": 5
+    },
+    "words": [
+      {
+        "w": "ابن",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "ابْن",
+            "gloss": "son",
+            "type": "noun",
+            "root": "بني",
+            "count": 63,
+            "ref": "2:87",
+            "pos": 11,
+            "alt": [
+              "sons",
+              "children"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "باب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "باب",
+            "gloss": "gates",
+            "type": "noun",
+            "root": "بوب",
+            "count": 27,
+            "ref": "6:44",
+            "pos": 8,
+            "alt": [
+              "gate",
+              "doors"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بعث",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "بَعَثَ",
+            "gloss": "resurrect",
+            "type": "verb",
+            "root": "بعث",
+            "count": 52,
+            "ref": "2:246",
+            "pos": 15,
+            "alt": [
+              "raised",
+              "be raised"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "بَعْث",
+            "gloss": "resurrection",
+            "type": "noun",
+            "root": "بعث",
+            "count": 4,
+            "ref": "22:5",
+            "pos": 8
+          }
+        ]
+      },
+      {
+        "w": "بوا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بَوَّأَ",
+            "gloss": "to post",
+            "type": "verb",
+            "root": "بوأ",
+            "count": 6,
+            "ref": "3:121",
+            "pos": 5,
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "عنب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "عِنَب",
+            "gloss": "grapes",
+            "type": "noun",
+            "root": "عنب",
+            "count": 11,
+            "ref": "6:99",
+            "pos": 27,
+            "alt": [
+              "grapevines"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ماب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَآب",
+            "gloss": "place of return",
+            "type": "noun",
+            "root": "أوب",
+            "count": 9,
+            "ref": "13:29",
+            "pos": 8,
+            "alt": [
+              "return"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نبا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نَبَأ",
+            "gloss": "story",
+            "type": "noun",
+            "root": "نبأ",
+            "count": 29,
+            "ref": "3:44",
+            "pos": 3,
+            "alt": [
+              "news"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اثاب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَثابَ",
+            "gloss": "repaid",
+            "type": "verb",
+            "root": "ثوب",
+            "count": 3,
+            "ref": "3:153",
+            "pos": 11,
+            "alt": [
+              "rewarded"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اناب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنابَ",
+            "gloss": "turns back",
+            "type": "verb",
+            "root": "نوب",
+            "count": 11,
+            "ref": "11:88",
+            "pos": 35,
+            "alt": [
+              "turns",
+              "turn"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انبا",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنۢبَأَ",
+            "gloss": "inform",
+            "type": "verb",
+            "root": "نبأ",
+            "count": 4,
+            "ref": "2:31",
+            "pos": 10,
+            "alt": [
+              "had informed",
+              "informed"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اواب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَوّاب",
+            "gloss": "repeatedly turning",
+            "type": "noun",
+            "root": "أوب",
+            "count": 6,
+            "ref": "38:17",
+            "pos": 11,
+            "alt": [
+              "one who repeatedly turned",
+              "repeatedly turned"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بنان",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "بَنان",
+            "gloss": "fingertip",
+            "type": "noun",
+            "root": "بنن",
+            "count": 2,
+            "ref": "8:12",
+            "pos": 23
+          }
+        ]
+      },
+      {
+        "w": "ثواب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "ثَواب",
+            "gloss": "reward",
+            "type": "noun",
+            "root": "ثوب",
+            "count": 13,
+            "ref": "3:145",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "ابوان",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَبَوان",
+            "gloss": "parents",
+            "type": "noun",
+            "root": "أبو",
+            "count": 7,
+            "ref": "4:11",
+            "pos": 23,
+            "alt": [
+              "two forefathers",
+              "parents were"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "انبعث",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "انۢبَعَثَ",
+            "gloss": "sent forth",
+            "type": "verb",
+            "root": "بعث",
+            "count": 1,
+            "ref": "91:12",
+            "pos": 2,
+            "form": 7
+          }
+        ]
+      },
+      {
+        "w": "ثعبان",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "ثُعْبان",
+            "gloss": "serpent",
+            "type": "noun",
+            "root": "ثعب",
+            "count": 2,
+            "ref": "7:107",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "مبعوث",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "مَبْعُوث",
+            "gloss": "resurrected",
+            "type": "passive participle",
+            "root": "بعث",
+            "count": 9,
+            "ref": "11:7",
+            "pos": 20
+          }
+        ]
+      },
+      {
+        "w": "انبعاث",
+        "family": true,
+        "points": 6,
+        "senses": [
+          {
+            "lemma": "انبِعاث",
+            "gloss": "being sent",
+            "type": "verbal noun",
+            "root": "بعث",
+            "count": 1,
+            "ref": "9:46",
+            "pos": 10
+          }
+        ]
+      }
+    ],
+    "otherFamily": [],
+    "maxScore": 43,
+    "featuredRoot": "بعث"
+  }
+}

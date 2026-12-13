@@ -1,0 +1,61 @@
+{
+  "title": "El viento que no trajo lluvia",
+  "intro": "En una tierra de poderío imponente y orgullo arraigado, una voz solitaria clamaba por la adoración de Uno solo. Rechazado y ridiculizado por líderes poderosos, este personaje se mantuvo firme mientras se cernían nubes oscuras; pero esas nubes no traían misericordia, solo un final definitivo.",
+  "clues": [
+    "Me enviaron a un pueblo poderoso y arrogante que adoraba dioses falsos.",
+    "Invité a mi pueblo a adorar solo a Alá y a buscar su perdón.",
+    "Mi gente se burlaba de mí, llamándome tonto y mentiroso, y me exigían pruebas.",
+    "Declaré que Alá es mi testigo y que estoy libre de lo que le asocian.",
+    "Les dije a mi gente que ningún daño podía alcanzarme excepto con el permiso de Alá.",
+    "Yo y los que creyeron conmigo fuimos salvados por la misericordia, mientras que un viento violento y estéril destruyó a los negadores."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "Abu Lahab",
+        "Khidr, el siervo de Alá",
+        "Profeta Idris",
+        "Profeta Al-Yasa'",
+        "Profeta Hud"
+      ],
+      "answer": "Profeta Hud"
+    },
+    "trial": {
+      "label": "Prueba/Evento",
+      "options": [
+        "Construyendo el Arca para sobrevivir al Gran Diluvio",
+        "Ser tragado por un gran pez en el mar",
+        "Llamar a la gente de 'Ad a adorar solo a Alá y abandonar los ídolos.",
+        "Ser arrojado al fuego por romper ídolos",
+        "Interpretación de sueños durante mi encarcelamiento en Egipto."
+      ],
+      "answer": "Llamar a la gente de 'Ad a adorar solo a Alá y abandonar los ídolos."
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "Una camella enviada como una clara señal",
+        "Un viento violento y desolador durante siete noches y ocho días.",
+        "Un ternero hecho de joyas de oro",
+        "Pájaros que transportan piedras de arcilla cocida.",
+        "Un diluvio que cubrió toda la tierra."
+      ],
+      "answer": "Un viento violento y desolador durante siete noches y ocho días."
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Yo y los creyentes fuimos salvados por la misericordia, mientras que mi pueblo fue exterminado.",
+        "Me transformaron en monos por violar el Sabbat.",
+        "Me sorprendió una ráfaga poderosa al amanecer.",
+        "Fui engullido por la tierra junto con mis tesoros.",
+        "Me ahogué con mi ejército en el mar."
+      ],
+      "answer": "Yo y los creyentes fuimos salvados por la misericordia, mientras que mi pueblo fue exterminado."
+    }
+  },
+  "verseRef": "7:72",
+  "arabic": "فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ بِرَحْمَةٍۢ مِّنَّا وَقَطَعْنَا دَابِرَ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ وَمَا كَانُوا۟ مُؤْمِنِينَ",
+  "verse": "So We saved him and those with him by mercy from Us. And We eliminated those who denied Our signs, and they were not [at all] believers. (7:72)"
+}

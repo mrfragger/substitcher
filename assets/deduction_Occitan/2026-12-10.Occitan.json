@@ -1,0 +1,61 @@
+{
+  "title": "La Val de Dos Jardins",
+  "intro": "Imaginatz dintrar dins una val benesida d'abondància de cada costat, ont la provision raja sens dificultat e la gratitud es lo sol prètz demandat. Aquò's l'istòria d'una comunautat prospèra donada dos jardins exuberants coma signe de favor divin, mas testada per l'ingratitud e lo desviament.",
+  "clues": [
+    "Èrem una comunautat donada un panèu clar dins nòstre luòc d'abitacion.",
+    "Viviam entre dos jardins, un a nòstra drecha e un a nòstra esquèrra.",
+    "Nos diguèron de manjar de la provision de nòstre Senhor e d'èsser agraïts a El.",
+    "Foguèrem benesits d'una bona tèrra e d'un Senhor Perdonant.",
+    "Nos desvièrem, alara l'inondacion del barratge foguèt mandada contra nosautres.",
+    "Avèm agut nòstres dos jardins remplaçats per de jardins de fruchs amargs, de tamariscs, e d'arbres de lote escasses."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui soi ieu?",
+      "options": [
+        "Lo pòble de Yunus",
+        "Lo pòble de Tubba",
+        "Los Companhons d'Ar-Rass",
+        "La gent de Saba",
+        "Lo pòble de Madyan"
+      ],
+      "answer": "La gent de Saba"
+    },
+    "trial": {
+      "label": "Ensag / Eveniment",
+      "options": [
+        "Lo tèrratrem poderós que nos apoderèt a l'alba",
+        "L'esclat tronós que nos daissèt sens vida dins nòstres ostals",
+        "Afogar dins la mar del temps que perseguissián los cresents",
+        "De pèiras d'argila cuècha nos ploguèron",
+        "L'inondacion del barratge mandèt après se desviar"
+      ],
+      "answer": "L'inondacion del barratge mandèt après se desviar"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Los dos jardins a drecha e a esquèrra",
+        "Una arca de fusta bastida jos susvelhança divina",
+        "Pilars elevats incomparables dins las tèrras",
+        "Un vedèl d'aur que baissava",
+        "Casas talhadas dins las montanhas"
+      ],
+      "answer": "Los dos jardins a drecha e a esquèrra"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Foguèrem transformats en simis per aver trencat lo sabbat",
+        "Foguèrem salvats per la separacion de la mar",
+        "Nòstres òrts foguèron remplaçats per de fruchas amaras, de tamariscs e qualques arbres de lote",
+        "Una armada d'aucèls lancèt nòstra armada amb de pèiras",
+        "Nos faguèron dormir dins una cauna pendent fòrça ans"
+      ],
+      "answer": "Nòstres òrts foguèron remplaçats per de fruchas amaras, de tamariscs e qualques arbres de lote"
+    }
+  },
+  "verseRef": "34:16",
+  "arabic": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَـٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+  "verse": "But they turned away [refusing], so We sent upon them the flood of the dam, and We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees. (34:16)"
+}

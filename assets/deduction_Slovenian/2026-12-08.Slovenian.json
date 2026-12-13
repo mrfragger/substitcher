@@ -1,0 +1,61 @@
+{
+  "title": "Molitev iz Palače tiranije",
+  "intro": "Predstavljajte si, da ste v palači absolutne moči, kjer kljubovanje pomeni mučenje in smrt. Obdana z bogastvom, aroganco in odkritim neverovanjem, ena zvesta duša trdno ostaja v skrivnosti in si upa prositi za dom daleč onkraj posvetnega sijaja.",
+  "clues": [
+    "Živel sem v gospodinjstvu tirana, ki je trdil, da je najvišji gospodar.",
+    "Videl sem znamenja, ki jih je pokazal Musa, in moje srce je verjelo, medtem ko je palača zanikala.",
+    "Prosil sem za usmiljenje za dojenčka, ki so ga našli v reki, da bi po njem prišla tolažba.",
+    "Zavrnil sem lažno božanskost, ki se je razglašala okoli mene, in se trdno oklepal Alaha kot svojega Gospodarja.",
+    "Raje sem prestal mučenje in grožnje, kot da bi se odpovedal svoji veri.",
+    "Molil sem: Gospod moj, zgradi mi hišo blizu Sebe v Raju in reši me pred nepravičnimi ljudmi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Imranova žena",
+        "Lutova žena",
+        "Faraonova žena (Asija)",
+        "Nuhova žena",
+        "Žena Abu Lahaba"
+      ],
+      "answer": "Faraonova žena (Asija)"
+    },
+    "trial": {
+      "label": "Preizkus / dogodek",
+      "options": [
+        "Z ribolovom je kršil soboto in bil kaznovan",
+        "Mučili so ga zaradi vere v Alaha, medtem ko je živel v faraonovi palači.",
+        "Kopičil zaklad in ga je pogoltnila zemlja",
+        "Posmehoval se je gradnji barke in se utopil",
+        "Zahteval je mizo, pogrnjeno z neba, kot dokaz"
+      ],
+      "answer": "Mučili so ga zaradi vere v Alaha, medtem ko je živel v faraonovi palači."
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Barka, zgrajena na gori",
+        "Hiša v raju, za katero so molili blizu Alaha",
+        "Ogenj je osvežil in pomiril",
+        "Miza, poslana z neba",
+        "Zlato tele, ki so ga častili v odsotnosti"
+      ],
+      "answer": "Hiša v raju, za katero so molili blizu Alaha"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Prekleto po imenu v suri Al-Masad",
+        "Utopil se je v morju z zasledovalno vojsko",
+        "Preobrazba zaradi kršenja sobote",
+        "Postavljen od Allaha kot zgled vsem vernikom",
+        "Spremenil se je v idola, ki ga častijo poleg Alaha"
+      ],
+      "answer": "Postavljen od Allaha kot zgled vsem vernikom"
+    }
+  },
+  "verseRef": "66:11",
+  "arabic": "وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "verse": "And Allāh presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\" (66:11)"
+}

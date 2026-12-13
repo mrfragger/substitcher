@@ -1,0 +1,61 @@
+{
+  "title": "Moto Uliowashwa na Kiburi",
+  "intro": "Hebu fikiria kuwa karibu sana na mwanga wa ufunuo kiasi kwamba undugu ulitoa kiti cha mbele, lakini badala yake ukachagua kiburi na dhihaka. Hii ni hadithi ya mtu ambaye utajiri na hadhi yake iliahidi ulinzi, lakini uadui wake kuelekea ukweli ulifunga hatima isiyoweza kufa katika sura fupi na yenye kutoboa.",
+  "clues": [
+    "Nilikuwa mmoja wa watu walio karibu zaidi na Mtume wa mwisho, lakini nikawa mmoja wa maadui wakali zaidi.",
+    "Nilitumia mikono yangu, ulimi wangu, na utajiri wangu kumdhihaki, kumdhuru, na kuzuia wito wa Mwenyezi Mungu.",
+    "Nilionywa kwamba utajiri wangu wala kile nilichopata hakingeniokoa kamwe.",
+    "Nimeoanishwa na mwenzi wangu, mbebaji wa kuni ambaye alichochea uadui.",
+    "Sura nzima ilifunuliwa kunihusu, ikitangaza kuangamia mikononi mwangu.",
+    "Ninajulikana kama Baba wa Mwali wa Moto, aliyekusudiwa Moto unaowaka."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Walid ibn al-Mughira",
+        "Utbah ibn Rabi'ah",
+        "Umayyah ibn Khalaf",
+        "Abu Jahl",
+        "Abu Lahab"
+      ],
+      "answer": "Abu Lahab"
+    },
+    "trial": {
+      "label": "Tendo Sifa",
+      "options": [
+        "Aliongoza jeshi lenye tembo dhidi ya Kaaba",
+        "Alibishana na Ibrahim kuhusu kutoa uhai na kifo",
+        "Alipinga, alimdhihaki, na kumdhuru Mtume Muhammad kila mara",
+        "Alilala pangoni kwa karne nyingi ili kuepuka mateso",
+        "Nyumba zilizochongwa milimani huko Al-Hijr"
+      ],
+      "answer": "Alipinga, alimdhihaki, na kumdhuru Mtume Muhammad kwa kuendelea"
+    },
+    "location": {
+      "label": "Kipengele Muhimu cha Uharibifu",
+      "options": [
+        "Ndama wa dhahabu aliyelia",
+        "Jumba la kioo lenye sakafu laini",
+        "Kamba ya nyuzi za mitende zilizosokotwa",
+        "Fimbo iliyogawanya bahari",
+        "Safina iliyojengwa kwa maagizo ya Mungu"
+      ],
+      "answer": "Kamba ya nyuzi za mitende zilizosokotwa"
+    },
+    "outcome": {
+      "label": "Matokeo ya Kimungu",
+      "options": [
+        "Umepewa ufalme wa upepo, majini, na ndege",
+        "Aliinuliwa akiwa hai mbinguni na kuheshimiwa",
+        "Alilazwa usingizini kwa miaka mia moja kisha akafufuliwa",
+        "Aliokolewa pamoja na waumini ndani ya safina kutokana na mafuriko",
+        "Amehukumiwa kuingia Motoni unaowaka, bila utajiri wowote"
+      ],
+      "answer": "Amehukumiwa kuingia Motoni unaowaka, bila utajiri wowote"
+    }
+  },
+  "verseRef": "111:1",
+  "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+  "verse": "May the hands of Abū Lahab be ruined, and ruined is he. (111:1)"
+}
