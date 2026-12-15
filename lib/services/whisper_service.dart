@@ -583,6 +583,9 @@ class WhisperService {
     }
   }
 
+  /// Trailing segments shorter than this are dropped (whisper skips <1s anyway).
+  static const double minTailSegmentSecs = 1.0;
+
   Future<void> _splitIntoSegments(
       String opusFilePath, String workingDir) async {
     await _ensureFFmpeg();
@@ -606,6 +609,14 @@ class WhisperService {
       final segmentDuration = (startTime + segmentSecs > duration)
           ? duration - startTime
           : segmentSecs.toDouble();
+
+      // A tiny trailing cut (e.g. a 78-byte WAV) makes whisper-cli fail on the
+      // whole batch, so drop it. Never skip the first segment.
+      if (i > 0 && segmentDuration < minTailSegmentSecs) {
+        print('Skipping too-short tail segment $i '
+            '(${segmentDuration.toStringAsFixed(3)}s < ${minTailSegmentSecs}s)');
+        continue;
+      }
 
       final outputPath =
           path.join(workingDir, '${i.toString().padLeft(4, '0')}.opus');
@@ -904,6 +915,13 @@ class WhisperService {
       );
 
       if (result.exitCode == 0) {
+        // Safety net: 16kHz mono 16-bit = 32000 bytes/s + 44 byte header.
+        final wavSize = await File(wavPath).length();
+        if (wavFiles.isNotEmpty && wavSize < 44 + 32000 * minTailSegmentSecs) {
+          print('Dropping near-empty WAV $wavPath ($wavSize bytes)');
+          await File(wavPath).delete();
+          continue;
+        }
         wavFiles.add(wavPath);
       }
     }
