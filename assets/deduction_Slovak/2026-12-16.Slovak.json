@@ -1,0 +1,61 @@
+{
+  "title": "Prosba v posvätnej sieni",
+  "intro": "Predstavte si, že stojíte v tichej svätyni, kde roky oddanosti nikdy nezakalili nádej. Pred vami je verný služobník Alaha v pokročilom veku, ktorý sa stále vrúcne modlí za spravodlivého nástupcu, ktorý by pokračoval v jeho misii. Na mieste uctievania sa ozve šepkaná prosba a odpoveď prichádza spôsobom, aký nikto nečakal.",
+  "clues": [
+    "Som ten, komu kosti zoslabli a hlava sa leskla bielymi vlasmi, no nikdy som neustal v prosbách k svojmu Pánovi.",
+    "Bol som poverený strážcom zbožnej duše zasvätenej v svätyni a v tejto úlohe som našiel zabezpečené miesto.",
+    "Bál som sa o tých, ktorí prídu po mne, pretože moja manželka bola neplodná a ja som túžil po spravodlivom dedičovi.",
+    "V tajnej, súkromnej prosbe som vzýval svojho Pána a prosil som ho o čistého potomka z Jeho prítomnosti.",
+    "Stál som v mihrábe a modlil som sa, keď ma anjeli oslovili s radostnou zvesťou o Jahjovi.",
+    "Požiadal som o znamenie a mojím znamením bolo, že tri noci nebudem hovoriť s ľuďmi, hoci som v dobrom zdraví, a odišiel som zo svätyne ukazujúc na nich, aby oslavovali ráno a večer."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Prorok Idris",
+        "Prorok Al-Yasa",
+        "Prorok Zul-Kifl",
+        "Prorok Zakariya",
+        "Prorok Iljas"
+      ],
+      "answer": "Prorok Zakariya"
+    },
+    "trial": {
+      "label": "Skúšobná verzia/udalosť",
+      "options": [
+        "Postavil sa pred faraóna s palicou a žiariacou rukou",
+        "Postavil archu, aby prežil veľkú potopu",
+        "Prehltla ho veľká ryba v mori",
+        "Bol hodený do plápolajúceho ohňa modlármi",
+        "Modlil sa za spravodlivého dediča v starobe napriek neplodnosti"
+      ],
+      "answer": "Modlil sa za spravodlivého dediča v starobe napriek neplodnosti"
+    },
+    "location": {
+      "label": "Kľúčový prvok",
+      "options": [
+        "Posvätné údolie Tuwa",
+        "Brucho veľkej ryby",
+        "Archa na vodách",
+        "Planúci oheň modloslužiteľov",
+        "Mihráb modlitby"
+      ],
+      "answer": "Mihráb modlitby"
+    },
+    "outcome": {
+      "label": "Výsledok",
+      "options": [
+        "Zachránený pred ohňom, urobený chladným a bezpečným",
+        "Udelený Yahya ako spravodlivý syn a prorok",
+        "Udelil Izáka ako syna po Izmaelovi",
+        "Prehltnutý a potom vyslobodený z úzkosti v temnote",
+        "Zachránení pred potopou s veriacimi v korábe"
+      ],
+      "answer": "Udelený Yahya ako spravodlivý syn a prorok"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Rugăciunea în Camera Sacră",
+  "intro": "Imaginează-ți că stai într-un sanctuar liniștit, unde anii de devoțiune nu au întunecat niciodată speranța. În fața ta se află un slujitor credincios al lui Allah, înaintat în vârstă, care încă se roagă fierbinte pentru un succesor drept care să ducă misiunea mai departe. Într-un loc de cult, se ridică o rugăminte șoptită, iar răspunsul sosește într-un mod la care nimeni nu s-ar fi putut aștepta.",
+  "clues": [
+    "Sunt unul ale cărui oase au slăbit și al cărui cap strălucea de păr alb, totuși nu am obosit niciodată în rugăciunile către Domnul meu.",
+    "Mi-a fost încredințat ca păzitor al unui suflet pios dedicat în sanctuar și am găsit provizii pentru această însărcinare.",
+    "M-am temut pentru cei care vor veni după mine, căci soția mea era stearpă și tânjeam după un moștenitor drept.",
+    "L-am invocat pe Domnul meu într-o rugăciune secretă și privată, cerând din prezența Lui un urmaș pur.",
+    "Stăteam în rugăciune în mihrab când îngerii m-au chemat cu vești bune despre Yahya.",
+    "Am cerut un semn, iar semnul meu a fost că nu voi vorbi cu oamenii timp de trei nopți, deși sunt sănătos, și am părăsit sanctuarul arătând spre ei pentru a glorifica dimineața și seara."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cine sunt eu?",
+      "options": [
+        "Profetul Idris",
+        "Profetul Al-Yasa",
+        "Profetul Dhul-Kifl",
+        "Profetul Zakariya",
+        "Profetul Ilia"
+      ],
+      "answer": "Profetul Zakariya"
+    },
+    "trial": {
+      "label": "Proces/Eveniment",
+      "options": [
+        "L-a înfruntat pe faraon cu un toiag și o mână strălucitoare",
+        "A construit o arcă pentru a supraviețui unui mare potop",
+        "A fost înghițit de un pește mare în mare",
+        "A fost aruncat într-un foc arzător de către idolatri",
+        "S-a rugat pentru un moștenitor drept la bătrânețe, în ciuda sterilității"
+      ],
+      "answer": "S-a rugat pentru un moștenitor drept la bătrânețe, în ciuda sterilității"
+    },
+    "location": {
+      "label": "Element cheie",
+      "options": [
+        "Valea sacră a orașului Tuwa",
+        "Burta marelui pește",
+        "Arca de pe ape",
+        "Focul arzător al idolatrilor",
+        "Mihrabul rugăciunii"
+      ],
+      "answer": "Mihrabul rugăciunii"
+    },
+    "outcome": {
+      "label": "Rezultat",
+      "options": [
+        "Salvat din foc, făcut răcoros și în siguranță",
+        "I s-a acordat lui Yahya ca fiu și profet drept",
+        "I s-a acordat lui Isaac ca fiu după Ismael",
+        "Înghițit apoi eliberat din suferință în întuneric",
+        "Salvați de potop împreună cu credincioșii în arcă"
+      ],
+      "answer": "I s-a acordat lui Yahya ca fiu și profet drept"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

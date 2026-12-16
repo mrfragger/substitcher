@@ -1,0 +1,61 @@
+{
+  "title": "Toimenpide, joka petti kaupungin",
+  "intro": "Kuvittele kukoistava kauppakaupunki karujen laaksojen välissä, jonne karavaanit saapuvat päivittäin ja markkinat pursuavat vaurautta. Vaurauden alla on kuitenkin juurtunut petos ja korruptio. Yhteisön sisältä nousee tuttu ääni, joka vaatii rehellistä toimintaa ja omistautumista yksin Allahille, varoittaen kauheasta päivästä, jota varjostaa tilinteko.",
+  "clues": [
+    "Minut lähetettiin omien ihmisteni luokse veljeksi, jakamaan heidän sukujuurensa ja kotikaupunkinsa.",
+    "Kutsuin ihmisiäni palvomaan yksin Allahia ja hylkäämään kaiken, mitä he palvoivat Hänen rinnallaan.",
+    "Varoitin kansaani mittaamasta ja painostamasta väärin ja levittämästä turmelusta maassa.",
+    "Kansani pilkkasi rukoustani ja neuvojani ja kysyi, käskikö hartauteni heitä hylkäämään esi-isiensä tavat kaupankäynnissä.",
+    "Sanoin heille, että halusin uudistusta vain niin paljon kuin pystyn ja että menestykseni on vain Allahin ansiosta.",
+    "Varoitin heitä, että hylkääminen toisi mukanaan samanlaisen rangaistuksen kuin entisten kansojen, ja lopulta voimakas maanjäristys valtasi ne, jotka kielsivät, ja he makasivat elottomina kodeissaan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Profeetta Idris",
+        "Jalut (Goljat)",
+        "Profeetta Al-Yasa",
+        "Profeetta Shuayb",
+        "Namrud"
+      ],
+      "answer": "Profeetta Shuayb"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Arkin rakentaminen selviytymään vedenpaisumuksesta",
+        "Kutsutaan Madyania oikeudenmukaiseen mittasuhteisiin ja Allahin palvontaan",
+        "Heitetään tuleen epäjumalien rikkomisesta",
+        "Unien tulkinta Egyptin vankilassa",
+        "Kohtaamassa faaraota sauvan ja valkoisen käden kanssa"
+      ],
+      "answer": "Kutsutaan Madyania oikeudenmukaiseen mittasuhteisiin ja Allahin palvontaan"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Tuwan pyhä laakso",
+        "Iramin pylväskaupunki",
+        "Zamzamin kaivo",
+        "Niili",
+        "Madyan - kaupan ja huijauksen kaupunki"
+      ],
+      "answer": "Madyan - kaupan ja huijauksen kaupunki"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Maan nielaisema ylpeyden vuoksi aarteesta",
+        "Parani pitkän kärsimyksen ja menetyksen jälkeen",
+        "Pelastettu arkissa vedenpaisumuksesta",
+        "Maanjäristys tuhosi heidät, koska he hylkäsivät sanansaattajansa",
+        "Hukkui mereen uskovia takaa-ajaessaan"
+      ],
+      "answer": "Maanjäristys tuhosi heidät, koska he hylkäsivät sanansaattajansa"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

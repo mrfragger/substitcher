@@ -1,0 +1,61 @@
+{
+  "title": "Te Inoi i roto i te Rūma Tapu",
+  "intro": "Whakaarohia kei te tū koe i roto i tētahi wāhi tapu marino, i reira ngā tau o te aroha kāore i memeha te tumanako. Kei mua i a koe tētahi pononga pono a Allah, kua kaumātuatia, e inoi tonu ana kia whai whakakapi tika hei kawe i te kaupapa. I roto i tētahi wāhi karakia, ka ara ake tētahi inoi hāhā, ā, ka tae mai te whakautu i tētahi ara kāore i whakaarohia e tetahi.",
+  "clues": [
+    "He tangata ahau kua ngoikore ōku wheua, kua kanapa ōku makawe mā, heoi kāore au i ngenge ki te inoi ki tōku Ariki.",
+    "I tukua mai ki ahau hei kaitiaki mō tētahi wairua karakia i whakatapua ki te wāhi tapu, ā, i kitea e au he oranga mōku i roto i taua mahi tiaki.",
+    "I wehi ahau mō te hunga e whai ake nei i ahau, nā te mea he pakoko taku hoa rangatira, ā, i hiahia ahau ki tētahi uri tika.",
+    "I karanga ahau ki tōku Ariki i roto i tētahi inoi ngaro, tūmataiti, me te tono kia tukuna mai he uri parakore i Tōna aroaro.",
+    "I ahau e tū ana i roto i te mihrab e inoi ana, ka karanga mai ngā anahera ki ahau me te rongopai mō Yahya.",
+    "I tono ahau mō tētahi tohu, ā, ko taku tohu ko te kore ahau e kōrero ki te tangata mō ngā pō e toru, ahakoa he ora pai ahau, ā, i puta atu ahau i te wāhi tapu me te tohu atu ki a rātou kia whakakororia i te ata me te ahiahi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Poropiti Idris",
+        "Poropiti Al-Yasa",
+        "Poropiti a Dhul-Kifl",
+        "Poropiti Hakaraia",
+        "Poropiti a Iria"
+      ],
+      "answer": "Poropiti Hakaraia"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "I tū atu ki a Parao me te tokotoko me te ringa kanapa",
+        "I hanga e ia he āka hei oranga mō te waipuke nui",
+        "I horomia e te ika nui o te moana",
+        "I makaia ki roto i te ahi mura e ngā kaikarakia whakapakoko",
+        "I inoi mō tētahi uri tika i te koroheketanga ahakoa te kore tamariki"
+      ],
+      "answer": "I inoi mō tētahi uri tika i te koroheketanga ahakoa te kore tamariki"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "Te awaawa tapu o Tūwa",
+        "Te puku o te ika nui",
+        "Te āka i runga i ngā wai",
+        "Te ahi mura o te hunga karakia whakapakoko",
+        "Te mihrab o te inoi"
+      ],
+      "answer": "Te mihrab o te inoi"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I whakaorangia mai i te ahi, i whakamatao, i haumaru hoki",
+        "I whakawhiwhia a Yahya hei tama tika, hei poropiti hoki",
+        "I homai a Ihaka hei tama i muri i a Ihimaera",
+        "Horomia, kātahi ka whakaorangia i te pōuri",
+        "I whakaorangia i te waipuke me te hunga whakapono i roto i te āka"
+      ],
+      "answer": "I whakawhiwhia a Yahya hei tama tika, hei poropiti hoki"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

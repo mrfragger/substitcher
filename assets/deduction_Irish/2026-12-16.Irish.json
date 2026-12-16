@@ -1,0 +1,61 @@
+{
+  "title": "An Impí sa Seomra Naofa",
+  "intro": "Samhlaigh go bhfuil tú i do sheasamh i dtearmann ciúin, áit nár chuir blianta fada dílseachta isteach ar an dóchas riamh. Os do chomhair tá seirbhíseach dílis Allah, ard i mblianta, fós ag guí go dícheallach ar chomharba fíréanta chun an misean a chur ar aghaidh. In áit adhartha, tagann achainí cogarnaí, agus tagann an freagra ar bhealach nach bhféadfadh aon duine a bheith ag súil leis.",
+  "clues": [
+    "Is duine mé a raibh mo chnámha ag lagú agus gruaig bhán ar mo cheann, ach níor tháinig tuirse orm riamh ag achainí ar mo Thiarna.",
+    "Cuireadh i mo chúram mar chaomhnóir ar anam cráifeach a bhí tiomnaithe sa tearmann, agus fuair mé soláthar leis an gcúram sin.",
+    "Bhí eagla orm roimh na daoine a thiocfadh i mo dhiaidh, óir bhí mo chéile gan leanbh agus bhí fonn orm oidhre ​​​​fíréanta a fháil.",
+    "Ghlaoigh mé ar mo Thiarna i n-achainí rúnda, príobháideach, ag iarraidh sliocht íon óna láthair.",
+    "Bhí mé i mo sheasamh ag guí sa mihrab nuair a ghlaoigh na haingil orm le dea-scéala faoi Yahya.",
+    "D'iarr mé comhartha, agus ba é mo chomhartha nach labhróinn le daoine ar feadh trí oíche, cé go raibh mé i mo shláinte mhaith, agus d'fhág mé an tearmann ag díriú orthu le glóir a thabhairt dóibh ar maidin agus tráthnóna."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "An Fáidh Idris",
+        "An Fáidh Al-Yasa",
+        "Fáidh Dhul-Kifl",
+        "Fáidh Zakariya",
+        "An Fáidh Ilyas"
+      ],
+      "answer": "Fáidh Zakariya"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Thug sé aghaidh ar Pharao le slat agus lámh lonrach",
+        "Thóg sé áirc chun maireachtáil i ndiaidh tuile mhóir",
+        "Slogadh é ag iasc mór sa bhfarraige",
+        "Caitheadh ​​isteach i tine lasrach é ag lucht adhradh íol",
+        "Ghuigh mé ar son oidhre ​​​​fíréanta ina sheanaois in ainneoin neamhthorthaí"
+      ],
+      "answer": "Ghuigh mé ar son oidhre ​​​​fíréanta ina sheanaois in ainneoin neamhthorthaí"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "Gleann naofa Tuwa",
+        "Bolg an éisc mhóir",
+        "An áirc ar na huiscí",
+        "Tine lasrach na n-iodaladhróirí",
+        "Mihrab na paidreoireachta"
+      ],
+      "answer": "Mihrab na paidreoireachta"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Sábháilte ón tine, fionnuar agus sábháilte",
+        "Bronnadh ar Yahya mar mhac fíréanta agus fáidh",
+        "Bronnadh Íosác mar mhac i ndiaidh Íosmael",
+        "Slogtha ansin saor ó anacair sa dorchadas",
+        "Sábháilte ón tuile le creidmhigh san áirc"
+      ],
+      "answer": "Bronnadh ar Yahya mar mhac fíréanta agus fáidh"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

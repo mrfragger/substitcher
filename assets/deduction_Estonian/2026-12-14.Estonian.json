@@ -1,0 +1,61 @@
+{
+  "title": "Mõõt, mis linna reetis",
+  "intro": "Kujutage ette õitsvat kaubalinna karmide orgude vahel, kuhu saabuvad iga päev karavanid ja turud on rikkusest pungil. Ometi on õitsengu all juurdunud pettus ja korruptsioon. Kogukonna seest kostab tuttav hääl, mis nõuab ausat tegutsemist ja pühendumist üksnes Allahile, hoiatades kohutava päeva eest, mida varjutab arveteõiendamine.",
+  "clues": [
+    "Mind saadeti oma rahva juurde vennaks, jagama nende sugupuud ja linna.",
+    "Ma kutsusin oma rahvast üles kummardama üksnes Allahi ja hülgama kõik, mida nad Tema kõrval kummardasid.",
+    "Ma hoiatasin oma rahvast, et nad ei petaks mõõdu ja kaaluga ning ei levitaks maal korruptsiooni.",
+    "Mu rahvas pilkas mu palvet ja nõu, küsides, kas mu vagadus käsib neil loobuda oma esivanemate kaubandustavadest.",
+    "Ma ütlesin neile, et soovin uuendusi vaid nii palju kui suudan ja et minu edu on ainult tänu Allahile.",
+    "Ma hoiatasin neid, et tagasilükkamine toob kaasa samasuguse karistuse nagu endistele rahvastele, ja lõpuks tabas neid, kes eitasid, võimas maavärin ning nad lamasid elutult oma kodudes."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Prohvet Idris",
+        "Jalut (Koliat)",
+        "Prohvet Al-Yasa",
+        "Prohvet Shuayb",
+        "Namrud"
+      ],
+      "answer": "Prohvet Shuayb"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Laeva ehitamine veeuputuse üleelamiseks",
+        "Kutsudes Madjani üles õiglasele mõõdule ja Allahi kummardamisele",
+        "Tulle viskamine ebajumalate purustamise eest",
+        "Unenägude tõlgendamine Egiptuse vanglas",
+        "Vaaraole vastamisi astumine kepi ja valge käega"
+      ],
+      "answer": "Kutsudes Madjani üles õiglasele mõõdule ja Allahi kummardamisele"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Tuwa püha org",
+        "Sammaste Irami linn",
+        "Zamzami kaev",
+        "Niiluse jõgi",
+        "Madyan - kaubanduse ja pettuse linn"
+      ],
+      "answer": "Madyan - kaubanduse ja pettuse linn"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Maa neelas alla uhkuse pärast aarde üle",
+        "Paranenud pärast pikka kannatust ja kaotust",
+        "Päästetud laevas veeuputuse eest",
+        "Hävis maavärinas, kuna nad hülgasid oma sõnumitooja",
+        "Uppus merre usklikke taga ajades"
+      ],
+      "answer": "Hävis maavärinas, kuna nad hülgasid oma sõnumitooja"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "The Measure That Betrayed a City",
+  "intro": "Picture a thriving trade town tucked between rugged valleys, where caravans arrive daily and markets overflow with wealth. Yet beneath the prosperity, cheating and corruption have taken root. From within the community, a familiar voice rises, calling for honest dealing and devotion to Allah alone, warning of a terrible day overshadowed by reckoning.",
+  "clues": [
+    "I was sent to my own people as a brother, sharing their lineage and their town.",
+    "I called my people to worship Allah alone and to abandon what they worshipped besides Him.",
+    "I warned my people not to cheat in measure and weight and not to spread corruption in the land.",
+    "My people mocked my prayer and my counsel, asking if my devotion ordered them to abandon the ways of their forefathers in trade.",
+    "I told them I only desired reform as much as I was able, and that my success is only through Allah.",
+    "I warned them that rejection would bring a punishment like that of former nations, and in the end a mighty earthquake seized those who denied and they lay lifeless in their homes."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Who Am I?",
+      "options": [
+        "Prophet Idris",
+        "Jalut (Goliath)",
+        "Prophet Al-Yasa",
+        "Prophet Shuayb",
+        "Namrud"
+      ],
+      "answer": "Prophet Shuayb"
+    },
+    "trial": {
+      "label": "Trial/Event",
+      "options": [
+        "Building the Ark to survive the Flood",
+        "Calling Madyan to fair measure and worship of Allah",
+        "Being thrown into fire for breaking idols",
+        "Interpreting dreams in prison in Egypt",
+        "Confronting Pharaoh with staff and white hand"
+      ],
+      "answer": "Calling Madyan to fair measure and worship of Allah"
+    },
+    "location": {
+      "label": "Key Element",
+      "options": [
+        "The Sacred Valley of Tuwa",
+        "The City of Iram of the Pillars",
+        "The Well of Zamzam",
+        "The Nile River",
+        "Madyan - town of trade and cheating"
+      ],
+      "answer": "Madyan - town of trade and cheating"
+    },
+    "outcome": {
+      "label": "Outcome",
+      "options": [
+        "Swallowed by the earth for pride in treasure",
+        "Healed after long suffering and loss",
+        "Saved in the Ark from the Flood",
+        "Destroyed by earthquake for rejecting their messenger",
+        "Drowned in the sea while pursuing believers"
+      ],
+      "answer": "Destroyed by earthquake for rejecting their messenger"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "D'Bidden an der helleger Kammer",
+  "intro": "Stellt Iech vir, Dir stinn an engem rouegen Hellegtum, wou Joer vun Andacht d'Hoffnung ni verdonkelt hunn. Virun Iech steet en treie Knecht vun Allah, am Alter fortgeschratten, deen ëmmer nach eescht ëm e gerechte Nofollger biet, deen d'Missioun weiderféiere kann. An enger Plaz vum Gottesdéngscht klëmmt e geflüsterte Bidden op, an d'Äntwert kënnt op eng Manéier, déi keen erwaart hätt.",
+  "clues": [
+    "Ech sinn een, deem seng Schanken schwaach gi sinn a deem säi Kapp mat wäissen Hoer geglänzt huet, awer ech sinn ni midd ginn, mäin Här ze bieden.",
+    "Ech gouf als Vormund iwwer eng fromm Séil uvertraut, déi am Hellegtum geweit war, an ech hunn duerch dës Aufgab Versuergung fonnt.",
+    "Ech hat Angscht ëm déi, déi no mir kommen géifen, well mäi Mann onfruchtbar war an ech hunn mech no engem gerechten Ierwe verlaangt.",
+    "Ech hunn mäin Här an enger geheimer, privater Bitt ugeruff a gefrot, ob hien aus senger Präsenz e reinen Nokommen hätt.",
+    "Ech stoung am Mihrab am Gebied, wéi d'Engelen mech mat enger gudder Noriicht vum Yahya geruff hunn.",
+    "Ech hunn ëm en Zeechen gefrot, a mäin Zeechen war, datt ech dräi Nuechte laang net mat de Leit schwätze géif, obwuel ech a gudder Gesondheet wier, an ech hunn den Hellegtum verlooss a si moies an owes verherrlecht."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "Prophet Idris",
+        "De Prophet Al-Yasa",
+        "Prophet Dhul-Kifl",
+        "De Prophet Zakariya",
+        "Prophet Ilyas"
+      ],
+      "answer": "De Prophet Zakariya"
+    },
+    "trial": {
+      "label": "Prozess/Evenement",
+      "options": [
+        "De Pharao mat engem Staf an enger glänzender Hand konfrontéiert",
+        "Eng Ark gebaut fir eng grouss Iwwerschwemmung ze iwwerliewen",
+        "Gouf vun engem grousse Fësch am Mier verschléckt",
+        "Gouf vun den Ofgottdénger an e flammend Feier gehäit",
+        "Huet am Alter fir e gerechten Ierwe gebiet, trotz Onfruchtbarkeet"
+      ],
+      "answer": "Huet am Alter fir e gerechten Ierwe gebiet, trotz Onfruchtbarkeet"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "Dat hellegt Dall vun Tuwa",
+        "De Bauch vum grousse Fësch",
+        "D'Ark um Waasser",
+        "Dat flammend Feier vun den Ofgottdénger",
+        "De Mihrab vum Gebied"
+      ],
+      "answer": "De Mihrab vum Gebied"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Vum Feier gerett, kill a sécher gemaach",
+        "Dem Yahya als gerechte Jong a Prophet zougestanen",
+        "Den Isaak als Jong nom Ismael geschenkt",
+        "Verschléckt dann aus der Nout an der Däischtert befreit",
+        "Gerett vun der Iwwerschwemmung mat de Gleewegen an der Ark"
+      ],
+      "answer": "Dem Yahya als gerechte Jong a Prophet zougestanen"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

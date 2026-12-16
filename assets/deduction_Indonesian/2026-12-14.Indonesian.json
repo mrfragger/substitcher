@@ -1,0 +1,61 @@
+{
+  "title": "Tindakan yang Mengkhianati Sebuah Kota",
+  "intro": "Bayangkan sebuah kota perdagangan yang makmur terletak di antara lembah-lembah terjal, tempat kafilah-kafilah tiba setiap hari dan pasar-pasar dipenuhi dengan kekayaan. Namun di balik kemakmuran itu, kecurangan dan korupsi telah berakar. Dari dalam komunitas, sebuah suara yang familiar muncul, menyerukan kejujuran dan pengabdian hanya kepada Allah, memperingatkan akan hari yang mengerikan yang dibayangi oleh hari penghakiman.",
+  "clues": [
+    "Aku diutus kepada kaumku sendiri sebagai seorang saudara, berbagi garis keturunan dan kota mereka.",
+    "Aku menyeru kaumku untuk menyembah Allah semata dan meninggalkan apa yang mereka sembah selain Dia.",
+    "Aku memperingatkan umatku agar tidak berbuat curang dalam takaran dan timbangan, dan agar tidak menyebarkan korupsi di negeri ini.",
+    "Umatku mengejek doaku dan nasihatku, bertanya apakah pengabdianku memerintahkan mereka untuk meninggalkan cara hidup leluhur mereka dalam berdagang.",
+    "Saya mengatakan kepada mereka bahwa saya hanya menginginkan reformasi sejauh yang saya mampu, dan bahwa keberhasilan saya hanya melalui Allah.",
+    "Aku memperingatkan mereka bahwa penolakan akan mendatangkan hukuman seperti yang menimpa bangsa-bangsa terdahulu, dan pada akhirnya gempa bumi dahsyat menimpa orang-orang yang mengingkari dan mereka tergeletak tak bernyawa di rumah mereka."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Siapakah Saya?",
+      "options": [
+        "Nabi Idris",
+        "Jalut (Goliath)",
+        "Nabi Al-Yasa",
+        "Nabi Syu'ab",
+        "Namrud"
+      ],
+      "answer": "Nabi Syu'ab"
+    },
+    "trial": {
+      "label": "Percobaan/Acara",
+      "options": [
+        "Membangun Bahtera untuk selamat dari Banjir Besar",
+        "Menyeru Madyan kepada keadilan dan penyembahan kepada Allah.",
+        "Dilemparkan ke dalam api karena menghancurkan berhala",
+        "Menafsirkan mimpi di penjara di Mesir",
+        "Menghadapi Firaun dengan tongkat dan tangan putih"
+      ],
+      "answer": "Menyeru Madyan kepada keadilan dan penyembahan kepada Allah."
+    },
+    "location": {
+      "label": "Elemen Kunci",
+      "options": [
+        "Lembah Suci Tuwa",
+        "Kota Iram Pilar-Pilar",
+        "Sumur Zamzam",
+        "Sungai Nil",
+        "Madyan - kota perdagangan dan penipuan"
+      ],
+      "answer": "Madyan - kota perdagangan dan penipuan"
+    },
+    "outcome": {
+      "label": "Hasil",
+      "options": [
+        "Ditelan bumi karena kesombongan akan harta benda",
+        "Sembuh setelah penderitaan dan kehilangan yang panjang",
+        "Diselamatkan di dalam Bahtera dari Banjir Besar",
+        "Hancur akibat gempa bumi karena menolak utusan mereka",
+        "Tenggelam di laut saat mengejar orang-orang beriman."
+      ],
+      "answer": "Hancur akibat gempa bumi karena menolak utusan mereka"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

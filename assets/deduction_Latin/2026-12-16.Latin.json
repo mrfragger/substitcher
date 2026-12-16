@@ -1,0 +1,61 @@
+{
+  "title": "Supplicatio in Sacra Camera",
+  "intro": "Finge te stare in quieto sanctuario, ubi anni devotionis numquam spem obscuraverunt. Ante te est fidelis servus Dei, provectus annis, adhuc in prece seria se convertens pro iusto successore qui missionem porro pergat. In loco cultus, susurrata preces oriuntur, et responsum advenit modo quo nemo exspectare potuisset.",
+  "clues": [
+    "Sum cuius ossa infirmata sunt et caput canitie fulsit, tamen numquam in prece ad Dominum meum defessus sum.",
+    "Mihi quasi custos animae devotae in sanctuario dedicatae praepositus est, et provisionem cum hoc munere inveni.",
+    "Timebam propter eos qui venturae erant post me, quia sponsa mea sterilis erat et desiderabam heredem iustum.",
+    "Dominum meum secreta ac privata supplicatione imploravi, prolem puram ex praesentia eius petens.",
+    "In mihrab orans stabam cum angeli ad me clamaverunt cum nuntium laetum de Yahya nuntiaverunt.",
+    "Signum petivi, et signum meum erat me per tres noctes cum hominibus non loqui, quamvis sana valetudine, et sanctuarium reliqui eos monstrans ut mane vespereque glorificarem."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Idris propheta",
+        "Propheta Al-Yasa",
+        "Propheta Dhul-Kifl",
+        "Propheta Zacharias",
+        "Propheta Ilyas"
+      ],
+      "answer": "Propheta Zacharias"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "Pharaonem baculo et manu fulgente oppugnavit",
+        "Arcam aedificavit ut diluvium magnum superviveret",
+        "Ab magno pisce in mari deglutitus est",
+        "Ab idololatris in ignem ardentem coniectus est",
+        "Pro iusto herede in senectute, sterilitate non obstante, oravit"
+      ],
+      "answer": "Pro iusto herede in senectute, sterilitate non obstante, oravit"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Vallis sacra Tuwae",
+        "Venter piscis magni",
+        "Arca super aquas",
+        "Ignis ardens idololatrarum",
+        "Mihrab precum"
+      ],
+      "answer": "Mihrab precum"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "Servatus ab igne, factus frigidus et tutus",
+        "Datum est Yahyae ut filio iusto et prophetae",
+        "Isaaco ut filio post Ismaelem concesso",
+        "Absorptus deinde liberatus ex angustia in tenebris",
+        "Servati a diluvio cum credentibus in arca"
+      ],
+      "answer": "Datum est Yahyae ut filio iusto et prophetae"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

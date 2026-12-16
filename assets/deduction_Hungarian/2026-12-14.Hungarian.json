@@ -1,0 +1,61 @@
+{
+  "title": "Az intézkedés, amely elárulta a várost",
+  "intro": "Képzeljünk el egy virágzó kereskedővárost, amely zord völgyek között megbújik, ahová naponta érkeznek karavánok, és a piacok bővelkednek gazdagságban. A jólét alatt azonban a csalás és a korrupció gyökeret vert. A közösségből egy ismerős hang hallatszik, amely becsületes bánásmódra és egyedül Allah iránti odaadásra szólít fel, figyelmeztetve egy szörnyű napra, amelyet a leszámolás beárnyékol.",
+  "clues": [
+    "Testvérként küldtek a saját népemhez, osztozva a származásukban és a városukban.",
+    "Arra szólítottam fel népemet, hogy egyedül Allahot imádják, és hagyják el azt, amit mellette imádnak.",
+    "Figyelmeztettem népemet, hogy ne csaljanak a mértékkel és a súlylal, és ne terjesszék a romlást az országban.",
+    "Népem gúnyt űzött az imámból és a tanácsomból, azt kérdezve, vajon az odaadásom arra utasítja-e őket, hogy hagyják el őseik kereskedelmi szokásait.",
+    "Azt mondtam nekik, hogy csak annyira vágyom a reformra, amennyire csak képes vagyok rá, és hogy a sikerem csak Allah által van.",
+    "Figyelmeztettem őket, hogy az elutasítás a korábbi nemzetekhez hasonló büntetést von maga után, és végül egy hatalmas földrengés ragadta el azokat, akik tagadtak, és élettelenül feküdtek otthonaikban."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Idrisz próféta",
+        "Jalut (Góliát)",
+        "Al-Jásza próféta",
+        "Shuajb próféta",
+        "Namrud"
+      ],
+      "answer": "Shuajb próféta"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "A bárka építése az özönvíz túlélésére",
+        "A méltányosságra és Allah imádatára szólítja fel a medjánokat",
+        "Tűzbe vetik őket bálványok összetöréséért",
+        "Álmok értelmezése egyiptomi börtönben",
+        "A fáraó szembenézése bottal és fehér kézzel"
+      ],
+      "answer": "A méltányosságra és Allah imádatára szólítja fel a medjánokat"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "A Tuwa szent völgye",
+        "Az oszlopok Iram városa",
+        "A Zamzam kútja",
+        "A Nílus folyó",
+        "Madyan - a kereskedelem és a csalás városa"
+      ],
+      "answer": "Madyan - a kereskedelem és a csalás városa"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Elnyelte a föld a kincs iránti büszkeségért",
+        "Hosszú szenvedés és veszteség után felgyógyult",
+        "Megmentve az özönvíztől az Arkában",
+        "Földrengés pusztította el őket, mert elutasították hírnöküket",
+        "Tengerbe fulladt, miközben hívőket üldözött"
+      ],
+      "answer": "Földrengés pusztította el őket, mert elutasították hírnöküket"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

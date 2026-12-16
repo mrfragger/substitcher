@@ -1,0 +1,61 @@
+{
+  "title": "Ìwọ̀n Tí Ó Fi Ìlú Kan Tú",
+  "intro": "Fojú inú wo ìlú ìṣòwò tó ń gbèrú tó wà láàrín àwọn àfonífojì tó lágbára, níbi tí àwọn ọkọ̀ akẹ́rù ń dé lójoojúmọ́ tí ọrọ̀ sì ń kún inú ọjà. Síbẹ̀ lábẹ́ àásìkí, ìwà ìbàjẹ́ àti ìwà ìbàjẹ́ ti gbilẹ̀. Láti inú àwùjọ náà, ohùn kan tí a mọ̀ dáadáa dìde, ó ń kéde fún ṣíṣe òtítọ́ àti ìfọkànsìn sí Allah nìkan, ó ń kìlọ̀ nípa ọjọ́ burúkú kan tí ìṣirò bò mọ́lẹ̀.",
+  "clues": [
+    "Wọ́n rán mi sí àwọn ènìyàn mi gẹ́gẹ́ bí arákùnrin, tí mo sì pín ìran wọn àti ìlú wọn.",
+    "Mo pe awon eniyan mi lati sin Allah nikan soso ati lati fi ohun ti won n sin sile sile.",
+    "Mo kìlọ̀ fún àwọn ènìyàn mi pé kí wọ́n má ṣe rẹ́ àwọn nǹkan jẹ ní ìwọ̀n àti ìwọ̀n, kí wọ́n má sì ṣe tan ìwà ìbàjẹ́ kálẹ̀ ní ilẹ̀ náà.",
+    "Àwọn ènìyàn mi fi àdúrà àti ìmọ̀ràn mi ṣe yẹ̀yẹ́, wọ́n ń béèrè bóyá ìfọkànsìn mi ló mú kí wọ́n fi ọ̀nà àwọn baba ńlá wọn sílẹ̀ nínú iṣẹ́ ajé.",
+    "Mo sọ fún wọn pé mo fẹ́ àtúnṣe bí mo bá ti lè ṣe tó, àti pé àṣeyọrí mi kò sí lábẹ́ Allāhu nìkan.",
+    "Mo kìlọ̀ fún wọn pé ìkọ̀sílẹ̀ yóò mú ìyà bí ti àwọn orílẹ̀-èdè àtijọ́ wá, nígbẹ̀yìn-gbẹ́yín, ìsẹ̀lẹ̀ ńlá kan bẹ́ sílẹ̀ àwọn tí wọ́n sẹ́, wọ́n sì sùn sínú ilé wọn láìsí ẹ̀mí."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Wòlíì Idris",
+        "Jalut (Goliath)",
+        "Wòlíì Al-Yasa",
+        "Wòlíì Ṣúáíbù",
+        "Namrud"
+      ],
+      "answer": "Wòlíì Ṣúáíbù"
+    },
+    "trial": {
+      "label": "Ìdánwò/Ìṣẹ̀lẹ̀",
+      "options": [
+        "Kíkọ́ Ọkọ̀ láti la Ìkún Omi náà já",
+        "Pípè àwọn ará Madyan sí ìwọ̀n tó tọ́ àti ìjọsìn Allah",
+        "Jíjẹ́ tí a jù sínú iná fún fífọ́ àwọn ère",
+        "Ìtumọ̀ àlá ní ọgbà ẹ̀wọ̀n ní Íjíbítì",
+        "Bí a ṣe ń kojú Fáráò pẹ̀lú ọ̀pá àti ọwọ́ funfun"
+      ],
+      "answer": "Pípè àwọn ará Madyan sí ìwọ̀n tó tọ́ àti ìjọsìn Allah"
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Àfonífojì Mímọ́ ti Tuwa",
+        "Ìlú Iramu ti àwọn ọ̀wọ̀n",
+        "Kànga Zamzam",
+        "Odò Náílì",
+        "Madyan - ìlú ìṣòwò àti ìwà ìrẹ́jẹ"
+      ],
+      "answer": "Madyan - ìlú ìṣòwò àti ìwà ìrẹ́jẹ"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "Ilẹ̀ gbé mì nítorí ìgbéraga nínú ìṣúra",
+        "Ó wo ara rẹ̀ sàn lẹ́yìn ìjìyà àti àdánù gígùn",
+        "A gbà á là nínú ọkọ̀ ojú omi kúrò nínú ìkún omi",
+        "Ìsẹ̀lẹ̀ ilẹ̀ sẹ̀ pa wọ́n run nítorí pé wọ́n kọ̀ láti jẹ́ ìránṣẹ́ wọn",
+        "Mo rì sínú òkun nígbà tí mo ń lépa àwọn onígbàgbọ́"
+      ],
+      "answer": "Ìsẹ̀lẹ̀ ilẹ̀ sẹ̀ pa wọ́n run nítorí pé wọ́n kọ̀ láti jẹ́ ìránṣẹ́ wọn"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

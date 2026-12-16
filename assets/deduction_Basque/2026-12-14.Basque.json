@@ -1,0 +1,61 @@
+{
+  "title": "Hiri bat traizionatu zuen neurria",
+  "intro": "Imajinatu merkataritza-herri oparoa, haran malkartsuen artean ezkutatuta, non karabanak egunero iristen diren eta merkatuak aberastasunez gainezka dauden. Hala ere, oparotasunaren azpian, iruzurra eta ustelkeria errotu dira. Komunitatearen barnetik, ahots ezagun bat altxatzen da, jokabide zintzoa eta Ala bakarrik debozioa eskatzen duena, egun ikaragarri baten berri emanez, kontuak estaliko dituen egun ikaragarri baten berri emanez.",
+  "clues": [
+    "Nire herriarengana anaia gisa bidali ninduten, haien leinua eta herria partekatuz.",
+    "Nire herriari dei egin nion Ala bakarrik gurtzera eta Harengandik kanpo gurtzen zutena uztera.",
+    "Nire herriari ohartarazi nion ez zezatela neurri eta pisuan iruzurrik egin eta ez zezatela ustelkeria zabaldu lurraldean.",
+    "Nire herriak nire otoitza eta aholkua iseka egin zien, galdetuz ea nire debozioak arbasoen merkataritza-bideak uzteko agindua ematen ote zien.",
+    "Esan nien ahal nuen neurrian bakarrik nahi nuela erreforma, eta nire arrakasta Allahren bidez bakarrik zegoela.",
+    "Ohartarazi nien ukoak aurreko nazioen antzeko zigorra ekarriko zuela, eta azkenean lurrikara handi batek hartu zituen ukatu zutenak eta bizigabe geratu ziren beren etxeetan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Idris profeta",
+        "Jalut (Goliat)",
+        "Al-Yasa profeta",
+        "Shuayb profeta",
+        "Namrud"
+      ],
+      "answer": "Shuayb profeta"
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Uholdeari aurre egiteko Arka eraikitzea",
+        "Madyan neurri justu batera eta Ala gurtzera deitzea",
+        "Idoloak hausteagatik sutara botatzea",
+        "Ametsak interpretatzea Egiptoko kartzelan",
+        "Faraoiari aurre egitea makila eta esku zuriarekin"
+      ],
+      "answer": "Madyan neurri justu batera eta Ala gurtzera deitzea"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Tuwako Haran Sakratua",
+        "Zutabeen Iram hiria",
+        "Zamzam-eko putzua",
+        "Nilo ibaia",
+        "Madyan - merkataritza eta iruzurraren herria"
+      ],
+      "answer": "Madyan - merkataritza eta iruzurraren herria"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Lurrak irentsia altxorraren harrotasunagatik",
+        "Sufrimendu eta galera luze baten ondoren sendatuta",
+        "Uholdeetatik Arkan salbatua",
+        "Lurrikara batek suntsitu zituen beren mezularia arbuiatzeagatik",
+        "Itsasoan ito zen sinestunen atzetik zihoala"
+      ],
+      "answer": "Lurrikara batek suntsitu zituen beren mezularia arbuiatzeagatik"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

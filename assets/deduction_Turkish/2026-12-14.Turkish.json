@@ -1,0 +1,61 @@
+{
+  "title": "Bir Şehre İhanet Eden Önlem",
+  "intro": "Sarp vadilerin arasına kurulmuş, her gün kervanların geldiği ve pazarların zenginlikle dolup taştığı, gelişen bir ticaret kasabasını hayal edin. Ancak refahın altında hile ve yolsuzluk kök salmış durumda. Topluluğun içinden tanıdık bir ses yükseliyor; dürüst ticarete ve yalnızca Allah'a bağlılığa çağırıyor, hesaplaşmanın gölgesinde kalacak korkunç bir günün yaklaştığı konusunda uyarıyor.",
+  "clues": [
+    "Kendi halkıma kardeş gibi gönderildim, onların soyunu ve kasabasını paylaştım.",
+    "Ben, halkımı yalnızca Allah'a ibadet etmeye ve O'ndan başka taptıkları şeyleri terk etmeye çağırdım.",
+    "Halkımı ölçü ve tartıda hile yapmamaları ve ülkede yolsuzluk yaymamaları konusunda uyardım.",
+    "Halkım dualarımı ve öğütlerimi alaya aldı, dindarlığımın onlara atalarının ticaret yolunu terk etmelerini mi emrettiğini sordular.",
+    "Onlara, reformu sadece kendi gücümle istediğimi ve başarımın yalnızca Allah'tan geldiğini söyledim.",
+    "Onları, reddetmenin eski milletlerde olduğu gibi bir ceza getireceği konusunda uyardım ve sonunda reddedenleri büyük bir deprem vurdu ve evlerinde cansız yattılar."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Peygamber İdris",
+        "Jalut (Goliath)",
+        "Peygamber El-Yasa",
+        "Peygamber Şuayb",
+        "Namrud"
+      ],
+      "answer": "Peygamber Şuayb"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "Tufandan kurtulmak için Nuh'un Gemisi'ni inşa etmek",
+        "Madyan'ı adil ölçüye ve Allah'a ibadete çağırıyoruz.",
+        "Putları kırdığı için ateşe atılmak",
+        "Mısır'da hapishanede rüyaların yorumlanması",
+        "Firavunla asa ve beyaz elle karşı karşıya gelmek"
+      ],
+      "answer": "Madyan'ı adil ölçüye ve Allah'a ibadete çağırıyoruz."
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Tuwa Kutsal Vadisi",
+        "Sütunlu İram Şehri",
+        "Zemzem Kuyusu",
+        "Nil Nehri",
+        "Madyan - ticaret ve hile şehri"
+      ],
+      "answer": "Madyan - ticaret ve hile şehri"
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Hazineye duyulan gurur yüzünden toprak tarafından yutuldu.",
+        "Uzun süren acı ve kayıplardan sonra iyileşti.",
+        "Nuh'un Gemisiyle Tufandan Kurtarıldılar",
+        "Elçilerini reddettikleri için depremle yıkıldılar.",
+        "İnananları kovalarken denizde boğuldu."
+      ],
+      "answer": "Elçilerini reddettikleri için depremle yıkıldılar."
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "La Suplicacion en la Cambra Sagrada",
+  "intro": "Imaginatz-vos de pè dins un santuari tranquille, ont d'annadas de devocion an pas jamai esfondrat l'espèr. Davant vos i a un servicial fidèl d'Allah, avançat d'annadas, encara que vira en pregària seriosa per un successor just per portar la mission endavant. Dins un luòc de culte, una suplica murmurada se lèva, e la responsa arriba d'un biais que degun auriá pas pogut esperar.",
+  "clues": [
+    "Soi un que sos òsses s'afebliguèron e que son cap lusissiá de pels blancs, pasmens me cansèri pas jamai en pregant mon Senhor.",
+    "Me foguèron confiats coma gardian sus una anma devota dedicada al santuari, e trobèri de provision amb aquela carga.",
+    "Temiái per los que vendrián après ieu, perque mon espós èra steril e anhelavi un eretièr just.",
+    "Cridèri mon Senhor dins una supplicacion secrèta e privada, en demandant una descendéncia pura de sa preséncia.",
+    "Èri de pè en pregària dins lo mihrab quand los angèls me cridèron amb de bonas novèlas de Yahya.",
+    "Demandèri un senhal, e mon senhal èra que parlariái pas a las gents pendent tres nuèches, e mai se en bona santat, e quitèri lo santuari en los puntant per glorificar lo matin e lo ser."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui soi ieu?",
+      "options": [
+        "Lo profèta Idris",
+        "Profèta Al-Yasa",
+        "Profèta Dhul-Kifl",
+        "Profèta Zakariya",
+        "Lo profèta Ilyas"
+      ],
+      "answer": "Profèta Zakariya"
+    },
+    "trial": {
+      "label": "Ensag/Eveniment",
+      "options": [
+        "Confrontat lo faraon amb un baston e una man brilhanta",
+        "Bastiguèt una arca per subreviure a una granda inondacion",
+        "Foguèt engolit per un grand peis dins la mar",
+        "Foguèt getat dins un fuòc ardent per d'idolatras",
+        "Preguèt per un eretièr just dins la vielhesa malgrat l'esterilitat"
+      ],
+      "answer": "Preguèt per un eretièr just dins la vielhesa malgrat l'esterilitat"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "La val sacrada de Tuwa",
+        "Lo ventre del grand peis",
+        "L'arca sus las aigas",
+        "Lo fuòc ardent dels idolatres",
+        "Lo mihrab de la pregària"
+      ],
+      "answer": "Lo mihrab de la pregària"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Salvat del fuòc fach fresc e segur",
+        "Acordat Yahya coma un filh e profèta just",
+        "Concediguèt Isaac coma filh après Ismael",
+        "Engolit puèi desliurat de la destressa dins l'escur",
+        "Salvat de l'inondacion amb de cresents dins l'arca"
+      ],
+      "answer": "Acordat Yahya coma un filh e profèta just"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

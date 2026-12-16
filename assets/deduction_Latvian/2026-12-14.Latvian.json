@@ -1,0 +1,61 @@
+{
+  "title": "Pasākums, kas nodeva pilsētu",
+  "intro": "Iztēlojieties plaukstošu tirdzniecības pilsētu, kas paslēpusies starp nelīdzenām ielejām, kur katru dienu ierodas karavānas un tirgi pārpildīti ar bagātību. Tomēr zem labklājības ir iesakņojusies krāpšana un korupcija. No kopienas iekšienes atskan pazīstama balss, kas aicina uz godīgu rīcību un uzticību tikai Allāham, brīdinot par briesmīgu dienu, ko aizēnos atmaksas brīdis.",
+  "clues": [
+    "Es tiku sūtīts pie savas tautas kā brālis, daloties viņu dzimtā un pilsētā.",
+    "Es aicināju savus ļaudis pielūgt tikai Allāhu un atteikties no tā, ko viņi pielūdza Viņa vietā.",
+    "Es brīdināju savus ļaudis nekrāpties mērī un svarā un neizplatīt zemē netikumību.",
+    "Mani ļaudis izsmēja manu lūgšanu un padomu, jautājot, vai mana dievbijība liek viņiem atteikties no savu senču tirdzniecības ceļiem.",
+    "Es viņiem teicu, ka vēlos reformas tikai tik daudz, cik vien spēju, un ka mani panākumi ir tikai pateicoties Allāham.",
+    "Es viņus brīdināju, ka noraidījums nesīs tādu pašu sodu kā iepriekšējām tautām, un beigās tos, kas noliedza, sagrāba spēcīga zemestrīce, un viņi gulēja bez dzīvības savās mājās."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Pravietis Idriss",
+        "Džaluts (Goliāts)",
+        "Pravietis Al-Jasa",
+        "Pravietis Šuaibs",
+        "Namrud"
+      ],
+      "answer": "Pravietis Šuaibs"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Šķirsta būvēšana, lai pārdzīvotu plūdus",
+        "Aicinot Madjanu uz taisnīgu mēru un Allāha pielūgšanu",
+        "Tiek iemesti ugunī par elku salauzšanu",
+        "Sapņu interpretācija cietumā Ēģiptē",
+        "Sastopoties ar faraonu ar nūju un baltu roku"
+      ],
+      "answer": "Aicinot Madjanu uz taisnīgu mēru un Allāha pielūgšanu"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Tuvas svētā ieleja",
+        "Iramas pīlāru pilsēta",
+        "Zamzama aka",
+        "Nīlas upe",
+        "Madjana — tirdzniecības un krāpšanas pilsēta"
+      ],
+      "answer": "Madjana — tirdzniecības un krāpšanas pilsēta"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Zeme norīja lepnuma par dārgumiem dēļ",
+        "Atveseļojies pēc ilgām ciešanām un zaudējuma",
+        "Glābts šķirstā no plūdiem",
+        "Iznīcināti zemestrīcē par sava vēstneša noraidīšanu",
+        "Noslīka jūrā, vajājot ticīgos"
+      ],
+      "answer": "Iznīcināti zemestrīcē par sava vēstneša noraidīšanu"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

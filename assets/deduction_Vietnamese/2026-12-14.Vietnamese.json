@@ -1,0 +1,61 @@
+{
+  "title": "Biện pháp phản bội thành phố",
+  "intro": "Hãy hình dung một thị trấn thương mại thịnh vượng nằm giữa những thung lũng hiểm trở, nơi các đoàn lữ hành cập bến mỗi ngày và các khu chợ tràn ngập của cải. Nhưng ẩn dưới sự thịnh vượng đó, gian lận và tham nhũng đã bén rễ. Từ trong cộng đồng, một giọng nói quen thuộc vang lên, kêu gọi sự trung thực và lòng tận tụy duy nhất dành cho Allah, cảnh báo về một ngày khủng khiếp bị bao phủ bởi sự phán xét.",
+  "clues": [
+    "Tôi được gửi về với những người thân yêu của mình như một người anh em, cùng chung dòng dõi và thị trấn với họ.",
+    "Tôi kêu gọi dân chúng của tôi chỉ thờ phượng Allah duy nhất và từ bỏ mọi thứ họ thờ phượng ngoài Ngài.",
+    "Tôi đã cảnh báo người dân của mình không được gian lận trong việc đo lường và cân nặng, cũng như không được lan truyền tham nhũng trong đất nước.",
+    "Dân chúng chế giễu lời cầu nguyện và lời khuyên của tôi, hỏi rằng liệu lòng thành kính của tôi có bắt buộc họ phải từ bỏ những phương thức buôn bán truyền thống của tổ tiên họ hay không.",
+    "Tôi nói với họ rằng tôi chỉ mong muốn cải cách trong khả năng của mình, và thành công của tôi chỉ có được nhờ Allah.",
+    "Tôi đã cảnh báo họ rằng sự từ chối sẽ mang lại hình phạt giống như những gì đã xảy ra với các quốc gia trước đây, và cuối cùng một trận động đất dữ dội đã ập đến những kẻ chối bỏ, khiến họ nằm bất động trong nhà."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tôi là ai?",
+      "options": [
+        "Tiên tri Idris",
+        "Jalut (Goliath)",
+        "Tiên tri Al-Yasa",
+        "Tiên tri Shuayb",
+        "Namrud"
+      ],
+      "answer": "Tiên tri Shuayb"
+    },
+    "trial": {
+      "label": "Thử nghiệm/Sự kiện",
+      "options": [
+        "Xây dựng con tàu Noah để sống sót qua trận Đại hồng thủy",
+        "Kêu gọi người Madyan hướng đến sự công bằng và thờ phụng Allah.",
+        "Bị ném vào lửa vì tội phá hủy tượng thần",
+        "Giải mã giấc mơ trong tù ở Ai Cập",
+        "Đối đầu với Pharaoh bằng cây gậy và bàn tay trắng"
+      ],
+      "answer": "Kêu gọi người Madyan hướng đến sự công bằng và thờ phụng Allah."
+    },
+    "location": {
+      "label": "Yếu tố chính",
+      "options": [
+        "Thung lũng linh thiêng Tuwa",
+        "Thành phố Iram của những Cột trụ",
+        "Giếng Zamzam",
+        "Sông Nile",
+        "Madyan - thị trấn buôn bán và lừa đảo"
+      ],
+      "answer": "Madyan - thị trấn buôn bán và lừa đảo"
+    },
+    "outcome": {
+      "label": "Kết quả",
+      "options": [
+        "Bị đất nuốt chửng vì lòng kiêu hãnh về kho báu",
+        "Được chữa lành sau quãng thời gian dài đau khổ và mất mát.",
+        "Được cứu thoát khỏi trận Đại hồng thủy trong con tàu Nô-ê",
+        "Bị động đất tàn phá vì đã từ chối sứ giả của họ.",
+        "Chết đuối trên biển khi đang truy đuổi những người tin Chúa"
+      ],
+      "answer": "Bị động đất tàn phá vì đã từ chối sứ giả của họ."
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

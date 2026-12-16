@@ -1,0 +1,61 @@
+{
+  "title": "An Beart a Bhrath Cathair",
+  "intro": "Samhlaigh baile trádála rathúil suite idir gleannta garbha, áit a dtagann carbhán gach lá agus a líonann margaí le saibhreas. Ach faoin rathúnas, tá calaois agus éilliú tar éis fréamhacha a ghabháil. Ón bpobal féin, tagann guth aitheanta chun cinn, ag iarraidh déileáil mhacánta agus dílseacht d’Allah amháin, ag tabhairt rabhaidh faoi lá uafásach faoi scáth an chuntais.",
+  "clues": [
+    "Cuireadh chuig mo mhuintir féin mé mar dheartháir, ag roinnt a sinsearachta agus a mbaile.",
+    "D’iarr mé ar mo mhuintir adhradh a thabhairt d’Allah ina aonar agus tréigean a dhéanamh ar a raibh siad ag adhradh seachas é.",
+    "Thug mé rabhadh do mo mhuintir gan calaois a dhéanamh i dtomhas agus i meáchan agus gan éilliú a scaipeadh sa tír.",
+    "Rinne mo mhuintir ceap magaidh de mo phaidir agus de mo chomhairle, ag fiafraí díobh an raibh mo dhúthracht ag ordú dóibh bealaí a sinsear sa trádáil a thréigean.",
+    "Dúirt mé leo nach raibh uaim ach athchóiriú a dhéanamh a oiread agus a bhí ar mo chumas, agus nach raibh mo rath ach trí Allah.",
+    "Thug mé rabhadh dóibh go mbeadh pionós mar thoradh ar dhiúltú, cosúil leis an bpionós a bhí ar náisiúin roimhe seo, agus sa deireadh ghabh crith talún ollmhór iad siúd a shéan agus luigh siad gan bheatha ina dtithe."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "An Fáidh Idris",
+        "Jalut (Goliath)",
+        "An Fáidh Al-Yasa",
+        "Fáidh Shuayb",
+        "Namrud"
+      ],
+      "answer": "Fáidh Shuayb"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Ag Tógáil na hÁirce chun maireachtáil ón Tuile",
+        "Glaoch ar Madyan go cothrom agus adhradh Allah",
+        "A bheith caite isteach sa tine as idols a bhriseadh",
+        "Ag léirmhíniú aislingí i bpríosún san Éigipt",
+        "Ag tabhairt aghaidh ar Pharao le bata agus lámh bhán"
+      ],
+      "answer": "Glaoch ar Madyan go cothrom agus adhradh Allah"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "Gleann Naofa Tuwa",
+        "Cathair Iram na bPiléar",
+        "Tobar Zamzam",
+        "Abhainn na Níle",
+        "Madyan - baile trádála agus calaoise"
+      ],
+      "answer": "Madyan - baile trádála agus calaoise"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Slogtha ag an talamh ar son bróid as stór",
+        "Slánaithe tar éis fulaingt agus caillteanas fada",
+        "Sábháilte san Áirc ón Tuile",
+        "Scriosta ag crith talún as a dteachtaire a dhiúltú",
+        "Bádh sa bhfarraige agus é ag tóraíocht creidmheach"
+      ],
+      "answer": "Scriosta ag crith talún as a dteachtaire a dhiúltú"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Prošnja v sveti sobi",
+  "intro": "Predstavljajte si, da stojite v tihem svetišču, kjer leta predanosti nikoli niso zameglila upanja. Pred vami je zvesti Alahov služabnik, v letih, ki še vedno goreče moli za pravičnega naslednika, ki bi nadaljeval poslanstvo. V bogoslužnem prostoru se dvigne šepetana prošnja in odgovor prispe na način, ki ga nihče ni mogel pričakovati.",
+  "clues": [
+    "Sem nekdo, čigar kosti so oslabele in čigar glava se je lesketala od belih las, vendar se nikoli nisem utrudil v prošnji svojemu Gospodu.",
+    "Zaupali so mi skrbništvo nad pobožno dušo, posvečeno v svetišču, in s to nalogo sem našel oskrbo.",
+    "Bal sem se za tiste, ki bodo prišli za mano, saj je bila moja žena neplodna in hrepenel sem po pravičnem dediču.",
+    "V tajni, zasebni prošnji sem klical svojega Gospoda in ga prosil za čistega potomca iz Njegove navzočnosti.",
+    "Stal sem v molitvi v mihrabu, ko so me angeli poklicali z veselo novico o Yahyi.",
+    "Prosil sem za znamenje in moje znamenje je bilo, da tri noči ne bom govoril z ljudmi, čeprav sem bil trdnega zdravja, in sem zapustil svetišče, s čimer sem jim pokazal, naj slavijo jutro in večer."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Prerok Idris",
+        "Prerok Al-Jasa",
+        "Prerok Zul-Kifl",
+        "Prerok Zakarija",
+        "Prerok Iljas"
+      ],
+      "answer": "Prerok Zakarija"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "Soočil se je s faraonom s palico in sijočo roko",
+        "Zgradil je barko, da bi preživel veliko poplavo",
+        "Požrla ga je velika riba v morju",
+        "Malikovalci so ga vrgli v plameneč ogenj",
+        "Molil za pravičnega dediča v starosti kljub neplodnosti"
+      ],
+      "answer": "Molil za pravičnega dediča v starosti kljub neplodnosti"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Sveta dolina Tuwa",
+        "Trebuh velike ribe",
+        "Barka na vodah",
+        "Plameneči ogenj malikovalcev",
+        "Mihrab za molitev"
+      ],
+      "answer": "Mihrab za molitev"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Rešeni pred ognjem, ohlajeni in varni",
+        "Yahya je bil priznan kot pravični sin in prerok",
+        "Izaku je bil podeljen kot sin po Izmaelu",
+        "Pogoltnjen, nato pa rešen iz stiske v temi",
+        "Rešeni pred potopom z verniki v barki"
+      ],
+      "answer": "Yahya je bil priznan kot pravični sin in prerok"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Ukrep, ki je izdal mesto",
+  "intro": "Predstavljajte si cvetoče trgovsko mesto, stisnjeno med razgibanimi dolinami, kamor vsak dan prihajajo karavane in tržnice prekipevajo od bogastva. Vendar sta se pod blaginjo ukoreninili goljufija in korupcija. Iz skupnosti se dviga znan glas, ki poziva k poštenemu poslovanju in predanosti samo Alahu ter opozarja na grozen dan, ki ga bo zasenčilo obračunavanje.",
+  "clues": [
+    "Poslan sem bil k svojemu ljudstvu kot brat, da sem delil njihovo rodovno poreklo in njihovo mesto.",
+    "Poklical sem svoje ljudstvo, naj častijo samo Alaha in naj opustijo tisto, kar častijo poleg Njega.",
+    "Svoje ljudstvo sem opozoril, naj ne goljufajo pri meri in tehtanju in naj ne širijo korupcije v deželi.",
+    "Moje ljudstvo se je posmehovalo moji molitvi in ​​mojemu nasvetu ter spraševalo, ali jim moja predanost zapoveduje, naj opustijo načine svojih prednikov v trgovini.",
+    "Rekel sem jim, da si reforme želim le toliko, kolikor sem le zmožen, in da je moj uspeh le po Alahu.",
+    "Opozoril sem jih, da bo zavrnitev prinesla kazen, podobno kazni prejšnjih narodov, in na koncu je tiste, ki so zanikali, zajel močan potres in so obležali brez življenja v svojih domovih."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Prerok Idris",
+        "Džalut (Goljat)",
+        "Prerok Al-Jasa",
+        "Prerok Šuajb",
+        "Namrud"
+      ],
+      "answer": "Prerok Šuajb"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "Gradnja barke za preživetje potopa",
+        "Poziv Madjancem k pravični meri in čaščenju Alaha",
+        "Biti vržen v ogenj zaradi razbijanja idolov",
+        "Razlaga sanj v zaporu v Egiptu",
+        "Soočenje s faraonom s palico in belo roko"
+      ],
+      "answer": "Poziv Madjancem k pravični meri in čaščenju Alaha"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Sveta dolina Tuwa",
+        "Mesto Irama stebrov",
+        "Vodnjak Zamzam",
+        "Reka Nil",
+        "Madyan - mesto trgovine in goljufij"
+      ],
+      "answer": "Madyan - mesto trgovine in goljufij"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Požrla ga je zemlja zaradi ponosa na zaklad",
+        "Ozdravljen po dolgem trpljenju in izgubi",
+        "Rešeni v barki pred potopom",
+        "Uničen v potresu, ker je zavrnil njihovega poslanca",
+        "Utopil se je v morju, medtem ko je zasledoval vernike"
+      ],
+      "answer": "Uničen v potresu, ker je zavrnil njihovega poslanca"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

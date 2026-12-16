@@ -1,0 +1,61 @@
+{
+  "title": "La supplication dans la chambre sacrée",
+  "intro": "Imaginez-vous dans un sanctuaire paisible, où des années de dévotion n'ont jamais altéré l'espoir. Devant vous se tient un fidèle serviteur d'Allah, âgé et fervent, qui prie encore avec ferveur pour qu'un successeur pieux poursuive la mission. Dans ce lieu de culte, une supplication murmurée s'élève, et la réponse arrive d'une manière inattendue.",
+  "clues": [
+    "Je suis de ceux dont les os se sont affaiblis et dont la tête a blanchi sous les cheveux, et pourtant je ne me suis jamais lassé de supplier mon Seigneur.",
+    "On m'a confié la garde d'une âme pieuse vouée au sanctuaire, et j'ai trouvé de quoi subvenir à mes besoins dans cette tâche.",
+    "Je craignais pour ceux qui viendraient après moi, car mon épouse était stérile et je désirais ardemment un héritier juste.",
+    "J'ai invoqué mon Seigneur dans une supplication secrète et privée, lui demandant une descendance pure venant de Sa présence.",
+    "J'étais en prière dans le mihrab lorsque les anges m'ont appelé pour m'annoncer la bonne nouvelle de Yahya.",
+    "J'ai demandé un signe, et le signe que j'ai reçu fut que je ne parlerais à personne pendant trois nuits, bien qu'en parfaite santé, et j'ai quitté le sanctuaire en les désignant du doigt pour glorifier le matin et le soir."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Le prophète Idris",
+        "Prophète Al-Yasa",
+        "Prophète Dhul-Kifl",
+        "Prophète Zakariya",
+        "Le prophète Ilyas"
+      ],
+      "answer": "Prophète Zakariya"
+    },
+    "trial": {
+      "label": "Essai/Événement",
+      "options": [
+        "Il a confronté le pharaon avec un bâton et une main brillante",
+        "Ils ont construit une arche pour survivre à un grand déluge.",
+        "A été avalé par un grand poisson dans la mer",
+        "Il fut jeté dans un brasier par des idolâtres",
+        "Elle a prié pour avoir un héritier juste dans sa vieillesse malgré sa stérilité"
+      ],
+      "answer": "Elle a prié pour avoir un héritier juste dans sa vieillesse malgré sa stérilité"
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "La vallée sacrée de Tuwa",
+        "Le ventre du grand poisson",
+        "L'arche sur les eaux",
+        "Le feu flamboyant des idolâtres",
+        "Le mihrab de la prière"
+      ],
+      "answer": "Le mihrab de la prière"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "Sauvé des flammes, refroidi et en sécurité",
+        "Il accorda à Yahya la reconnaissance de son fils juste et de son prophète.",
+        "Isaac fut accordé comme fils après Ismaël",
+        "Avalé puis délivré de la détresse dans les ténèbres",
+        "Sauvés du déluge avec les croyants dans l'arche"
+      ],
+      "answer": "Il accorda à Yahya la reconnaissance de son fils juste et de son prophète."
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

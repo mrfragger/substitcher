@@ -1,0 +1,61 @@
+{
+  "title": "Molitva u svetoj odaji",
+  "intro": "Zamislite da stojite u tihom svetištu, gdje godine odanosti nikada nisu ugasile nadu. Pred vama je vjerni Allahov sluga, u poodmaklim godinama, koji se još uvijek iskreno moli za pravednog nasljednika koji će nastaviti misiju. Na mjestu bogosluženja, čuje se šapat molbe, a odgovor stiže na način koji niko nije mogao očekivati.",
+  "clues": [
+    "Ja sam onaj čije su kosti oslabile i čija je glava blistala od bijele kose, ali nikada nisam posustao u molitvi upućenoj mom Gospodaru.",
+    "Bio sam povjeren kao čuvar pobožne duše posvećene u svetištu i našao sam opskrbu u toj zadaći.",
+    "Bojao sam se za one koji će doći poslije mene, jer je moja supruga bila neplodna, a ja sam čeznuo za pravednim nasljednikom.",
+    "Prizvao sam svog Gospodara u tajnoj, privatnoj dovi, tražeći čisto potomstvo iz Njegovog prisustva.",
+    "Stajao sam u molitvi u mihrabu kada su me anđeli pozvali s radosnom viješću o Jahji.",
+    "Zatražio sam znak, a moj znak je bio da neću razgovarati s ljudima tri noći, iako sam bio dobrog zdravlja, te sam napustio svetište pokazujući im da slave jutro i večer."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko sam ja?",
+      "options": [
+        "Poslanik Idris",
+        "Poslanik Al-Yasa",
+        "Poslanik Zul-Kifl",
+        "Poslanik Zakarija",
+        "Poslanik Iljas"
+      ],
+      "answer": "Poslanik Zakarija"
+    },
+    "trial": {
+      "label": "Proba/Događaj",
+      "options": [
+        "Suočio se s faraonom sa štapom i sjajnom rukom",
+        "Izgradio je arku da preživi veliku poplavu",
+        "Progutala ga je velika riba u moru",
+        "Bačen u plamteću vatru od strane idolopoklonika",
+        "Molio se za pravednog nasljednika u starosti uprkos neplodnosti"
+      ],
+      "answer": "Molio se za pravednog nasljednika u starosti uprkos neplodnosti"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Sveta dolina Tuwa",
+        "Utroba velike ribe",
+        "Barka na vodama",
+        "Plamteća vatra idolopoklonika",
+        "Mihrab za molitvu"
+      ],
+      "answer": "Mihrab za molitvu"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Spašen od vatre, učinjen hladnim i sigurnim",
+        "Jahja je proglašen pravednim sinom i prorokom.",
+        "Dodijeljen mu je Izak kao sin nakon Izmaela",
+        "Progutana, a zatim izbavljena iz nevolje u tami",
+        "Spašen od potopa s vjernicima u arci"
+      ],
+      "answer": "Jahja je proglašen pravednim sinom i prorokom."
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

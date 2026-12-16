@@ -1,0 +1,61 @@
+{
+  "title": "La supplica nella camera sacra",
+  "intro": "Immaginate di trovarvi in ​​un santuario silenzioso, dove anni di devozione non hanno mai affievolito la speranza. Davanti a voi c'è un fedele servo di Allah, anziano, che continua a pregare con fervore per un successore giusto che porti avanti la missione. In un luogo di culto, si leva una supplica sussurrata, e la risposta arriva in un modo che nessuno avrebbe potuto immaginare.",
+  "clues": [
+    "Io sono uno le cui ossa si sono indebolite e la cui testa si è ricoperta di capelli bianchi, eppure non mi sono mai stancato di supplicare il mio Signore.",
+    "Mi fu affidata la cura di un'anima devota consacrata al santuario, e trovai il modo di assolvere a tale incarico.",
+    "Temevo per coloro che sarebbero venuti dopo di me, poiché la mia sposa era sterile e desideravo ardentemente un erede giusto.",
+    "Ho invocato il mio Signore in una supplica segreta e privata, chiedendo una discendenza pura dalla Sua presenza.",
+    "Ero in preghiera nel mihrab quando gli angeli mi hanno chiamato annunciandomi la lieta novella di Yahya.",
+    "Ho chiesto un segno, e il mio segno è stato che non avrei parlato con nessuno per tre notti, pur in buona salute, e ho lasciato il santuario indicando loro per glorificare il mattino e la sera."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "Il profeta Idris",
+        "Profeta Al-Yasa",
+        "Profeta Dhul-Kifl",
+        "Profeta Zakariya",
+        "Il profeta Ilia"
+      ],
+      "answer": "Profeta Zakariya"
+    },
+    "trial": {
+      "label": "Prova/Evento",
+      "options": [
+        "Si presentò al faraone con un bastone e una mano splendente",
+        "Costruirono un'arca per sopravvivere a un grande diluvio.",
+        "Fu inghiottito da un grosso pesce nel mare",
+        "Fu gettato in un fuoco ardente dagli idolatri",
+        "Pregò per un erede giusto in vecchiaia nonostante la sterilità"
+      ],
+      "answer": "Pregò per un erede giusto in vecchiaia nonostante la sterilità"
+    },
+    "location": {
+      "label": "Elemento chiave",
+      "options": [
+        "La valle sacra di Tuwa",
+        "Il ventre del grande pesce",
+        "L'arca sulle acque",
+        "Il fuoco ardente degli idolatri",
+        "Il mihrab della preghiera"
+      ],
+      "answer": "Il mihrab della preghiera"
+    },
+    "outcome": {
+      "label": "Risultato",
+      "options": [
+        "Salvato dal fuoco, raffreddato e messo in sicurezza",
+        "Concesse a Yahya il titolo di figlio giusto e profeta.",
+        "Concesse Isacco come figlio dopo Ismaele",
+        "Inghiottito e poi liberato dall'angoscia nell'oscurità",
+        "Salvati dal diluvio insieme ai credenti nell'arca"
+      ],
+      "answer": "Concesse a Yahya il titolo di figlio giusto e profeta."
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

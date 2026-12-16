@@ -1,0 +1,61 @@
+{
+  "title": "Lutja në Dhomën e Shenjtë",
+  "intro": "Imagjino të qëndrosh në një vend të shenjtë të qetë, ku vitet e përkushtimit nuk e kanë zbehur kurrë shpresën. Përpara teje është një shërbëtor besnik i Allahut, i shtyrë në moshë, që ende lutet me zell për një pasardhës të drejtë që ta çojë përpara misionin. Në një vend adhurimi, një lutje e pëshpëritur ngrihet dhe përgjigjja vjen në një mënyrë që askush nuk mund ta priste.",
+  "clues": [
+    "Unë jam ai që më janë dobësuar kockat dhe i është zbardhur koka me flokë të bardhë, megjithatë kurrë nuk jam lodhur duke iu lutur Zotit tim.",
+    "Më ishte besuar si kujdestar i një shpirti të devotshëm të përkushtuar në shenjtërore dhe gjeta furnizim me këtë detyrë.",
+    "Kisha frikë për ata që do të vinin pas meje, sepse bashkëshortja ime ishte shterpë dhe dëshiroja një trashëgimtar të drejtë.",
+    "Iu luta Zotit tim në një lutje të fshehtë dhe private, duke kërkuar një pasardhës të pastër nga prania e Tij.",
+    "Isha duke u lutur në mihrab kur engjëjt më thirrën me lajmin e gëzuar për Jahjanë.",
+    "Kërkova një shenjë dhe shenja ime ishte se nuk do të flisja me njerëzit për tre netë, megjithëse isha mirë me shëndet, dhe dola nga shenjtërorja duke treguar drejt tyre për të lavdëruar mëngjesin dhe mbrëmjen."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kush jam unë?",
+      "options": [
+        "Profeti Idris",
+        "Profeti Al-Jasa",
+        "Profeti Dhul-Kifl",
+        "Profeti Zekerija",
+        "Profeti Ilyas"
+      ],
+      "answer": "Profeti Zekerija"
+    },
+    "trial": {
+      "label": "Provë/Ngjarje",
+      "options": [
+        "U përball me Faraonin me një shkop dhe një dorë që shkëlqente",
+        "Ndërtoi një arkë për të mbijetuar një përmbytje të madhe",
+        "U gëlltit nga një peshk i madh në det",
+        "U hodh në një zjarr flakërues nga idhujtarët",
+        "U lut për një trashëgimtar të drejtë në pleqëri pavarësisht shterpësisë"
+      ],
+      "answer": "U lut për një trashëgimtar të drejtë në pleqëri pavarësisht shterpësisë"
+    },
+    "location": {
+      "label": "Elementi kyç",
+      "options": [
+        "Lugina e shenjtë e Tuwas",
+        "Barku i peshkut të madh",
+        "Arka mbi ujëra",
+        "Zjarri flakërues i idhujtarëve",
+        "Mihrabi i namazit"
+      ],
+      "answer": "Mihrabi i namazit"
+    },
+    "outcome": {
+      "label": "Rezultati",
+      "options": [
+        "I shpëtuar nga zjarri, i bërë i freskët dhe i sigurt",
+        "Ia dha Jahjasë si bir dhe profet të drejtë",
+        "I dha Isakut si bir pas Ismaelit",
+        "U gëlltit dhe pastaj u çlirua nga ankthi në errësirë",
+        "Shpëtuar nga përmbytja me besimtarët në arkë"
+      ],
+      "answer": "Ia dha Jahjasë si bir dhe profet të drejtë"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

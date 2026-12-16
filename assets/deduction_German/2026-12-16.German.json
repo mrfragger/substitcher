@@ -1,0 +1,61 @@
+{
+  "title": "Die Bitte im Heiligen Kammer",
+  "intro": "Stell dir vor, du stehst in einem stillen Heiligtum, wo jahrelange Hingabe die Hoffnung nie getrübt hat. Vor dir steht ein treuer Diener Allahs, hochbetagt, der immer noch inständig für einen rechtschaffenen Nachfolger betet, der sein Werk fortführen soll. In diesem Gotteshaus ertönt ein leises Flehen, und die Antwort kommt auf unerwartete Weise.",
+  "clues": [
+    "Ich bin einer, dessen Knochen schwach wurden und dessen Haupt von weißem Haar glänzte, doch ich wurde nie müde, zu meinem Herrn zu beten.",
+    "Mir wurde die Aufsicht über eine fromme Seele anvertraut, die im Heiligtum geweiht war, und ich fand Erfüllung in dieser Aufgabe.",
+    "Ich fürchtete um die, die nach mir kommen würden, denn meine Frau war unfruchtbar und ich sehnte mich nach einem gerechten Erben.",
+    "Ich rief meinen Herrn in einem geheimen, privaten Gebet an und bat ihn um einen reinen Nachkommen aus seiner Gegenwart.",
+    "Ich stand im Gebet in der Mihrab-Nische, als die Engel mir die frohe Botschaft von Yahya verkündeten.",
+    "Ich bat um ein Zeichen, und mein Zeichen war, dass ich drei Nächte lang, obwohl bei bester Gesundheit, mit niemandem sprechen würde und das Heiligtum verließ, indem ich morgens und abends auf sie deutete, um sie zu preisen."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Prophet Idris",
+        "Prophet Al-Yasa",
+        "Prophet Dhul-Kifl",
+        "Prophet Zakariya",
+        "Prophet Ilyas"
+      ],
+      "answer": "Prophet Zakariya"
+    },
+    "trial": {
+      "label": "Prozess/Veranstaltung",
+      "options": [
+        "Er konfrontierte den Pharao mit einem Stab und einer glänzenden Hand",
+        "Er baute eine Arche, um eine große Flut zu überleben.",
+        "Wurde von einem großen Fisch im Meer verschluckt",
+        "Wurde von Götzendienern in ein loderndes Feuer geworfen.",
+        "Ich betete trotz meiner Unfruchtbarkeit im Alter um einen gerechten Erben."
+      ],
+      "answer": "Ich betete trotz meiner Unfruchtbarkeit im Alter um einen gerechten Erben."
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Das heilige Tal von Tuwa",
+        "Der Bauch des großen Fisches",
+        "Die Arche auf dem Wasser",
+        "Das lodernde Feuer der Götzendiener",
+        "Der Mihrab des Gebets"
+      ],
+      "answer": "Der Mihrab des Gebets"
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Aus dem Feuer gerettet, kühl und sicher gemacht",
+        "Yahya wurde als gerechter Sohn und Prophet anerkannt.",
+        "Isaak wurde nach Ismael als Sohn gewährt.",
+        "Verschluckt und dann in der Dunkelheit aus der Not erlöst.",
+        "Mit den Gläubigen in der Arche vor der Sintflut gerettet"
+      ],
+      "answer": "Yahya wurde als gerechter Sohn und Prophet anerkannt."
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

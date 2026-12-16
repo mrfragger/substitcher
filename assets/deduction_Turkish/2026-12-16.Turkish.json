@@ -1,0 +1,61 @@
+{
+  "title": "Kutsal Odada Yalvarış",
+  "intro": "Yıllarca süren bağlılığın umudu asla söndürmediği sessiz bir mabette durduğunuzu hayal edin. Karşınızda, Allah'ın sadık bir kulu, yaşlı bir adam, görevi devam ettirecek dürüst bir halef için hâlâ içtenlikle dua ediyor. Bir ibadet yerinde, fısıltıyla bir yakarış yükseliyor ve cevap kimsenin beklemediği bir şekilde geliyor.",
+  "clues": [
+    "Kemiklerim zayıflamış, başım beyaz saçlarla parıldamış olanlardanım ben; fakat Rabbime yalvarmaktan asla yorulmadım.",
+    "Kutsal mekânda kendini adamış dindar bir ruhun koruyucusu olarak görevlendirildim ve bu görevi layıkıyla yerine getirdim.",
+    "Benden sonra gelecekler için endişeleniyordum, çünkü eşim kısırdı ve ben dürüst bir varis istiyordum.",
+    "Rabbime gizli, özel bir dua ile seslendim ve O'nun huzurundan temiz bir evlat istedim.",
+    "Mihrabda dua ederken melekler bana Yahya'nın müjdesini verdiler.",
+    "Bir işaret istedim ve işaretim, sağlıklı olmama rağmen üç gece boyunca insanlarla konuşmamak oldu; kutsal alandan ayrılırken onlara sabahı ve akşamı yüceltmelerini işaret ettim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Peygamber İdris",
+        "Peygamber El-Yasa",
+        "Peygamber Zül-Kifl",
+        "Peygamber Zekeriya",
+        "Peygamber İlyas"
+      ],
+      "answer": "Peygamber Zekeriya"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "Firavunun karşısına asa ve parlayan bir elle çıktı.",
+        "Büyük bir tufandan kurtulmak için bir gemi inşa edildi.",
+        "Denizde büyük bir balık tarafından yutuldu.",
+        "Putperestler tarafından alev alev yanan bir ateşe atıldı.",
+        "Kısırlığına rağmen yaşlılığında dürüst bir varis için dua etti."
+      ],
+      "answer": "Kısırlığına rağmen yaşlılığında dürüst bir varis için dua etti."
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Tuwa'nın kutsal vadisi",
+        "Büyük balığın karnı",
+        "Sular üzerindeki gemi",
+        "Putperestlerin alev alev yanan ateşi",
+        "Namaz mihrab"
+      ],
+      "answer": "Namaz mihrab"
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Yangından kurtarıldı, soğutuldu ve güvenli hale getirildi.",
+        "Yahya'ya salih bir oğul ve peygamber bahşedildi.",
+        "İsmail'den sonra İshak'a oğul verildi.",
+        "Yutuldu, sonra karanlıkta sıkıntıdan kurtarıldı",
+        "Nuh'un gemisinde inananlarla birlikte tufandan kurtuldular."
+      ],
+      "answer": "Yahya'ya salih bir oğul ve peygamber bahşedildi."
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

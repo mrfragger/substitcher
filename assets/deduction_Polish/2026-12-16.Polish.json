@@ -1,0 +1,61 @@
+{
+  "title": "Błaganie w Komnacie Świętej",
+  "intro": "Wyobraź sobie, że stoisz w cichej świątyni, gdzie lata poświęcenia nigdy nie przyćmiły nadziei. Przed tobą stoi wierny sługa Allaha, w podeszłym wieku, wciąż modlący się żarliwie o prawego następcę, który poprowadzi misję dalej. W miejscu kultu rozbrzmiewa szeptana prośba, a odpowiedź nadchodzi w sposób, którego nikt by się nie spodziewał.",
+  "clues": [
+    "Jestem człowiekiem, którego kości stały się słabe, a głowa pokryła się białymi włosami, jednak nigdy nie znużyłem się w błaganiach do mojego Pana.",
+    "Powierzono mi opiekę nad pobożną duszą, oddaną do dyspozycji świątyni, i zadanie to okazało się dla mnie zaspokojeniem.",
+    "Obawiałem się o tych, którzy przyjdą po mnie, gdyż moja małżonka była niepłodna, a ja pragnąłem mieć sprawiedliwego dziedzica.",
+    "Zwróciłem się do mojego Pana w tajemniczej, prywatnej modlitwie, prosząc o czyste potomstwo od Jego obecności.",
+    "Modliłem się w mihrab, gdy aniołowie zawołali do mnie z radosną nowiną o Yahya.",
+    "Poprosiłem o znak, a moim znakiem było to, że przez trzy noce nie będę rozmawiał z ludźmi, mimo że jestem w dobrym zdrowiu, i opuściłem sanktuarium, wskazując na nich, aby wychwalali poranek i wieczór."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Prorok Idris",
+        "Prorok Al-Jasa",
+        "Prorok Dhul-Kifl",
+        "Prorok Zachariasz",
+        "Prorok Ilyas"
+      ],
+      "answer": "Prorok Zachariasz"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Stanął twarzą w twarz z faraonem, trzymając laskę i błyszczącą rękę",
+        "Zbudował arkę, aby przetrwać wielką powódź",
+        "Został połknięty przez wielką rybę w morzu",
+        "Został wrzucony w płonący ogień przez bałwochwalców",
+        "Modliłem się o sprawiedliwego dziedzica w podeszłym wieku, pomimo niepłodności"
+      ],
+      "answer": "Modliłem się o sprawiedliwego dziedzica w podeszłym wieku, pomimo niepłodności"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Święta dolina Tuwa",
+        "Brzuch wielkiej ryby",
+        "Arka na wodach",
+        "Płonący ogień bałwochwalców",
+        "Mihrab modlitwy"
+      ],
+      "answer": "Mihrab modlitwy"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Ocaleni z pożaru, schłodzeni i bezpieczni",
+        "Yahya został uznany za prawego syna i proroka",
+        "Izaak został mu dany jako syn po Izmaelu",
+        "Połknięty, a następnie uwolniony od udręki w ciemności",
+        "Ocaleni przed potopem z wierzącymi w arce"
+      ],
+      "answer": "Yahya został uznany za prawego syna i proroka"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

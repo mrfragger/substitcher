@@ -1,0 +1,61 @@
+{
+  "title": "It-Talba fil-Kamra Sagra",
+  "intro": "Immaġina wieqfa f’santwarju kwiet, fejn snin ta’ devozzjoni qatt ma naqqsu t-tama. Quddiemek hemm qaddej fidil ta’ Alla, avvanzat fl-età, li għadu jdur f’talba ħerqana għal suċċessur ġust biex imexxi l-missjoni ’l quddiem. F’post ta’ qima, titla’ talba mqajma, u t-tweġiba tasal b’mod li ħadd ma seta’ jistenna.",
+  "clues": [
+    "Jiena wieħed li għadmi dgħajjef u rasi tleqq b’xagħar abjad, iżda qatt ma għejjejt nitlob lill-Mulej tiegħi.",
+    "Ġejt fdat bħala gwardjan ta’ ruħ devota kkonsagrata fis-santwarju, u sibt provvediment b’dak l-inkarigu.",
+    "Bżajt għal dawk li ġew warajja, għax l-għarusa tiegħi kienet sterili u xtaqt werriet ġust.",
+    "Jiena sejħet lill-Mulej tiegħi f'supplika sigrieta u privata, fejn tlabt nisel pur mill-preżenza Tiegħu.",
+    "Kont wieqaf nitlob fil-mihrab meta l-anġli sejħuli bl-aħbar it-tajba ta’ Yahya.",
+    "Tlabt sinjal, u s-sinjal tiegħi kien li ma kontx se nkellem lin-nies għal tlett iljieli, għalkemm kont f’saħħti tajba, u tlaqt mis-santwarju nindika lejhom biex nigglorifika filgħodu u filgħaxija."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "Il-Profeta Idris",
+        "Il-Profeta Al-Yasa",
+        "Il-Profeta Dhul-Kifl",
+        "Profeta Żakkarija",
+        "Profeta Ilyas"
+      ],
+      "answer": "Profeta Żakkarija"
+    },
+    "trial": {
+      "label": "Prova/Avveniment",
+      "options": [
+        "Iffaċċja lill-Fargħun b'bastun u id brillanti",
+        "Bnew arka biex jgħixu wara dilluvju kbir",
+        "Inbela’ minn ħuta kbira fil-baħar",
+        "Intfa’ f’nar jaħraq minn idolatri",
+        "Talab għal werriet ġust fix-xjuħija minkejja l-isterilità"
+      ],
+      "answer": "Talab għal werriet ġust fix-xjuħija minkejja l-isterilità"
+    },
+    "location": {
+      "label": "Element Ewlieni",
+      "options": [
+        "Il-wied sagru ta’ Tuwa",
+        "Iż-żaqq tal-ħuta l-kbira",
+        "L-arka fuq l-ilmijiet",
+        "In-nar jaħraq tal-idolatri",
+        "Il-mihrab tat-talb"
+      ],
+      "answer": "Il-mihrab tat-talb"
+    },
+    "outcome": {
+      "label": "Riżultat",
+      "options": [
+        "Salvat min-nar magħmul frisk u sigur",
+        "Mogħti lil Yahya bħala iben u profeta ġust",
+        "Mogħti lil Iżakk bħala iben wara Ismael",
+        "Nibla’ mbagħad meħlus mid-dwejjaq fid-dlam",
+        "Salvat mid-dilluvju mal-fidili fl-arka"
+      ],
+      "answer": "Mogħti lil Yahya bħala iben u profeta ġust"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

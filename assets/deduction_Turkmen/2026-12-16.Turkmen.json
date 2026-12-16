@@ -1,0 +1,61 @@
+{
+  "title": "Mukaddes otagdaky doga",
+  "intro": "Siziň öňüňizde, ýyllaryň dowamynda ybadat etmegiň hiç haçan umydyny gowşatmadyk asuda mukaddes ýerde durmagyňyzy göz öňüne getiriň. Siziň öňüňizde ýaşy geçen, henizem bu wezipäni öňe sürmek üçin dogry mirasdüşer üçin yhlasly doga edýän Allanyň wepaly hyzmatkäri dur. Ybadathanada pyşyrdaýan ýalbaryş eşidilýär we jogap hiç kimiň garaşmajak ýagdaýda gelýär.",
+  "clues": [
+    "Men süňklerim gowşap, başy ak saçlar bilen ýalpyldap duran adam, ýöne Rebbime ýalbarmakdan hiç haçan ýadamadym.",
+    "Maňa mukaddes ýerde özlerini bagyş eden dindar adamyň goragçysy hökmünde ynandylar we men şol wezipäni ýerine ýetirmegi tapdym.",
+    "Men özümden soň geljekler üçin gorkdum, sebäbi aýalym dölesizdi we men salyh mirasdüşeriň bolmagyny isleýärdim.",
+    "Men Rebbime gizlin, gizlin ýalbaryp, Onuň huzuryndan arassa perzent diledim.",
+    "Men mihrabda namaz okap durkam, perişdeler maňa Ýahýanyň hoş habaryny berdiler.",
+    "Men alamat soradym, alamatym bolsa, sagdyn bolsam-da, üç gije adamlar bilen gürleşmejekdigim boldy we ybadathanadan çykyp, olara ertir we agşam şöhrat bermeklerini görkezdim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kim?",
+      "options": [
+        "Idris pygamber",
+        "Pygamber Al-Ýasa",
+        "Zul-Kifl pygamber",
+        "Pygamber Zakariýa",
+        "Ylýas pygamber"
+      ],
+      "answer": "Pygamber Zakariýa"
+    },
+    "trial": {
+      "label": "Synag/Çäre",
+      "options": [
+        "Fyrownyň garşysyna taýagy we ýalpyldawuk eli bilen çykdy",
+        "Uly silden aman galmak üçin gämi gurdy",
+        "Deňizde uly balyk tarapyndan ýuwudyldy",
+        "Butparazlar tarapyndan ýanyp duran oda taşlandy",
+        "Ösümsizligine garamazdan, garrylykda dogruçyl mirasdüşer üçin doga etdi"
+      ],
+      "answer": "Ösümsizligine garamazdan, garrylykda dogruçyl mirasdüşer üçin doga etdi"
+    },
+    "location": {
+      "label": "Esasy element",
+      "options": [
+        "Tuwanyň mukaddes jülgesi",
+        "Uly balygyň garny",
+        "Suwlaryň üstünde gämi",
+        "Butparazlaryň ýanýan ody",
+        "Namazyň mihraby"
+      ],
+      "answer": "Namazyň mihraby"
+    },
+    "outcome": {
+      "label": "Netije",
+      "options": [
+        "Ýangyndan halas edildi, sowuk we howpsuz edildi",
+        "Ýahýany salyh ogul we pygamber hökmünde berdi",
+        "Ysmaýyldan soň Yshagy ogul hökmünde berdi",
+        "Ýuwudyldy, soňra garaňkylykda kynçylykdan halas edildi",
+        "Gämide imanlylar bilen silden halas boldy"
+      ],
+      "answer": "Ýahýany salyh ogul we pygamber hökmünde berdi"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

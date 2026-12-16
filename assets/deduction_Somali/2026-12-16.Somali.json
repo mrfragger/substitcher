@@ -1,0 +1,61 @@
+{
+  "title": "Ducada Qolka Barakaysan",
+  "intro": "Bal qiyaas inaad istaagto meel ammaan ah oo deggan, halkaas oo sannado badan oo cibaado ah aysan waligood rajada ka lumin. Kahor intaadan noqon addoon Alle oo daacad ah, oo da' weyn ku soo koray, oo weli si dhab ah ugu duceynaya inuu beddelo qof xaq ah si uu u sii wado hawsha. Goob cibaado ah, waxaa soo baxaya codsi hoose, jawaabtuna waxay ku timaadaa si aan cidina filayn.",
+  "clues": [
+    "Waxaan ahay mid lafihiisu daciifeen oo madaxiisuna ay timo cadcad ka dhalaalayaan, haddana weligay kuma daalin baryada Eebbe.",
+    "Waxaa la ii xilsaaray inaan noqdo ilaaliye ka sarreeya naf cibaado leh oo ku jirta meesha quduuska ah, waxaana helay sahay la socota mas'uuliyaddaas.",
+    "Waxaan ka baqay kuwa iga dambeeya, waayo xaaskaygu waxay ahayd madhalays, waxaana u xiisay dhaxal xaq ah.",
+    "Waxaan ku baryay Rabbigeyga duco qarsoodi ah oo qarsoodi ah, anigoo weydiisanaya farcan daahir ah oo ka yimid hortiisa.",
+    "Waxaan taagnaa salaadda mihrabka dhexdiisa markii malaa'igtu ii yeertay iyagoo ii sheegaya bishaareynta Yaxye.",
+    "Waxaan weydiistay calaamad, calaamaddayduna waxay ahayd inaan dadka la hadli doonin saddex habeen, inkastoo aan caafimaad qabo, waxaana ka baxay meesha quduuska ah anigoo u tilmaamaya inay ammaanaan subaxda iyo fiidkii."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Nabi Idriis",
+        "Nabi Al-Yasa",
+        "Nabi Dhul-Kifl",
+        "Nabi Zakariya",
+        "Nabi Ilyaas"
+      ],
+      "answer": "Nabi Zakariya"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "Wuxuu Fircoon la kulmay ul iyo gacan dhalaalaysa",
+        "Dooni ayay dhisteen si ay uga badbaadaan daad weyn",
+        "Waxaa liqay kalluun weyn oo badda ku jira",
+        "Waxaa lagu tuuray dab ololaya oo ay sameeyeen kuwa caabuda sanamyada caabuda",
+        "Wuxuu u duceeyay dhaxal xaq ah oo da' weyn ah inkastoo uusan dhalin"
+      ],
+      "answer": "Wuxuu u duceeyay dhaxal xaq ah oo da' weyn ah inkastoo uusan dhalin"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Dooxada barakeysan ee Tuwa",
+        "Caloosha kalluunka weyn",
+        "Doontii biyaha dul joogtay",
+        "Dabka ololaya ee kuwa caabuda caabudayaasha ah",
+        "Mixraabka salaadda"
+      ],
+      "answer": "Mixraabka salaadda"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Laga badbaadiyay dabka oo laga dhigay mid qabow oo ammaan ah",
+        "Waxaa loo siiyay Yaxya inuu yahay wiil iyo nebi wanaagsan",
+        "Isxaaq waxaa loo dhalay Ismaaciil ka dib markuu wiil ahaa",
+        "La liqay ka dibna laga samatabbixiyey dhibka mugdiga",
+        "Laga badbaadiyay daadkii iyadoo la socota mu'miniinta doonnida ku jirta"
+      ],
+      "answer": "Waxaa loo siiyay Yaxya inuu yahay wiil iyo nebi wanaagsan"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

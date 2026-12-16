@@ -1,0 +1,61 @@
+{
+  "title": "Kipimo Kilichosaliti Jiji",
+  "intro": "Hebu fikiria mji wa biashara unaostawi uliojificha kati ya mabonde yenye miamba, ambapo misafara hufika kila siku na masoko yamejaa utajiri. Lakini chini ya ustawi, udanganyifu na ufisadi vimeota mizizi. Kutoka ndani ya jamii, sauti inayojulikana inainuka, ikiita shughuli za uaminifu na kujitolea kwa Mwenyezi Mungu pekee, ikionya kuhusu siku mbaya iliyofunikwa na hesabu.",
+  "clues": [
+    "Nilitumwa kwa watu wangu kama ndugu, tukishiriki nasaba yao na mji wao.",
+    "Niliwaita watu wangu wamuabudu Mwenyezi Mungu pekee na waache walichokuwa wakikiabudu badala yake.",
+    "Niliwaonya watu wangu wasidanganye katika vipimo na uzito na wasieneze ufisadi katika nchi.",
+    "Watu wangu walidhihaki sala yangu na ushauri wangu, wakiuliza kama ibada yangu iliwaamuru kuacha njia za mababu zao katika biashara.",
+    "Niliwaambia kwamba natamani mageuzi tu kadiri niwezavyo, na kwamba mafanikio yangu ni kupitia Mwenyezi Mungu pekee.",
+    "Niliwaonya kwamba kukataliwa kungeleta adhabu kama ile ya mataifa ya zamani, na mwishowe tetemeko kubwa la ardhi liliwapata wale waliokataa na wakalala majumbani mwao wakiwa wamekufa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Nabii Idris",
+        "Jaluti (Goliathi)",
+        "Mtume Al-Yasa",
+        "Nabii Shuayb",
+        "Namrud"
+      ],
+      "answer": "Nabii Shuayb"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Kujenga Safina ili Kuokoka Gharika",
+        "Kuwaita Madyan katika kipimo cha haki na ibada ya Mwenyezi Mungu",
+        "Kutupwa motoni kwa kuvunja sanamu",
+        "Kutafsiri ndoto gerezani Misri",
+        "Kukabiliana na Farao kwa fimbo na mkono mweupe"
+      ],
+      "answer": "Kuwaita Madyan katika kipimo cha haki na ibada ya Mwenyezi Mungu"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Bonde Takatifu la Tuwa",
+        "Mji wa Iramu wa Nguzo",
+        "Kisima cha Zamzam",
+        "Mto Nile",
+        "Madyan - mji wa biashara na udanganyifu"
+      ],
+      "answer": "Madyan - mji wa biashara na udanganyifu"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Imemezwa na dunia kwa ajili ya fahari ya hazina",
+        "Kuponywa baada ya mateso na hasara ndefu",
+        "Waliokolewa ndani ya Safina kutokana na Gharika",
+        "Waliangamizwa na tetemeko la ardhi kwa kumkataa mjumbe wao",
+        "Kuzama baharini huku akiwafuatilia waumini"
+      ],
+      "answer": "Waliangamizwa na tetemeko la ardhi kwa kumkataa mjumbe wao"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

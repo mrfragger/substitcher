@@ -1,0 +1,61 @@
+{
+  "title": "Müqəddəs Otaqda Dua",
+  "intro": "İllərlə sədaqət göstərdiyimiz və ümidimizi heç vaxt söndürmədiyi sakit bir müqəddəs məkanda dayandığınızı təsəvvür edin. Qarşınızda Allahın sadiq bir bəndəsi, yaşları artmış və hələ də missiyanı irəli aparmaq üçün saleh bir varis üçün səmimi dua edir. İbadət yerində pıçıldanan bir yalvarış səslənir və cavab heç kimin gözləmədiyi bir şəkildə gəlir.",
+  "clues": [
+    "Mən sümüklərim zəifləmiş, başım ağ saçlarla parıldayan biriyəm, amma Rəbbimə dua etməkdən heç vaxt yorulmamışam.",
+    "Mənə müqəddəs məkanda sadiq bir dindar insanın qəyyumu təyin edildi və mən bu vəzifəni yerinə yetirmək üçün lazımi şəraiti tapdım.",
+    "Həyat yoldaşım sonsuz olduğuna görə mən özümdən sonra gələcəklərdən qorxdum və saleh bir varis arzulayırdım.",
+    "Mən gizlicə, gizli bir dua ilə Rəbbimə yalvardım, Onun hüzurundan pak bir övlad dilədim.",
+    "Mən mehrabda namaz qılırdım ki, mələklər mənə Yəhyanın müjdəsini gətirdilər.",
+    "Mən bir işarə istədim və işarəm bu idi ki, sağlam olsam da, üç gecə insanlarla danışmayacağam. Sonra səhər və axşam təsbih etmələri üçün onlara işarə edərək məbəddən çıxdım."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "İdris peyğəmbər",
+        "Peyğəmbər Əl-Yəsa",
+        "Peyğəmbər Zül-Kifl",
+        "Zəkəriyyə peyğəmbər",
+        "İlyas peyğəmbər"
+      ],
+      "answer": "Zəkəriyyə peyğəmbər"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Fironla üz-üzə gəldi, əsa və parıldayan əli ilə",
+        "Böyük bir daşqından sağ çıxmaq üçün bir gəmi düzəltdi",
+        "Dənizdə böyük bir balıq tərəfindən uduldu",
+        "Bütpərəstlər tərəfindən alovlanan oda atıldı",
+        "Sonsuzluğa baxmayaraq, qocalıqda saleh bir varis üçün dua etdi"
+      ],
+      "answer": "Sonsuzluğa baxmayaraq, qocalıqda saleh bir varis üçün dua etdi"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Müqəddəs Tuva vadisi",
+        "Böyük balığın qarnı",
+        "Suların üzərindəki gəmi",
+        "Bütpərəstlərin yanan odu",
+        "Namazın mehrabı"
+      ],
+      "answer": "Namazın mehrabı"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Yanğından xilas edildi, sərin və təhlükəsiz hala gətirildi",
+        "Yəhyaya saleh bir övlad və peyğəmbər olaraq bəxş edildi",
+        "İsmayıldan sonra İshaqı oğul olaraq verdi",
+        "Uduldu, sonra qaranlıqdakı çətinlikdən qurtuldu",
+        "Gəmidə möminlərlə birlikdə daşqından xilas oldu"
+      ],
+      "answer": "Yəhyaya saleh bir övlad və peyğəmbər olaraq bəxş edildi"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

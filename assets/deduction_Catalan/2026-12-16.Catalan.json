@@ -1,0 +1,61 @@
+{
+  "title": "La súplica a la Cambra Sagrada",
+  "intro": "Imagineu-vos estar en un santuari tranquil, on anys de devoció mai no han enfosquit l'esperança. Davant vostre hi ha un servent fidel d'Al·là, avançat en anys, que encara prega ferventment per un successor just que porti endavant la missió. En un lloc de culte, s'eleva una súplica xiuxiuejada i la resposta arriba d'una manera que ningú no s'hauria pogut esperar.",
+  "clues": [
+    "Sóc algú els ossos del qual es van debilitar i el cap del qual brillava amb cabells blancs, però mai em vaig cansar de súplicar al meu Senyor.",
+    "Em van confiar la cura d'una ànima devota consagrada al santuari, i vaig trobar provisió amb aquesta responsabilitat.",
+    "Tenia por pels qui vindrien després de mi, perquè la meva esposa era estèril i jo anhelava un hereu just.",
+    "Vaig invocar el meu Senyor en una súplica secreta i privada, demanant una descendència pura de la Seva presència.",
+    "Estava dret en oració al mihrab quan els àngels em van cridar amb bones noves de Yahya.",
+    "Vaig demanar un senyal, i el meu senyal va ser que no parlaria amb la gent durant tres nits, tot i que estava en bona salut, i vaig sortir del santuari assenyalant-los per glorificar el matí i el vespre."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui sóc jo?",
+      "options": [
+        "Profeta Idris",
+        "Profeta Al-Yasa",
+        "Profeta Dhul-Kifl",
+        "Profeta Zacaries",
+        "Profeta Ilyas"
+      ],
+      "answer": "Profeta Zacaries"
+    },
+    "trial": {
+      "label": "Prova/Esdeveniment",
+      "options": [
+        "Va enfrontar-se al faraó amb un bastó i una mà brillant",
+        "Va construir una arca per sobreviure a una gran inundació",
+        "Va ser engolit per un gran peix al mar",
+        "Va ser llançat a un foc ardent per idòlatres",
+        "Va pregar per un hereu just a la vellesa malgrat l'esterilitat"
+      ],
+      "answer": "Va pregar per un hereu just a la vellesa malgrat l'esterilitat"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "La vall sagrada de Tuwa",
+        "El ventre del gran peix",
+        "L'arca sobre les aigües",
+        "El foc ardent dels idòlatres",
+        "El mihrab de l'oració"
+      ],
+      "answer": "El mihrab de l'oració"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Salvat del foc, fresc i segur",
+        "Va ser concedit a Yahya com a fill just i profeta",
+        "Va concedir a Isaac com a fill després d'Ismael",
+        "Engolit i després alliberat de l'angoixa a la foscor",
+        "Salvats del diluvi amb els creients a l'arca"
+      ],
+      "answer": "Va ser concedit a Yahya com a fill just i profeta"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

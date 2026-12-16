@@ -1,0 +1,61 @@
+{
+  "title": "Priemonė, išdavusi miestą",
+  "intro": "Įsivaizduokite klestintį prekybos miestą, įsispraudusį tarp raižytų slėnių, kur kasdien atvyksta karavanai, o turgūs perpildyti turtų. Tačiau po klestėjimu įsišaknijusi sukčiavimas ir korupcija. Iš bendruomenės vidaus pasigirsta pažįstamas balsas, raginantis elgtis sąžiningai ir atsiduoti tik Alachui, perspėdamas apie siaubingą dieną, kurią temdys atpildas.",
+  "clues": [
+    "Buvau pasiųstas pas savo tautiečius kaip brolis, dalindamasis jų gimine ir miestu.",
+    "Aš pašaukiau savo žmones garbinti vien Allahą ir atsisakyti to, ką jie garbino šalia Jo.",
+    "Įspėjau savo žmones nesigauti saiku ir svoriu ir neskleisti korupcijos krašte.",
+    "Mano žmonės tyčiojosi iš mano maldos ir patarimo, klausdami, ar mano atsidavimas liepia jiems atsisakyti savo protėvių prekybos kelių.",
+    "Pasakiau jiems, kad reformų trokštu tik tiek, kiek galiu, ir kad mano sėkmė priklauso tik nuo Alachą.",
+    "Aš juos perspėjau, kad atmetimas užtrauks tokią pačią bausmę, kokią patyrė ankstesnės tautos, ir galiausiai galingas žemės drebėjimas užklupo tuos, kurie neigė, ir jie gulėjo be gyvybės ženklų savo namuose."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Pranašas Idrisas",
+        "Džalutas (Galijotas)",
+        "Pranašas Al-Yasa",
+        "Pranašas Šuaibas",
+        "Namrudas"
+      ],
+      "answer": "Pranašas Šuaibas"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Arkos statyba, kad išgyventų tvaną",
+        "Kvietimas Madjanui būti sąžiningam ir garbinti Alachą",
+        "Įmetimas į ugnį už stabų sudaužymą",
+        "Sapnų aiškinimas kalėjime Egipte",
+        "Susiduria su faraonu su lazda ir balta ranka"
+      ],
+      "answer": "Kvietimas Madjanui būti sąžiningam ir garbinti Alachą"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Šventasis Tuvos slėnis",
+        "Iramo miestas ant stulpų",
+        "Zamzamo šulinys",
+        "Nilo upė",
+        "Madjanas – prekybos ir sukčiavimo miestas"
+      ],
+      "answer": "Madjanas – prekybos ir sukčiavimo miestas"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Prarytas žemės dėl lobių pasididžiavimo",
+        "Pasveiko po ilgų kančių ir netekčių",
+        "Išgelbėtas arkoje nuo tvano",
+        "Sugriauti žemės drebėjimo, nes atmetė savo pasiuntinį",
+        "Nuskendo jūroje, persekiodamas tikinčiuosius"
+      ],
+      "answer": "Sugriauti žemės drebėjimo, nes atmetė savo pasiuntinį"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

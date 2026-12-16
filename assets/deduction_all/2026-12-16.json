@@ -1,0 +1,61 @@
+{
+  "title": "The Supplication in the Sacred Chamber",
+  "intro": "Imagine standing in a quiet sanctuary, where years of devotion have never dimmed hope. Before you is a faithful servant of Allah, advanced in years, still turning in earnest prayer for a righteous successor to carry the mission forward. In a place of worship, a whispered plea rises, and the answer arrives in a way no one could have expected.",
+  "clues": [
+    "I am one whose bones grew weak and whose head glistened with white hair, yet I never grew weary in supplication to my Lord.",
+    "I was entrusted as a guardian over a devout soul dedicated in the sanctuary, and I found provision with that charge.",
+    "I feared for those who would come after me, for my spouse was barren and I longed for a righteous heir.",
+    "I called upon my Lord in a secret, private supplication, asking for a pure offspring from His presence.",
+    "I was standing in prayer in the mihrab when the angels called out to me with glad tidings of Yahya.",
+    "I asked for a sign, and my sign was that I would not speak to people for three nights, though in sound health, and I left the sanctuary pointing to them to glorify morning and evening."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Who Am I?",
+      "options": [
+        "Prophet Idris",
+        "Prophet Al-Yasa",
+        "Prophet Dhul-Kifl",
+        "Prophet Zakariya",
+        "Prophet Ilyas"
+      ],
+      "answer": "Prophet Zakariya"
+    },
+    "trial": {
+      "label": "Trial/Event",
+      "options": [
+        "Confronted Pharaoh with a staff and shining hand",
+        "Built an ark to survive a great flood",
+        "Was swallowed by a great fish in the sea",
+        "Was thrown into a blazing fire by idolaters",
+        "Prayed for a righteous heir in old age despite barrenness"
+      ],
+      "answer": "Prayed for a righteous heir in old age despite barrenness"
+    },
+    "location": {
+      "label": "Key Element",
+      "options": [
+        "The sacred valley of Tuwa",
+        "The belly of the great fish",
+        "The ark upon the waters",
+        "The blazing fire of the idolaters",
+        "The mihrab of prayer"
+      ],
+      "answer": "The mihrab of prayer"
+    },
+    "outcome": {
+      "label": "Outcome",
+      "options": [
+        "Saved from the fire made cool and safe",
+        "Granted Yahya as a righteous son and prophet",
+        "Granted Isaac as a son after Ishmael",
+        "Swallowed then delivered from distress in darkness",
+        "Saved from the flood with believers in the ark"
+      ],
+      "answer": "Granted Yahya as a righteous son and prophet"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

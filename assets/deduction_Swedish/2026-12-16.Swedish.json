@@ -1,0 +1,61 @@
+{
+  "title": "Bönen i den heliga kammaren",
+  "intro": "Tänk dig att stå i en lugn fristad, där åratal av hängivenhet aldrig har fördunklat hoppet. Framför dig står en trogen tjänare till Allah, hög i ålder, fortfarande i innerlig bön om en rättfärdig efterträdare som ska föra uppdraget framåt. I en plats för tillbedjan stiger en viskad vädjan, och svaret kommer på ett sätt som ingen kunde ha förväntat sig.",
+  "clues": [
+    "Jag är en vars ben blev svaga och vars huvud glänste av vitt hår, ändå blev jag aldrig trött av att bönfalla min Herre.",
+    "Jag anförtroddes att vara väktare över en from själ som var invigd i helgedomen, och jag fann försörjning med den uppgiften.",
+    "Jag fruktade för dem som skulle komma efter mig, ty min hustru var ofruktsam och jag längtade efter en rättfärdig arvinge.",
+    "Jag åkallade min Herre i en hemlig, privat bön och bad om en ren avkomma från Hans närvaro.",
+    "Jag stod i bön i mihraben när änglarna ropade till mig med glada budskap om Yahya.",
+    "Jag bad om ett tecken, och mitt tecken var att jag inte skulle tala till människor på tre nätter, trots att jag var vid god hälsa, och jag lämnade helgedomen och pekade på dem att förhärliga morgon och kväll."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Profeten Idris",
+        "Profeten Al-Yasa",
+        "Profeten Dhul-Kifl",
+        "Profeten Zakariyah",
+        "Profeten Ilyas"
+      ],
+      "answer": "Profeten Zakariyah"
+    },
+    "trial": {
+      "label": "Test/Evenemang",
+      "options": [
+        "Konfronterade Farao med en stav och en glänsande hand",
+        "Byggde en ark för att överleva en stor översvämning",
+        "Blev uppslukad av en stor fisk i havet",
+        "Kastades i en flammande eld av avgudadyrkare",
+        "Bad för en rättfärdig arvinge i ålderdom trots ofruktsamhet"
+      ],
+      "answer": "Bad för en rättfärdig arvinge i ålderdom trots ofruktsamhet"
+    },
+    "location": {
+      "label": "Nyckelelement",
+      "options": [
+        "Tuwas heliga dal",
+        "Den stora fiskens mage",
+        "Arken på vattnet",
+        "Avgudadyrkarnas flammande eld",
+        "Bönens mihrab"
+      ],
+      "answer": "Bönens mihrab"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Räddad från elden, sval och säker",
+        "Beviljades Yahya som en rättfärdig son och profet",
+        "Fick Isak som son efter Ismael",
+        "Slukad och sedan befriad från mörkrets nöd",
+        "Räddad från syndafloden med troende i arken"
+      ],
+      "answer": "Beviljades Yahya som en rättfärdig son och profet"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

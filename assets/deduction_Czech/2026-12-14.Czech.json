@@ -1,0 +1,61 @@
+{
+  "title": "Opatření, které zradilo město",
+  "intro": "Představte si prosperující obchodní město schované mezi drsnými údolími, kam denně přijíždějí karavany a trhy přetékají bohatstvím. Přesto pod prosperitou zakořenily podvody a korupce. Z komunity se ozývá známý hlas, volající po poctivém jednání a oddanosti pouze Alláhovi a varující před hrozným dnem zastíněným zúčtováním.",
+  "clues": [
+    "Byl jsem poslán ke svému lidu jako bratr, sdílel jsem jejich rod a město.",
+    "Vyzval jsem svůj lid, aby uctíval pouze Alláha a opustil to, co uctívá kromě Něho.",
+    "Varoval jsem svůj lid, aby nepodváděl v míře a váze a nešířil v zemi zkaženost.",
+    "Můj lid se posmíval mé modlitbě a mé radě a ptal se, zda jim moje oddanost přikazuje opustit způsoby obchodu svých předků.",
+    "Řekl jsem jim, že si přeji reformu jen tak moc, jak jen to jde, a že můj úspěch je jen skrze Alláha.",
+    "Varoval jsem je, že odmítnutí přinese trest podobný trestu dřívějších národů, a nakonec ty, kdo odmítli, zachvátilo mocné zemětřesení a oni leželi bezvládní ve svých domovech."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Prorok Idrís",
+        "Džalut (Goliáš)",
+        "Prorok Al-Yása",
+        "Prorok Šuajb",
+        "Namrud"
+      ],
+      "answer": "Prorok Šuajb"
+    },
+    "trial": {
+      "label": "Zkušební verze/událost",
+      "options": [
+        "Stavba archy pro přežití potopy",
+        "Volání Madyanů k spravedlivému přístupu a uctívání Alláha",
+        "Být vhozen do ohně za rozbití model",
+        "Výklad snů ve vězení v Egyptě",
+        "Konfrontace faraona s holí a bílou rukou"
+      ],
+      "answer": "Volání Madyanů k spravedlivému přístupu a uctívání Alláha"
+    },
+    "location": {
+      "label": "Klíčový prvek",
+      "options": [
+        "Posvátné údolí Tuwa",
+        "Město Iramu pilířů",
+        "Studna Zamzam",
+        "Řeka Nil",
+        "Madyan - město obchodu a podvodů"
+      ],
+      "answer": "Madyan - město obchodu a podvodů"
+    },
+    "outcome": {
+      "label": "Výsledek",
+      "options": [
+        "Pohlceni zemí pro pýchu na poklad",
+        "Uzdraven po dlouhém utrpení a ztrátě",
+        "Zachráněn v Arše před potopou",
+        "Zničeni zemětřesením za odmítnutí svého posla",
+        "Utopil se v moři při pronásledování věřících"
+      ],
+      "answer": "Zničeni zemětřesením za odmítnutí svého posla"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Lūgšana svētajā kambarī",
+  "intro": "Iedomājieties, ka stāvat klusā svētnīcā, kur gadiem ilga uzticība nekad nav aptumšojusi cerību. Jūsu priekšā ir uzticīgs Allāha kalps, gados jau krietni pieaudzis, joprojām dedzīgi lūdzot taisnīgu pēcteci, kas turpinātu misiju. Dievkalpojuma vietā atskan čuksts lūgums, un atbilde pienāk tādā veidā, kādu neviens nevarēja gaidīt.",
+  "clues": [
+    "Es esmu viens no tiem, kura kauli kļuva vāji un kura galva mirdzēja ar sirmiem matiem, tomēr es nekad nenoguru lūgšanās savam Kungam.",
+    "Man tika uzticēts būt par aizbildni pār dievbijīgu dvēseli, kas bija veltīta svētnīcai, un es atradu nodrošinājumu ar šo uzdevumu.",
+    "Es baidījos par tiem, kas nāks pēc manis, jo mana sieva bija neauglīga, un es ilgojos pēc taisnīga mantinieka.",
+    "Es slepenā, privātā lūgšanā piesaucu savu Kungu, lūdzot no Viņa klātbūtnes šķīstu pēcnācēju.",
+    "Es stāvēju lūgšanā mihrabā, kad eņģeļi mani sauca ar priecīgu vēsti par Jahju.",
+    "Es lūdzu zīmi, un mana zīme bija tāda, ka es trīs naktis nerunāšu ar cilvēkiem, lai gan būšu labā veselībā, un es atstāju svētnīcu, norādot uz viņiem, lai pagodinātu rītu un vakaru."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Pravietis Idriss",
+        "Pravietis Al-Jasa",
+        "Pravietis Dhul-Kifls",
+        "Pravietis Zakarija",
+        "Pravietis Iļja"
+      ],
+      "answer": "Pravietis Zakarija"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Sastopies ar faraonu ar spieķi un mirdzošu roku",
+        "Uzbūvēja šķirstu, lai pārdzīvotu lielus plūdus",
+        "Jūrā viņu aprija liela zivs",
+        "Elku pielūdzēji viņu iemeta liesmojošā ugunī",
+        "Lūdzās par taisnīgu mantinieku vecumdienās, neskatoties uz neauglību"
+      ],
+      "answer": "Lūdzās par taisnīgu mantinieku vecumdienās, neskatoties uz neauglību"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Tuvas svētā ieleja",
+        "Lielās zivs vēders",
+        "Šķirsts uz ūdeņiem",
+        "Elku pielūdzēju liesmojošā uguns",
+        "Lūgšanu mihrabs"
+      ],
+      "answer": "Lūgšanu mihrabs"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Izglābts no uguns, padarīts vēss un drošs",
+        "Piešķirts Jahjai kā taisnīgam dēlam un pravietim",
+        "Pēc Išmaēla piedzima Īzāks",
+        "Norīts, tad atbrīvots no ciešanām tumsā",
+        "Glābts no plūdiem ar ticīgajiem šķirstā"
+      ],
+      "answer": "Piešķirts Jahjai kā taisnīgam dēlam un pravietim"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

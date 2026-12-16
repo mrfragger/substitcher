@@ -1,0 +1,61 @@
+{
+  "title": "La misura che ha tradito una città",
+  "intro": "Immaginate una fiorente città commerciale incastonata tra valli impervie, dove ogni giorno arrivano carovane e i mercati traboccano di ricchezze. Eppure, sotto la superficie della prosperità, inganni e corruzione hanno messo radici. Dall'interno della comunità si leva una voce familiare, che invoca onestà e devozione al solo Allah, avvertendo di un giorno terribile, segnato dal giudizio finale.",
+  "clues": [
+    "Sono stato mandato al mio popolo come un fratello, condividendo la loro stirpe e la loro città.",
+    "Ho chiamato il mio popolo ad adorare solo Allah e ad abbandonare tutto ciò che adoravano all'infuori di Lui.",
+    "Ho ammonito il mio popolo a non imbrogliare nelle misure e nei pesi e a non diffondere la corruzione nel paese.",
+    "Il mio popolo si beffava della mia preghiera e dei miei consigli, chiedendomi se la mia devozione imponesse loro di abbandonare le usanze commerciali dei loro antenati.",
+    "Ho detto loro che desideravo la riforma solo nella misura in cui mi era possibile, e che il mio successo dipende solo da Allah.",
+    "Li avvertii che il rifiuto avrebbe comportato una punizione simile a quella inflitta alle nazioni precedenti, e alla fine un violento terremoto colse coloro che negarono, lasciandoli senza vita nelle loro case."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "Il profeta Idris",
+        "Jalut (Golia)",
+        "Profeta Al-Yasa",
+        "Profeta Shuayb",
+        "Namrud"
+      ],
+      "answer": "Profeta Shuayb"
+    },
+    "trial": {
+      "label": "Prova/Evento",
+      "options": [
+        "Costruire l'Arca per sopravvivere al Diluvio",
+        "Invito Madyan alla giustizia e all'adorazione di Allah.",
+        "Essere gettati nel fuoco per aver distrutto gli idoli",
+        "Interpretare i sogni in una prigione egiziana",
+        "Affrontare il faraone con il bastone e la mano bianca"
+      ],
+      "answer": "Invito Madyan alla giustizia e all'adorazione di Allah."
+    },
+    "location": {
+      "label": "Elemento chiave",
+      "options": [
+        "La Valle Sacra di Tuwa",
+        "La città di Iram delle Colonne",
+        "Il pozzo di Zamzam",
+        "Il fiume Nilo",
+        "Madyan - città del commercio e dell'inganno"
+      ],
+      "answer": "Madyan - città del commercio e dell'inganno"
+    },
+    "outcome": {
+      "label": "Risultato",
+      "options": [
+        "Inghiottito dalla terra per orgoglio in un tesoro",
+        "Guarito dopo lunghe sofferenze e perdite",
+        "Salvati nell'arca dal diluvio",
+        "Distrutti dal terremoto per aver rifiutato il loro messaggero",
+        "Annegato in mare mentre inseguiva i credenti"
+      ],
+      "answer": "Distrutti dal terremoto per aver rifiutato il loro messaggero"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Die Maßnahme, die eine Stadt verraten hat",
+  "intro": "Stell dir eine blühende Handelsstadt vor, eingebettet zwischen zerklüfteten Tälern, wo täglich Karawanen eintreffen und die Märkte vor Reichtum überquellen. Doch unter der Oberfläche des Wohlstands haben Betrug und Korruption Einzug gehalten. Aus den Reihen der Gemeinschaft erhebt sich eine vertraute Stimme, die zu ehrlichem Handeln und alleiniger Hingabe an Allah aufruft und vor einem schrecklichen Tag warnt, der von der Abrechnung überschattet wird.",
+  "clues": [
+    "Ich wurde als Bruder zu meinem eigenen Volk gesandt, um mit ihm seine Abstammung und seine Stadt zu teilen.",
+    "Ich rief mein Volk dazu auf, Allah allein anzubeten und alles aufzugeben, was sie neben Ihm anbeten.",
+    "Ich habe mein Volk davor gewarnt, bei Maß und Gewicht zu betrügen und Korruption im Land zu verbreiten.",
+    "Mein Volk spottete über mein Gebet und meinen Rat und fragte, ob meine Frömmigkeit ihnen befahl, die Handelsbräuche ihrer Vorfahren aufzugeben.",
+    "Ich sagte ihnen, dass ich nur so weit Reformen anstrebe, wie es mir möglich sei, und dass mein Erfolg allein Allah zu verdanken sei.",
+    "Ich warnte sie, dass eine Ablehnung eine Strafe nach sich ziehen würde, wie sie frühere Nationen erlitten hatten, und am Ende ergriff ein gewaltiges Erdbeben diejenigen, die sich weigerten, und sie lagen leblos in ihren Häusern."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Prophet Idris",
+        "Jalut (Goliath)",
+        "Prophet Al-Yasa",
+        "Prophet Shuayb",
+        "Namrud"
+      ],
+      "answer": "Prophet Shuayb"
+    },
+    "trial": {
+      "label": "Prozess/Veranstaltung",
+      "options": [
+        "Der Bau der Arche, um die Sintflut zu überleben",
+        "Aufruf an Madyan zu gerechtem Maß und zur Anbetung Allahs",
+        "Für das Zerstören von Götzenbildern ins Feuer geworfen werden",
+        "Traumdeutung im Gefängnis in Ägypten",
+        "Konfrontation des Pharaos mit Stab und weißer Hand"
+      ],
+      "answer": "Aufruf an Madyan zu gerechtem Maß und zur Anbetung Allahs"
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Das Heilige Tal von Tuwa",
+        "Die Stadt Iram der Säulen",
+        "Der Zamzam-Brunnen",
+        "Der Nil",
+        "Madyan – Stadt des Handels und des Betrugs"
+      ],
+      "answer": "Madyan – Stadt des Handels und des Betrugs"
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Von der Erde verschlungen aus Stolz auf den Schatz",
+        "Nach langem Leiden und Verlust geheilt",
+        "Gerettet in der Arche vor der Sintflut",
+        "Durch ein Erdbeben zerstört, weil sie ihren Boten zurückgewiesen hatten.",
+        "Im Meer ertrunken bei der Verfolgung von Gläubigen"
+      ],
+      "answer": "Durch ein Erdbeben zerstört, weil sie ihren Boten zurückgewiesen hatten."
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

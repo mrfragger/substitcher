@@ -1,0 +1,61 @@
+{
+  "title": "Àdúrà ní Yàrá Mímọ́",
+  "intro": "Fojú inú wo bí o ṣe dúró ní ibi mímọ́ tó dákẹ́jẹ́ẹ́, níbi tí ọ̀pọ̀ ọdún ìfọkànsìn kò ti sọ ìrètí di aláìlágbára rí. Kí o tó di ìránṣẹ́ olóòótọ́ ti Allah, tó ti dàgbà, tó sì ń gbàdúrà gidigidi fún àrọ́pò olódodo láti gbé iṣẹ́ náà síwájú. Ní ibi ìjọsìn kan, ẹ̀bẹ̀ kan dìde ní ṣókí, ìdáhùn náà sì dé ní ọ̀nà tí ẹnikẹ́ni kò lè retí.",
+  "clues": [
+    "Èmi ni ẹni tí egungun rẹ̀ di aláìlera tí orí rẹ̀ sì ń tàn yòò pẹ̀lú irun funfun, síbẹ̀ mi ò rẹ̀wẹ̀sí nígbà tí mo ń gbàdúrà sí Olúwa mi.",
+    "Wọ́n fi mí lé olùtọ́jú ọkàn olùfọkànsìn kan tí a yà sọ́tọ̀ ní ibi mímọ́, mo sì rí ìpèsè pẹ̀lú iṣẹ́ náà.",
+    "Mo bẹ̀rù àwọn tí yóò tẹ̀lé mi, nítorí pé aya mi yàgàn, mo sì ń fẹ́ ajogún olódodo.",
+    "Mo pe Oluwa mi ninu adura ikọkọ, mo n beere fun ọmọ mimọ lati ọdọ Rẹ.",
+    "Mo dúró níbi àdúrà nínú mihrab nígbà tí àwọn áńgẹ́lì ké pè mí pẹ̀lú ìròyìn ayọ̀ nípa Yahya.",
+    "Mo béèrè fún àmì kan, àmì mi sì ni pé mi ò ní bá àwọn ènìyàn sọ̀rọ̀ fún òru mẹ́ta, bó tilẹ̀ jẹ́ pé mo ní ìlera tó dáa, mo sì kúrò ní ibi mímọ́ tí mo ń tọ́ka sí wọn láti ṣe ògo ní òwúrọ̀ àti ní alẹ́."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Wòlíì Idris",
+        "Wòlíì Al-Yasa",
+        "Wòlíì Dhul-Kifl",
+        "Wòlíì Sakariya",
+        "Wòlíì Ilyas"
+      ],
+      "answer": "Wòlíì Sakariya"
+    },
+    "trial": {
+      "label": "Ìdánwò/Ìṣẹ̀lẹ̀",
+      "options": [
+        "Ó dojúkọ Farao pẹ̀lú ọ̀pá àti ọwọ́ dídán",
+        "Kọ ọkọ̀ ojú omi kan láti la ìkún omi ńlá kan já",
+        "Ẹja ńlá kan nínú òkun gbé e mì",
+        "Àwọn abọ̀rìṣà jù ú sínú iná tí ń jó",
+        "Ó gbàdúrà fún ajogún olódodo ní ọjọ́ ogbó láìka àìlóyún sí"
+      ],
+      "answer": "Ó gbàdúrà fún ajogún olódodo ní ọjọ́ ogbó láìka àìlóyún sí"
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Àfonífojì mímọ́ ti Tuwa",
+        "Ikùn ẹja ńlá náà",
+        "Ọkọ̀ ojú omi",
+        "Iná tí ń jó àwọn abọ̀rìṣà",
+        "Mihrab ti adura"
+      ],
+      "answer": "Mihrab ti adura"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "A ti gbà á lọ́wọ́ iná tí a mú kí ó tutu tí ó sì ní ààbò",
+        "A fun Yahya ni ọmọ ati wolii ododo",
+        "Wọ́n fún Ísákì ní ọmọ lẹ́yìn Íṣímáẹ́lì",
+        "A gbé e mì lẹ́yìn náà, a gbà á kúrò nínú wàhálà òkùnkùn",
+        "A gbà á lọ́wọ́ ìkún omi pẹ̀lú àwọn onígbàgbọ́ nínú ọkọ̀ ojú omi"
+      ],
+      "answer": "A fun Yahya ni ọmọ ati wolii ododo"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

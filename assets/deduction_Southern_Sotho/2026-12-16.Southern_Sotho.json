@@ -1,0 +1,61 @@
+{
+  "title": "Thapelo ka Phaposing e Halalelang",
+  "intro": "Ak'u nahane u eme sehalalelong se khutsitseng, moo lilemo tsa boinehelo li sa kang tsa fifala tšepo. Ka pel'a hao ho na le mohlanka ea tšepahalang oa Allah, ea hōlileng lilemong, ea ntseng a rapela ka tieo hore mohlahlami ea lokileng a tsoele pele ka mosebetsi. Sebakeng sa borapeli, kopo e buoang ka lenyele ea phahama, 'me karabo e fihla ka tsela eo ho seng motho ea neng a ka e lebella.",
+  "clues": [
+    "Ke motho eo masapo a hae a ileng a fokola 'me hlooho ea hae e benyang ka moriri o mosoeu, empa ha kea ka ka khathala ke ho rapela Morena oa ka.",
+    "Ke ne ke filoe boikarabelo ba ho ba mohlokomeli oa moea o inehetseng o inehetseng sehalalelong, 'me ke fumane thuso ka boikarabelo boo.",
+    "Ke ne ke tšaba ba neng ba tla tla ka mor'a ka, hobane molekane oa ka e ne e le nyopa 'me ke ne ke labalabela mojalefa ea lokileng.",
+    "Ke ile ka ipiletsa ho Morena oa ka ka thapelo ea lekunutu, ea lekunutu, ke kopa bana ba hloekileng ho tloha boteng ba Hae.",
+    "Ke ne ke eme thapelong mihrab ha mangeloi a mpitsa ka litaba tse monate tsa Yahya.",
+    "Ke ile ka kopa pontšo, 'me pontšo ea ka e ne e le hore nke ke ka bua le batho masiu a mararo, leha ke phetse hantle, 'me ka tloha sehalalelong ke ba supa ho tlotlisa hoseng le mantsiboea."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke mang?",
+      "options": [
+        "Moprofeta Idris",
+        "Moprofeta Al-Yasa",
+        "Moprofeta Dhul-Kifl",
+        "Moprofeta Zakaria",
+        "Moprofeta Ilyas"
+      ],
+      "answer": "Moprofeta Zakaria"
+    },
+    "trial": {
+      "label": "Nyeoe/Ketsahalo",
+      "options": [
+        "O ile a tobana le Faro ka lere le letsoho le benyang",
+        "O hahile areka ho pholoha moroallo o moholo",
+        "O ile a metsoa ke tlhapi e kholo leoatleng",
+        "O ile a lahleloa mollong o tukang ke barapeli ba litšoantšo",
+        "O ile a rapella mojalefa ea lokileng botsofaling leha a se na nyopa"
+      ],
+      "answer": "O ile a rapella mojalefa ea lokileng botsofaling leha a se na nyopa"
+    },
+    "location": {
+      "label": "Karolo ea Bohlokoa",
+      "options": [
+        "Phula e halalelang ea Tuwa",
+        "Mpa ea tlhapi e kholo",
+        "Areka holim'a metsi",
+        "Mollo o tukang oa barapeli ba litšoantšo",
+        "Mihrab ea thapelo"
+      ],
+      "answer": "Mihrab ea thapelo"
+    },
+    "outcome": {
+      "label": "Sephetho",
+      "options": [
+        "E pholositsoe mollong e pholisitsoe ebile e bolokehile",
+        "O file Yahya e le mora le moprofeta ea lokileng",
+        "Isaka o ile a neoa mora ka mora Ishmaele",
+        "E metsoa ebe e lopolloa mahlomoleng lefifing",
+        "Ho pholosoa moroallo le balumeli ka arekeng"
+      ],
+      "answer": "O file Yahya e le mora le moprofeta ea lokileng"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

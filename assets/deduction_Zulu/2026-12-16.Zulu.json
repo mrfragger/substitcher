@@ -1,0 +1,61 @@
+{
+  "title": "Ukunxusa Ekamelweni Elingcwele",
+  "intro": "Cabanga umi endaweni engcwele ethule, lapho iminyaka yokuzinikela ingakaze ifiphaze ithemba. Ngaphambi kwakho kunenceku ethembekile ka-Allah, ekhulile ngeminyaka, esathandaza ngobuqotho ukuze kutholakale umuntu ozolandela olungile ozoqhubekisela phambili umsebenzi. Endaweni yokukhulekela, kuzwakala isicelo esihlebayo, futhi impendulo ifika ngendlela okungekho muntu owayengayilindela.",
+  "clues": [
+    "Ngingumuntu omathambo akhe aba buthakathaka futhi ikhanda lakhe likhazimula ngezinwele ezimhlophe, kodwa angikaze ngikhathale ukunxusa eNkosini yami.",
+    "Ngaphathiswa njengomqaphi phezu komphefumulo ozinikele ozinikele endaweni engcwele, futhi ngathola ukulungiselelwa ngaleyo mfanelo.",
+    "Bengesaba labo ababezoza ngemva kwami, ngoba umkami wayeyinyumba futhi ngangilangazelela indlalifa elungile.",
+    "Ngabiza iNkosi yami ngokunxusa ngasese, ngasese, ngicela inzalo emsulwa evela phambi kwayo.",
+    "Ngangimi ngithandaza e-mihrab lapho izingelosi zingibiza ngezindaba ezinhle zikaYahya.",
+    "Ngacela isibonakaliso, futhi isibonakaliso sami sasiwukuthi angizukukhuluma nabantu ubusuku obuthathu, yize ngiphilile kahle, futhi ngashiya indawo engcwele ngibakhomba ukuze badumise ekuseni nakusihlwa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ngingubani mina?",
+      "options": [
+        "Umprofethi u-Idris",
+        "Umprofethi u-Al-Yasa",
+        "Umprofethi uDhul-Kifl",
+        "Umprofethi uZakariya",
+        "Umprofethi u-Ilyas"
+      ],
+      "answer": "Umprofethi uZakariya"
+    },
+    "trial": {
+      "label": "Isivivinyo/Umcimbi",
+      "options": [
+        "Wabhekana noFaro ngenduku nesandla esikhanyayo",
+        "Wakha umkhumbi ukuze asinde kuzamcolo omkhulu",
+        "Wagwinywa yinhlanzi enkulu olwandle",
+        "Waphonswa emlilweni ovuthayo ngabakhulekeli bezithombe",
+        "Wathandazela indlalifa elungile esekhulile naphezu kokuba yinyumba"
+      ],
+      "answer": "Wathandazela indlalifa elungile esekhulile naphezu kokuba yinyumba"
+    },
+    "location": {
+      "label": "Isici Esiyinhloko",
+      "options": [
+        "Isigodi esingcwele saseTuwa",
+        "Isisu senhlanzi enkulu",
+        "Umkhumbi phezu kwamanzi",
+        "Umlilo ovuthayo wabakhonza izithombe",
+        "I-mihrab yomthandazo"
+      ],
+      "answer": "I-mihrab yomthandazo"
+    },
+    "outcome": {
+      "label": "Umphumela",
+      "options": [
+        "Kusindisiwe emlilweni okwenziwe kwaba pholile futhi kwaphephile",
+        "Wamnika uYahya njengendodana nomprofethi olungileyo",
+        "U-Isaka wanikezwa indodana ngemuva kuka-Ishmayeli",
+        "Wagwinywa wabe esekhululwa ekuhluphekeni ebumnyameni",
+        "Usindiswe kuzamcolo kanye namakholwa emkhunjini"
+      ],
+      "answer": "Wamnika uYahya njengendodana nomprofethi olungileyo"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

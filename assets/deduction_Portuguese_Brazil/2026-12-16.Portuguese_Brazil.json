@@ -1,0 +1,61 @@
+{
+  "title": "A Súplica na Câmara Sagrada",
+  "intro": "Imagine-se em um santuário tranquilo, onde anos de devoção jamais apagaram a esperança. Diante de você está um servo fiel de Alá, de idade avançada, que ainda se volta em fervorosa oração por um sucessor virtuoso que dê continuidade à missão. Em um local de culto, um sussurro suplica, e a resposta chega de uma maneira que ninguém poderia prever.",
+  "clues": [
+    "Sou alguém cujos ossos enfraqueceram e cuja cabeça brilhou com cabelos brancos, contudo, jamais me cansei de suplicar ao meu Senhor.",
+    "Fui encarregado de ser o guardião de uma alma devota consagrada no santuário, e encontrei sustento nessa responsabilidade.",
+    "Temia por aqueles que viriam depois de mim, pois minha esposa era estéril e eu ansiava por um herdeiro justo.",
+    "Invoquei meu Senhor em uma súplica secreta e privada, pedindo-Lhe uma descendência pura.",
+    "Eu estava em oração no mihrab quando os anjos me chamaram com as boas novas de Yahya.",
+    "Pedi um sinal, e o meu sinal foi que eu não falaria com ninguém durante três noites, embora estivesse com boa saúde, e saí do santuário apontando para que glorificassem a manhã e a noite."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "Profeta Idris",
+        "Profeta Al-Yasa",
+        "Profeta Dhul-Kifl",
+        "Profeta Zacarias",
+        "Profeta Ilyas"
+      ],
+      "answer": "Profeta Zacarias"
+    },
+    "trial": {
+      "label": "Teste/Evento",
+      "options": [
+        "Confrontou o Faraó com um cajado e uma mão brilhante.",
+        "Construíram uma arca para sobreviver a um grande dilúvio.",
+        "Foi engolido por um grande peixe no mar.",
+        "Foi lançado em uma fogueira ardente por idólatras.",
+        "Rezei por um herdeiro justo na velhice, apesar da esterilidade."
+      ],
+      "answer": "Rezei por um herdeiro justo na velhice, apesar da esterilidade."
+    },
+    "location": {
+      "label": "Elemento chave",
+      "options": [
+        "O vale sagrado de Tuwa",
+        "A barriga do grande peixe",
+        "A arca sobre as águas",
+        "O fogo ardente dos idólatras",
+        "O mihrab da oração"
+      ],
+      "answer": "O mihrab da oração"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Salvo do incêndio, resfriado e seguro.",
+        "Concedeu a Yahya o título de filho justo e profeta.",
+        "Concederam a Isaac o título de filho após Ismael.",
+        "Engolido e então libertado da angústia na escuridão.",
+        "Salvos do dilúvio com os crentes na arca."
+      ],
+      "answer": "Concedeu a Yahya o título de filho justo e profeta."
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

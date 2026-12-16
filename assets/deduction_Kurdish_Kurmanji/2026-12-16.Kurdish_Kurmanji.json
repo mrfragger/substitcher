@@ -1,0 +1,61 @@
+{
+  "title": "Dua li Odeya Pîroz",
+  "intro": "Xeyal bike ku tu li cihekî aram radiwestî, ku salên dilsoziyê qet hêvîya te kêm nekirine. Li ber te xizmetkarekî dilsoz ê Xwedê heye, temenê wî mezin bûye, hîn jî bi duayên cidî ji bo cîgirê rastgo digere da ku mîsyonê bidomîne. Li cihekî îbadetê, daxwazek bi dengekî nizm bilind dibe, û bersiv bi awayekî ku kesî hêvî nedikir tê.",
+  "clues": [
+    "Ez yek im ku hestiyên min lawaz bûne û serê min bi porê spî dibiriqe, lê ez qet ji lava kirina ji Xwedayê xwe westiyam.",
+    "Ez wek parêzvanê giyanekî dilsoz ê ku li perestgehê hatibû veqetandin, hatim spartin, û min ji bo vê erkê dabînkirin dît.",
+    "Ez ji wan kesên ku piştî min werin ditirsiyam, ji ber ku hevjîna min bêzar bû û ez bêriya mîratgirekî rast dikir.",
+    "Min bi dizî û bi niyeta taybet gazî Rebbê xwe kir û ji hebûna Wî neviyeke pak xwest.",
+    "Dema ku ez di nav mihrabê de nimêj dikir, firîşteyan bi mizgîniya Yehya gazî min kirin.",
+    "Min nîşanek xwest, û nîşana min ew bû ku ez ê sê şevan bi mirovan re neaxivim, her çend saxlem bim jî, û ez ji perestgehê derketim û nîşanî wan da ku sibê û êvarê pesnê wan bidim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Pêxember Îdrîs",
+        "Pêxember El-Yasa",
+        "Pêxemberê Zul-Kifl",
+        "Pêxember Zekeriya",
+        "Pêxember Îlyas"
+      ],
+      "answer": "Pêxember Zekeriya"
+    },
+    "trial": {
+      "label": "Ceribandin/Bûyer",
+      "options": [
+        "Bi gopal û destekî geş li hember Fîrewn derket",
+        "Ji bo ku ji lehiyê mezin xilas bibe, keştîyek ava kir",
+        "Masîyekî mezin di deryayê de daqurtand",
+        "Ji aliyê pûtperestan ve hat avêtin nav agirê geş",
+        "Tevî bêzarbûnê, di pîrbûnê de ji bo mîratgirekî rast dua kir"
+      ],
+      "answer": "Tevî bêzarbûnê, di pîrbûnê de ji bo mîratgirekî rast dua kir"
+    },
+    "location": {
+      "label": "Hêmana Sereke",
+      "options": [
+        "Geliyê pîroz ê Tuwa",
+        "Zikê masiyê mezin",
+        "Keştiya li ser avê",
+        "Agirê geş ê pûtperestan",
+        "Mihraba nimêjê"
+      ],
+      "answer": "Mihraba nimêjê"
+    },
+    "outcome": {
+      "label": "Netîce",
+      "options": [
+        "Ji agir rizgar kirin, sar û ewle kirin",
+        "Yehya wek kur û pêxemberekî salih qebûl kir",
+        "Piştî Îsmaîl, Îshaq wek kur da wî",
+        "Daqurtandin û dû re ji tengahiyê di tariyê de rizgar bûn",
+        "Bi bawermendan re di keştiyê de ji tofanê rizgar bû"
+      ],
+      "answer": "Yehya wek kur û pêxemberekî salih qebûl kir"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Bir Şəhərə Xəyanət Edən Tədbir",
+  "intro": "Hər gün karvanların gəldiyi və bazarların sərvətlə dolu olduğu, kələ-kötür vadilərin arasında yerləşən çiçəklənən bir ticarət şəhərini təsəvvür edin. Lakin bu rifahın altında fırıldaqçılıq və korrupsiya kök salıb. İcmanın içərisindən tanış bir səs ucalır, dürüst davranmağa və yalnız Allaha sədaqət çağırır, hesablaşma ilə kölgədə qalan dəhşətli bir gün barədə xəbərdarlıq edir.",
+  "clues": [
+    "Mən öz xalqımın yanına qardaş kimi göndərildim, onların nəslini və şəhərini bölüşürdüm.",
+    "Mən qövmümü yalnız Allaha ibadət etməyə və Ondan başqa ibadət etdiklərini tərk etməyə çağırdım.",
+    "Mən qövmümə ölçüdə və çəkidə xəyanət etməməyi və yer üzündə fitnə-fəsad törətməməyi tövsiyə etdim.",
+    "Xalqım duamı və nəsihətimi lağa qoyaraq soruşurdu ki, sədaqətim onlara əcdadlarının ticarət yollarından əl çəkməyi əmr edibmi?",
+    "Mən onlara yalnız bacardığım qədər islahat istədiyimi və uğurumun yalnız Allahın sayəsində olduğunu dedim.",
+    "Mən onları xəbərdar etdim ki, rədd edilmək əvvəlki ümmətlərin cəzası kimi bir cəzaya səbəb olacaq və nəticədə inkar edənləri güclü bir zəlzələ bürüdü və onlar evlərində cansız halda qaldılar."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "İdris peyğəmbər",
+        "Cəlut (Qoliat)",
+        "Peyğəmbər Əl-Yəsa",
+        "Şüeyb peyğəmbər",
+        "Nəmrud"
+      ],
+      "answer": "Şüeyb peyğəmbər"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Daşqından sağ çıxmaq üçün gəminin tikilməsi",
+        "Mədyənliləri ədalətli olmağa və Allaha ibadətə çağırmaq",
+        "Bütləri sındırdığına görə oda atılır",
+        "Misirdə həbsxanada yuxuların yozulması",
+        "Fironla ağ əsa və ağ əllə qarşılaşmaq"
+      ],
+      "answer": "Mədyənliləri ədalətli olmağa və Allaha ibadətə çağırmaq"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Müqəddəs Tuva Vadisi",
+        "Sütunların İrəm şəhəri",
+        "Zəmzəm Quyusu",
+        "Nil çayı",
+        "Madyan - ticarət və fırıldaqçılıq şəhəri"
+      ],
+      "answer": "Madyan - ticarət və fırıldaqçılıq şəhəri"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Xəzinə ilə qürur duyduğu üçün yer tərəfindən udulmuş",
+        "Uzun əziyyətlərdən və itkilərdən sonra sağaldı",
+        "Daşqından xilas olan gəmidə",
+        "Elçilərini rədd etdikləri üçün zəlzələ nəticəsində məhv edildilər",
+        "Möminləri təqib edərkən dənizdə boğuldu"
+      ],
+      "answer": "Elçilərini rədd etdikləri üçün zəlzələ nəticəsində məhv edildilər"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

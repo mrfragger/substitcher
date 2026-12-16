@@ -1,0 +1,61 @@
+{
+  "title": "Erregutua Ganbera Sakratuaren",
+  "intro": "Imajinatu santutegi lasai batean zutik zaudela, non urteetako debozioak itxaropena inoiz itzali ez duen. Zure aurrean Alaren zerbitzari leial bat dago, adinetan aurreratua, oraindik ere otoitz egiten duena oinordeko zuzen baten alde, misioa aurrera eramateko. Gurtza-leku batean, xuxurlatutako erregu bat altxatzen da, eta erantzuna inork espero ez zuen moduan iristen da.",
+  "clues": [
+    "Hezurrak ahuldu eta burua ile zuriz distiratsu zuen horietakoa naiz, baina ez nintzen inoiz nekatu Jaunari erregutuz.",
+    "Santutegian sagaratutako arima deboto baten zaindari gisa eman zidaten, eta kargu horrekin hornidura aurkitu nuen.",
+    "Nire ondoren etorriko zirenengatik beldur nintzen, nire ezkontidea antzua baitzen eta oinordeko zuzen baten irrikan bainengoen.",
+    "Jaunari dei egin nion sekretu eta pribatuan, haren presentziatik ondorengo garbi bat eskatuz.",
+    "Mihrabean otoitzean nengoen aingeruek Yahyaren berri onak emanez deitu zidatenean.",
+    "Seinale bat eskatu nuen, eta nire seinalea izan zen hiru gauetan ez nuela jendearekin hitz egingo, osasun onean egon arren, eta santutegitik irten nintzen goiza eta arratsaldea goraipatzeko haiei seinalatuz."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Idris profeta",
+        "Al-Yasa profeta",
+        "Dhul-Kifl profeta",
+        "Zakariya profeta",
+        "Ilyas profeta"
+      ],
+      "answer": "Zakariya profeta"
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Faraoiari aurre egin zion makila batekin eta esku distiratsu batekin",
+        "Uholde handi bati aurre egiteko arka bat eraiki zuten",
+        "Itsasoko arrain handi batek irentsi zuen",
+        "Idoloatrak su bizian bota zuten",
+        "Antzutasuna izan arren, zahartzaroan oinordeko zuzen baten alde otoitz egin zuen"
+      ],
+      "answer": "Antzutasuna izan arren, zahartzaroan oinordeko zuzen baten alde otoitz egin zuen"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Tuwako haran sakratua",
+        "Arrain handiaren sabela.",
+        "Uren gaineko arka",
+        "Idololatraren su bizia",
+        "Otoitzaren mihraba"
+      ],
+      "answer": "Otoitzaren mihraba"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Sutetik salbatuta, fresko eta seguru bihurtuta",
+        "Yahya seme eta profeta zuzen gisa eman zitzaion",
+        "Ismaelen ondorengo seme gisa Isaak eman zion",
+        "Irentsi eta gero iluntasuneko larritasunetik askatua",
+        "Uholdeetatik salbatua arkan dauden sinestunekin batera"
+      ],
+      "answer": "Yahya seme eta profeta zuzen gisa eman zitzaion"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

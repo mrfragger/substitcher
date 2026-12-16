@@ -1,0 +1,61 @@
+{
+  "title": "A medida que traiu uma cidade",
+  "intro": "Imagine uma próspera cidade comercial aninhada entre vales acidentados, onde caravanas chegam diariamente e os mercados transbordam de riqueza. Contudo, sob a prosperidade, a trapaça e a corrupção criaram raízes. De dentro da comunidade, uma voz familiar se ergue, clamando por negócios honestos e devoção somente a Alá, alertando para um dia terrível, marcado pelo julgamento final.",
+  "clues": [
+    "Fui enviado ao meu próprio povo como um irmão, compartilhando sua linhagem e sua cidade.",
+    "Convoquei meu povo a adorar somente a Deus e a abandonar tudo o que adoravam além d'Ele.",
+    "Adverti meu povo para que não trapaceassem nas medidas e nos pesos e para que não espalhassem corrupção pela terra.",
+    "Meu povo zombou da minha oração e do meu conselho, perguntando se minha devoção os obrigava a abandonar os costumes comerciais de seus antepassados.",
+    "Eu lhes disse que desejava apenas a reforma na medida em que fosse possível, e que meu sucesso se devia somente a Alá.",
+    "Eu os avisei que a rejeição traria um castigo semelhante ao das nações anteriores, e no fim um poderoso terremoto atingiu aqueles que negaram, e eles ficaram sem vida em suas casas."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "Profeta Idris",
+        "Jalut (Golias)",
+        "Profeta Al-Yasa",
+        "Profeta Shuayb",
+        "Namrud"
+      ],
+      "answer": "Profeta Shuayb"
+    },
+    "trial": {
+      "label": "Teste/Evento",
+      "options": [
+        "Construindo a Arca para sobreviver ao Dilúvio",
+        "Convocando Madyan à justiça e à adoração de Alá",
+        "Ser jogado no fogo por destruir ídolos",
+        "Interpretação de sonhos na prisão no Egito",
+        "Confrontando o Faraó com o cajado e a mão branca."
+      ],
+      "answer": "Convocando Madyan à justiça e à adoração de Alá"
+    },
+    "location": {
+      "label": "Elemento chave",
+      "options": [
+        "O Vale Sagrado de Tuwa",
+        "A Cidade de Iram dos Pilares",
+        "O Poço de Zamzam",
+        "O Rio Nilo",
+        "Madyan - cidade do comércio e da trapaça"
+      ],
+      "answer": "Madyan - cidade do comércio e da trapaça"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Engolido pela terra por orgulho no tesouro",
+        "Curado após longo sofrimento e perda",
+        "Salvos do dilúvio na arca",
+        "Destruídos por um terremoto por rejeitarem seu mensageiro.",
+        "Afogou-se no mar enquanto perseguia os crentes."
+      ],
+      "answer": "Destruídos por um terremoto por rejeitarem seu mensageiro."
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Dua katika Chumba Kitakatifu",
+  "intro": "Hebu fikiria umesimama katika patakatifu tulivu, ambapo miaka mingi ya kujitolea haijawahi kufifia tumaini. Mbele yako kuna mtumishi mwaminifu wa Mwenyezi Mungu, mzee wa miaka mingi, bado anaomba kwa bidii mrithi mwadilifu ili kuendeleza utume. Katika mahali pa ibada, ombi la kunong'onezwa linaibuka, na jibu linafika kwa njia ambayo hakuna mtu angeweza kutarajia.",
+  "clues": [
+    "Mimi ni mtu ambaye mifupa yake ilidhoofika na kichwa chake kiling'aa kwa nywele nyeupe, lakini sikuchoka kamwe kumwomba Mola wangu.",
+    "Nilikabidhiwa kama mlinzi wa roho mcha Mungu aliyewekwa wakfu katika patakatifu, nami nilipata riziki pamoja na jukumu hilo.",
+    "Niliogopa wale watakaokuja baada yangu, kwani mwenzi wangu alikuwa tasa na nilitamani mrithi mwadilifu.",
+    "Nilimwomba Mola wangu kwa dua ya siri, ya faragha, nikimwomba uzao safi kutoka mbele Yake.",
+    "Nilikuwa nimesimama katika sala katika mihrab wakati malaika waliponiita na habari njema za Yahya.",
+    "Niliomba ishara, na ishara yangu ilikuwa kwamba sitazungumza na watu kwa usiku tatu, ingawa niko mzima wa afya, na niliondoka mahali patakatifu nikiwaelekeza kwao ili waitukuze asubuhi na jioni."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Nabii Idris",
+        "Mtume Al-Yasa",
+        "Nabii Dhul-Kifl",
+        "Nabii Zakaria",
+        "Nabii Ilyas"
+      ],
+      "answer": "Nabii Zakaria"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Alimkabili Farao kwa fimbo na mkono unaong'aa",
+        "Alijenga safina ili kuokoka gharika kubwa",
+        "Alimezwa na samaki mkubwa baharini",
+        "Alitupwa kwenye moto unaowaka na waabudu sanamu",
+        "Aliomba mrithi mwadilifu katika uzee licha ya utasa"
+      ],
+      "answer": "Aliomba mrithi mwadilifu katika uzee licha ya utasa"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Bonde takatifu la Tuwa",
+        "Tumbo la samaki mkubwa",
+        "Safina juu ya maji",
+        "Moto unaowaka wa waabudu masanamu",
+        "Mihrab ya sala"
+      ],
+      "answer": "Mihrab ya sala"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Imeokolewa kutoka kwa moto imepozwa na kuwa salama",
+        "Alimtunuku Yahya kama mwana na nabii mwadilifu",
+        "Isaka alitolewa kama mwana baada ya Ishmaeli",
+        "Alimezwa kisha akaokolewa kutoka kwenye dhiki gizani",
+        "Kuokolewa kutoka kwa gharika pamoja na waumini ndani ya safina"
+      ],
+      "answer": "Alimtunuku Yahya kama mwana na nabii mwadilifu"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

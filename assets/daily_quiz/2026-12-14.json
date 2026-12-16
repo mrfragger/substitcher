@@ -1,0 +1,477 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "مَعَادِنُ وَجَوَاهِرُ مَذْكُورَةٌ فِي الْقُرْآنِ",
+        "nameEn": "Metals and gemstones mentioned in the Qur'an",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "اللُّؤْلُؤُ",
+            "en": "the pearl",
+            "ref": "55:22",
+            "verse": "يَخْرُجُ مِنْهُمَا ٱللُّؤْلُؤُ وَٱلْمَرْجَانُ",
+            "verseEn": "From both of them emerge pearl and coral."
+          },
+          {
+            "ar": "الْمَرْجَانُ",
+            "en": "and coral",
+            "ref": "55:58",
+            "verse": "كَأَنَّهُنَّ ٱلْيَاقُوتُ وَٱلْمَرْجَانُ",
+            "verseEn": "As if they were rubies and coral."
+          },
+          {
+            "ar": "الذَّهَبَ",
+            "en": "the gold",
+            "ref": "9:34",
+            "verse": "۞ يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِنَّ كَثِيرًۭا مِّنَ ٱلْأَحْبَارِ وَٱلرُّهْبَانِ لَيَأْكُلُونَ أَمْوَٰلَ ٱلنَّاسِ بِٱلْبَـٰطِلِ وَيَصُدُّونَ عَن سَبِيلِ ٱللَّهِ ۗ وَٱلَّذِينَ يَكْنِزُونَ ٱلذَّهَبَ وَٱلْفِضَّةَ وَلَا يُنفِقُونَهَا فِى سَبِيلِ ٱللَّهِ فَبَشِّرْهُم بِعَذَابٍ أَلِيمٍۢ",
+            "verseEn": "O you who have believed, indeed many of the scholars and the monks devour the wealth of people unjustly and avert [them] from the way of Allāh. And those who hoard gold and silver and spend it not in the way of Allāh - give them tidings of a painful punishment."
+          },
+          {
+            "ar": "حَدِيدٍ",
+            "en": "iron",
+            "ref": "22:21",
+            "verse": "وَلَهُم مَّقَـٰمِعُ مِنْ حَدِيدٍۢ",
+            "verseEn": "And for [striking] them are maces of iron."
+          }
+        ]
+      },
+      {
+        "name": "مَخْلُوقَاتٌ غَيْبِيَّةٌ مَذْكُورَةٌ فِي الْقُرْآنِ",
+        "nameEn": "Unseen beings mentioned in the Qur'an",
+        "color": "green",
+        "items": [
+          {
+            "ar": "لِلْمَلَائِكَةِ",
+            "en": "to the angels",
+            "ref": "2:34",
+            "verse": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ أَبَىٰ وَٱسْتَكْبَرَ وَكَانَ مِنَ ٱلْكَـٰفِرِينَ",
+            "verseEn": "And [mention] when We said to the angels, \"Prostrate before Adam\"; so they prostrated, except for Iblees. He refused and was arrogant and became of the disbelievers."
+          },
+          {
+            "ar": "الْجِنِّ",
+            "en": "(of) [the] jinn",
+            "ref": "6:128",
+            "verse": "وَيَوْمَ يَحْشُرُهُمْ جَمِيعًۭا يَـٰمَعْشَرَ ٱلْجِنِّ قَدِ ٱسْتَكْثَرْتُم مِّنَ ٱلْإِنسِ ۖ وَقَالَ أَوْلِيَآؤُهُم مِّنَ ٱلْإِنسِ رَبَّنَا ٱسْتَمْتَعَ بَعْضُنَا بِبَعْضٍۢ وَبَلَغْنَآ أَجَلَنَا ٱلَّذِىٓ أَجَّلْتَ لَنَا ۚ قَالَ ٱلنَّارُ مَثْوَىٰكُمْ خَـٰلِدِينَ فِيهَآ إِلَّا مَا شَآءَ ٱللَّهُ ۗ إِنَّ رَبَّكَ حَكِيمٌ عَلِيمٌۭ",
+            "verseEn": "And [mention, O Muḥammad], the Day when He will gather them together [and say], \"O company of jinn, you have [misled] many of mankind.\" And their allies among mankind will say, \"Our Lord, some of us made use of others, and we have [now] reached our term which You appointed for us.\" He will say, \"The Fire is your residence, wherein you will abide eternally, except for what Allāh wills. Indeed, your Lord is Wise and Knowing.\""
+          },
+          {
+            "ar": "إِبْلِيسَ",
+            "en": "Iblis",
+            "ref": "7:11",
+            "verse": "وَلَقَدْ خَلَقْنَـٰكُمْ ثُمَّ صَوَّرْنَـٰكُمْ ثُمَّ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ لَمْ يَكُن مِّنَ ٱلسَّـٰجِدِينَ",
+            "verseEn": "And We have certainly created you, [O mankind], and given you [human] form. Then We said to the angels, \"Prostrate to Adam\"; so they prostrated, except for Iblees. He was not of those who prostrated."
+          },
+          {
+            "ar": "الشَّيْطَانُ",
+            "en": "the Shaitaan",
+            "ref": "4:60",
+            "verse": "أَلَمْ تَرَ إِلَى ٱلَّذِينَ يَزْعُمُونَ أَنَّهُمْ ءَامَنُوا۟ بِمَآ أُنزِلَ إِلَيْكَ وَمَآ أُنزِلَ مِن قَبْلِكَ يُرِيدُونَ أَن يَتَحَاكَمُوٓا۟ إِلَى ٱلطَّـٰغُوتِ وَقَدْ أُمِرُوٓا۟ أَن يَكْفُرُوا۟ بِهِۦ وَيُرِيدُ ٱلشَّيْطَـٰنُ أَن يُضِلَّهُمْ ضَلَـٰلًۢا بَعِيدًۭا",
+            "verseEn": "Have you not seen those who claim to have believed in what was revealed to you, [O Muḥammad], and what was revealed before you? They wish to refer legislation to ṭāghūt, while they were commanded to reject it; and Satan wishes to lead them far astray."
+          }
+        ]
+      },
+      {
+        "name": "عُهُودٌ وَمَوَاثِيقُ مَذْكُورَةٌ فِي الْقُرْآن",
+        "nameEn": "Binding covenants and pledges mentioned in the Qur'an",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "مِيثَاقًا",
+            "en": "covenant",
+            "ref": "4:21",
+            "verse": "وَكَيْفَ تَأْخُذُونَهُۥ وَقَدْ أَفْضَىٰ بَعْضُكُمْ إِلَىٰ بَعْضٍۢ وَأَخَذْنَ مِنكُم مِّيثَـٰقًا غَلِيظًۭا",
+            "verseEn": "And how could you take it while you have gone in unto each other and they have taken from you a solemn covenant?"
+          },
+          {
+            "ar": "عَهْدَ",
+            "en": "(the) Covenant",
+            "ref": "2:27",
+            "verse": "ٱلَّذِينَ يَنقُضُونَ عَهْدَ ٱللَّهِ مِنۢ بَعْدِ مِيثَـٰقِهِۦ وَيَقْطَعُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيُفْسِدُونَ فِى ٱلْأَرْضِ ۚ أُو۟لَـٰٓئِكَ هُمُ ٱلْخَـٰسِرُونَ",
+            "verseEn": "Who break the covenant of Allāh after contracting it and sever that which Allāh has ordered to be joined and cause corruption on earth. It is those who are the losers."
+          },
+          {
+            "ar": "لِأَمَانَاتِهِمْ",
+            "en": "of their trusts",
+            "ref": "23:8",
+            "verse": "وَٱلَّذِينَ هُمْ لِأَمَـٰنَـٰتِهِمْ وَعَهْدِهِمْ رَٰعُونَ",
+            "verseEn": "And they who are to their trusts and their promises attentive"
+          },
+          {
+            "ar": "وَعْدَ",
+            "en": "(It is the) Promise",
+            "ref": "30:6",
+            "verse": "وَعْدَ ٱللَّهِ ۖ لَا يُخْلِفُ ٱللَّهُ وَعْدَهُۥ وَلَـٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+            "verseEn": "[It is] the promise of Allāh. Allāh does not fail in His promise, but most of the people do not know."
+          }
+        ]
+      },
+      {
+        "name": "أَجْرَامٌ سَمَاوِيَّةٌ مَذْكُورَةٌ فِي الْقُرْآنِ",
+        "nameEn": "Heavenly bodies and sky-structures mentioned in the Qur'an",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "وَالنَّجْمِ",
+            "en": "By the star",
+            "ref": "53:1",
+            "verse": "وَٱلنَّجْمِ إِذَا هَوَىٰ",
+            "verseEn": "By the star when it descends,"
+          },
+          {
+            "ar": "وَالشَّمْسُ",
+            "en": "And the sun",
+            "ref": "36:38",
+            "verse": "وَٱلشَّمْسُ تَجْرِى لِمُسْتَقَرٍّۢ لَّهَا ۚ ذَٰلِكَ تَقْدِيرُ ٱلْعَزِيزِ ٱلْعَلِيمِ",
+            "verseEn": "And the sun runs [on course] toward its stopping point. That is the determination of the Exalted in Might, the Knowing."
+          },
+          {
+            "ar": "سِرَاجًا",
+            "en": "a lamp",
+            "ref": "25:61",
+            "verse": "تَبَارَكَ ٱلَّذِى جَعَلَ فِى ٱلسَّمَآءِ بُرُوجًۭا وَجَعَلَ فِيهَا سِرَٰجًۭا وَقَمَرًۭا مُّنِيرًۭا",
+            "verseEn": "Blessed is He who has placed in the sky great stars and placed therein a [burning] lamp and luminous moon."
+          },
+          {
+            "ar": "بُرُوجًا",
+            "en": "constellations",
+            "ref": "15:16",
+            "verse": "وَلَقَدْ جَعَلْنَا فِى ٱلسَّمَآءِ بُرُوجًۭا وَزَيَّنَّـٰهَا لِلنَّـٰظِرِينَ",
+            "verseEn": "And We have placed within the heaven great stars and have beautified it for the observers."
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "كوثر",
+    "display": "كَوْثَرَ",
+    "hint": "A river in Paradise and abundant blessing granted to the Prophet",
+    "verseRef": "108:1",
+    "arabicVerse": "إِنَّآ أَعْطَيْنَـٰكَ ٱلْكَوْثَرَ",
+    "verse": "108:1 - Indeed, We have granted you, [O Muḥammad], al-Kawthar."
+  },
+  "scramble": {
+    "verseRef": "48:1",
+    "reference": "Surah Al-Fath (48:1)",
+    "segments": [
+      "إِنَّا فَتَحْنَا",
+      "لَكَ",
+      "فَتْحًا",
+      "مُّبِينًا"
+    ],
+    "translations": [
+      "Indeed We have given victory",
+      "to you",
+      "a victory",
+      "clear"
+    ],
+    "hint": "Opening verse announcing a clear victory and divine favor",
+    "arabic": "إِنَّا فَتَحْنَا لَكَ فَتْحًۭا مُّبِينًۭا",
+    "words": [
+      "إِنَّا فَتَحْنَا",
+      "لَكَ",
+      "فَتْحًۭا",
+      "مُّبِينًۭا"
+    ],
+    "verseEn": "Indeed, We have given you, [O Muḥammad], a clear conquest"
+  },
+  "roothive": {
+    "center": "و",
+    "outer": [
+      "ت",
+      "ا",
+      "ه",
+      "ص",
+      "م",
+      "ي"
+    ],
+    "root": {
+      "letters": "وصي",
+      "display": "و ص ي",
+      "translit": "w-ṣ-y",
+      "meaning": "The core idea is giving a firm instruction or bequest to guide others after you. Its words grow from family wills to mutual encouragement to do good.",
+      "occurrences": 32,
+      "lemmaCount": 7
+    },
+    "words": [
+      {
+        "w": "اوي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "آوَى",
+            "gloss": "took",
+            "type": "verb",
+            "root": "أوي",
+            "count": 9,
+            "ref": "12:69",
+            "pos": 5,
+            "form": 4
+          },
+          {
+            "lemma": "أَوَى",
+            "gloss": "could take refuge",
+            "type": "verb",
+            "root": "أوي",
+            "count": 5,
+            "ref": "11:80",
+            "pos": 8,
+            "alt": [
+              "retreated"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "صوت",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "صَوْت",
+            "gloss": "voice",
+            "type": "noun",
+            "root": "صوت",
+            "count": 8,
+            "ref": "49:2",
+            "pos": 8
+          }
+        ]
+      },
+      {
+        "w": "موت",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَوْت",
+            "gloss": "death",
+            "type": "noun",
+            "root": "موت",
+            "count": 50,
+            "ref": "25:3",
+            "pos": 18
+          }
+        ]
+      },
+      {
+        "w": "موص",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مُوص",
+            "gloss": "testator",
+            "type": "active participle",
+            "root": "وصي",
+            "count": 1,
+            "ref": "2:182",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "هوي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "هَوَى",
+            "gloss": "desire",
+            "type": "verb",
+            "root": "هوي",
+            "count": 8,
+            "ref": "2:87",
+            "pos": 22,
+            "alt": [
+              "desired",
+              "incline"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "وصي",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "وَصَّى",
+            "gloss": "enjoined",
+            "type": "verb",
+            "root": "وصي",
+            "count": 11,
+            "ref": "42:13",
+            "pos": 6,
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "يوم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "يَوْم",
+            "gloss": "day",
+            "type": "noun",
+            "root": "يوم",
+            "count": 475,
+            "ref": "1:4",
+            "pos": 2,
+            "alt": [
+              "days",
+              "periods"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اواه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَوّاه",
+            "gloss": "imploring",
+            "type": "noun",
+            "root": "أوه",
+            "count": 2,
+            "ref": "11:75",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "اوصا",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "أَوْصا",
+            "gloss": "has made",
+            "type": "verb",
+            "root": "وصي",
+            "count": 5,
+            "ref": "4:11",
+            "pos": 52,
+            "alt": [
+              "was made"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "تواص",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "تَواصَ",
+            "gloss": "enjoin",
+            "type": "verb",
+            "root": "وصي",
+            "count": 5,
+            "ref": "51:53",
+            "pos": 1,
+            "alt": [
+              "have they transmitted it to"
+            ],
+            "form": 6
+          }
+        ]
+      },
+      {
+        "w": "ماوي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَأْوَى",
+            "gloss": "abode",
+            "type": "noun",
+            "root": "أوي",
+            "count": 22,
+            "ref": "3:151",
+            "pos": 15,
+            "alt": [
+              "refuge"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "موتت",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَوْتَت",
+            "gloss": "death",
+            "type": "noun",
+            "root": "موت",
+            "count": 3,
+            "ref": "37:59",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "وصيه",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "وَصِيَّة",
+            "gloss": "ordinance",
+            "type": "noun",
+            "root": "وصي",
+            "count": 8,
+            "ref": "2:240",
+            "pos": 6,
+            "alt": [
+              "any will",
+              "will"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "توصيه",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "تَوْصِيَة",
+            "gloss": "make a will",
+            "type": "verbal noun",
+            "root": "وصي",
+            "count": 1,
+            "ref": "36:50",
+            "pos": 3
+          }
+        ]
+      }
+    ],
+    "otherFamily": [
+      {
+        "lemma": "يُوصِي",
+        "gloss": "have made",
+        "type": "verb",
+        "root": "وصي",
+        "count": 1,
+        "ref": "4:12",
+        "pos": 22,
+        "form": 4
+      }
+    ],
+    "maxScore": 34,
+    "featuredRoot": "وصي"
+  }
+}

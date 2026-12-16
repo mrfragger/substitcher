@@ -1,0 +1,61 @@
+{
+  "title": "Rukous pyhässä kammiossa",
+  "intro": "Kuvittele seisovasi hiljaisessa pyhäkössä, jossa vuosien omistautuminen ei ole koskaan himmentänyt toivoa. Edessäsi on Allahin uskollinen palvelija, ikääntynyt, joka yhä kääntyy hartaasti rukoillen vanhurskaan seuraajan puolesta viemään tehtävää eteenpäin. Palvontapaikassa nousee kuiskattu pyyntö, ja vastaus saapuu tavalla, jota kukaan ei olisi voinut odottaa.",
+  "clues": [
+    "Olen sellainen, jonka luut heikkenivät ja jonka pää kiilsi valkoisista hiuksista, mutta en kuitenkaan koskaan väsynyt rukoilemaan Herraani.",
+    "Minut uskottiin pyhäkköön pyhitetyn hurskaan sielun holhoojaksi, ja sain tästä tehtävästä huolen.",
+    "Pelkäsin niiden puolesta, jotka tulisivat minun jälkeläiseni, sillä puolisoni oli hedelmätön ja kaipasin vanhurskasta perillistä.",
+    "Huusin Herraani avuksi salaisessa, yksityisessä rukouksessa ja pyysin puhdasta jälkeläistä Hänen läsnäolostaan.",
+    "Seisoin rukouksessa mihrabissa, kun enkelit huusivat minulle ilosanoman Yahyasta.",
+    "Pyysin merkkiä, ja merkkini oli, etten puhuisi ihmisille kolmeen yöhön, vaikka olisinkin terve, ja lähdin pyhäköstä osoittaen heitä kirkastaakseni aamua ja iltaa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Profeetta Idris",
+        "Profeetta Al-Yasa",
+        "Profeetta Dhul-Kifl",
+        "Profeetta Zakariya",
+        "Profeetta Ilja"
+      ],
+      "answer": "Profeetta Zakariya"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Kohtasi faaraon sauvan ja kiiltävän käden kanssa",
+        "Rakensi arkin selviytyäkseen suuresta tulvasta",
+        "Suuri kala nielaisi meressä",
+        "Epäjumalanpalvelijat heittivät hänet roihuavaan tuleen",
+        "Rukoili vanhurskaan perillisen puolesta vanhalla iällä hedelmättömyydestä huolimatta"
+      ],
+      "answer": "Rukoili vanhurskaan perillisen puolesta vanhalla iällä hedelmättömyydestä huolimatta"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Tuwan pyhä laakso",
+        "Suuren kalan vatsa",
+        "Arkki vesillä",
+        "Epäjumalanpalvelijoiden liekehtivä tuli",
+        "Rukouksen mihrab"
+      ],
+      "answer": "Rukouksen mihrab"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Pelastettu tulesta viileänä ja turvallisena",
+        "Myönnettiin Yahyalle vanhurskas poika ja profeetta",
+        "Annoi Iisakin pojaksi Ismaelin jälkeen",
+        "Nieletty ja sitten pelastettu pimeyden hädästä",
+        "Pelastui vedenpaisumuksesta uskovien kanssa arkissa"
+      ],
+      "answer": "Myönnettiin Yahyalle vanhurskas poika ja profeetta"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

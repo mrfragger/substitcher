@@ -1,0 +1,61 @@
+{
+  "title": "Muqaddas xonadagi ibodat",
+  "intro": "Tasavvur qiling-a, yillar davomida sadoqat hech qachon umidni so'ndirmagan tinch ma'badda turibsiz. Sizning oldingizda Allohning yoshi o'tib, hali ham missiyani oldinga olib boradigan solih voris uchun chin dildan ibodat qilayotgan sodiq bandasi turibdi. Ibodatxonada pichirlab iltijo qilinadi va javob hech kim kutmagan tarzda keladi.",
+  "clues": [
+    "Men suyaklari zaiflashgan, boshi oq sochlar bilan yarqiragan odamman, lekin hech qachon Robbimga iltijo qilishdan charchamaganman.",
+    "Menga muqaddas joyda sodiq bir dindor ruh ustidan qo'riqchi sifatida ishonib topshirilgan edi va men bu vazifani bajarish uchun ta'minlanganman.",
+    "Men o'zimdan keyin keladiganlar uchun qo'rqardim, chunki xotinim bepusht edi va men solih vorisni orzu qilardim.",
+    "Men Parvardigorimga yashirincha, maxfiy iltijo bilan murojaat qildim, Uning huzuridan pok zurriyot so'radim.",
+    "Men mehrobda namoz o'qiyotgan edim, farishtalar menga Yahyoning xushxabarini aytib nido qilishdi.",
+    "Men bir ishora so'radim va mening ishoram shuki, sog'-salomat bo'lsam ham, uch kecha odamlar bilan gaplashmayman va ma'baddan chiqib, ularga ertalab va kechqurun tasbih aytishlarini ko'rsatdim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Idris payg'ambar",
+        "Payg'ambar Al-Yasa",
+        "Payg'ambar Zul-Kifl",
+        "Zakariyo payg'ambar",
+        "Payg'ambar Ilyos"
+      ],
+      "answer": "Zakariyo payg'ambar"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Fir'avnga tayoq va yaltiroq qo'l bilan duch keldi",
+        "Katta to'fondan omon qolish uchun kema qurdi",
+        "Dengizda ulkan baliq tomonidan yutib yuborildi",
+        "Butparastlar tomonidan yonayotgan olovga tashlandi",
+        "Bepushtlikka qaramay, qarilikda solih voris uchun ibodat qildi"
+      ],
+      "answer": "Bepushtlikka qaramay, qarilikda solih voris uchun ibodat qildi"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Tuvaning muqaddas vodiysi",
+        "Katta baliqning qorni",
+        "Suvlar ustidagi kema",
+        "Mushriklarning yonayotgan olovi",
+        "Namoz mehrobi"
+      ],
+      "answer": "Namoz mehrobi"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Yong'indan qutqarildi, salqin va xavfsiz holga keltirildi",
+        "Yahyoga solih o'g'il va payg'ambar sifatida nasib etdi",
+        "Ismoildan keyin Ishoqni o'g'il qilib berdi",
+        "Yutib yuborilgan, keyin zulmatdagi azobdan xalos bo'lgan",
+        "Kemada imonlilar bilan birga to'fondan qutqarildi"
+      ],
+      "answer": "Yahyoga solih o'g'il va payg'ambar sifatida nasib etdi"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

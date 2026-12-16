@@ -1,0 +1,61 @@
+{
+  "title": "Shaharga xiyonat qilgan chora",
+  "intro": "Tog'li vodiylar orasida joylashgan gullab-yashnayotgan savdo shaharchasini tasavvur qiling, u yerga har kuni karvonlar kelib turadi va bozorlar boylikka to'lib-toshadi. Shunga qaramay, farovonlik ostida firibgarlik va korruptsiya ildiz otgan. Jamiyat ichidan tanish ovoz ko'tarilib, halol muomala qilishga va faqat Allohga sadoqatga chaqiradi, hisob-kitob soyasida qolgan dahshatli kun haqida ogohlantiradi.",
+  "clues": [
+    "Men o'z xalqimga birodar sifatida yuborildim, ularning nasabnomasi va shahrini baham ko'raman.",
+    "Men qavmimni yolg'iz Allohga ibodat qilishga va Undan boshqa ibodat qilgan narsalarini tark qilishga chaqirdim.",
+    "Men qavmimga o'lchov va vaznda xiyonat qilmaslikni va yer yuzida buzg'unchilik qilmaslikni ogohlantirdim.",
+    "Xalqim mening ibodatlarim va maslahatlarimni masxara qilib, mening sadoqatim ularga ota-bobolarining savdo-sotiqdagi yo'llaridan voz kechishga buyruq berganmi, deb so'rashdi.",
+    "Men ularga faqat imkonim boricha islohotni xohlayotganimni va muvaffaqiyatim faqat Allohning yordami bilan ekanligini aytdim.",
+    "Men ularni rad etish avvalgi xalqlarnikiga o'xshash jazoga olib kelishi haqida ogohlantirdim va oxir-oqibat inkor etganlarni kuchli zilzila qamrab oldi va ular uylarida jonsiz holda yotishdi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Idris payg'ambar",
+        "Jalut (Goliath)",
+        "Payg'ambar Al-Yasa",
+        "Payg'ambar Shuayb",
+        "Namrud"
+      ],
+      "answer": "Payg'ambar Shuayb"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "To'fondan omon qolish uchun kema qurish",
+        "Madyan aholisini adolatga va Allohga ibodat qilishga chaqirish",
+        "Butlarni sindirgani uchun olovga tashlanmoqda",
+        "Misrdagi qamoqxonada tushlarni talqin qilish",
+        "Fir'avnga tayoq va oq qo'l bilan qarshi turish"
+      ],
+      "answer": "Madyan aholisini adolatga va Allohga ibodat qilishga chaqirish"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Tuvaning muqaddas vodiysi",
+        "Ustunlar shahri Iram",
+        "Zamzam qudug'i",
+        "Nil daryosi",
+        "Madyan - savdo va firibgarlik shahri"
+      ],
+      "answer": "Madyan - savdo va firibgarlik shahri"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Xazina bilan faxrlanish uchun yer tomonidan yutib yuborilgan",
+        "Uzoq azob-uqubatlar va yo'qotishlardan keyin sog'ayib ketdi",
+        "To'fondan kemada qutqarildi",
+        "Xabarchilarini rad etgani uchun zilzila natijasida vayron bo'lgan",
+        "Mo'minlarni ta'qib qilayotganda dengizda cho'kib ketdi"
+      ],
+      "answer": "Xabarchilarini rad etgani uchun zilzila natijasida vayron bo'lgan"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

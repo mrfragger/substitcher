@@ -1,0 +1,61 @@
+{
+  "title": "La Mesura Que Traïguèt una Ciutat",
+  "intro": "Imaginatz una vila comerciala prospèra esconduda entre de vals accidentadas, ont de caravanas arriban cada jorn e los mercats desbordan de riquesa. Pasmens jos la prosperitat, l'engana e la corrupcion an enrasigat. De l'interior de la comunautat, una votz familiala s'enauça, cridant a un tractament onèst e a una devocion a Allah sol, avertissent d'un jorn terrible escombrat pel compte.",
+  "clues": [
+    "Foguèri mandat a mon pròpri pòble coma un fraire, en partejant lor linhatge e lor vila.",
+    "Cridèri mon pòble a adorar Allah sol e a abandonar çò qu'adoravan en mai d'El.",
+    "Avertiguèri mon pòble de pas enganar en mesura e en pes e de pas espandir la corrupcion dins la tèrra.",
+    "Mon pòble se trufava de ma pregària e de mon conselh, en demandant se ma devocion lor ordenava d'abandonar los biaisses de lors aujòls dins lo comèrci.",
+    "Lor diguèri que desiravi pas que la reforma tant que podiái, e que mon succès es pas qu'a travèrs d'Allah.",
+    "Los avertiguèri que lo refús portariá un castig coma aquel de las nacions ancianas, e a la fin un tèrratrem poderós s'apoderèt d'aqueles que negavan e jasián sens vida dins lors ostals."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui soi ieu?",
+      "options": [
+        "Lo profèta Idris",
+        "Jalut (Goliat)",
+        "Profèta Al-Yasa",
+        "Profèta Shuayb",
+        "Namrud"
+      ],
+      "answer": "Profèta Shuayb"
+    },
+    "trial": {
+      "label": "Ensag/Eveniment",
+      "options": [
+        "Bastir l'Arca per subreviure al Diluvi",
+        "Cridant Madyan a una mesura justa e a l'adoracion d'Allah",
+        "Èsser getat dins lo fuòc per trencar d'idòlas",
+        "Interpretar los sòmis en preson en Egipte",
+        "Confrontant lo faraon amb un baston e la man blanca"
+      ],
+      "answer": "Cridant Madyan a una mesura justa e a l'adoracion d'Allah"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "La Val Sagrada de Tuwa",
+        "La Ciutat d'Iram dels Pilars",
+        "Lo Potz de Zamzam",
+        "Lo riu Nil",
+        "Madyan - vila del comèrci e de la trufariá"
+      ],
+      "answer": "Madyan - vila del comèrci e de la trufariá"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Engolit per la tèrra per la fiertat del tresaur",
+        "Guérit après longa sofrença e pèrda",
+        "Salvat dins l'Arca del Diluvi",
+        "Destruits per un tèrratrem per aver refusat lor messatgièr",
+        "Afogat dins la mar del temps que perseguissiá de cresents"
+      ],
+      "answer": "Destruits per un tèrratrem per aver refusat lor messatgièr"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

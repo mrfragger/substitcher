@@ -1,0 +1,61 @@
+{
+  "title": "Tallaabooyinkii Khayaanay Magaalo",
+  "intro": "Bal qiyaas magaalo ganacsi oo barwaaqo ah oo ku dhex taal dooxooyinka adag, halkaas oo safarro maalinle ah ay yimaadaan suuqyaduna ay ku badan yihiin hanti. Haddana barwaaqada hoosteeda, khiyaamada iyo musuqmaasuqu waxay xididdaysteen. Bulshada dhexdeeda, cod la yaqaan ayaa soo baxaya, oo ku baaqaya macaamil daacad ah iyo u-heelasho Alle oo keliya, isagoo ka digaya maalin xun oo ay hadhsan tahay xisaabtu.",
+  "clues": [
+    "Waxaa la ii diray dadkeyga anigoo walaal ah, anigoo la wadaagaya abtirsiintooda iyo magaaladooda.",
+    "Waxaan dadkayga ugu yeeray inay caabudaan Alle kaligiis oo ay ka tagaan waxay caabudi jireen marka laga reebo isaga.",
+    "Waxaan dadkayga uga digay inaysan ku khiyaanayn cabbirka iyo miisaanka oo aysan ku faafin musuqmaasuq dhulka.",
+    "Dadkaygu waxay ku jeesjeeseen ducadayda iyo taladayda, iyagoo waydiinaya in daacadnimadaydu ay ku amartay inay ka tagaan dariiqyadii awowayaashood ee ganacsiga.",
+    "Waxaan u sheegay inaan kaliya doonayo dib-u-habayn intii aan awoodo, guushayduna ay tahay mid Alle ku timid oo keliya.",
+    "Waxaan uga digay in diidmadu ay keeni doonto ciqaab la mid ah tii quruumihii hore, ugu dambayntiina dhulgariir xooggan ayaa qabsaday kuwii beeniyey oo waxay ku jiifsadeen guryahooda iyagoo aan noolayn."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Nabi Idriis",
+        "Jalut (Goliath)",
+        "Nabi Al-Yasa",
+        "Nabi Shucayb",
+        "Namrud"
+      ],
+      "answer": "Nabi Shucayb"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "Dhisidda Doonta si aad uga badbaado daadka",
+        "U yeerida Madyan si cadaalad ah iyo cibaadada Alle",
+        "In dab lagu tuuro si loogu jebiyo sanamyada",
+        "Fasiraadda riyooyinka xabsiga Masar",
+        "Fircoon oo la kulmaya ul iyo gacan cad"
+      ],
+      "answer": "U yeerida Madyan si cadaalad ah iyo cibaadada Alle"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Dooxada Barakaysan ee Tuwa",
+        "Magaalada Iraam ee Tiirarka",
+        "Ceelka Zamzam",
+        "Webiga Niil",
+        "Madyan - magaalada ganacsiga iyo khiyaanada"
+      ],
+      "answer": "Madyan - magaalada ganacsiga iyo khiyaanada"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Dhulku wuxuu liqay kibir khasnadeed awgeed",
+        "Ka dib xanuun iyo khasaaro dheer",
+        "Badbaadinta Doonta Daadku",
+        "Dhulgariir ayaa burburiyay markii ay diideen rasuulkoodii",
+        "Badda ayuu ku qarqiyay isagoo raadinaya mu'miniinta"
+      ],
+      "answer": "Dhulgariir ayaa burburiyay markii ay diideen rasuulkoodii"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Malda šventojoje patalpoje",
+  "intro": "Įsivaizduokite, kad stovite tylioje šventovėje, kur atsidavimo metai niekada neužtemdė vilties. Prieš jus – ištikimas Alacho tarnas, sulaukęs garbaus amžiaus, vis dar nuoširdžiai meldžiantis teisingo įpėdinio, kuris tęstų misiją. Garbinimo vietoje pasigirsta pašnibždomis girdimas prašymas, o atsakymas ateina taip, kaip niekas nebūtų galėjęs tikėtis.",
+  "clues": [
+    "Mano kaulai silpo, o galva žibėjo baltais plaukais, tačiau niekada nepavargau melstis savo Viešpačiui.",
+    "Man buvo patikėta rūpintis pamaldžia siela, pašventinta šventovėje, ir aš radau aprūpinimą šia užduotimi.",
+    "Bijojau dėl tų, kurie ateis po manęs, nes mano žmona buvo nevaisinga, o aš troškau teisiojo įpėdinio.",
+    "Slapta, privačia malda šaukiausi savo Viešpaties, prašydamas iš Jo akivaizdos tyro palikuonio.",
+    "Stovėjau melsdamasis mihrabe, kai angelai mane pašaukė su džiugia žinia apie Jahją.",
+    "Paprašiau ženklo, o mano ženklas buvo tas, kad tris naktis nekalbėsiu su žmonėmis, nors ir esu geros sveikatos, ir išėjau iš šventovės, rodydamas į juos, kad pašlovinčiau rytą ir vakarą."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Pranašas Idrisas",
+        "Pranašas Al-Yasa",
+        "Pranašas Dhul-Kifl",
+        "Pranašas Zakarija",
+        "Pranašas Ilja"
+      ],
+      "answer": "Pranašas Zakarija"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Susidūrė su faraonu su lazda ir spindinčia ranka",
+        "Pastatė arką, kad išgyventų didelį tvaną",
+        "Jį jūroje prarijo didelė žuvis",
+        "Stabmeldžiai įmetė į liepsnojančią ugnį",
+        "Meldėsi už teisų įpėdinį senatvėje, nepaisant nevaisingumo"
+      ],
+      "answer": "Meldėsi už teisų įpėdinį senatvėje, nepaisant nevaisingumo"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Šventasis Tuwa slėnis",
+        "Didžiosios žuvies pilvas",
+        "Arka ant vandenų",
+        "Stabmeldžių liepsnojanti ugnis",
+        "Maldos mihrabas"
+      ],
+      "answer": "Maldos mihrabas"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Išgelbėtas nuo ugnies, vėsus ir saugus",
+        "Suteiktas Jahjai teisus sūnus ir pranašas",
+        "Izmaeliui duotas sūnus Izaokas",
+        "Praryta, o tada išvaduota iš kančios tamsoje",
+        "Išgelbėtas nuo tvano su tikinčiaisiais arkoje"
+      ],
+      "answer": "Suteiktas Jahjai teisus sūnus ir pranašas"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

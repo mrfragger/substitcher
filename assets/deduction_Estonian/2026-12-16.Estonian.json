@@ -1,0 +1,61 @@
+{
+  "title": "Palve pühas kambris",
+  "intro": "Kujutage ette, et seisate vaikses pühakojas, kus aastatepikkune pühendumus pole kunagi lootust hämardanud. Teie ees on ustav Allahi teener, kes on eakas ja palvetab ikka veel siiralt õiglase järeltulija poole, kes viiks missiooni edasi. Jumalateenistuse paigas tõuseb sosinal palve ja vastus saabub viisil, mida keegi poleks osanud oodata.",
+  "clues": [
+    "Ma olen see, kelle luud nõrgenesid ja pea läikis valgetest juustest, kuid ma ei väsinud kunagi oma Issanda poole palvetades.",
+    "Mind usaldati ühe vaga hinge eestkostjaks, kes oli pühendunud pühamusse, ja ma leidsin selle ülesande täitmiseks ka hoolt.",
+    "Ma kartsin nende pärast, kes tulevad pärast mind, sest mu abikaasa oli viljatu ja ma igatsesin õiglast pärijat.",
+    "Ma pöördusin oma Issanda poole salajases, privaatses palves, paludes Tema juuresolekust puhast järglast.",
+    "Ma seisin mihrabis palves, kui inglid hüüdsid mulle rõõmusõnumiga Yahyast.",
+    "Palusin märki ja minu märgiks oli see, et ma ei räägi inimestega kolm ööd, kuigi olen hea tervise juures, ning lahkusin pühakojast neile osutades, et ülistada hommikut ja õhtut."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Prohvet Idris",
+        "Prohvet Al-Yasa",
+        "Prohvet Dhul-Kifl",
+        "Prohvet Zakariya",
+        "Prohvet Ilja"
+      ],
+      "answer": "Prohvet Zakariya"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Vaaraole vastu astudes kepi ja särava käega",
+        "Ehitas laeva, et suurest veeuputusest üle elada",
+        "Suur kala meres neelas alla",
+        "Ebajumalakummardajad viskasid ta lõõmavasse tulle",
+        "Palvetas õiglase pärija eest ka vanas eas, hoolimata viljatusest"
+      ],
+      "answer": "Palvetas õiglase pärija eest ka vanas eas, hoolimata viljatusest"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Tuwa püha org",
+        "Suure kala kõht",
+        "Laev vetel",
+        "Ebajumalakummardajate lõõmav tuli",
+        "Palve mihrab"
+      ],
+      "answer": "Palve mihrab"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Tulest päästetud jahedaks ja ohutuks muudetud",
+        "Yahya kuulutati õiglaseks pojaks ja prohvetiks",
+        "Andis Iisaki pojaks pärast Ismaeli",
+        "Neelatud ja seejärel pimeduses hädast vabastatud",
+        "Päästetud veeuputusest koos laevas olevate usklikega"
+      ],
+      "answer": "Yahya kuulutati õiglaseks pojaks ja prohvetiks"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

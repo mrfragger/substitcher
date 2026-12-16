@@ -1,0 +1,61 @@
+{
+  "title": "Lời cầu nguyện trong phòng thánh",
+  "intro": "Hãy tưởng tượng bạn đang đứng trong một thánh đường tĩnh lặng, nơi mà nhiều năm tận tâm chưa bao giờ làm lu mờ niềm hy vọng. Trước mặt bạn là một người tôi tớ trung thành của Allah, tuổi đã cao, vẫn thành tâm cầu nguyện cho một người kế vị chính trực để tiếp tục sứ mệnh. Tại nơi thờ phụng, một lời khẩn cầu thì thầm vang lên, và câu trả lời đến theo cách mà không ai ngờ tới.",
+  "clues": [
+    "Tôi là người có xương cốt yếu ớt và tóc bạc trắng, nhưng tôi chưa bao giờ mệt mỏi trong việc cầu nguyện với Chúa.",
+    "Tôi được giao nhiệm vụ trông nom một linh hồn mộ đạo được hiến dâng trong thánh đường, và tôi tìm thấy sự an yên trong nhiệm vụ đó.",
+    "Tôi lo sợ cho những người sẽ đến sau tôi, vì vợ tôi hiếm muộn và tôi khao khát có một người thừa kế chính trực.",
+    "Tôi đã cầu nguyện thầm lặng với Thượng Đế, xin Ngài ban cho một người con thuần khiết từ sự hiện diện của Ngài.",
+    "Tôi đang đứng cầu nguyện trong mihrab thì các thiên thần gọi tôi và báo tin vui về Yahya.",
+    "Tôi đã cầu xin một dấu hiệu, và dấu hiệu của tôi là tôi sẽ không nói chuyện với mọi người trong ba đêm, mặc dù sức khỏe vẫn tốt, và tôi rời khỏi thánh đường, chỉ tay về phía họ để ca ngợi buổi sáng và buổi tối."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tôi là ai?",
+      "options": [
+        "Tiên tri Idris",
+        "Tiên tri Al-Yasa",
+        "Tiên tri Dhul-Kifl",
+        "Tiên tri Zakariya",
+        "Tiên tri Ilyas"
+      ],
+      "answer": "Tiên tri Zakariya"
+    },
+    "trial": {
+      "label": "Thử nghiệm/Sự kiện",
+      "options": [
+        "Đối đầu với Pharaoh với cây gậy và bàn tay sáng ngời.",
+        "Đã đóng một con thuyền để sống sót qua trận đại hồng thủy.",
+        "Bị một con cá lớn nuốt chửng dưới biển.",
+        "Bị những kẻ thờ thần tượng ném vào lửa đang cháy.",
+        "Cầu nguyện xin một người thừa kế chính trực ở tuổi già dù hiếm muộn."
+      ],
+      "answer": "Cầu nguyện xin một người thừa kế chính trực ở tuổi già dù hiếm muộn."
+    },
+    "location": {
+      "label": "Yếu tố chính",
+      "options": [
+        "Thung lũng thiêng Tuwa",
+        "Bụng của con cá lớn",
+        "Con thuyền Noah trên mặt nước",
+        "Ngọn lửa bùng cháy của những kẻ thờ thần tượng",
+        "Mihrab (nơi cầu nguyện)"
+      ],
+      "answer": "Mihrab (nơi cầu nguyện)"
+    },
+    "outcome": {
+      "label": "Kết quả",
+      "options": [
+        "Được cứu thoát khỏi đám cháy, trở nên mát mẻ và an toàn.",
+        "Công nhận Yahya là người con trai chính trực và là nhà tiên tri.",
+        "Isaac được ban cho làm con trai sau Ishmael.",
+        "Bị nuốt chửng rồi được giải thoát khỏi đau khổ trong bóng tối.",
+        "Được cứu thoát khỏi trận lụt cùng với những người tin Chúa trên con tàu Nô-ê."
+      ],
+      "answer": "Công nhận Yahya là người con trai chính trực và là nhà tiên tri."
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

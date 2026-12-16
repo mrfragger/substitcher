@@ -1,0 +1,61 @@
+{
+  "title": "Kunyengetera muImba Tsvene",
+  "intro": "Fungidzira wakamira munzvimbo yakanyarara, uko makore ekuzvipira asina kumbodzima tariro. Pamberi pako pane mushumiri akatendeka waAllah, akwegura, achiri kunyengetera nomwoyo wose kuti atsvage mutsivi akarurama kuti aenderere mberi nebasa. Munzvimbo yekunamatira, chikumbiro chinonzwika nekazevezeve, uye mhinduro yacho inosvika nenzira isina aitarisira.",
+  "clues": [
+    "Ndiri mumwe ane mapfupa asina simba uye musoro wake waipenya nebvudzi jena, asi handina kumboneta ndichikumbira kuna Ishe wangu.",
+    "Ndakapiwa basa rekuchengetedza mweya wakazvipira wakatsaurirwa munzvimbo tsvene, uye ndakawana rubatsiro nebasa iroro.",
+    "Ndaitya avo vaizouya shure kwangu, nekuti mukadzi wangu akanga asina mbereko uye ndaishuva mugari wenhaka akarurama.",
+    "Ndakadana Ishe wangu mumunyengetero wepachivande, ndichikumbira mwana akachena kubva pamberi pavo.",
+    "Ndakanga ndakamira ndichinyengetera mumihrab apo ngirozi dzakandidaidza nemashoko anofadza aYahya.",
+    "Ndakakumbira chiratidzo, uye chiratidzo changu chaiva chekuti handingataure nevanhu kwehusiku hutatu, kunyange zvazvo ndakanga ndagwinya, uye ndakabva panzvimbo tsvene ndichivaratidza kuti vakudze mangwanani nemanheru."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Muprofita Idris",
+        "Muprofita Al-Yasa",
+        "Muporofita Dhul-Kifl",
+        "Muprofita Zakariya",
+        "Muprofita Ilyas"
+      ],
+      "answer": "Muprofita Zakariya"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Akatarisana naFarao netsvimbo neruoko runopenya",
+        "Akavaka areka kuti apone mafashamo makuru",
+        "Yakamedzwa nehove huru mugungwa",
+        "Akakandwa mumoto unopfuta nevanonamata zvidhori",
+        "Akanyengeterera mugari wenhaka akarurama pakukwegura pasinei nekusabereka"
+      ],
+      "answer": "Akanyengeterera mugari wenhaka akarurama pakukwegura pasinei nekusabereka"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Mupata mutsvene weTuwa",
+        "Dumbu rehove huru",
+        "Areka iri pamusoro pemvura",
+        "Moto unopfuta wevanamati vezvifananidzo",
+        "Mihrab yemunamato"
+      ],
+      "answer": "Mihrab yemunamato"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Kuponeswa kubva mumoto kwakaitwa kuti kutonhodze uye kuchengetedzeke",
+        "Akapa Yahya mwanakomana akarurama uye muporofita",
+        "Isaka akapiwa mwanakomana mushure maIshmaeri",
+        "Akamedzwa ndokuzonunurwa kubva mukutambudzika murima",
+        "Kuponeswa kubva mumafashamo nevatendi vari muareka"
+      ],
+      "answer": "Akapa Yahya mwanakomana akarurama uye muporofita"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

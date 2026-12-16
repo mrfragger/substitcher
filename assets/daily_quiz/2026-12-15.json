@@ -1,0 +1,705 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "أَصْنَافُ النَّاسِ بِحَسَبِ الْإِيمَانِ",
+        "nameEn": "People grouped by their belief and disbelief",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "مُؤْمِنٌ",
+            "en": "(is) a believer",
+            "ref": "20:112",
+            "verse": "وَمَن يَعْمَلْ مِنَ ٱلصَّـٰلِحَـٰتِ وَهُوَ مُؤْمِنٌۭ فَلَا يَخَافُ ظُلْمًۭا وَلَا هَضْمًۭا",
+            "verseEn": "But he who does of righteous deeds while he is a believer - he will neither fear injustice nor deprivation."
+          },
+          {
+            "ar": "ٱلْكَافِرُ",
+            "en": "the disbeliever",
+            "ref": "25:55",
+            "verse": "وَيَعْبُدُونَ مِن دُونِ ٱللَّهِ مَا لَا يَنفَعُهُمْ وَلَا يَضُرُّهُمْ ۗ وَكَانَ ٱلْكَافِرُ عَلَىٰ رَبِّهِۦ ظَهِيرًۭا",
+            "verseEn": "But they worship rather than Allāh that which does not benefit them or harm them, and the disbeliever is ever, against his Lord, an assistant [to Satan]."
+          },
+          {
+            "ar": "ٱلْمُشْرِكُونَ",
+            "en": "the polytheists",
+            "ref": "9:28",
+            "verse": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِنَّمَا ٱلْمُشْرِكُونَ نَجَسٌۭ فَلَا يَقْرَبُوا۟ ٱلْمَسْجِدَ ٱلْحَرَامَ بَعْدَ عَامِهِمْ هَـٰذَا ۚ وَإِنْ خِفْتُمْ عَيْلَةًۭ فَسَوْفَ يُغْنِيكُمُ ٱللَّهُ مِن فَضْلِهِۦٓ إِن شَآءَ ۚ إِنَّ ٱللَّهَ عَلِيمٌ حَكِيمٌۭ",
+            "verseEn": "O you who have believed, indeed the polytheists are unclean, so let them not approach al-Masjid al-Ḥarām after this, their [final] year. And if you fear privation, Allāh will enrich you from His bounty if He wills. Indeed, Allāh is Knowing and Wise."
+          },
+          {
+            "ar": "ٱلْمُنَافِقِينَ",
+            "en": "the hypocrites",
+            "ref": "4:61",
+            "verse": "وَإِذَا قِيلَ لَهُمْ تَعَالَوْا۟ إِلَىٰ مَآ أَنزَلَ ٱللَّهُ وَإِلَى ٱلرَّسُولِ رَأَيْتَ ٱلْمُنَـٰفِقِينَ يَصُدُّونَ عَنكَ صُدُودًۭا",
+            "verseEn": "And when it is said to them, \"Come to what Allāh has revealed and to the Messenger,\" you see the hypocrites turning away from you in aversion."
+          }
+        ]
+      },
+      {
+        "name": "أَسْمَاءُ اللَّهِ الْحُسْنَىٰ",
+        "nameEn": "Names of Allah mentioned in the Qur'an",
+        "color": "green",
+        "items": [
+          {
+            "ar": "ٱلْعَزِيزُ",
+            "en": "the All-Mighty",
+            "ref": "3:6",
+            "verse": "هُوَ ٱلَّذِى يُصَوِّرُكُمْ فِى ٱلْأَرْحَامِ كَيْفَ يَشَآءُ ۚ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+            "verseEn": "It is He who forms you in the wombs however He wills. There is no deity except Him, the Exalted in Might, the Wise."
+          },
+          {
+            "ar": "حَكِيمٌ",
+            "en": "All-Wise",
+            "ref": "4:26",
+            "verse": "يُرِيدُ ٱللَّهُ لِيُبَيِّنَ لَكُمْ وَيَهْدِيَكُمْ سُنَنَ ٱلَّذِينَ مِن قَبْلِكُمْ وَيَتُوبَ عَلَيْكُمْ ۗ وَٱللَّهُ عَلِيمٌ حَكِيمٌۭ",
+            "verseEn": "Allāh wants to make clear to you [the lawful from the unlawful] and guide you to the [good] practices of those before you and to accept your repentance. And Allāh is Knowing and Wise."
+          },
+          {
+            "ar": "ٱلْغَفُورُ",
+            "en": "(is) the Oft-Forgiving",
+            "ref": "12:98",
+            "verse": "قَالَ سَوْفَ أَسْتَغْفِرُ لَكُمْ رَبِّىٓ ۖ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+            "verseEn": "He said, \"I will ask forgiveness for you from my Lord. Indeed, it is He who is the Forgiving, the Merciful.\""
+          },
+          {
+            "ar": "ٱلرَّحْمَٰنِ",
+            "en": "the Most Gracious",
+            "ref": "78:37",
+            "verse": "رَّبِّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَمَا بَيْنَهُمَا ٱلرَّحْمَـٰنِ ۖ لَا يَمْلِكُونَ مِنْهُ خِطَابًۭا",
+            "verseEn": "[From] the Lord of the heavens and the earth and whatever is between them, the Most Merciful. They possess not from Him [authority for] speech."
+          }
+        ]
+      },
+      {
+        "name": "أَسْمَاءُ يَوْمِ الْقِيَامَةِ",
+        "nameEn": "Names for the Day of Judgment in the Qur'an",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "ٱلْوَاقِعَةُ",
+            "en": "the Event",
+            "ref": "56:1",
+            "verse": "إِذَا وَقَعَتِ ٱلْوَاقِعَةُ",
+            "verseEn": "When the Occurrence occurs,"
+          },
+          {
+            "ar": "ٱلْفَصْلِ",
+            "en": "(of) the Judgment",
+            "ref": "78:17",
+            "verse": "إِنَّ يَوْمَ ٱلْفَصْلِ كَانَ مِيقَـٰتًۭا",
+            "verseEn": "Indeed, the Day of Judgement is an appointed time -"
+          },
+          {
+            "ar": "ٱلطَّامَّةُ",
+            "en": "the Overwhelming Calamity",
+            "ref": "79:34",
+            "verse": "فَإِذَا جَآءَتِ ٱلطَّآمَّةُ ٱلْكُبْرَىٰ",
+            "verseEn": "But when there comes the greatest Overwhelming Calamity -"
+          },
+          {
+            "ar": "ٱلسَّاعَةُ",
+            "en": "the Hour",
+            "ref": "15:85",
+            "verse": "وَمَا خَلَقْنَا ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ وَمَا بَيْنَهُمَآ إِلَّا بِٱلْحَقِّ ۗ وَإِنَّ ٱلسَّاعَةَ لَـَٔاتِيَةٌۭ ۖ فَٱصْفَحِ ٱلصَّفْحَ ٱلْجَمِيلَ",
+            "verseEn": "And We have not created the heavens and earth and that between them except in truth. And indeed, the Hour is coming; so forgive with gracious forgiveness."
+          }
+        ]
+      },
+      {
+        "name": "سُوَرُ ٱلْقُرْآنِ",
+        "nameEn": "Chapters (Surahs) of the Qur'an",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "بَقَرَةً",
+            "en": "a cow",
+            "ref": "2:67",
+            "verse": "وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِۦٓ إِنَّ ٱللَّهَ يَأْمُرُكُمْ أَن تَذْبَحُوا۟ بَقَرَةًۭ ۖ قَالُوٓا۟ أَتَتَّخِذُنَا هُزُوًۭا ۖ قَالَ أَعُوذُ بِٱللَّهِ أَنْ أَكُونَ مِنَ ٱلْجَـٰهِلِينَ",
+            "verseEn": "And [recall] when Moses said to his people, \"Indeed, Allāh commands you to slaughter a cow.\" They said, \"Do you take us in ridicule?\" He said, \"I seek refuge in Allāh from being among the ignorant.\""
+          },
+          {
+            "ar": "ٱلنَّمْلُ",
+            "en": "(of) the ants",
+            "ref": "27:18",
+            "verse": "حَتَّىٰٓ إِذَآ أَتَوْا۟ عَلَىٰ وَادِ ٱلنَّمْلِ قَالَتْ نَمْلَةٌۭ يَـٰٓأَيُّهَا ٱلنَّمْلُ ٱدْخُلُوا۟ مَسَـٰكِنَكُمْ لَا يَحْطِمَنَّكُمْ سُلَيْمَـٰنُ وَجُنُودُهُۥ وَهُمْ لَا يَشْعُرُونَ",
+            "verseEn": "Until, when they came upon the valley of the ants, an ant said, \"O ants, enter your dwellings that you not be crushed by Solomon and his soldiers while they perceive not.\""
+          },
+          {
+            "ar": "ٱلْكَهْفِ",
+            "en": "(of) the cave",
+            "ref": "18:9",
+            "verse": "أَمْ حَسِبْتَ أَنَّ أَصْحَـٰبَ ٱلْكَهْفِ وَٱلرَّقِيمِ كَانُوا۟ مِنْ ءَايَـٰتِنَا عَجَبًا",
+            "verseEn": "Or have you thought that the companions of the cave and the inscription were, among Our signs, a wonder?"
+          },
+          {
+            "ar": "ٱلْحِجْرِ",
+            "en": "(of) the Rocky Tract",
+            "ref": "15:80",
+            "verse": "وَلَقَدْ كَذَّبَ أَصْحَـٰبُ ٱلْحِجْرِ ٱلْمُرْسَلِينَ",
+            "verseEn": "And certainly did the companions of al-Ḥijr [i.e., the Thamūd] deny the messengers."
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "الصمد",
+    "display": "الصَّمَدُ",
+    "hint": "The Eternal Refuge upon whom all depend",
+    "verseRef": "112:2",
+    "arabicVerse": "ٱللَّهُ ٱلصَّمَدُ",
+    "verse": "112:2 - Allāh, the Eternal Refuge."
+  },
+  "scramble": {
+    "verseRef": "3:134",
+    "reference": "Aal-e-Imran (3:134)",
+    "segments": [
+      "الَّذِينَ يُنفِقُونَ",
+      "فِي السَّرَّاءِ وَالضَّرَّاءِ",
+      "وَالْكَاظِمِينَ الْغَيْظَ",
+      "وَالْعَافِينَ عَنِ النَّاسِ",
+      "وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ"
+    ],
+    "translations": [
+      "Those who spend in",
+      "[the] ease and (in) the hardship and those who restrain",
+      "the anger and those who pardon [from]",
+      "the people  and Allah",
+      "loves the good-doers"
+    ],
+    "hint": "Describes the qualities of the God-conscious: generosity, controlling anger, and forgiveness",
+    "arabic": "ٱلَّذِينَ يُنفِقُونَ فِى ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلْكَـٰظِمِينَ ٱلْغَيْظَ وَٱلْعَافِينَ عَنِ ٱلنَّاسِ ۗ وَٱللَّهُ يُحِبُّ ٱلْمُحْسِنِينَ",
+    "words": [
+      "ٱلَّذِينَ يُنفِقُونَ فِى",
+      "ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلْكَـٰظِمِينَ",
+      "ٱلْغَيْظَ وَٱلْعَافِينَ عَنِ",
+      "ٱلنَّاسِ ۗ وَٱللَّهُ",
+      "يُحِبُّ ٱلْمُحْسِنِينَ"
+    ],
+    "verseEn": "Who spend [in the cause of Allāh] during ease and hardship and who restrain anger and who pardon the people - and Allāh loves the doers of good;"
+  },
+  "roothive": {
+    "center": "ي",
+    "outer": [
+      "ه",
+      "ا",
+      "ن",
+      "ق",
+      "ت",
+      "س"
+    ],
+    "root": {
+      "letters": "سقي",
+      "display": "س ق ي",
+      "translit": "s-q-y",
+      "meaning": "The core idea is giving water to drink. Its forms extend this to asking for water, causing others to drink, and the duty of providing water.",
+      "occurrences": 25,
+      "lemmaCount": 5
+    },
+    "words": [
+      {
+        "w": "اتي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "آتَى",
+            "gloss": "was given",
+            "type": "verb",
+            "root": "أتي",
+            "count": 271,
+            "ref": "2:136",
+            "pos": 16,
+            "alt": [
+              "is given",
+              "has been given"
+            ],
+            "form": 4
+          },
+          {
+            "lemma": "أَتَى",
+            "gloss": "comes",
+            "type": "verb",
+            "root": "أتي",
+            "count": 264,
+            "ref": "2:106",
+            "pos": 7,
+            "alt": [
+              "come",
+              "bring"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "آتِي",
+            "gloss": "come",
+            "type": "active participle",
+            "root": "أتي",
+            "count": 9,
+            "ref": "19:93",
+            "pos": 8,
+            "alt": [
+              "coming"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ايه",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "آيَة",
+            "gloss": "sign",
+            "type": "noun",
+            "root": "أيي",
+            "count": 382,
+            "ref": "2:99",
+            "pos": 4,
+            "alt": [
+              "verses",
+              "signs"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "تقي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "تَقِيّ",
+            "gloss": "righteous",
+            "type": "noun",
+            "root": "وقي",
+            "count": 4,
+            "ref": "19:13",
+            "pos": 6,
+            "alt": [
+              "god fearing"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "سقي",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "سَقَى",
+            "gloss": "water",
+            "type": "verb",
+            "root": "سقي",
+            "count": 12,
+            "ref": "2:71",
+            "pos": 11,
+            "alt": [
+              "watered",
+              "cannot water"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "سيق",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سِيقَ",
+            "gloss": "drive",
+            "type": "verb",
+            "root": "سوق",
+            "count": 7,
+            "ref": "32:27",
+            "pos": 4,
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "سيي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سَيِّئ",
+            "gloss": "evil",
+            "type": "adjective",
+            "root": "سوأ",
+            "count": 4,
+            "ref": "9:102",
+            "pos": 8
+          }
+        ]
+      },
+      {
+        "w": "نهي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نُهَى",
+            "gloss": "intelligence",
+            "type": "noun",
+            "root": "نهي",
+            "count": 2,
+            "ref": "20:54",
+            "pos": 9
+          }
+        ]
+      },
+      {
+        "w": "هين",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "هَيِّن",
+            "gloss": "easy",
+            "type": "noun",
+            "root": "هون",
+            "count": 3,
+            "ref": "19:9",
+            "pos": 7,
+            "alt": [
+              "easy for",
+              "insignificant"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اتقي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "اتَّقَى",
+            "gloss": "fears",
+            "type": "verb",
+            "root": "وقي",
+            "count": 166,
+            "ref": "2:189",
+            "pos": 19,
+            "alt": [
+              "fear",
+              "fears allah"
+            ],
+            "form": 8
+          },
+          {
+            "lemma": "أَتْقَى",
+            "gloss": "most righteous of",
+            "type": "noun",
+            "root": "وقي",
+            "count": 2,
+            "ref": "49:13",
+            "pos": 16,
+            "alt": [
+              "righteous"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اسقي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "أَسْقَيْ",
+            "gloss": "be given to drink",
+            "type": "verb",
+            "root": "سقي",
+            "count": 8,
+            "ref": "15:22",
+            "pos": 8,
+            "alt": [
+              "gave it to you to drink",
+              "give you to drink"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انسي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنسَى",
+            "gloss": "made them forget",
+            "type": "verb",
+            "root": "نسي",
+            "count": 7,
+            "ref": "2:106",
+            "pos": 6,
+            "alt": [
+              "cause it to be forgotten",
+              "causes you to forget"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انيه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "آنِيَة",
+            "gloss": "boiling",
+            "type": "active participle",
+            "root": "أني",
+            "count": 2,
+            "ref": "88:5",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "ساهي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "ساهي",
+            "gloss": "heedlessness",
+            "type": "active participle",
+            "root": "سهو",
+            "count": 2,
+            "ref": "51:11",
+            "pos": 5,
+            "alt": [
+              "neglectful"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "سقيا",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "سُقْيا",
+            "gloss": "drink",
+            "type": "noun",
+            "root": "سقي",
+            "count": 1,
+            "ref": "91:13",
+            "pos": 7
+          }
+        ]
+      },
+      {
+        "w": "سنين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "سِنِين",
+            "gloss": "years",
+            "type": "noun",
+            "root": "سنو",
+            "count": 12,
+            "ref": "12:42",
+            "pos": 18
+          }
+        ]
+      },
+      {
+        "w": "سييه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "سَيِّئَة",
+            "gloss": "misfortune",
+            "type": "noun",
+            "root": "سوأ",
+            "count": 58,
+            "ref": "2:81",
+            "pos": 4,
+            "alt": [
+              "evil",
+              "evils"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "هنيي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "هَنِيئ",
+            "gloss": "satisfaction",
+            "type": "noun",
+            "root": "هنأ",
+            "count": 4,
+            "ref": "4:4",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "هييه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "هَيْئَة",
+            "gloss": "like the shape",
+            "type": "noun",
+            "root": "هيأ",
+            "count": 2,
+            "ref": "3:49",
+            "pos": 16,
+            "alt": [
+              "like the form"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "يقين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "يَقِين",
+            "gloss": "certainly",
+            "type": "noun",
+            "root": "يقن",
+            "count": 8,
+            "ref": "4:157",
+            "pos": 34,
+            "alt": [
+              "certain"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "انتهي",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "انتَهَى",
+            "gloss": "desist",
+            "type": "verb",
+            "root": "نهي",
+            "count": 16,
+            "ref": "19:46",
+            "pos": 9,
+            "alt": [
+              "cease",
+              "desists"
+            ],
+            "form": 8
+          }
+        ]
+      },
+      {
+        "w": "سقايه",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "سِقايَة",
+            "gloss": "providing of water",
+            "type": "noun",
+            "root": "سقي",
+            "count": 2,
+            "ref": "9:19",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "قاسيه",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "قاسِيَة",
+            "gloss": "hard",
+            "type": "active participle",
+            "root": "قسو",
+            "count": 3,
+            "ref": "5:13",
+            "pos": 7
+          }
+        ]
+      },
+      {
+        "w": "استسقي",
+        "family": true,
+        "points": 6,
+        "senses": [
+          {
+            "lemma": "اسْتَسْقَى",
+            "gloss": "asked water",
+            "type": "verb",
+            "root": "سقي",
+            "count": 2,
+            "ref": "2:60",
+            "pos": 2,
+            "form": 10
+          }
+        ]
+      },
+      {
+        "w": "استياس",
+        "family": false,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "اسْتَيْأَسَ",
+            "gloss": "gave up hope",
+            "type": "verb",
+            "root": "يأس",
+            "count": 2,
+            "ref": "12:110",
+            "pos": 3,
+            "form": 10
+          }
+        ]
+      },
+      {
+        "w": "استيقنت",
+        "family": false,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "اسْتَيْقَنَتْ",
+            "gloss": "though were convinced with",
+            "type": "verb",
+            "root": "يقن",
+            "count": 2,
+            "ref": "27:14",
+            "pos": 3,
+            "alt": [
+              "may be certain"
+            ],
+            "form": 10
+          }
+        ]
+      }
+    ],
+    "otherFamily": [],
+    "maxScore": 62,
+    "featuredRoot": "سقي"
+  }
+}

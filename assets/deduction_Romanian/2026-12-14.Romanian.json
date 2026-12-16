@@ -1,0 +1,61 @@
+{
+  "title": "Măsura care a trădat un oraș",
+  "intro": "Imaginați-vă un oraș comercial înfloritor, ascuns între văi accidentate, unde caravanele sosesc zilnic, iar piețele abundă de bogății. Totuși, sub această prosperitate, înșelăciunea și corupția au prins rădăcini. Din interiorul comunității, se ridică o voce familiară, care îndeamnă la o acțiune cinstită și la devotament numai față de Allah, avertizând asupra unei zile teribile umbrite de socoteală.",
+  "clues": [
+    "Am fost trimis la poporul meu ca un frate, împărtășind linia lor de origine și orașul lor.",
+    "Mi-am chemat poporul să-L adore numai pe Allah și să renunțe la ceea ce adorau în afară de El.",
+    "Mi-am avertizat poporul să nu înșele în măsurători și greutăți și să nu răspândească corupția în țară.",
+    "Poporul meu a batjocorit rugăciunea și sfatul meu, întrebând dacă devoțiunea mea le poruncea să abandoneze obiceiurile comerciale ale strămoșilor lor.",
+    "Le-am spus că îmi doresc reformă doar atât cât pot și că succesul meu este doar prin Allah.",
+    "I-am avertizat că respingerea va aduce o pedeapsă similară celei a națiunilor anterioare și, în cele din urmă, un cutremur puternic i-a cuprins pe cei care au negat și au zăcut fără viață în casele lor."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cine sunt eu?",
+      "options": [
+        "Profetul Idris",
+        "Jalut (Goliat)",
+        "Profetul Al-Yasa",
+        "Profetul Șuayb",
+        "Namrud"
+      ],
+      "answer": "Profetul Șuayb"
+    },
+    "trial": {
+      "label": "Proces/Eveniment",
+      "options": [
+        "Construirea Arcei pentru a supraviețui Potopului",
+        "Chemarea Madyanului la o măsură justă și la venerarea lui Allah",
+        "A fi aruncat în foc pentru că a zdrobit idoli",
+        "Interpretarea viselor în închisoarea din Egipt",
+        "Confruntarea faraonului cu toiagul și mâna albă"
+      ],
+      "answer": "Chemarea Madyanului la o măsură justă și la venerarea lui Allah"
+    },
+    "location": {
+      "label": "Element cheie",
+      "options": [
+        "Valea Sacră a Tuwai",
+        "Orașul Iram al Stâlpilor",
+        "Fântâna lui Zamzam",
+        "Fluviul Nil",
+        "Madyan - orașul comerțului și al înșelăciunii"
+      ],
+      "answer": "Madyan - orașul comerțului și al înșelăciunii"
+    },
+    "outcome": {
+      "label": "Rezultat",
+      "options": [
+        "Înghițit de pământ pentru mândria unei comori",
+        "Vindecat după îndelungi suferințe și pierderi",
+        "Salvat în Arcă de la Potop",
+        "Distruși de cutremur pentru că și-au respins mesagerul",
+        "S-a înecat în mare în timp ce urmărea credincioși"
+      ],
+      "answer": "Distruși de cutremur pentru că și-au respins mesagerul"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

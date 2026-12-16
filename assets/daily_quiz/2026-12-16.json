@@ -1,0 +1,617 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "أَسْمَاءُ الْقُرْآنِ فِي الْقُرْآنِ",
+        "nameEn": "Names of the Qur'an mentioned in the Qur'an",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "الْقُرْآنَ",
+            "en": "the Quran",
+            "ref": "17:9",
+            "verse": "إِنَّ هَـٰذَا ٱلْقُرْءَانَ يَهْدِى لِلَّتِى هِىَ أَقْوَمُ وَيُبَشِّرُ ٱلْمُؤْمِنِينَ ٱلَّذِينَ يَعْمَلُونَ ٱلصَّـٰلِحَـٰتِ أَنَّ لَهُمْ أَجْرًۭا كَبِيرًۭا",
+            "verseEn": "Indeed, this Qur’ān guides to that which is most suitable and gives good tidings to the believers who do righteous deeds that they will have a great reward"
+          },
+          {
+            "ar": "الْفُرْقَانَ",
+            "en": "and the Criterion",
+            "ref": "2:53",
+            "verse": "وَإِذْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَٱلْفُرْقَانَ لَعَلَّكُمْ تَهْتَدُونَ",
+            "verseEn": "And [recall] when We gave Moses the Scripture and criterion that perhaps you would be guided."
+          },
+          {
+            "ar": "الذِّكْرَ",
+            "en": "the Reminder",
+            "ref": "36:11",
+            "verse": "إِنَّمَا تُنذِرُ مَنِ ٱتَّبَعَ ٱلذِّكْرَ وَخَشِىَ ٱلرَّحْمَـٰنَ بِٱلْغَيْبِ ۖ فَبَشِّرْهُ بِمَغْفِرَةٍۢ وَأَجْرٍۢ كَرِيمٍ",
+            "verseEn": "You can only warn one who follows the message and fears the Most Merciful unseen. So give him good tidings of forgiveness and noble reward."
+          },
+          {
+            "ar": "الْكِتَابَ",
+            "en": "the Book",
+            "ref": "3:7",
+            "verse": "هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَـٰبَ مِنْهُ ءَايَـٰتٌۭ مُّحْكَمَـٰتٌ هُنَّ أُمُّ ٱلْكِتَـٰبِ وَأُخَرُ مُتَشَـٰبِهَـٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَـٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَـٰبِ",
+            "verseEn": "It is He who has sent down to you, [O Muḥammad], the Book; in it are verses [that are] precise - they are the foundation of the Book - and others unspecific. As for those in whose hearts is deviation [from truth], they will follow that of it which is unspecific, seeking discord and seeking an interpretation [suitable to them]. And no one knows its [true] interpretation except Allāh. But those firm in knowledge say, \"We believe in it. All [of it] is from our Lord.\" And no one will be reminded except those of understanding."
+          }
+        ]
+      },
+      {
+        "name": "الأَوْعِيَةُ وَالْمَرَاكِبُ الْمَذْكُورَةُ فِي الْقُرْآنِ",
+        "nameEn": "Vessels and containers mentioned in the Qur'an",
+        "color": "green",
+        "items": [
+          {
+            "ar": "الْفُلْكِ",
+            "en": "the ship",
+            "ref": "36:41",
+            "verse": "وَءَايَةٌۭ لَّهُمْ أَنَّا حَمَلْنَا ذُرِّيَّتَهُمْ فِى ٱلْفُلْكِ ٱلْمَشْحُونِ",
+            "verseEn": "And a sign for them is that We carried their forefathers in a laden ship."
+          },
+          {
+            "ar": "وَكَأْسٍ",
+            "en": "and a cup",
+            "ref": "56:18",
+            "verse": "بِأَكْوَابٍۢ وَأَبَارِيقَ وَكَأْسٍۢ مِّن مَّعِينٍۢ",
+            "verseEn": "With vessels, pitchers and a cup [of wine] from a flowing spring -"
+          },
+          {
+            "ar": "دَلْوَهُ",
+            "en": "his bucket",
+            "ref": "12:19",
+            "verse": "وَجَآءَتْ سَيَّارَةٌۭ فَأَرْسَلُوا۟ وَارِدَهُمْ فَأَدْلَىٰ دَلْوَهُۥ ۖ قَالَ يَـٰبُشْرَىٰ هَـٰذَا غُلَـٰمٌۭ ۚ وَأَسَرُّوهُ بِضَـٰعَةًۭ ۚ وَٱللَّهُ عَلِيمٌۢ بِمَا يَعْمَلُونَ",
+            "verseEn": "And there came a company of travelers; then they sent their water drawer, and he let down his bucket. He said, \"Good news! Here is a boy.\" And they concealed him, [taking him] as merchandise; and Allāh was Knowing of what they did."
+          },
+          {
+            "ar": "السَّفِينَةِ",
+            "en": "the ship",
+            "ref": "18:71",
+            "verse": "فَٱنطَلَقَا حَتَّىٰٓ إِذَا رَكِبَا فِى ٱلسَّفِينَةِ خَرَقَهَا ۖ قَالَ أَخَرَقْتَهَا لِتُغْرِقَ أَهْلَهَا لَقَدْ جِئْتَ شَيْـًٔا إِمْرًۭا",
+            "verseEn": "So they set out, until when they had embarked on the ship, he [i.e., al-Khiḍr] tore it open. [Moses] said, \"Have you torn it open to drown its people? You have certainly done a grave thing.\""
+          }
+        ]
+      },
+      {
+        "name": "مُتَرَادِفَاتُ الطَّرِيقِ وَالسَّبِيلِ",
+        "nameEn": "Synonyms for path or way mentioned in the Qur'an",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "صِرَاطًا",
+            "en": "(to the) way",
+            "ref": "4:68",
+            "verse": "وَلَهَدَيْنَـٰهُمْ صِرَٰطًۭا مُّسْتَقِيمًۭا",
+            "verseEn": "And We would have guided them to a straight path."
+          },
+          {
+            "ar": "سَبِيلًا",
+            "en": "way",
+            "ref": "17:32",
+            "verse": "وَلَا تَقْرَبُوا۟ ٱلزِّنَىٰٓ ۖ إِنَّهُۥ كَانَ فَـٰحِشَةًۭ وَسَآءَ سَبِيلًۭا",
+            "verseEn": "And do not approach unlawful sexual intercourse. Indeed, it is ever an immorality and is evil as a way."
+          },
+          {
+            "ar": "مِنْهَاجًا",
+            "en": "and a clear way",
+            "ref": "5:48",
+            "verse": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَـٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَـٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَـٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+            "verseEn": "And We have revealed to you, [O Muḥammad], the Book [i.e., the Qur’ān] in truth, confirming that which preceded it of the Scripture and as a criterion over it. So judge between them by what Allāh has revealed and do not follow their inclinations away from what has come to you of the truth. To each of you We prescribed a law and a method. Had Allāh willed, He would have made you one nation [united in religion], but [He intended] to test you in what He has given you; so race to [all that is] good. To Allāh is your return all together, and He will [then] inform you concerning that over which you used to differ."
+          },
+          {
+            "ar": "طَرِيقَةً",
+            "en": "(in) conduct",
+            "ref": "20:104",
+            "verse": "نَّحْنُ أَعْلَمُ بِمَا يَقُولُونَ إِذْ يَقُولُ أَمْثَلُهُمْ طَرِيقَةً إِن لَّبِثْتُمْ إِلَّا يَوْمًۭا",
+            "verseEn": "We are most knowing of what they say when the best of them in manner [i.e., wisdom or speech] will say, \"You remained not but one day.\""
+          }
+        ]
+      },
+      {
+        "name": "فَوَاكِهُ مَذْكُورَةٌ فِي الْقُرْآنِ",
+        "nameEn": "Fruits mentioned in the Qur'an",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "وَعِنَبًا",
+            "en": "And grapes",
+            "ref": "80:28",
+            "verse": "وَعِنَبًۭا وَقَضْبًۭا",
+            "verseEn": "And grapes and herbage"
+          },
+          {
+            "ar": "وَرُمَّانٌ",
+            "en": "and pomegranates",
+            "ref": "55:68",
+            "verse": "فِيهِمَا فَـٰكِهَةٌۭ وَنَخْلٌۭ وَرُمَّانٌۭ",
+            "verseEn": "In both of them are fruit and palm trees and pomegranates."
+          },
+          {
+            "ar": "وَطَلْحٍ",
+            "en": "And banana trees",
+            "ref": "56:29",
+            "verse": "وَطَلْحٍۢ مَّنضُودٍۢ",
+            "verseEn": "And [banana] trees layered [with fruit]."
+          },
+          {
+            "ar": "نَخِيلٍ",
+            "en": "date-palms",
+            "ref": "36:34",
+            "verse": "وَجَعَلْنَا فِيهَا جَنَّـٰتٍۢ مِّن نَّخِيلٍۢ وَأَعْنَـٰبٍۢ وَفَجَّرْنَا فِيهَا مِنَ ٱلْعُيُونِ",
+            "verseEn": "And We placed therein gardens of palm trees and grapevines and caused to burst forth therefrom some springs -"
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "الفجر",
+    "display": "الْفَجْرِ",
+    "hint": "Sworn moment when night gives way to morning light",
+    "verseRef": "89:1",
+    "arabicVerse": "وَٱلْفَجْرِ",
+    "verse": "89:1 - By the dawn"
+  },
+  "scramble": {
+    "verseRef": "55:27",
+    "reference": "Surah Ar-Rahman (55:27)",
+    "segments": [
+      "وَيَبْقَىٰ وَجْهُ",
+      "رَبِّكَ ذُو",
+      "الْجَلَالِ",
+      "وَالْإِكْرَامِ"
+    ],
+    "translations": [
+      "But will remain (the) Face",
+      "(of) your Lord (the) Owner",
+      "(of) Majesty",
+      "and Honor"
+    ],
+    "hint": "Only Allah is Everlasting while everything else perishes - His Majestic Face remains",
+    "arabic": "وَيَبْقَىٰ وَجْهُ رَبِّكَ ذُو ٱلْجَلَـٰلِ وَٱلْإِكْرَامِ",
+    "words": [
+      "وَيَبْقَىٰ وَجْهُ",
+      "رَبِّكَ ذُو",
+      "ٱلْجَلَـٰلِ",
+      "وَٱلْإِكْرَامِ"
+    ],
+    "verseEn": "And there will remain the Face of your Lord, Owner of Majesty and Honor."
+  },
+  "roothive": {
+    "center": "ه",
+    "outer": [
+      "ر",
+      "ظ",
+      "ن",
+      "ا",
+      "ت",
+      "ي"
+    ],
+    "root": {
+      "letters": "ظهر",
+      "display": "ظ ه ر",
+      "translit": "ẓ-h-r",
+      "meaning": "The core idea is coming to the surface and becoming visible and raised above. That grows into backs as the outer side, things seen clearly, winning over others, showing something, and backing each other.",
+      "occurrences": 59,
+      "lemmaCount": 10
+    },
+    "words": [
+      {
+        "w": "ايه",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "آيَة",
+            "gloss": "sign",
+            "type": "noun",
+            "root": "أيي",
+            "count": 382,
+            "ref": "2:99",
+            "pos": 4,
+            "alt": [
+              "verses",
+              "signs"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ظهر",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "ظَهْر",
+            "gloss": "loins",
+            "type": "noun",
+            "root": "ظهر",
+            "count": 15,
+            "ref": "2:101",
+            "pos": 19,
+            "alt": [
+              "backs",
+              "back"
+            ]
+          },
+          {
+            "lemma": "ظَهَرَ",
+            "gloss": "apparent",
+            "type": "verb",
+            "root": "ظهر",
+            "count": 10,
+            "ref": "6:151",
+            "pos": 26,
+            "alt": [
+              "is apparent",
+              "has appeared"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "نهر",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نَهَر",
+            "gloss": "rivers",
+            "type": "noun",
+            "root": "نهر",
+            "count": 54,
+            "ref": "18:33",
+            "pos": 11,
+            "alt": [
+              "river"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نهي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نُهَى",
+            "gloss": "intelligence",
+            "type": "noun",
+            "root": "نهي",
+            "count": 2,
+            "ref": "20:54",
+            "pos": 9
+          }
+        ]
+      },
+      {
+        "w": "هات",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "هاتُ",
+            "gloss": "bring",
+            "type": "verb",
+            "root": "هات",
+            "count": 4,
+            "ref": "2:111",
+            "pos": 14,
+            "alt": [
+              "bring forth"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "هين",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "هَيِّن",
+            "gloss": "easy for",
+            "type": "noun",
+            "root": "هون",
+            "count": 3,
+            "ref": "19:9",
+            "pos": 7,
+            "alt": [
+              "easy",
+              "insignificant"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اظهر",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "أَظْهَرَ",
+            "gloss": "may cause to appear",
+            "type": "verb",
+            "root": "ظهر",
+            "count": 8,
+            "ref": "40:26",
+            "pos": 15,
+            "alt": [
+              "reveals"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انيه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "آنِيَة",
+            "gloss": "boiling",
+            "type": "active participle",
+            "root": "أني",
+            "count": 2,
+            "ref": "88:5",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "اهان",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَهانَ",
+            "gloss": "allah humiliates",
+            "type": "verb",
+            "root": "هون",
+            "count": 2,
+            "ref": "22:18",
+            "pos": 27,
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "تاره",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "تارَة",
+            "gloss": "another time",
+            "type": "noun",
+            "root": "تور",
+            "count": 2,
+            "ref": "17:69",
+            "pos": 6,
+            "alt": [
+              "time"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ظاهر",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "ظاهِر",
+            "gloss": "dominant",
+            "type": "active participle",
+            "root": "ظهر",
+            "count": 8,
+            "ref": "6:120",
+            "pos": 2,
+            "alt": [
+              "open",
+              "obvious"
+            ]
+          },
+          {
+            "lemma": "ظاهَرُ",
+            "gloss": "pronounce zihar",
+            "type": "verb",
+            "root": "ظهر",
+            "count": 6,
+            "ref": "9:4",
+            "pos": 11,
+            "alt": [
+              "have supported",
+              "declare unlawful"
+            ],
+            "form": 3
+          }
+        ]
+      },
+      {
+        "w": "ظهري",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "ظِهْرِيّ",
+            "gloss": "backs",
+            "type": "noun",
+            "root": "ظهر",
+            "count": 1,
+            "ref": "11:92",
+            "pos": 10
+          }
+        ]
+      },
+      {
+        "w": "ظهير",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "ظَهِير",
+            "gloss": "assistants",
+            "type": "adjective",
+            "root": "ظهر",
+            "count": 6,
+            "ref": "17:88",
+            "pos": 19,
+            "alt": [
+              "supporter",
+              "helper"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نهار",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "نَهار",
+            "gloss": "day",
+            "type": "noun",
+            "root": "نهر",
+            "count": 57,
+            "ref": "10:24",
+            "pos": 32
+          }
+        ]
+      },
+      {
+        "w": "هنيي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "هَنِيئ",
+            "gloss": "satisfaction",
+            "type": "noun",
+            "root": "هنأ",
+            "count": 4,
+            "ref": "4:4",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "هييه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "هَيْئَة",
+            "gloss": "like the form",
+            "type": "noun",
+            "root": "هيأ",
+            "count": 2,
+            "ref": "3:49",
+            "pos": 16,
+            "alt": [
+              "like the shape"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "انتهي",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "انتَهَى",
+            "gloss": "desist",
+            "type": "verb",
+            "root": "نهي",
+            "count": 16,
+            "ref": "19:46",
+            "pos": 9,
+            "alt": [
+              "cease",
+              "desists"
+            ],
+            "form": 8
+          }
+        ]
+      },
+      {
+        "w": "تظاهر",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "تَظاهَرُ",
+            "gloss": "support one another",
+            "type": "verb",
+            "root": "ظهر",
+            "count": 2,
+            "ref": "2:85",
+            "pos": 11,
+            "alt": [
+              "backup each other"
+            ],
+            "form": 6
+          }
+        ]
+      },
+      {
+        "w": "ظاهره",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "ظاهِرَة",
+            "gloss": "apparent",
+            "type": "active participle",
+            "root": "ظهر",
+            "count": 2,
+            "ref": "31:20",
+            "pos": 16,
+            "alt": [
+              "visible"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ظهيره",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "ظَهِيرَة",
+            "gloss": "noon",
+            "type": "noun",
+            "root": "ظهر",
+            "count": 1,
+            "ref": "24:58",
+            "pos": 23
+          }
+        ]
+      },
+      {
+        "w": "ناظره",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "ناظِرَة",
+            "gloss": "looking",
+            "type": "active participle",
+            "root": "نظر",
+            "count": 2,
+            "ref": "75:23",
+            "pos": 3
+          }
+        ]
+      }
+    ],
+    "otherFamily": [],
+    "maxScore": 57,
+    "featuredRoot": "ظهر"
+  }
+}

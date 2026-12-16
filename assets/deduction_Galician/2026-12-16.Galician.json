@@ -1,0 +1,61 @@
+{
+  "title": "A Súplica na Cámara Sagrada",
+  "intro": "Imaxina estar nun santuario tranquilo, onde anos de devoción nunca esvaeceron a esperanza. Ante ti hai un servo fiel de Alá, de idade avanzada, que aínda reza fervientemente por un sucesor xusto que leve adiante a misión. Nun lugar de culto, elévase unha súplica susurrada e a resposta chega dun xeito que ninguén podería esperar.",
+  "clues": [
+    "Son alguén cuxos ósos se debilitaron e cuxa cabeza relucía con cabelo branco, pero nunca me cansei de suplicar ao meu Señor.",
+    "Confiáronme como gardián dunha alma devota consagrada no santuario, e atopei provisión para ese encargo.",
+    "Temía polos que virían despois de min, porque a miña esposa era estéril e eu ansiaba un herdeiro xusto.",
+    "Invoquei ao meu Señor nunha súplica secreta e privada, pedíndome unha descendencia pura da Súa presenza.",
+    "Estaba rezando no mihrab cando os anxos me chamaron con boas novas de Yahya.",
+    "Pedín un sinal, e o meu sinal foi que non falaría coa xente durante tres noites, aínda que con boa saúde, e saín do santuario sinalándoos para glorificar a mañá e a tarde."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quen son eu?",
+      "options": [
+        "Profeta Idris",
+        "Profeta Al-Yasa",
+        "Profeta Dhul-Kifl",
+        "Profeta Zacarias",
+        "Profeta Ilyas"
+      ],
+      "answer": "Profeta Zacarias"
+    },
+    "trial": {
+      "label": "Proba/Evento",
+      "options": [
+        "Enfrontouse ao faraón cun bastón e unha man brillante",
+        "Construíu unha arca para sobrevivir a unha gran inundación",
+        "Foi tragado por un gran peixe no mar",
+        "Foi lanzado a un lume abrasador por idólatras",
+        "Orou por un herdeiro xusto na vellez a pesar da esterilidade"
+      ],
+      "answer": "Orou por un herdeiro xusto na vellez a pesar da esterilidade"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "O val sagrado de Tuwa",
+        "A barriga do gran peixe",
+        "A arca sobre as augas",
+        "O lume abrasador dos idólatras",
+        "O mihrab da oración"
+      ],
+      "answer": "O mihrab da oración"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Salvado do lume, fresco e seguro",
+        "Concedéuselle a Yahya como fillo xusto e profeta",
+        "Concedéuselle a Isaac como fillo despois de Ismael",
+        "Tragado e logo liberado da angustia na escuridade",
+        "Salvados do diluvio cos crentes na arca"
+      ],
+      "answer": "Concedéuselle a Yahya como fillo xusto e profeta"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

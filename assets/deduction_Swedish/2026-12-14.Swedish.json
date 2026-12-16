@@ -1,0 +1,61 @@
+{
+  "title": "Åtgärden som förrådde en stad",
+  "intro": "Föreställ dig en blomstrande handelsstad inbäddad mellan karga dalar, där karavaner anländer dagligen och marknader flödar över av rikedom. Ändå har fusk och korruption slagit rot under välståndet. Inifrån samhället stiger en välbekant röst som uppmanar till ärlig handel och hängivenhet till Allah allena och varnar för en fruktansvärd dag i skuggan av uppgörelse.",
+  "clues": [
+    "Jag sändes till mitt eget folk som en broder, och delade deras släktlinje och deras stad.",
+    "Jag uppmanade mitt folk att dyrka Allah allena och att överge det de dyrkade vid sidan av Honom.",
+    "Jag varnade mitt folk för att fuska med mått och vikt och att inte sprida fördärv i landet.",
+    "Mitt folk hånade min bön och mitt råd och frågade om min hängivenhet befallde dem att överge sina förfäders vägar i handeln.",
+    "Jag sa till dem att jag bara önskade reform så mycket jag kunde, och att min framgång endast kommer genom Allah.",
+    "Jag varnade dem för att avvisande skulle medföra ett straff likt det som tidigare nationer utsattes för, och till slut drabbades de som förnekade av en mäktig jordbävning, och de låg livlösa i sina hem."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Profeten Idris",
+        "Jalut (Goliath)",
+        "Profeten Al-Yasa",
+        "Profeten Shuayb",
+        "Namrud"
+      ],
+      "answer": "Profeten Shuayb"
+    },
+    "trial": {
+      "label": "Test/Evenemang",
+      "options": [
+        "Bygga Arken för att överleva Syndafloden",
+        "Att kalla Madyan till rättvisa mått och dyrka Allah",
+        "Att bli kastad i eld för att ha brutit sönder avgudabilder",
+        "Drömtydning i fängelse i Egypten",
+        "Konfrontera Farao med stav och vit hand"
+      ],
+      "answer": "Att kalla Madyan till rättvisa mått och dyrka Allah"
+    },
+    "location": {
+      "label": "Nyckelelement",
+      "options": [
+        "Tuwas heliga dal",
+        "Pelarnas stad Iram",
+        "Zamzams brunn",
+        "Nilen",
+        "Madyan - handelns och fuskets stad"
+      ],
+      "answer": "Madyan - handelns och fuskets stad"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Slukad av jorden för stolthet över skatter",
+        "Läkt efter långvarigt lidande och förlust",
+        "Räddad i Arken från Syndafloden",
+        "Förstördes av jordbävning för att de avvisade sin budbärare",
+        "Drunknade i havet medan de förföljde troende"
+      ],
+      "answer": "Förstördes av jordbävning för att de avvisade sin budbärare"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

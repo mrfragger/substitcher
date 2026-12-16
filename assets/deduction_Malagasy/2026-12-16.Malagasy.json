@@ -1,0 +1,61 @@
+{
+  "title": "Ny Fitalahoana ao amin'ny Efitrano Masina",
+  "intro": "Alaivo sary an-tsaina hoe mijoro ao amin'ny toerana masina mangina ianao, izay tsy nahafahan'ny taona maro nivavahana nanalefaka ny fanantenana mihitsy. Eo anoloanao dia misy mpanompon'i Allah mahatoky, efa antitra, mbola mivavaka mafy mba hisy mpandimby marina handroso amin'ny iraka. Ao amin'ny toeram-pivavahana, dia misy fitalahoana mibitsibitsika, ary tonga amin'ny fomba tsy nampoizin'iza na iza ny valiny.",
+  "clues": [
+    "Izaho dia olona izay niha-malemy ny taolana ary namirapiratra toy ny volo fotsy ny lohany, nefa tsy mba reraka tamin'ny fitalahoana tamin'ny Tompoko aho.",
+    "Napetraka tamiko ny andraikitra ho mpiambina ny fanahy mpivavaka izay nanolo-tena ho an'ny fitoerana masina, ary nahita fivelomana tamin'izany andraikitra izany aho.",
+    "Natahotra ireo izay ho avy handimby ahy aho, satria momba ny vadiko ary naniry mpandova marina aho.",
+    "Niantso ny Tompoko tamin'ny fitalahoana mangingina sy manokana aho, nangataka taranaka madio avy amin'ny fanatrehany.",
+    "Nijoro nivavaka tao amin'ny mihrab aho raha niantso ahy ireo anjely nitondra vaovao mahafaly momba an'i Yahya.",
+    "Nangataka famantarana aho, ary ny famantarana ho ahy dia ny tsy hiresahako amin'ny olona mandritra ny telo alina, na dia salama tsara aza aho, ary niala tao amin'ny fitoerana masina aho sady nanondro azy ireo mba hanome voninahitra azy ireo amin'ny maraina sy ny hariva."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Mpaminany Idris",
+        "Mpaminany Al-Yasa",
+        "Mpaminany Dhul-Kifl",
+        "Mpaminany Zakaria",
+        "Mpaminany Ilyas"
+      ],
+      "answer": "Mpaminany Zakaria"
+    },
+    "trial": {
+      "label": "Fitsapana/Hetsika",
+      "options": [
+        "Niatrika an'i Farao tamin'ny tehina sy tanana mamirapiratra",
+        "Nanao sambo fiara mba ho tafavoaka velona tamin'ny safodrano lehibe",
+        "Natelin'ny trondro goavambe iray tao an-dranomasina",
+        "Natsipin'ny mpanompo sampy tao anaty afo mirehitra",
+        "Nivavaka mba hahazo mpandova marina tamin'ny fahanterana na dia momba aza"
+      ],
+      "answer": "Nivavaka mba hahazo mpandova marina tamin'ny fahanterana na dia momba aza"
+    },
+    "location": {
+      "label": "Singa fototra",
+      "options": [
+        "Ny lohasaha masin'i Tuwa",
+        "Ny kibon'ilay trondro lehibe",
+        "Ny sambo fiara teo ambonin'ny rano",
+        "Ny afo mirehitra amin'ny mpanompo sampy",
+        "Ny mihrab amin'ny vavaka"
+      ],
+      "answer": "Ny mihrab amin'ny vavaka"
+    },
+    "outcome": {
+      "label": "vokatra",
+      "options": [
+        "Voavonjy tamin'ny afo ka natao mangatsiaka sy azo antoka",
+        "Nomena an'i Yahya ho zanakalahy marina sy mpaminany",
+        "Nomena an'i Isaka ho zanany lahy taorian'i Isimaela",
+        "Voatelina dia nafahana tamin'ny fahoriana tao amin'ny haizina",
+        "Voavonjy tamin'ny safodrano niaraka tamin'ireo mpino tao anaty sambofiara"
+      ],
+      "answer": "Nomena an'i Yahya ho zanakalahy marina sy mpaminany"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}

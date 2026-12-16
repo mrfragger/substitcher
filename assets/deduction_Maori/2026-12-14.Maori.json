@@ -1,0 +1,61 @@
+{
+  "title": "Te Ine i Tuku i te Tūkino i tētahi Tāone",
+  "intro": "Whakaarohia tētahi tāone hokohoko e tupu nui ana i waenganui i ngā awaawa paripari, e tae mai ana ngā tira haere i ia rā, e ki tonu ana hoki ngā mākete i te taonga. Heoi, i raro i te whai rawa, kua pū te tinihanga me te pirau. Mai i roto i te hapori, ka ara ake tētahi reo mōhio, e karanga ana kia mahi pono, kia aroha ki a Allah anake, e whakatūpato ana mō tētahi rā whakamataku e taupokina ana e te tatau.",
+  "clues": [
+    "I tonoa ahau ki tōku iwi hei teina, hei hoa mō ō rātou whakapapa me tō rātou tāone.",
+    "I karanga ahau ki taku iwi kia karakia ki a Allah anake, kia whakarērea hoki ngā mea i karakiatia e rātou i tua atu i a Ia.",
+    "I whakatūpato ahau i taku iwi kia kaua e tinihanga i te mehua me te pauna; kaua hoki e horapa te pirau ki te whenua.",
+    "I tawai taku iwi ki taku inoi me taku tohutohu, me te pātai mēnā i whakahaua rātou e taku ngākau pono kia whakarērea ngā tikanga hokohoko a ō rātou tūpuna.",
+    "I mea atu ahau ki a rātou ko taku e hiahia ana ko te whakarerekētanga kia rite ki taku e taea ai, ā, ko Allah anake te pūtake o taku angitu.",
+    "I whakatūpato ahau i a rātou ka pā mai te whakakorenga ki te whiu pērā i ngā iwi o mua, ā, i te mutunga ka pā te rū nui ki te hunga i whakakahore, ā, takoto mate ana rātou i roto i ō rātou kāinga."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Poropiti Idris",
+        "Jalut (Koriata)",
+        "Poropiti Al-Yasa",
+        "Poropiti Shuayb",
+        "Namrud"
+      ],
+      "answer": "Poropiti Shuayb"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te hanga i te Āraka hei oranga mō te Waipuke",
+        "Te karanga i a Madyan ki te mehua tika me te karakia ki a Allah",
+        "Te maka ki te ahi mō te wawahi i ngā whakapakoko",
+        "Te whakamārama i ngā moemoeā i roto i te whare herehere i Ihipa",
+        "Te tū atu ki a Parao me te tokotoko me te ringa mā"
+      ],
+      "answer": "Te karanga i a Madyan ki te mehua tika me te karakia ki a Allah"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "Te Raorao Tapu o Tūwa",
+        "Te Tāone o Irama o ngā Pou",
+        "Te Puna o Zamzam",
+        "Te awa o te Nile",
+        "Madyan - tāone hokohoko me te tinihanga"
+      ],
+      "answer": "Madyan - tāone hokohoko me te tinihanga"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "Horomia e te whenua mō te whakapehapeha i te taonga",
+        "I ora i muri i te mamae roa me te mate",
+        "I whakaorangia i roto i te Āka mai i te Waipuke",
+        "I whakangaromia e te rū whenua mō te whakakorenga i tā rātou karere",
+        "I toremi ki te moana i a ia e whai ana i ngā whakapono"
+      ],
+      "answer": "I whakangaromia e te rū whenua mō te whakakorenga i tā rātou karere"
+    }
+  },
+  "verseRef": "29:36",
+  "arabic": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ وَٱرْجُوا۟ ٱلْيَوْمَ ٱلْـَٔاخِرَ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "verse": "And to Madyan [We sent] their brother Shuʿayb, and he said, \"O my people, worship Allāh and expect the Last Day and do not commit abuse on the earth, spreading corruption.\" (29:36)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Gusenga mu cyumba gitagatifu",
+  "intro": "Tekereza uhagaze mu rusengero rutuje, aho imyaka myinshi y'ubwitange itigeze ishira icyizere. Imbere yawe hari umugaragu wizerwa wa Allah, ugeze mu zabukuru, ugisenga cyane kugira ngo umusimbura w'umukiranutsi akomeze ubutumwa. Mu rusengero, ubusabe buvugwa butuje burazamuka, maze igisubizo kiboneka mu buryo umuntu atashoboraga gutekereza.",
+  "clues": [
+    "Ndi umuntu ufite amagufwa yacitse intege kandi umutwe we urabagirana nk'umusatsi wera, nyamara sinigeze ndushaho gusaba Imana yanjye.",
+    "Nashinzwe kuba umurinzi w’umuntu w’indahemuka wiyeguriye Imana mu rusengero, kandi nabonye ibyo nshinzwe.",
+    "Natinyaga abazaba nyuma yanjye, kuko uwo twashakanye yari ingumba kandi nifuzaga umuragwa w’umukiranutsi.",
+    "Nasabye Umwami wanjye mu ibanga, mu buryo bwihishwa, nsaba urubyaro rwera ruturuka imbere ye.",
+    "Nari mpagaze mu isengesho muri mihrab ubwo abamarayika bampamagarira bambwira inkuru nziza ya Yahya.",
+    "Nasabye ikimenyetso, kandi ikimenyetso cyanjye cyari uko ntazavugana n'abantu mu gihe cy'amajoro atatu, nubwo nari muzima, maze mva mu rusengero mberekeza aho bahimbaza igitondo n'umugoroba."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndi nde?",
+      "options": [
+        "Umuhanuzi Idris",
+        "Intumwa Al-Yasa",
+        "Intumwa Dhul-Kifl",
+        "Intumwa Zakariya",
+        "Intumwa Ilyas"
+      ],
+      "answer": "Intumwa Zakariya"
+    },
+    "trial": {
+      "label": "Igeragezwa/Ikibazo",
+      "options": [
+        "Yahuye na Farawo afite inkoni n'ukuboko kurabagirana",
+        "Yubatse ubwato kugira ngo arokoke umwuzure ukomeye",
+        "Yamizwe n'ifi nini mu nyanja",
+        "Yajugunywe mu muriro ugurumana n'abasenga ibigirwamana",
+        "Yasenze asaba umuragwa w'umukiranutsi mu gihe cy'izabukuru nubwo yari ingumba"
+      ],
+      "answer": "Yasenze asaba umuragwa w'umukiranutsi mu gihe cy'izabukuru nubwo yari ingumba"
+    },
+    "location": {
+      "label": "Ikintu cy'ingenzi",
+      "options": [
+        "Ikibaya gitagatifu cya Tuwa",
+        "Inda y'ifi nini",
+        "Ubwato buri hejuru y'amazi",
+        "Umuriro ugurumana w'abasenga ibigirwamana",
+        "Isengesho rya Mihrab"
+      ],
+      "answer": "Isengesho rya Mihrab"
+    },
+    "outcome": {
+      "label": "Ibisubizo",
+      "options": [
+        "Narokowe umuriro kandi utekanye",
+        "Yahawe Yahya nk'umwana w'umukiranutsi n'umuhanuzi",
+        "Isaka yahawe nk'umuhungu nyuma ya Ishimayeli",
+        "Yamizwe hanyuma akurwa mu makuba mu mwijima",
+        "Yarokowe mu mwuzure hamwe n'abizera bari mu nkuge"
+      ],
+      "answer": "Yahawe Yahya nk'umwana w'umukiranutsi n'umuhanuzi"
+    }
+  },
+  "verseRef": "19:7",
+  "arabic": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّۭا",
+  "verse": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" (19:7)"
+}
