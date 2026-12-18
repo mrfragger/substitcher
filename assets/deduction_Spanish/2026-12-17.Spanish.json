@@ -1,0 +1,61 @@
+{
+  "title": "La voz de las afueras",
+  "intro": "En una ciudad que rechazaba a sus mensajeros, un alma corrió desde el extremo más alejado para responder al llamado. La fe de esta persona la condujo a un final trágico, pero su último deseo reveló un corazón lleno de compasión por quienes la habían perjudicado.",
+  "clues": [
+    "Vivía en una ciudad a la que se enviaban mensajeros, pero no era del centro de la ciudad.",
+    "Cuando oí el llamado de los mensajeros, corrí desde el extremo más alejado para ayudarlos.",
+    "Les dije a mi pueblo: «Sigan a aquellos que no les piden recompensa y que están bien guiados».",
+    "Mi pueblo no escuchó y se volvió contra mí con hostilidad.",
+    "Al morir, se me dijo que entrara en el Paraíso, y vi el honor que mi Señor me había otorgado.",
+    "Ojalá mi pueblo supiera cómo mi Señor me perdonó y me colocó entre los honrados."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "El creyente de la familia del faraón",
+        "Uzair",
+        "Luqman el Sabio",
+        "El hombre de la parte más lejana de la ciudad",
+        "El profeta Yunus"
+      ],
+      "answer": "El hombre de la parte más lejana de la ciudad"
+    },
+    "trial": {
+      "label": "Prueba/Evento",
+      "options": [
+        "Enfrentarse a un gobernante tirano",
+        "Construyendo un arca",
+        "Ser arrojado al fuego",
+        "Llamando a su pueblo a seguir a los mensajeros",
+        "Ser tragado por un pez grande"
+      ],
+      "answer": "Llamando a su pueblo a seguir a los mensajeros"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "El pozo del foso",
+        "El jardín de dos hombres",
+        "La montaña de Tur",
+        "El valle de Tuwa",
+        "La parte más alejada de la ciudad"
+      ],
+      "answer": "La parte más alejada de la ciudad"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Se le concedió un reino.",
+        "Se salvó del fuego",
+        "Entró en el Paraíso y deseó que su gente lo supiera.",
+        "Murió en la inundación.",
+        "Fue llevado a los cielos"
+      ],
+      "answer": "Entró en el Paraíso y deseó que su gente lo supiera."
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

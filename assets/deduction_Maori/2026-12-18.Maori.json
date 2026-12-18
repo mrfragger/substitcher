@@ -1,0 +1,61 @@
+{
+  "title": "Te Wehewehenga i muri i te Pono o te Iwi",
+  "intro": "Kua uru koe ki tētahi hapori e huna ai te ngākau wehewehe e te pono o te marea. Ka huri te wāhi karakia kua whakaritea hei pokapū tautohetohe, ā, mā te wero tika mai i te Karere ka hurahia te āputa i waenga i te āhua me ngā whāinga. Whāia ngā tohu hei tautuhi i te rōpū kei muri i ngā menemene.",
+  "clues": [
+    "I uru atu mātou ki te hunga whakapono i waho, engari i noho wehewehe tonu i roto.",
+    "I kī mātou he pono tō mātou arero ahakoa i whakahē tō mātou whakaaro hohonu ki aua kupu.",
+    "I pātai mātou he aha i kore ai ā mātou taonga me ā mātou tamariki i patua i te ara o Allah, e whakaatu ana i te take i muri i tā mātou kī pono.",
+    "I whakatūria e mātou he whare mōkai hei ārai i te pakaru me te wehewehe, e whai ana kia hurihia te karakia hei pūtake o te wehewehe.",
+    "I te wā i aukatia ai mātou e te Karere kei tango i taua whare karakia hei wāhi karakia, ka kiia mātou kia tatari.",
+    "Ko tātou te hunga tinihanga: ko ō tātou mangai e kōrero ana i ngā mea e whakakahoretia ana e ō tātou ngākau, ko Allah ia e mōhio ana ki ngā mea ngaro e huna ana e tātou."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Ngā Kaiwhakahīhī",
+        "Ngā Tohunga o Parao",
+        "Te Iwi o te Arewhana",
+        "Ngā Hoa o te Ana",
+        "Te Iwi o Thamud"
+      ],
+      "answer": "Ngā Kaiwhakahīhī"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te whakatō wehewehe i waenga i ngā Mahometa mā te whare karakia kua pakaru",
+        "Te maka tokotoko me ngā taura i mua i te kooti a te rangatira",
+        "Te tomo ki roto i tētahi ana hei mawhiti atu i tētahi tāone e mōrearea ana",
+        "Te hikoi tahi me te ope taua tae atu ki ngā arewhana me ngā manu",
+        "Te hanga poti kia rite ki te tohutohu a te Atua"
+      ],
+      "answer": "Te whakatō wehewehe i waenga i ngā Mahometa mā te whare karakia kua pakaru"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "Te Āka o Noa",
+        "Te Mosque of Disrepair (Masjid al-Dirar)",
+        "Te Torona o Bilqis",
+        "Te Ana o ngā Moe Tokowhitu",
+        "Te Pou o Irama"
+      ],
+      "answer": "Te Mosque of Disrepair (Masjid al-Dirar)"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I whakakorea e Allah ā rātou hara i a rātou e whakatakoto whakaaro ana mō te hunga whakapono",
+        "I moe rātou mō ngā rautau i roto i tētahi ana",
+        "I horomia rātou e te ika nui",
+        "I whakaarahia tō rātou pa, i hurihia e te anahera",
+        "I haria oratia rātou i roto i te Waipuke Nui"
+      ],
+      "answer": "I whakakorea e Allah ā rātou hara i a rātou e whakatakoto ana i ā rātou whakaaro mō te hunga whakapono"
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

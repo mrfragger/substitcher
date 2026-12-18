@@ -1,0 +1,61 @@
+{
+  "title": "Kənardan Gələn Səs",
+  "intro": "Elçilərini rədd edən bir şəhərdə bir ruh çağırışa cavab vermək üçün ən ucqar yerdən qaçdı. Bu şəxsiyyətin imanı faciəvi bir sonluğa səbəb oldu, lakin onların son arzusu onlara zülm edənlərə qarşı şəfqət dolu bir qəlbi ortaya qoydu.",
+  "clues": [
+    "Mən elçilərin göndərildiyi bir şəhərdə yaşayırdım, amma şəhərin mərkəzindən deyildim.",
+    "Qasidlərin səsini eşidəndə onları dəstəkləmək üçün ən ucqar yerdən qaçdım.",
+    "Mən qövmümə dedim: “Sizdən heç bir mükafat istəməyən və doğru yolda olanlara tabe olun”.",
+    "Xalqım qulaq asmadı, düşmənçiliklə Mənə qarşı çıxdı.",
+    "Ölərkən mənə Cənnətə girməyim deyildi və Rəbbimin mənə verdiyi şərəfi gördüm.",
+    "Kaş ki, qövmüm Rəbbimin məni necə bağışladığını və necə hörmətli insanlar arasında qərar verdiyini bilsəydi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Firon ailəsindən olan mömin",
+        "Üzeyir",
+        "Loğman hikmət sahibi",
+        "Şəhərin Ən Ucqar Bölgəsindən Gələn Adam",
+        "Yunus peyğəmbər"
+      ],
+      "answer": "Şəhərin Ən Ucqar Bölgəsindən Gələn Adam"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Bir zalım hökmdarla qarşılaşmaq",
+        "Gəmi tikmək",
+        "Oda atılmaq",
+        "Öz xalqını elçiləri izləməyə çağırır",
+        "Böyük bir balıq tərəfindən udulur"
+      ],
+      "answer": "Öz xalqını elçiləri izləməyə çağırır"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Çuxurun quyusu",
+        "İki kişinin bağı",
+        "Tur dağı",
+        "Tuva vadisi",
+        "Şəhərin ən ucqar hissəsi"
+      ],
+      "answer": "Şəhərin ən ucqar hissəsi"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Bir padşahlıq verildi",
+        "Yanğından xilas oldu",
+        "Cənnətə girdi və qövmünün bunu bilməsini arzuladı",
+        "Daşqında öldü",
+        "Göylərə qaldırıldı"
+      ],
+      "answer": "Cənnətə girdi və qövmünün bunu bilməsini arzuladı"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

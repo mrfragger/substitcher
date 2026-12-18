@@ -1,0 +1,61 @@
+{
+  "title": "Kala Qaybsanaanta Daacadnimada Dadweynaha",
+  "intro": "Waxaad gashay bulsho ay daacadnimada dadweynaha qarin karto qalbi kala qaybsan. Meel cibaado oo la qorsheeyay waxay noqotaa xarun khilaaf, caqabad toos ah oo ka timid Rasuulkuna waxay muujinaysaa farqiga u dhexeeya muuqaalka iyo ujeeddooyinka. Raac tilmaamaha si aad u aqoonsato wadajirka ka dambeeya dhoola cadeynta.",
+  "clues": [
+    "Waxaan ku biirnay mu'miniinta dibadda annagoo ku sii jirna kala qaybsanaan gudaha ah.",
+    "Waxaan daacadnimo ku sheegannay carrabkeenna xitaa iyadoo ujeeddadeenna qotoda dheer ay ka hor imaanayso ereyadaas.",
+    "Waxaan isweydiinay sababta aan hantideenna iyo carruurteenna loogu hurin jidka Alle, taasoo shaaca ka qaadaysa ujeeddada ka dambeysa daacadnimadeenna.",
+    "Waxaan dhisnay masaajid loogu talagalay burburka iyo kala qaybsanaanta, annagoo raadinayna inaan cibaadada u rogno ilo kala qaybsanaan ah.",
+    "Markii Rasuulku naga mamnuucay inaan masaajidkaas u qaadanno goob cibaado, waxaa naloo sheegay inaan sugno.",
+    "Waxaan nahay munaafiqiinta: afkeennu wuxuu sheegaa waxa qalbigeennu beeninayo, halka Alle ogyahay sirta aan qarinayno."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Munaafiqiinta",
+        "Sixiroolayaashii Fircoon",
+        "Dadka Maroodiga",
+        "Asxaabta Godka",
+        "Reer Thamuud"
+      ],
+      "answer": "Munaafiqiinta"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "Kala qaybsanaanta Muslimiinta dhexdooda iyada oo loo marayo masaajid burbursan",
+        "Ulo iyo xadhkaha la tuurayo oo hor yaal maxkamadda taliyaha",
+        "Galitaanka god si aad uga baxsato magaalo halis ku jirta",
+        "Socod la socda ciidan ay ku jiraan maroodi iyo shimbiro",
+        "Samaynta doon iyadoo la raacayo hal tilmaam oo rabbaani ah"
+      ],
+      "answer": "Kala qaybsanaanta Muslimiinta dhexdooda iyada oo loo marayo masaajid burbursan"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Doontii Nuux",
+        "Masjidka Burburka (Masjid al-Diraar)",
+        "Carshiga Bilqis",
+        "Godka Toddobada Hurdo",
+        "Tiirka Iiraam"
+      ],
+      "answer": "Masjidka Burburka (Masjid al-Diraar)"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Ilaahay wuu baabi'iyay dembiyadoodii markay ku shirqooleen mu'miniinta",
+        "Waxay qarniyo badan ku seexdeen god gudahiisa",
+        "Waxaa liqay kalluun weyn",
+        "Magaaladooda waxaa kor u qaaday oo rogay malaa'ig",
+        "Si nabad ah ayaa loogu qaaday daadkii weynaa"
+      ],
+      "answer": "Ilaahay wuu baabi'iyay dembiyadoodii markay ku shirqooleen mu'miniinta"
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "La voce dalla periferia",
+  "intro": "In una città che aveva respinto i suoi messaggeri, un'anima corse dai confini più remoti per rispondere alla chiamata. La fede di questa figura la condusse a una tragica fine, ma il suo ultimo desiderio rivelò un cuore pieno di compassione per coloro che le avevano fatto del male.",
+  "clues": [
+    "Vivevo in una città dove venivano inviati messaggeri, ma non provenivo dal centro città.",
+    "Quando ho udito il richiamo dei messaggeri, sono corso da più lontano per aiutarli.",
+    "Ho detto al mio popolo: \"Seguite coloro che non chiedono alcuna ricompensa e che sono ben guidati\".",
+    "Il mio popolo non mi ha ascoltato e si è rivoltato contro di me con ostilità.",
+    "Mentre morivo, mi fu detto di entrare in Paradiso e vidi l'onore che il mio Signore mi aveva concesso.",
+    "Vorrei che il mio popolo sapesse come il mio Signore mi ha perdonato e mi ha annoverato tra gli onorati."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "Il credente della famiglia del faraone",
+        "Uzair",
+        "Luqman il Saggio",
+        "L'uomo venuto dalla parte più remota della città",
+        "Il profeta Yunus"
+      ],
+      "answer": "L'uomo venuto dalla parte più remota della città"
+    },
+    "trial": {
+      "label": "Prova/Evento",
+      "options": [
+        "Affrontare un sovrano tiranno",
+        "Costruire un'arca",
+        "Essere gettato nel fuoco",
+        "Invitando il suo popolo a seguire i messaggeri",
+        "Essere inghiottito da un grosso pesce"
+      ],
+      "answer": "Invitando il suo popolo a seguire i messaggeri"
+    },
+    "location": {
+      "label": "Elemento chiave",
+      "options": [
+        "Il pozzo della fossa",
+        "Il giardino di due uomini",
+        "La montagna di Tur",
+        "La valle di Tuwa",
+        "La parte più lontana della città"
+      ],
+      "answer": "La parte più lontana della città"
+    },
+    "outcome": {
+      "label": "Risultato",
+      "options": [
+        "Gli fu dato un regno",
+        "È stato salvato dall'incendio",
+        "Entrò in Paradiso e desiderò che il suo popolo sapesse",
+        "Morì nell'alluvione",
+        "Fu portato in cielo"
+      ],
+      "answer": "Entrò in Paradiso e desiderò che il suo popolo sapesse"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

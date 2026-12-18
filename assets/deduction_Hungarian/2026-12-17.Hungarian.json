@@ -1,0 +1,61 @@
+{
+  "title": "A hang a külvárosból",
+  "intro": "Egy városban, amely elutasította hírnökeit, egyetlen lélek sietett a legtávolabbi szélről, hogy válaszoljon a hívásra. Ennek az alaknak a hite tragikus véghez vezetett, de utolsó kívánsága a szívében együttérzést tükrözött azok iránt, akik igazságtalanul bántak velük.",
+  "clues": [
+    "Egy olyan városban éltem, ahová hírvivőket küldtek, de nem a város központjából származtam.",
+    "Amikor meghallottam a hírvivők hívását, a legtávolabbi végről rohantam, hogy támogassam őket.",
+    "Azt mondtam népemnek: „Kövessétek azokat, akik nem kérnek tőletek jutalmat, és akik helyes úton járnak.”",
+    "Népem nem hallgatott rám, és ellenségesen fordult ellenem.",
+    "Amikor meghaltam, azt mondták, lépjek be a Paradicsomba, és láttam azt a tiszteletet, amelyet az Úr adott nekem.",
+    "Bárcsak a népem tudná, hogyan bocsátott meg nekem az Úr, és helyezett a tisztelt emberek közé."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "A fáraó családjából származó hívő",
+        "Uzair",
+        "Bölcs Lukman",
+        "A város legtávolabbi részéből származó férfi",
+        "Junusz próféta"
+      ],
+      "answer": "A város legtávolabbi részéből származó férfi"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Szembenézni egy zsarnok uralkodóval",
+        "Bárkaépítés",
+        "Tűzbe dobva",
+        "Hívja népét, hogy kövessék a hírnököket",
+        "Egy nagy hal lenyelése"
+      ],
+      "answer": "Hívja népét, hogy kövessék a hírnököket"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "A gödör kútja",
+        "Két férfi kertje",
+        "A Túr-hegy",
+        "A Tuwa-völgy",
+        "A város legtávolabbi része"
+      ],
+      "answer": "A város legtávolabbi része"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Királyságot kapott",
+        "Megmentették a tűzből",
+        "Belépett a Paradicsomba, és azt kívánta, bárcsak népe tudná",
+        "Meghalt az árvízben",
+        "Felvitték az égbe"
+      ],
+      "answer": "Belépett a Paradicsomba, és azt kívánta, bárcsak népe tudná"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

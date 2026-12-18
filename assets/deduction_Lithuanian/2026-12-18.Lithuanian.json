@@ -1,0 +1,61 @@
+{
+  "title": "Viešojo lojalumo takoskyra",
+  "intro": "Įžengėte į bendruomenę, kurioje viešas lojalumas gali slėpti susiskaldžiusią širdį. Suplanuota garbinimo vieta tampa nesantaikos centru, o tiesioginis Pasiuntinio iššūkis atskleidžia prarają tarp išvaizdos ir ketinimų. Sekite užuominomis, kad atpažintumėte už šypsenų slypintį kolektyvą.",
+  "clues": [
+    "Išoriškai prisijungėme prie tikinčiųjų, bet viduje likome susiskaldę.",
+    "Mes tvirtinome ištikimybę savo liežuviais, net kai mūsų gilesni ketinimai prieštaravo tiems žodžiams.",
+    "Mes klausėme, kodėl mūsų turtas ir vaikai nebuvo paaukoti Alacho kelyje, atskleisdami savo tariamo lojalumo motyvą.",
+    "Įkūrėme mečetę apleistai ir susiskaldžiusiai visuomenei, siekdami paversti garbinimą nesantaikos šaltiniu.",
+    "Kai Pasiuntinys uždraudė mums naudoti tą mečetę kaip garbinimo vietą, mums buvo liepta palaukti.",
+    "Mes esame veidmainiai: mūsų lūpos kalba tai, ką neigia mūsų širdys, o Alachas žino paslaptis, kurias slepiame."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Hipocitai",
+        "Faraono magai",
+        "Dramblio žmonės",
+        "Olos palydovai",
+        "Tamudo žmonės"
+      ],
+      "answer": "Hipocitai"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Skelbti nesantaiką tarp musulmonų per apleistą mečetę",
+        "Liejant lazdas ir virves valdovo dvare",
+        "Įžengimas į olą, norint pabėgti nuo gresiančio miesto",
+        "Žygiuoja su armija, kurioje buvo dramblių ir paukščių",
+        "Laivo statyba pagal vieną dievišką nurodymą"
+      ],
+      "answer": "Skelbti nesantaiką tarp musulmonų per apleistą mečetę"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Nuho arka",
+        "Netvarkinga mečetė (Masjid al-Dirar)",
+        "Bilqio sostas",
+        "Septynių miegančiųjų ola",
+        "Iramo stulpas"
+      ],
+      "answer": "Netvarkinga mečetė (Masjid al-Dirar)"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Alachas panaikino jų nuodėmes, kai jie rezgė sąmokslą prieš tikinčiuosius",
+        "Jie šimtmečius miegojo oloje",
+        "Juos prarijo didelė žuvis",
+        "Jų miestą pakėlė ir sugriovė angelas",
+        "Jie buvo saugiai perkelti per Didįjį potvynį"
+      ],
+      "answer": "Alachas panaikino jų nuodėmes, kai jie rezgė sąmokslą prieš tikinčiuosius"
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

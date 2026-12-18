@@ -1,0 +1,61 @@
+{
+  "title": "Kgaogano e e Bakileng Boikanyegi mo Setšhabeng",
+  "intro": "O tsene mo setšhabeng se mo go sone boikanyegi jwa phatlalatsa bo ka fitlhang pelo e e kgaoganeng. Lefelo le le rulagantsweng la kobamelo le nna lefelo la go sa utlwane, mme kgwetlho e e tlhamaletseng e e tswang kwa Morongwang e senola phatlha fa gare ga diponagalo le maikaelelo. Latela dintlha go supa setlhopha se se ka fa morago ga ditshego.",
+  "clues": [
+    "Re ne ra kopanela le badumedi ka fa ntle fa re ntse re kgaogane mo teng.",
+    "Re ne re bolela gore re ikanyega ka diteme tsa rona le fa maikaelelo a rona a a tseneletseng a ne a ganetsana le mafoko ao.",
+    "Re ne ra botsa gore ke eng fa dikhumo tsa rona le bana ba rona di ne di sa ntshiwe setlhabelo ka tsela ya ga Allah, re senola boikaelelo jwa rona jo re bo ipolelang gore re ikanyega.",
+    "Re ne ra tlhoma mosque wa go senyega le go kgaoganya, re batla go fetola kobamelo go nna motswedi wa go sa utlwane.",
+    "Fa Morongwa a ne a re thibela go tsaya mosque oo go nna lefelo la kobamelo, re ne ra bolelelwa gore re eme.",
+    "Re baitimokanyi: melomo ya rona e bua se dipelo tsa rona di se latolang, fa Allah a itse diphiri tse re di fitlhang."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Baitimokanyi",
+        "Maselamose a ga Faro",
+        "Batho ba Tlou",
+        "Batsala ba Logaga",
+        "Batho ba Thamude"
+      ],
+      "answer": "Baitimokanyi"
+    },
+    "trial": {
+      "label": "Teko/Tiragalo",
+      "options": [
+        "Go jala dikgaogano mo gare ga Bamoseleme ka mosque o o senyegileng",
+        "Go latlhela dithobane le dikgole fa pele ga kgotlatshekelo ya mmusi",
+        "Go tsena mo logageng go tshaba motse o o tshosediwang",
+        "Go gwanta le mophato o o neng o akaretsa ditlou le dinonyane",
+        "Go aga mokoro go ya ka taelo e le nngwe ya bomodimo"
+      ],
+      "answer": "Go jala dikgaogano mo gare ga Bamoseleme ka mosque o o senyegileng"
+    },
+    "location": {
+      "label": "Elemente ya Botlhokwa",
+      "options": [
+        "Letlole la ga Nuhe",
+        "Mosque wa go Senyega (Mosjid al-Dirar)",
+        "Terone ya ga Bilqis",
+        "Logaga lwa Baroko ba le Supa",
+        "Pilara ya ga Irame"
+      ],
+      "answer": "Mosque wa go Senyega (Mosjid al-Dirar)"
+    },
+    "outcome": {
+      "label": "Botso",
+      "options": [
+        "Allah o phimotse maleo a bone fa ba ne ba loga maano kgatlhanong le badumedi",
+        "Ba ne ba robala makgolokgolo a dingwaga mo teng ga logaga",
+        "Ba ne ba mediwa ke tlhapi e kgolo .",
+        "Motse wa bone o ne wa tsholediwa wa menolwa ke moengele .",
+        "Ba ne ba rwalwa ka pabalesego go ralala Morwalela o Mogolo ."
+      ],
+      "answer": "Allah o phimotse maleo a bone fa ba ne ba loga maano kgatlhanong le badumedi"
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

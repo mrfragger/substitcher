@@ -1,0 +1,61 @@
+{
+  "title": "La vus de le periferie",
+  "intro": "Ind una citaa qe la refudava i so messajer, un’anema la coreva del bord plussee lontan per responder a la ciamada. La fed de quest figüra l’ha purtà a una fin tragica, ma el sò ültim desideri l’ha rivelà ün cœr pien de cumpassiün per qui che g’han fad mal a lür.",
+  "clues": [
+    "Vivevi in ​​una cità indué se mandavan di messagg, ma l’eri minga del center de la cità.",
+    "Quand che g’ho sentì la ciamada di messagger, sun rivà de corsa de la part püsee luntan per suportarli.",
+    "G’ho dit al me popul: Segui quei che te dumandan no una ricumpensa e che sun guidà giüstament.",
+    "El me popul g’ha minga ascultà, e se sun voltà cuntra de mi cun ostilità.",
+    "Quand son mort, m’han dit de entrà in del Paradis, e g’ho vist l’onor che m’haveva dà el me Signur.",
+    "Auguri che el me popul pudeva savè cuma el me Signur m’ha perdonad e m’ha mettuu intra i onorà."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sun mi?",
+      "options": [
+        "El credent de la famiglia del faraon",
+        "Uzair",
+        "Luqman el Savio",
+        "L'òmm de la part püsee luntan de la cità",
+        "Profeta Yunus"
+      ],
+      "answer": "L'òmm de la part püsee luntan de la cità"
+    },
+    "trial": {
+      "label": "Prova/Event",
+      "options": [
+        "Afruntà un suvran tiranno",
+        "Costruir un'arca",
+        "Vesser butad ind un fœg",
+        "Ciamand el sò popul a segutar i messagg",
+        "Vesser inglutid da un pess gross"
+      ],
+      "answer": "Ciamand el sò popul a segutar i messagg"
+    },
+    "location": {
+      "label": "Element chiave",
+      "options": [
+        "El pozz de la fossa",
+        "El giardin de dü òmm",
+        "La montagna de Tur",
+        "La vall de Tuwa",
+        "La part püsee luntan de la cità"
+      ],
+      "answer": "La part püsee luntan de la cità"
+    },
+    "outcome": {
+      "label": "Resultad",
+      "options": [
+        "L’è stait dait un regn",
+        "L’è stà salvà del fööch",
+        "L’è entrà in del Paradis e g’ha desiderà che el sò popul el savess",
+        "Mort in del diluvio",
+        "L’è stà purtà in del ciel"
+      ],
+      "answer": "L’è entrà in del Paradis e g’ha desiderà che el sò popul el savess"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

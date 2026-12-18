@@ -1,0 +1,61 @@
+{
+  "title": "An Deighilt taobh thiar de Dhílseacht an Phobail",
+  "intro": "Tá tú tagtha isteach i bpobal ina bhféadfadh dílseacht phoiblí croí scoilte a cheilt. Éiríonn áit adhartha pleanáilte ina lárionad easaontais, agus nochtann dúshlán díreach ón Teachtaire an bhearna idir cuma agus intinn. Lean na leideanna chun an comhchoiteann taobh thiar de na gáirí a aithint.",
+  "clues": [
+    "Chuaigh muid i gcomhar leis na creidmhigh go seachtrach ach bhíomar scoilte istigh ionainn.",
+    "D’éiligh muid dílseacht lenár dteangacha fiú agus ár n-intinn níos doimhne ag teacht salach ar na focail sin.",
+    "Chuireamar ceist orainn féin cén fáth nár íobairtíodh ár saibhreas agus ár leanaí ar bhealach Allah, rud a nocht an chúis a bhí lenár ndílseacht dhearbhaithe.",
+    "Bhunaíomar mosc le haghaidh droch-athchóirithe agus deighilte, ag iarraidh adhradh a iompú ina fhoinse easaontais.",
+    "Nuair a chuir an Teachtaire cosc ​​orainn an mosc sin a ghlacadh mar áit adhartha, dúradh linn fanacht.",
+    "Is sinne na bréagchráifigh: deir ár mbéal an rud a shéanann ár gcroíthe, ach tá a fhios ag Allah na rúin a cheilimid."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Na Hipícítigh",
+        "Draíodóirí an Pharaoh",
+        "Muintir an Eilifint",
+        "Compánaigh na hUaimhe",
+        "Muintir Thamud"
+      ],
+      "answer": "Na Hipícítigh"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Ag cur deighilt i measc na Moslamach trí mhosc atá i ndroch-chaoi",
+        "Bataí agus rópaí a chaitheamh os comhair chúirt rialóra",
+        "Dul isteach i bpluais chun éalú ó chathair atá faoi bhagairt",
+        "Ag máirseáil le harm a raibh eilifintí agus éin ina measc",
+        "Ag tógáil báid de réir aon treorach dhiaga amháin"
+      ],
+      "answer": "Ag cur deighilt i measc na Moslamach trí mhosc atá i ndroch-chaoi"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "Áirc Nuh",
+        "Mosc na Drochshaoil ​​(Masjid al-Dirar)",
+        "Ríchathaoir Bilqis",
+        "Uaimh na Seachtar Codladh",
+        "Colún Iram"
+      ],
+      "answer": "Mosc na Drochshaoil ​​(Masjid al-Dirar)"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Chuir Allah a gcuid peacaí ar neamhní agus iad ag comhcheilg i gcoinne na gcreidmheach",
+        "Chodail siad ar feadh na gcéadta bliain taobh istigh de uaimh",
+        "Shlogadh iad ag iasc mór",
+        "Tógadh agus bun os cionn a gcathair ag aingeal",
+        "Iompraíodh iad go sábháilte tríd an Tuilte Mór"
+      ],
+      "answer": "Chuir Allah a gcuid peacaí ar neamhní agus iad ag comhcheilg i gcoinne na gcreidmheach"
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

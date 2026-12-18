@@ -1,0 +1,61 @@
+{
+  "title": "Rösten från utkanten",
+  "intro": "I en stad som avvisade sina budbärare, rusade en själ från den yttersta kanten för att svara på kallelsen. Denna figurs tro ledde till ett tragiskt slut, men deras sista önskan avslöjade ett hjärta fullt av medkänsla för dem som gjort dem orätt.",
+  "clues": [
+    "Jag bodde i en stad dit budbärare sändes, men jag var inte från stadens centrum.",
+    "När jag hörde budbärarnas rop kom jag springande från den yttersta änden för att stödja dem.",
+    "Jag sade till mitt folk: Följ dem som inte begär någon lön av dig och som har rätt vägledning.",
+    "Mitt folk lyssnade inte, och de vände sig mot mig med fiendskap.",
+    "När jag dog blev jag tillsagd att träda in i paradiset, och jag såg den ära min Herre hade gett mig.",
+    "Jag önskade att mitt folk kunde veta hur min Herre förlät mig och satte mig bland de ärade."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Den troende från Faraos familj",
+        "Uzair",
+        "Luqman den vise",
+        "Mannen från den avlägsna delen av staden",
+        "Profeten Yunus"
+      ],
+      "answer": "Mannen från den avlägsna delen av staden"
+    },
+    "trial": {
+      "label": "Test/Evenemang",
+      "options": [
+        "Att konfrontera en tyrannisk härskare",
+        "Att bygga en ark",
+        "Att kastas in i en eld",
+        "Kallar sitt folk att följa budbärarna",
+        "Att bli uppslukad av en stor fisk"
+      ],
+      "answer": "Kallar sitt folk att följa budbärarna"
+    },
+    "location": {
+      "label": "Nyckelelement",
+      "options": [
+        "Gropens brunn",
+        "Två mäns trädgård",
+        "Berget Tur",
+        "Tuwa-dalen",
+        "Den längst borta delen av staden"
+      ],
+      "answer": "Den längst borta delen av staden"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Fick ett kungarike",
+        "Räddades från branden",
+        "Gick in i paradiset och önskade att hans folk visste",
+        "Död i översvämningen",
+        "Blev upptagen till himlen"
+      ],
+      "answer": "Gick in i paradiset och önskade att hans folk visste"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

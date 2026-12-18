@@ -1,0 +1,61 @@
+{
+  "title": "Vox e Suburbiis",
+  "intro": "In urbe quae nuntios suos repudiavit, una anima ab extremis finibus cucurrit ut vocationi responderet. Fides huius personae ad finem tragicum duxit, sed ultima eorum vota cor misericordia plenum erga eos qui se iniuste laeserunt revelaverunt.",
+  "clues": [
+    "In urbe habitabam ubi nuntii mittebantur, sed non ex media urbe eram.",
+    "Cum clamorem nuntiorum audivi, ab extremo fine accurri ut eos adiuvarem.",
+    "Dixi populo meo: \"Sequimini eos qui a vobis praemia non petunt, et qui recte ducuntur.\"",
+    "Populus meus non audivit, et cum inimicitia conversus est adversus me.",
+    "Cum moriar, mihi dictum est ut Paradisum intrarem, et vidi honorem quem Dominus mihi dederat.",
+    "Utinam populus meus sciret quomodo Dominus meus mihi ignosceret et me inter honoratos collocaverit."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Fidelis e familia Pharaonis",
+        "Uzair",
+        "Luqmanus Sapiens",
+        "Vir ex Ultima Parte Urbis",
+        "Propheta Yunus"
+      ],
+      "answer": "Vir ex Ultima Parte Urbis"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "Tyrannum principem oppugnans",
+        "Arcam aedificans",
+        "In ignem coniectus",
+        "Vocans populum suum ut nuntios sequerentur",
+        "A pisce magno deglutiri"
+      ],
+      "answer": "Vocans populum suum ut nuntios sequerentur"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Puteus foveae",
+        "Hortus duorum virorum",
+        "Mons Tur",
+        "Vallis Tuwae",
+        "Ultima pars urbis"
+      ],
+      "answer": "Ultima pars urbis"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "Regnum datum est",
+        "Servatus est ab igne",
+        "Paradisum ingressus, optavit ut populus suus sciret",
+        "In diluvio mortuus est",
+        "Ad caelum elatus est"
+      ],
+      "answer": "Paradisum ingressus, optavit ut populus suus sciret"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

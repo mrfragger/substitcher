@@ -1,0 +1,61 @@
+{
+  "title": "Glas s periferije",
+  "intro": "U gradu koji je odbacio svoje glasnike, jedna duša je potrčala s najudaljenijeg kraja da odgovori na poziv. Vjera ove osobe dovela je do tragičnog kraja, ali njihova posljednja želja otkrila je srce puno saosjećanja za one koji su im učinili nepravdu.",
+  "clues": [
+    "Živio sam u gradu u koji su slati glasnici, ali nisam bio iz centra grada.",
+    "Kad sam čuo poziv glasnika, dotrčao sam s najudaljenijeg kraja da ih podržim.",
+    "Rekao sam svom narodu: \"Slijedite one koji od vas ne traže nagradu i koji su na pravom putu.\"",
+    "Moj narod nije slušao i okrenuo se protiv mene s neprijateljstvom.",
+    "Dok sam umirao, rečeno mi je da uđem u Raj, i vidio sam čast koju mi ​​je moj Gospod ukazao.",
+    "Želio sam da moj narod zna kako mi je moj Gospodar oprostio i stavio me među počasne."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko sam ja?",
+      "options": [
+        "Vjernik iz faraonove porodice",
+        "Uzair",
+        "Lukman Mudri",
+        "Čovjek iz najudaljenijeg dijela grada",
+        "Poslanik Junus"
+      ],
+      "answer": "Čovjek iz najudaljenijeg dijela grada"
+    },
+    "trial": {
+      "label": "Proba/Događaj",
+      "options": [
+        "Suočavanje s tiranskim vladarom",
+        "Izgradnja arke",
+        "Biti bačen u vatru",
+        "Poziva svoj narod da slijedi glasnike",
+        "Biti progutan od strane velike ribe"
+      ],
+      "answer": "Poziva svoj narod da slijedi glasnike"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Bunar jame",
+        "Vrt dvojice muškaraca",
+        "Planina Tur",
+        "Dolina Tuwa",
+        "Najudaljeniji dio grada"
+      ],
+      "answer": "Najudaljeniji dio grada"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Dato mu je kraljevstvo",
+        "Spašen je od požara",
+        "Ušao je u Raj i poželio da njegov narod zna",
+        "Poginuo u poplavi",
+        "Bio je uznesen na nebesa"
+      ],
+      "answer": "Ušao je u Raj i poželio da njegov narod zna"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

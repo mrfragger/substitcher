@@ -1,0 +1,61 @@
+{
+  "title": "Discrimen Fidelitatis Publicae",
+  "intro": "Communitatem ingressus es ubi fides publica divisum cor celare potest. Locus cultus designatus fit centrum discordiae, et provocatio directa a Nuntio discrimen inter species et consilia detegit. Indicia sequere ut collectivum post risus agnoscas.",
+  "clues": [
+    "Fidelibus exterius iuncti sumus, intus divisi manentes.",
+    "Fidelitatem linguis nostris asseveravimus, etiam cum intentio nostra altior illis verbis contradiceret.",
+    "Quaesivimus cur divitiae nostrae et liberi non immolati sint in viam Dei, causam post professam nostram fidelitatem revelantes.",
+    "Meschitam propter ruinam et divisionem condidimus, cultum in fontem discordiae convertere conantes.",
+    "Cum Nuntius nos prohibuit ne illam meschitam ut locum cultus acciperemus, iussi sumus exspectare.",
+    "Hypocritae sumus: ora nostra dicunt quae corda nostra negant, cum Allah secreta quae celamus scit."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Hypocitae",
+        "Magi Pharaonis",
+        "Populus Elephantis",
+        "Socii Speluncae",
+        "Populus Thamud"
+      ],
+      "answer": "Hypocitae"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "Seminatio divisionis inter Musulmanos per meschitam ruinosam",
+        "Baculos et funes iacientes ante curiam principis",
+        "Ingrediens speluncam ut urbem periclitantem effugias",
+        "Cum exercitu qui elephantos et aves continebat progrediens",
+        "Navem secundum unam divinam instructionem construere"
+      ],
+      "answer": "Seminatio divisionis inter Musulmanos per meschitam ruinosam"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Arca Nuh",
+        "Mosque Disrepair (Masjid al-Dirar)",
+        "Thronus Bilqis",
+        "Spelunca Septem Dormientum",
+        "Columna Irae"
+      ],
+      "answer": "Mosque Disrepair (Masjid al-Dirar)"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "Deus peccata eorum abrogavit, cum contra credentes coniuraverunt.",
+        "Saeculis intra speluncam dormierunt",
+        "A magno pisce devorati sunt",
+        "Urbs eorum ab angelo sublata et eversa est",
+        "Per Magnum Diluvium tuto portati sunt"
+      ],
+      "answer": "Deus peccata eorum abrogavit, cum contra credentes coniuraverunt."
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

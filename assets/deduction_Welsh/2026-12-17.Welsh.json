@@ -1,0 +1,61 @@
+{
+  "title": "Y Llais o'r Cyrion",
+  "intro": "Mewn dinas a wrthododd ei negeswyr, rhedodd un enaid o'r ymyl pellaf i ateb yr alwad. Arweiniodd ffydd y ffigur hwn at ddiwedd trasig, ond datgelodd eu dymuniad olaf galon yn llawn tosturi at y rhai a wnaeth gamwedd iddynt.",
+  "clues": [
+    "Roeddwn i'n byw mewn dinas lle roedd negeswyr yn cael eu hanfon, ond doeddwn i ddim o ganol y ddinas.",
+    "Pan glywais alwad y negeswyr, des i'n rhedeg o'r pen pellaf i'w cefnogi.",
+    "Dywedais wrth fy mhobl, ‘Dilynwch y rhai nad ydynt yn gofyn gwobr gennych, ac sy’n cael eu harwain yn iawn.’",
+    "Wnaeth fy mhobl ddim gwrando, a throi yn fy erbyn â gelyniaeth.",
+    "Wrth i mi farw, dywedwyd wrthyf am fynd i mewn i Baradwys, a gwelais yr anrhydedd a roddodd fy Arglwydd i mi.",
+    "Roeddwn i'n dymuno y gallai fy mhobl wybod sut y maddeuodd fy Arglwydd i mi a'm gosod ymhlith y rhai anrhydeddus."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Pwy ydw i?",
+      "options": [
+        "Y Credadun o Deulu Pharo",
+        "Uzair",
+        "Luqman y Doeth",
+        "Y Dyn o Benrhyn Pellaf y Ddinas",
+        "Proffwyd Yunus"
+      ],
+      "answer": "Y Dyn o Benrhyn Pellaf y Ddinas"
+    },
+    "trial": {
+      "label": "Treial/Digwyddiad",
+      "options": [
+        "Wynebu rheolwr teyrn",
+        "Adeiladu arch",
+        "Cael eich taflu i dân",
+        "Yn galw ar ei bobl i ddilyn y negeswyr",
+        "Cael ei lyncu gan bysgodyn mawr"
+      ],
+      "answer": "Yn galw ar ei bobl i ddilyn y negeswyr"
+    },
+    "location": {
+      "label": "Elfen Allweddol",
+      "options": [
+        "Ffynnon y pwll",
+        "Gardd dau ddyn",
+        "Mynydd Tur",
+        "Dyffryn Tuwa",
+        "Y rhan bellaf o'r ddinas"
+      ],
+      "answer": "Y rhan bellaf o'r ddinas"
+    },
+    "outcome": {
+      "label": "Canlyniad",
+      "options": [
+        "Rhoddwyd teyrnas iddo",
+        "Cafodd ei achub rhag y tân",
+        "Aeth i mewn i Baradwys a dymuno bod ei bobl yn gwybod",
+        "Bu farw yn y llifogydd",
+        "Cafodd ei gymryd i fyny i'r nefoedd"
+      ],
+      "answer": "Aeth i mewn i Baradwys a dymuno bod ei bobl yn gwybod"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

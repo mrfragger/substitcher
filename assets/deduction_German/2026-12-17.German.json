@@ -1,0 +1,61 @@
+{
+  "title": "Die Stimme aus den Vororten",
+  "intro": "In einer Stadt, die ihre Boten zurückwies, eilte eine Seele vom entferntesten Rand herbei, um dem Ruf zu folgen. Der Glaube dieser Person führte zu einem tragischen Ende, doch ihr letzter Wunsch offenbarte ein Herz voller Mitgefühl für jene, die ihr Unrecht getan hatten.",
+  "clues": [
+    "Ich lebte in einer Stadt, in die Boten ausgesandt wurden, aber ich stammte nicht aus dem Zentrum der Stadt.",
+    "Als ich den Ruf der Boten hörte, kam ich vom anderen Ende hergerannt, um sie zu unterstützen.",
+    "Ich sagte zu meinem Volk: „Folgt denen, die keinen Lohn von euch verlangen und die den rechten Weg gegangen sind.“",
+    "Mein Volk hörte nicht zu und wandte sich feindselig gegen mich.",
+    "Als ich im Sterben lag, wurde mir gesagt, ich dürfe ins Paradies eingehen, und ich sah die Ehre, die mein Herr mir erwiesen hatte.",
+    "Ich wünschte, mein Volk könnte erfahren, wie mein Herr mir vergeben und mich zu den Geehrten gezählt hat."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Der Gläubige aus der Familie des Pharaos",
+        "Uzair",
+        "Luqman der Weise",
+        "Der Mann aus dem entferntesten Teil der Stadt",
+        "Prophet Yunus"
+      ],
+      "answer": "Der Mann aus dem entferntesten Teil der Stadt"
+    },
+    "trial": {
+      "label": "Prozess/Veranstaltung",
+      "options": [
+        "Konfrontation mit einem tyrannischen Herrscher",
+        "Eine Arche bauen",
+        "Ins Feuer geworfen werden",
+        "Er rief sein Volk auf, den Boten zu folgen.",
+        "Von einem großen Fisch verschluckt werden"
+      ],
+      "answer": "Er rief sein Volk auf, den Boten zu folgen."
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Der Brunnen der Grube",
+        "Der Garten zweier Männer",
+        "Der Berg Tur",
+        "Das Tal von Tuwa",
+        "Der entfernteste Teil der Stadt"
+      ],
+      "answer": "Der entfernteste Teil der Stadt"
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Ihm wurde ein Königreich gegeben",
+        "Wurde aus dem Feuer gerettet",
+        "Er betrat das Paradies und wünschte, sein Volk wüsste es.",
+        "Bei der Flut umgekommen",
+        "Wurde in den Himmel aufgenommen"
+      ],
+      "answer": "Er betrat das Paradies und wünschte, sein Volk wüsste es."
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

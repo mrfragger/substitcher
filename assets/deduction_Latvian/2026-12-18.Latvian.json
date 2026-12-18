@@ -1,0 +1,61 @@
+{
+  "title": "Plaisa, kas slēpjas aiz sabiedrības lojalitātes",
+  "intro": "Jūs esat ienācis kopienā, kur publiska lojalitāte var slēpt sašķeltu sirdi. Plānota pielūgsmes vieta kļūst par nesaskaņu centru, un tiešs Vēstneša izaicinājums atklāj plaisu starp šķietamību un nodomiem. Sekojiet norādēm, lai identificētu kolektīvu, kas slēpjas aiz smaidiem.",
+  "clues": [
+    "Ārēji mēs pievienojāmies ticīgajiem, bet iekšēji palikām sašķelti.",
+    "Mēs ar mēli apliecinājām uzticību, pat ja mūsu dziļākais nodoms bija pretrunā ar šiem vārdiem.",
+    "Mēs jautājām, kāpēc mūsu bagātība un bērni netika upurēti Allāha ceļā, atklājot mūsu paustās lojalitātes motīvu.",
+    "Mēs nodibinājām mošeju nolaistām vietām un šķelšanai, cenšoties pielūgsmi pārvērst par vienotības trūkuma avotu.",
+    "Kad Vēstnesis mums aizliedza izmantot šo mošeju kā pielūgsmes vietu, mums lika gaidīt.",
+    "Mēs esam liekuļi: mūsu mutes saka to, ko mūsu sirdis noliedz, kamēr Allāhs zina noslēpumus, ko mēs slēpjam."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Hipocīti",
+        "Faraona burvji",
+        "Ziloņa ļaudis",
+        "Alas pavadoņi",
+        "Tamudas ļaudis"
+      ],
+      "answer": "Hipocīti"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Stādot šķelšanos musulmaņu vidū, uzceļot nolaistu mošeju",
+        "Nūju un virvju liešana valdnieka tiesas priekšā",
+        "Ieejot alā, lai izbēgtu no apdraudētas pilsētas",
+        "Soļojot ar armiju, kurā bija ziloņi un putni",
+        "Laivas būvēšana pēc viena dievišķa norādījuma"
+      ],
+      "answer": "Stādot šķelšanos musulmaņu vidū, uzceļot nolaistu mošeju"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Nū šķirsts",
+        "Nojauktā mošeja (Masjid al-Dirar)",
+        "Bilkiša tronis",
+        "Septiņu gulētāju ala",
+        "Irama stabs"
+      ],
+      "answer": "Nojauktā mošeja (Masjid al-Dirar)"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Allāhs atcēla viņu grēkus, kad viņi sazvērējās pret ticīgajiem",
+        "Viņi gadsimtiem ilgi gulēja alā",
+        "Viņus aprija liela zivs",
+        "Viņu pilsētu pacēla un apgāza eņģelis",
+        "Viņi tika droši iznesti cauri Lielajiem plūdiem"
+      ],
+      "answer": "Allāhs atcēla viņu grēkus, kad viņi sazvērējās pret ticīgajiem"
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

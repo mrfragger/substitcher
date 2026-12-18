@@ -1,0 +1,61 @@
+{
+  "title": "Sauti Kutoka Nje",
+  "intro": "Katika jiji lililowakataa wajumbe wake, mtu mmoja alikimbia kutoka ukingo wa mbali zaidi ili kujibu wito huo. Imani ya mtu huyu ilisababisha mwisho wa kusikitisha, lakini hamu yao ya mwisho ilifunua moyo uliojaa huruma kwa wale waliowakosea.",
+  "clues": [
+    "Niliishi katika mji ambapo wajumbe walitumwa, lakini sikutoka katikati ya jiji.",
+    "Niliposikia wito wa wajumbe, nilikimbia kutoka mwisho wa mbali kuwaunga mkono.",
+    "Nikawaambia watu wangu, 'Wafuateni wale ambao hawaombi malipo kutoka kwenu, na ambao wameongoka.'",
+    "Watu wangu hawakusikiliza, nao walinigeukia kwa uadui.",
+    "Nilipokufa, niliambiwa niingie Peponi, na niliona heshima ambayo Bwana wangu alikuwa amenipa.",
+    "Laiti watu wangu wangejua jinsi Mola wangu alivyonisamehe na kuniweka miongoni mwa walioheshimiwa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Muumini kutoka Familia ya Farao",
+        "Uzair",
+        "Luqman Mwenye Hekima",
+        "Mwanamume Kutoka Sehemu ya Mbali Zaidi ya Jiji",
+        "Nabii Yunus"
+      ],
+      "answer": "Mwanamume Kutoka Sehemu ya Mbali Zaidi ya Jiji"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Kukabiliana na mtawala dhalimu",
+        "Kujenga safina",
+        "Kutupwa motoni",
+        "Kuwaita watu wake wawafuate wajumbe",
+        "Kumezwa na samaki mkubwa"
+      ],
+      "answer": "Kuwaita watu wake wawafuate wajumbe"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Kisima cha shimo",
+        "Bustani ya watu wawili",
+        "Mlima wa Tur",
+        "Bonde la Tuwa",
+        "Sehemu ya mbali zaidi ya jiji"
+      ],
+      "answer": "Sehemu ya mbali zaidi ya jiji"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Alipewa ufalme",
+        "Aliokolewa kutoka kwenye moto",
+        "Aliingia Peponi na akatamani watu wake wajue",
+        "Alikufa katika mafuriko",
+        "Alichukuliwa juu mbinguni"
+      ],
+      "answer": "Aliingia Peponi na akatamani watu wake wajue"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

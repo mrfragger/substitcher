@@ -1,0 +1,720 @@
+{
+  "scramble": {
+    "verseRef": "62:10",
+    "reference": "Surah Al-Jumu'ah (62:10)",
+    "segments": [
+      "words 1-2",
+      "words 3-4",
+      "words 5-7",
+      "words 8-9",
+      "words 10-11"
+    ],
+    "translations": [
+      "Then when is concluded the prayer",
+      "then disperse in the land",
+      "and seek from (the) Bounty",
+      "(of) Allah and remember Allah",
+      "much so that you may succeed"
+    ],
+    "hint": "Believers are commanded to glorify Allah and abundantly praise Him, with success presented as the goal.",
+    "arabic": "فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُوا۟ فِى ٱلْأَرْضِ وَٱبْتَغُوا۟ مِن فَضْلِ ٱللَّهِ وَٱذْكُرُوا۟ ٱللَّهَ كَثِيرًۭا لَّعَلَّكُمْ تُفْلِحُونَ",
+    "words": [
+      "فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ",
+      "فَٱنتَشِرُوا۟ فِى ٱلْأَرْضِ",
+      "وَٱبْتَغُوا۟ مِن فَضْلِ",
+      "ٱللَّهِ وَٱذْكُرُوا۟ ٱللَّهَ",
+      "كَثِيرًۭا لَّعَلَّكُمْ تُفْلِحُونَ"
+    ],
+    "verseEn": "And when the prayer has been concluded, disperse within the land and seek from the bounty of Allāh, and remember Allāh often that you may succeed."
+  },
+  "roothive": {
+    "center": "ب",
+    "outer": [
+      "ص",
+      "ا",
+      "م",
+      "ل",
+      "ن",
+      "ح"
+    ],
+    "root": {
+      "letters": "صبح",
+      "display": "ص ب ح",
+      "translit": "ṣ-b-ḥ",
+      "meaning": "The root points to dawn and to something becoming clear, like the first light that makes the night visible. Its words grow from that: some mean morning or daybreak, some describe a lamp's light, and one means to seize someone at dawn.",
+      "occurrences": 45,
+      "lemmaCount": 7
+    },
+    "words": [
+      {
+        "w": "ابل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "إِبِل",
+            "gloss": "camels",
+            "type": "noun",
+            "root": "أبل",
+            "count": 2,
+            "ref": "6:144",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "ابن",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "ابْن",
+            "gloss": "son",
+            "type": "noun",
+            "root": "بني",
+            "count": 63,
+            "ref": "2:87",
+            "pos": 11,
+            "alt": [
+              "sons",
+              "children"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "احب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَحَبّ",
+            "gloss": "more beloved",
+            "type": "noun",
+            "root": "حبب",
+            "count": 3,
+            "ref": "9:24",
+            "pos": 16,
+            "alt": [
+              "dearer"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "باب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "باب",
+            "gloss": "gates",
+            "type": "noun",
+            "root": "بوب",
+            "count": 27,
+            "ref": "6:44",
+            "pos": 8,
+            "alt": [
+              "gate",
+              "doors"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بال",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بال",
+            "gloss": "case",
+            "type": "noun",
+            "root": "بول",
+            "count": 4,
+            "ref": "12:50",
+            "pos": 14
+          }
+        ]
+      },
+      {
+        "w": "حبل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "حَبْل",
+            "gloss": "jugular vein",
+            "type": "noun",
+            "root": "حبل",
+            "count": 7,
+            "ref": "50:16",
+            "pos": 13,
+            "alt": [
+              "rope"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "صبح",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "صُبْح",
+            "gloss": "dawn",
+            "type": "noun",
+            "root": "صبح",
+            "count": 5,
+            "ref": "100:3",
+            "pos": 2
+          },
+          {
+            "lemma": "صَبَّحَ",
+            "gloss": "seized them in the morning",
+            "type": "verb",
+            "root": "صبح",
+            "count": 1,
+            "ref": "54:38",
+            "pos": 2,
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "صلب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "صُلْب",
+            "gloss": "loins",
+            "type": "noun",
+            "root": "صلب",
+            "count": 2,
+            "ref": "4:23",
+            "pos": 41,
+            "alt": [
+              "backbone"
+            ]
+          },
+          {
+            "lemma": "صَلَبُ",
+            "gloss": "crucified",
+            "type": "verb",
+            "root": "صلب",
+            "count": 2,
+            "ref": "4:157",
+            "pos": 13,
+            "alt": [
+              "be crucified"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "لبن",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "لَبَن",
+            "gloss": "milk",
+            "type": "noun",
+            "root": "لبن",
+            "count": 2,
+            "ref": "16:66",
+            "pos": 14
+          }
+        ]
+      },
+      {
+        "w": "ماب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَآب",
+            "gloss": "place of return",
+            "type": "noun",
+            "root": "أوب",
+            "count": 9,
+            "ref": "13:29",
+            "pos": 8,
+            "alt": [
+              "return"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نبا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نَبَأ",
+            "gloss": "news",
+            "type": "noun",
+            "root": "نبأ",
+            "count": 29,
+            "ref": "3:44",
+            "pos": 3,
+            "alt": [
+              "story"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نصب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نَصَب",
+            "gloss": "fatigue",
+            "type": "noun",
+            "root": "نصب",
+            "count": 4,
+            "ref": "9:120",
+            "pos": 25,
+            "alt": [
+              "any fatigue"
+            ]
+          },
+          {
+            "lemma": "نُصُب",
+            "gloss": "goal",
+            "type": "noun",
+            "root": "نصب",
+            "count": 3,
+            "ref": "70:43",
+            "pos": 8
+          }
+        ]
+      },
+      {
+        "w": "احبب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَحْبَبْ",
+            "gloss": "love",
+            "type": "verb",
+            "root": "حبب",
+            "count": 64,
+            "ref": "2:190",
+            "pos": 12,
+            "alt": [
+              "loves",
+              "like"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اصاب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَصابَ",
+            "gloss": "strikes",
+            "type": "verb",
+            "root": "صوب",
+            "count": 64,
+            "ref": "3:117",
+            "pos": 12,
+            "alt": [
+              "struck",
+              "afflict"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اصبح",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "أَصْبَحَ",
+            "gloss": "become",
+            "type": "verb",
+            "root": "صبح",
+            "count": 28,
+            "ref": "18:41",
+            "pos": 2,
+            "alt": [
+              "becomes"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اناب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنابَ",
+            "gloss": "turns",
+            "type": "verb",
+            "root": "نوب",
+            "count": 11,
+            "ref": "11:88",
+            "pos": 35,
+            "alt": [
+              "turn",
+              "turns back"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انبا",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنۢبَأَ",
+            "gloss": "inform",
+            "type": "verb",
+            "root": "نبأ",
+            "count": 4,
+            "ref": "2:31",
+            "pos": 10,
+            "alt": [
+              "had informed",
+              "informed"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "بنان",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "بَنان",
+            "gloss": "fingertip",
+            "type": "noun",
+            "root": "بنن",
+            "count": 2,
+            "ref": "8:12",
+            "pos": 23
+          }
+        ]
+      },
+      {
+        "w": "حاصب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "حاصِب",
+            "gloss": "storm of stones",
+            "type": "active participle",
+            "root": "حصب",
+            "count": 4,
+            "ref": "17:68",
+            "pos": 10,
+            "alt": [
+              "violent storm"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "صاحب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "صاحِب",
+            "gloss": "companion",
+            "type": "noun",
+            "root": "صحب",
+            "count": 12,
+            "ref": "4:36",
+            "pos": 18,
+            "alt": [
+              "to his companion",
+              "o my two companions"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "صباح",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "صَباح",
+            "gloss": "morning",
+            "type": "noun",
+            "root": "صبح",
+            "count": 1,
+            "ref": "37:177",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "مصبح",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مُصْبِح",
+            "gloss": "morning",
+            "type": "active participle",
+            "root": "صبح",
+            "count": 5,
+            "ref": "15:66",
+            "pos": 9,
+            "alt": [
+              "early morning"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اصباح",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "إِصْباح",
+            "gloss": "daybreak",
+            "type": "verbal noun",
+            "root": "صبح",
+            "count": 1,
+            "ref": "6:96",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "اصحاب",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَصْحاب",
+            "gloss": "keepers",
+            "type": "noun",
+            "root": "صحب",
+            "count": 78,
+            "ref": "2:39",
+            "pos": 6,
+            "alt": [
+              "companions"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "الباب",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَلْباب",
+            "gloss": "understanding",
+            "type": "noun",
+            "root": "لبب",
+            "count": 16,
+            "ref": "2:179",
+            "pos": 6,
+            "alt": [
+              "men of understanding"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مصباح",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "مِصْباح",
+            "gloss": "lamp",
+            "type": "noun",
+            "root": "صبح",
+            "count": 4,
+            "ref": "24:35",
+            "pos": 9
+          }
+        ]
+      }
+    ],
+    "otherFamily": [],
+    "maxScore": 56,
+    "featuredRoot": "صبح"
+  },
+  "connections": {
+    "categories": [
+      {
+        "name": "أَحْوَالُ الطَّقْسِ",
+        "nameEn": "Weather phenomena mentioned in the Qur'an",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "الْبَرْقُ",
+            "en": "the lightning",
+            "ref": "2:20",
+            "verse": "يَكَادُ ٱلْبَرْقُ يَخْطَفُ أَبْصَـٰرَهُمْ ۖ كُلَّمَآ أَضَآءَ لَهُم مَّشَوْا۟ فِيهِ وَإِذَآ أَظْلَمَ عَلَيْهِمْ قَامُوا۟ ۚ وَلَوْ شَآءَ ٱللَّهُ لَذَهَبَ بِسَمْعِهِمْ وَأَبْصَـٰرِهِمْ ۚ إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌۭ",
+            "verseEn": "The lightning almost snatches away their sight. Every time it lights [the way] for them, they walk therein; but when darkness comes over them, they stand [still]. And if Allāh had willed, He could have taken away their hearing and their sight. Indeed, Allāh is over all things competent."
+          },
+          {
+            "ar": "الصَّاعِقَةُ",
+            "en": "the thunderbolt",
+            "ref": "2:55",
+            "verse": "وَإِذْ قُلْتُمْ يَـٰمُوسَىٰ لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى ٱللَّهَ جَهْرَةًۭ فَأَخَذَتْكُمُ ٱلصَّـٰعِقَةُ وَأَنتُمْ تَنظُرُونَ",
+            "verseEn": "And [recall] when you said, \"O Moses, we will never believe you until we see Allāh outright\"; so the thunderbolt took you while you were looking on."
+          },
+          {
+            "ar": "بِرِيحٍ",
+            "en": "with a wind",
+            "ref": "10:22",
+            "verse": "هُوَ ٱلَّذِى يُسَيِّرُكُمْ فِى ٱلْبَرِّ وَٱلْبَحْرِ ۖ حَتَّىٰٓ إِذَا كُنتُمْ فِى ٱلْفُلْكِ وَجَرَيْنَ بِهِم بِرِيحٍۢ طَيِّبَةٍۢ وَفَرِحُوا۟ بِهَا جَآءَتْهَا رِيحٌ عَاصِفٌۭ وَجَآءَهُمُ ٱلْمَوْجُ مِن كُلِّ مَكَانٍۢ وَظَنُّوٓا۟ أَنَّهُمْ أُحِيطَ بِهِمْ ۙ دَعَوُا۟ ٱللَّهَ مُخْلِصِينَ لَهُ ٱلدِّينَ لَئِنْ أَنجَيْتَنَا مِنْ هَـٰذِهِۦ لَنَكُونَنَّ مِنَ ٱلشَّـٰكِرِينَ",
+            "verseEn": "It is He who enables you to travel on land and sea until, when you are in ships and they sail with them by a good wind and they rejoice therein, there comes a storm wind and the waves come upon them from every place and they expect to be engulfed, they supplicate Allāh, sincere to Him in religion, \"If You should save us from this, we will surely be among the thankful.\""
+          },
+          {
+            "ar": "السَّحَابَ",
+            "en": "clouds",
+            "ref": "30:24",
+            "verse": "وَمِنْ ءَايَـٰتِهِۦ يُرِيكُمُ ٱلْبَرْقَ خَوْفًۭا وَطَمَعًۭا وَيُنَزِّلُ مِنَ ٱلسَّمَآءِ مَآءًۭ فَيُحْىِۦ بِهِ ٱلْأَرْضَ بَعْدَ مَوْتِهَآ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍۢ لِّقَوْمٍۢ يَعْقِلُونَ",
+            "verseEn": "And of His signs is [that] He shows you the lightning [causing] fear and aspiration, and He sends down rain from the sky by which He brings to life the earth after its lifelessness. Indeed in that are signs for a people who use reason."
+          }
+        ]
+      },
+      {
+        "name": "أَجْرَامٌ سَمَاوِيَّةٌ مَذْكُورَةٌ فِي الْقُرْآنِ",
+        "nameEn": "Celestial bodies mentioned in the Qur'an",
+        "color": "green",
+        "items": [
+          {
+            "ar": "الشَّمْسِ",
+            "en": "(of) the sun",
+            "ref": "18:86",
+            "verse": "حَتَّىٰٓ إِذَا بَلَغَ مَغْرِبَ ٱلشَّمْسِ وَجَدَهَا تَغْرُبُ فِى عَيْنٍ حَمِئَةٍۢ وَوَجَدَ عِندَهَا قَوْمًۭا ۗ قُلْنَا يَـٰذَا ٱلْقَرْنَيْنِ إِمَّآ أَن تُعَذِّبَ وَإِمَّآ أَن تَتَّخِذَ فِيهِمْ حُسْنًۭا",
+            "verseEn": "Until, when he reached the setting of the sun [i.e., the west], he found it [as if] setting in a body of dark water, and he found near it a people. We [i.e., Allāh] said, \"O Dhul-Qarnayn, either you punish [them] or else adopt among them [a way of] goodness.\""
+          },
+          {
+            "ar": "الْقَمَرُ",
+            "en": "and the moon",
+            "ref": "22:18",
+            "verse": "أَلَمْ تَرَ أَنَّ ٱللَّهَ يَسْجُدُ لَهُۥ مَن فِى ٱلسَّمَـٰوَٰتِ وَمَن فِى ٱلْأَرْضِ وَٱلشَّمْسُ وَٱلْقَمَرُ وَٱلنُّجُومُ وَٱلْجِبَالُ وَٱلشَّجَرُ وَٱلدَّوَآبُّ وَكَثِيرٌۭ مِّنَ ٱلنَّاسِ ۖ وَكَثِيرٌ حَقَّ عَلَيْهِ ٱلْعَذَابُ ۗ وَمَن يُهِنِ ٱللَّهُ فَمَا لَهُۥ مِن مُّكْرِمٍ ۚ إِنَّ ٱللَّهَ يَفْعَلُ مَا يَشَآءُ ۩",
+            "verseEn": "Do you not see [i.e., know] that to Allāh prostrates whoever is in the heavens and whoever is on the earth and the sun, the moon, the stars, the mountains, the trees, the moving creatures and many of the people? But upon many the punishment has been justified. And he whom Allāh humiliates - for him there is no bestower of honor. Indeed, Allāh does what He wills."
+          },
+          {
+            "ar": "بِالنُّجُومِ",
+            "en": "And by the stars",
+            "ref": "16:16",
+            "verse": "وَعَلَـٰمَـٰتٍۢ ۚ وَبِٱلنَّجْمِ هُمْ يَهْتَدُونَ",
+            "verseEn": "And landmarks. And by the stars they are [also] guided."
+          },
+          {
+            "ar": "الشِّعْرَىٰ",
+            "en": "(of) Sirius",
+            "ref": "53:49",
+            "verse": "وَأَنَّهُۥ هُوَ رَبُّ ٱلشِّعْرَىٰ",
+            "verseEn": "And that it is He who is the Lord of Sirius."
+          }
+        ]
+      },
+      {
+        "name": "أَشْيَاءُ يُقْسِمُ اللَّهُ بِهَا",
+        "nameEn": "Things Allah swears by in the Qur'an",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "وَالنَّازِعَاتِ",
+            "en": "By those who extract",
+            "ref": "79:1",
+            "verse": "وَٱلنَّـٰزِعَـٰتِ غَرْقًۭا",
+            "verseEn": "By those [angels] who extract with violence"
+          },
+          {
+            "ar": "وَلَيَالٍ",
+            "en": "And the nights",
+            "ref": "89:2",
+            "verse": "وَلَيَالٍ عَشْرٍۢ",
+            "verseEn": "And [by] ten nights"
+          },
+          {
+            "ar": "وَالشَّفْعِ",
+            "en": "And the even",
+            "ref": "89:3",
+            "verse": "وَٱلشَّفْعِ وَٱلْوَتْرِ",
+            "verseEn": "And [by] the even [number] and the odd"
+          },
+          {
+            "ar": "وَالسَّابِحَاتِ",
+            "en": "And those who glide",
+            "ref": "79:3",
+            "verse": "وَٱلسَّـٰبِحَـٰتِ سَبْحًۭا",
+            "verseEn": "And [by] those who glide [as if] swimming"
+          }
+        ]
+      },
+      {
+        "name": "أَفْعَالُ الْقَتْلِ وَالْإِمَاتَةِ",
+        "nameEn": "Verbs of killing and causing death mentioned in the Qur'an",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "يَقْتُلْ",
+            "en": "kills",
+            "ref": "4:93",
+            "verse": "وَمَن يَقْتُلْ مُؤْمِنًۭا مُّتَعَمِّدًۭا فَجَزَآؤُهُۥ جَهَنَّمُ خَـٰلِدًۭا فِيهَا وَغَضِبَ ٱللَّهُ عَلَيْهِ وَلَعَنَهُۥ وَأَعَدَّ لَهُۥ عَذَابًا عَظِيمًۭا",
+            "verseEn": "But whoever kills a believer intentionally - his recompense is Hell, wherein he will abide eternally, and Allāh has become angry with him and has cursed him and has prepared for him a great punishment."
+          },
+          {
+            "ar": "فَاذْبَحُوهَا",
+            "en": "So they slaughtered it",
+            "ref": "2:71",
+            "verse": "قَالَ إِنَّهُۥ يَقُولُ إِنَّهَا بَقَرَةٌۭ لَّا ذَلُولٌۭ تُثِيرُ ٱلْأَرْضَ وَلَا تَسْقِى ٱلْحَرْثَ مُسَلَّمَةٌۭ لَّا شِيَةَ فِيهَا ۚ قَالُوا۟ ٱلْـَٔـٰنَ جِئْتَ بِٱلْحَقِّ ۚ فَذَبَحُوهَا وَمَا كَادُوا۟ يَفْعَلُونَ",
+            "verseEn": "He said, \"He says, 'It is a cow neither trained to plow the earth nor to irrigate the field, one free from fault with no spot upon her.'\" They said, \"Now you have come with the truth.\" So they slaughtered her, but they could hardly do it."
+          },
+          {
+            "ar": "لَأَرْجُمَنَّكَ",
+            "en": "surely, I will stone you",
+            "ref": "19:46",
+            "verse": "قَالَ أَرَاغِبٌ أَنتَ عَنْ ءَالِهَتِى يَـٰٓإِبْرَٰهِيمُ ۖ لَئِن لَّمْ تَنتَهِ لَأَرْجُمَنَّكَ ۖ وَٱهْجُرْنِى مَلِيًّۭا",
+            "verseEn": "[His father] said, \"Have you no desire for my gods, O Abraham? If you do not desist, I will surely stone you, so avoid me a prolonged time.\""
+          },
+          {
+            "ar": "أَمَاتَهُ",
+            "en": "He causes him to die",
+            "ref": "80:21",
+            "verse": "ثُمَّ أَمَاتَهُۥ فَأَقْبَرَهُۥ",
+            "verseEn": "Then He causes his death and provides a grave for him."
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "خوف",
+    "display": "خَوْف",
+    "hint": "An emotion felt when facing danger or uncertainty",
+    "verseRef": "2:38",
+    "arabicVerse": "قُلْنَا ٱهْبِطُوا۟ مِنْهَا جَمِيعًۭا ۖ فَإِمَّا يَأْتِيَنَّكُم مِّنِّى هُدًۭى فَمَن تَبِعَ هُدَاىَ فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+    "verse": "2:38 - We said, \"Go down from it, all of you. And when guidance comes to you from Me, whoever follows My guidance - there will be no fear concerning them, nor will they grieve."
+  }
+}

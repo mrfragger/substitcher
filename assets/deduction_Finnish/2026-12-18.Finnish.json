@@ -1,0 +1,61 @@
+{
+  "title": "Julkisen uskollisuuden taustalla oleva kuilu",
+  "intro": "Olet astunut yhteisöön, jossa julkinen uskollisuus voi kätkeä jakautuneen sydämen. Suunnitellusta palvontapaikasta tulee eripuran keskus, ja Sanansaattajan suora haaste paljastaa kuilun ulkonäön ja aikomusten välillä. Seuraa vihjeitä tunnistaaksesi hymyjen takana olevan kollektiivin.",
+  "clues": [
+    "Liityimme ulkoisesti uskovien joukkoon, mutta pysyimme sisäisesti jakautuneina.",
+    "Väitimme uskollisuutta kielellämme, vaikka syvempi aikomuksemme oli ristiriidassa noiden sanojen kanssa.",
+    "Kysyimme, miksi varallisuuttamme ja lapsiamme ei uhrattu Allahin tiellä, paljastaen motiivin uskollisuutemme takana.",
+    "Perustimme moskeijan rapistuvaa ja jakautunutta tilaa varten ja pyrimme muuttamaan jumalanpalveluksen hajaannuksen lähteeksi.",
+    "Kun Sanansaattaja kielsi meitä ottamasta moskeijaa palvontapaikkanamme, meitä käskettiin odottamaan.",
+    "Me olemme tekopyhiä: suumme puhuvat sitä, minkä sydämemme kieltää, mutta Allah tietää salaisuudet, jotka me kätkemme."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Tekopyhät",
+        "Faaraon taikurit",
+        "Norsun kansa",
+        "Luolan seuralaiset",
+        "Thamudin kansa"
+      ],
+      "answer": "Tekopyhät"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Muslimien keskuuteen kylvätään eripuraa rapistuneen moskeijan kautta",
+        "Sauvojen ja köysien heittäminen hallitsijan hovin edessä",
+        "Luolaan astuminen paetakseen uhanalaista kaupunkia",
+        "Marssi armeijan kanssa, johon kuului norsuja ja lintuja",
+        "Veneen rakentaminen yhden jumalallisen ohjeen mukaan"
+      ],
+      "answer": "Muslimien keskuuteen kylvätään eripuraa rapistuneen moskeijan kautta"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Noan arkki",
+        "Moskeija Derepair (Masjid al-Dirar)",
+        "Bilqisin valtaistuin",
+        "Seitsemän nukkujan luola",
+        "Iramin pylväs"
+      ],
+      "answer": "Moskeija Derepair (Masjid al-Dirar)"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Allah mitätöi heidän syntinsä, kun he juonittelivat uskovia vastaan",
+        "He nukkuivat vuosisatoja luolassa",
+        "Suuri kala nielaisi heidät",
+        "Enkeli nosti ja kukisti heidän kaupunkinsa",
+        "Heidät vietiin turvallisesti läpi suuren tulvan"
+      ],
+      "answer": "Allah mitätöi heidän syntinsä, kun he juonittelivat uskovia vastaan"
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

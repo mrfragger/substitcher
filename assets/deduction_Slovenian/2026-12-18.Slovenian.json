@@ -1,0 +1,61 @@
+{
+  "title": "Razkol za javno zvestobo",
+  "intro": "Vstopili ste v skupnost, kjer lahko javna zvestoba prikrije razdeljeno srce. Načrtovano mesto čaščenja postane središče nesoglasij, neposreden izziv Glasnika pa razkrije vrzel med videzom in nameni. Sledite namigom, da prepoznate kolektiv, ki se skriva za nasmehi.",
+  "clues": [
+    "Navzven smo se pridružili vernikom, medtem ko smo znotraj ostali razdeljeni.",
+    "Z jezikom smo trdili, da smo zvesto, čeprav so naši globlji nameni tem besedam nasprotovali.",
+    "Spraševali smo se, zakaj naše bogastvo in otroci niso bili žrtvovani na Alahovi poti, kar je razkrilo motiv naše izpovedne zvestobe.",
+    "Mošejo smo ustanovili zaradi propadanja in razdora, saj smo želeli čaščenje spremeniti v vir neenotnosti.",
+    "Ko nam je Poslanec prepovedal, da bi to mošejo uporabili kot prostor za čaščenje, so nam rekli, naj počakamo.",
+    "Mi smo hinavci: naša usta govorijo tisto, kar naša srca zanikajo, medtem ko Allah pozna skrivnosti, ki jih skrivamo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Hipociti",
+        "Faraonovi čarovniki",
+        "Ljudje slona",
+        "Spremljevalci jame",
+        "Ljudje iz Thamuda"
+      ],
+      "answer": "Hipociti"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "Sejanje razdora med muslimani z mošejo v slabem stanju",
+        "Metanje palic in vrvi pred vladarjevim dvorom",
+        "Vstop v jamo, da bi pobegnil iz ogroženega mesta",
+        "Korakajoč z vojsko, ki je vključevala slone in ptice",
+        "Gradnja čolna po enem božjem navodilu"
+      ],
+      "answer": "Sejanje razdora med muslimani z mošejo v slabem stanju"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Nuhova skrinja",
+        "Mošeja v razpadu (Masjid al-Dirar)",
+        "Bilkisov prestol",
+        "Jama sedmih spečih",
+        "Iramov steber"
+      ],
+      "answer": "Mošeja v razpadu (Masjid al-Dirar)"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Allah je razveljavil njihove grehe, ko so kovali zaroto proti vernikom",
+        "Stoletja so spali v jami",
+        "Pogoltnila jih je velika riba",
+        "Njihovo mesto je dvignil in prevrnil angel",
+        "Varno so jih prenesli skozi veliko poplavo"
+      ],
+      "answer": "Allah je razveljavil njihove grehe, ko so kovali zaroto proti vernikom"
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

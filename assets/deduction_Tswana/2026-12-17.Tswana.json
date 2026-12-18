@@ -1,0 +1,61 @@
+{
+  "title": "Lentswe le le tswang kwa ntle ga toropo",
+  "intro": "Mo motseng o o neng o gana barongwa ba one, moya o le mongwe o ne wa taboga go tswa kwa ntlheng e e kgakala thata go ya go araba pitso. Tumelo ya setshwantsho seno e ne ya dira gore ba felele ka tsela e e botlhoko, mme keletso ya bone ya bofelo e ne ya senola pelo e e tletseng kutlwelobotlhoko mo go ba ba neng ba ba direla phoso.",
+  "clues": [
+    "Ke ne ke nna mo motseng o go neng go romelwa barongwa kwa go one, mme ke ne ke sa tswe mo gare ga motse.",
+    "Fa ke utlwa pitso ya barongwa, ke ne ka tla ke taboga go tswa kwa ntlheng e e kgakala thata go tla go ba ema nokeng.",
+    "Ke ne ka raya batho ba me ka re: 'Latela ba ba sa kopeng tuelo mo go lona, ​​le ba ba kaetsweng sentle.'",
+    "Batho ba me ga ba a ka ba reetsa, mme ba ntlhanogela ka bobaba.",
+    "Fa ke ntse ke swa, ke ne ka bolelelwa gore ke tsene mo Paradaiseng, mme ke ne ka bona tlotlo e Morena wa me a neng a e nneile.",
+    "Ke ne ke eletsa e kete batho ba me ba ka itse ka fa Morena wa me a ntshwaretseng ka teng mme a mpeya mo gare ga ba ba tlotlegang."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Modumedi go tswa mo Lelapeng la ga Faro",
+        "Usaire",
+        "Luqman yo o Botlhale",
+        "Monna yo o tswang kwa Karolo e e Kgakala Thata ya Toropo",
+        "Moporofeti Yunus"
+      ],
+      "answer": "Monna yo o tswang kwa Karolo e e Kgakala Thata ya Toropo"
+    },
+    "trial": {
+      "label": "Teko/Tiragalo",
+      "options": [
+        "Go lebana le mmusi yo o gatelelang",
+        "Go aga araka",
+        "Go latlhelwa mo molelong",
+        "A bitsa batho ba gagwe gore ba latele barongwa .",
+        "Go mediwa ke tlhapi e kgolo"
+      ],
+      "answer": "A bitsa batho ba gagwe gore ba latele barongwa ."
+    },
+    "location": {
+      "label": "Elemente ya Botlhokwa",
+      "options": [
+        "Sediba sa mosima",
+        "Tshingwana ya banna ba babedi",
+        "Thaba ya Tur",
+        "Mokgatšha wa Tuwa",
+        "Karolo e e kgakala thata ya toropo"
+      ],
+      "answer": "Karolo e e kgakala thata ya toropo"
+    },
+    "outcome": {
+      "label": "Botso",
+      "options": [
+        "O ne a newa bogosi",
+        "O pholositswe mo molelong",
+        "A tsena mo Paradaiseng mme a eletsa e kete batho ba gagwe ba ka itse",
+        "O tlhokafetse mo morwaleleng",
+        "O ne a tlhatlosediwa kwa magodimong"
+      ],
+      "answer": "A tsena mo Paradaiseng mme a eletsa e kete batho ba gagwe ba ka itse"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

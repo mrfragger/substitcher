@@ -1,0 +1,61 @@
+{
+  "title": "La Voĉo el la Periferia",
+  "intro": "En urbo kiu malakceptis siajn mesaĝistojn, unu animo kuris de la plej fora rando por respondi al la voko. La fido de ĉi tiu figuro kondukis al tragika fino, sed ilia fina deziro rivelis koron plenan de kompato por tiuj, kiuj maljuste traktis ilin.",
+  "clues": [
+    "Mi loĝis en urbo, kien oni sendis mesaĝistojn, sed mi ne estis el la urbocentro.",
+    "Kiam mi aŭdis la vokon de la mesaĝistoj, mi venis kurante de la plej fora fino por subteni ilin.",
+    "Mi diris al mia popolo: \"Sekvu tiujn, kiuj ne postulas de vi rekompencon kaj estas ĝuste gvidataj.\"",
+    "Mia popolo ne aŭskultis, kaj ili turnis sin kontraŭ mi kun malamikeco.",
+    "Kiam mi mortis, oni diris al mi eniri Paradizon, kaj mi vidis la honoron, kiun mia Sinjoro donis al mi.",
+    "Mi deziris, ke mia popolo sciu, kiel mia Sinjoro pardonis min kaj metis min inter la honoratajn."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kiu Mi Estas?",
+      "options": [
+        "La Kredanto el la Familio de Faraono",
+        "Uzair",
+        "Luqman la Saĝa",
+        "La Viro de la Plej Fora Parto de la Urbo",
+        "Profeto Junus"
+      ],
+      "answer": "La Viro de la Plej Fora Parto de la Urbo"
+    },
+    "trial": {
+      "label": "Testo/Okazaĵo",
+      "options": [
+        "Alfrontante tiranan reganton",
+        "Konstruante arkeon",
+        "Esti ĵetita en fajron",
+        "Vokante sian popolon sekvi la mesaĝistojn",
+        "Estante englutita de granda fiŝo"
+      ],
+      "answer": "Vokante sian popolon sekvi la mesaĝistojn"
+    },
+    "location": {
+      "label": "Ŝlosila Elemento",
+      "options": [
+        "La puto de la fosaĵo",
+        "La ĝardeno de du viroj",
+        "La monto de Tur",
+        "La valo de Tuwa",
+        "La plej fora parto de la urbo"
+      ],
+      "answer": "La plej fora parto de la urbo"
+    },
+    "outcome": {
+      "label": "Rezulto",
+      "options": [
+        "Ricevis regnon",
+        "Estis savita de la fajro",
+        "Eniris Paradizon kaj deziris, ke lia popolo sciu",
+        "Mortis en la inundo",
+        "Estis prenita supren al la ĉielo"
+      ],
+      "answer": "Eniris Paradizon kaj deziris, ke lia popolo sciu"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

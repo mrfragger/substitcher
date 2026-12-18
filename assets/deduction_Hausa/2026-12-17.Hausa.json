@@ -1,0 +1,61 @@
+{
+  "title": "Muryar Daga Waje",
+  "intro": "A cikin birnin da ya ƙi manzanninsa, rai ɗaya ya yi gudu daga gefen da ke nesa don amsa kiran. Imani na wannan mutumin ya kai ga ƙarshensa mai ban tausayi, amma burinsu na ƙarshe ya nuna zuciya cike da tausayi ga waɗanda suka zalunce su.",
+  "clues": [
+    "Na zauna a birnin da ake aika manzanni, amma ban fito daga tsakiyar birnin ba.",
+    "Da na ji kiran manzannin, sai na fito da gudu daga nesa don in tallafa musu.",
+    "Na ce wa mutanena, 'Ku bi waɗanda ba sa neman lada daga gare ku, kuma waɗanda suka shiryar da gaskiya.'",
+    "Mutanena ba su saurara ba, sai suka juya mini baya da ƙiyayya.",
+    "Da na mutu, sai aka ce in shiga Aljanna, sai na ga girman da Ubangijina ya ba ni.",
+    "Ina fatan mutanena za su san yadda Ubangijina ya gafarta mini kuma ya sanya ni cikin waɗanda aka girmama."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wanene Ni?",
+      "options": [
+        "Mumini daga Iyalan Fir'auna",
+        "Uzair",
+        "Lukman Mai Hikima",
+        "Mutumin Da Ya Fi Nisa Daga Cikin Garin",
+        "Annabi Yunus"
+      ],
+      "answer": "Mutumin Da Ya Fi Nisa Daga Cikin Garin"
+    },
+    "trial": {
+      "label": "Gwaji/Taron",
+      "options": [
+        "Fuskantar azzalumi mai mulki",
+        "Gina jirgin ruwa",
+        "Ana jefa shi cikin wuta",
+        "Kiran mutanensa su bi manzanni",
+        "Babban kifi ya haɗiye shi"
+      ],
+      "answer": "Kiran mutanensa su bi manzanni"
+    },
+    "location": {
+      "label": "Babban Sinadari",
+      "options": [
+        "Rijiyar ramin",
+        "Lambun mutane biyu",
+        "Dutsen Tur",
+        "Kwarin Tuwa",
+        "Mafi nisa na birnin"
+      ],
+      "answer": "Mafi nisa na birnin"
+    },
+    "outcome": {
+      "label": "Sakamako",
+      "options": [
+        "An ba shi mulki",
+        "An ceto shi daga wuta",
+        "Shiga Aljanna kuma yana fatan mutanensa sun sani",
+        "Ya mutu a ambaliyar ruwa",
+        "An ɗauke shi zuwa sama"
+      ],
+      "answer": "Shiga Aljanna kuma yana fatan mutanensa sun sani"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

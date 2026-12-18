@@ -1,0 +1,61 @@
+{
+  "title": "A Voz das Aforas",
+  "intro": "Nunha cidade que rexeitou os seus mensaxeiros, unha alma correu dende o extremo máis afastado para responder á chamada. A fe desta figura levouna a un final tráxico, pero o seu último desexo revelou un corazón cheo de compaixón por aqueles que a prexudicaron.",
+  "clues": [
+    "Vivía nunha cidade onde se enviaban mensaxeiros, pero non era do centro da cidade.",
+    "Cando oín a chamada dos mensaxeiros, vin correndo dende o extremo máis afastado para axudalos.",
+    "Díxenlle ao meu pobo: \"Seguide a aqueles que non vos piden recompensa e que son guiados correctamente\".",
+    "O meu pobo non escoitou e volvéronse contra min con hostilidade.",
+    "Ao morrer, dixéronme que entrase no Paraíso, e vin a honra que o meu Señor me dera.",
+    "Oxalá o meu pobo soubese como o meu Señor me perdoou e me colocou entre os honrados."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quen son eu?",
+      "options": [
+        "O crente da familia do faraón",
+        "Uzair",
+        "Luqman o Sabio",
+        "O home da parte máis afastada da cidade",
+        "Profeta Yunus"
+      ],
+      "answer": "O home da parte máis afastada da cidade"
+    },
+    "trial": {
+      "label": "Proba/Evento",
+      "options": [
+        "Enfrontarse a un gobernante tirano",
+        "Construíndo unha arca",
+        "Ser lanzado a un lume",
+        "Chamando ao seu pobo a seguir os mensaxeiros",
+        "Ser tragado por un peixe grande"
+      ],
+      "answer": "Chamando ao seu pobo a seguir os mensaxeiros"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "O pozo do pozo",
+        "O xardín de dous homes",
+        "O monte de Tur",
+        "O val de Tuwa",
+        "A parte máis afastada da cidade"
+      ],
+      "answer": "A parte máis afastada da cidade"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Déronlle un reino",
+        "Salvouse do incendio",
+        "Entrou no Paraíso e desexou que o seu pobo soubese",
+        "Morreu na inundación",
+        "Foi levado aos ceos"
+      ],
+      "answer": "Entrou no Paraíso e desexou que o seu pobo soubese"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

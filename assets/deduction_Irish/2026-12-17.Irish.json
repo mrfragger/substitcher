@@ -1,0 +1,61 @@
+{
+  "title": "An Guth ó na hImeall",
+  "intro": "I gcathair a dhiúltaigh dá teachtairí, rith anam amháin ón imeall is faide chun an glao a fhreagairt. Mar thoradh ar chreideamh an fhigiúir seo, tháinig deireadh tragóideach, ach léirigh a mian deiridh croí lán trua dóibh siúd a rinne éagóir orthu.",
+  "clues": [
+    "Bhí cónaí orm i gcathair inar cuireadh teachtairí, ach ní raibh mé ó lár na cathrach.",
+    "Nuair a chuala mé glaoch na dteachtóirí, tháinig mé ag rith ón gceann is faide i gcéin chun tacú leo.",
+    "Dúirt mé le mo mhuintir, ‘Leanaigí iad siúd nach n-iarrann luach saothair oraibh, agus a bhfuil an treoir cheart acu.’",
+    "Níor éist mo mhuintir, agus chas siad i mo choinne le naimhdeas.",
+    "Agus mé ag fáil bháis, dúradh liom dul isteach i bParthas, agus chonaic mé an onóir a thug mo Thiarna dom.",
+    "Is mian liom go mbeadh a fhios ag mo mhuintir conas a mhaith mo Thiarna dom agus gur chuir sé mé i measc na ndaoine onóracha."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "An Creidmheach ó Theaghlach Pharao",
+        "Uzair",
+        "Luqman an Críonna",
+        "An Fear ón gCeann is Fada den Chathair",
+        "Fáidh Yunus"
+      ],
+      "answer": "An Fear ón gCeann is Fada den Chathair"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Ag tabhairt aghaidh ar rialóir tíoránach",
+        "Ag tógáil áirce",
+        "Á chaitheamh isteach sa tine",
+        "Ag glaoch ar a mhuintir na teachtairí a leanúint",
+        "Á shlogadh ag iasc mór"
+      ],
+      "answer": "Ag glaoch ar a mhuintir na teachtairí a leanúint"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "Tobar an phoill",
+        "Gairdín beirt fhear",
+        "Sliabh na dTúr",
+        "Gleann Tuwa",
+        "An chuid is faide den chathair"
+      ],
+      "answer": "An chuid is faide den chathair"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Tugadh ríocht dó",
+        "Sábháladh ón tine é",
+        "Chuaigh sé isteach i bParthas agus ba mhian leis go mbeadh a fhios ag a mhuintir",
+        "Fuair ​​bás sa tuile",
+        "Tógadh suas go dtí na flaithis"
+      ],
+      "answer": "Chuaigh sé isteach i bParthas agus ba mhian leis go mbeadh a fhios ag a mhuintir"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

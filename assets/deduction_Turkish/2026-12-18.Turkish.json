@@ -1,0 +1,61 @@
+{
+  "title": "Kamuoyu Bağlılığının Ardındaki Ayrılık",
+  "intro": "Görünüşte sadakatin, bölünmüş bir kalbi gizleyebildiği bir topluluğa girdiniz. Planlı bir ibadet yeri, anlaşmazlık merkezine dönüşüyor ve Elçi'den gelen doğrudan bir meydan okuma, görünüşler ve niyetler arasındaki uçurumu ortaya koyuyor. Gülümsemelerin ardındaki topluluğu belirlemek için ipuçlarını takip edin.",
+  "clues": [
+    "Dışarıdan inananlara katıldık, ancak içten içe bölünmüş kaldık.",
+    "Sözlerimizle sadakatimizi ilan ettik, oysa içten gelen niyetimiz bu sözlerle tam tersini gösteriyordu.",
+    "Bizler, Allah yolunda neden mal varlığımızın ve çocuklarımızın kurban edilmediğini sorgulayarak, ilan ettiğimiz bağlılığın ardındaki amacı ortaya koymaya çalıştık.",
+    "Biz, ibadeti ayrılık ve bölünme kaynağı haline getirmek amacıyla, yıkım ve bölünme için bir cami kurduk.",
+    "Peygamberimiz o camiyi ibadet yeri olarak kullanmamızı yasakladığında, beklememiz söylendi.",
+    "Bizler münafıklarız: Ağzımızla söylediğimiz şeyleri kalbimizle inkar ediyoruz, oysa Allah gizlediğimiz sırları biliyor."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Hipositler",
+        "Firavun'un Büyücüleri",
+        "Fil Halkı",
+        "Mağara Yoldaşları",
+        "Thamud Halkı"
+      ],
+      "answer": "Hipositler"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "Bakımsız bir cami aracılığıyla Müslümanlar arasında bölünme yaratmak.",
+        "Hükümdarın sarayında sopa ve ip atma töreni",
+        "Tehdit altındaki şehirden kaçmak için bir mağaraya girmek.",
+        "Filler ve kuşların da bulunduğu bir orduyla birlikte yürüyüş",
+        "İlahi bir talimat doğrultusunda tekne inşa etmek"
+      ],
+      "answer": "Bakımsız bir cami aracılığıyla Müslümanlar arasında bölünme yaratmak."
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Nuh'un Gemisi",
+        "Harap Cami (Mescid-i Dirar)",
+        "Bilqis'in Tahtı",
+        "Yedi Uyuyanların Mağarası",
+        "İram Sütunu"
+      ],
+      "answer": "Harap Cami (Mescid-i Dirar)"
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Allah, müminlere karşı komplo kurdukları için onların günahlarını sildi.",
+        "Yüzyıllarca bir mağaranın içinde uyudular.",
+        "Onlar büyük bir balık tarafından yutuldular.",
+        "Şehirleri bir melek tarafından kaldırılıp alt üst edildi.",
+        "Büyük Tufan'dan sağ salim kurtuldular."
+      ],
+      "answer": "Allah, müminlere karşı komplo kurdukları için onların günahlarını sildi."
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

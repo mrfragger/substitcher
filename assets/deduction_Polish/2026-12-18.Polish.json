@@ -1,0 +1,61 @@
+{
+  "title": "Podział w lojalności publicznej",
+  "intro": "Wkroczyłeś do społeczności, w której publiczna lojalność może skrywać podzielone serce. Zaplanowane miejsce kultu staje się centrum niezgody, a bezpośrednie wyzwanie ze strony Posłańca obnaża przepaść między pozorami a intencjami. Podążaj za wskazówkami, aby zidentyfikować zbiorowość kryjącą się za uśmiechami.",
+  "clues": [
+    "Zewnętrznie zjednoczyliśmy się z wierzącymi, choć wewnętrznie pozostaliśmy podzieleni.",
+    "Twierdziliśmy lojalność otwarcie, choć nasze głębsze intencje przeczyły tym słowom.",
+    "Zadaliśmy sobie pytanie, dlaczego nasz majątek i dzieci nie zostały złożone w ofierze na rzecz Allaha, ujawniając w ten sposób motywy stojące za naszą deklarowaną lojalnością.",
+    "Założyliśmy meczet, który ma być zniszczony i powodować podziały, starając się przekształcić kult w źródło niezgody.",
+    "Kiedy Posłaniec zabronił nam korzystania z meczetu jako miejsca kultu, kazano nam czekać.",
+    "Jesteśmy hipokrytami: nasze usta mówią to, czego zaprzecza nasze serce, podczas gdy Bóg zna tajemnice, które ukrywamy."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Hipocici",
+        "Magowie Faraona",
+        "Ludzie Słonia",
+        "Towarzysze jaskini",
+        "Ludzie z Thamud"
+      ],
+      "answer": "Hipocici"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Podsycanie podziałów wśród muzułmanów poprzez budowę zniszczonego meczetu",
+        "Odlewanie lasek i lin przed dworem władcy",
+        "Wejście do jaskini, aby uciec z zagrożonego miasta",
+        "Maszerując z armią, w której były słonie i ptaki",
+        "Budowanie łodzi według jednego boskiego polecenia"
+      ],
+      "answer": "Podsycanie podziałów wśród muzułmanów poprzez budowę zniszczonego meczetu"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Arka Noego",
+        "Meczet Zniszczenia (Masjid al-Dirar)",
+        "Tron Bilqis",
+        "Jaskinia Siedmiu Śpiących",
+        "Kolumna Iramu"
+      ],
+      "answer": "Meczet Zniszczenia (Masjid al-Dirar)"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Bóg zmazał ich grzechy, ponieważ spiskowali przeciwko wierzącym",
+        "Spali przez stulecia w jaskini",
+        "Zostali połknięci przez wielką rybę",
+        "Ich miasto zostało podniesione i przewrócone przez anioła",
+        "Przeszli bezpiecznie przez Wielką Powodzię"
+      ],
+      "answer": "Bóg zmazał ich grzechy, ponieważ spiskowali przeciwko wierzącym"
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

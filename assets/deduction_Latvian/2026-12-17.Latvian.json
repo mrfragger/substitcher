@@ -1,0 +1,61 @@
+{
+  "title": "Balss no nomalēm",
+  "intro": "Pilsētā, kas noraidīja savus vēstnešus, viena dvēsele steidzās no tālākās malas, lai atbildētu uz aicinājumu. Šīs figūras ticība noveda pie traģiskām beigām, taču viņu pēdējā vēlēšanās atklāja sirdi, kas bija pilna līdzjūtības pret tiem, kas viņiem nodarīja pāri.",
+  "clues": [
+    "Es dzīvoju pilsētā, kur tika sūtīti vēstneši, bet es nebiju no pilsētas centra.",
+    "Kad es dzirdēju vēstnešu saucienu, es skrēju no tālākā gala, lai viņus atbalstītu.",
+    "Es teicu saviem ļaudīm: “Sekojiet tiem, kas no jums neprasa atlīdzību un kas ir pareizi vadīti.”",
+    "Mani ļaudis neklausīja un naidīgi vērsās pret mani.",
+    "Kad es miru, man lika ieiet Paradīzē, un es redzēju godu, ko mans Kungs man bija devis.",
+    "Es vēlējos, lai mani ļaudis zinātu, kā mans Kungs man piedeva un iecēla mani godājamo vidū."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Ticīgais no faraona ģimenes",
+        "Uzairs",
+        "Gudrais Lukmans",
+        "Vīrietis no pilsētas tālākās daļas",
+        "Pravietis Junuss"
+      ],
+      "answer": "Vīrietis no pilsētas tālākās daļas"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Sastopoties ar tirāna valdnieku",
+        "Šķirsta būvēšana",
+        "Tiekot iemests ugunī",
+        "Aicinot savu tautu sekot vēstnešiem",
+        "Lielas zivs norīšana"
+      ],
+      "answer": "Aicinot savu tautu sekot vēstnešiem"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Bedres aka",
+        "Divu vīru dārzs",
+        "Tūras kalns",
+        "Tuvas ieleja",
+        "Pilsētas tālākā daļa"
+      ],
+      "answer": "Pilsētas tālākā daļa"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Tika piešķirta valstība",
+        "Tika izglābts no ugunsgrēka",
+        "Iegāja Paradīzē un vēlējās, lai viņa ļaudis to zinātu",
+        "Gāja bojā plūdos",
+        "Tika pacelts debesīs"
+      ],
+      "answer": "Iegāja Paradīzē un vēlējās, lai viņa ļaudis to zinātu"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

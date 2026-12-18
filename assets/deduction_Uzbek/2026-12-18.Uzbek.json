@@ -1,0 +1,61 @@
+{
+  "title": "Xalq sadoqatining orqasidagi bo'linish",
+  "intro": "Siz jamoatchilik sadoqatining bo'lingan qalbni yashirishi mumkin bo'lgan jamoaga kirdingiz. Rejalashtirilgan ibodat joyi nizolar markaziga aylanadi va Payg'ambarning to'g'ridan-to'g'ri chaqirig'i tashqi ko'rinish va niyatlar o'rtasidagi tafovutni ochib beradi. Tabassumlar ortidagi jamoani aniqlash uchun ishoralarga amal qiling.",
+  "clues": [
+    "Biz ichimizda bo'linib ketgan holda, tashqi ko'rinishda imonlilarga qo'shildik.",
+    "Bizning chuqur niyatimiz bu so'zlarga zid bo'lsa ham, biz tilimiz bilan sadoqatni da'vo qildik.",
+    "Biz nega mol-mulkimiz va farzandlarimiz Alloh yo'lida qurbon qilinmaganiga shubha qildik va sadoqatimizni e'lon qilish ortidagi sababni ochib berdik.",
+    "Biz ibodatni birliksizlik manbaiga aylantirishga intilib, buzilish va bo'linish uchun masjid qurdik.",
+    "Payg'ambarimiz bizga o'sha masjidni ibodatxona sifatida qabul qilishni taqiqlaganlarida, bizga kutish buyurildi.",
+    "Biz munofiqlarmiz: og'zimiz qalbimiz inkor etgan narsani aytadi, Alloh esa biz yashirgan sirlarni biladi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Gipositlar",
+        "Fir'avnning sehrgarlari",
+        "Fil xalqi",
+        "G'or egalari",
+        "Samud qavmi"
+      ],
+      "answer": "Gipositlar"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Vayron bo'lgan masjid orqali musulmonlar o'rtasida bo'linish qo'zg'atish",
+        "Hukmdor saroyi oldida tayoq va arqonlarni tashlash",
+        "Xavf ostida qolgan shahardan qochish uchun g'orga kirish",
+        "Fillar va qushlardan iborat qo'shin bilan yurish",
+        "Ilohiy ko'rsatmaga muvofiq qayiq qurish"
+      ],
+      "answer": "Vayron bo'lgan masjid orqali musulmonlar o'rtasida bo'linish qo'zg'atish"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Nuhning kemasi",
+        "Vayrona masjidi (Masjid al-Diror)",
+        "Bilqis taxti",
+        "Yetti uxlab yotganning g'ori",
+        "Iram ustuni"
+      ],
+      "answer": "Vayrona masjidi (Masjid al-Diror)"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Alloh mo'minlarga qarshi fitna uyushtirganliklari uchun ularning gunohlarini bekor qildi.",
+        "Ular asrlar davomida g'or ichida uxladilar",
+        "Ularni katta baliq yutib yubordi",
+        "Ularning shahri farishta tomonidan ko'tarilib, ag'darildi",
+        "Ular Buyuk To'fondan xavfsiz o'tib ketishdi"
+      ],
+      "answer": "Alloh mo'minlarga qarshi fitna uyushtirganliklari uchun ularning gunohlarini bekor qildi."
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

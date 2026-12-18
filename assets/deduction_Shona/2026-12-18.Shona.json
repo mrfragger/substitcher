@@ -1,0 +1,61 @@
+{
+  "title": "Kusawirirana kuripo pakati pekuvimbika kwevanhu",
+  "intro": "Wapinda munharaunda umo kuvimbika kwevanhu kunogona kuviga mwoyo wakakamurwa. Nzvimbo yakarongwa yekunamatira inova nzvimbo yekusawirirana, uye dambudziko rakananga kubva kuMutumwa rinoburitsa pachena musiyano uripo pakati pechitarisiko nezvinangwa. Tevedzera zviratidzo kuti uone boka riri shure kwekunyemwerera.",
+  "clues": [
+    "Takabatana nevatendi kunze tichiramba takapatsanurwa mukati.",
+    "Takataura kuti takavimbika nerurimi rwedu kunyangwe chinangwa chedu chakadzama chaipesana nemashoko iwayo.",
+    "Takabvunza kuti sei pfuma yedu nevana vedu zvisina kupiwa sechibayiro munzira yaAllah, zvichiratidza chikonzero chekuvimbika kwedu.",
+    "Takavaka musikiti wekugadzirisa nekuparadzanisa, tichiedza kushandura kunamata kuita chisanganiso.",
+    "Mutumwa paakatirambidza kutora musikiti iwoyo senzvimbo yekunamatira, takaudzwa kuti timirire.",
+    "Isu tiri vanyengeri: miromo yedu inotaura zvinorambwa nemoyo yedu, ukuwo Allah achiziva zvakavanzika zvatinoviga."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Vanyengeri",
+        "Varoyi vaFarao",
+        "Vanhu veNzou",
+        "Shamwari dzeBako",
+        "Vanhu veThamud"
+      ],
+      "answer": "Vanyengeri"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Kudyara kupatsanurana pakati pevaMuslim kuburikidza nemosque yakashata",
+        "Kukanda tsvimbo netambo pamberi pedare remutongi",
+        "Kupinda mubako kuti utize guta riri panjodzi",
+        "Kufamba neuto raisanganisira nzou neshiri",
+        "Kuvaka chikepe zvichienderana nemurairo mumwe chete waMwari"
+      ],
+      "answer": "Kudyara kupatsanurana pakati pevaMuslim kuburikidza nemusikiti wakashata"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Areka yaNuh",
+        "Iyo Mosque yekusagadzikana (Masjid al-Dirar)",
+        "Chigaro cheushe chaBilqis",
+        "Bako reVanomwe Vakarara",
+        "Shongwe yeIramu"
+      ],
+      "answer": "Iyo Mosque yekusagadzikana (Masjid al-Dirar)"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Allah akadzima zvivi zvavo sezvavaironga kurwisa vatendi",
+        "Vakarara kwemazana emakore mubako",
+        "Vakamedzwa nehove huru",
+        "Guta ravo rakasimudzwa rikaparadzwa nengirozi",
+        "Vakatakurwa zvakachengeteka panguva yeMafashamo Makuru"
+      ],
+      "answer": "Allah akadzima zvivi zvavo sezvavaironga kurwisa vatendi"
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

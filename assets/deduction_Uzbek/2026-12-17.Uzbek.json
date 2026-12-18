@@ -1,0 +1,61 @@
+{
+  "title": "Chet eldan kelgan ovoz",
+  "intro": "Xabarchilarini rad etgan shaharda bir jon chaqiriqqa javob berish uchun eng chekkadan yugurib keldi. Bu shaxsning imoni fojiali yakunga olib keldi, ammo ularning oxirgi istagi ularga zulm qilganlarga nisbatan mehr-shafqatga to'la qalbni ochib berdi.",
+  "clues": [
+    "Men xabarchilar yuboriladigan shaharda yashardim, lekin shahar markazidan emas edim.",
+    "Xabarchilarning chaqirig'ini eshitganimda, ularni qo'llab-quvvatlash uchun eng chekkadan yugurib keldim.",
+    "Men qavmimga: «Sizdan hech qanday mukofot so'ramaydigan va to'g'ri yo'ldan borganlarga ergashinglar», dedim.",
+    "Xalqim quloq solmadi, Ular menga qarshi dushmanlik bilan qaytdilar.",
+    "O'lganimda, menga Jannatga kirish buyurildi va men Parvardigorim menga bergan sharafni ko'rdim.",
+    "Qani endi qavmim Parvardigorim meni qanday kechirganini va meni qanday azizlar qatoriga qo'yganini bilsa edi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Fir'avn oilasidan bo'lgan mo'min",
+        "Uzair",
+        "Luqmoni donishmand",
+        "Shaharning eng chekka qismidan kelgan odam",
+        "Yunus payg'ambar"
+      ],
+      "answer": "Shaharning eng chekka qismidan kelgan odam"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Zolim hukmdorga qarshi turish",
+        "Kema qurish",
+        "Olovga tashlanmoqda",
+        "O'z xalqini elchilarga ergashishga chaqirmoqda",
+        "Katta baliq tomonidan yutib yuborilmoqda"
+      ],
+      "answer": "O'z xalqini elchilarga ergashishga chaqirmoqda"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Chuqurning qudug'i",
+        "Ikki kishining bog'i",
+        "Tur tog'i",
+        "Tuva vodiysi",
+        "Shaharning eng chekka qismi"
+      ],
+      "answer": "Shaharning eng chekka qismi"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Shohlik berildi",
+        "Yong'indan qutqarildi",
+        "Jannatga kirdi va qavmining bilishini istadi",
+        "To'fonda vafot etdi",
+        "Osmonga ko'tarildi"
+      ],
+      "answer": "Jannatga kirdi va qavmining bilishini istadi"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "La voix des périphéries",
+  "intro": "Dans une ville qui avait rejeté ses messagers, une âme s'est précipitée des confins pour répondre à l'appel. Sa foi l'a menée à une fin tragique, mais son dernier souhait a révélé un cœur plein de compassion pour ceux qui l'avaient lésée.",
+  "clues": [
+    "J'habitais dans une ville d'où l'on envoyait des messagers, mais je n'étais pas originaire du centre-ville.",
+    "Quand j'ai entendu l'appel des messagers, j'ai accouru depuis l'extrémité la plus reculée pour les soutenir.",
+    "J'ai dit à mon peuple : « Suivez ceux qui ne vous demandent aucune récompense et qui sont bien guidés. »",
+    "Mon peuple n'a pas écouté et s'est retourné contre moi avec hostilité.",
+    "Au moment de mourir, on m'a dit d'entrer au Paradis, et j'ai vu l'honneur que mon Seigneur m'avait accordé.",
+    "J'aurais souhaité que mon peuple sache comment mon Seigneur m'a pardonné et m'a placé parmi les honorés."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Le croyant de la famille du pharaon",
+        "Ouzaïre",
+        "Luqman le Sage",
+        "L'homme venu de la partie la plus reculée de la ville",
+        "Prophète Yunus"
+      ],
+      "answer": "L'homme venu de la partie la plus reculée de la ville"
+    },
+    "trial": {
+      "label": "Essai/Événement",
+      "options": [
+        "Affronter un dirigeant tyrannique",
+        "Construire une arche",
+        "Être jeté dans le feu",
+        "Il appelle son peuple à suivre les messagers",
+        "Être avalé par un gros poisson"
+      ],
+      "answer": "Il appelle son peuple à suivre les messagers"
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "Le puits de la fosse",
+        "Le jardin de deux hommes",
+        "La montagne de Tur",
+        "La vallée de Tuwa",
+        "La partie la plus éloignée de la ville"
+      ],
+      "answer": "La partie la plus éloignée de la ville"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "On lui a donné un royaume",
+        "A été sauvé de l'incendie",
+        "Il entra au Paradis et souhaita que son peuple le sache.",
+        "Mort dans l'inondation",
+        "A été emporté au ciel"
+      ],
+      "answer": "Il entra au Paradis et souhaita que son peuple le sache."
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

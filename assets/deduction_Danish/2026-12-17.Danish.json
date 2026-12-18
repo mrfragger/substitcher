@@ -1,0 +1,61 @@
+{
+  "title": "Stemmen fra udkanten",
+  "intro": "I en by, der afviste sine budbringere, løb én sjæl fra den yderste ende for at besvare kaldet. Denne skikkelses tro førte til en tragisk afslutning, men deres sidste ønske afslørede et hjerte fyldt med medfølelse for dem, der havde gjort dem uret.",
+  "clues": [
+    "Jeg boede i en by, hvor der blev sendt budbringere, men jeg var ikke fra byens centrum.",
+    "Da jeg hørte budbringernes kald, kom jeg løbende fra den fjerneste ende for at støtte dem.",
+    "Jeg sagde til mit folk: \"Følg dem, der ikke kræver løn af dig, og som er retledt.\"",
+    "Mit folk lyttede ikke, og de vendte sig imod mig med fjendtlighed.",
+    "Da jeg døde, fik jeg besked på at træde ind i Paradis, og jeg så den ære, min Herre havde givet mig.",
+    "Jeg ønskede, at mit folk kunne vide, hvordan min Herre tilgav mig og satte mig blandt de ærede."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Den troende fra Faraos familie",
+        "Uzair",
+        "Luqman den Vise",
+        "Manden fra den fjerneste del af byen",
+        "Profeten Yunus"
+      ],
+      "answer": "Manden fra den fjerneste del af byen"
+    },
+    "trial": {
+      "label": "Prøve/begivenhed",
+      "options": [
+        "Konfrontation med en tyrannisk hersker",
+        "At bygge en ark",
+        "At blive kastet i en ild",
+        "Kalder sit folk til at følge budbringerne",
+        "At blive slugt af en stor fisk"
+      ],
+      "answer": "Kalder sit folk til at følge budbringerne"
+    },
+    "location": {
+      "label": "Nøgleelement",
+      "options": [
+        "Brønden i gruben",
+        "To mænds have",
+        "Tur-bjerget",
+        "Tuwa-dalen",
+        "Den fjerneste del af byen"
+      ],
+      "answer": "Den fjerneste del af byen"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Fik givet et kongerige",
+        "Blev reddet fra branden",
+        "Gik ind i Paradis og ønskede, at hans folk vidste det",
+        "Døde i oversvømmelsen",
+        "Blev taget op til himlen"
+      ],
+      "answer": "Gik ind i Paradis og ønskede, at hans folk vidste det"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

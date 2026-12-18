@@ -1,0 +1,61 @@
+{
+  "title": "Zëri nga periferitë",
+  "intro": "Në një qytet që i hodhi poshtë lajmëtarët e tij, një shpirt vrapoi nga skaji më i largët për t'iu përgjigjur thirrjes. Besimi i kësaj figure çoi në një fund tragjik, por dëshira e tyre e fundit zbuloi një zemër plot dhembshuri për ata që i trajtuan padrejtësisht.",
+  "clues": [
+    "Jetoja në një qytet ku dërgoheshin lajmëtarë, por nuk isha nga qendra e qytetit.",
+    "Kur dëgjova thirrjen e lajmëtarëve, vrapova nga skaji më i largët për t'i mbështetur ata.",
+    "Unë u thashë popullit tim: “Ndiqni ata që nuk kërkojnë shpërblim prej jush dhe që janë në rrugë të drejtë.”",
+    "Populli im nuk më dëgjoi dhe u kthye kundër meje me armiqësi.",
+    "Ndërsa vdisja, më thanë të hyja në Parajsë dhe pashë nderin që më kishte dhënë Zoti im.",
+    "Do të doja që populli im të dinte se si më fali Zoti im dhe më vendosi midis të nderuarve."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kush jam unë?",
+      "options": [
+        "Besimtari nga Familja e Faraonit",
+        "Uzair",
+        "Lukmani i Urti",
+        "Burri nga pjesa më e largët e qytetit",
+        "Profeti Junus"
+      ],
+      "answer": "Burri nga pjesa më e largët e qytetit"
+    },
+    "trial": {
+      "label": "Provë/Ngjarje",
+      "options": [
+        "Përballja me një sundimtar tiran",
+        "Ndërtimi i një arke",
+        "Duke u hedhur në zjarr",
+        "Duke i thirrur njerëzit e tij që të ndjekin të dërguarit",
+        "Gëlltitja nga një peshk i madh"
+      ],
+      "answer": "Duke i thirrur njerëzit e tij që të ndjekin të dërguarit"
+    },
+    "location": {
+      "label": "Elementi kyç",
+      "options": [
+        "Pusi i gropës",
+        "Kopshti i dy burrave",
+        "Mali i Turit",
+        "Lugina e Tuwas",
+        "Pjesa më e largët e qytetit"
+      ],
+      "answer": "Pjesa më e largët e qytetit"
+    },
+    "outcome": {
+      "label": "Rezultati",
+      "options": [
+        "Iu dha një mbretëri",
+        "U shpëtua nga zjarri",
+        "Hyri në Parajsë dhe dëshiroi që populli i tij ta dinte",
+        "Vdiq në përmbytje",
+        "U ngrit lart në qiej"
+      ],
+      "answer": "Hyri në Parajsë dhe dëshiroi që populli i tij ta dinte"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

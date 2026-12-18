@@ -1,0 +1,61 @@
+{
+  "title": "Ku Hambana endzhaku ka Vutshembeki bya Mani na Mani",
+  "intro": "U nghene emugangeni lowu ku tshembeka ka le rivaleni ku nga fihlaka mbilu leyi avaneke. Ndhawu ya vugandzeri leyi kunguhatiweke yi hundzuka ntsindza wa ku nga twanani, naswona ntlhontlho lowu kongomeke lowu humaka eka Murhumiwa wu paluxa xivandla exikarhi ka swivumbeko ni swikongomelo. Landzelela swikombiso ku vona nhlengeletano leyi nga endzhaku ka ku n’wayitela.",
+  "clues": [
+    "Hi joyine vapfumeri ehandle hi ri karhi hi tshama hi avanile endzeni.",
+    "Hi vule leswaku ha tshembeka hi tindzimi ta hina hambileswi xikongomelo xa hina lexi dzikeke a xi kanetana ni marito wolawo.",
+    "Hi kanakanile leswaku ha yini rifuwo ra hina ni vana va hina swi nga endliwi gandzelo endleleni ya Allah, hi paluxa nsusumeto wa ku tshembeka ka hina loku tivulaka.",
+    "Hi simeke mosque ya ku onhaka ni ku avana, hi lava ku hundzula vugandzeri byi va xihlovo xa ku nga twanani.",
+    "Loko Murhumiwa a hi yirise ku teka mosque yoleyo tanihi ndhawu yo gandzela eka yona, hi byeriwe leswaku hi rindza.",
+    "Hi hina vakanganyisi: milomu ya hina yi vula leswi timbilu ta hina ti swi kanetaka, kasi Allah u tiva swihundla leswi hi swi tumbetaka."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Xana Ndzi mani?",
+      "options": [
+        "Vakanganyisi",
+        "Vaendli va masalamusi va Faro",
+        "Vanhu va Ndlopfu",
+        "Vaseketeri va Bako",
+        "Vanhu va le Thamud"
+      ],
+      "answer": "Vakanganyisi"
+    },
+    "trial": {
+      "label": "Xikambelo/Xiendlakalo",
+      "options": [
+        "Ku byala ku avana exikarhi ka Mamoslem hi ku tirhisa mosque ya ku onhaka",
+        "Ku hoxa tinhonga ni tintambhu emahlweni ka huvo ya mufumi",
+        "Ku nghena ebakweni leswaku u balekela doroba leri nga ekhombyeni",
+        "Ku macha ni vuthu leri a ri katsa tindlopfu ni swinyenyana",
+        "Ku aka xikepe hi ku ya hi xileriso xin’we xa Xikwembu"
+      ],
+      "answer": "Ku byala ku avana exikarhi ka Mamoslem hi ku tirhisa mosque ya ku onhaka"
+    },
+    "location": {
+      "label": "Xiphemu xa Nkoka",
+      "options": [
+        "Areka ya Nuh",
+        "Mosque ya ku onhaka (Masjid al-Dirar) .",
+        "Xiluvelo xa Bilqis",
+        "Bako ra Vatli va Nkombo",
+        "Nsika ya Iramu"
+      ],
+      "answer": "Mosque ya ku onhaka (Masjid al-Dirar) ."
+    },
+    "outcome": {
+      "label": "Mbuyelo",
+      "options": [
+        "Allah u herise swidyoho swa vona loko va ri karhi va endla rhengu ro lwisana ni vapfumeri",
+        "Va etlele ku ringana malembe-xidzana yo tala endzeni ka bako",
+        "Va mitiwe hi nhlampfi leyikulu",
+        "Muti wa vona wu tlakusiwile wu tlhela wu mbundzumuxiwa hi ntsumi",
+        "Va rhwariwe va hlayisekile eka Ndhambi Leyikulu"
+      ],
+      "answer": "Allah u herise swidyoho swa vona loko va ri karhi va endla rhengu ro lwisana ni vapfumeri"
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

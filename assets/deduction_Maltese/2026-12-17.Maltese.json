@@ -1,0 +1,61 @@
+{
+  "title": "Il-Vuċi mill-Periferiji",
+  "intro": "F’belt li ċaħdet il-messaġġiera tagħha, ruħ waħda ġriet mill-aktar tarf imbiegħed biex twieġeb is-sejħa. Il-fidi ta’ din il-figura wasslet għal tmiem traġiku, iżda x-xewqa finali tagħhom żvelat qalb mimlija kompassjoni għal dawk li għamlulha l-ħsara.",
+  "clues": [
+    "Għext f'belt fejn kienu jintbagħtu messaġġiera, imma ma kontx miċ-ċentru tal-belt.",
+    "Meta smajt is-sejħa tal-messaġġiera, ġejt niġri mill-aktar tarf imbiegħed biex nappoġġjahom.",
+    "Jiena għedt lill-poplu tiegħi, 'Segwu lil dawk li ma jitolbukx premju, u li huma ggwidati sew.'",
+    "Il-poplu tiegħi ma semax, u daru kontrija b’ostilità.",
+    "Hekk kif mitt, intqalli biex nidħol fil-Ġenna, u rajt l-unur li kien tani l-Mulej tiegħi.",
+    "Nixtieq li n-nies tiegħi jkunu jafu kif il-Mulej tiegħi ħafirli u poġġieni fost l-onorati."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "Il-Kredent mill-Familja tal-Fargħun",
+        "Użair",
+        "Luqman l-Għaref",
+        "Ir-Raġel mill-Aktar Parti 'l Bogħod tal-Belt",
+        "Il-Profeta Yunus"
+      ],
+      "answer": "Ir-Raġel mill-Aktar Parti 'l Bogħod tal-Belt"
+    },
+    "trial": {
+      "label": "Prova/Avveniment",
+      "options": [
+        "Konfrontazzjoni ma’ ħakkiem tirann",
+        "Il-bini ta’ arka",
+        "Li tintrema fin-nar",
+        "Jsejjaħ lin-nies tiegħu biex isegwu l-messaġġiera",
+        "Tinbela’ minn ħuta kbira"
+      ],
+      "answer": "Jsejjaħ lin-nies tiegħu biex isegwu l-messaġġiera"
+    },
+    "location": {
+      "label": "Element Ewlieni",
+      "options": [
+        "Il-bir tal-ħofra",
+        "Il-ġnien ta’ żewġt irġiel",
+        "Il-muntanja ta’ Tur",
+        "Il-wied ta’ Tuwa",
+        "L-iktar parti 'l bogħod tal-belt"
+      ],
+      "answer": "L-iktar parti 'l bogħod tal-belt"
+    },
+    "outcome": {
+      "label": "Riżultat",
+      "options": [
+        "Ingħata saltna",
+        "Ġie salvat min-nar",
+        "Daħal fil-Ġenna u xtaq li n-nies tiegħu jkunu jafu",
+        "Miet fl-għargħar",
+        "Ttieħed lejn is-smewwiet"
+      ],
+      "answer": "Daħal fil-Ġenna u xtaq li n-nies tiegħu jkunu jafu"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Raba-raba da ke Bayan Amincewar Jama'a",
+  "intro": "Kun shiga cikin al'umma inda biyayya ga jama'a za ta iya ɓoye zuciya da ta rabu. Wurin ibada da aka tsara ya zama cibiyar rashin jituwa, kuma ƙalubale kai tsaye daga Manzo ya bayyana gibin da ke tsakanin bayyana da niyya. Bi alamun don gano haɗin gwiwa a bayan murmushin.",
+  "clues": [
+    "Mun haɗu da muminai a waje yayin da muke ci gaba da rabuwa a cikinmu.",
+    "Mun yi iƙirarin biyayya da harsunanmu duk da cewa zurfin manufarmu ta saɓa wa waɗannan kalmomin.",
+    "Mun yi tambaya kan dalilin da ya sa ba a sadaukar da dukiyarmu da 'ya'yanmu a hanyar Allah ba, wanda hakan ya bayyana dalilin da ya sa muke ikirarin cewa mu masu biyayya ne.",
+    "Mun kafa masallaci don gyara da rarrabuwa, muna neman mayar da ibada zuwa tushen rashin haɗin kai.",
+    "Lokacin da Manzo ya hana mu ɗaukar wannan masallaci a matsayin wurin ibada, an gaya mana mu jira.",
+    "Mu munafukai ne: bakunanmu suna faɗin abin da zukatanmu ke musantawa, alhali kuwa Allah ya san sirrin da muke ɓoyewa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wanene Ni?",
+      "options": [
+        "Munafukai",
+        "Masu Sihiri na Fir'auna",
+        "Mutanen Giwa",
+        "Ma'abota Kogo",
+        "Mutanen Samudawa"
+      ],
+      "answer": "Munafukai"
+    },
+    "trial": {
+      "label": "Gwaji/Taron",
+      "options": [
+        "Gina rarrabuwar kawuna tsakanin Musulmai ta hanyar masallacin da ya lalace",
+        "Sanduna da igiyoyi a gaban kotun mai mulki",
+        "Shiga kogo don tserewa daga birnin da ke fuskantar barazana",
+        "Tafiya tare da rundunar sojoji waɗanda suka haɗa da giwaye da tsuntsaye",
+        "Gina jirgin ruwa bisa ga umarnin Allah ɗaya"
+      ],
+      "answer": "Gina rarrabuwar kawuna tsakanin Musulmai ta hanyar masallacin da ya lalace"
+    },
+    "location": {
+      "label": "Babban Sinadari",
+      "options": [
+        "Jirgin Nuhu",
+        "Masallacin Rasa (Masjid al-Dirar)",
+        "Al'arshin Bilqis",
+        "Kogon Masu Barci Bakwai",
+        "Ginshiƙin Iram"
+      ],
+      "answer": "Masallacin Rasa (Masjid al-Dirar)"
+    },
+    "outcome": {
+      "label": "Sakamako",
+      "options": [
+        "Allah ya shafe zunubansu yayin da suke makirci ga muminai",
+        "Sun yi barci tsawon ƙarnoni a cikin kogo",
+        "Wani babban kifi ya haɗiye su",
+        "Mala'ika ya ɗaga birninsu ya kuma kifar da shi",
+        "An ɗauke su lafiya ta cikin Babban Ruwan Tsufana"
+      ],
+      "answer": "Allah ya shafe zunubansu yayin da suke makirci ga muminai"
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

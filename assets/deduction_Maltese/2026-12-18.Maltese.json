@@ -1,0 +1,61 @@
+{
+  "title": "Id-Diviżjoni wara l-Lealtà Pubblika",
+  "intro": "Dħalt f'komunità fejn il-lealtà pubblika tista' taħbi qalb maqsuma. Post ta' qima ppjanat isir ċentru ta' inkwiet, u sfida diretta mill-Messaġġier tikxef id-distakk bejn id-dehra u l-intenzjonijiet. Segwi l-indikazzjonijiet biex tidentifika l-kollezzjoni wara t-tbissim.",
+  "clues": [
+    "Ingħaqadna mal-kredenti minn barra filwaqt li bqajna maqsumin minn ġewwa.",
+    "Talabna lealtà b'ilsienna anke meta l-intenzjoni aktar profonda tagħna kienet tikkontradixxi dawk il-kliem.",
+    "Staqsejna għaliex il-ġid u t-tfal tagħna ma ġewx issagrifikati fit-triq ta’ Alla, u żvelajna l-motiv wara l-lealtà allegata tagħna.",
+    "Waqqafna moskea għat-telf u l-firda, bit-tfittxija li nibdlu l-qima f'sors ta' diżunità.",
+    "Meta l-Messaġġier ipprojbixxa li nieħdu dik il-moskea bħala post ta’ qima, intqalna biex nistennew.",
+    "Aħna l-ipokriti: fommna jgħid dak li qlubna jiċħdu, filwaqt li Alla jaf is-sigrieti li naħbu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "L-Ipoċiti",
+        "Il-Maġi tal-Fargħun",
+        "In-Nies tal-Iljunfant",
+        "Il-Kumpanji tal-Għar",
+        "Il-Poplu ta’ Thamud"
+      ],
+      "answer": "L-Ipoċiti"
+    },
+    "trial": {
+      "label": "Prova/Avveniment",
+      "options": [
+        "Tħawwil ta’ firda fost il-Musulmani permezz ta’ moskea fi stat ta’ telqa",
+        "Tixħid ta’ bsaten u ħbula quddiem qorti ta’ ħakkiem",
+        "Tidħol f'għar biex taħrab minn belt mhedda",
+        "Jimmarċja ma’ armata li kienet tinkludi iljunfanti u għasafar",
+        "Nibnu dgħajsa skont istruzzjoni divina waħda"
+      ],
+      "answer": "Tħawwil ta’ firda fost il-Musulmani permezz ta’ moskea fi stat ta’ telqa"
+    },
+    "location": {
+      "label": "Element Ewlieni",
+      "options": [
+        "L-Arka ta’ Nuh",
+        "Il-Moskea tat-Tħassir (Masjid al-Dirar)",
+        "It-Tron ta' Bilqis",
+        "L-Għar tas-Seba’ Rieqdin",
+        "Il-Pilastru ta' Iram"
+      ],
+      "answer": "Il-Moskea tat-Tħassir (Masjid al-Dirar)"
+    },
+    "outcome": {
+      "label": "Riżultat",
+      "options": [
+        "Alla annulla dnubiethom hekk kif ikkonfoffaw kontra l-fidili",
+        "Huma raqdu għal sekli sħaħ ġewwa għar",
+        "Inbelgħu minn ħuta kbira",
+        "Il-belt tagħhom ġiet imtellgħa u maqluba minn anġlu",
+        "Huma ġew trasportati fis-sigurtà permezz tad-Dilluvju l-Kbir"
+      ],
+      "answer": "Alla annulla dnubiethom hekk kif ikkonfoffaw kontra l-fidili"
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

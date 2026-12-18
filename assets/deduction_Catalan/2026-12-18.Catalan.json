@@ -1,0 +1,61 @@
+{
+  "title": "La divisió darrere de la lleialtat pública",
+  "intro": "Has entrat en una comunitat on la lleialtat pública pot amagar un cor dividit. Un lloc de culte planificat es converteix en un centre de discòrdia, i un desafiament directe del Missatger posa al descobert la bretxa entre les aparences i les intencions. Segueix les pistes per identificar el col·lectiu que hi ha darrere dels somriures.",
+  "clues": [
+    "Ens vam unir als creients per fora mentre que romaníem dividits per dins.",
+    "Vam reclamar lleialtat amb les nostres llengües fins i tot quan la nostra intenció més profunda contradeia aquelles paraules.",
+    "Vam preguntar per què no sacrificaven la nostra riquesa i els nostres fills en el camí d'Al·là, revelant el motiu de la nostra professió de lleialtat.",
+    "Vam establir una mesquita per al deteriorament i la divisió, buscant convertir el culte en una font de desunió.",
+    "Quan el Missatger ens va prohibir prendre aquella mesquita com a lloc de culte, ens van dir que esperéssim.",
+    "Som els hipòcrites: les nostres boques diuen el que els nostres cors neguen, mentre que Al·là coneix els secrets que amaguem."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui sóc jo?",
+      "options": [
+        "Els hipòcites",
+        "Els mags del faraó",
+        "La gent de l'elefant",
+        "Els companys de la cova",
+        "La gent de Thamud"
+      ],
+      "answer": "Els hipòcites"
+    },
+    "trial": {
+      "label": "Prova/Esdeveniment",
+      "options": [
+        "Sembrant la divisió entre els musulmans a través d'una mesquita en mal estat",
+        "Llançant bastons i cordes davant la cort d'un governant",
+        "Entrar en una cova per escapar d'una ciutat amenaçada",
+        "Marxant amb un exèrcit que incloïa elefants i ocells",
+        "Construint un vaixell segons una instrucció divina"
+      ],
+      "answer": "Sembrant la divisió entre els musulmans a través d'una mesquita en mal estat"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "L'Arca de Nuh",
+        "La mesquita del mal estat (Masjid al-Dirar)",
+        "El Tron de Bilqis",
+        "La Cova dels Set Dorments",
+        "El Pilar d'Iram"
+      ],
+      "answer": "La mesquita del mal estat (Masjid al-Dirar)"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Al·là va anul·lar els seus pecats quan van conspirar contra els creients",
+        "Van dormir durant segles dins d'una cova",
+        "Van ser engolits per un gran peix",
+        "La seva ciutat va ser aixecada i enderrocada per un àngel",
+        "Van ser portats sans i estalvis a través del Gran Diluvi"
+      ],
+      "answer": "Al·là va anul·lar els seus pecats quan van conspirar contra els creients"
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

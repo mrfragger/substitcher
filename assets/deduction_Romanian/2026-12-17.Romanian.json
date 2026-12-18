@@ -1,0 +1,61 @@
+{
+  "title": "Vocea de la periferie",
+  "intro": "Într-un oraș care și-a respins mesagerii, un suflet a alergat de la cea mai îndepărtată margine pentru a răspunde chemării. Credința acestei figuri a dus la un sfârșit tragic, dar ultima lor dorință a dezvăluit o inimă plină de compasiune pentru cei care i-au făcut rău.",
+  "clues": [
+    "Locuiam într-un oraș unde erau trimiși mesageri, dar nu eram din centrul orașului.",
+    "Când am auzit chemarea mesagerilor, am venit în fugă din cel mai îndepărtat capăt să-i sprijin.",
+    "Le-am spus poporului meu: „Urmați-i pe cei care nu cer nicio răsplată de la voi și care sunt călăuziți drept.”",
+    "Poporul meu n-a ascultat și s-a întors împotriva mea cu ostilitate.",
+    "Când am murit, mi s-a spus să intru în Paradis și am văzut onoarea pe care mi-o dăduse Domnul meu.",
+    "Aș fi vrut ca poporul meu să știe cum m-a iertat Domnul și m-a pus printre cei onorați."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cine sunt eu?",
+      "options": [
+        "Credinciosul din familia faraonului",
+        "Uzair",
+        "Luqman cel Înțelept",
+        "Omul din cea mai îndepărtată parte a orașului",
+        "Profetul Yunus"
+      ],
+      "answer": "Omul din cea mai îndepărtată parte a orașului"
+    },
+    "trial": {
+      "label": "Proces/Eveniment",
+      "options": [
+        "Confruntarea unui conducător tiran",
+        "Construirea unei arce",
+        "A fi aruncat în foc",
+        "Chemându-și poporul să-i urmeze pe mesageri",
+        "A fi înghițit de un pește mare"
+      ],
+      "answer": "Chemându-și poporul să-i urmeze pe mesageri"
+    },
+    "location": {
+      "label": "Element cheie",
+      "options": [
+        "Fântâna gropii",
+        "Grădina a doi bărbați",
+        "Muntele Turului",
+        "Valea Tuwa",
+        "Cea mai îndepărtată parte a orașului"
+      ],
+      "answer": "Cea mai îndepărtată parte a orașului"
+    },
+    "outcome": {
+      "label": "Rezultat",
+      "options": [
+        "I s-a dat un regat",
+        "A fost salvat de la incendiu",
+        "A intrat în Paradis și și-a dorit ca poporul său să știe",
+        "A murit în inundație",
+        "A fost înălțat la ceruri"
+      ],
+      "answer": "A intrat în Paradis și și-a dorit ca poporul său să știe"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Te Reo mai i te Waho",
+  "intro": "I roto i tētahi tāone i whakakahore i āna karere, ka oma mai tētahi wairua i te pito rawa ki te whakautu i te karanga. Nā te whakapono o tēnei tangata i arahi ki tētahi mutunga pōuri, engari ko tā rātou hiahia whakamutunga i whakaatu i te ngākau aroha ki te hunga i tukino i a rātou.",
+  "clues": [
+    "I noho ahau i tētahi tāone i tukuna atu ai ngā karere, engari ehara ahau i te tangata nō waenganui o te tāone.",
+    "I tōku rongonga i te karanga a ngā karere, ka oma atu ahau i te pito rawa ki te tautoko i a rātou.",
+    "I mea atu ahau ki tōku iwi, 'Whāia te hunga kāore e tono utu mai i a koutou, ā, kua arahina tikatia rātou.'",
+    "Heoi kihai taku iwi i whakarongo, a tahuri ke ana ratou i te kino ki ahau.",
+    "I taku matenga, ka kiia mai kia tomo ahau ki Pararaiha, ā, ka kite ahau i te honore i homai e toku Ariki ki ahau.",
+    "Āe, me i mōhio tōku iwi ki te murunga hara a tōku Ariki, me te whakanoho i ahau ki roto i te hunga whakahonoretia."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Te tangata whakapono o te whānau o Parao",
+        "Uzair",
+        "Lukmana te Whakaaro Nui",
+        "Te Tangata i te pito tawhiti rawa o te tāone",
+        "Poropiti Yunus"
+      ],
+      "answer": "Te Tangata i te pito tawhiti rawa o te tāone"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te tū atu ki tētahi rangatira nanakia",
+        "Te hanga i tētahi āka",
+        "Te maka ki roto i te ahi",
+        "Ka karanga i tōna iwi kia whai i ngā karere",
+        "Te horomia e te ika nui"
+      ],
+      "answer": "Ka karanga i tōna iwi kia whai i ngā karere"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "Te puna o te poka",
+        "Te māra o ngā tāne tokorua",
+        "Maunga o Tur",
+        "Te awaawa o Tūwa",
+        "Te pito tawhiti rawa o te tāone"
+      ],
+      "answer": "Te pito tawhiti rawa o te tāone"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I hoatu he kingitanga",
+        "I whakaorangia i te ahi",
+        "I tomo ki Pararaiha, ā, i hiahia kia mōhio tōna iwi",
+        "I mate i te waipuke",
+        "I tangohia ki te rangi"
+      ],
+      "answer": "I tomo ki Pararaiha, ā, i hiahia kia mōhio tōna iwi"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

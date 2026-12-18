@@ -1,0 +1,61 @@
+{
+  "title": "Rito leri humaka eMatikweni ya le Handle",
+  "intro": "Eka muti lowu a wu ala varhumiwa va wona, moya-xiviri wun’we wu tsutsumele etlhelo ka le kule swinene leswaku wu ya hlamula xirhambo. Ripfumelo ra xifaniso lexi ri yise eku heleni loku khomisaka gome, kambe ku navela ka vona ko hetelela ku paluxe mbilu leyi teleke hi ntwela-vusiwana eka lava va va dyoheleke.",
+  "clues": [
+    "A ndzi tshama emutini lowu ku rhumeriwaka varhumiwa eka wona, kambe a ndzi nga humi exikarhi ka muti.",
+    "Loko ndzi twa xirhambo xa varhumiwa, ndzi tile ndzi tsutsuma ndzi huma emakumu ya le kule swinene leswaku ndzi ta va seketela.",
+    "Ndzi ku eka vanhu va mina: ‘Landzelani lava nga komberiki hakelo eka n'wina, ni lava kongomisiwaka hi mfanelo.'",
+    "Vanhu va mina a va yingisanga, va ndzi pfukela hi vulala.",
+    "Loko ndzi ri karhi ndzi fa, ndzi byeriwe ku nghena eParadeyisini, kutani ndzi vona ku xiximeka loku Hosi ya mina yi ndzi nyikeke kona.",
+    "A ndzi navela onge vanhu va mina va nga tiva ndlela leyi Hosi ya mina yi ndzi rivaleleke ha yona ni ku ndzi veka exikarhi ka lava xiximekaka."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Xana Ndzi mani?",
+      "options": [
+        "Mupfumeri wo huma eka Ndyangu wa Faro",
+        "Uzair",
+        "Luqman wa Vutlhari",
+        "Wanuna Loyi A Humaka eXiphen’wini Xa Le Kule Xa Doroba",
+        "Muprofeta Yunus"
+      ],
+      "answer": "Wanuna Loyi A Humaka eXiphen’wini Xa Le Kule Xa Doroba"
+    },
+    "trial": {
+      "label": "Xikambelo/Xiendlakalo",
+      "options": [
+        "Ku langutana ni mufumi wa tihanyi",
+        "Ku aka ngalava",
+        "Ku lahleriwa endzilweni",
+        "Ku vitana vanhu va yena ku landzela varhumiwa",
+        "Ku mitiwa hi nhlampfi leyikulu"
+      ],
+      "answer": "Ku vitana vanhu va yena ku landzela varhumiwa"
+    },
+    "location": {
+      "label": "Xiphemu xa Nkoka",
+      "options": [
+        "Xihlovo xa mugodi",
+        "Ntanga wa vavanuna vambirhi",
+        "Ntshava ya Tur",
+        "Nkova wa Tuwa",
+        "Xiphemu xa le kule swinene xa doroba"
+      ],
+      "answer": "Xiphemu xa le kule swinene xa doroba"
+    },
+    "outcome": {
+      "label": "Mbuyelo",
+      "options": [
+        "U nyikiwe mfumo",
+        "U ponisiwile eka ndzilo",
+        "U nghene eParadeyisini kutani a navela onge vanhu va yena va swi tiva",
+        "U file eka ndhambi",
+        "U yisiwe ematilweni"
+      ],
+      "answer": "U nghene eParadeyisini kutani a navela onge vanhu va yena va swi tiva"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

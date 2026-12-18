@@ -1,0 +1,61 @@
+{
+  "title": "Hlas z okraja",
+  "intro": "V meste, ktoré odmietlo svojich poslov, sa jedna duša rozbehla z najvzdialenejšieho konca, aby odpovedala na volanie. Viera tejto postavy viedla k tragickému koncu, ale jej posledné želanie odhalilo srdce plné súcitu s tými, ktorí im ukrivdili.",
+  "clues": [
+    "Býval som v meste, kam sa posielali poslovia, ale nebol som z centra mesta.",
+    "Keď som počul volanie poslov, pribehol som z najvzdialenejšieho konca, aby som ich podporil.",
+    "Povedal som svojmu ľudu: „Nasledujte tých, ktorí od vás nežiadajú odmenu a ktorí sú správne usmernení.“",
+    "Môj ľud nepočúval a s nepriateľstvom sa obrátil proti mne.",
+    "Keď som umieral, bolo mi povedané, aby som vstúpil do raja, a videl som, akú česť mi môj Pán preukázal.",
+    "Prial som si, aby môj ľud vedel, ako mi môj Pán odpustil a zaradil ma medzi ctených."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Veriaci z faraónovej rodiny",
+        "Uzair",
+        "Lukmán Múdry",
+        "Muž z najvzdialenejšej časti mesta",
+        "Prorok Júnus"
+      ],
+      "answer": "Muž z najvzdialenejšej časti mesta"
+    },
+    "trial": {
+      "label": "Skúšobná verzia/udalosť",
+      "options": [
+        "Konfrontácia s tyranským vládcom",
+        "Stavba archy",
+        "Byť hodený do ohňa",
+        "Vyzýva svoj ľud, aby nasledoval poslov",
+        "Byť prehltnutý veľkou rybou"
+      ],
+      "answer": "Vyzýva svoj ľud, aby nasledoval poslov"
+    },
+    "location": {
+      "label": "Kľúčový prvok",
+      "options": [
+        "Studňa jamy",
+        "Záhrada dvoch mužov",
+        "Hora Tur",
+        "Údolie Tuwa",
+        "Najvzdialenejšia časť mesta"
+      ],
+      "answer": "Najvzdialenejšia časť mesta"
+    },
+    "outcome": {
+      "label": "Výsledok",
+      "options": [
+        "Bolo mu dané kráľovstvo",
+        "Bol zachránený pred ohňom",
+        "Vstúpil do raja a prial si, aby jeho ľudia vedeli",
+        "Zomrel pri povodni",
+        "Bol vzatý do nebies"
+      ],
+      "answer": "Vstúpil do raja a prial si, aby jeho ľudia vedeli"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

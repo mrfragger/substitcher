@@ -1,0 +1,61 @@
+{
+  "title": "Balsas iš pakraščių",
+  "intro": "Mieste, kuris atmetė savo pasiuntinius, viena siela iš tolimiausio krašto atskubėjo atsiliepti į kvietimą. Šios asmenybės tikėjimas lėmė tragišką pabaigą, tačiau jų paskutinis noras atskleidė širdį, kupiną užuojautos tiems, kurie juos skriaudė.",
+  "clues": [
+    "Gyvenau mieste, į kurį buvo siunčiami pasiuntiniai, bet aš nebuvau iš miesto centro.",
+    "Išgirdęs pasiuntinių šauksmą, atbėgau iš tolimiausio krašto jų palaikyti.",
+    "Aš tariau savo žmonėms: „Sekite tais, kurie neprašo iš jūsų atlygio ir kurie eina teisingu keliu.“",
+    "Mano žmonės neklausė ir nusigręžė nuo manęs su priešiškumu.",
+    "Mirdamas man buvo liepta įeiti į Rojų ir mačiau garbę, kurią man suteikė Viešpats.",
+    "Norėjau, kad mano žmonės žinotų, kaip Viešpats man atleido ir įtraukė mane į garbingųjų sąrašą."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Tikintis iš faraono šeimos",
+        "Uzairas",
+        "Išmintingasis Lukmanas",
+        "Žmogus iš tolimiausio miesto krašto",
+        "Pranašas Junusas"
+      ],
+      "answer": "Žmogus iš tolimiausio miesto krašto"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Susidūrimas su tironu valdovu",
+        "Arkos statyba",
+        "Įmetimas į ugnį",
+        "Kviečia savo žmones sekti pasiuntiniais",
+        "Praryti didelės žuvies"
+      ],
+      "answer": "Kviečia savo žmones sekti pasiuntiniais"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Duobės šulinys",
+        "Dviejų vyrų sodas",
+        "Turo kalnas.",
+        "Tuvos slėnis",
+        "Tolimiausia miesto dalis"
+      ],
+      "answer": "Tolimiausia miesto dalis"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Buvo suteikta karalystė",
+        "Iš gaisro buvo išgelbėtas",
+        "Įžengė į Rojų ir norėjo, kad jo žmonės tai žinotų",
+        "Žuvo per potvynį",
+        "Buvo paimtas į dangų"
+      ],
+      "answer": "Įžengė į Rojų ir norėjo, kad jo žmonės tai žinotų"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

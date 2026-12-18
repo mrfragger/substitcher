@@ -1,0 +1,61 @@
+{
+  "title": "Avaliku lojaalsuse taga peituv lõhe",
+  "intro": "Oled sisenenud kogukonda, kus avalik lojaalsus võib varjata lõhenenud südant. Planeeritud jumalateenistuse paigast saab tüli keskpunkt ja Sõnumitooja otsene väljakutse paljastab lõhe mulje ja kavatsuste vahel. Jälgi vihjeid, et tuvastada naeratuste taga peituv kollektiiv.",
+  "clues": [
+    "Me liitusime usklikega väliselt, jäädes seestpoolt lõhestatuks.",
+    "Me väitsime oma keelega truudust isegi siis, kui meie sügavam kavatsus nende sõnadega vastuolus oli.",
+    "Me küsisime, miks meie rikkust ja lapsi Allahi teel ei ohverdatud, paljastades oma väidetud lojaalsuse taga oleva motiivi.",
+    "Me rajasime mošee lagunemise ja lõhenemise jaoks, püüdes muuta jumalateenistuse lõhenemise allikaks.",
+    "Kui Sõnumitooja keelas meil seda mošeed jumalateenistuse paigana kasutada, öeldi meile, et peaksime ootama.",
+    "Meie oleme silmakirjatsejad: meie suu räägib seda, mida meie süda eitab, samas kui Allah teab saladusi, mida me varjame."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Silmakirjanikud",
+        "Vaarao võlurid",
+        "Elevandi rahvas",
+        "Koopa kaaslased",
+        "Thamudi rahvas"
+      ],
+      "answer": "Silmakirjanikud"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Moslemite seas lõhede külvamine laguneva mošee kaudu",
+        "Keppide ja köite valamine valitseja õukonna ees",
+        "Koopasse sisenemine, et põgeneda ohustatud linnast",
+        "Marssib armeega, kuhu kuulusid elevandid ja linnud",
+        "Paadi ehitamine ühe jumaliku juhise järgi"
+      ],
+      "answer": "Moslemite seas lõhede külvamine laguneva mošee kaudu"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Nuh' laeka",
+        "Lagunemise mošee (Masjid al-Dirar)",
+        "Bilqise troon",
+        "Seitsme magaja koobas",
+        "Irami sammas"
+      ],
+      "answer": "Lagunemise mošee (Masjid al-Dirar)"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Allah tühistas nende patud, kui nad usklike vastu vandenõusid tegid",
+        "Nad magasid sajandeid koopas",
+        "Nad neelas alla suur kala",
+        "Ingel tõstis ja paiskas nende linna ümber",
+        "Nad kanti turvaliselt läbi suure veeuputuse"
+      ],
+      "answer": "Allah tühistas nende patud, kui nad usklike vastu vandenõusid tegid"
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

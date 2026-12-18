@@ -1,0 +1,61 @@
+{
+  "title": "Hlas z okraje",
+  "intro": "Ve městě, které odmítlo své posly, se jedna duše z nejzazšího okraje vydala na cestu, aby odpověděla na volání. Víra této postavy vedla k tragickému konci, ale její poslední přání odhalilo srdce plné soucitu s těmi, kdo jim ukřivdili.",
+  "clues": [
+    "Žil jsem ve městě, kam se posílali poslové, ale nebyl jsem z centra města.",
+    "Když jsem uslyšel volání poslů, přiběhl jsem z nejvzdálenějšího konce, abych je podpořil.",
+    "Řekl jsem svému lidu: „Následujte ty, kdož od vás žádnou odměnu nežádají a kdož jdou správnou cestou.“",
+    "Můj lid neposlouchal a obrátil se proti mně s nepřátelstvím.",
+    "Když jsem umíral, bylo mi řečeno, abych vstoupil do ráje, a já jsem viděl poctu, kterou mi můj Pán prokázal.",
+    "Přál jsem si, aby můj lid věděl, jak mi můj Pán odpustil a zařadil mě mezi ctěné."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Věřící z faraonovy rodiny",
+        "Uzair",
+        "Lukmán Moudrý",
+        "Muž z nejvzdálenější části města",
+        "Prorok Júnus"
+      ],
+      "answer": "Muž z nejvzdálenější části města"
+    },
+    "trial": {
+      "label": "Zkušební verze/událost",
+      "options": [
+        "Konfrontace s tyranským vládcem",
+        "Stavba archy",
+        "Být vhozen do ohně",
+        "Volá svůj lid, aby následoval posly",
+        "Být spolknut velkou rybou"
+      ],
+      "answer": "Volá svůj lid, aby následoval posly"
+    },
+    "location": {
+      "label": "Klíčový prvek",
+      "options": [
+        "Studna jámy",
+        "Zahrada dvou mužů",
+        "Hora Tur",
+        "Údolí Tuwy",
+        "Nejvzdálenější část města"
+      ],
+      "answer": "Nejvzdálenější část města"
+    },
+    "outcome": {
+      "label": "Výsledek",
+      "options": [
+        "Bylo mu dáno království",
+        "Byl zachráněn před požárem",
+        "Vstoupil do ráje a přál si, aby jeho lid věděl",
+        "Zemřel při povodni",
+        "Byl vzat do nebes"
+      ],
+      "answer": "Vstoupil do ráje a přál si, aby jeho lid věděl"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

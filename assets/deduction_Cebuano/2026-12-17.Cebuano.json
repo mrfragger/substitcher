@@ -1,0 +1,61 @@
+{
+  "title": "Ang Tingog gikan sa Gawas",
+  "intro": "Sa usa ka siyudad nga misalikway sa mga mensahero niini, usa ka kalag ang midagan gikan sa kinatumyan sa dalan aron pagtubag sa tawag. Ang pagtuo niining tawhana misangpot sa usa ka makalilisang nga katapusan, apan ang ilang katapusang pangandoy nagpadayag sa usa ka kasingkasing nga puno sa kaluoy alang niadtong nakasala kanila.",
+  "clues": [
+    "Nagpuyo ko sa usa ka siyudad diin gipadala ang mga mensahero, apan dili ko gikan sa sentro sa siyudad.",
+    "Pagkadungog nako sa tawag sa mga mensahero, midagan ko gikan sa pinakalayong dapit aron pagsuporta kanila.",
+    "Ako miingon sa akong katawhan, 'Sunda kadtong wala mangayo og ganti gikan kaninyo, ug kinsa ang natultolan sa husto nga paagi.'",
+    "Wala mamati ang akong katawhan, ug misukol sila kanako uban ang pagdumot.",
+    "Samtang ako namatay, giingnan ako nga mosulod sa Paraiso, ug nakita ko ang dungog nga gihatag kanako sa akong Ginoo.",
+    "Unta mahibal-an sa akong katawhan kon giunsa ako gipasaylo sa akong Ginoo ug gibutang ako uban sa mga gipasidunggan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kinsa Ako?",
+      "options": [
+        "Ang Magtutuo gikan sa Pamilya ni Paraon",
+        "Uzair",
+        "Luqman ang Maalamon",
+        "Ang Lalaki gikan sa Kinalay-ang Bahin sa Siyudad",
+        "Propeta Yunus"
+      ],
+      "answer": "Ang Lalaki gikan sa Kinalay-ang Bahin sa Siyudad"
+    },
+    "trial": {
+      "label": "Pagsulay/Hingpit",
+      "options": [
+        "Pag-atubang sa usa ka malupigong magmamando",
+        "Pagtukod og arka",
+        "Gilabay ngadto sa kalayo",
+        "Nagtawag sa iyang katawhan sa pagsunod sa mga mensahero",
+        "Gitulon sa usa ka dako nga isda"
+      ],
+      "answer": "Nagtawag sa iyang katawhan sa pagsunod sa mga mensahero"
+    },
+    "location": {
+      "label": "Pangunang Elemento",
+      "options": [
+        "Ang atabay sa lungag",
+        "Ang tanaman sa duha ka lalaki",
+        "Ang bukid sa Tur",
+        "Ang walog sa Tuwa",
+        "Ang pinakalayong bahin sa siyudad"
+      ],
+      "answer": "Ang pinakalayong bahin sa siyudad"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Gihatagan og gingharian",
+        "Naluwas gikan sa sunog",
+        "Nisulod sa Paraiso ug nanghinaut nga ang iyang katawhan nahibalo",
+        "Namatay sa baha",
+        "Gidala ngadto sa langit"
+      ],
+      "answer": "Nisulod sa Paraiso ug nanghinaut nga ang iyang katawhan nahibalo"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

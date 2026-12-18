@@ -1,0 +1,61 @@
+{
+  "title": "Izwi Rinobva Kunze",
+  "intro": "Muguta rakaramba vatumwa varo, mumwe munhu akamhanya kubva kumucheto wekupedzisira kuti apindure kudanwa. Kutenda kwemunhu uyu kwakaita kuti agume nenhamo, asi chishuwo chavo chekupedzisira chakaratidza moyo wakazara netsitsi kune avo vakavatadzira.",
+  "clues": [
+    "Ndaigara muguta raitumirwa nhume, asi ndaisabva pakati peguta.",
+    "Pandakanzwa kudanidzira kwenhume, ndakabva ndamhanya kubva kumagumo ekupedzisira kuzovatsigira.",
+    "Ndakati kuvanhu vangu, 'Tevedzerai avo vasingakumbiri mubairo, uye vakatungamirirwa zvakanaka.'",
+    "Vanhu vangu havana kuteerera, uye vakandimukira nehasha.",
+    "Pandakafa, ndakaudzwa kuti ndipinde muParadhiso, uye ndakaona rukudzo rwandakapihwa naIshe wangu.",
+    "Dai vanhu vangu vaiziva kuti Ishe wangu vakandiregerera sei uye vakandiisa pakati pevanokudzwa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Mutendi anobva kumhuri yaFarao",
+        "Uzair",
+        "Luqman Akachenjera",
+        "Murume Anobva Kurutivi Rwekure Kweguta",
+        "Muprofita Yunus"
+      ],
+      "answer": "Murume Anobva Kurutivi Rwekure Kweguta"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Kutarisana nemutongi ane hutsinye",
+        "Kuvaka areka",
+        "Kukandwa mumoto",
+        "Kudana vanhu vake kuti vatevere vatumwa",
+        "Kumedzwa nehove hombe"
+      ],
+      "answer": "Kudana vanhu vake kuti vatevere vatumwa"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Tsime regomba",
+        "Bindu revarume vaviri",
+        "Gomo reTur",
+        "Mupata weTuwa",
+        "Chikamu chiri kure cheguta"
+      ],
+      "answer": "Chikamu chiri kure cheguta"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Akapihwa umambo",
+        "Akaponeswa kubva mumoto",
+        "Akapinda muParadhiso uye aida kuti vanhu vake vazive",
+        "Akafa mumafashamo",
+        "Akatorwa kuenda kudenga"
+      ],
+      "answer": "Akapinda muParadhiso uye aida kuti vanhu vake vazive"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Ang Tinig mula sa Labas ng Mundo",
+  "intro": "Sa isang lungsod na tumanggi sa mga mensahero nito, isang kaluluwa ang tumakbo mula sa pinakamalayong gilid upang sagutin ang tawag. Ang pananampalataya ng taong ito ay humantong sa isang malungkot na wakas, ngunit ang kanilang huling kahilingan ay nagpakita ng isang pusong puno ng habag para sa mga nagkasala sa kanila.",
+  "clues": [
+    "Nakatira ako sa isang lungsod kung saan may mga mensahero na ipinapadala, ngunit hindi ako mula sa sentro ng lungsod.",
+    "Nang marinig ko ang tawag ng mga mensahero, tumakbo ako mula sa pinakadulong dulo upang suportahan sila.",
+    "Sinabi ko sa aking mga tao, 'Sundin ninyo ang mga hindi humihingi ng gantimpala sa inyo, at yaong mga napatnubayan nang tama.'",
+    "Hindi nakinig ang aking bayan, at sila'y naghimagsik laban sa akin nang may poot.",
+    "Habang ako'y namamatay, sinabihan akong pumasok sa Paraiso, at nakita ko ang karangalang ibinigay sa akin ng aking Panginoon.",
+    "Sana'y malaman ng aking mga kababayan kung paano ako pinatawad ng aking Panginoon at inilagay ako sa mga pinarangalan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Sino Ako?",
+      "options": [
+        "Ang Mananampalataya mula sa Pamilya ni Paraon",
+        "Uzair",
+        "Luqman ang Matalino",
+        "Ang Lalaki mula sa Pinakamalayong Bahagi ng Lungsod",
+        "Propeta Yunus"
+      ],
+      "answer": "Ang Lalaki mula sa Pinakamalayong Bahagi ng Lungsod"
+    },
+    "trial": {
+      "label": "Pagsubok/Kaganapan",
+      "options": [
+        "Pagharap sa isang malupit na pinuno",
+        "Paggawa ng arka",
+        "Itinapon sa apoy",
+        "Tinatawag ang kanyang mga tao na sumunod sa mga sugo",
+        "Nilunok ng isang malaking isda"
+      ],
+      "answer": "Tinatawag ang kanyang mga tao na sumunod sa mga sugo"
+    },
+    "location": {
+      "label": "Pangunahing Elemento",
+      "options": [
+        "Ang balon ng hukay",
+        "Ang hardin ng dalawang lalaki",
+        "Ang bundok ng Tur",
+        "Ang lambak ng Tuwa",
+        "Ang pinakamalayong bahagi ng lungsod"
+      ],
+      "answer": "Ang pinakamalayong bahagi ng lungsod"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Binigyan ng isang kaharian",
+        "Nailigtas mula sa apoy",
+        "Pumasok sa Paraiso at hinangad na malaman ng kanyang mga tao",
+        "Namatay sa baha",
+        "Dinala pataas sa langit"
+      ],
+      "answer": "Pumasok sa Paraiso at hinangad na malaman ng kanyang mga tao"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

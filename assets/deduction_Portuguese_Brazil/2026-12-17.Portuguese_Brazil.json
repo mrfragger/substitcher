@@ -1,0 +1,61 @@
+{
+  "title": "A Voz da Periferia",
+  "intro": "Em uma cidade que rejeitou seus mensageiros, uma alma correu do extremo mais distante para atender ao chamado. A fé dessa pessoa a levou a um fim trágico, mas seu último desejo revelou um coração repleto de compaixão por aqueles que a prejudicaram.",
+  "clues": [
+    "Eu morava em uma cidade onde mensageiros eram enviados, mas eu não era do centro da cidade.",
+    "Quando ouvi o chamado dos mensageiros, corri desde a extremidade mais distante para ajudá-los.",
+    "Eu disse ao meu povo: 'Sigam aqueles que não pedem recompensa alguma e que são guiados corretamente.'",
+    "Meu povo não me ouviu e se voltou contra mim com hostilidade.",
+    "Ao morrer, fui instruído a entrar no Paraíso, e vi a honra que meu Senhor me havia concedido.",
+    "Eu gostaria que meu povo soubesse como meu Senhor me perdoou e me colocou entre os honrados."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "O crente da família do faraó",
+        "Uzair",
+        "Luqman, o Sábio",
+        "O Homem da Parte Mais Distante da Cidade",
+        "Profeta Yunus"
+      ],
+      "answer": "O Homem da Parte Mais Distante da Cidade"
+    },
+    "trial": {
+      "label": "Teste/Evento",
+      "options": [
+        "Confrontando um governante tirano",
+        "Construindo uma arca",
+        "Ser jogado no fogo",
+        "Convocando seu povo a seguir os mensageiros.",
+        "Ser engolido por um peixe grande"
+      ],
+      "answer": "Convocando seu povo a seguir os mensageiros."
+    },
+    "location": {
+      "label": "Elemento chave",
+      "options": [
+        "O poço do buraco",
+        "O jardim de dois homens",
+        "A montanha de Tur",
+        "O vale de Tuwa",
+        "A parte mais distante da cidade"
+      ],
+      "answer": "A parte mais distante da cidade"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Foi-lhe concedido um reino.",
+        "Foi salvo do incêndio.",
+        "Entrou no Paraíso e desejou que seu povo soubesse.",
+        "Morreu na enchente",
+        "Foi levado para os céus"
+      ],
+      "answer": "Entrou no Paraíso e desejou que seu povo soubesse."
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

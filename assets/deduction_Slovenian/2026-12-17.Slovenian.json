@@ -1,0 +1,61 @@
+{
+  "title": "Glas z obrobja",
+  "intro": "V mestu, ki je zavrnilo svoje glasnike, je ena duša zbežala z najdaljšega roba, da bi odgovorila na klic. Vera te osebe je pripeljala do tragičnega konca, a njihova zadnja želja je razkrila srce, polno sočutja do tistih, ki so jim storili krivico.",
+  "clues": [
+    "Živel sem v mestu, kamor so pošiljali sle, vendar nisem bil iz središča mesta.",
+    "Ko sem zaslišal klic slov, sem pritekel od skrajnega konca, da bi jih podprl.",
+    "Rekel sem svojemu ljudstvu: \"Sledite tistim, ki od vas ne zahtevajo nagrade in so na pravi poti.\"",
+    "Moje ljudstvo ni poslušalo in se je sovražno obrnilo proti meni.",
+    "Ko sem umiral, so mi rekli, naj vstopim v raj, in videl sem čast, ki mi jo je izkazal moj Gospod.",
+    "Želel sem si, da bi moje ljudstvo vedelo, kako mi je moj Gospod odpustil in me postavil med častnike."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Vernik iz faraonove družine",
+        "Uzair",
+        "Lukman Modri",
+        "Mož iz najbolj oddaljenega dela mesta",
+        "Prerok Junus"
+      ],
+      "answer": "Mož iz najbolj oddaljenega dela mesta"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "Soočenje s tiranskim vladarjem",
+        "Gradnja barke",
+        "Biti vržen v ogenj",
+        "Poziva svoje ljudstvo, naj sledi poslancem",
+        "Biti pogoltnjen s strani velike ribe"
+      ],
+      "answer": "Poziva svoje ljudstvo, naj sledi poslancem"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Vodnjak jame",
+        "Vrt dveh mož",
+        "Gora Tur",
+        "Dolina Tuwa",
+        "Najbolj oddaljeni del mesta"
+      ],
+      "answer": "Najbolj oddaljeni del mesta"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Dano mu je bilo kraljestvo",
+        "Rešen je bil pred ognjem",
+        "Vstopil je v raj in si želel, da bi njegovo ljudstvo vedelo",
+        "Umrl v poplavi",
+        "Bil je vzet v nebesa"
+      ],
+      "answer": "Vstopil je v raj in si želel, da bi njegovo ljudstvo vedelo"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

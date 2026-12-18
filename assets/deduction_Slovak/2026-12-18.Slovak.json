@@ -1,0 +1,61 @@
+{
+  "title": "Rozdiel v lojalite verejnosti",
+  "intro": "Vstúpili ste do komunity, kde verejná lojalita môže skrývať rozdelené srdce. Plánované miesto uctievania sa stáva centrom sváru a priama výzva od Posla odhaľuje priepasť medzi zdanie a zámermi. Sledujte indície a identifikujte kolektív za úsmevmi.",
+  "clues": [
+    "Navonok sme sa pridali k veriacim, no vnútri sme zostali rozdelení.",
+    "Tvrdili sme vernosť jazykom, aj keď náš hlbší úmysel týmto slovám protirečil.",
+    "Pýtali sme sa, prečo naše bohatstvo a deti neboli obetované na ceste Alaha, a odhaľovali sme motív našej deklarovanej lojality.",
+    "Založili sme mešitu kvôli chátraniu a rozdeleniu, pričom sme sa snažili premeniť uctievanie na zdroj nejednoty.",
+    "Keď nám Posol zakázal prijať túto mešitu ako miesto uctievania, bolo nám povedané, aby sme čakali.",
+    "Sme pokrytci: naše ústa hovoria to, čo naše srdcia popierajú, zatiaľ čo Boh pozná tajomstvá, ktoré skrývame."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Pokrytci",
+        "Faraónovi kúzelníci",
+        "Ľudia slona",
+        "Spoločníci jaskyne",
+        "Ľudia z Thamudu"
+      ],
+      "answer": "Pokrytci"
+    },
+    "trial": {
+      "label": "Skúšobná verzia/udalosť",
+      "options": [
+        "Zasieva rozkol medzi moslimami prostredníctvom chátrajúcej mešity",
+        "Odlievanie palíc a lán pred vládcovským dvorom",
+        "Vstup do jaskyne s cieľom uniknúť z ohrozeného mesta",
+        "Pochodujúci s armádou, ktorá zahŕňala slony a vtáky",
+        "Stavba lode podľa jedného božského pokynu"
+      ],
+      "answer": "Zasieva rozkol medzi moslimami prostredníctvom chátrajúcej mešity"
+    },
+    "location": {
+      "label": "Kľúčový prvok",
+      "options": [
+        "Archa Nuha",
+        "Mešita havarijného stavu (Masjid al-Dirar)",
+        "Trón Bilqis",
+        "Jaskyňa siedmich spáčov",
+        "Iramov stĺp"
+      ],
+      "answer": "Mešita havarijného stavu (Masjid al-Dirar)"
+    },
+    "outcome": {
+      "label": "Výsledok",
+      "options": [
+        "Alah zrušil ich hriechy, pretože sprisahali veriacich",
+        "Spali stáročia v jaskyni",
+        "Prehltla ich veľká ryba",
+        "Ich mesto bolo zdvihnuté a zvrhnuté anjelom",
+        "Boli bezpečne prenesení cez Veľkú potopu"
+      ],
+      "answer": "Alah zrušil ich hriechy, pretože sprisahali veriacich"
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Klyftan bakom offentlig lojalitet",
+  "intro": "Du har kommit in i ett samhälle där offentlig lojalitet kan dölja ett splittrat hjärta. En planerad gudstjänstlokal blir ett centrum för splittring, och en direkt utmaning från Budbäraren blottlägger klyftan mellan utseende och avsikter. Följ ledtrådarna för att identifiera kollektivet bakom leendena.",
+  "clues": [
+    "Vi anslöt oss till de troende utåt men förblev splittrade inifrån.",
+    "Vi hävdade lojalitet med våra tungor även när vår djupare avsikt motsade dessa ord.",
+    "Vi ifrågasatte varför vår rikedom och våra barn inte offrades för Allahs väg, vilket avslöjade motivet bakom vår påstådda lojalitet.",
+    "Vi etablerade en moské för förfall och splittring i ett försök att förvandla gudstjänsten till en källa till splittring.",
+    "När Sändebudet hindrade oss från att använda den moskén som en plats för tillbedjan, blev vi ombedda att vänta.",
+    "Vi är hycklare: våra munnar säger vad våra hjärtan förnekar, medan Allah känner till de hemligheter vi döljer."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Hycklarna",
+        "Faraos magiker",
+        "Elefantens folk",
+        "Grottans följeslagare",
+        "Folket i Thamud"
+      ],
+      "answer": "Hycklarna"
+    },
+    "trial": {
+      "label": "Test/Evenemang",
+      "options": [
+        "Att så splittring bland muslimerna genom en förfallen moské",
+        "Att kasta stavar och rep inför en härskares hov",
+        "Att gå in i en grotta för att fly från en hotad stad",
+        "Marscherar med en armé som inkluderade elefanter och fåglar",
+        "Att bygga en båt enligt en gudomlig instruktion"
+      ],
+      "answer": "Att så splittring bland muslimerna genom en förfallen moské"
+    },
+    "location": {
+      "label": "Nyckelelement",
+      "options": [
+        "Nuhs ark",
+        "The Mosque of Disrepair (Masjid al-Dirar)",
+        "Bilqis tron",
+        "De sju sovarnas grotta",
+        "Irams pelare"
+      ],
+      "answer": "The Mosque of Disrepair (Masjid al-Dirar)"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Allah ogiltigförklarade deras synder när de konspirerade mot de troende",
+        "De sov i århundraden inuti en grotta",
+        "De svaldes av en stor fisk",
+        "Deras stad lyftes och vältes av en ängel",
+        "De bars säkert igenom den stora översvämningen"
+      ],
+      "answer": "Allah ogiltigförklarade deras synder när de konspirerade mot de troende"
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

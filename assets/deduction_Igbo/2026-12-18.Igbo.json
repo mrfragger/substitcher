@@ -1,0 +1,61 @@
+{
+  "title": "Nkewa Dị n'Isi Ihe Ndị ...Ọha",
+  "intro": "I banyela n'obodo ebe iguzosi ike n'ihe ọha na eze nwere ike izochi obi kewara ekewa. Ebe ofufe a haziri ahazi na-aghọ ebe esemokwu dị, ihe ịma aka kpọmkwem sitere n'aka Onye Ozi na-ekpughe oghere dị n'etiti ọdịdị na ebumnuche. Soro ihe ndị na-egosi ihe ndị a iji chọpụta ndị otu nọ n'azụ ọchị ahụ.",
+  "clues": [
+    "Anyị sonyeere ndị kwere ekwe n'èzí ebe anyị nọ n'ime nkewa.",
+    "Anyị kwuru na anyị na-eguzosi ike n'ihe n'ire anyị ọbụlagodi na ebumnuche anyị dị omimi megidere okwu ndị ahụ.",
+    "Anyị jụrụ ihe mere na akụ na ụba na ụmụ anyị ejighị chụọ àjà n'ụzọ Allah, nke gosiri ihe kpatara anyị ji kwuo na anyị na-eguzosi ike n'ihe.",
+    "Anyị hiwere ụlọ alakụba maka mmebi na nkewa, na-achọ ime ka ofufe bụrụ isi iyi nke enweghị otu.",
+    "Mgbe Onye Ozi machibidoro anyị iwere ụlọ alakụba ahụ dị ka ebe ofufe, a gwara anyị ka anyị chere.",
+    "Anyị bụ ndị ihu abụọ: ọnụ anyị na-ekwu ihe obi anyị na-agọnarị, ebe Chineke maara ihe nzuzo anyị na-ezo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ònye ka m bụ?",
+      "options": [
+        "Ndị Ihu Abụọ",
+        "Ndị Anwansi nke Fero",
+        "Ndị nke Enyí",
+        "Ndị Enyi nke Ọgba ahụ",
+        "Ndị Temọd"
+      ],
+      "answer": "Ndị Ihu Abụọ"
+    },
+    "trial": {
+      "label": "Nnwale/Ihe Omume",
+      "options": [
+        "Ịkụnye nkewa n'etiti ndị Alakụba site na ụlọ alakụba nke mmebi",
+        "Mkpanaka na eriri ndị a na-atụ n'ihu ụlọikpe onye ọchịchị",
+        "Ịbanye n'ọgba iji gbanahụ obodo a na-eyi egwu",
+        "Ịga ije na ndị agha nke gụnyere enyí na nnụnụ",
+        "Ịrụ ụgbọ mmiri dịka otu ntụziaka Chineke si dị"
+      ],
+      "answer": "Ịkụnye nkewa n'etiti ndị Alakụba site na ụlọ alakụba nke mmebi"
+    },
+    "location": {
+      "label": "Isi Ihe",
+      "options": [
+        "Ụgbọ Noa",
+        "Ụlọ alakụba nke mmebi (Masjid al-Dirar)",
+        "Ocheeze Bilqis",
+        "Ọgba nke Ndị Asaa Na-ehi Ụra",
+        "Ogidi nke Iram"
+      ],
+      "answer": "Ụlọ alakụba nke mmebi (Masjid al-Dirar)"
+    },
+    "outcome": {
+      "label": "Nsonaazụ",
+      "options": [
+        "Allah kagburu mmehie ha ka ha na-akpa nkata megide ndị kwere ekwe",
+        "Ha dinara ruo ọtụtụ narị afọ n'ime ọgba",
+        "Azụ̀ dị ukwuu loro ha",
+        "Mmụọ ozi buliri ma kwatuo obodo ha",
+        "E buuru ha n'udo gabiga Oké Iju Mmiri ahụ"
+      ],
+      "answer": "Allah kagburu mmehie ha ka ha na-akpa nkata megide ndị kwere ekwe"
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

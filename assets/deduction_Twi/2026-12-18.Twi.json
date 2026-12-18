@@ -1,0 +1,61 @@
+{
+  "title": "Mpaapaemu a Ɛwɔ Ɔmanfo Nokwaredi akyi",
+  "intro": "Woahyɛn mpɔtam bi a ɔmanfo nokwaredi betumi de koma a emu apaapae asie. Beae a wɔayɛ ho nhyehyɛe sɛ wɔbɛsom no bɛyɛ beae a akasakasa wɔ, na asɛnnennen tẽẽ a efi Ɔsomafo no hɔ no da nsonsonoe a ɛda nea ɛda adi ne adwene ntam no adi. Di nsɛnkyerɛnne no akyi na hu nnipakuw a wɔwɔ serew ahorow no akyi.",
+  "clues": [
+    "Yɛde yɛn ho bɔɔ agyidifo no ho wɔ akyi bere a yɛkɔɔ so mu paapaee wɔ yɛn mu no.",
+    "Yɛde yɛn tɛkrɛma kae sɛ yedi nokware bere mpo a na yɛn adwene a emu dɔ no ne saa nsɛm no bɔ abira no.",
+    "Yegyee nea enti a wɔamfa yɛn ahonyade ne yɛn mma mmɔ afɔre wɔ Allah kwan so no ho kyim, na ɛdaa adwene a ɛwɔ yɛn nokwaredi a yɛka sɛ yɛyɛ no akyi adi.",
+    "Yɛhyehyɛɛ asɔredan bi maa nneɛma a asɛe ne mpaapaemu, na yɛhwehwɛɛ sɛ yɛbɛdan ɔsom ayɛ no biakoyɛ a enni hɔ fibea.",
+    "Bere a Ɔsomafo no baraa yɛn sɛ yɛmfa saa asɔredan no sɛ beae a wɔsom no, wɔka kyerɛɛ yɛn sɛ yɛntwɛn.",
+    "Yene nyaatwomfoo no: yen ano ka dee yen akoma po, wo abere a Allah nim ahintasɛm a yɛde sie."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Meyɛ Henanom?",
+      "options": [
+        "Nyaatwomfo no",
+        "Farao nkonyaayifo no",
+        "Nnipa a Wɔyɛ Asono",
+        "Ɔbodan no mu Ahokafo",
+        "Nnipa a wɔwɔ Thamud"
+      ],
+      "answer": "Nyaatwomfo no"
+    },
+    "trial": {
+      "label": "Sɔhwɛ/Asɛm a esii",
+      "options": [
+        "Mpaapaemu a wɔde duaa Nkramofo mu denam asɔredan a asɛe so",
+        "Poma ne nhama a wɔtow gu sodifo asɛnnibea anim",
+        "Ɔbodan bi a wɔhyɛn mu sɛnea ɛbɛyɛ a wobeguan afi kurow bi a asiane wom mu",
+        "Wɔne asraafo dɔm a asono ne nnomaa ka ho nantew",
+        "Ɔkorow a wɔreyɛ sɛnea ɔsoro akwankyerɛ biako kyerɛ"
+      ],
+      "answer": "Mpaapaemu a wɔde duaa Nkramofo mu denam asɔredan a asɛe so"
+    },
+    "location": {
+      "label": "Ade Titiriw",
+      "options": [
+        "Nuh Adaka no",
+        "Asɔredan a Ɛwɔ Nneɛma a Asɛe (Masjid al-Dirar) .",
+        "Bilqis Ahengua no",
+        "Ɔbodan a Nnipa baason a Wɔada no",
+        "Iram Adum no"
+      ],
+      "answer": "Asɔredan a Ɛwɔ Nneɛma a Asɛe (Masjid al-Dirar) ."
+    },
+    "outcome": {
+      "label": "Nsunsuansoɔ",
+      "options": [
+        "Allah twitwaa wan bone mu sedee na worehye agyidifoa no",
+        "Wɔdaa ɔbodan bi mu mfehaha pii",
+        "Apataa kɛse bi menee wɔn",
+        "Ɔbɔfo bi na ɔmaa wɔn kurow no so bubui",
+        "Wɔde wɔn faa Nsuyiri Kɛse no mu dwoodwoo"
+      ],
+      "answer": "Allah twitwaa wan bone mu sedee na worehye agyidifoa no"
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

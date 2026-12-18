@@ -1,0 +1,61 @@
+{
+  "title": "Głos z peryferii",
+  "intro": "W mieście, które odrzuciło swoich posłańców, jedna dusza z najdalszego krańca ruszyła z pomocą, by odpowiedzieć na wezwanie. Wiara tej postaci doprowadziła do tragicznego końca, ale jej ostatnie życzenie ujawniło serce pełne współczucia dla tych, którzy ją skrzywdzili.",
+  "clues": [
+    "Mieszkałem w mieście, do którego wysyłano posłańców, ale nie pochodziłem z centrum miasta.",
+    "Gdy usłyszałem wołanie posłańców, przybiegłem z najdalszego końca, aby ich wesprzeć.",
+    "Powiedziałem swemu ludowi: „Podążajcie za tymi, którzy nie żądają od was żadnej nagrody i którzy są właściwie prowadzeni”.",
+    "Mój lud nie posłuchał i zwrócił się przeciwko mnie z wrogością.",
+    "Gdy umierałem, powiedziano mi, że mam wejść do Raju i zobaczyłem zaszczyt, jakim obdarzył mnie mój Pan.",
+    "Chciałbym, aby mój lud dowiedział się, że mój Pan mi przebaczył i umieścił mnie w gronie zaszczyconych."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Wierzący z rodziny faraona",
+        "Uzair",
+        "Luqman Mądry",
+        "Człowiek z najdalszej części miasta",
+        "Prorok Yunus"
+      ],
+      "answer": "Człowiek z najdalszej części miasta"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Konfrontacja z tyranem",
+        "Budowa arki",
+        "Wrzucenie do ognia",
+        "Wzywając swój lud do podążania za posłańcami",
+        "Połknięcie przez dużą rybę"
+      ],
+      "answer": "Wzywając swój lud do podążania za posłańcami"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Studnia dołu",
+        "Ogród dwóch mężczyzn",
+        "Góra Tur",
+        "Dolina Tuwa",
+        "Najdalsza część miasta"
+      ],
+      "answer": "Najdalsza część miasta"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Dano mu królestwo",
+        "Został uratowany z pożaru",
+        "Wszedł do Raju i życzył sobie, aby jego ludzie wiedzieli",
+        "Zginął w powodzi",
+        "Został wzięty do nieba"
+      ],
+      "answer": "Wszedł do Raju i życzył sobie, aby jego ludzie wiedzieli"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

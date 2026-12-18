@@ -1,0 +1,61 @@
+{
+  "title": "Le fossé derrière la loyauté publique",
+  "intro": "Vous êtes entré dans une communauté où la loyauté affichée peut masquer un cœur divisé. Un lieu de culte planifié devient un foyer de discorde, et un défi direct du Messager révèle le fossé entre les apparences et les intentions. Suivez les indices pour découvrir le collectif qui se cache derrière les sourires.",
+  "clues": [
+    "Nous nous sommes joints extérieurement aux croyants tout en restant divisés intérieurement.",
+    "Nous avons clamé notre loyauté du bout des lèvres, même si nos intentions profondes contredisaient ces mots.",
+    "Nous nous sommes demandés pourquoi nos biens et nos enfants n'avaient pas été sacrifiés sur le chemin d'Allah, révélant ainsi le véritable motif de notre loyauté affichée.",
+    "Nous avons établi une mosquée pour la ruine et la division, cherchant à transformer le culte en une source de discorde.",
+    "Lorsque le Messager nous a interdit de prendre cette mosquée comme lieu de culte, on nous a dit d'attendre.",
+    "Nous sommes les hypocrites : notre bouche dit ce que notre cœur nie, tandis qu'Allah connaît les secrets que nous dissimulons."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Les hypocrites",
+        "Les Magiciens du Pharaon",
+        "Le peuple de l'éléphant",
+        "Les Compagnons de la Caverne",
+        "Le peuple de Thamud"
+      ],
+      "answer": "Les hypocrites"
+    },
+    "trial": {
+      "label": "Essai/Événement",
+      "options": [
+        "Semer la division parmi les musulmans par le biais d'une mosquée en ruine",
+        "Lancer des bâtons et des cordes devant la cour d'un souverain",
+        "Entrer dans une grotte pour échapper à une ville menacée",
+        "Défilant avec une armée comprenant des éléphants et des oiseaux",
+        "Construire un bateau selon une instruction divine"
+      ],
+      "answer": "Semer la division parmi les musulmans par le biais d'une mosquée en ruine"
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "L'arche de Noé",
+        "La mosquée du délabrement (Masjid al-Dirar)",
+        "Le Trône de Bilqis",
+        "La grotte des sept dormeurs",
+        "Le pilier d'Iram"
+      ],
+      "answer": "La mosquée du délabrement (Masjid al-Dirar)"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "Allah a effacé leurs péchés alors qu'ils complotaient contre les croyants.",
+        "Ils ont dormi pendant des siècles à l'intérieur d'une grotte",
+        "Ils furent avalés par un grand poisson",
+        "Leur ville fut soulevée et renversée par un ange",
+        "Ils ont été transportés sains et saufs à travers le Grand Déluge."
+      ],
+      "answer": "Allah a effacé leurs péchés alors qu'ils complotaient contre les croyants."
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "A divisão por trás da lealdade pública",
+  "intro": "Você adentrou uma comunidade onde a lealdade pública pode ocultar um coração dividido. Um local de culto planejado se transforma em um foco de discórdia, e um desafio direto do Mensageiro expõe a discrepância entre as aparências e as intenções. Siga as pistas para identificar o coletivo por trás dos sorrisos.",
+  "clues": [
+    "Nos unimos aos crentes exteriormente, enquanto permanecíamos divididos interiormente.",
+    "Declaramos lealdade com nossas palavras, mesmo quando nossas intenções mais profundas contradiziam essas palavras.",
+    "Questionamos por que nossos bens e filhos não foram sacrificados em nome de Alá, revelando o verdadeiro motivo por trás de nossa declarada lealdade.",
+    "Construímos uma mesquita para causar decadência e divisão, buscando transformar o culto em uma fonte de desunião.",
+    "Quando o Mensageiro nos proibiu de usar aquela mesquita como local de culto, nos disseram para esperar.",
+    "Nós somos os hipócritas: nossas bocas dizem o que nossos corações negam, enquanto Alá conhece os segredos que ocultamos."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "Os Hipócitos",
+        "Os Magos do Faraó",
+        "O Povo do Elefante",
+        "Os Companheiros da Caverna",
+        "O povo de Thamud"
+      ],
+      "answer": "Os Hipócitos"
+    },
+    "trial": {
+      "label": "Teste/Evento",
+      "options": [
+        "Semear a divisão entre os muçulmanos através de uma mesquita em ruínas.",
+        "Lançamento de bastões e cordas diante da corte de um governante",
+        "Entrar em uma caverna para escapar de uma cidade ameaçada",
+        "Marchando com um exército que incluía elefantes e pássaros.",
+        "Construir um barco de acordo com uma única instrução divina"
+      ],
+      "answer": "Semear a divisão entre os muçulmanos através de uma mesquita em ruínas."
+    },
+    "location": {
+      "label": "Elemento chave",
+      "options": [
+        "A Arca de Noé",
+        "A Mesquita da Desolação (Masjid al-Dirar)",
+        "O Trono de Bilqis",
+        "A Caverna dos Sete Adormecidos",
+        "O Pilar de Iram"
+      ],
+      "answer": "A Mesquita da Desolação (Masjid al-Dirar)"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Alá anulou os pecados deles, pois eles conspiraram contra os crentes.",
+        "Eles dormiram durante séculos dentro de uma caverna.",
+        "Eles foram engolidos por um grande peixe.",
+        "A cidade deles foi erguida e derrubada por um anjo.",
+        "Eles foram levados em segurança através do Grande Dilúvio."
+      ],
+      "answer": "Alá anulou os pecados deles, pois eles conspiraram contra os crentes."
+    }
+  },
+  "verseRef": "9:107",
+  "arabic": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مَسْجِدًۭا ضِرَارًۭا وَكُفْرًۭا وَتَفْرِيقًۢا بَيْنَ ٱلْمُؤْمِنِينَ وَإِرْصَادًۭا لِّمَنْ حَارَبَ ٱللَّهَ وَرَسُولَهُۥ مِن قَبْلُ ۚ وَلَيَحْلِفُنَّ إِنْ أَرَدْنَآ إِلَّا ٱلْحُسْنَىٰ ۖ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
+  "verse": "And [there are] those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers and as a station for whoever had warred against Allāh and His Messenger before. And they will surely swear, \"We intended only the best.\" And Allāh testifies that indeed they are liars. (9:107)"
+}

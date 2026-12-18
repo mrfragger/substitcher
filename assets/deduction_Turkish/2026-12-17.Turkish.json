@@ -1,0 +1,61 @@
+{
+  "title": "Kenar Mahallelerden Gelen Ses",
+  "intro": "Habercilerini reddeden bir şehirde, bir ruh çağrıya cevap vermek için en uzak köşeden koştu. Bu kişinin inancı trajik bir sona yol açtı, ancak son dileği, kendisine haksızlık edenlere karşı merhamet dolu bir kalbi ortaya koydu.",
+  "clues": [
+    "Habercilerin gönderildiği bir şehirde yaşıyordum, ama şehrin merkezinde değildim.",
+    "Habercilerin çağrısını duyunca, onlara destek olmak için en uzak uçtan koşarak geldim.",
+    "Halkıma, 'Sizden hiçbir karşılık beklemeyen ve doğru yolda olanların peşinden gidin' dedim.",
+    "Halkım beni dinlemedi ve bana düşmanca saldırdılar.",
+    "Ölürken bana cennete gireceğim söylendi ve Rabbimin bana verdiği şerefi gördüm.",
+    "Keşke halkım, Rabbimin beni nasıl affettiğini ve beni şerefli kullar arasına nasıl yerleştirdiğini bilseydi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Firavun Ailesinden Mümin",
+        "Uzair",
+        "Bilge Lukman",
+        "Şehrin En Uzak Bölgesinden Gelen Adam",
+        "Peygamber Yunus"
+      ],
+      "answer": "Şehrin En Uzak Bölgesinden Gelen Adam"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "Zalim bir hükümdarla yüzleşmek",
+        "Bir gemi inşa etmek",
+        "ateşe atılmak",
+        "Halkını elçileri takip etmeye çağırdı.",
+        "Büyük bir balık tarafından yutulmak"
+      ],
+      "answer": "Halkını elçileri takip etmeye çağırdı."
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Çukurun kuyusu",
+        "İki adamın bahçesi",
+        "Tur Dağı",
+        "Tuwa vadisi",
+        "Şehrin en uzak kısmı"
+      ],
+      "answer": "Şehrin en uzak kısmı"
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Ona bir krallık verildi.",
+        "Yangından kurtarıldı.",
+        "Cennete girdi ve halkının bunu bilmesini diledi.",
+        "Selde öldü",
+        "Göğe yükseltildi"
+      ],
+      "answer": "Cennete girdi ve halkının bunu bilmesini diledi."
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

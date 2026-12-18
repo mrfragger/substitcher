@@ -1,0 +1,61 @@
+{
+  "title": "La votz de las periferias",
+  "intro": "Dins una vila que rebutava sos messatgièrs, una anma corriá dempuèi lo bòrd mai luènh per respondre a la crida. La fe d'aquela figura menèt a una fin tragica, mas lor desirança finala revelèt un còr plen de compassion per los que lor faguèron mal.",
+  "clues": [
+    "Viviái dins una vila ont èran mandats de messatgièrs, mas èri pas del centre de la vila.",
+    "Quand ausiguèri la crida dels messatgièrs, venguèri en corrent de l'extrèm mai luènh per los sostenir.",
+    "Diguèri a mon pòble: 'Seguissètz los que vos demandan pas de recompensa, e que son guidats justament.'",
+    "Mon pòble escotèt pas, e se virèt contra ieu amb ostilitat.",
+    "Com mori, me digueren que entras en Paradis, e vi la honor que mon Senyor me hauia feta.",
+    "Desiravi que mon pòble poguèsse saber cossí mon Senhor me perdonèt e me placèt demest los onorats."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui soi ieu?",
+      "options": [
+        "Lo cresent de la familha del faraon",
+        "Uzair",
+        "Luqman lo Savi",
+        "L'Òme de la partida mai luènha de la vila",
+        "Lo profèta Yunus"
+      ],
+      "answer": "L'Òme de la partida mai luènha de la vila"
+    },
+    "trial": {
+      "label": "Ensag/Eveniment",
+      "options": [
+        "Afrontar un governant tiran",
+        "Bastir una arca",
+        "Èsser getat dins un fuòc",
+        "Cridant son pòble a seguir los messatgiers",
+        "Èsser engolit per un grand peis"
+      ],
+      "answer": "Cridant son pòble a seguir los messatgiers"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Lo potz de la fossa",
+        "L'òrt de dos òmes",
+        "La montanha de Tur",
+        "La val de Tuwa",
+        "La partida mai luènha de la vila"
+      ],
+      "answer": "La partida mai luènha de la vila"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Foguèt donat un reialme",
+        "Foguèt salvat de l'incendi",
+        "Dintrèt dins lo Paradís e desirava que son pòble o sabiá",
+        "Moriguèt dins l'inondacion",
+        "Fo menat als cels"
+      ],
+      "answer": "Dintrèt dins lo Paradís e desirava que son pòble o sabiá"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

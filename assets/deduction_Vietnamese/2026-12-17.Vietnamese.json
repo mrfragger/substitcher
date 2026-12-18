@@ -1,0 +1,61 @@
+{
+  "title": "Tiếng nói từ vùng ngoại ô",
+  "intro": "Trong một thành phố đã từ chối những người đưa tin, một tâm hồn đã lao từ vùng xa xôi nhất đến để đáp lại tiếng gọi. Niềm tin của người này đã dẫn đến một kết cục bi thảm, nhưng ước nguyện cuối cùng của họ đã bộc lộ một trái tim tràn đầy lòng thương cảm đối với những kẻ đã làm hại họ.",
+  "clues": [
+    "Tôi sống ở một thành phố nơi có người đưa tin, nhưng tôi không phải người đến từ trung tâm thành phố.",
+    "Khi nghe tiếng gọi của những người đưa tin, tôi liền chạy từ nơi xa nhất đến để giúp họ.",
+    "Tôi nói với dân chúng của tôi: 'Hãy noi theo những người không đòi hỏi phần thưởng từ các ngươi, và những người được dẫn dắt đúng đường.'",
+    "Dân chúng của tôi không nghe lời, và họ đã quay lưng lại với tôi với thái độ thù địch.",
+    "Khi tôi qua đời, tôi được cho biết sẽ được vào Thiên đường, và tôi đã thấy vinh dự mà Thượng đế đã ban cho tôi.",
+    "Tôi ước gì người dân của tôi có thể biết được Chúa đã tha thứ cho tôi và đặt tôi vào hàng ngũ những người được tôn kính như thế nào."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tôi là ai?",
+      "options": [
+        "Người tín đồ thuộc dòng dõi Pharaoh",
+        "Uzair",
+        "Luqman thông thái",
+        "Người đàn ông đến từ vùng xa xôi nhất của thành phố",
+        "Tiên tri Yunus"
+      ],
+      "answer": "Người đàn ông đến từ vùng xa xôi nhất của thành phố"
+    },
+    "trial": {
+      "label": "Thử nghiệm/Sự kiện",
+      "options": [
+        "Đối đầu với một nhà cai trị bạo chúa",
+        "Xây dựng một con tàu Noah",
+        "Bị ném vào lửa",
+        "Kêu gọi dân chúng đi theo các sứ giả",
+        "Bị một con cá lớn nuốt chửng"
+      ],
+      "answer": "Kêu gọi dân chúng đi theo các sứ giả"
+    },
+    "location": {
+      "label": "Yếu tố chính",
+      "options": [
+        "Giếng của hố",
+        "Khu vườn của hai người đàn ông",
+        "Ngọn núi Tur",
+        "Thung lũng Tuwa",
+        "Phần xa nhất của thành phố"
+      ],
+      "answer": "Phần xa nhất của thành phố"
+    },
+    "outcome": {
+      "label": "Kết quả",
+      "options": [
+        "Được ban cho một vương quốc",
+        "Đã được cứu thoát khỏi đám cháy.",
+        "Đã bước vào Thiên đường và ước gì người dân của mình biết điều đó.",
+        "Chết trong trận lũ lụt",
+        "Đã được cất lên trời"
+      ],
+      "answer": "Đã bước vào Thiên đường và ước gì người dân của mình biết điều đó."
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

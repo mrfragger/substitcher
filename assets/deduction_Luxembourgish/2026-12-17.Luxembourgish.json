@@ -1,0 +1,61 @@
+{
+  "title": "D'Stëmm vun der Rand",
+  "intro": "An enger Stad, déi hir Boten ofgeleent huet, ass eng Séil vum wäitste Rand gerannt, fir dem Ruff ze äntwerten. De Glawen vun dëser Figur huet zu engem trageschen Enn gefouert, awer hire leschte Wonsch huet en Häerz voller Matgefill fir déi gewisen, déi hinnen Onrecht ugedoe hunn.",
+  "clues": [
+    "Ech hunn an enger Stad gewunnt, wou Boten geschéckt goufen, awer ech war net aus dem Zentrum vun der Stad.",
+    "Wéi ech de Ruff vun de Boten héieren hunn, sinn ech vum wäitsten Enn gerannt fir se z'ënnerstëtzen.",
+    "Ech hunn zu mengem Vollek gesot: 'Follegt deenen, déi keng Belounung vun iech verlaangen, a richteg gefouert ginn.'",
+    "Mäi Vollek huet net nogelauschtert, a si hunn sech mat Feindschaft géint mech gewand.",
+    "Wéi ech gestuerwen sinn, gouf mir gesot, ech soll an d'Paradies eragoen, an ech hunn d'Éier gesinn, déi mäin Här mir ginn hat.",
+    "Ech hätt gewënscht, mäi Vollek géif wëssen, wéi mäin Här mir verginn huet a mech zu den Éiere gesat huet."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "De Gleewegen aus der Famill vum Pharao",
+        "Uzair",
+        "Luqman de Weise",
+        "De Mann aus dem wäitste Deel vun der Stad",
+        "Prophet Yunus"
+      ],
+      "answer": "De Mann aus dem wäitste Deel vun der Stad"
+    },
+    "trial": {
+      "label": "Prozess/Evenement",
+      "options": [
+        "Konfrontatioun mat engem Tyrann Herrscher",
+        "Eng Ark bauen",
+        "An e Feier gehäit ginn",
+        "Rufft säi Vollek op, de Boten ze verfollegen",
+        "Vun engem grousse Fësch verschléckt ginn"
+      ],
+      "answer": "Rufft säi Vollek op, de Boten ze verfollegen"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "De Brunn vum Gruef",
+        "De Gaart vun zwee Männer",
+        "De Bierg vum Tur",
+        "D'Dall vun Tuwa",
+        "Den wäitste Deel vun der Stad"
+      ],
+      "answer": "Den wäitste Deel vun der Stad"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "E Kinnekräich krut",
+        "Gouf virum Feier gerett",
+        "An d'Paradies komm a wollt, datt seng Leit et woussten",
+        "Gestuerwen an der Iwwerschwemmung",
+        "Gouf an den Himmel opgeholl"
+      ],
+      "answer": "An d'Paradies komm a wollt, datt seng Leit et woussten"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}
