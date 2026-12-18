@@ -602,7 +602,7 @@ class _QuranPanelState extends State<QuranPanel> {
   // search: (^.*\()(.*)(\).*$)   replace: '$2',
   // Master list of available recitations (231 as of 20261216).
   static const List<String> _reciters = [
-  '[sahih english] Ibrahim Walk.opus
+  '[sahih english] Ibrahim Walk',
   'Abdul Hamid Ghraio',
   'Abdul-Mun\'im Al-Behairy',
   'Abdulaziz Al-Turki',

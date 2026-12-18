@@ -1,0 +1,61 @@
+{
+  "title": "The Voice from the Outskirts",
+  "intro": "In a city that rejected its messengers, one soul raced from the farthest edge to answer the call. This figure's faith led to a tragic end, but their final wish revealed a heart full of compassion for those who wronged them.",
+  "clues": [
+    "I lived in a city where messengers were sent, but I was not from the center of the city.",
+    "When I heard the messengers' call, I came running from the farthest end to support them.",
+    "I said to my people, 'Follow those who ask no reward from you, and who are rightly guided.'",
+    "My people did not listen, and they turned against me with hostility.",
+    "As I died, I was told to enter Paradise, and I saw the honor my Lord had given me.",
+    "I wished my people could know how my Lord forgave me and placed me among the honored ones."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Who Am I?",
+      "options": [
+        "The Believer from Pharaoh's Family",
+        "Uzair",
+        "Luqman the Wise",
+        "The Man from the Farthest Part of the City",
+        "Prophet Yunus"
+      ],
+      "answer": "The Man from the Farthest Part of the City"
+    },
+    "trial": {
+      "label": "Trial/Event",
+      "options": [
+        "Confronting a tyrant ruler",
+        "Building an ark",
+        "Being thrown into a fire",
+        "Calling his people to follow the messengers",
+        "Being swallowed by a large fish"
+      ],
+      "answer": "Calling his people to follow the messengers"
+    },
+    "location": {
+      "label": "Key Element",
+      "options": [
+        "The well of the pit",
+        "The garden of two men",
+        "The mountain of Tur",
+        "The valley of Tuwa",
+        "The farthest part of the city"
+      ],
+      "answer": "The farthest part of the city"
+    },
+    "outcome": {
+      "label": "Outcome",
+      "options": [
+        "Was given a kingdom",
+        "Was saved from the fire",
+        "Entered Paradise and wished his people knew",
+        "Died in the flood",
+        "Was taken up to the heavens"
+      ],
+      "answer": "Entered Paradise and wished his people knew"
+    }
+  },
+  "verseRef": "36:20",
+  "arabic": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+  "verse": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers. (36:20)"
+}

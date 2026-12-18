@@ -85,6 +85,7 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
   static String? _lastCsvDirectory;
   static String? _lastQuranRoot;
   String? _lastOutputFilename;
+  String? _lastRange001Csv;
 
   // Auto-create the remaining Quran ranges after the first one.
   bool _autoChain = true;
@@ -126,6 +127,7 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
     _quranService = QuranPipelineService(tokenizers: _tokenizers, log: _quranLogAdd);
     _loadSavedRoot();
     _loadLastQuranColumns();
+    _loadLastRange001Csv();
   }
 
   @override
@@ -255,6 +257,11 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
             ),
           );
         }
+        if (path.basename(filePath).contains('001-006')) {
+          _lastRange001Csv = filePath;
+          SharedPreferences.getInstance()
+              .then((p) => p.setString('lastRange001Csv', filePath));
+        }
         return true;
       } catch (e) {
         setState(() {
@@ -288,6 +295,11 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
     return (last, next);
   }
 
+  Future<void> _loadLastRange001Csv() async {
+    final prefs = await SharedPreferences.getInstance();
+    _lastRange001Csv = prefs.getString('lastRange001Csv');
+  }
+
   Future<void> _loadLastQuranColumns() async {
     final prefs = await SharedPreferences.getInstance();
     final cols = prefs.getStringList('lastQuranColumns')?.map(int.tryParse).toList();
@@ -311,6 +323,28 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
     _suraColumn = saved[3];
     _ayaColumn = saved[4];
     _useSuraAyah = true;
+  }
+
+  /// Loads the last 001-006 csv that was chosen. Falls back to
+  /// quran_saheeh001-006.csv in the Quran root folder if nothing was saved yet.
+  Future<void> _useLast001Csv() async {
+    final fallback = _quranRoot != null
+        ? path.join(_quranRoot!, 'quran_saheeh001-006.csv')
+        : null;
+    final candidate = [_lastRange001Csv, fallback]
+        .whereType<String>()
+        .where((p) => File(p).existsSync())
+        .firstOrNull;
+
+    if (candidate == null) {
+      _toast(
+        'No saved 001-006 csv found. Use "Select csv file" once and it will be remembered.',
+        color: Colors.red,
+        duration: const Duration(seconds: 6),
+      );
+      return;
+    }
+    await _loadCsv(candidate);
   }
 
   Future<void> _selectApkgFile() async {
@@ -959,6 +993,89 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
     setState(() => _refreshQuranRoot(dir));
   }
 
+  void _resetOptions() {
+    if (_isProcessing || _chainRunning || _quranBusy) return;
+
+    FocusManager.instance.primaryFocus?.unfocus();
+
+    _titleController.clear();
+    _authorController.clear();
+    _chainPauseController.text = '90';
+
+    setState(() {
+      // File selection / output
+      _apkgFilePath = null;
+      _csvPath = null;
+      _csvOnlyMode = false;
+      _outputDirectory = null;
+      _extractedAudioCount = 0;
+      _totalNotes = 0;
+
+      // Columns
+      _availableColumns = [];
+      _frontColumn = null;
+      _backColumn = null;
+      _audioColumn = null;
+      _suraColumn = null;
+      _ayaColumn = null;
+      _lastFrontColumn = null;
+      _lastBackColumn = null;
+      _lastAudioColumn = null;
+      _lastSuraColumn = null;
+      _lastAyaColumn = null;
+
+      // Previews
+      _previewRows = [];
+      _fullCsvData = [];
+      _showCsvPreview = false;
+
+      // Configuration defaults
+      _audioRepetitions = 4;
+      _bitrate = 12;
+      _sampleMode = true;
+      _author = '';
+      _title = '';
+      _quranPreset = false;
+      _useFilenameAsChapterName = false;
+      _useSuraAyah = false;
+      _matchByRange = false;
+      _autoChain = true;
+      _forceSplitVtt = false;
+
+      // Status / results
+      _processingStatus = '';
+      _processingProgress = 0.0;
+      _lastProcessingTime = null;
+      _lastOutputFilename = null;
+      _chainSummary = null;
+      _chainNextRange = null;
+      _chainSecondsLeft = 0;
+      _chainStopRequested = false;
+      _chainSkipWait = false;
+      _chainEncoding = Duration.zero;
+      _chainCooldown = Duration.zero;
+
+      // Quran log / status
+      _quranStatus = '';
+      _quranProgress = 0.0;
+      _quranElapsed = '';
+      _quranShowLog = false;
+      _quranLogPaused = false;
+      _quranLogFrozen = [];
+      _quranLog.clear();
+    });
+
+    if (_scrollController.hasClients) {
+      _scrollController.animateTo(
+        0,
+        duration: const Duration(milliseconds: 400),
+        curve: Curves.easeOutCubic,
+      );
+    }
+
+    _toast('Options reset', color: Colors.blueGrey, duration: const Duration(seconds: 2));
+  }
+
   Future<void> _runOrganizeMedia() async {
     final startDir = (_quranRoot != null && await Directory(_quranRoot!).exists())
         ? _quranRoot
@@ -1513,6 +1630,14 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
                 ),
                 child: const Text('unzip 7 quran_saheeh CSVs'),
               ),
+              ElevatedButton(
+                onPressed: (_quranBusy || _isProcessing || _chainRunning) ? null : _resetOptions,
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: Colors.cyan.shade900,
+                  foregroundColor: Colors.white,
+                ),
+                child: const Text('Reset Options'),
+              ),
             ],
           ),
         ],
@@ -2051,6 +2176,18 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
                   foregroundColor: Colors.white,
                 ),
                 child: const Text('Select csv file'),
+              ),
+              Tooltip(
+                message: 'Uses last 001-006.csv chosen',
+                waitDuration: const Duration(milliseconds: 400),
+                child: ElevatedButton(
+                  onPressed: (_isProcessing || _chainRunning) ? null : _useLast001Csv,
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Colors.cyan.shade900,
+                    foregroundColor: Colors.white,
+                  ),
+                  child: const Text('001-006.csv'),
+                ),
               ),
             ],
           ),

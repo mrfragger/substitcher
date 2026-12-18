@@ -1,0 +1,759 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "صِفَاتُ اللَّهِ تَعَالَى",
+        "nameEn": "Attributes of Allah mentioned in the Qur'an",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "عَلِيمٌ",
+            "en": "All-Knowing",
+            "ref": "3:73",
+            "verse": "وَلَا تُؤْمِنُوٓا۟ إِلَّا لِمَن تَبِعَ دِينَكُمْ قُلْ إِنَّ ٱلْهُدَىٰ هُدَى ٱللَّهِ أَن يُؤْتَىٰٓ أَحَدٌۭ مِّثْلَ مَآ أُوتِيتُمْ أَوْ يُحَآجُّوكُمْ عِندَ رَبِّكُمْ ۗ قُلْ إِنَّ ٱلْفَضْلَ بِيَدِ ٱللَّهِ يُؤْتِيهِ مَن يَشَآءُ ۗ وَٱللَّهُ وَٰسِعٌ عَلِيمٌۭ",
+            "verseEn": "And do not trust except those who follow your religion.\" Say, \"Indeed, the [true] guidance is the guidance of Allāh. [Do you fear] lest someone be given [knowledge] like you were given or that they would [thereby] argue with you before your Lord?\" Say, \"Indeed, [all] bounty is in the hand of Allāh - He grants it to whom He wills. And Allāh is all-Encompassing and Wise.\""
+          },
+          {
+            "ar": "حَكِيمٍ",
+            "en": "the All-Wise",
+            "ref": "27:6",
+            "verse": "وَإِنَّكَ لَتُلَقَّى ٱلْقُرْءَانَ مِن لَّدُنْ حَكِيمٍ عَلِيمٍ",
+            "verseEn": "And indeed, [O Muḥammad], you receive the Qur’ān from one Wise and Knowing."
+          },
+          {
+            "ar": "الْعَزِيزُ",
+            "en": "(are) the All-Mighty",
+            "ref": "40:8",
+            "verse": "رَبَّنَا وَأَدْخِلْهُمْ جَنَّـٰتِ عَدْنٍ ٱلَّتِى وَعَدتَّهُمْ وَمَن صَلَحَ مِنْ ءَابَآئِهِمْ وَأَزْوَٰجِهِمْ وَذُرِّيَّـٰتِهِمْ ۚ إِنَّكَ أَنتَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+            "verseEn": "Our Lord, and admit them to gardens of perpetual residence which You have promised them and whoever was righteous among their forefathers, their spouses and their offspring. Indeed, it is You who is the Exalted in Might, the Wise."
+          },
+          {
+            "ar": "غَفُورٌ",
+            "en": "Oft-Forgiving",
+            "ref": "35:28",
+            "verse": "وَمِنَ ٱلنَّاسِ وَٱلدَّوَآبِّ وَٱلْأَنْعَـٰمِ مُخْتَلِفٌ أَلْوَٰنُهُۥ كَذَٰلِكَ ۗ إِنَّمَا يَخْشَى ٱللَّهَ مِنْ عِبَادِهِ ٱلْعُلَمَـٰٓؤُا۟ ۗ إِنَّ ٱللَّهَ عَزِيزٌ غَفُورٌ",
+            "verseEn": "And among people and moving creatures and grazing livestock are various colors similarly. Only those fear Allāh, from among His servants, who have knowledge. Indeed, Allāh is Exalted in Might and Forgiving."
+          }
+        ]
+      },
+      {
+        "name": "أَنْبِيَاءٌ مَذْكُورُونَ فِي الْقُرْآنِ",
+        "nameEn": "Prophets mentioned in the Qur'an",
+        "color": "green",
+        "items": [
+          {
+            "ar": "نُوحًا",
+            "en": "and Nuh",
+            "ref": "3:33",
+            "verse": "۞ إِنَّ ٱللَّهَ ٱصْطَفَىٰٓ ءَادَمَ وَنُوحًۭا وَءَالَ إِبْرَٰهِيمَ وَءَالَ عِمْرَٰنَ عَلَى ٱلْعَـٰلَمِينَ",
+            "verseEn": "Indeed, Allāh chose Adam and Noah and the family of Abraham and the family of ʿImrān over the worlds -"
+          },
+          {
+            "ar": "مُوسَىٰ",
+            "en": "Musa",
+            "ref": "27:7",
+            "verse": "إِذْ قَالَ مُوسَىٰ لِأَهْلِهِۦٓ إِنِّىٓ ءَانَسْتُ نَارًۭا سَـَٔاتِيكُم مِّنْهَا بِخَبَرٍ أَوْ ءَاتِيكُم بِشِهَابٍۢ قَبَسٍۢ لَّعَلَّكُمْ تَصْطَلُونَ",
+            "verseEn": "[Mention] when Moses said to his family, \"Indeed, I have perceived a fire. I will bring you from there information or will bring you a burning torch that you may warm yourselves.\""
+          },
+          {
+            "ar": "يُوسُفُ",
+            "en": "Yusuf",
+            "ref": "12:46",
+            "verse": "يُوسُفُ أَيُّهَا ٱلصِّدِّيقُ أَفْتِنَا فِى سَبْعِ بَقَرَٰتٍۢ سِمَانٍۢ يَأْكُلُهُنَّ سَبْعٌ عِجَافٌۭ وَسَبْعِ سُنۢبُلَـٰتٍ خُضْرٍۢ وَأُخَرَ يَابِسَـٰتٍۢ لَّعَلِّىٓ أَرْجِعُ إِلَى ٱلنَّاسِ لَعَلَّهُمْ يَعْلَمُونَ",
+            "verseEn": "[He said], \"Joseph, O man of truth, explain to us about seven fat cows eaten by seven [that were] lean, and seven green spikes [of grain] and others [that were] dry - that I may return to the people [i.e., the king and his court]; perhaps they will know [about you].\""
+          },
+          {
+            "ar": "لُوطًا",
+            "en": "And Lut",
+            "ref": "7:80",
+            "verse": "وَلُوطًا إِذْ قَالَ لِقَوْمِهِۦٓ أَتَأْتُونَ ٱلْفَـٰحِشَةَ مَا سَبَقَكُم بِهَا مِنْ أَحَدٍۢ مِّنَ ٱلْعَـٰلَمِينَ",
+            "verseEn": "And [We had sent] Lot when he said to his people, \"Do you commit such immorality as no one has preceded you with from among the worlds [i.e., peoples]?"
+          }
+        ]
+      },
+      {
+        "name": "مَوَادُّ خَلْقِ الْإِنْسَانِ فِي الْقُرْآنِ",
+        "nameEn": "Substances from which humans were created in the Qur'an",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "تُرَابٍ",
+            "en": "dust",
+            "ref": "3:59",
+            "verse": "إِنَّ مَثَلَ عِيسَىٰ عِندَ ٱللَّهِ كَمَثَلِ ءَادَمَ ۖ خَلَقَهُۥ مِن تُرَابٍۢ ثُمَّ قَالَ لَهُۥ كُن فَيَكُونُ",
+            "verseEn": "Indeed, the example of Jesus to Allāh is like that of Adam. He created him from dust; then He said to him, \"Be,\" and he was."
+          },
+          {
+            "ar": "طِينٍ",
+            "en": "clay",
+            "ref": "23:12",
+            "verse": "وَلَقَدْ خَلَقْنَا ٱلْإِنسَـٰنَ مِن سُلَـٰلَةٍۢ مِّن طِينٍۢ",
+            "verseEn": "And certainly did We create man from an extract of clay."
+          },
+          {
+            "ar": "مَاءً",
+            "en": "water",
+            "ref": "2:22",
+            "verse": "ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ فِرَٰشًۭا وَٱلسَّمَآءَ بِنَآءًۭ وَأَنزَلَ مِنَ ٱلسَّمَآءِ مَآءًۭ فَأَخْرَجَ بِهِۦ مِنَ ٱلثَّمَرَٰتِ رِزْقًۭا لَّكُمْ ۖ فَلَا تَجْعَلُوا۟ لِلَّهِ أَندَادًۭا وَأَنتُمْ تَعْلَمُونَ",
+            "verseEn": "[He] who made for you the earth a bed [spread out] and the sky a ceiling and sent down from the sky, rain and brought forth thereby fruits as provision for you. So do not attribute to Allāh equals while you know [that there is nothing similar to Him]."
+          },
+          {
+            "ar": "نُطْفَةٍ",
+            "en": "a minute quantity of semen",
+            "ref": "18:37",
+            "verse": "قَالَ لَهُۥ صَاحِبُهُۥ وَهُوَ يُحَاوِرُهُۥٓ أَكَفَرْتَ بِٱلَّذِى خَلَقَكَ مِن تُرَابٍۢ ثُمَّ مِن نُّطْفَةٍۢ ثُمَّ سَوَّىٰكَ رَجُلًۭا",
+            "verseEn": "His companion said to him while he was conversing with him, \"Have you disbelieved in He who created you from dust and then from a sperm-drop and then proportioned you [as] a man?"
+          }
+        ]
+      },
+      {
+        "name": "عُقُوبَاتٌ مُنَاخِيَّةٌ أَرْسَلَهَا اللهُ",
+        "nameEn": "Weather-related punishments sent by Allah",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "مَطَرًا",
+            "en": "a rain",
+            "ref": "7:84",
+            "verse": "وَأَمْطَرْنَا عَلَيْهِم مَّطَرًۭا ۖ فَٱنظُرْ كَيْفَ كَانَ عَـٰقِبَةُ ٱلْمُجْرِمِينَ",
+            "verseEn": "And We rained upon them a rain [of stones]. Then see how was the end of the criminals."
+          },
+          {
+            "ar": "حَاصِبًا",
+            "en": "a storm of stones",
+            "ref": "17:68",
+            "verse": "أَفَأَمِنتُمْ أَن يَخْسِفَ بِكُمْ جَانِبَ ٱلْبَرِّ أَوْ يُرْسِلَ عَلَيْكُمْ حَاصِبًۭا ثُمَّ لَا تَجِدُوا۟ لَكُمْ وَكِيلًا",
+            "verseEn": "Then do you feel secure that [instead] He will not cause a part of the land to swallow you or send against you a storm of stones? Then you would not find for yourselves an advocate."
+          },
+          {
+            "ar": "قَاصِفًا",
+            "en": "a hurricane",
+            "ref": "17:69",
+            "verse": "أَمْ أَمِنتُمْ أَن يُعِيدَكُمْ فِيهِ تَارَةً أُخْرَىٰ فَيُرْسِلَ عَلَيْكُمْ قَاصِفًۭا مِّنَ ٱلرِّيحِ فَيُغْرِقَكُم بِمَا كَفَرْتُمْ ۙ ثُمَّ لَا تَجِدُوا۟ لَكُمْ عَلَيْنَا بِهِۦ تَبِيعًۭا",
+            "verseEn": "Or do you feel secure that He will not send you back into it [i.e., the sea] another time and send upon you a hurricane of wind and drown you for what you denied? Then you would not find for yourselves against Us an avenger."
+          },
+          {
+            "ar": "الطُّوفَانَ",
+            "en": "the flood",
+            "ref": "7:133",
+            "verse": "فَأَرْسَلْنَا عَلَيْهِمُ ٱلطُّوفَانَ وَٱلْجَرَادَ وَٱلْقُمَّلَ وَٱلضَّفَادِعَ وَٱلدَّمَ ءَايَـٰتٍۢ مُّفَصَّلَـٰتٍۢ فَٱسْتَكْبَرُوا۟ وَكَانُوا۟ قَوْمًۭا مُّجْرِمِينَ",
+            "verseEn": "So We sent upon them the flood and locusts and lice and frogs and blood as distinct signs, but they were arrogant and were a criminal people."
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "مودة",
+    "display": "مَوَدَّة",
+    "hint": "The affection and love that Allah places between hearts, especially between spouses (Quran 30:21).",
+    "verseRef": "30:21",
+    "arabicVerse": "وَمِنْ ءَايَـٰتِهِۦٓ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًۭا لِّتَسْكُنُوٓا۟ إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةًۭ وَرَحْمَةً ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍۢ لِّقَوْمٍۢ يَتَفَكَّرُونَ",
+    "verse": "30:21 - And of His signs is that He created for you from yourselves mates that you may find tranquility in them; and He placed between you affection and mercy. Indeed in that are signs for a people who give thought."
+  },
+  "scramble": {
+    "verseRef": "16:90",
+    "reference": "Surah An-Nahl (16:90)",
+    "segments": [
+      "إِنَّ اللَّهَ يَأْمُرُ",
+      "بِالْعَدْلِ وَالْإِحْسَانِ",
+      "وَإِيتَاءِ ذِي الْقُرْبَىٰ",
+      "وَيَنْهَىٰ عَنِ الْفَحْشَاءِ",
+      "وَالْمُنكَرِ وَالْبَغْيِ",
+      "يَعِظُكُمْ لَعَلَّكُمْ تَذَكَّرُونَ"
+    ],
+    "translations": [
+      "Indeed Allah commands",
+      "justice and the good and giving",
+      "(to) relatives (to) relatives and forbids",
+      "[from] the immorality and the bad",
+      "and the oppression He admonishes you",
+      "so that you may take heed"
+    ],
+    "hint": "This verse is often called the verse of justice and kindness, summarizing core moral obligations.",
+    "arabic": "۞ إِنَّ ٱللَّهَ يَأْمُرُ بِٱلْعَدْلِ وَٱلْإِحْسَـٰنِ وَإِيتَآئِ ذِى ٱلْقُرْبَىٰ وَيَنْهَىٰ عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ وَٱلْبَغْىِ ۚ يَعِظُكُمْ لَعَلَّكُمْ تَذَكَّرُونَ",
+    "words": [
+      "۞ إِنَّ ٱللَّهَ يَأْمُرُ",
+      "بِٱلْعَدْلِ وَٱلْإِحْسَـٰنِ وَإِيتَآئِ",
+      "ذِى ٱلْقُرْبَىٰ وَيَنْهَىٰ",
+      "عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ",
+      "وَٱلْبَغْىِ ۚ يَعِظُكُمْ",
+      "لَعَلَّكُمْ تَذَكَّرُونَ"
+    ],
+    "verseEn": "Indeed, Allāh orders justice and good conduct and giving [help] to relatives and forbids immorality and bad conduct and oppression. He admonishes you that perhaps you will be reminded."
+  },
+  "roothive": {
+    "center": "ر",
+    "outer": [
+      "ح",
+      "ض",
+      "ه",
+      "ا",
+      "ت",
+      "م"
+    ],
+    "root": {
+      "letters": "حضر",
+      "display": "ح ض ر",
+      "translit": "ḥ-ḍ-r",
+      "meaning": "This root centers on being present or attending rather than absent. From that core come verbs and nouns for bringing something forth, coming near, or someone who is there, like a present person or an attended event.",
+      "occurrences": 25,
+      "lemmaCount": 7
+    },
+    "words": [
+      {
+        "w": "ارض",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَرْض",
+            "gloss": "earth",
+            "type": "noun",
+            "root": "أرض",
+            "count": 461,
+            "ref": "4:97",
+            "pos": 18,
+            "alt": [
+              "land"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "امر",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَمْر",
+            "gloss": "command",
+            "type": "noun",
+            "root": "أمر",
+            "count": 166,
+            "ref": "2:117",
+            "pos": 6,
+            "alt": [
+              "matter",
+              "affair"
+            ]
+          },
+          {
+            "lemma": "أَمَرَ",
+            "gloss": "commands",
+            "type": "verb",
+            "root": "أمر",
+            "count": 77,
+            "ref": "2:27",
+            "pos": 10,
+            "alt": [
+              "commanded",
+              "has ordered"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "حرض",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "حَرِّضِ",
+            "gloss": "urge",
+            "type": "verb",
+            "root": "حرض",
+            "count": 2,
+            "ref": "8:65",
+            "pos": 3,
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "حرم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "حَرَّمَ",
+            "gloss": "allah has made unlawful",
+            "type": "verb",
+            "root": "حرم",
+            "count": 39,
+            "ref": "2:173",
+            "pos": 2,
+            "alt": [
+              "forbidden",
+              "has forbidden"
+            ],
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "حضر",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "حَضَرَ",
+            "gloss": "approaches",
+            "type": "verb",
+            "root": "حضر",
+            "count": 7,
+            "ref": "2:133",
+            "pos": 5,
+            "alt": [
+              "came to",
+              "present"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "رحم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "رَحِمَ",
+            "gloss": "has mercy",
+            "type": "verb",
+            "root": "رحم",
+            "count": 28,
+            "ref": "11:43",
+            "pos": 17,
+            "alt": [
+              "lord has bestowed mercy",
+              "bestows mercy"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "ضار",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "ضارّ",
+            "gloss": "at all harm",
+            "type": "active participle",
+            "root": "ضرر",
+            "count": 2,
+            "ref": "2:102",
+            "pos": 45,
+            "alt": [
+              "harm"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مرح",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَرَح",
+            "gloss": "insolence",
+            "type": "noun",
+            "root": "مرح",
+            "count": 2,
+            "ref": "17:37",
+            "pos": 5,
+            "alt": [
+              "exultantly"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مرض",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَرَض",
+            "gloss": "disease",
+            "type": "noun",
+            "root": "مرض",
+            "count": 13,
+            "ref": "2:10",
+            "pos": 3
+          }
+        ]
+      },
+      {
+        "w": "مره",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَرَّة",
+            "gloss": "twice",
+            "type": "noun",
+            "root": "مرر",
+            "count": 20,
+            "ref": "2:229",
+            "pos": 2,
+            "alt": [
+              "time",
+              "times"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ارحم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَرْحَم",
+            "gloss": "most merciful",
+            "type": "noun",
+            "root": "رحم",
+            "count": 4,
+            "ref": "7:151",
+            "pos": 10
+          }
+        ]
+      },
+      {
+        "w": "تاره",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "تارَة",
+            "gloss": "another time",
+            "type": "noun",
+            "root": "تور",
+            "count": 2,
+            "ref": "17:69",
+            "pos": 6,
+            "alt": [
+              "time"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "تراض",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "تَراضَ",
+            "gloss": "agree",
+            "type": "verb",
+            "root": "رضو",
+            "count": 2,
+            "ref": "2:232",
+            "pos": 12,
+            "alt": [
+              "mutually agree"
+            ],
+            "form": 6
+          },
+          {
+            "lemma": "تَراض",
+            "gloss": "mutual consent",
+            "type": "verbal noun",
+            "root": "رضو",
+            "count": 2,
+            "ref": "2:233",
+            "pos": 38
+          }
+        ]
+      },
+      {
+        "w": "حاضر",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "حاضِر",
+            "gloss": "presented",
+            "type": "active participle",
+            "root": "حضر",
+            "count": 1,
+            "ref": "18:49",
+            "pos": 23
+          }
+        ]
+      },
+      {
+        "w": "حرام",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "حَرام",
+            "gloss": "ihram",
+            "type": "adjective",
+            "root": "حرم",
+            "count": 33,
+            "ref": "5:1",
+            "pos": 18,
+            "alt": [
+              "sanctuary",
+              "sacred"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "حرمه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "حُرُمَة",
+            "gloss": "sacred rites",
+            "type": "noun",
+            "root": "حرم",
+            "count": 2,
+            "ref": "22:30",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "حمار",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "حِمار",
+            "gloss": "donkeys",
+            "type": "noun",
+            "root": "حمر",
+            "count": 5,
+            "ref": "74:50",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "راحم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "راحِم",
+            "gloss": "show mercy",
+            "type": "active participle",
+            "root": "رحم",
+            "count": 6,
+            "ref": "7:151",
+            "pos": 11,
+            "alt": [
+              "merciful"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "رحمه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "رَحْمَة",
+            "gloss": "mercy of allah",
+            "type": "noun",
+            "root": "رحم",
+            "count": 114,
+            "ref": "2:218",
+            "pos": 12,
+            "alt": [
+              "mercy",
+              "mercy from"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ضرار",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "ضِرار",
+            "gloss": "hurt",
+            "type": "verbal noun",
+            "root": "ضرر",
+            "count": 2,
+            "ref": "2:231",
+            "pos": 13,
+            "alt": [
+              "harm"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "محرم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُحَرَّم",
+            "gloss": "forbidden",
+            "type": "passive participle",
+            "root": "حرم",
+            "count": 4,
+            "ref": "2:85",
+            "pos": 20
+          }
+        ]
+      },
+      {
+        "w": "محضر",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مُحْضَر",
+            "gloss": "brought",
+            "type": "passive participle",
+            "root": "حضر",
+            "count": 10,
+            "ref": "3:30",
+            "pos": 9,
+            "alt": [
+              "presented",
+              "brought forth"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "احضرت",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "أَحْضَرَتْ",
+            "gloss": "has brought",
+            "type": "verb",
+            "root": "حضر",
+            "count": 3,
+            "ref": "81:14",
+            "pos": 4,
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "ارحام",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَرْحام",
+            "gloss": "wombs",
+            "type": "noun",
+            "root": "رحم",
+            "count": 12,
+            "ref": "6:143",
+            "pos": 17
+          }
+        ]
+      },
+      {
+        "w": "امرات",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "امْرَأَت",
+            "gloss": "wife",
+            "type": "noun",
+            "root": "مرأ",
+            "count": 26,
+            "ref": "3:35",
+            "pos": 3,
+            "alt": [
+              "woman",
+              "women"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "حاضره",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "حاضِرَة",
+            "gloss": "situated",
+            "type": "active participle",
+            "root": "حضر",
+            "count": 2,
+            "ref": "2:282",
+            "pos": 100,
+            "alt": [
+              "present"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "محتضر",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "مُحْتَضَر",
+            "gloss": "attended",
+            "type": "passive participle",
+            "root": "حضر",
+            "count": 1,
+            "ref": "54:28",
+            "pos": 8
+          }
+        ]
+      },
+      {
+        "w": "مرضات",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مَرْضات",
+            "gloss": "pleasure",
+            "type": "verbal noun",
+            "root": "رضو",
+            "count": 5,
+            "ref": "2:207",
+            "pos": 7,
+            "alt": [
+              "please"
+            ]
+          }
+        ]
+      }
+    ],
+    "otherFamily": [
+      {
+        "lemma": "حاضِرِي",
+        "gloss": "present",
+        "type": "noun",
+        "root": "حضر",
+        "count": 1,
+        "ref": "2:196",
+        "pos": 64
+      }
+    ],
+    "maxScore": 64,
+    "featuredRoot": "حضر"
+  }
+}
