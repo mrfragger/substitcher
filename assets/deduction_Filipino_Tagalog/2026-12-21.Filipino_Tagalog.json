@@ -1,0 +1,61 @@
+{
+  "title": "Ang Sugo na Nagbabala Laban kay Ba'l",
+  "intro": "Sinusubaybayan mo ang babala ng isang mensahero sa Quran, kung saan ang isang bayan ay tinatawag palayo sa isang huwad na bagay na sinasamba patungo sa pinakamahusay na mga tagalikha. Sundan ang mga pahiwatig mula sa isang malawak na misyon patungo sa isang natatanging pangwakas na pagpupugay, at tukuyin ang tauhan sa likod ng kuwento.",
+  "clues": [
+    "Ako ay isinugo bilang isang mensahero sa aking bayan.",
+    "Itinakwil ako ng aking mga kababayan, maliban sa mga tapat na lingkod ng Allah sa kanila.",
+    "Tinanong ko ang aking mga kababayan kung hindi ba sila matatakot kay Allah.",
+    "Binalaan ko sila laban sa pagtawag kay Ba'l at pag-iwan sa pinakamahuhusay na tagalikha, si Allah, ang kanilang Panginoon at Panginoon ng kanilang mga ninuno.",
+    "Nagpadala si Allah ng kapayapaan sa akin at inilarawan ako bilang kabilang sa mga mananampalatayang lingkod.",
+    "Nag-iwan sa akin si Allah ng isang kanais-nais na pagbanggit sa mga sumunod na henerasyon."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Sino Ako?",
+      "options": [
+        "Propeta Hud",
+        "Propeta Shuayb",
+        "Propeta Al-Yasa",
+        "Propeta Ilyas",
+        "Propeta Salih"
+      ],
+      "answer": "Propeta Ilyas"
+    },
+    "trial": {
+      "label": "Pagsubok/Kaganapan",
+      "options": [
+        "Nilunok ng isang malaking isda",
+        "Pagtawag sa mga tao palayo sa pagtawag kay Ba'l",
+        "Paggawa ng arka",
+        "Paghahati sa dagat",
+        "Itinapon sa apoy"
+      ],
+      "answer": "Pagtawag sa mga tao palayo sa pagtawag kay Ba'l"
+    },
+    "location": {
+      "label": "Pangunahing Elemento",
+      "options": [
+        "Ba'l",
+        "Ang ginintuang guya",
+        "Ang nasusunog na palumpong",
+        "Ang arka",
+        "Ang Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Pagkalunod sa baha",
+        "Paghihiwalay ng dagat",
+        "Isang magandang pagbanggit ang naiwan sa mga sumunod na henerasyon",
+        "Pagtatapon sa apoy",
+        "Nilunok ng isang malaking isda"
+      ],
+      "answer": "Isang magandang pagbanggit ang naiwan sa mga sumunod na henerasyon"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

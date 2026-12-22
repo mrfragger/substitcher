@@ -1,0 +1,61 @@
+{
+  "title": "Atsisakymas, kuris užantspaudavo likimą",
+  "intro": "Netrukus susipažinsite su asmenybe, kurios istorija prasideda paklusnumu ir išdidumu, kur vienas atsisakymas pakeičia amžiną likimą. Šis asmuo stovėjo tarp teisiųjų garbinimo metu, tačiau pasirinko nepaklusnumą, kai jam buvo įsakyta nusižeminti prieš kitą kūrinį. Sekite užuominas nuo pirmojo įsakymo iki paskutinio prakeiksmo ir atskleiskite, kas iš tikrųjų yra ši nepaklusni siela.",
+  "clues": [
+    "Buvau sukurtas iš bedūmės ugnies ir ilgą laiką garbinau Alachą tarp angelų",
+    "Man buvo įsakyta nusilenkti Adomui, bet aš atsisakiau, teigdamas, kad esu už jį geresnis",
+    "Pasakiau, kad nesilenksiu tam, kurį sukūrei iš molio, ir su pasididžiavimu mečiau iššūkį Tavo įsakymui.",
+    "Buvau išvarytas iš Rojaus ir Alacho prakeiktas iki Teismo dienos",
+    "Prisiekiau Tavo galia, kad suklaidinsiu Tavo tarnus, išskyrus tuos, kurie tarp jų yra nuoširdūs",
+    "Aš tapau žmonijos priešu, šnabždėdamas Adomui ir jo žmonai Rojuje, kad juos suklaidinčiau"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Abu Džahlas",
+        "Hamanas",
+        "Balamas ibn Baura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Aukšto bokšto statyba faraonui",
+        "Auksinio veršio gamyba žmonėms",
+        "Arkos statyba, kad išgyventų potvynį",
+        "Atsisakymas nusilenkti Adomui",
+        "Kasant šulinį ištroškusiam nameliui ant ratų"
+      ],
+      "answer": "Atsisakymas nusilenkti Adomui"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Įsakymas nusilenkti Adomui",
+        "Arka",
+        "Aukštas bokštas",
+        "Šventas namas",
+        "Auksinis veršelis"
+      ],
+      "answer": "Įsakymas nusilenkti Adomui"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Išvarymas ir prakeiksmas iki teismo dienos",
+        "Įmestas į ugnį ir išgelbėtas nesužeistas",
+        "Praryti didelės žuvies",
+        "Pakėlimas į aukštą padėtį",
+        "Skęstantis kartu su faraonu ir jo žmonėmis"
+      ],
+      "answer": "Išvarymas ir prakeiksmas iki teismo dienos"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

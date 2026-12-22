@@ -1,0 +1,61 @@
+{
+  "title": "Pasiuntinys, kuris perspėjo apie Ba'lą",
+  "intro": "Korane sekate pasiuntinio įspėjimą, kuriame žmonės raginami atsisakyti netikro garbinimo objekto ir kreiptis į geriausius kūrėjus. Sekite užuominas nuo plačios misijos iki unikalios baigiamosios duoklės ir atpažinkite istorijos veikėją.",
+  "clues": [
+    "Buvau pasiųstas kaip pasiuntinys savo žmonėms.",
+    "Mano žmonės manęs neigė, išskyrus tarp jų esančius nuoširdžius Alacho tarnus.",
+    "Aš paklausiau savo žmonių, ar jie nebijo Alacho.",
+    "Aš juos perspėjau nesišaukti Ba'lo ir nepalikti geriausio kūrėjų – Allah, savo Viešpaties ir savo protėvių Viešpaties.",
+    "Alachas atsiuntė man ramybę ir apibūdino mane kaip vieną iš tikinčiųjų tarnų.",
+    "Alachas paliko man palankią reputaciją vėlesnėse kartose."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Pranašas Hudas",
+        "Pranašas Šuaibas",
+        "Pranašas Al-Yasa",
+        "Pranašas Ilja",
+        "Pranašas Salihas"
+      ],
+      "answer": "Pranašas Ilja"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Praryti didelės žuvies",
+        "Ragina žmones nebešaukti Ba'lo",
+        "Arkos statyba",
+        "Perskiriant jūrą",
+        "Įmetimas į ugnį"
+      ],
+      "answer": "Ragina žmones nebešaukti Ba'lo"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Ba'l",
+        "Auksinis veršis",
+        "Degantis krūmas",
+        "Arka",
+        "Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Skęstantis potvynyje",
+        "Jūros atsiskyrimas",
+        "Palankus paminėjimas, paliktas vėlesnėse kartose",
+        "Įmetimas į ugnį",
+        "Praryti didelės žuvies"
+      ],
+      "answer": "Palankus paminėjimas, paliktas vėlesnėse kartose"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

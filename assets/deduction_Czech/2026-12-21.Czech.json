@@ -1,0 +1,61 @@
+{
+  "title": "Posel, který varoval před Ba'lem",
+  "intro": "Sledujete varování posla v Koránu, kde jsou lidé vyzýváni od falešného objektu uctívání k nejlepšímu ze stvořitelů. Sledujte indicie od širokého poslání k jedinečné závěrečné poctě a identifikujte postavu, která se za tímto příběhem skrývá.",
+  "clues": [
+    "Byl jsem poslán jako posel ke svému lidu.",
+    "Můj lid mě popřel, s výjimkou upřímných služebníků Alláha mezi nimi.",
+    "Zeptal jsem se svého lidu, zda se nebudou bát Alláha.",
+    "Varoval jsem je před vzývaním Bála a opuštěním nejlepšího ze stvořitelů, Alláha, Pána svého a Pána jejich předků.",
+    "Alláh mi seslal mír a označil mě za jednoho z věřících služebníků.",
+    "Alláh mi zanechal příznivou zmínku mezi pozdějšími generacemi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Prorok Hud",
+        "Prorok Šuajb",
+        "Prorok Al-Yása",
+        "Prorok Iljas",
+        "Prorok Sálih"
+      ],
+      "answer": "Prorok Iljas"
+    },
+    "trial": {
+      "label": "Zkušební verze/událost",
+      "options": [
+        "Být spolknut velkou rybou",
+        "Volání lidu od vzývaní Ba'la",
+        "Stavba archy",
+        "Rozdělující moře",
+        "Být vhozen do ohně"
+      ],
+      "answer": "Volání lidu od vzývaní Ba'la"
+    },
+    "location": {
+      "label": "Klíčový prvek",
+      "options": [
+        "Ba'l",
+        "Zlaté tele",
+        "Hořící keř",
+        "Archa",
+        "Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Výsledek",
+      "options": [
+        "Utonutí v povodni",
+        "Rozdělení moře",
+        "Příznivá zmínka zanechaná mezi pozdějšími generacemi",
+        "Být uvržen do ohně",
+        "Být spolknut velkou rybou"
+      ],
+      "answer": "Příznivá zmínka zanechaná mezi pozdějšími generacemi"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

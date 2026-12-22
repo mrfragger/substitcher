@@ -1,0 +1,61 @@
+{
+  "title": "Te Whakakorenga i Hiritia ai te Ao",
+  "intro": "Kei te tata koe te tūtaki ki tētahi tangata ko tana kōrero i tīmata i te ngohengohe me te whakapehapeha, i reira ka huri te mutunga mutunga kore i tētahi whakakāhoretanga kotahi. I tū tēnei tangata i roto i te hunga tika i roto i te karakia, heoi i whiriwhiri ia i te whakakeke i te wā i whakahaua ai ia kia whakaiti i a ia anō ki mua i tētahi atu mea hanga. Whāia ngā tohu mai i te whakahau tuatahi ki te kanga whakamutunga, ā, hurahia ko wai tēnei wairua whakakeke.",
+  "clues": [
+    "I hangaia ahau i te ahi kore paowa, ā, i karakia ahau ki a Allah i waenganui i ngā anahera mō te wā roa.",
+    "I whakahaua ahau kia piko ki a Ātama, heoi i whakakahore ahau, me te kī he pai ake ahau i a ia",
+    "I mea ahau e kore ahau e piko ki tētahi i hanga e koe ki te paru, ā, i whakahē ahau i tāu whakahau me te whakapehapeha",
+    "I peia ahau i Pararaiha, ā, i kanga ahau e Allah tae noa ki te Rā Whakawa",
+    "I oati ahau ki tōu mana ka whakapohehe ahau i ō pononga, engari ko te hunga pono i roto i a rātou",
+    "I riro ahau hei hoariri mō te tangata, i kōrero pōhiri ki a Ātama rāua ko tana wahine i Pararaiha kia ārahi i a rāua ki te hē."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Āpu Jahl",
+        "Hāmana",
+        "Parama ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te hanga i tētahi pourewa tiketike mō Parao",
+        "Te hanga i tētahi kuao kau koura mā te iwi",
+        "Te hanga i tētahi āka hei oranga mō te waipuke",
+        "Te kore e piko ki a Ātama",
+        "Te keri i tētahi puna mō tētahi tira matewai"
+      ],
+      "answer": "Te kore e piko ki a Ātama"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "Te whakahau kia piko ki a Ātama",
+        "He āaka",
+        "He pourewa teitei",
+        "He whare tapu",
+        "He kuao kau koura"
+      ],
+      "answer": "Te whakahau kia piko ki a Ātama"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "Te peinga me te kanga tae noa ki te Rā Whakawa",
+        "I makaia ki te ahi, ā, i whakaorangia, kāore i whara",
+        "Te horomia e te ika nui",
+        "Te whakaara ake ki te tūranga teitei",
+        "Te toremitanga me Parao me tōna iwi"
+      ],
+      "answer": "Te peinga me te kanga tae noa ki te Rā Whakawa"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Kwanga Kwatumye habaho iherezo",
+  "intro": "Ugiye guhura n'umuntu inkuru ye itangirira ku kumvira no kwirata, aho kwanga rimwe gusa bihindura iherezo ry'iteka ryose. Uyu muntu yahagaze mu bakiranutsi mu gusenga, ariko yahisemo kwigomeka ubwo yategekwaga kwicisha bugufi imbere y'ikindi kiremwa. Kurikiza ibimenyetso kuva ku itegeko rya mbere kugeza ku muvumo wa nyuma, maze umenye uwo muntu w'umwigomeke ari we by'ukuri.",
+  "clues": [
+    "Naremwe mu muriro utagira umwotsi kandi nasenze Imana mu bamarayika igihe kirekire",
+    "Nategetswe kuramya Adamu, ariko ndabyanga, mvuga ko ndi mwiza kumurusha",
+    "Navuze ko ntazapfukamira uwo waremye mu ibumba, kandi nahinyuye itegeko ryawe n'ishema",
+    "Narirukanywe muri Paradizo kandi navumwe na Allah kugeza ku munsi w'urubanza",
+    "Narahiye imbaraga zawe ko nzayobya abagaragu bawe, keretse abataryarya muri bo",
+    "Nabaye umwanzi w'abantu, nongorera Adamu n'umugore we muri Paradizo kugira ngo babayobye"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndi nde?",
+      "options": [
+        "Abu Jahl",
+        "Hamani",
+        "Bal'am ibn Ba'ura",
+        "Ibilisi",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Ibilisi"
+    },
+    "trial": {
+      "label": "Igeragezwa/Ikibazo",
+      "options": [
+        "Kubaka umunara muremure wa Farawo",
+        "Gukora inyana ya zahabu ku bantu",
+        "Kubaka ubwato kugira ngo burokoke umwuzure",
+        "Kwanga kunamira Adamu",
+        "Gucukura iriba ry'imodoka inyotewe"
+      ],
+      "answer": "Kwanga kunamira Adamu"
+    },
+    "location": {
+      "label": "Ikintu cy'ingenzi",
+      "options": [
+        "Itegeko ryo kuramya Adamu",
+        "Inkuge",
+        "Umunara muremure",
+        "Inzu ndende",
+        "Inyana ya zahabu"
+      ],
+      "answer": "Itegeko ryo kuramya Adamu"
+    },
+    "outcome": {
+      "label": "Ibisubizo",
+      "options": [
+        "Kwirukanwa n'umuvumo kugeza ku munsi w'urubanza",
+        "Gutabwa mu muriro no kurokorwa nta cyo byamutwaye",
+        "Kumirwa n'ifi nini",
+        "Kuzamurwa mu mwanya wo hejuru",
+        "Kurohama hamwe na Farawo n'abantu be"
+      ],
+      "answer": "Kwirukanwa n'umuvumo kugeza ku munsi w'urubanza"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

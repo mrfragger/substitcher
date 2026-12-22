@@ -1,0 +1,61 @@
+{
+  "title": "Budbringeren der advarede mod Ba'l",
+  "intro": "Du sporer en budbringers advarsel i Koranen, hvor et folk kaldes væk fra et falsk tilbedelsesobjekt og hen imod de bedste skabere. Følg sporene fra en bred mission til en unik afsluttende hyldest, og identificer personen bag historien.",
+  "clues": [
+    "Jeg blev sendt som budbringer til mit folk.",
+    "Mit folk fornægtede mig, bortset fra Allahs oprigtige tjenere iblandt dem.",
+    "Jeg spurgte mit folk, om de ikke ville frygte Allah.",
+    "Jeg advarede dem mod at påkalde Ba'l og forlade de bedste skabere, Allah, deres Herre og deres forfædres Herre.",
+    "Allah sendte fred over mig og beskrev mig som værende blandt de troende tjenere.",
+    "Allah efterlod mig en gunstig omtale blandt senere generationer."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Profeten Hud",
+        "Profeten Shuayb",
+        "Profeten Al-Yasa",
+        "Profeten Ilyas",
+        "Profeten Salih"
+      ],
+      "answer": "Profeten Ilyas"
+    },
+    "trial": {
+      "label": "Prøve/begivenhed",
+      "options": [
+        "At blive slugt af en stor fisk",
+        "At kalde et folk væk fra at påkalde Ba'l",
+        "At bygge en ark",
+        "At dele havet",
+        "At blive kastet i en ild"
+      ],
+      "answer": "At kalde et folk væk fra at påkalde Ba'l"
+    },
+    "location": {
+      "label": "Nøgleelement",
+      "options": [
+        "Ba'l",
+        "Guldkalven",
+        "Den brændende busk",
+        "Arken",
+        "Kaabaen"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Drukning i en oversvømmelse",
+        "Havets deling",
+        "En positiv omtale efterladt blandt senere generationer",
+        "At blive kastet i en ild",
+        "At blive slugt af en stor fisk"
+      ],
+      "answer": "En positiv omtale efterladt blandt senere generationer"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

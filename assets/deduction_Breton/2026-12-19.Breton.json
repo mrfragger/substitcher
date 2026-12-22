@@ -1,0 +1,61 @@
+{
+  "title": "Ar nac'hadenn a siellas un tonkadur",
+  "intro": "Emaoc'h o vont da gejañ gant un den hag a grog he istor gant ar sentidigezh hag ar lorc'h, ma cheñch ur nac'hadenn hepken un tonkad peurbadus. An den-se a oa e-touez ar re reizh en azeulerezh, met dibab a rae enebiñ pa oa bet gourc'hemennet dezhañ en em izelaat dirak ur grouadur all. Heuliit an titouroù eus ar gourc'hemenn kentañ betek ar mallozh diwezhañ, ha dizoloit piv eo an ene disfiz-se e gwirionez.",
+  "clues": [
+    "Krouet on bet diwar un tan hep moged hag azeulet em eus Allah e-touez an aeled e-pad pell",
+    "Gourc'hemennet e oa bet din stouiñ dirak Adam, koulskoude em eus nac'het, o lavarout e oan gwelloc'h egetañ",
+    "Lavaret em eus ne stoufen ket dirak unan ac'h eus krouet diwar pri, ha disfizet em eus da c'hourc'hemenn gant lorc'h",
+    "Skarzhet on bet eus ar Baradoz ha milliget gant Allah betek deiz ar varn",
+    "Touet em eus dre da c'halloud e touellfen da servijerien, nemet ar re a zo gwirion en o zouez",
+    "Dont a ran da vezañ un enebour d'an denelezh, o c'hwitellat da Adam hag e wreg er Baradoz evit o c'has war an hent fall"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Piv on-me ?",
+      "options": [
+        "Abu Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Prouenn/Darvoud",
+      "options": [
+        "Sevel un tour uhel da Faraon",
+        "Ober ul leue aour d'an dud",
+        "O sevel un arc'h evit chom bev diouzh al liñvadenn",
+        "Nac'hañ stouiñ dirak Adam",
+        "Toullañ ur puñs evit ur c'haravan sec'hed"
+      ],
+      "answer": "Nac'hañ stouiñ dirak Adam"
+    },
+    "location": {
+      "label": "Elfenn bennañ",
+      "options": [
+        "Ar gourc’hemenn da stouiñ da Adam",
+        "Un arc'h",
+        "Un tour uhel",
+        "Un ti sakr",
+        "Eul leue aour"
+      ],
+      "answer": "Ar gourc’hemenn da stouiñ da Adam"
+    },
+    "outcome": {
+      "label": "Disoc'h",
+      "options": [
+        "Skarzhadenn ha mallozh betek deiz ar varn",
+        "Bezañ taolet en tan ha saveteet hep bezañ gloazet",
+        "Bezañ lonket gant ur pesk bras",
+        "Bezañ savet betek ul lec'h uhel",
+        "O beuziñ gant Faraon hag e bobl"
+      ],
+      "answer": "Skarzhadenn ha mallozh betek deiz ar varn"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

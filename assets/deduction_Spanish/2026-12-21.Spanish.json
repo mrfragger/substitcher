@@ -1,0 +1,61 @@
+{
+  "title": "El mensajero que advirtió contra Baal",
+  "intro": "Estás siguiendo la advertencia de un mensajero en el Corán, donde se llama a un pueblo a abandonar un falso objeto de culto y dirigirse hacia el mejor de los creadores. Sigue las pistas desde una misión general hasta un singular homenaje final e identifica a la persona detrás de la historia.",
+  "clues": [
+    "Fui enviado como mensajero a mi pueblo.",
+    "Mi pueblo me negó, excepto los siervos sinceros de Alá que se encontraban entre ellos.",
+    "Pregunté a mi gente si no temían a Alá.",
+    "Les advertí que no invocaran a Ba'l y que abandonaran al mejor de los creadores, Alá, su Señor y el Señor de sus antepasados.",
+    "Allah me envió la paz y me describió como uno de los siervos creyentes.",
+    "Allah me dejó una mención favorable entre las generaciones posteriores."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "Profeta Hud",
+        "Profeta Shuayb",
+        "Profeta Al-Yasa",
+        "Profeta Ilyas",
+        "Profeta Salih"
+      ],
+      "answer": "Profeta Ilyas"
+    },
+    "trial": {
+      "label": "Prueba/Evento",
+      "options": [
+        "Ser tragado por un gran pez",
+        "Alejar a un pueblo de la invocación a Ba'l",
+        "Construyendo un arca",
+        "Separando el mar",
+        "Ser arrojado al fuego"
+      ],
+      "answer": "Alejar a un pueblo de la invocación a Ba'l"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "Ba'l",
+        "El becerro de oro",
+        "La zarza ardiente",
+        "El arca",
+        "La Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Ahogándose en una inundación",
+        "Separación del mar",
+        "Un recuerdo favorable dejado entre las generaciones posteriores.",
+        "Ser arrojado al fuego",
+        "Ser tragado por un gran pez"
+      ],
+      "answer": "Un recuerdo favorable dejado entre las generaciones posteriores."
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

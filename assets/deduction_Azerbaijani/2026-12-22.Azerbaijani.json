@@ -1,0 +1,61 @@
+{
+  "title": "Qanadlı Skaut Uzaq Xəbərlər Daşıyır",
+  "intro": "Təsəvvür edin ki, güclü bir hökmdara çatdırılan tək bir xəbər cəza və əfv arasında qərar verə biləcəyi uzaq bir məsafəni qət edən sürətli bir səyahət izləyirsiniz. Sözləri uzaq bir diyar, taxt və hökmdarın öz xalqınınkından fərqli bir ibadət forması haqqında xəbərlər çatdıran kiçik bir elçinin addımlarını izləmək üzrəsiniz. Diqqətlə qulaq asın, çünki bu hekayədəki hər bir detal Quranın özündən gəlir.",
+  "clues": [
+    "Mən danışa bilirdim və sözlərimi quşların danışığını başa düşən bir peyğəmbər başa düşürdü.",
+    "Xətkeşim quşları nəzərdən keçirəndə mən yox idim və araşdırdığım yerdən xəbərlərlə tez qayıtdım.",
+    "Əgər getməməyimlə bağlı açıq bir sənəd gətirməsəm, cəzalandırılacağım və ya qırğınla hədələndim.",
+    "Hökmdarım dedi ki, hesabatımı yoxlayıb doğruçu, yoxsa yalançılardan biri olduğumu yoxlayacaq.",
+    "Mən uzaq bir diyara uçmuşdum və hökmdarımın qoşunlarının görmədiklərini, o cümlədən Allahdan başqasına ibadət edən bir qövmü görmüşdüm.",
+    "Mən Səbada taxt almış və böyük bir qövmə hökmranlıq etmiş, Allahdan başqa günəşə səcdə edən bir qadından xəbər verdim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Allahın göndərdiyi qarğa",
+        "Hud-hud (Hüd-hud)",
+        "Vadinin Qarışqası",
+        "Salehin dişi dəvəsi",
+        "Yunusu Udan Balina"
+      ],
+      "answer": "Hud-hud (Hüd-hud)"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Qarışqalar vadisinə girmək əmri",
+        "Səbadan Süleymana xəbər çatdırmaq",
+        "Böyük bir balığın udması",
+        "İbrahim üçün su tapmaq üçün göndərilir",
+        "Sınaq üçün çaydan su içmək əmri"
+      ],
+      "answer": "Səbadan Süleymana xəbər çatdırmaq"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "İki bağın bağı",
+        "Qarışqalar vadisi",
+        "Yatanların mağarası",
+        "Səba torpağı",
+        "Bölünən dəniz"
+      ],
+      "answer": "Səba torpağı"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Yoxluğu üçün kəsilir",
+        "Süleyman, açıq-aydın bir dəlil və xəbər gətirdikdən sonra onu bağışlayır",
+        "Böyük bir balıq tərəfindən udulub",
+        "İnsanları qarışqalar vadisinə aparır",
+        "İbrahim üçün su tapmaq üçün göndərilir."
+      ],
+      "answer": "Süleyman, açıq-aydın bir dəlil və xəbər gətirdikdən sonra onu bağışlayır"
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Ntoma Oyo Akebisaki na Ba'l",
+  "intro": "Ozali kolanda likebisi ya motindami na Coran, epai wapi bato moko babengami mosika na eloko ya lokuta ya losambo epai ya mokeli ya malamu koleka. Landa bilembo uta na misio ya monene kino na lokumu ya bosukisi oyo ekeseni na mosusu, mpe yeba motango oyo ezali nsima ya lisolo.",
+  "clues": [
+    "Natindamaki lokola momemi-nsango epai ya bato na ngai.",
+    "Bato na ngai bawanganaki ngai, longola se basali ya sembo ya Allah kati na bango.",
+    "Natunaki bato na ngai soki bakobanga Allah te.",
+    "Nakebisaki bango na kobenga Ba’l mpe kotika mokeli ya malamu koleka, Allah, Nkolo na bango mpe Nkolo ya bankoko na bango.",
+    "Allah atindaki kimia likolo na ngai mpe alimbolaki ngai lokola nazali kati na basali ya bandimi.",
+    "Allah atikelaki ngai mention favorable na kati ya ba génération oyo elandaki."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nazali Nani?",
+      "options": [
+        "Mosakoli Hud",
+        "Mosakoli Shuayb",
+        "Mosakoli Al-Yasa",
+        "Mosakoli Ilyas",
+        "Mosakoli Salih"
+      ],
+      "answer": "Mosakoli Ilyas"
+    },
+    "trial": {
+      "label": "Momekano/Evenement",
+      "options": [
+        "Komelama na mbisi monene",
+        "Kobenga bato moko mosika na kobenga Ba’l",
+        "Kotonga masuwa",
+        "Kokabola mbu",
+        "Kobwakama na mɔtɔ"
+      ],
+      "answer": "Kobenga bato moko mosika na kobenga Ba’l"
+    },
+    "location": {
+      "label": "Elemento ya ntina",
+      "options": [
+        "Ba'l",
+        "Mwana ya ngɔmbɛ ya wolo",
+        "Nzete oyo ezali kozika",
+        "Sanduku yango",
+        "Ba Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Kozinda na mpela",
+        "Kokabwana ya mbu",
+        "Elobelami malamu oyo etikalaki epai ya bankola oyo elandaki",
+        "Kobwakama na mɔtɔ",
+        "Komelama na mbisi monene"
+      ],
+      "answer": "Elobelami malamu oyo etikalaki epai ya bankola oyo elandaki"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

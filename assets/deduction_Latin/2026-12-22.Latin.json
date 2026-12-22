@@ -1,0 +1,61 @@
+{
+  "title": "Explorator Alatus Nuntios Longinquos Ferens",
+  "intro": "Finge te celerem iter per vastam distantiam sequi, ubi una relatio ad potentem principem relata inter poenam et veniam decernere posset. Mox vestigia parvi nuntii sequeris, cuius verba nuntium de terra longinqua, throno, et cultu dissimili a populo ipsius principis portabant. Diligenter ausculta, nam omnia in hac narratione ex ipso Alcorano proveniunt.",
+  "clues": [
+    "Loqui poteram, et verba mea a propheta qui sermonem avium intellegebat intellexerunt.",
+    "Aberam cum regula mea aves inspiceret, et celeriter redii cum nuntiis ex loco quem perlustraveram.",
+    "Poena aut caede mihi minatus est nisi manifestam absentiae meae auctoritatem afferrem.",
+    "Princeps meus dixit se famam meam experturum esse ut videret utrum verax essem an inter mendaces.",
+    "In terram longinquam avolaveram et videram quae exercitus regis mei non viderat, inter quae populus qui praeter Deum colebat.",
+    "Renuntiavi de muliere in Saba, cui solium datum erat et populo magno regnabat, et quae se prostravit ad solem coram Deo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Corvus ab Allah Missus",
+        "Upupa (Hud-hud)",
+        "Formica Vallis",
+        "Camella Salih",
+        "Balaena Quae Yunum Deglutivit"
+      ],
+      "answer": "Upupa (Hud-hud)"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "Iussi ingredi vallem formicarum",
+        "Nuntios ex Saba ad Sulayman afferens",
+        "Ab magno pisce deglutitus",
+        "Missus ad aquam quaerendam pro Ibrahimo",
+        "Iussi ex flumine bibere quasi experimentum"
+      ],
+      "answer": "Nuntios ex Saba ad Sulayman afferens"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Hortus duorum hortorum",
+        "Vallis formicarum",
+        "Spelunca dormientium",
+        "Terra Sabae",
+        "Mare quod divisit"
+      ],
+      "answer": "Terra Sabae"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "Ob absentiam suam mactatur",
+        "Sulayman ei parcit postquam auctoritatem claram et nuntium affert.",
+        "A magno pisce devoratur",
+        "Ducit populum ad vallem formicarum",
+        "Mittitur ut aquam Ibrahimo inveniat."
+      ],
+      "answer": "Sulayman ei parcit postquam auctoritatem claram et nuntium affert."
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

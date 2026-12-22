@@ -1,0 +1,61 @@
+{
+  "title": "D'Ofleenung, déi e Schicksal versiegelt huet",
+  "intro": "Dir wäert eng Persoun begéinen, där hir Geschicht am Gehorsam an am Stolz ufänkt, wou eng eenzeg Verweigerung en éiwegt Schicksal ännert. Dës Persoun stoung ënnert de Gerechten an der Verehrung, awer huet sech géint d'Widdersproch entscheet, wéi se bestallt gouf, sech virun enger anerer Kreatioun ze demütigen. Follegt den Hiweiser vum éischte Gebot bis zum leschte Fluch, a fannt eraus, wien dës widdersprach Séil wierklech ass.",
+  "clues": [
+    "Ech sinn aus rauchlosem Feier geschaf ginn an hunn Allah laang ënner den Engelen ugebiet",
+    "Ech krut den Uerder, mech virum Adam ze knien, awer ech hunn refuséiert a behaapt, ech wier besser wéi hien",
+    "Ech hunn gesot, ech géif mech net virun engem verbéien, deen Dir aus Leem erschaf hutt, an ech hunn Äre Gebot mat Stolz a Fro gestallt",
+    "Ech gouf aus dem Paradäis verdriwwen a vun Allah bis zum Uerteel verflucht",
+    "Ech hunn bei Deng Muecht geschwuer, datt ech Deng Dénger täuschen géif, ausser déi, déi éierlech ënner hinne sinn.",
+    "Ech sinn e Feind vun der Mënschheet ginn, hunn dem Adam a senger Fra am Paradäis geflüstert, si op de falschen Wee ze bréngen"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "Abu Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Prozess/Evenement",
+      "options": [
+        "En héijen Tuerm fir de Pharao bauen",
+        "E gëllene Kalb fir d'Leit maachen",
+        "Eng Ark bauen fir eng Iwwerschwemmung ze iwwerliewen",
+        "Refuséiert sech dem Adam ze néierbéien",
+        "E Brunn fir eng duuschtereg Caravan gruewen"
+      ],
+      "answer": "Refuséiert sech dem Adam ze néierbéien"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "Den Uerder, sech virum Adam ze néierbéien",
+        "Eng Ark",
+        "En héijen Tuerm",
+        "En hellegt Haus",
+        "E gëllent Kalb"
+      ],
+      "answer": "Den Uerder, sech virum Adam ze néierbéien"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Verdreiwung an e Fluch bis zum Uerteelsdag",
+        "An d'Feier gehäit a gerett ouni Verletzung",
+        "Vun engem grousse Fësch verschléckt ginn",
+        "Op eng héich Statioun erhuewe ginn",
+        "Erdrénken mam Pharao a sengem Vollek"
+      ],
+      "answer": "Verdreiwung an e Fluch bis zum Uerteelsdag"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

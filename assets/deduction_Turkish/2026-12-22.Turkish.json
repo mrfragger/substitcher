@@ -1,0 +1,61 @@
+{
+  "title": "Uzaklardan Haberler Getiren Kanatlı İzci",
+  "intro": "Uçsuz bucaksız bir mesafeyi aşan hızlı bir yolculuğu hayal edin; güçlü bir hükümdara getirilen tek bir rapor, ceza ile af arasında karar verebilir. Uzak bir diyarın, bir tahtın ve hükümdarın kendi halkından farklı bir ibadet biçiminin haberini taşıyan küçük bir elçinin adımlarını takip etmek üzeresiniz. Dikkatlice dinleyin, çünkü bu anlatıdaki her ayrıntı Kur'an'ın kendisinden geliyor.",
+  "clues": [
+    "Konuşabiliyordum ve sözlerim, kuşların dilini anlayan bir peygamber tarafından anlaşılıyordu.",
+    "Hükümdar kuşları incelerken ben yoktum ve incelediğim bir yerden haberlerle hızla geri döndüm.",
+    "Yokluğum için geçerli bir belge getirmediğim takdirde cezalandırılmakla veya öldürülmekle tehdit edildim.",
+    "Hükümdarım, doğruyu söyleyip söylemediğimi veya yalancılar arasında olup olmadığımı görmek için raporumu test edeceğini söyledi.",
+    "Uzak bir diyara uçmuş ve hükümdarımın ev sahiplerinin görmediği şeyleri görmüştüm; Allah'tan başka ibadet eden bir halkı da görmüştüm.",
+    "Saba'da, kendisine tahta oturtulmuş ve büyük bir halkı yöneten, Allah'ın yanı sıra güneşe de secde eden bir kadından bahsettim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Allah tarafından gönderilen kuzgun",
+        "Çavuşkuşu (Hud-hud)",
+        "Vadinin Karıncası",
+        "Salih'in Dişi Devesi",
+        "Yunus'u Yutan Balina"
+      ],
+      "answer": "Çavuşkuşu (Hud-hud)"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "Karıncalar vadisine girmekle görevlendirilmek",
+        "Saba'dan Süleyman'a haberler getiriyoruz.",
+        "Büyük bir balık tarafından yutulmak",
+        "İbrahim için su bulmaya gönderilmek",
+        "Bir sınav olarak nehirden su içmeye zorlanmak."
+      ],
+      "answer": "Saba'dan Süleyman'a haberler getiriyoruz."
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "İki bahçenin bahçesi",
+        "Karıncalar Vadisi",
+        "Uyuyanların Mağarası",
+        "Saba ülkesi",
+        "bölen deniz"
+      ],
+      "answer": "Saba ülkesi"
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Yokluğu nedeniyle katlediliyor.",
+        "Sulayman, yetkili makama açık bir bilgi ve netlik getirmesinin ardından onu bağışlıyor.",
+        "Büyük bir balık tarafından yutulur.",
+        "Bu, insanları karıncalar vadisine götürür.",
+        "İbrahim için su bulmak üzere gönderildi."
+      ],
+      "answer": "Sulayman, yetkili makama açık bir bilgi ve netlik getirmesinin ardından onu bağışlıyor."
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

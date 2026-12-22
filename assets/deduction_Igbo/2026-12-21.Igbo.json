@@ -1,0 +1,61 @@
+{
+  "title": "Onye Ozi nke Dọrọ Aka Ná Ntị megide Bel",
+  "intro": "Ị na-esochi ịdọ aka ná ntị nke onye ozi n'ime Quran, ebe a na-akpọ ndị mmadụ ka ha pụọ ​​n'ihe ụgha a na-efe ofufe gaa n'ebe onye okike kacha mma nọ. Soro ihe ndị a na-egosi site na ozi sara mbara ruo na onyinye mmechi pụrụ iche, ma chọpụta onye nọ n'azụ akụkọ ahụ.",
+  "clues": [
+    "E zigara m dịka onye ozi nye ndị m.",
+    "Ndị m gọnarịrị m, ma e wezụga ndị ohu Allah n'ezie n'etiti ha.",
+    "Ajụrụ m ndị m ma ha agaghị atụ egwu Allah.",
+    "Adọọla m ha aka ná ntị ka ha ghara ịkpọku Bel ma hapụ onye kacha mma n'ime ndị okike, Allah, Onyenwe ha na Onyenwe ndị nna nna ha.",
+    "Allah zitere udo n'ahụ m ma kọwaa m dị ka onye so n'ime ndị ohu kwere ekwe.",
+    "Allah hapụrụ m aha ọma n'etiti ọgbọ ndị ga-abịa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ònye ka m bụ?",
+      "options": [
+        "Onye Amụma Hud",
+        "Onye Amụma Shuaib",
+        "Onye Amụma Al-Yasa",
+        "Onye Amụma Ilyas",
+        "Onye Amụma Salih"
+      ],
+      "answer": "Onye Amụma Ilyas"
+    },
+    "trial": {
+      "label": "Nnwale/Ihe Omume",
+      "options": [
+        "Ịbụ onye azụ̀ dị egwu loro",
+        "Ịkpọ ndị mmadụ ka ha ghara ịkpọku Bel",
+        "Ịrụ ụgbọ",
+        "Ikewa oké osimiri",
+        "Ịtụba n'ime ọkụ"
+      ],
+      "answer": "Ịkpọ ndị mmadụ ka ha ghara ịkpọku Bel"
+    },
+    "location": {
+      "label": "Isi Ihe",
+      "options": [
+        "Ba'l",
+        "Nwa ehi ọlaedo ahụ",
+        "Osisi ahụ na-ere ọkụ",
+        "Ụgbọ ahụ",
+        "Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Nsonaazụ",
+      "options": [
+        "Imiri mmiri n'ime idei mmiri",
+        "Nkewa nke oké osimiri",
+        "E kwuru okwu ọma n'etiti ọgbọ ndị sochirinụ",
+        "Ịtụba n'ime ọkụ",
+        "Ịbụ onye azụ̀ dị egwu loro"
+      ],
+      "answer": "E kwuru okwu ọma n'etiti ọgbọ ndị sochirinụ"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Refuzul care a pecetluit o soartă",
+  "intro": "Ești pe cale să întâlnești o figură a cărei poveste începe în ascultare și mândrie, unde un singur refuz schimbă un destin etern. Această persoană s-a aflat printre cei drepți în adorare, dar a ales sfidarea atunci când i s-a poruncit să se umilească în fața unei alte creații. Urmărește indiciile de la prima poruncă până la blestemul final și descoperă cine este cu adevărat acest suflet sfidător.",
+  "clues": [
+    "Am fost creat din foc fără fum și l-am adorat pe Allah printre îngeri mult timp.",
+    "Mi s-a poruncit să mă prosternez înaintea lui Adam, dar am refuzat, susținând că sunt mai bun decât el.",
+    "Am spus că nu mă voi închina celui pe care l-ai creat din lut și am contestat porunca Ta cu mândrie",
+    "Am fost expulzat din Paradis și blestemat de Allah până la Ziua Judecății",
+    "Am jurat pe puterea Ta că voi înșela pe robii Tăi, afară de cei sinceri dintre ei",
+    "Am devenit un dușman al omenirii, șoptindu-le lui Adam și soției sale în Paradis să-i rătăcesc."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cine sunt eu?",
+      "options": [
+        "Abu Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Proces/Eveniment",
+      "options": [
+        "Construirea unui turn înalt pentru Faraon",
+        "Făcând un vițel de aur pentru popor",
+        "Construirea unei arce pentru a supraviețui unui potop",
+        "Refuzând să se prosterneze înaintea lui Adam",
+        "Săpând o fântână pentru o caravană însetată"
+      ],
+      "answer": "Refuzând să se prosterneze înaintea lui Adam"
+    },
+    "location": {
+      "label": "Element cheie",
+      "options": [
+        "Porunca de a se prosterna înaintea lui Adam",
+        "O arcă",
+        "Un turn înalt",
+        "O casă sacră",
+        "Un vițel de aur"
+      ],
+      "answer": "Porunca de a se prosterna înaintea lui Adam"
+    },
+    "outcome": {
+      "label": "Rezultat",
+      "options": [
+        "Expulzare și blestem până în Ziua Judecății",
+        "Fiind aruncat în foc și salvat nevătămat",
+        "Fiind înghițit de un pește mare",
+        "Fiind ridicat la o poziție înaltă",
+        "Înecându-se alături de Faraon și poporul său"
+      ],
+      "answer": "Expulzare și blestem până la Ziua Judecății"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

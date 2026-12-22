@@ -1,0 +1,61 @@
+{
+  "title": "Redkirina ku çarenûsek mohr kir",
+  "intro": "Tu dê rastî kesayetekî we werî ku çîroka wî bi îtaet û serbilindiyê dest pê dike, ku redkirinek çarenûsek herheyî diguherîne. Ev kes di nav rastan de di perestinê de sekinî, lê dema ku ji wî re hat gotin ku li ber afirandinek din dilnizm be, serîhildan hilbijart. Ji fermana yekem heta nifira dawî nîşanan bişopînin û kifş bikin ka ev giyanê serhildêr bi rastî kî ye.",
+  "clues": [
+    "Ez ji agirê bê dû hatim afirandin û demek dirêj di nav milyaketan de ji Xwedê re îbadet kirim",
+    "Ferman li min hat kirin ku ez ji Adem re secde bikim, lê min red kir, û got ku ez ji wî çêtir im",
+    "Min got ez ê li ber yê ku te ji axê afirandî serî netewînim, û min bi serbilindî fermana Te red kir.",
+    "Ez ji bihuştê hatim derxistin û Xwedê nifir li min kir heta roja qiyametê",
+    "Min bi hêza te sond xwar ku ez ê bendeyên te bixapînim, ji bilî yên ku di nav wan de rastgo ne.",
+    "Ez bûm dijminê mirovahiyê, di bihuştê de ji Adem û jina wî re çirçirçirand da ku wan ji rê derxim"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Ebû Cehl",
+        "Haman",
+        "Bel'am ibn Ba'ura",
+        "Îblîs",
+        "El-Welîd ibn el-Muxîre"
+      ],
+      "answer": "Îblîs"
+    },
+    "trial": {
+      "label": "Ceribandin/Bûyer",
+      "options": [
+        "Avakirina bircê bilind ji bo Fîrewn",
+        "Çêkirina golikekî zêrîn ji bo gel",
+        "Avakirina keştiyekê ji bo xilasbûna ji tofanê",
+        "Redkirina secdekirina ji Adem re",
+        "Kolandina bîrekê ji bo karwanekî tî"
+      ],
+      "answer": "Redkirina secdekirina ji Adem re"
+    },
+    "location": {
+      "label": "Hêmana Sereke",
+      "options": [
+        "Fermana secdekirinê ji Adem re",
+        "Keştiyek",
+        "Bircêkî bilind",
+        "Malekî pîroz",
+        "Golikê zêrîn"
+      ],
+      "answer": "Fermana secdekirinê ji Adem re"
+    },
+    "outcome": {
+      "label": "Netîce",
+      "options": [
+        "Derxistin û nifir heta Roja Qiyametê",
+        "Diavêjin nav agir û bê zirar xilas dibin",
+        "Ji aliyê masiyek mezin ve tê daqurtandin",
+        "Bilindkirin bo astek bilind",
+        "Bi Fîrewn û gelê wî re xeniqîn"
+      ],
+      "answer": "Derxistin û nifir heta Roja Qiyametê"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

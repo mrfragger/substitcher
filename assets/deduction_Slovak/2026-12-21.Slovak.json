@@ -1,0 +1,61 @@
+{
+  "title": "Posol, ktorý varoval pred Ba'lom",
+  "intro": "Sledujete varovanie posla v Koráne, kde sú ľudia vyzývaní od falošného objektu uctievania k najlepšiemu zo stvoriteľov. Sledujte indície od širokého poslania až po jedinečnú záverečnú poctu a identifikujte postavu, ktorá sa skrýva za príbehom.",
+  "clues": [
+    "Bol som poslaný ako posol k môjmu ľudu.",
+    "Môj ľud ma popieral, okrem úprimných služobníkov Alaha medzi nimi.",
+    "Spýtal som sa svojho ľudu, či sa nebudú báť Alaha.",
+    "Varoval som ich pred vzývaním Ba'la a opustením najlepšieho zo stvoriteľov, Alaha, svojho Pána a Pána svojich predkov.",
+    "Alah mi zoslal mier a označil ma za jedného z veriacich služobníkov.",
+    "Alah mi zanechal priaznivú zmienku medzi neskoršími generáciami."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Prorok Hud",
+        "Prorok Šuajb",
+        "Prorok Al-Yasa",
+        "Prorok Iljas",
+        "Prorok Sálih"
+      ],
+      "answer": "Prorok Iljas"
+    },
+    "trial": {
+      "label": "Skúšobná verzia/udalosť",
+      "options": [
+        "Byť prehltnutý veľkou rybou",
+        "Odvolávajúc ľud od vzývania Ba'la",
+        "Stavba archy",
+        "Rozdeľovanie mora",
+        "Byť hodený do ohňa"
+      ],
+      "answer": "Odvolávajúc ľud od vzývania Ba'la"
+    },
+    "location": {
+      "label": "Kľúčový prvok",
+      "options": [
+        "Ba'l",
+        "Zlaté teľa",
+        "Horiaci ker",
+        "Archa",
+        "Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Výsledok",
+      "options": [
+        "Utopenie sa v povodni",
+        "Rozdeľovanie mora",
+        "Priaznivá zmienka zanechaná medzi neskoršími generáciami",
+        "Byť hodený do ohňa",
+        "Byť prehltnutý veľkou rybou"
+      ],
+      "answer": "Priaznivá zmienka zanechaná medzi neskoršími generáciami"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

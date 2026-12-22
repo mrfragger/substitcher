@@ -1,0 +1,61 @@
+{
+  "title": "Ergamaa Ba'l irraa Akeekkachiise",
+  "intro": "Qur’aana keessatti akeekkachiisa ergamaa hordofaa jirta, bakka ummanni tokko meeshaa ibaadaa sobaa irraa fagaatee gara uumamtoota hunda caalutti waamamu. Ergama bal’aa irraa hanga kabaja cufiinsaa adda ta’etti ragaalee hordofaa, akkasumas nama seenaa duuba jiru adda baafadhaa.",
+  "clues": [
+    "Ergamaa ta'ee saba kootti ergame.",
+    "Ummanni kiyya na gane, gabroota Rabbii ikhlaasa isaan keessa jiran malee.",
+    "Ummata kiyya Rabbiin hin sodaattu jedheen gaafadhe.",
+    "Ba’l waamuu fi uumamtoota hundarra gaarii ta’e Rabbiin Gooftaa isaanii fi Gooftaa abbootii isaanii akka hin dhiisne isaan akeekkachiise.",
+    "Rabbiin nagaa natti ergee gabroota mu’minoota keessaa akkan ta’e na ibse.",
+    "Rabbiin dhaloota boodaa biratti maqaa gaarii naaf dhiise."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ani Eenyu?",
+      "options": [
+        "Nabi Hud",
+        "Nabi Shuayb",
+        "Nabi Al-Yaasaa",
+        "Nabi Ilyaas",
+        "Nabi Saalih"
+      ],
+      "answer": "Nabi Ilyaas"
+    },
+    "trial": {
+      "label": "Yaali/Taatee",
+      "options": [
+        "Qurxummii guddaa tokkoon liqimfamuu",
+        "Ummata tokko Ba'l waamuu irraa fagaatee waamuun",
+        "Taabotaa ijaaruu",
+        "Galaana addaan baasuu",
+        "Ibiddatti darbatamuu"
+      ],
+      "answer": "Ummata tokko Ba'l waamuu irraa fagaatee waamuun"
+    },
+    "location": {
+      "label": "Qaama Ijoo",
+      "options": [
+        "Ba'l",
+        "Re'ee warqee",
+        "Bosona gubaa jiru",
+        "Taabotni",
+        "Kaabaa"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Bu'aa",
+      "options": [
+        "Lolaan liqimfamuu",
+        "Gargar bahuu galaanaa",
+        "Dhaloota boodaa biratti kan hafe eeruun mijataa",
+        "Ibidda keessa darbatamuu",
+        "Qurxummii guddaa tokkoon liqimfamuu"
+      ],
+      "answer": "Dhaloota boodaa biratti kan hafe eeruun mijataa"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

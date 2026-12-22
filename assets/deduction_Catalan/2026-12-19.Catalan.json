@@ -1,0 +1,61 @@
+{
+  "title": "La negativa que va segellar un destí",
+  "intro": "Esteu a punt de conèixer una figura la història de la qual comença en l'obediència i l'orgull, on una sola negativa canvia un destí etern. Aquest individu es va situar entre els justos en adoració, però va triar la desafiança quan se li va ordenar que s'humillés davant d'una altra creació. Segueix les pistes des del primer manament fins a la maledicció final i descobreix qui és realment aquesta ànima desafiant.",
+  "clues": [
+    "Vaig ser creat de foc sense fum i vaig adorar Al·là entre els àngels durant molt de temps",
+    "Em van ordenar que em prosternés davant d'Adam, però em vaig negar, afirmant que era millor que ell",
+    "Vaig dir que no m'inclinaria davant d'algú que vas crear d'argila, i vaig desafiar el teu manament amb orgull",
+    "Vaig ser expulsat del Paradís i maleït per Al·là fins al Dia del Judici",
+    "Vaig jurar pel teu poder que enganyaria els teus servents, excepte els qui són sincers d'entre ells",
+    "Em vaig convertir en enemic de la humanitat, xiuxiuejant a Adam i la seva dona al Paradís que els desviés"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui sóc jo?",
+      "options": [
+        "Abu Jahl",
+        "Aman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Prova/Esdeveniment",
+      "options": [
+        "Construint una torre alta per al faraó",
+        "Fer un vedell d'or per al poble",
+        "Construint una arca per sobreviure a un diluvi",
+        "Rebutjant prostrar-se davant d'Adam",
+        "Cavant un pou per a una caravana assedegada"
+      ],
+      "answer": "Rebutjant prostrar-se davant d'Adam"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "El manament de prostrar-se davant d'Adam",
+        "Una arca",
+        "Una torre alta",
+        "Una casa sagrada",
+        "Un vedell d'or"
+      ],
+      "answer": "El manament de prostrar-se davant d'Adam"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Expulsió i maledicció fins al Dia del Judici",
+        "Ser llançat al foc i salvat il·lès",
+        "Ser engolit per un gran peix",
+        "Ser elevat a una posició elevada",
+        "Ofegant-se amb el faraó i el seu poble"
+      ],
+      "answer": "Expulsió i maledicció fins al Dia del Judici"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

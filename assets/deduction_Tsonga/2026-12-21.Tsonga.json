@@ -1,0 +1,61 @@
+{
+  "title": "Murhumiwa Loyi A tsundzuxeke hi Ba’l",
+  "intro": "U landzelela xilemukiso xa murhumiwa eka Quran, laha vanhu va vitaniwaka ku suka eka nchumu wa mavunwa wa vugandzeri ku ya eka vatumbuluxi lavanene. Landzelela swikombiso kusuka eka vurhumiwa byo anama kuya eka ku xixima ko hlawuleka ko pfala, naswona u kuma xifaniso lexi nga endzhaku ka xitori.",
+  "clues": [
+    "Ndzi rhumeriwe ku va murhumiwa eka vanhu va mina.",
+    "Vanhu va mina va ndzi landzurile, handle ka malandza yo tshembeka ya Allah exikarhi ka vona.",
+    "Ndzi vutise vanhu va mina loko va nga ta chava Allah.",
+    "Ndzi va tsundzuxile leswaku va nga vitani Ba’l ni ku siya vatumbuluxi lavanene ngopfu, Allah, Hosi ya vona ni Hosi ya vakokwa wa vona.",
+    "Allah u ndzi rhumele ku rhula naswona u ndzi hlamusele tanihi loyi a nga exikarhi ka malandza lama pfumelaka.",
+    "Allah u ndzi siyele ku boxiwa lokunene exikarhi ka tinxaka ta le ndzhaku."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Xana Ndzi mani?",
+      "options": [
+        "Muprofeta Hud",
+        "Muprofeta Shuayb",
+        "Muprofeta Al-Yasa",
+        "Muprofeta Ilyas",
+        "Muprofeta Salih"
+      ],
+      "answer": "Muprofeta Ilyas"
+    },
+    "trial": {
+      "label": "Xikambelo/Xiendlakalo",
+      "options": [
+        "Ku mitiwa hi nhlampfi leyikulu",
+        "Ku vitana vanhu ekule ni ku vitana Ba’l",
+        "Ku aka ngalava",
+        "Ku hambanyisa lwandle",
+        "Ku lahleriwa endzilweni"
+      ],
+      "answer": "Ku vitana vanhu ekule ni ku vitana Ba’l"
+    },
+    "location": {
+      "label": "Xiphemu xa Nkoka",
+      "options": [
+        "Ba'l",
+        "Rhole ra nsuku",
+        "Xihlahla lexi pfurhaka",
+        "Areka",
+        "Va kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Mbuyelo",
+      "options": [
+        "Ku nwela eka ndhambi",
+        "Ku hambanisiwa ka lwandle",
+        "Ku boxiwa lokunene loku siyiweke exikarhi ka tinxaka ta le ndzhaku",
+        "Ku hoxiwa endzilweni",
+        "Ku mitiwa hi nhlampfi leyikulu"
+      ],
+      "answer": "Ku boxiwa lokunene loku siyiweke exikarhi ka tinxaka ta le ndzhaku"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

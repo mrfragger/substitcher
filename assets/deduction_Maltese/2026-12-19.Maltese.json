@@ -1,0 +1,61 @@
+{
+  "title": "Ir-Rifjut li Ssiġilla Destin",
+  "intro": "Int se tiltaqa' ma' figura li l-istorja tagħha tibda fl-ubbidjenza u l-kburija, fejn rifjut wieħed ibiddel destin etern. Dan l-individwu kien fost il-ġusti fil-qima, iżda għażel id-diffikultà meta ġie ordnat biex jumilja ruħu quddiem ħolqien ieħor. Segwi l-indikazzjonijiet mill-ewwel kmand sal-aħħar saħta, u skopri min hi tassew din ir-ruħ ribelluża.",
+  "clues": [
+    "Jiena ġejt maħluq minn nar bla duħħan u qgħadt lil Alla fost l-anġli għal żmien twil.",
+    "Ġejt ordnat ninżel quddiem Adam, iżda rrifjutajt, billi stqarr li kont aħjar minnu",
+    "Għedt li ma nmilx quddiem wieħed li ħlaqt mit-tafal, u sfidajt il-kmand tiegħek b’kburija",
+    "Jiena ġejt imkeċċi mill-Ġenna u misħut minn Alla sal-Jum tal-Ġudizzju",
+    "Ħlift bis-setgħa tiegħek li se nqarraq bil-qaddejja tiegħek, ħlief dawk li huma sinċieri fosthom",
+    "Sirt għadu għall-umanità, ngħedt lil Adam u lil martu fil-Ġenna biex inwassalhom għat-triq it-tajba"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "Abu Jahl",
+        "Ħaman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Prova/Avveniment",
+      "options": [
+        "Il-bini ta’ torri għoli għall-Fargħun",
+        "Jagħmlu għoġol tad-deheb għall-poplu",
+        "Il-bini ta’ arka biex jgħix wara dilluvju",
+        "Jirrifjuta li jinżel quddiem Adam",
+        "Tħaffer bir għal karavana bil-għatx"
+      ],
+      "answer": "Jirrifjuta li jinżel quddiem Adam"
+    },
+    "location": {
+      "label": "Element Ewlieni",
+      "options": [
+        "Il-kmand biex wieħed jinżel quddiem Adam",
+        "Arka",
+        "Torri għoli",
+        "Dar sagra",
+        "Għoġol tad-deheb"
+      ],
+      "answer": "Il-kmand biex wieħed jinżel quddiem Adam"
+    },
+    "outcome": {
+      "label": "Riżultat",
+      "options": [
+        "Tkeċċija u saħta sal-Jum tal-Ġudizzju",
+        "Mitfugħ fin-nar u salvat bla ħsara",
+        "Nibla’ minn ħuta kbira",
+        "Li tittella’ għal post għoli",
+        "Għerqet mal-Fargħun u n-nies tiegħu"
+      ],
+      "answer": "Tkeċċija u saħta sal-Jum tal-Ġudizzju"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

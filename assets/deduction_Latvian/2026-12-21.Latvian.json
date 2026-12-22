@@ -1,0 +1,61 @@
+{
+  "title": "Vēstnesis, kas brīdināja par Ba'l",
+  "intro": "Jūs izsekojat vēstneša brīdinājumam Korānā, kur tauta tiek aicināta atteikties no viltus pielūgsmes objekta un pievērsties labākajiem radītājiem. Sekojiet norādēm no plašas misijas līdz unikālam noslēguma veltījumam un identificējiet stāsta varoņu.",
+  "clues": [
+    "Es tiku sūtīts kā vēstnesis pie savas tautas.",
+    "Mani ļaudis mani noliedza, izņemot patiesos Allāha kalpus viņu vidū.",
+    "Es jautāju saviem ļaudīm, vai viņi nebīsies Allāha.",
+    "Es viņus brīdināju piesaukt Bālu un neatstāt labāko no radītājiem, Allāhu, savu Kungu un savu senču Kungu.",
+    "Allāhs man sūtīja mieru un raksturoja mani kā ticīgo kalpu.",
+    "Allāhs atstāja man labvēlīgu pieminēšanu vēlāko paaudžu vidū."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Pravietis Huds",
+        "Pravietis Šuaibs",
+        "Pravietis Al-Jasa",
+        "Pravietis Iļja",
+        "Pravietis Salihs"
+      ],
+      "answer": "Pravietis Iļja"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Tikt norītai lielai zivij",
+        "Aicinot tautu atteikties no Bāla piesaukšanas",
+        "Šķirsta būvēšana",
+        "Šķirot jūru",
+        "Tiekot iemests ugunī"
+      ],
+      "answer": "Aicinot tautu atteikties no Bāla piesaukšanas"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Ba'l",
+        "Zelta teļš",
+        "Degošais krūms",
+        "Šķirsts",
+        "Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Slīkšana plūdos",
+        "Jūras šķiršanās",
+        "Labvēlīga pieminēšana atstāta vēlākajās paaudzēs",
+        "Iemešana ugunī",
+        "Tikt norītai lielai zivij"
+      ],
+      "answer": "Labvēlīga pieminēšana atstāta vēlākajās paaudzēs"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

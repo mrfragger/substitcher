@@ -1,0 +1,61 @@
+{
+  "title": "Rasuulkii Ka Digay Bacal",
+  "intro": "Waxaad ku raadraacaysaa digniinta rasuulka ee Qur'aanka, halkaas oo dadka looga yeerayo shay been ah oo la caabudo oo loo jeedinayo abuurayaasha ugu fiican. Raac tilmaamaha laga soo bilaabo hawlgal ballaaran ilaa xaflad gaar ah oo xidhitaan ah, oo aqoonso qofka ka dambeeya sheekada.",
+  "clues": [
+    "Waxaa la ii soo diray rasuul ahaan dadkayga.",
+    "Dadkaygu way i beeniyeen, marka laga reebo addoommada Alle ee daacadda ah oo iyaga ka mid ah.",
+    "Waxaan dadkayga weydiiyay inay ka cabsan doonin Alle iyo in kale.",
+    "Waxaan uga digay inay ku baryaan Bacal oo ay ka tagaan abuurayaasha ugu wanaagsan, Allah, Rabbigooda iyo Rabbigii awowayaashood.",
+    "Ilaahay wuxuu igu soo dejiyay nabad, wuxuuna igu tilmaamay inaan ka mid ahay addoommada mu'miniinta ah.",
+    "Ilaahay wuxuu iiga tagay xus wanaagsan jiilalka dambe."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Nabi Huud",
+        "Nabi Shucayb",
+        "Nabi Al-Yasa",
+        "Nabi Ilyaas",
+        "Nabi Saalix"
+      ],
+      "answer": "Nabi Ilyaas"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "Kalluun weyn oo liqaya",
+        "Baaq dad ka fogeeya inay Bacal ku baryaan",
+        "Dhisidda doon",
+        "Kala qaybsanaanta badda",
+        "In lagu tuuro dab"
+      ],
+      "answer": "Baaq dad ka fogeeya inay Bacal ku baryaan"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Ba'l",
+        "Dibigii dahabka ahaa",
+        "Geedka gubanaya",
+        "Sanduuqii",
+        "Kacbada"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Ku qaraqmidda daad",
+        "Qaybinta badda",
+        "Xus wanaagsan ayaa ka tagtay jiilalka dambe",
+        "In dab lagu tuuro",
+        "Kalluun weyn oo liqaya"
+      ],
+      "answer": "Xus wanaagsan ayaa ka tagtay jiilalka dambe"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

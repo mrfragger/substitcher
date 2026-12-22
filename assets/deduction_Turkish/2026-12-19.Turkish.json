@@ -1,0 +1,61 @@
+{
+  "title": "Kaderi Belirleyen Reddetme",
+  "intro": "İtaat ve gururla başlayan, tek bir reddedişin ebedi kaderi değiştirdiği bir figürle tanışmak üzeresiniz. Bu kişi, ibadette dürüstler arasında yer alırken, başka bir yaratılışın önünde alçakgönüllü olması emredildiğinde isyanı seçti. İlk emirden son lanete kadar ipuçlarını takip edin ve bu isyankar ruhun gerçekte kim olduğunu keşfedin.",
+  "clues": [
+    "Ben dumansız ateşten yaratıldım ve uzun süre melekler arasında Allah'a ibadet ettim.",
+    "Bana Âdem'in önünde secde etmem emredildi, fakat ben ondan daha üstün olduğumu iddia ederek reddettim.",
+    "Topraktan yarattığın birine boyun eğmeyeceğimi söyledim ve emrine gururla meydan okudum.",
+    "Cennetten kovuldum ve kıyamet gününe kadar Allah tarafından lanetlendim.",
+    "Senin kudretine yemin ederim ki, aralarında samimi olanlar hariç, kullarını saptıracağım.",
+    "İnsanlığın düşmanı oldum, cennette Âdem ve karısına fısıldayarak onları yoldan çıkardım."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Ebu Cehl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "İblis",
+        "El-Valid ibn el-Muğira"
+      ],
+      "answer": "İblis"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "Firavun için yüksek bir kule inşa etmek",
+        "Halk için altın bir buzağı yapmak",
+        "Tufandan kurtulmak için bir gemi inşa etmek",
+        "Adem'e secde etmeyi reddetmek",
+        "Susamış bir karavan için kuyu kazmak"
+      ],
+      "answer": "Adem'e secde etmeyi reddetmek"
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Âdem'e secde etme emri",
+        "Bir gemi",
+        "Yüksek bir kule",
+        "kutsal bir ev",
+        "altın buzağı"
+      ],
+      "answer": "Âdem'e secde etme emri"
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Kıyamet Gününe kadar sürgün ve lanet.",
+        "Ateşe atılıp yara almadan kurtarılmak",
+        "Büyük bir balık tarafından yutulmak",
+        "Yüksek bir mevkiye yükseltilmek",
+        "Firavun ve halkıyla birlikte boğulmak"
+      ],
+      "answer": "Kıyamet Gününe kadar sürgün ve lanet."
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

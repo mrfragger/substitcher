@@ -1,0 +1,61 @@
+{
+  "title": "Kuramba Kwakasimbisa Mugumo",
+  "intro": "Wava kuda kusangana nemunhu ane nyaya yake inotangira mukuteerera nekuzvikudza, uko kuramba kamwe chete kunochinja ramangwana risingaperi. Munhu uyu akamira pakati pevakarurama mukunamata, asi akasarudza kusateerera paakarayirwa kuzvininipisa pamberi pechimwe chisikwa. Tevedzera zviratidzo kubva pamurairo wekutanga kusvika pakutukwa kwekupedzisira, uye tsvaga kuti mweya uyu unotsamwisa ndiani zvechokwadi.",
+  "clues": [
+    "Ndakasikwa kubva mumoto usina utsi uye ndakanamata Allah pakati pevatumwa kwenguva yakareba",
+    "Ndakarayirwa kuti ndipfugamire Adhamu, asi ndakaramba, ndichiti ndiri nani kupfuura iye",
+    "Ndakati handingakotamire kune wamakagadzira kubva muvhu, uye ndakapikisa murairo wenyu nekudada",
+    "Ndakadzingwa muParadhiso ndikatukwa naAllah kusvika pazuva rekutongwa",
+    "Ndakapika nesimba renyu kuti ndaizotsausa varanda venyu, kunze kweavo vane chokwadi pakati pavo",
+    "Ndakava muvengi wevanhu, ndichizevezera kuna Adhamu nemukadzi wake muParadhiso kuti ndivatsause"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Abu Jahl",
+        "Hamani",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Kuvakira Farao shongwe refu",
+        "Kugadzira mhuru yegoridhe yevanhu",
+        "Kuvaka areka kuti ipone mafashamo",
+        "Kuramba kupfugamira Adhamu",
+        "Kuchera tsime rekaravhani ine nyota"
+      ],
+      "answer": "Kuramba kupfugamira Adhamu"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Murairo wekupfugamira Adhamu",
+        "Areka",
+        "Shongwe refu",
+        "Imba tsvene",
+        "Mhuru yendarama"
+      ],
+      "answer": "Murairo wekupfugamira Adhamu"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Kudzingwa uye kutukwa kusvika pazuva rekutongwa",
+        "Kukandwa mumoto ndokuponeswa vasina kukuvara",
+        "Kumedzwa nehove huru",
+        "Kukwidziridzwa panzvimbo yakakwirira",
+        "Kunyura pamwe chete naFarao nevanhu vake"
+      ],
+      "answer": "Kudzingwa uye kutukwa kusvika pazuva rekutongwa"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

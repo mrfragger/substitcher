@@ -1,0 +1,61 @@
+{
+  "title": "A torre erguida contra o ceo",
+  "intro": "Imaxina estar nunha corte real onde o poder fala con absoluta confianza e unha figura de confianza recibe a orde de construír algo imposible. Este individuo móvese entre un trono e un forno de barro, encargado dunha misión que desafía os propios ceos. Segue as pistas e descubre quen é esta persoa.",
+  "clues": [
+    "Servín na corte dun poderoso gobernante que afirmaba ter autoridade sobre os ceos e a terra.",
+    "Encargáronme unha tarefa que ningún construtor común lle pediría que realizase.",
+    "O meu gobernante quería contemplar un Deus que negaba, elevándose por riba das nubes.",
+    "Recollín arxila e ladrillos cocidos para erguer unha estrutura destinada a alcanzar o ceo.",
+    "Estiven ao carón dun gobernante que se opuxo a que un profeta chamase á xente ao único Deus verdadeiro.",
+    "Eu son Amán, a quen se lle ordenou construír unha torre para que o faraón puidese subir aos ceos."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quen son eu?",
+      "options": [
+        "Namrud",
+        "Qarun",
+        "Dhul-Qarnayn",
+        "Talut",
+        "Amán"
+      ],
+      "answer": "Amán"
+    },
+    "trial": {
+      "label": "Proba/Evento",
+      "options": [
+        "Esculpindo casas nas montañas",
+        "Tragando as cordas e os bastóns dos magos",
+        "Cavando un pozo para un exército sedento",
+        "Construíndo unha torre alta para chegar aos ceos",
+        "Construíndo unha gran arca para sobrevivir a unha inundación"
+      ],
+      "answer": "Construíndo unha torre alta para chegar aos ceos"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "O becerro de ouro",
+        "A Arca",
+        "A Kaaba",
+        "Unha torre alta construída de arxila cocida",
+        "O pozo de Zamzam"
+      ],
+      "answer": "Unha torre alta construída de arxila cocida"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Convertinme nun profeta e fun enviado a unha nova nación",
+        "Fun tragado pola terra xunto cos meus tesouros",
+        "Creín, arrepentínme e salveime de afogarme",
+        "O plan do faraón foi exposto e a torre non puido alcanzar os ceos",
+        "Fun lanzado a un lume que se volveu fresco e pacífico"
+      ],
+      "answer": "O plan do faraón foi exposto e a torre non puido alcanzar os ceos"
+    }
+  },
+  "verseRef": "40:37",
+  "arabic": "أَسْبَـٰبَ ٱلسَّمَـٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَـٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ كَـٰذِبًۭا ۚ وَكَذَٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِ ۚ وَمَا كَيْدُ فِرْعَوْنَ إِلَّا فِى تَبَابٍۢ",
+  "verse": "The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar.\" And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin. (40:37)"
+}

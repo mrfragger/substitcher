@@ -1,0 +1,61 @@
+{
+  "title": "Omubaka Eyalabula ku Ba'l",
+  "intro": "Olondoola okulabula kw’omubaka mu Quran, abantu gye bayitibwa okuva ku kintu eky’obulimba eky’okusinza eri abatonzi abasinga obulungi. Goberera obubonero okuva ku misoni engazi okutuuka ku kusiima okw’enjawulo okuggalawo, era ozuule ffiga eri emabega w’emboozi.",
+  "clues": [
+    "Nasindikibwa ng’omubaka eri abantu bange.",
+    "Abantu bange banneegaana, okuggyako abaddu ba Allah abeesimbu mu bo.",
+    "Nabuuza abantu bange oba tebajja kutya Allah.",
+    "Nabalabula obutakoowoola Ba’l n’okuleka abatonzi abasinga obulungi, Allah, Mukama waabwe era Mukama wa bajjajjaabwe.",
+    "Allah yansindikira emirembe n’annyonyola nga ndi mu baddu abakkiriza.",
+    "Allah yandekera okwogera okulungi mu milembe egyaddirira."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nze Ani?",
+      "options": [
+        "Nabbi Hud",
+        "Nabbi Shuayb",
+        "Nabbi Al-Yasa",
+        "Nabbi Ilyas",
+        "Nabbi Salih"
+      ],
+      "answer": "Nabbi Ilyas"
+    },
+    "trial": {
+      "label": "Okugezesebwa/Ekibaddewo",
+      "options": [
+        "Okumira ekyennyanja ekinene",
+        "Okuyita abantu okuva ku kukoowoola Ba’li",
+        "Okuzimba eryato",
+        "Okwawula ennyanja",
+        "Okusuulibwa mu muliro"
+      ],
+      "answer": "Okuyita abantu okuva ku kukoowoola Ba’li"
+    },
+    "location": {
+      "label": "Ekintu Ekikulu",
+      "options": [
+        "Ba'l",
+        "Ennyana eya zaabu",
+        "Ekisaka ekyokya",
+        "Essanduuko",
+        "Aba Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Ebivudemu",
+      "options": [
+        "Okubbira mu mataba",
+        "Okwawukana kw’ennyanja",
+        "Okwogerwako okulungi okwalekebwawo mu milembe egyaddirira",
+        "Okusuulibwa mu muliro",
+        "Okumira ekyennyanja ekinene"
+      ],
+      "answer": "Okwogerwako okulungi okwalekebwawo mu milembe egyaddirira"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

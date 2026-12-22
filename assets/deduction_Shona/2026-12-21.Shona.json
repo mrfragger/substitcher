@@ -1,0 +1,61 @@
+{
+  "title": "Mutumwa Akanyevera Bhaari",
+  "intro": "Uri kutevera yambiro yemutumwa muKorani, apo vanhu vanodanwa kubva kune chinhu chenhema chekunamatwa vachienda kune vagadziri vakanakisisa. Tevedzera zviratidzo kubva pabasa guru kusvika pakurangarira kwekupedzisira kwakasiyana, uye ziva munhu ari shure kwenyaya yacho.",
+  "clues": [
+    "Ndakatumwa semutumwa kuvanhu vangu.",
+    "Vanhu vangu vakandiramba, kunze kwevashumiri vaAllah vakatendeseka pakati pavo.",
+    "Ndakabvunza vanhu vangu kana vaisazotya Allah.",
+    "Ndakavayambira kuti vasashevedze Bhaari uye vasiye vasiki vakanakisisa, Allah, Ishe wavo uye Ishe wemadzitateguru avo.",
+    "Allah vakanditumira rugare uye vakanditsanangura semumwe wevaranda vanotenda.",
+    "Mwari akandisiira kutaurwa kwakanaka pakati pezvizvarwa zvinotevera."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Muporofita Hud",
+        "Muporofita Shuayb",
+        "Muprofita Al-Yasa",
+        "Muprofita Ilyas",
+        "Muprofita Salih"
+      ],
+      "answer": "Muprofita Ilyas"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Kumedzwa nehove huru",
+        "Kudana vanhu kuti varege kudana Bhaari",
+        "Kuvaka areka",
+        "Kuparadzanisa gungwa",
+        "Kukandwa mumoto"
+      ],
+      "answer": "Kudana vanhu kuti varege kudana Bhaari"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Bha'l",
+        "Mhuru yegoridhe",
+        "Gwenzi riri kupfuta",
+        "Areka",
+        "Kaaba"
+      ],
+      "answer": "Bha'l"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Kunyura mumafashamo",
+        "Kupatsanurwa kwegungwa",
+        "Kutaurwa kwakanaka kwakasara pakati pezvizvarwa zvinotevera",
+        "Kukandwa mumoto",
+        "Kumedzwa nehove huru"
+      ],
+      "answer": "Kutaurwa kwakanaka kwakasara pakati pezvizvarwa zvinotevera"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

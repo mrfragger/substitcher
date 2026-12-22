@@ -1,0 +1,61 @@
+{
+  "title": "Ba'l haqida ogohlantirgan Payg'ambar",
+  "intro": "Siz Qur'onda bir xalq soxta sig'inish obyektidan eng yaxshi ijodkorlarga tomon chaqirilgan elchining ogohlantirishini kuzatmoqdasiz. Keng qamrovli missiyadan tortib noyob yakuniy ehtiromgacha bo'lgan ishoralarga amal qiling va hikoya ortidagi shaxsni aniqlang.",
+  "clues": [
+    "Men qavmimga elchi qilib yuborildim.",
+    "Qavmim meni yolg'onchi qildi, faqat ular orasida Allohning xolis bandalarigina bor edi.",
+    "Men qavmimdan Allohdan qo'rqmaydilarmi, deb so'radim.",
+    "Men ularni Ba'lga ibodat qilishdan va yaratuvchilarning eng yaxshisi, o'zlarining va ota-bobolarining Parvardigori Allohni tark etishdan ogohlantirdim.",
+    "Alloh menga salom yubordi va meni mo'min bandalar qatorida deb sifatladi.",
+    "Alloh keyingi avlodlar orasida menga yaxshi nom qoldirdi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Payg'ambar Hud",
+        "Payg'ambar Shuayb",
+        "Payg'ambar Al-Yasa",
+        "Payg'ambar Ilyos",
+        "Payg'ambar Solih"
+      ],
+      "answer": "Payg'ambar Ilyos"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Katta baliq tomonidan yutib yuborilmoqda",
+        "Ba'lni chaqirishdan odamlarni uzoqlashtirish",
+        "Kema qurish",
+        "Dengizni ikkiga bo'lish",
+        "Olovga tashlanmoqda"
+      ],
+      "answer": "Ba'lni chaqirishdan odamlarni uzoqlashtirish"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Ba'l",
+        "Oltin buzoq",
+        "Yonayotgan buta",
+        "Kema",
+        "Ka'ba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "To'fonda cho'kish",
+        "Dengizning ikkiga bo'linishi",
+        "Keyingi avlodlar orasida ijobiy eslatma qoldirildi",
+        "Olovga tashlanmoqda",
+        "Katta baliq tomonidan yutib yuborilmoqda"
+      ],
+      "answer": "Keyingi avlodlar orasida ijobiy eslatma qoldirildi"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

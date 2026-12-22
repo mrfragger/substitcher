@@ -1,0 +1,61 @@
+{
+  "title": "Uka khititix Ba'l ukar iwxt'käna ukax",
+  "intro": "Jumax Quran ukanx mä yatiyirin iwxt’awip thaqhasktaxa, kawkhantix mä markax mä k’ari yupaychañ yät jayarst’ayat wali suma lurayirinakar jawsatawa. Mä jach’a misión ukhat mä sapa tukuyañ jach’añchäwir p’iqinchäwinak arktañamawa, ukat sarnaqäwin qhipäxankir jaqir uñt’añamawa.",
+  "clues": [
+    "Nayarojj mä yatiyiritwa markajar khitanitäyäta.",
+    "Jaqinakajax janiw sasaw sapxitu, jan ukax jupanak taypinx Allah-an chiqa chuyman luqtirinakapaw jan iyawsapkituti.",
+    "Nayax markajaruw jiskt’ta, jupanakax janiw Allah ukar axsarapkaniti.",
+    "Nayax jupanakarux iwxt’awayta, Ba’l ukar jawsañataki ukat wali suma lurayirinakar jaytañataki, Allah, Tatitupa ukat nayra achachilanakapan Tatitupa.",
+    "Allah jupax sumankañ apayanitu ukat iyawsiri luqtirinak taypinktwa sasaw qhanañcht’itu.",
+    "Allah jupax qhipa maranakan mä suma arsuwi jaytawayi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Khitis nayajja?",
+      "options": [
+        "Hud profetajj akham sänwa:",
+        "Shuayb profetax ukham sataynawa",
+        "Profeta Al-Yasa ukax mä juk’a pachanakanwa",
+        "Profeta Ilyas jupaw ukham luratayna",
+        "Salih profetax ukham sataynawa"
+      ],
+      "answer": "Profeta Ilyas jupaw ukham luratayna"
+    },
+    "trial": {
+      "label": "Yant’awi/Evento",
+      "options": [
+        "Jach’a challwampi manq’antatäña",
+        "Mä markar jawsaña, Ba’l sat chachar jawsañat jayarstʼayaña",
+        "Mä arca luraña",
+        "Lamar quta jaljaña",
+        "Ninar jaquntatäña"
+      ],
+      "answer": "Mä markar jawsaña, Ba’l sat chachar jawsañat jayarstʼayaña"
+    },
+    "location": {
+      "label": "Elemento Clave ukax mä juk’a pachanakanwa",
+      "options": [
+        "Ba'l sat jaqe",
+        "Quri waka qalluxa",
+        "Uka nina nakhaskir quqaxa",
+        "Uka arca",
+        "Uka Kaaba"
+      ],
+      "answer": "Ba'l sat jaqe"
+    },
+    "outcome": {
+      "label": "Utjiri",
+      "options": [
+        "Uma jalsun umamp chhaqhayasiña",
+        "Lamar quta t’aqanuqtawi",
+        "Mä suma arsuwix qhipa maranakanx jaytawayi",
+        "Ninar jaquntatäña",
+        "Jach’a challwampi manq’antatäña"
+      ],
+      "answer": "Mä suma arsuwix qhipa maranakanx jaytawayi"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

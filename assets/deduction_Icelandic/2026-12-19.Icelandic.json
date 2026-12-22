@@ -1,0 +1,61 @@
+{
+  "title": "Höfnunin sem innsiglaði örlögin",
+  "intro": "Þú ert að fara að hitta persónu sem sögu hans hefst í hlýðni og stolti, þar sem ein höfnun breytir eilífri örlögum. Þessi einstaklingur stóð meðal hinna réttlátu í tilbeiðslu, en valdi samt óhlýðni þegar honum var boðið að auðmýkja sig fyrir annarri sköpun. Fylgdu vísbendingunum frá fyrstu skipuninni til loka bölvunarinnar og uppgötvaðu hver þessi óhlýðna sál í raun og veru er.",
+  "clues": [
+    "Ég var skapaður úr reyklausum eldi og tilbað Allah meðal engla í langan tíma",
+    "Mér var fyrirskipað að krjúpa fyrir Adam, en ég neitaði og hélt því fram að ég væri betri en hann",
+    "Ég sagði að ég myndi ekki lúta fyrir þeim sem þú skapaðir úr leir, og ég véfengdi boðorð þín með stolti",
+    "Ég var rekinn úr Paradís og bölvaður af Allah allt til dómsdags.",
+    "Ég sór við mátt þinn að ég myndi leiða þjóna þína afvega, nema þá sem eru einlægir meðal þeirra.",
+    "Ég varð óvinur mannkynsins, hvíslaði að Adam og konu hans í Paradís að leiða þau afvega"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hver er ég?",
+      "options": [
+        "Abú Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Íblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Íblis"
+    },
+    "trial": {
+      "label": "Tilraun/Viðburður",
+      "options": [
+        "Að byggja háan turn fyrir Faraó",
+        "Að búa til gullkálf handa fólkinu",
+        "Að smíða örk til að lifa af flóð",
+        "Neitaði að krjúpa fyrir Adam",
+        "Að grafa brunn fyrir þyrsta hjólhýsi"
+      ],
+      "answer": "Neitaði að krjúpa fyrir Adam"
+    },
+    "location": {
+      "label": "Lykilatriði",
+      "options": [
+        "Skipunin um að krjúpa fyrir Adam",
+        "Örk",
+        "Hátt turn",
+        "Heilagt hús",
+        "Gullkálfur"
+      ],
+      "answer": "Skipunin um að krjúpa fyrir Adam"
+    },
+    "outcome": {
+      "label": "Niðurstaða",
+      "options": [
+        "Útlegð og bölvun til dómsdags",
+        "Að vera kastað í eldinn og bjargað ómeiddum",
+        "Að vera gleyptur af stórum fiski",
+        "Að vera alinn upp í háa stöðu",
+        "Að drukkna með Faraó og fólki hans"
+      ],
+      "answer": "Útlegð og bölvun til dómsdags"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

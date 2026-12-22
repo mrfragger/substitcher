@@ -1,0 +1,61 @@
+{
+  "title": "Ar C'hannad a eveshaas a-enep Ba'l",
+  "intro": "Emaoc'h o heuliañ diwall ur c'hannad er C'horan, ma vez galvet ur bobl kuit eus un dra faos da azeuliñ war-zu ar gwellañ krouerien. Heuliañ an titouroù eus ur gefridi ledan betek un enor dibar evit klozañ, ha gouzout piv a zo a-dreñv an istor.",
+  "clues": [
+    "Kaset on bet evel kannad etrezek va fobl.",
+    "Ma fobl a nac'has ac'hanon, nemet servijerien gwirion Allah en o zouez.",
+    "Goulenn a ran digant ma fobl hag-eñ ne vefe ket aon gant Allah.",
+    "Diwallet em eus anezho a-enep galv Ba'l ha lezel ar gwellañ krouerien, Allah, o Aotrou hag Aotrou o zadoù-kozh.",
+    "Allah a gasas ar peoc'h warnon hag a zisplege din e oan e-touez ar servijerien kredennek.",
+    "Allah a lezas din ur meneg mat e-touez ar rummadoù diwezhatoc'h."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Piv on-me ?",
+      "options": [
+        "Profed Hud",
+        "Ar profed Shuayb",
+        "Ar profed Al-Yasa",
+        "Ar profed Ilyas",
+        "Ar profed Salih"
+      ],
+      "answer": "Ar profed Ilyas"
+    },
+    "trial": {
+      "label": "Prouenn/Darvoud",
+      "options": [
+        "Bezañ lonket gant ur pesk bras",
+        "Gervel ur bobl pell diouzh galv Ba'l",
+        "O sevel un arc'h",
+        "Dispartiañ ar mor",
+        "Bezañ taolet en tan"
+      ],
+      "answer": "Gervel ur bobl pell diouzh galv Ba'l"
+    },
+    "location": {
+      "label": "Elfenn bennañ",
+      "options": [
+        "Ba'l",
+        "Al leue aour",
+        "Ar vodenn o teviñ",
+        "An arc'h",
+        "Ar C'haaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Disoc'h",
+      "options": [
+        "Beuzet en ul liñvadenn",
+        "Disparti ar mor |",
+        "Ur meneg mat lezet e-touez ar rummadoù diwezhatoc'h",
+        "Bezañ taolet en tan",
+        "Bezañ lonket gant ur pesk bras"
+      ],
+      "answer": "Ur meneg mat lezet e-touez ar rummadoù diwezhatoc'h"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

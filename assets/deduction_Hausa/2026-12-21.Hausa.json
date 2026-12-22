@@ -1,0 +1,61 @@
+{
+  "title": "Manzon da Ya Yi Gargaɗi Game da Ba'al",
+  "intro": "Kana bin diddigin gargaɗin manzo a cikin Alqur'ani, inda ake kiran mutane daga abin bauta na ƙarya zuwa ga mafi kyawun masu halitta. Bi alamun daga wani babban aiki zuwa wani muhimmin yabo na rufewa, kuma ka gano mutumin da ke bayan labarin.",
+  "clues": [
+    "An aiko ni a matsayin manzo ga mutanena.",
+    "Mutanena sun ƙaryata ni, sai dai bayin Allah na gaskiya daga cikinsu.",
+    "Na tambayi mutanena ko ba za su ji tsoron Allah ba?",
+    "Na yi musu gargaɗi game da kiran Ba'al da barin mafi kyawun masu halitta, Allah, Ubangijinsu kuma Ubangijin kakanninsu.",
+    "Allah ya yi min sallama ya kuma siffanta ni a matsayin cikin bayin muminai.",
+    "Allah ya bar min ambato mai kyau a tsakanin tsararraki masu zuwa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wanene Ni?",
+      "options": [
+        "Annabi Hud",
+        "Annabi Shu'aib",
+        "Annabi Al-Yasa",
+        "Annabi Ilyas",
+        "Annabi Salihu"
+      ],
+      "answer": "Annabi Ilyas"
+    },
+    "trial": {
+      "label": "Gwaji/Taron",
+      "options": [
+        "Babban kifi ya haɗiye shi",
+        "Kiran mutane daga kiran Ba'al",
+        "Gina jirgin ruwa",
+        "Raba teku",
+        "Ana jefa shi cikin wuta"
+      ],
+      "answer": "Kiran mutane daga kiran Ba'al"
+    },
+    "location": {
+      "label": "Babban Sinadari",
+      "options": [
+        "Ba'al",
+        "Ɗan maraƙin zinariya",
+        "Dajin da ke ƙonewa",
+        "Akwatin",
+        "Ka'aba"
+      ],
+      "answer": "Ba'al"
+    },
+    "outcome": {
+      "label": "Sakamako",
+      "options": [
+        "Nutsewa cikin ambaliyar ruwa",
+        "Rabuwar teku",
+        "An ambaci kyakkyawan ambato a tsakanin tsararraki na gaba",
+        "Ana jefa shi cikin wuta",
+        "Babban kifi ya haɗiye shi"
+      ],
+      "answer": "An ambaci kyakkyawan ambato a tsakanin tsararraki na gaba"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

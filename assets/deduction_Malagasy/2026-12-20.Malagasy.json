@@ -1,0 +1,61 @@
+{
+  "title": "Ny Tilikambo Natsangana Mifanatrika Amin'ny Lanitra",
+  "intro": "Alaivo sary an-tsaina hoe mijoro eo amin'ny lapan'ny mpanjaka ianao, izay misy fahefana miteny amim-pahatokiana tanteraka, ary misy olona iray azo itokisana nodidiana hanorina zavatra tsy ho vita. Mifindra eo anelanelan'ny seza fiandrianana sy ny lafaoro tanimanga io olona io, ary manana iraka izay manohitra ny lanitra mihitsy. Araho ireo fanoroana ary fantaro hoe iza io olona io.",
+  "clues": [
+    "Niasa tao amin'ny lapan'ny mpitondra mahery iray izay nilaza ho manana fahefana amin'ny lanitra sy ny tany aho.",
+    "Nomena asa izay tsy hangatahina hataon'ny mpanao trano tsotra mihitsy aho.",
+    "Te-hijery Andriamanitra izay nolaviny ny mpanapaka ahy, tamin'ny fiakarany ambonin'ny rahona.",
+    "Nanangona tanimanga aho ary nandoro biriky mba hananganana rafitra izay natao hahatratra ny lanitra.",
+    "Nijoro teo anilan'ny mpitondra iray izay nanohitra ny mpaminany iray izay niantso ny olona ho amin'Andriamanitra tokana sady marina aho.",
+    "Izaho no Hamana, ilay nodidiana hanorina tilikambo mba hahafahan'i Farao miakatra any an-danitra."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Namroud",
+        "Karun",
+        "Dhul-Qarnayn",
+        "Talut",
+        "Hamana"
+      ],
+      "answer": "Hamana"
+    },
+    "trial": {
+      "label": "Fitsapana/Hetsika",
+      "options": [
+        "Fanamboarana trano ho lasa tendrombohitra",
+        "Mitelina ny tady sy ny tehin'ny mpanao majika",
+        "Mihady lavadrano ho an'ny tafika mangetaheta",
+        "Manangana tilikambo avo mba hahatratra ny lanitra",
+        "Fanamboarana sambo fiara lehibe mba ho tafavoaka velona amin'ny safodrano"
+      ],
+      "answer": "Manangana tilikambo avo mba hahatratra ny lanitra"
+    },
+    "location": {
+      "label": "Singa fototra",
+      "options": [
+        "Ilay zanak'omby volamena",
+        "Ny Fiara",
+        "Ny Kaaba",
+        "Tilikambo avo vita amin'ny tanimanga nendasina",
+        "Ny lavadranon'i Zamzam"
+      ],
+      "answer": "Tilikambo avo vita amin'ny tanimanga nendasina"
+    },
+    "outcome": {
+      "label": "vokatra",
+      "options": [
+        "Lasa mpaminany aho ary nirahina ho any amin'ny firenena vaovao",
+        "Natelin'ny tany aho niaraka tamin'ny harenako",
+        "Nino aho, nibebaka, ary voavonjy tamin'ny fahafatesana an-drano",
+        "Niharihary ny teti-dratsin'i Farao ka tsy nahatratra ny lanitra intsony ilay tilikambo",
+        "Natsipy tao anaty afo izay nanjary mangatsiaka sy milamina aho"
+      ],
+      "answer": "Niharihary ny teti-dratsin'i Farao ka tsy nahatratra ny lanitra intsony ilay tilikambo"
+    }
+  },
+  "verseRef": "40:37",
+  "arabic": "أَسْبَـٰبَ ٱلسَّمَـٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَـٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ كَـٰذِبًۭا ۚ وَكَذَٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِ ۚ وَمَا كَيْدُ فِرْعَوْنَ إِلَّا فِى تَبَابٍۢ",
+  "verse": "The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar.\" And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin. (40:37)"
+}

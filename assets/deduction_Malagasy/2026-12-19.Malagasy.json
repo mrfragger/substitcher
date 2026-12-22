@@ -1,0 +1,61 @@
+{
+  "title": "Ny fandavana izay nanisy tombo-kase ny lahatra",
+  "intro": "Hihaona amin'olona iray izay manomboka amin'ny fankatoavana sy ny avonavona ny tantarany, izay manova ny lahatra mandrakizay ny fandavana iray monja. Nijoro teo anivon'ny olo-marina nivavaka ity olona ity, nefa nifidy ny hanohitra rehefa nodidiana hanetry tena teo anoloan'ny zavaboary hafa. Araho ireo fanoroana manomboka amin'ny didy voalohany ka hatramin'ny ozona farany, ary fantaro hoe iza marina io fanahy mpikomy io.",
+  "clues": [
+    "Noforonina avy tamin'ny afo tsy misy setroka aho ary nivavaka tamin'i Allah teo anivon'ireo anjely nandritra ny fotoana ela.",
+    "Nodidiana hiankohoka teo anatrehan'i Adama aho, nefa nandà, nilaza fa tsara kokoa noho izy aho",
+    "Nilaza aho fa tsy hiankohoka eo anatrehan'izay noforoninao tamin'ny tanimanga, ary nanohitra ny didinao tamim-pireharehana aho",
+    "Noroahina hiala ny Paradisa aho ary nozonin'i Allah mandra-pahatongan'ny Andro Fitsarana",
+    "Nianiana tamin'ny herinao aho fa hamitaka ny mpanomponao, afa-tsy ireo izay marina amin'izy ireo.",
+    "Lasa fahavalon'ny olombelona aho, nibitsibitsika tamin'i Adama sy ny vadiny tao amin'ny Paradisa mba hitarika azy ireo amin'ny lalan-diso."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Abu Jahl",
+        "Hamana",
+        "Bal'am ibn Ba'ura",
+        "Iblisy",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblisy"
+    },
+    "trial": {
+      "label": "Fitsapana/Hetsika",
+      "options": [
+        "Fanorenana tilikambo avo ho an'i Farao",
+        "Manao ombilahy kely volamena ho an'ny olona",
+        "Fanamboarana sambo fiara mba ho tafavoaka velona amin'ny safodrano",
+        "Tsy nety niankohoka teo anatrehan'i Adama",
+        "Mihady lavadrano ho an'ny andian-kalava mangetaheta"
+      ],
+      "answer": "Tsy nety niankohoka teo anatrehan'i Adama"
+    },
+    "location": {
+      "label": "Singa fototra",
+      "options": [
+        "Ny didy hiankohoka eo anatrehan'i Adama",
+        "Vata masina",
+        "Tilikambo avo",
+        "Trano masina",
+        "Ombilahy kely volamena"
+      ],
+      "answer": "Ny didy hiankohoka eo anatrehan'i Adama"
+    },
+    "outcome": {
+      "label": "vokatra",
+      "options": [
+        "Fandroahana sy ozona mandra-pahatongan'ny Andro Fitsarana",
+        "Natsipy tao anaty afo ary voavonjy tsy naninona",
+        "Voatelina trondro lehibe",
+        "Asandratra ho amin'ny toerana ambony",
+        "Niara-nalevina tamin'i Farao sy ny vahoakany"
+      ],
+      "answer": "Fandroahana sy ozona mandra-pahatongan'ny Andro Fitsarana"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

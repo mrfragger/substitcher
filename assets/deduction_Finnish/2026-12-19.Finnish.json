@@ -1,0 +1,61 @@
+{
+  "title": "Kieltäytyminen, joka sinetöi kohtalon",
+  "intro": "Olet pian kohtaamassa hahmon, jonka tarina alkaa kuuliaisuudesta ja ylpeydestä, jossa yksi ainoa kieltäytyminen muuttaa ikuisen kohtalon. Tämä henkilö seisoi vanhurskaiden joukossa palvonnassa, mutta valitsi uhman, kun häntä käskettiin nöyrtymään toisen luomuksen edessä. Seuraa vihjeitä ensimmäisestä käskystä viimeiseen kiroukseen ja paljasta kuka tämä uhmakas sielu todella on.",
+  "clues": [
+    "Minut luotiin savuttomasta tulesta ja palvoin Allahia enkelien joukossa pitkään",
+    "Minua käskettiin kumartamaan Aadamin edessä, mutta kieltäydyin väittäen olevani häntä parempi",
+    "Sanoin, etten kumartaisi sitä, jonka loit savesta, ja haastoin käskysi ylpeydellä",
+    "Minut karkotettiin paratiisista ja Allah kirosi minut tuomiopäivään asti",
+    "Minä vannoin sinun voimasi kautta, että eksyttäisin palvelijoitasi, paitsi ne, jotka heidän joukossaan ovat vilpittömiä",
+    "Minusta tuli ihmiskunnan vihollinen, kuiskasin Aadamille ja hänen vaimolleen paratiisissa johtaakseni heidät harhaan"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Abu Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Korkean tornin rakentaminen faaraolle",
+        "Kultaisen vasikan tekeminen kansalle",
+        "Arkin rakentaminen selviytymään tulvasta",
+        "Kieltäytyi kumartamasta Aadamin edessä",
+        "Kaivon kaivaminen janoiselle asuntovaunulle"
+      ],
+      "answer": "Kieltäytyi kumartamasta Aadamin edessä"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Käsky kumartaa Aadamin edessä",
+        "Arkki",
+        "Korkea torni",
+        "Pyhä talo",
+        "Kultainen vasikka"
+      ],
+      "answer": "Käsky kumartaa Aadamin edessä"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Karkotus ja kirous tuomiopäivään asti",
+        "Heitetään tuleen ja pelastetaan vahingoittumattomana",
+        "Suuren kalan nielaisemaksi joutuminen",
+        "Korkealle asemalle nostaminen",
+        "Hukkumassa faaraon ja hänen kansansa kanssa"
+      ],
+      "answer": "Karkotus ja kirous tuomiopäivään asti"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

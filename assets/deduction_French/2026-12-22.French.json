@@ -1,0 +1,61 @@
+{
+  "title": "L'éclaireur ailé porteur de nouvelles lointaines",
+  "intro": "Imaginez un voyage éclair à travers un immense territoire, où un simple rapport rapporté à un souverain puissant pourrait décider du sort du souverain, entre châtiment et pardon. Vous allez suivre les pas d'un messager dont les paroles portaient la nouvelle d'une terre lointaine, d'un trône et d'un culte différent de celui du peuple du souverain. Écoutez attentivement, car chaque détail de ce récit provient du Coran lui-même.",
+  "clues": [
+    "Je pouvais parler, et mes paroles étaient comprises par un prophète qui comprenait le langage des oiseaux.",
+    "J'étais absent lorsque mon représentant a examiné les oiseaux, et je suis revenu rapidement avec des nouvelles d'un endroit que j'avais exploré.",
+    "J'ai été menacé de punition ou d'abattage si je ne fournissais pas une justification claire de mon absence.",
+    "Mon dirigeant a dit qu'il vérifierait mon rapport pour voir si j'étais sincère ou si je mentais.",
+    "J'avais volé jusqu'à une terre lointaine et j'avais vu ce que l'armée de mon souverain n'avait pas vu, notamment un peuple qui adorait autre chose qu'Allah.",
+    "J'ai rapporté l'histoire d'une femme à Saba qui avait reçu un trône et régnait sur un grand peuple, et qui se prosternait devant le soleil aux côtés d'Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Le Corbeau envoyé par Allah",
+        "La huppe (Hud-hud)",
+        "La fourmi de la vallée",
+        "La chamelle de Salih",
+        "La baleine qui a avalé Yunus"
+      ],
+      "answer": "La huppe (Hud-hud)"
+    },
+    "trial": {
+      "label": "Essai/Événement",
+      "options": [
+        "Recevant l'ordre d'entrer dans la vallée des fourmis",
+        "Des nouvelles de Saba à Sulayman",
+        "Être avalé par un grand poisson",
+        "Envoyé chercher de l'eau pour Ibrahim",
+        "Recevoir l'ordre de boire à une rivière en guise d'épreuve"
+      ],
+      "answer": "Des nouvelles de Saba à Sulayman"
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "Le jardin de deux jardins",
+        "La vallée des fourmis",
+        "La grotte des dormeurs",
+        "Le pays de Saba",
+        "La mer qui a divisé"
+      ],
+      "answer": "Le pays de Saba"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "On la massacre pour son absence",
+        "Sulayman l'épargne après qu'il ait apporté une autorité claire et des nouvelles",
+        "Il est avalé par un grand poisson",
+        "Il conduit les gens à la vallée des fourmis",
+        "Elle est envoyée chercher de l'eau pour Ibrahim"
+      ],
+      "answer": "Sulayman l'épargne après qu'il ait apporté une autorité claire et des nouvelles"
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "El missatger que va advertir contra Ba'l",
+  "intro": "Esteu resseguint l'advertència d'un missatger a l'Alcorà, on un poble és cridat a allunyar-se d'un fals objecte de culte cap al millor dels creadors. Seguiu les pistes des d'una missió àmplia fins a un homenatge final únic i identifiqueu la figura que hi ha darrere de la història.",
+  "clues": [
+    "Vaig ser enviat com a missatger al meu poble.",
+    "El meu poble em va negar, excepte els servents sincers d'Al·là que hi ha entre ells.",
+    "Vaig preguntar al meu poble si no temerien Al·là.",
+    "Els vaig advertir que no invoquessin Baal i no abandonessin el millor dels creadors, Al·là, el seu Senyor i el Senyor dels seus avantpassats.",
+    "Al·là va enviar la pau sobre mi i em va descriure com un dels servents creients.",
+    "Al·là em va deixar una menció favorable entre les generacions posteriors."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui sóc jo?",
+      "options": [
+        "Profeta Hud",
+        "Profeta Shuayb",
+        "Profeta Al-Yasa",
+        "Profeta Ilyas",
+        "Profeta Salih"
+      ],
+      "answer": "Profeta Ilyas"
+    },
+    "trial": {
+      "label": "Prova/Esdeveniment",
+      "options": [
+        "Ser engolit per un gran peix",
+        "Cridant a un poble perquè no invoqui Ba'l",
+        "Construint una arca",
+        "Separant el mar",
+        "Ser llançat al foc"
+      ],
+      "answer": "Cridant a un poble perquè no invoqui Ba'l"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Ba'l",
+        "El vedell d'or",
+        "L'arbust ardent",
+        "L'arca",
+        "La Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Ofegar-se en una inundació",
+        "Separació del mar",
+        "Una menció favorable que va quedar entre les generacions posteriors",
+        "Ser llançat al foc",
+        "Ser engolit per un gran peix"
+      ],
+      "answer": "Una menció favorable que va quedar entre les generacions posteriors"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

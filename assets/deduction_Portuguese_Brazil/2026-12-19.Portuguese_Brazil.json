@@ -1,0 +1,61 @@
+{
+  "title": "A Recusa Que Selou um Destino",
+  "intro": "Você está prestes a conhecer uma figura cuja história começa na obediência e no orgulho, onde uma única recusa altera um destino eterno. Esse indivíduo estava entre os justos em adoração, mas escolheu a rebeldia quando ordenado a se humilhar perante outra criação. Siga as pistas desde a primeira ordem até a maldição final e descubra quem é realmente essa alma rebelde.",
+  "clues": [
+    "Fui criado a partir de fogo sem fumaça e adorei Alá entre os anjos por muito tempo.",
+    "Fui ordenado a prostrar-me diante de Adão, mas recusei, alegando ser superior a ele.",
+    "Eu disse que não me curvaria diante de alguém que Tu criaste do barro, e desafiei a Tua ordem com orgulho.",
+    "Fui expulso do Paraíso e amaldiçoado por Alá até o Dia do Juízo Final.",
+    "Jurei por Tua força que enganaria Teus servos, exceto aqueles que são sinceros dentre eles.",
+    "Tornei-me um inimigo da humanidade, sussurrando a Adão e sua esposa no Paraíso para desviá-los do caminho certo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "Abu Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Teste/Evento",
+      "options": [
+        "Construindo uma torre alta para o Faraó",
+        "Fazer um bezerro de ouro para o povo.",
+        "Construindo uma arca para sobreviver a um dilúvio",
+        "Recusando-se a prostrar-se diante de Adão",
+        "Cavando um poço para uma caravana sedenta."
+      ],
+      "answer": "Recusando-se a prostrar-se diante de Adão"
+    },
+    "location": {
+      "label": "Elemento chave",
+      "options": [
+        "A ordem de prostrar-se diante de Adão.",
+        "Uma arca",
+        "Uma torre alta",
+        "Uma casa sagrada",
+        "Um bezerro de ouro"
+      ],
+      "answer": "A ordem de prostrar-se diante de Adão."
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Expulsão e maldição até o Dia do Juízo Final.",
+        "Ser atirado ao fogo e sair ileso.",
+        "Ser engolido por um peixe enorme",
+        "Ser elevado a uma posição elevada",
+        "Afogando-se com o Faraó e seu povo"
+      ],
+      "answer": "Expulsão e maldição até o Dia do Juízo Final."
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

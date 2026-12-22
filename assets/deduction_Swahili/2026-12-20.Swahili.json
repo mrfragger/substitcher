@@ -1,0 +1,61 @@
+{
+  "title": "Mnara Ulioinuliwa Angani",
+  "intro": "Hebu fikiria umesimama katika ua wa kifalme ambapo nguvu huzungumza kwa kujiamini kabisa, na mtu mmoja anayeaminika ameamriwa kujenga kitu kisichowezekana. Mtu huyu anatembea kati ya kiti cha enzi na tanuru ya udongo, akiwa na kazi ya kutoa changamoto kwa mbingu zenyewe. Fuata vidokezo na ugundue mtu huyu ni nani.",
+  "clues": [
+    "Nilihudumu katika mahakama ya mtawala mwenye nguvu aliyedai mamlaka juu ya mbingu na dunia.",
+    "Nilipewa kazi ambayo hakuna mjenzi wa kawaida ambaye angeombwa kuifanya.",
+    "Mtawala wangu alitaka kumtazama Mungu ambaye alikataa, kwa kuinuka juu ya mawingu.",
+    "Nilikusanya udongo na kuchoma matofali ili kuinua jengo lililokusudiwa kufika angani.",
+    "Nilisimama kando ya mtawala aliyempinga nabii akiwaita watu kwa Mungu mmoja wa kweli.",
+    "Mimi ni Hamani, niliyeamriwa kujenga mnara ili Farao aweze kupanda hadi mbinguni."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Namrud",
+        "Qarun",
+        "Dhul-Qarnayn",
+        "Talut",
+        "Hamani"
+      ],
+      "answer": "Hamani"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Kuchonga nyumba katika milima",
+        "Kumeza kamba na fimbo za wachawi",
+        "Kuchimba kisima kwa ajili ya jeshi lenye kiu",
+        "Kujenga mnara mrefu ili kufikia mbinguni",
+        "Kujenga safina kubwa ili kuokoka gharika"
+      ],
+      "answer": "Kujenga mnara mrefu ili kufikia mbinguni"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Ndama wa dhahabu",
+        "Sanduku",
+        "Kaaba",
+        "Mnara mrefu uliojengwa kwa udongo uliookwa",
+        "Kisima cha Zamzam"
+      ],
+      "answer": "Mnara mrefu uliojengwa kwa udongo uliookwa"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Nikawa nabii na nikatumwa kwa taifa jipya",
+        "Nilimezwa na ardhi pamoja na hazina zangu",
+        "Niliamini, nikatubu, na nikaokolewa kutokana na kuzama",
+        "Mpango wa Farao ulifichuliwa na mnara haungeweza kufika mbinguni",
+        "Nilitupwa kwenye moto ambao ukawa baridi na utulivu"
+      ],
+      "answer": "Mpango wa Farao ulifichuliwa na mnara haungeweza kufika mbinguni"
+    }
+  },
+  "verseRef": "40:37",
+  "arabic": "أَسْبَـٰبَ ٱلسَّمَـٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَـٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ كَـٰذِبًۭا ۚ وَكَذَٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِ ۚ وَمَا كَيْدُ فِرْعَوْنَ إِلَّا فِى تَبَابٍۢ",
+  "verse": "The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar.\" And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin. (40:37)"
+}

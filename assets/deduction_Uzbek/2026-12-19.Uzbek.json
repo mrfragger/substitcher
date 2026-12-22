@@ -1,0 +1,61 @@
+{
+  "title": "Taqdirni hal qilgan rad etish",
+  "intro": "Siz hikoyasi itoatkorlik va mag'rurlikdan boshlanadigan, bitta rad etish abadiy taqdirni o'zgartiradigan shaxs bilan uchrashmoqchisiz. Bu shaxs ibodatda solihlar orasida turardi, ammo boshqa bir mavjudot oldida kamtar bo'lish buyurilganda, itoatsizlikni tanladi. Birinchi amrdan tortib oxirgi la'natgacha bo'lgan izlarga amal qiling va bu itoatsiz qalb aslida kimligini bilib oling.",
+  "clues": [
+    "Men tutunsiz olovdan yaratilganman va uzoq vaqt farishtalar orasida Allohga ibodat qildim.",
+    "Menga Odam Atoga sajda qilish buyurilgan edi, lekin men undan yaxshiroq ekanligimni aytib, bosh tortdim.",
+    "Men loydan yaratganingga bosh egmayman, dedim va amringga mag'rurlik bilan qarshi chiqdim.",
+    "Men Jannatdan haydaldim va Qiyomat kuniga qadar Alloh tomonidan la'natlandim.",
+    "Sening qudratingga qasam ichdimki, bandalaringdan faqat ular orasida sodiq bo'lganlarini yo'ldan ozdiraman.",
+    "Men insoniyatga dushman bo'ldim, jannatda Odam Ato va uning xotiniga ularni yo'ldan ozdirish uchun pichirladim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Abu Jahl",
+        "Xomon",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Valid ibn al-Mug'ira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Fir'avn uchun baland minora qurish",
+        "Xalq uchun oltin buzoq yasash",
+        "To'fondan omon qolish uchun kema qurish",
+        "Odam Atoga sajda qilishdan bosh tortish",
+        "Chanqagan karvon uchun quduq qazish"
+      ],
+      "answer": "Odam Atoga sajda qilishdan bosh tortish"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Odam Atoga sajda qilish buyrug'i",
+        "Kema",
+        "Baland minora",
+        "Muqaddas uy",
+        "Oltin buzoq"
+      ],
+      "answer": "Odam Atoga sajda qilish buyrug'i"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Qiyomat kunigacha quvg'in va la'nat",
+        "Olovga tashlanib, sog'-salomat qutqarildi",
+        "Katta baliq tomonidan yutib yuborilmoqda",
+        "Yuqori lavozimga ko'tarilmoqda",
+        "Fir'avn va uning qavmi bilan birga cho'kib ketish"
+      ],
+      "answer": "Qiyomat kunigacha quvg'in va la'nat"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

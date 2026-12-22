@@ -1,0 +1,61 @@
+{
+  "title": "Patua Zigilatu Zuen Uko Egitea",
+  "intro": "Obedientzian eta harrotasunean hasten den istorioa duen pertsonaia bat ezagutzear zaude, non uko bakar batek betiko patua aldatzen duen. Pertsona hau gurtzan zintzoen artean zegoen, baina beste sorkuntza baten aurrean apaltzeko agindu ziotenean desafioa aukeratu zuen. Jarraitu pistak lehenengo agindutik azken madarikazioraino, eta aurkitu nor den benetan arima desafiatzaile hau.",
+  "clues": [
+    "Ke gabeko sutik sortua izan nintzen eta denbora luzez Ala gurtu nuen aingeruen artean",
+    "Adamen aurrean ahuspeztzeko agindu zidaten, baina uko egin nion, bera baino hobea nintzela aldarrikatuz.",
+    "Buztinetik sortutako baten aurrean ez nintzela makurtuko esan nuen, eta harrotasunez erronka egin nion zure aginduari",
+    "Paradisutik kanporatu eta Alak madarikatu ninduen Judizio Egunera arte",
+    "Zure ahalmenagatik zin egin nuen zure zerbitzariak engainatuko nituela, haien artean zintzoak direnak izan ezik.",
+    "Gizateriaren etsai bihurtu nintzen, Paradisuan Adami eta bere emazteari xuxurlatuz bidetik ateratzeko"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Abu Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Faraoiarentzat dorre altu bat eraikitzea",
+        "Urrezko txahal bat egitea herriarentzat",
+        "Uholde bati aurre egiteko arka bat eraikitzea",
+        "Adami ahuspeztzeari uko egitea",
+        "Karabana egarri batentzako putzu bat zulatzen"
+      ],
+      "answer": "Adami ahuspeztzeari uko egitea"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Adami ahuspeztzeko agindua",
+        "Arka bat",
+        "Dorre altu bat.",
+        "Etxe sakratu bat.",
+        "Urrezko txahal bat"
+      ],
+      "answer": "Adami ahuspeztzeko agindua"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Kanporatzea eta madarikazioa Judizio Egunera arte",
+        "Sutan bota eta kalterik gabe salbatu izana",
+        "Arrain handi batek irentsi izana",
+        "Goi mailako estazio batera igotzea",
+        "Faraoiarekin eta bere herriarekin itota"
+      ],
+      "answer": "Kanporatzea eta madarikazioa Judizio Egunera arte"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

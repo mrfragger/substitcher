@@ -1,0 +1,61 @@
+{
+  "title": "Penolakan yang Menentukan Nasib",
+  "intro": "Anda akan bertemu dengan sosok yang kisahnya dimulai dari ketaatan dan kesombongan, di mana sebuah penolakan mengubah takdir abadi. Individu ini berdiri di antara orang-orang saleh dalam penyembahan, namun memilih pembangkangan ketika diperintahkan untuk merendahkan diri di hadapan ciptaan lain. Ikuti petunjuk dari perintah pertama hingga kutukan terakhir, dan ungkap siapa sebenarnya jiwa yang membangkang ini.",
+  "clues": [
+    "Aku diciptakan dari api tanpa asap dan menyembah Allah di antara para malaikat untuk waktu yang lama.",
+    "Aku diperintahkan untuk bersujud kepada Adam, namun aku menolak, dengan alasan aku lebih baik darinya.",
+    "Aku berkata aku tak akan tunduk kepada seseorang yang Kau ciptakan dari tanah liat, dan aku menantang perintah-Mu dengan penuh kesombongan.",
+    "Aku diusir dari Surga dan dikutuk oleh Allah hingga Hari Kiamat.",
+    "Aku bersumpah demi kekuasaan-Mu bahwa aku akan menyesatkan hamba-hamba-Mu, kecuali mereka yang tulus di antara mereka.",
+    "Aku menjadi musuh umat manusia, membisikkan sesuatu kepada Adam dan istrinya di Surga untuk menyesatkan mereka."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Siapakah Saya?",
+      "options": [
+        "Abu Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Percobaan/Acara",
+      "options": [
+        "Membangun menara tinggi untuk Firaun",
+        "Membuat patung anak lembu emas untuk rakyat.",
+        "Membangun bahtera untuk bertahan hidup dari banjir.",
+        "Menolak untuk bersujud kepada Adam",
+        "Menggali sumur untuk kafilah yang kehausan"
+      ],
+      "answer": "Menolak untuk bersujud kepada Adam"
+    },
+    "location": {
+      "label": "Elemen Kunci",
+      "options": [
+        "Perintah untuk bersujud kepada Adam",
+        "Sebuah bahtera",
+        "Menara tinggi",
+        "Rumah suci",
+        "Anak lembu emas"
+      ],
+      "answer": "Perintah untuk bersujud kepada Adam"
+    },
+    "outcome": {
+      "label": "Hasil",
+      "options": [
+        "Pengusiran dan kutukan hingga Hari Kiamat",
+        "Dilemparkan ke dalam api dan diselamatkan tanpa cedera",
+        "Ditelan oleh ikan besar",
+        "Diangkat ke posisi tinggi",
+        "Tenggelam bersama Firaun dan rakyatnya"
+      ],
+      "answer": "Pengusiran dan kutukan hingga Hari Kiamat"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

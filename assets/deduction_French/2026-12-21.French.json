@@ -1,0 +1,61 @@
+{
+  "title": "Le messager qui a mis en garde contre Ba'l",
+  "intro": "Vous suivez la trace d'un messager dans le Coran, appelant un peuple à se détourner d'un faux objet d'adoration pour se tourner vers le meilleur des créateurs. Suivez les indices qui jalonnent cette vaste mission jusqu'à un hommage final unique, et identifiez le personnage qui se cache derrière cette histoire.",
+  "clues": [
+    "J'ai été envoyé comme messager auprès de mon peuple.",
+    "Mon peuple m'a renié, à l'exception des serviteurs sincères d'Allah parmi eux.",
+    "J'ai demandé à mon peuple s'il ne craindrait pas Allah.",
+    "Je les ai mis en garde contre le fait d'invoquer Ba'l et de délaisser le meilleur des créateurs, Allah, leur Seigneur et le Seigneur de leurs ancêtres.",
+    "Allah m'a accordé sa paix et m'a décrit comme étant parmi les serviteurs croyants.",
+    "Allah m'a accordé une mention favorable parmi les générations futures."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Prophète Hud",
+        "Prophète Shuayb",
+        "Prophète Al-Yasa",
+        "Le prophète Ilyas",
+        "Prophète Salih"
+      ],
+      "answer": "Le prophète Ilyas"
+    },
+    "trial": {
+      "label": "Essai/Événement",
+      "options": [
+        "Être avalé par un grand poisson",
+        "Appeler un peuple à s'éloigner d'invoquer Ba'l",
+        "Construire une arche",
+        "Séparer la mer",
+        "Être jeté dans le feu"
+      ],
+      "answer": "Appeler un peuple à s'éloigner d'invoquer Ba'l"
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "Ba'l",
+        "Le veau d'or",
+        "Le buisson ardent",
+        "L'arche",
+        "La Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "Noyé dans une inondation",
+        "Séparation de la mer",
+        "Une mention favorable laissée parmi les générations suivantes",
+        "Être jeté dans le feu",
+        "Être avalé par un grand poisson"
+      ],
+      "answer": "Une mention favorable laissée parmi les générations suivantes"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

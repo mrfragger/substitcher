@@ -1,0 +1,61 @@
+{
+  "title": "A hírnök, aki figyelmeztetett Bál ellen",
+  "intro": "Egy hírnök figyelmeztetését követed nyomon a Koránban, ahol egy népet el kell hagynia egy hamis imádati tárgytól, és a legjobb teremtőkhöz kell fordulnia. Kövesd a nyomokat egy széleskörű küldetéstől egy egyedi záró tisztelgésig, és azonosítsd be a történet mögött álló személyt.",
+  "clues": [
+    "Hírvivőként küldtek a népemhez.",
+    "A népem megtagadt engem, kivéve Allah őszinte szolgáit közöttük.",
+    "Megkérdeztem a népemet, hogy vajon nem félik-e Allahot.",
+    "Figyelmeztettem őket, hogy ne hívják segítségül Bált, és ne hagyják el a teremtők legjobbját, Allahot, Urukat és őseik Urát.",
+    "Allah békét küldött rám, és a hívő szolgák közé sorolt ​​engem.",
+    "Allah kedvező emléket hagyott nekem a későbbi generációk között."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Hud próféta",
+        "Shuajb próféta",
+        "Al-Jásza próféta",
+        "Ilja próféta",
+        "Szálih próféta"
+      ],
+      "answer": "Ilja próféta"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Egy nagy hal lenyelte",
+        "Egy népet arra hívnak, hogy ne hívják segítségül Bált",
+        "Bárkaépítés",
+        "A tenger kettéválasztása",
+        "Tűzbe dobva"
+      ],
+      "answer": "Egy népet arra hívnak, hogy ne hívják segítségül Bált"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "Ba'l",
+        "Az aranyborjú",
+        "Az égő csipkebokor",
+        "A bárka",
+        "A Kába"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Fulladás egy árvízben",
+        "A tenger kettéválása",
+        "Kedvező említés a későbbi generációk körében",
+        "Tűzbe vetve",
+        "Egy nagy hal lenyelte"
+      ],
+      "answer": "Kedvező említés a későbbi generációk körében"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

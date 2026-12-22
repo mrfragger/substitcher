@@ -1,0 +1,61 @@
+{
+  "title": "An Teachtaire a Thug Rabhadh i gcoinne Ba'l",
+  "intro": "Tá tú ag rianú rabhadh teachtaire sa Chorán, áit a nglaotar ar phobal imeacht ó réad adhartha bréagach i dtreo na gcruthaitheoirí is fearr. Lean na leideanna ó mhisean leathan go dtí ómós deiridh uathúil, agus aithin an figiúr taobh thiar den scéal.",
+  "clues": [
+    "Cuireadh mé mar theachtaire chuig mo mhuintir.",
+    "Shéan mo mhuintir mé, seachas seirbhísigh ó chroí Allah ina measc.",
+    "D'fhiafraigh mé de mo mhuintir an mbeadh eagla orthu roimh Allah.",
+    "Thug mé rabhadh dóibh gan glaoch ar Ba'l agus na cruthaitheoirí is fearr a fhágáil, Allah, a dTiarna agus Tiarna a sinsear.",
+    "Chuir Allah síocháin orm agus chuir sé síos orm mar dhuine de na seirbhísigh chreidmheacha.",
+    "D’fhág Allah lua fabhrach dom i measc na nglún ina dhiaidh sin."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Fáidh Hud",
+        "Fáidh Shuayb",
+        "An Fáidh Al-Yasa",
+        "An Fáidh Ilyas",
+        "Fáidh Salih"
+      ],
+      "answer": "An Fáidh Ilyas"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Á shlogadh ag iasc mór",
+        "Ag glaoch ar phobal ó bheith ag glaoch ar Bha'l",
+        "Ag tógáil áirce",
+        "Ag scaradh na farraige",
+        "Á chaitheamh isteach sa tine"
+      ],
+      "answer": "Ag glaoch ar phobal ó bheith ag glaoch ar Bha'l"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "Ba'l",
+        "An lao órga",
+        "An tor dóite",
+        "An áirc",
+        "An Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Báthadh i dtuilte",
+        "Scaradh na farraige",
+        "Lua fabhrach fágtha i measc na nglún ina dhiaidh sin",
+        "Á chaitheamh isteach sa tine",
+        "Á shlogadh ag iasc mór"
+      ],
+      "answer": "Lua fabhrach fágtha i measc na nglún ina dhiaidh sin"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

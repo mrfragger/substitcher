@@ -1,0 +1,61 @@
+{
+  "title": "Odmowa, która przypieczętowała los",
+  "intro": "Wkrótce spotkasz postać, której historia zaczyna się od posłuszeństwa i pychy, gdzie jedna odmowa zmienia wieczne przeznaczenie. Ten człowiek stał wśród sprawiedliwych w uwielbieniu, a jednak wybrał bunt, gdy nakazano mu ukorzyć się przed innym stworzeniem. Podążaj za wskazówkami od pierwszego nakazu do ostatniej klątwy i odkryj, kim naprawdę jest ta buntownicza dusza.",
+  "clues": [
+    "Zostałem stworzony z bezdymnego ognia i przez długi czas czciłem Allaha wśród aniołów",
+    "Kazano mi oddać pokłon Adamowi, ale odmówiłem, twierdząc, że jestem lepszy od niego",
+    "Powiedziałem, że nie będę się kłaniał temu, którego stworzyłeś z gliny, i z dumą sprzeciwiałem się Twojemu rozkazowi",
+    "Zostałem wygnany z Raju i przeklęty przez Allaha aż do Dnia Sądu",
+    "Przysiągłem na Twoją potęgę, że będę wprowadzał w błąd Twoje sługi, z wyjątkiem tych, którzy są szczerzy wśród nich",
+    "Stałem się wrogiem ludzkości, szepcząc Adamowi i jego żonie w Raju, aby ich wprowadzić w błąd"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Abu Dżahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Budowa wysokiej wieży dla faraona",
+        "Uczynienie złotego cielca dla ludzi",
+        "Budowa arki, aby przetrwać potop",
+        "Odmowa oddania pokłonu Adamowi",
+        "Kopanie studni dla spragnionej karawany"
+      ],
+      "answer": "Odmowa oddania pokłonu Adamowi"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Polecenie oddania pokłonu Adamowi",
+        "Arka",
+        "Wysoka wieża",
+        "Święty dom",
+        "Złoty cielec"
+      ],
+      "answer": "Polecenie oddania pokłonu Adamowi"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Wygnanie i przekleństwo aż do Dnia Sądu",
+        "Wrzucony do ognia i uratowany bez szwanku",
+        "Być połkniętym przez wielką rybę",
+        "Podniesienie na wysoki poziom",
+        "Utonięcie z faraonem i jego ludem"
+      ],
+      "answer": "Wygnanie i przekleństwo aż do Dnia Sądu"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

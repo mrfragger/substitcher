@@ -1,0 +1,61 @@
+{
+  "title": "La tor alzada contra el ciel",
+  "intro": "Figürate de star in d’una cort real indué el podè parla cun sicureza e a una figüra de fiducia g’he l’è cumandà de costruir quaicos de impusibel. Chestu individuo se mœuf intra un tron ​​e un forn de argila, incaricà de una missiun che sfida el ciel stess. Segui i indizi e scopri chi l’è chesta persuna.",
+  "clues": [
+    "Ho servid in de la cort de un suvran pudend che pretendeva l’autorità sül ciel e sü la terra.",
+    "G’ho ricevü un mesté che nissun costrutur urdinari g’he sarès stà dumandà de fà.",
+    "El me suvran el vœreva vardar un Dé che negava, levand sü sora i nivul.",
+    "Ho cattà sü la creia e ho brusà di madun per tirà sü una strütüra destinada a rivà in del ciel.",
+    "Mi stavi insema a un governant che l’era contra a un profeta che ciamava la gent a l’unico vero Dio.",
+    "Mi sun Aman, chel che g’ha cumandà de costruir una torr perché el Faraon pudeva rampinàs in del ciel."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sun mi?",
+      "options": [
+        "Namrud",
+        "Qarun",
+        "Zul-Qarnayn",
+        "Talut",
+        "Aman"
+      ],
+      "answer": "Aman"
+    },
+    "trial": {
+      "label": "Prova/Event",
+      "options": [
+        "Sculpir cà in di muntagn",
+        "Inglutir le corde e i baston dei magi",
+        "Scavar un pozz per un esercit sete",
+        "Costruir una torr volta per rivà in del ciel",
+        "Costruir una granda arca per soravif a un diluvio"
+      ],
+      "answer": "Costruir una torr volta per rivà in del ciel"
+    },
+    "location": {
+      "label": "Element chiave",
+      "options": [
+        "El vitell dorà",
+        "L'Arca",
+        "La Kaaba",
+        "Una volta tor costruida in argila cotta",
+        "El pozz de Zamzam"
+      ],
+      "answer": "Una volta tor costruida in argila cotta"
+    },
+    "outcome": {
+      "label": "Resultad",
+      "options": [
+        "Mi sun diventà un prufet e sun stà mandà a una nœuva naziun",
+        "Sun stà inglutì de la terra insema ai me tesori",
+        "Credi, me pentii e sun stà salvà del affogar",
+        "El plan del Faraon l’è stà espost e la torr la pudeva minga rivà in del ciel",
+        "Sun stà butà denter de un fœuch che l’è diventà frècc e tranquil"
+      ],
+      "answer": "El plan del Faraon l’è stà espost e la torr la pudeva minga rivà in del ciel"
+    }
+  },
+  "verseRef": "40:37",
+  "arabic": "أَسْبَـٰبَ ٱلسَّمَـٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَـٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ كَـٰذِبًۭا ۚ وَكَذَٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِ ۚ وَمَا كَيْدُ فِرْعَوْنَ إِلَّا فِى تَبَابٍۢ",
+  "verse": "The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar.\" And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin. (40:37)"
+}

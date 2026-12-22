@@ -1,0 +1,61 @@
+{
+  "title": "Te Kaikōrero Manu e kawe ana i ngā Pūrongo Tawhiti",
+  "intro": "Whakaarohia te whai i tētahi haerenga tere i tawhiti, i reira ka taea e tētahi pūrongo kotahi i kawea mai ki tētahi rangatira mana te whakatau i waenga i te whiu me te murunga hara. Kei te tata koe ki te whai i ngā hikoinga o tētahi karere iti nei, nāna nei ngā kupu i kawe ngā kōrero mō tētahi whenua tawhiti, he torona, me tētahi momo karakia rerekē i tā te iwi o te rangatira ake. Whakarongo mai, nā te mea ko ngā kōrero katoa o tēnei kōrero i ahu mai i te Quran tonu.",
+  "clues": [
+    "I taea e au te kōrero, ā, i mārama aku kupu ki tētahi poropiti i mōhio ki te kōrero a ngā manu.",
+    "I ngaro ahau i te wā i arotakehia ai ngā manu e taku rūri, ā, hohoro tonu taku hokinga mai me ngā pūrongo mai i tētahi wāhi i ruritia e au.",
+    "I whakawehihia ahau ki te whiu, ki te whakamatea rānei, ki te kore ahau e kawe mai i tētahi mana mārama mō taku ngaro.",
+    "I mea mai taku rangatira ka whakamātau ia i taku pūrongo kia kite ai mēnā he pono ahau, he teka rānei.",
+    "I rere ahau ki tētahi whenua tawhiti, ā, i kite ahau i ngā mea kāore i kitea e te ope taua o tōku rangatira, tae atu ki tētahi iwi e karakia ana ki tua atu i a Allah.",
+    "I kōrerotia e au tētahi wahine i Saba i whakawhiwhia ki tētahi torona, ā, i whakahaere i tētahi iwi nui, i piko ki te rā i tua atu i a Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Te Rāweni i tonoa mai e Atua",
+        "Te Hupō (Hud-hud)",
+        "Te Pōpokorua o te Raorao",
+        "Te Kāmera Wahine o Salih",
+        "Te Tohorā i Horomia a Yunus"
+      ],
+      "answer": "Te Hupō (Hud-hud)"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te whakahaunga kia tomo ki te awaawa o ngā pōpokorua",
+        "Te kawe mai i ngā rongo mai i Saba ki a Sulayman",
+        "Te horomia e te ika nui",
+        "Te tononga ki te kimi wai mō Āperahama",
+        "Te whakahaunga kia inu i te awa hei whakamātautau"
+      ],
+      "answer": "Te kawe mai i ngā rongo mai i Saba ki a Sulayman"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "Te māra o ngā māra e rua",
+        "Te awaawa o ngā pōpokorua",
+        "Te ana o te hunga moe",
+        "Te whenua o Saba",
+        "Te moana i wehewehe"
+      ],
+      "answer": "Te whenua o Saba"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "Ka patua mō tōna ngaro",
+        "Kāore a Sulayman i whakaae i muri i tana whakaputanga mai i tētahi mana me ngā purongo mārama",
+        "Ka horomia e te ika nui",
+        "Ka arahina te iwi ki te awaawa o ngā pōpokorua",
+        "I tonoa ia ki te kimi wai mō Āperahama"
+      ],
+      "answer": "Kāore a Sulayman i whakaae i muri i tana whakaputanga mai i tētahi mana me ngā purongo mārama"
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

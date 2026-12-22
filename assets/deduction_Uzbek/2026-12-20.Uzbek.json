@@ -1,0 +1,61 @@
+{
+  "title": "Osmonga qarshi ko'tarilgan minora",
+  "intro": "Tasavvur qiling-a, qirollik saroyida turibsiz, u yerda hokimiyat mutlaq ishonch bilan gapiradi va ishonchli shaxsga imkonsiz narsani qurish buyuriladi. Bu shaxs taxt va loydan yasalgan pech o'rtasida harakatlanadi, unga osmonning o'ziga qarshi chiqadigan vazifa yuklatilgan. Ishoralarga amal qiling va bu odam kimligini aniqlang.",
+  "clues": [
+    "Men osmon va yer ustidan hokimiyatni da'vo qilgan qudratli hukmdorning saroyida xizmat qildim.",
+    "Menga oddiy quruvchidan bajarishni so'ramaydigan vazifa berildi.",
+    "Mening hukmdorim bulutlar ustida ko'tarilib, rad etgan Xudoga qarashni xohladi.",
+    "Men osmonga yetib boradigan inshoot qurish uchun loy yig'ib, g'ishtlarni yoqib yubordim.",
+    "Men odamlarni yagona haqiqiy Xudoga chaqirayotgan payg'ambarga qarshi chiqqan hukmdorning yonida turdim.",
+    "Men Homonman, Fir'avn osmonga ko'tarilishi uchun minora qurishga buyurilganman."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Namrud",
+        "Qorun",
+        "Zulqarnayn",
+        "Talut",
+        "Xomon"
+      ],
+      "answer": "Xomon"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Tog'larga uylarni o'yib yasash",
+        "Sehrgarlarning arqonlari va tayoqlarini yutib yuborish",
+        "Chanqagan qo'shin uchun quduq qazish",
+        "Osmonlarga yetib borish uchun baland minora qurish",
+        "To'fondan omon qolish uchun katta kema qurish"
+      ],
+      "answer": "Osmonlarga yetib borish uchun baland minora qurish"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Oltin buzoq",
+        "Kema",
+        "Ka'ba",
+        "Pishgan loydan qurilgan baland minora",
+        "Zamzam qudug'i"
+      ],
+      "answer": "Pishgan loydan qurilgan baland minora"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Men payg'ambar bo'ldim va yangi xalqqa yuborildim",
+        "Meni xazinalarim bilan birga yer yutib yubordi",
+        "Men ishondim, tavba qildim va cho'kib ketishdan qutqarildim",
+        "Fir'avnning rejasi fosh bo'ldi va minora osmonga chiqa olmadi",
+        "Meni olovga tashlashdi, u salqin va osoyishta bo'lib qoldi"
+      ],
+      "answer": "Fir'avnning rejasi fosh bo'ldi va minora osmonga chiqa olmadi"
+    }
+  },
+  "verseRef": "40:37",
+  "arabic": "أَسْبَـٰبَ ٱلسَّمَـٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَـٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ كَـٰذِبًۭا ۚ وَكَذَٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِ ۚ وَمَا كَيْدُ فِرْعَوْنَ إِلَّا فِى تَبَابٍۢ",
+  "verse": "The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar.\" And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin. (40:37)"
+}

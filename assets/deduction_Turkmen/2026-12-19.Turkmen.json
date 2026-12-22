@@ -1,0 +1,61 @@
+{
+  "title": "Ykbalyň öňündäki ýüz öwürme",
+  "intro": "Siz hekaýasy gulak asmakdan we buýsançdan başlanýan, ýekeje ret etmek ebedi ykbaly üýtgedýän şahsyýet bilen duşuşmaga taýýarlanýarsyňyz. Bu şahsyýet ybadatda dogruçyl adamlaryň arasynda durdy, ýöne başga bir ýaradylan zadyň öňünde pespäl bolmak tabşyrylanda, garşylygy saýlady. Ilkinji tabşyrykdan soňky nälete çenli alamatlara eýeriň we bu garşylykly jany hakykatdan kimdigini açyň.",
+  "clues": [
+    "Men tüssüz otdan ýaradyldym we uzak wagtlap perişdeleriň arasynda Alla sežde etdim.",
+    "Maňa Adama sežde etmek tabşyryldy, ýöne men ondan has gowydygymy aýdyp, ýüz öwürdim.",
+    "Men Seniň palçykdan ýaradanyňa baş egmejekdigimi aýtdym we Seniň emriňe buýsanç bilen garşy çykdym",
+    "Men Jennetden çykaryldym we kyýamat gününe çenli Allanyň länetine uçradym",
+    "Seniň gudratyňa kasam etdim, olaryň arasynda dogruçyl bolanlardan başga gullaryňy azdyraryn.",
+    "Men adamzada duşman boldum, Jennetde Adam bilen onuň aýalyna pyşyrdap, olary ýoldan çykarmak üçin"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kim?",
+      "options": [
+        "Abu Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mugira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Synag/Waka",
+      "options": [
+        "Fyrown üçin beýik diň gurmak",
+        "Halk üçin altyn göle ýasamak",
+        "Suw joşmasyndan aman galmak üçin gämi gurmak",
+        "Adama sežde etmekden ýüz öwürmek",
+        "Suwsuz kerwen üçin guýy gazmak"
+      ],
+      "answer": "Adama sežde etmekden ýüz öwürmek"
+    },
+    "location": {
+      "label": "Esasy element",
+      "options": [
+        "Adama sežde etmek buýrugy",
+        "Bir gämi",
+        "Beýik diň",
+        "Mukaddes öý",
+        "Altyn göle"
+      ],
+      "answer": "Adama sežde etmek buýrugy"
+    },
+    "outcome": {
+      "label": "Netije",
+      "options": [
+        "Kyýamat gününe çenli kowulmak we länet",
+        "Oda taşlanyp, sag-aman halas bolmak",
+        "Uly balyk tarapyndan ýuwutulýar",
+        "Ýokary derejä göterilmek",
+        "Fyrown we onuň halky bilen suwa gark bolmak"
+      ],
+      "answer": "Kyýamat gününe çenli kowulmak we länet"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

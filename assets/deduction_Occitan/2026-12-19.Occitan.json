@@ -1,0 +1,61 @@
+{
+  "title": "Lo refús que tanquèt un destin",
+  "intro": "Sètz a mand de rescontrar una figura que son istòria comença dins l'obedíncia e l'orgulh, ont un sol refús càmbia un destin eternal. Aquel individú se plaçava demest los justes dins l'adoracion, e mai causiguèt lo desfís quand li foguèt comandat de s'umiliar davant una autra creacion. Seguissètz los indicis del primièr comandament fins a la malediccion finala, e descobrissètz qual es vertadièrament aquela anma desfisanta.",
+  "clues": [
+    "Foguèri creat de fuòc sens fum e adorèri Allah demest los angèls pendent longtemps",
+    "Me foguèt comandat de me prostrar a Adam, pasmens refusèri, en disent qu'èri melhor qu'el",
+    "Diguèri que m'inclinariái pas davant un que creètz d'argila, e desfiguèri vòstre comandament amb orgulh",
+    "Foguèri expulsat del Paradís e maudit per Allah fins al jorn del jutjament",
+    "Jurèri per vòstra poténcia qu'enganariái los vòstres servidors, levat los que son sincèrs entre eles",
+    "Venguèri un enemic de l'umanitat, en murmurant a Adam e sa femna al Paradís per los menar a l'estranh"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui soi ieu?",
+      "options": [
+        "Abu Jahl",
+        "Aman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Ensag/Eveniment",
+      "options": [
+        "Bastir una torre nauta per faraon",
+        "Fasent un vedèl d'aur pel pòble",
+        "Bastir una arca per subreviure a una inondacion",
+        "Refusant de se prostrar a Adam",
+        "Cavar un potz per una caravana assetada"
+      ],
+      "answer": "Refusant de se prostrar a Adam"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Lo comandament de se prostrar a Adam",
+        "Una arca",
+        "Una torre nauta",
+        "Un ostal sacrat",
+        "Un vedèl d'aur"
+      ],
+      "answer": "Lo comandament de se prostrar a Adam"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Expulsion e una malediccion fins al jorn del jutjament",
+        "Èsser getat dins lo fuòc e salvat sens damatge",
+        "Èsser engolit per un grand peis",
+        "Èsser elevat a una estacion nauta",
+        "S'afogar amb lo faraon e son pòble"
+      ],
+      "answer": "Expulsion e una malediccion fins al jorn del jutjament"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

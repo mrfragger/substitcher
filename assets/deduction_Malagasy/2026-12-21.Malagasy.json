@@ -1,0 +1,61 @@
+{
+  "title": "Ilay Iraka Nampitandrina ny amin'i Ba'l",
+  "intro": "Manaraka ny fampitandreman'ny mpitondra hafatra ao amin'ny CORAN ianao, izay iantsoana ny vahoaka hiala amin'ny zavatra ivavahana sandoka mankany amin'ny mpamorona tsara indrindra. Araho ireo fanoroana manomboka amin'ny iraka midadasika ka hatramin'ny fankalazana famaranana miavaka, ary fantaro ny olona ao ambadiky ny tantara.",
+  "clues": [
+    "Nirahina ho iraka ho an'ny oloko aho.",
+    "Nanda ahy ny vahoakako, afa-tsy ireo mpanompon'i Allah marina teo amin'izy ireo.",
+    "Nanontany ny oloko aho raha tsy hatahotra an'i Allah izy ireo.",
+    "Nampitandrina azy ireo aho mba tsy hiantso an'i Ba'l sy handao ireo mpamorona tsara indrindra, dia i Allah, Tompony sy Tompon'ny razany.",
+    "Nandefa fiadanana tamiko i Allah ary nilaza ahy ho isan'ireo mpanompo mpino.",
+    "Namela laza tsara ho ahy teo amin'ireo taranaka taty aoriana Andriamanitra."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Mpaminany Hoda",
+        "Mpaminany Shuayb",
+        "Mpaminany Al-Yasa",
+        "Mpaminany Ilyas",
+        "Mpaminany Salih"
+      ],
+      "answer": "Mpaminany Ilyas"
+    },
+    "trial": {
+      "label": "Fitsapana/Hetsika",
+      "options": [
+        "Voatelina trondro lehibe",
+        "Miantso ny vahoaka hiala amin'ny fiantsoana an'i Ba'l",
+        "Fanamboarana sambo fiara",
+        "Manasaraka ny ranomasina",
+        "Atsipy ao anaty afo"
+      ],
+      "answer": "Miantso ny vahoaka hiala amin'ny fiantsoana an'i Ba'l"
+    },
+    "location": {
+      "label": "Singa fototra",
+      "options": [
+        "Ba'l",
+        "Ilay zanak'omby volamena",
+        "Ny kirihitra mirehitra",
+        "Ny sambo fiara",
+        "Ny Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "vokatra",
+      "options": [
+        "Maty an-drano anaty tondra-drano",
+        "Fisarahan'ny ranomasina",
+        "Filazana tsara navelan'ireo taranaka taty aoriana",
+        "Atsipy ao anaty afo",
+        "Voatelina trondro lehibe"
+      ],
+      "answer": "Filazana tsara navelan'ireo taranaka taty aoriana"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

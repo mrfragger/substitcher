@@ -1,0 +1,61 @@
+{
+  "title": "Budbäraren som varnade för Ba'l",
+  "intro": "Du spårar en budbärares varning i Koranen, där ett folk uppmanas bort från ett falskt objekt av dyrkan till de bästa av skaparna. Följ ledtrådarna från ett brett uppdrag till en unik avslutande hyllning och identifiera personen bakom berättelsen.",
+  "clues": [
+    "Jag sändes som ett budbärare till mitt folk.",
+    "Mitt folk förnekade mig, förutom Allahs uppriktiga tjänare bland dem.",
+    "Jag frågade mitt folk om de inte fruktade Allah.",
+    "Jag varnade dem för att åkalla Ba'l och överge den bästa av skaparna, Allah, deras Herre och deras förfäders Herre.",
+    "Allah sände fred över mig och beskrev mig som en av de troende tjänarna.",
+    "Allah lämnade ett gynnsamt omnämnande åt mig bland senare generationer."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Profeten Hud",
+        "Profeten Shuayb",
+        "Profeten Al-Yasa",
+        "Profeten Ilyas",
+        "Profeten Salih"
+      ],
+      "answer": "Profeten Ilyas"
+    },
+    "trial": {
+      "label": "Test/Evenemang",
+      "options": [
+        "Att bli uppslukad av en stor fisk",
+        "Att kalla ett folk bort från att åkalla Ba'l",
+        "Att bygga en ark",
+        "Delar havet",
+        "Att kastas in i en eld"
+      ],
+      "answer": "Att kalla ett folk bort från att åkalla Ba'l"
+    },
+    "location": {
+      "label": "Nyckelelement",
+      "options": [
+        "Ba'l",
+        "Guldkalven",
+        "Den brinnande busken",
+        "Arken",
+        "Kaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Att drunkna i en översvämning",
+        "Havets delning",
+        "Ett positivt omnämnande som lämnats kvar bland senare generationer",
+        "Att kastas in i en eld",
+        "Att bli uppslukad av en stor fisk"
+      ],
+      "answer": "Ett positivt omnämnande som lämnats kvar bland senare generationer"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

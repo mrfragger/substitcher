@@ -1,0 +1,61 @@
+{
+  "title": "El refud che g’ha sigillà un destin",
+  "intro": "Te l’è drèe a incuntrar una figüra che la sò storia cumincia in del ubbidienza e in del orgœuj, induè un singul refuud cambia un destin eterno. Chestu individuo l’era intra i giüst in del cult, ma g’ha scernì la sfida quand g’he l’è stà cumandà de umiliass davaant a un’oltra creaziun. Segui i indizi del prim comand a la malediziun final e descüvri chi l’è verament chesta anima sfidant.",
+  "clues": [
+    "Sun stà creà de fœuch senza fum e g’ho venerà Allah intra i angel per tant temp",
+    "Me l’è stait comandad de prostrar-m a Adam, eppure me son refudad, afermand qe l’eri mej de luu",
+    "Ho dit che me inclinava no a chel che g’he creàt de argila, e ho sfidà el tò comand cun orgœuj",
+    "Sun stà cascià fœura del Paradis e maledet de Allah fin al Dì del Giudizi",
+    "Ho giurà per la tò forza che g’havaria ingannà i tò servitur, senza quei che sun sincer intra luur",
+    "Son diventà un nemìs del òmm, sussurrand a Adam e a sò dona in del Paradis per purtàl in gir"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sun mi?",
+      "options": [
+        "Abu Jahl",
+        "Aman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Prova/Event",
+      "options": [
+        "Costruir una torr volta per el Faraon",
+        "Fà un vitell d’or per el popul",
+        "Costruir un'arca per soravif a un diluvio",
+        "Refudar-s de prostrar-s a Adam",
+        "Scavar un pozz per una caravana seda"
+      ],
+      "answer": "Refudar-s de prostrar-s a Adam"
+    },
+    "location": {
+      "label": "Element chiave",
+      "options": [
+        "El comand de prostrar-s a Adam",
+        "Un'arca",
+        "Una tor volta",
+        "Una cà sacra",
+        "Un vitell dorà"
+      ],
+      "answer": "El comand de prostrar-s a Adam"
+    },
+    "outcome": {
+      "label": "Resultad",
+      "options": [
+        "Espulsiun e malediziun fin al dì del giudizi",
+        "Vess butà in del fœuch e salvà senza danè",
+        "Vesser inglutid da un grand pess",
+        "Vèss levà sü a una staziun volta",
+        "Anegare con il Faraon e il so popolo"
+      ],
+      "answer": "Espulsiun e malediziun fin al dì del giudizi"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Věž tyčící se proti obloze",
+  "intro": "Představte si, že stojíte na královském dvoře, kde moc promlouvá s naprostou sebedůvěrou a jedna důvěryhodná osoba je pověřena, aby postavila něco nemožného. Tato osoba se pohybuje mezi trůnem a hliněnou pecí a je pověřena úkolem, který zpochybňuje samotná nebesa. Sledujte indicie a odhalte, kdo tato osoba je.",
+  "clues": [
+    "Sloužil jsem u dvora mocného vládce, který si nárokoval moc nad nebesy i zemí.",
+    "Dostal jsem úkol, o který by žádný běžný stavitel nebyl požádán.",
+    "Můj vládce chtěl spatřit Boha, kterého popíral, tím, že se povznesl nad oblaka.",
+    "Nasbíral jsem hlínu a pálené cihly, abych postavil stavbu, která měla dosáhnout až k nebi.",
+    "Stál jsem vedle vládce, který se stavěl proti prorokovi, jenž volal lidi k jedinému pravému Bohu.",
+    "Já jsem Haman, ten, komu bylo přikázáno postavit věž, aby faraon mohl vystoupit do nebes."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Namrud",
+        "Karun",
+        "Dhul-Qarnayn",
+        "Talut",
+        "Haman"
+      ],
+      "answer": "Haman"
+    },
+    "trial": {
+      "label": "Zkušební verze/událost",
+      "options": [
+        "Vytesávání domů do hor",
+        "Polykajíc provazy a hole kouzelníků",
+        "Kopání studny pro žíznivou armádu",
+        "Stavba vysoké věže, která dosáhne nebes",
+        "Stavba velké archy pro přežití potopy"
+      ],
+      "answer": "Stavba vysoké věže, která dosáhne nebes"
+    },
+    "location": {
+      "label": "Klíčový prvek",
+      "options": [
+        "Zlaté tele",
+        "Archa",
+        "Kaaba",
+        "Vysoká věž postavená z pálené hlíny",
+        "Studna Zamzam"
+      ],
+      "answer": "Vysoká věž postavená z pálené hlíny"
+    },
+    "outcome": {
+      "label": "Výsledek",
+      "options": [
+        "Stal jsem se prorokem a byl jsem poslán k novému národu",
+        "Byl jsem pohlcen zemí spolu s mými poklady",
+        "Uvěřil jsem, činil pokání a byl jsem zachráněn před utonutím",
+        "Faraonův plán byl odhalen a věž nemohla dosáhnout nebes",
+        "Byl jsem vržen do ohně, který se stal chladným a mírumilovným"
+      ],
+      "answer": "Faraonův plán byl odhalen a věž nemohla dosáhnout nebes"
+    }
+  },
+  "verseRef": "40:37",
+  "arabic": "أَسْبَـٰبَ ٱلسَّمَـٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَـٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ كَـٰذِبًۭا ۚ وَكَذَٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِ ۚ وَمَا كَيْدُ فِرْعَوْنَ إِلَّا فِى تَبَابٍۢ",
+  "verse": "The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar.\" And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin. (40:37)"
+}

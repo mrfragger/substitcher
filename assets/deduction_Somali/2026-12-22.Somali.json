@@ -1,0 +1,61 @@
+{
+  "title": "Wararka Distance ee Kooxda Baalasha Leh ee Bearing",
+  "intro": "Bal qiyaas inaad raacdo safar degdeg ah oo aad ku marayso meel aad u fog, halkaas oo warbixin keliya oo loo soo gudbiyay taliye awood leh ay go'aamin karto ciqaabta iyo cafiska. Waxaad ku dhowdahay inaad raadraacdo tallaabooyinka rasuul yar oo hadalkiisu uu siday war ku saabsan dhul fog, carshi, iyo nooc cibaado ah oo ka duwan kan dadkii taliyaha. Si dhow u dhegayso, waayo faahfaahin kasta oo ku jirta sheekadan waxay ka timid Qur'aanka laftiisa.",
+  "clues": [
+    "Waan hadli karay, hadalladaydana waxaa fahmay nebi fahmay hadalka shimbiraha.",
+    "Waan maqnaa markii taliyahaygu dib u eegay shimbiraha, waxaanan si dhakhso ah ugu soo laabtay war aan ka helay meel aan sahamiyay.",
+    "Waxaa laygu hanjabay ciqaab ama dil haddii aanan keenin awood cad oo aan ku waayayo maqnaanshahayga.",
+    "Taliye-haygu wuxuu yiri wuu tijaabin doonaa warbixintayda si uu u ogaado inaan run sheegayo ama beenaaleyaal ka mid ahay.",
+    "Waxaan u duulay dhul fog oo waxaan arkay wax aysan martida ii ahayd ee xukunkaygu arkin, oo ay ku jiraan dad caabudi jiray marka laga reebo Alle.",
+    "Waxaan soo sheegay haweeney Saba joogta oo la siiyay carshi oo xukuntay dad waaweyn, oo u sujuuday qorraxda marka laga reebo Alle."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Tuke Alle soo diray",
+        "Hoopoe (Hud-hud)",
+        "Qudhaanjada Dooxada",
+        "Hashii Saalix",
+        "Nibirigii Liqay Yunus"
+      ],
+      "answer": "Hoopoe (Hud-hud)"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "In lagu amro inuu galo dooxada quraanjada",
+        "Wararka Saba ka keenaya Sulayman",
+        "Kalluun weyn oo liqaya",
+        "In loo diro si loo helo biyo Ibraahim",
+        "In lagu amro in laga cabbo webi tijaabo ahaan"
+      ],
+      "answer": "Wararka Saba ka keenaya Sulayman"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Beerta laba beerood",
+        "Dooxada quraanjada",
+        "Godka kuwa seexda",
+        "Dhulka Saba",
+        "Badda kala qaybisay"
+      ],
+      "answer": "Dhulka Saba"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Waxaa loo qalaa maqnaanshihiisa awgeed",
+        "Sulaymaan wuu ka badbaaday ka dib markii uu keenay xujo cad iyo war",
+        "Waxaa liqay kalluun weyn",
+        "Waxay dadka u horseedaa dooxada quraanjada",
+        "Waxaa loo diray si loogu helo biyo Ibraahim"
+      ],
+      "answer": "Sulaymaan wuu ka badbaaday ka dib markii uu keenay xujo cad iyo war"
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

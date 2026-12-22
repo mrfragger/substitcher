@@ -1,0 +1,61 @@
+{
+  "title": "Inqaba Ephakanyisiweyo Esibhakabhakeni",
+  "intro": "Khawuthelekelele umi enkundleni yasebukhosini apho amandla ethetha ngokuzithemba okupheleleyo, kwaye umntu omnye othembekileyo uyalelwa ukuba akhe into engenakwenzeka. Lo mntu uhamba phakathi kwetrone nesithando sodongwe, enikwe umsebenzi oza kujongana namazulu ngokwawo. Landela izikhokelo uze ufumanise ukuba ngubani lo mntu.",
+  "clues": [
+    "Ndikhonze enkundleni yomlawuli onamandla owayebanga igunya phezu kwamazulu nomhlaba.",
+    "Ndanikwa umsebenzi ekungekho makhi uqhelekileyo oya kucelwa ukuba awenze.",
+    "Umlawuli wam wayefuna ukujonga uThixo awamkhanyelayo, ngokunyuka ngaphezu kwamafu.",
+    "Ndiqokelele udongwe ndaza ndatshisa izitena ukuze ndiphakamise isakhiwo esiza kufikelela esibhakabhakeni.",
+    "Ndema ecaleni komlawuli owayechasa umprofeti obiza abantu kuThixo omnye oyinyaniso.",
+    "NdinguHaman, owayalelwa ukuba akhe inqaba ukuze uFaro akwazi ukunyuka aye emazulwini."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "INamrud",
+        "IQarun",
+        "Dhul-Qarnayn",
+        "I-Talut",
+        "UHaman"
+      ],
+      "answer": "UHaman"
+    },
+    "trial": {
+      "label": "Uvavanyo/Isiganeko",
+      "options": [
+        "Ukuqopha izindlu zibe ziintaba",
+        "Ukuginya iintambo kunye neentonga zezangoma",
+        "Ukumba iqula lomkhosi onxaniweyo",
+        "Ukwakha inqaba ende ukuze ifikelele emazulwini",
+        "Ukwakha umkhombe omkhulu ukuze usinde kumkhukula"
+      ],
+      "answer": "Ukwakha inqaba ende ukuze ifikelele emazulwini"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "Ithole legolide",
+        "Ityeya",
+        "IKaaba",
+        "Inqaba ende eyakhiwe ngodongwe olubhakiweyo",
+        "Umthombo waseZamzam"
+      ],
+      "answer": "Inqaba ende eyakhiwe ngodongwe olubhakiweyo"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "Ndaba ngumprofeti ndaza ndathunyelwa kwisizwe esitsha",
+        "Ndaginywa ngumhlaba kunye nobutyebi bam",
+        "Ndakholwa, ndaguquka, ndaza ndasindiswa ekutshoneni emanzini",
+        "Icebo likaFaro latyhilwa kwaye inqaba yayingenakukwazi ukufikelela emazulwini",
+        "Ndaphoswa emlilweni owaba noxolo nopholileyo"
+      ],
+      "answer": "Icebo likaFaro latyhilwa kwaye inqaba yayingenakukwazi ukufikelela emazulwini"
+    }
+  },
+  "verseRef": "40:37",
+  "arabic": "أَسْبَـٰبَ ٱلسَّمَـٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَـٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ كَـٰذِبًۭا ۚ وَكَذَٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِ ۚ وَمَا كَيْدُ فِرْعَوْنَ إِلَّا فِى تَبَابٍۢ",
+  "verse": "The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar.\" And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin. (40:37)"
+}

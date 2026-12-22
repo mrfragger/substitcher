@@ -1,0 +1,61 @@
+{
+  "title": "Kukataa Kulikofisha Hatima",
+  "intro": "Unakaribia kukutana na mtu ambaye hadithi yake huanza katika utii na kiburi, ambapo kukataa mara moja hubadilisha hatima ya milele. Mtu huyu alisimama miongoni mwa wenye haki katika ibada, lakini alichagua kuasi alipoamriwa kunyenyekea mbele ya kiumbe mwingine. Fuata vidokezo kutoka amri ya kwanza hadi laana ya mwisho, na ufunue nafsi hii ya kuasi ni nani hasa.",
+  "clues": [
+    "Niliumbwa kwa moto usio na moshi na nilimwabudu Mwenyezi Mungu miongoni mwa malaika kwa muda mrefu",
+    "Niliamriwa kumsujudia Adamu, lakini nilikataa, nikidai mimi ni bora kuliko yeye.",
+    "Nilisema sitamsujudia yule uliyemuumba kwa udongo, na nikapinga amri yako kwa kiburi.",
+    "Nilifukuzwa kutoka Peponi na kulaaniwa na Mwenyezi Mungu hadi Siku ya Hukumu",
+    "Niliapa kwa uweza wako kwamba nitawapotosha waja wako, isipokuwa wale walio waaminifu miongoni mwao.",
+    "Nikawa adui kwa wanadamu, nikimnong'oneza Adamu na mkewe Peponi ili awapoteze."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Abu Jahl",
+        "Hamani",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Kujenga mnara mrefu kwa ajili ya Farao",
+        "Kutengeneza ndama wa dhahabu kwa ajili ya watu",
+        "Kujenga safina ili kuokoka gharika",
+        "Kukataa kumsujudia Adamu",
+        "Kuchimba kisima kwa ajili ya msafara wenye kiu"
+      ],
+      "answer": "Kukataa kumsujudia Adamu"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Amri ya kumsujudia Adamu",
+        "Safina",
+        "Mnara mrefu",
+        "Nyumba takatifu",
+        "Ndama wa dhahabu"
+      ],
+      "answer": "Amri ya kumsujudia Adamu"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Kufukuzwa na laana hadi Siku ya Hukumu",
+        "Kutupwa motoni na kuokolewa bila kujeruhiwa",
+        "Kumezwa na samaki mkubwa",
+        "Kuinuliwa hadi kituo cha juu",
+        "Kuzama na Farao na watu wake"
+      ],
+      "answer": "Kufukuzwa na laana hadi Siku ya Hukumu"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

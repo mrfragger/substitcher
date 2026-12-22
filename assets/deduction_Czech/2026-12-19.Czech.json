@@ -1,0 +1,61 @@
+{
+  "title": "Odmítnutí, které zpečetilo osud",
+  "intro": "Chystáte se setkat s postavou, jejíž příběh začíná v poslušnosti a pýše, kde jediné odmítnutí změní věčný osud. Tato osoba stál mezi spravedlivými v uctívání, ale zvolila vzdor, když jí bylo přikázáno pokořit se před jiným stvořením. Sledujte stopy od prvního příkazu až po poslední kletbu a odhalte, kdo tato vzdorovitá duše doopravdy je.",
+  "clues": [
+    "Byl jsem stvořen z bezdýmného ohně a dlouho jsem uctíval Alláha mezi anděly",
+    "Bylo mi přikázáno, abych se Adamovi poklonil, ale já jsem to odmítl s tvrzením, že jsem lepší než on.",
+    "Řekl jsem, že se nepokloním tomu, koho jsi stvořil z hlíny, a s hrdostí jsem se Tvému příkazu postavil.",
+    "Byl jsem vyhnán z ráje a proklet Alláhem až do Soudného dne",
+    "Přísahal jsem při Tvé moci, že svedu Tvé služebníky s výjimkou těch z nich, kdož jsou upřímní",
+    "Stal jsem se nepřítelem lidstva a šeptal jsem Adamovi a jeho ženě v ráji, abych je svedl na scestí."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Abu Džahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Zkušební verze/událost",
+      "options": [
+        "Stavba vysoké věže pro faraona",
+        "Udělat zlaté tele pro lidi",
+        "Stavba archy pro přežití potopy",
+        "Odmítání poklonit se Adamovi",
+        "Kopání studny pro žíznivou karavanu"
+      ],
+      "answer": "Odmítání poklonit se Adamovi"
+    },
+    "location": {
+      "label": "Klíčový prvek",
+      "options": [
+        "Příkaz poklonit se Adamovi",
+        "Archa",
+        "Vysoká věž",
+        "Posvátný dům",
+        "Zlaté tele"
+      ],
+      "answer": "Příkaz poklonit se Adamovi"
+    },
+    "outcome": {
+      "label": "Výsledek",
+      "options": [
+        "Vyhnání a prokletí až do Soudného dne",
+        "Byl vhozen do ohně a zachráněn bez zranění",
+        "Být spolknut velkou rybou",
+        "Být povýšen na vysokou pozici",
+        "Topí se s faraonem a jeho lidem"
+      ],
+      "answer": "Vyhnání a prokletí až do Soudného dne"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

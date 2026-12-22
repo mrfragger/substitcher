@@ -1,0 +1,61 @@
+{
+  "title": "Diddaa Hiree Tokko Chaappesse",
+  "intro": "Fakkii seenaan isaa ajajamuu fi of tuulummaa irraa eegalu, bakka diduun tokko hiree bara baraa jijjiiru tokkoon wal arguuf jirta. Namni dhuunfaa kun waaqeffannaa keessatti qajeelota gidduutti dhaabbate, ta’us uumama biraa duratti akka gad of deebisu yeroo ajajamu mormii filate. Ajaja jalqabaa irraa kaasee hanga abaarsa isa dhumaatti akeekkachiisa hordofaa, lubbuun mormituu kun dhuguma eenyu akka taate ifa godhaa.",
+  "clues": [
+    "Ibidda aarri hin qabne irraa uumamee yeroo dheeraaf malaaykota keessaa Rabbiin gabbara ture",
+    "Addaamitti akkan sujuudu ajajame, ta’us garuu ani isa caala jedhee dide",
+    "Tokko Suphee irraa uumteef hin jilbeenfadhu jedheen, ajaja kee boonsaan morme",
+    "Jannata keessaa ari’amee hanga Guyyaa Qiyaamaa Rabbiin abaarame",
+    "Gabroota kee warra garaa qulqulluu ta’an malee akkan dogoggorsu humna keetiin kakadhe",
+    "Addaam fi haadha manaa isaa Jannata keessatti akka isaan jallisuuf hasaasee dhala namaaf diina ta'e"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ani Eenyu?",
+      "options": [
+        "Abuu Jahl",
+        "Hamaan",
+        "Bal'am ibnu Ba'uraa jedhamtu",
+        "Ibliis",
+        "Al-Waliid ibnu al-Mughira"
+      ],
+      "answer": "Ibliis"
+    },
+    "trial": {
+      "label": "Yaali/Taatee",
+      "options": [
+        "Fara'ooniif masaraa olka'aa ijaaruu",
+        "Ummataaf re'ee warqee tolchuu",
+        "Lolaa jalaa bahuuf doonii ijaaruu",
+        "Addaamiif sujuuduu diduu",
+        "Karavaana dheeboteef boolla qotuu"
+      ],
+      "answer": "Addaamiif sujuuda diduu"
+    },
+    "location": {
+      "label": "Qaama Ijoo",
+      "options": [
+        "Ajajni Addaamiif sujuuda",
+        "Taabotni tokko",
+        "Masaraa olka'aa",
+        "Mana qulqulluu",
+        "Re'ee warqee irraa hojjetame"
+      ],
+      "answer": "Ajajni Addaamitti sujuuda"
+    },
+    "outcome": {
+      "label": "Bu'aa",
+      "options": [
+        "Ari'amuu fi abaarsa hanga Guyyaa Qiyaamaatti",
+        "Ibiddatti darbatamee osoo hin miidhamiin baraaramuu",
+        "Qurxummii guddaa tokkoon liqimfamuu",
+        "Buufata olka'aa ta'etti ol kaafamuu",
+        "Fara'oon fi saba isaa waliin bishaaniin liqimfamuu"
+      ],
+      "answer": "Ari'amuu fi abaarsa hanga Guyyaa Qiyaamaatti"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

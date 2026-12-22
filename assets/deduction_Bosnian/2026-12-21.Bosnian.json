@@ -1,0 +1,61 @@
+{
+  "title": "Poslanik koji je upozorio na Ba'la",
+  "intro": "Pratite upozorenje poslanika u Kur'anu, gdje se ljudi pozivaju da se udalje od lažnog objekta obožavanja i usmjere se prema najboljem od stvaralaca. Pratite tragove od široke misije do jedinstvenog završnog odavanja počasti i identificirajte lik koji stoji iza priče.",
+  "clues": [
+    "Poslan sam kao glasnik svom narodu.",
+    "Moj narod me je poricao, osim iskrenih Allahovih robova među njima.",
+    "Pitao sam svoj narod da li se neće bojati Allaha.",
+    "Upozorio sam ih da ne prizivaju Ba'la i ne ostavljaju najboljeg od stvoritelja, Allaha, Gospodara svoga i Gospodara svojih predaka.",
+    "Allah mi je poslao mir i opisao me kao jednog od vjernika.",
+    "Allah me je ostavio u povoljnom spomenu među kasnijim generacijama."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko sam ja?",
+      "options": [
+        "Poslanik Hud",
+        "Poslanik Šuajb",
+        "Poslanik Al-Yasa",
+        "Poslanik Iljas",
+        "Poslanik Salih"
+      ],
+      "answer": "Poslanik Iljas"
+    },
+    "trial": {
+      "label": "Proba/Događaj",
+      "options": [
+        "Biti progutan od strane velike ribe",
+        "Poziv ljudima da odvrate od prizivanja Ba'la",
+        "Izgradnja arke",
+        "Razdvajanje mora",
+        "Biti bačen u vatru"
+      ],
+      "answer": "Poziv ljudima da odvrate od prizivanja Ba'la"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Ba'l",
+        "Zlatno tele",
+        "Gorući grm",
+        "Kovčeg",
+        "Kaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Utapanje u poplavi",
+        "Razdvajanje mora",
+        "Pozitivno spominjanje ostavljeno među kasnijim generacijama",
+        "Biti bačen u vatru",
+        "Biti progutan od strane velike ribe"
+      ],
+      "answer": "Pozitivno spominjanje ostavljeno među kasnijim generacijama"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

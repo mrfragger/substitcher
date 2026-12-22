@@ -1,0 +1,61 @@
+{
+  "title": "Cercetașul înaripat care aduce vești îndepărtate",
+  "intro": "Imaginează-ți că urmezi o călătorie rapidă pe o distanță vastă, unde un singur raport adus unui conducător puternic ar putea decide între pedeapsă și iertare. Ești pe cale să urmărești pașii unui mic mesager ale cărui cuvinte aduceau vești despre o țară îndepărtată, un tron ​​și o formă de cult diferită de cea a propriului popor al conducătorului. Ascultă cu atenție, căci fiecare detaliu din această relatare provine chiar din Coran.",
+  "clues": [
+    "Puteam vorbi, iar cuvintele mele au fost înțelese de un profet care înțelegea graiul păsărilor.",
+    "Am lipsit când rigla mea a trecut în revistă păsările și m-am întors repede cu vești dintr-un loc pe care îl cercetasem.",
+    "Am fost amenințat cu pedeapsa sau măcelul dacă nu aduceam o autorizație clară pentru absența mea.",
+    "Conducătorul meu a spus că îmi va verifica raportul ca să vadă dacă sunt sincer sau printre mincinoși.",
+    "Zburasem într-o țară îndepărtată și văzusem ceea ce oastea conducătorului meu nu văzuse, inclusiv un popor care se închina în afară de Allah.",
+    "Am relatat o femeie din Saba căreia i s-a dat un tron ​​și a domnit peste un popor mare, care s-a prosternat la soare în locul lui Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cine sunt eu?",
+      "options": [
+        "Corbul trimis de Allah",
+        "Pupăza (Hud-hud)",
+        "Furnica din Vale",
+        "Cămila lui Salih",
+        "Balena care l-a înghițit pe Yunus"
+      ],
+      "answer": "Pupăza (Hud-hud)"
+    },
+    "trial": {
+      "label": "Proces/Eveniment",
+      "options": [
+        "Fiind poruncit să intre în valea furnicilor",
+        "Aducând vești din Saba la Sulayman",
+        "Fiind înghițit de un pește mare",
+        "Fiind trimis să caute apă pentru Ibrahim",
+        "A fi poruncit să bea dintr-un râu ca test"
+      ],
+      "answer": "Aducând vești din Saba la Sulayman"
+    },
+    "location": {
+      "label": "Element cheie",
+      "options": [
+        "Grădina celor două grădini",
+        "Valea furnicilor",
+        "Peștera celor adormiți",
+        "Țara Saba",
+        "Marea care a despărțit"
+      ],
+      "answer": "Țara Saba"
+    },
+    "outcome": {
+      "label": "Rezultat",
+      "options": [
+        "Este sacrificat pentru absența sa",
+        "Sulayman îl cruță după ce aduce o autoritate clară și vești.",
+        "Este înghițit de un pește mare",
+        "Îi conduce pe oameni în valea furnicilor",
+        "Este trimis să găsească apă pentru Ibrahim"
+      ],
+      "answer": "Sulayman îl cruță după ce aduce o autoritate clară și vești."
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

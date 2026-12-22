@@ -1,0 +1,61 @@
+{
+  "title": "La torre erigida contra el cielo",
+  "intro": "Imagina estar en una corte real donde el poder impera con absoluta seguridad, y una figura de confianza recibe la orden de construir algo imposible. Este individuo se mueve entre el trono y el horno de arcilla, con una misión que desafía a los cielos mismos. Sigue las pistas y descubre quién es.",
+  "clues": [
+    "Serví en la corte de un poderoso gobernante que reclamaba autoridad sobre los cielos y la tierra.",
+    "Me asignaron una tarea que no se le pediría a un constructor común y corriente.",
+    "Mi gobernante quería contemplar a un Dios al que negaba, elevándose por encima de las nubes.",
+    "Reuní arcilla y ladrillos cocidos para levantar una estructura destinada a alcanzar el cielo.",
+    "Estuve al lado de un gobernante que se oponía a un profeta que llamaba a la gente al único Dios verdadero.",
+    "Yo soy Hamán, a quien se le ordenó construir una torre para que el faraón pudiera ascender a los cielos."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "Namrud",
+        "Qarun",
+        "Dhul-Qarnayn",
+        "Talut",
+        "Hamán"
+      ],
+      "answer": "Hamán"
+    },
+    "trial": {
+      "label": "Prueba/Evento",
+      "options": [
+        "Construyendo casas en las montañas",
+        "Tragándose las cuerdas y los bastones de los magos",
+        "Cavando un pozo para un ejército sediento",
+        "Construir una torre alta para alcanzar el cielo.",
+        "Construir una gran arca para sobrevivir a un diluvio."
+      ],
+      "answer": "Construir una torre alta para alcanzar el cielo."
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "El becerro de oro",
+        "El Arca",
+        "La Kaaba",
+        "Una torre alta construida con arcilla cocida.",
+        "El pozo de Zamzam"
+      ],
+      "answer": "Una torre alta construida con arcilla cocida."
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Me convertí en profeta y fui enviado a una nueva nación.",
+        "La tierra me engulló junto con mis tesoros.",
+        "Creí, me arrepentí y me salvé de ahogarme.",
+        "El plan del faraón quedó al descubierto y la torre no pudo alcanzar el cielo.",
+        "Me arrojaron a un fuego que se volvió fresco y pacífico."
+      ],
+      "answer": "El plan del faraón quedó al descubierto y la torre no pudo alcanzar el cielo."
+    }
+  },
+  "verseRef": "40:37",
+  "arabic": "أَسْبَـٰبَ ٱلسَّمَـٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَـٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ كَـٰذِبًۭا ۚ وَكَذَٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِ ۚ وَمَا كَيْدُ فِرْعَوْنَ إِلَّا فِى تَبَابٍۢ",
+  "verse": "The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar.\" And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin. (40:37)"
+}

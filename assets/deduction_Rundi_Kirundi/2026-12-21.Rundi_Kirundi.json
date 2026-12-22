@@ -1,0 +1,61 @@
+{
+  "title": "Intumwa yagabishije ku bijanye na Ba'li",
+  "intro": "Uriko urakurikirana imburi y’intumwa muri Korowani, aho abantu bahamagarwa kure y’ikintu co gusenga c’ikinyoma bakaja ku baremyi beza kuruta abandi bose. Kurikiza ibimenyetso biva ku butumwa bwagutse gushika ku gishimwe kidasanzwe co gusozera, maze umenye umuntu ari inyuma y’inkuru.",
+  "clues": [
+    "Narungitswe kuba intumwa ku bantu banje.",
+    "Abantu banje baranyihakanye, kiretse abasuku ba Allah b’inzirabugunge bari muri bo.",
+    "Nabajije abantu banje nimba batazotinya Allah.",
+    "Narababuriye ngo ntibahamagare Ba’l ngo basiga umuremyi mwiza kuruta abandi bose, Allah, Umukama wabo n’Umukama wa ba sekuruza.",
+    "Allah yanyoherereje amahoro, andondora ko ndi mu basuku b’abizera.",
+    "Allah yansize ivyiza mu mayaruka yakurikiye."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Jewe ndi nde?",
+      "options": [
+        "Umuhanuzi Hudi",
+        "Umuhanuzi Shuaybu",
+        "Umuhanuzi Al-Yasa",
+        "Umuhanuzi Ilyasi",
+        "Umuhanuzi Salih"
+      ],
+      "answer": "Umuhanuzi Ilyasi"
+    },
+    "trial": {
+      "label": "Igerageza/Ivyabaye",
+      "options": [
+        "Kumirwa n'ifi nini .",
+        "Guhamagara abantu kure y’uguhamagara Bali .",
+        "Kubaka ubwato",
+        "Gutandukanya ikiyaga",
+        "Kujugunywa mu muriro ."
+      ],
+      "answer": "Guhamagara abantu kure y’uguhamagara Bali ."
+    },
+    "location": {
+      "label": "Ikintu nyamukuru",
+      "options": [
+        "Ba'l",
+        "Inyana y'inzahabu",
+        "Igisaka kigurumana",
+        "Ubwato",
+        "Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Ingaruka",
+      "options": [
+        "Kurohama mu mwuzure",
+        "Gucapura ikiyaga",
+        "Ivyiza vyavuzwe vyasigaye mu mayaruka yakurikiye .",
+        "Kujugunywa mu muriro",
+        "Kumirwa n'ifi nini ."
+      ],
+      "answer": "Ivyiza vyavuzwe vyasigaye mu mayaruka yakurikiye ."
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Odbijanje koje je zapečatilo sudbinu",
+  "intro": "Upoznaćete osobu čija priča počinje u poslušnosti i ponosu, gdje jedno jedino odbijanje mijenja vječnu sudbinu. Ova je osoba stajala među pravednicima u obožavanju, ali je ipak odabrala prkos kada joj je naređeno da se ponizi pred drugim stvorenjem. Slijedite tragove od prve zapovijedi do posljednjeg prokletstva i otkrijte tko je zapravo ova prkosna duša.",
+  "clues": [
+    "Stvoren sam od bezdimne vatre i dugo sam obožavao Allaha među anđelima.",
+    "Naređeno mi je da se poklonim Adamu, ali sam odbio, tvrdeći da sam bolji od njega.",
+    "Rekao sam da se neću pokloniti onome koga si stvorio od gline i s ponosom sam izazvao Tvoju zapovijed.",
+    "Bio sam prognan iz Dženneta i proklet od Allaha do Sudnjeg dana.",
+    "Zakleo sam se Tvojom moći da ću zavesti Tvoje robove, osim onih među njima koji su iskreni.",
+    "Postao sam neprijatelj čovječanstva, šapćući Adamu i njegovoj ženi u Raju da ih zavedem na krivi put."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tko sam ja?",
+      "options": [
+        "Ebu Džehl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Probno ispitivanje/Događaj",
+      "options": [
+        "Gradnja visoke kule za faraona",
+        "Pravljenje zlatnog teleta za ljude",
+        "Izgradnja arke za preživljavanje poplave",
+        "Odbijanje da se pokloni Adamu",
+        "Kopanje bunara za žednu karavanu"
+      ],
+      "answer": "Odbijanje da se pokloni Adamu"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Zapovijed o poklonjenju Adamu",
+        "Arka",
+        "Visoki toranj",
+        "Sveta kuća",
+        "Zlatno tele"
+      ],
+      "answer": "Zapovijed o poklonjenju Adamu"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Izgon i prokletstvo do Sudnjeg dana",
+        "Bačen u vatru i spašen neozlijeđen",
+        "Biti progutan od strane velike ribe",
+        "Biti uzdignut na visoku poziciju",
+        "Utapanje s faraonom i njegovim narodom"
+      ],
+      "answer": "Izgon i prokletstvo do Sudnjeg dana"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

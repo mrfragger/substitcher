@@ -1,0 +1,61 @@
+{
+  "title": "Ukwala Okwaqinisekisa Ikamva",
+  "intro": "Uza kudibana nomntu obali lakhe liqala ngokuthobela nokuzingca, apho ukwala kube kanye kutshintsha ikamva elingunaphakade. Lo mntu wema phakathi kwabalungileyo ekunquleni, kodwa wakhetha ukungathobeli xa wayalelwa ukuba azithobe phambi kwesinye isidalwa. Landela izikhokelo ukusuka kumyalelo wokuqala ukuya kwisiqalekiso sokugqibela, uze ufumanise ukuba ngubani ngokwenene lo mphefumlo ungathobeliyo.",
+  "clues": [
+    "Ndadalwa ngomlilo ongenamsi kwaye ndamnqula uAllah phakathi kweengelosi ixesha elide",
+    "Ndayalelwa ukuba ndiqubude kuAdam, kodwa ndala, ndisithi ndingcono kunaye.",
+    "Ndathi andiyi kuqubuda kulowo udale ngodongwe, ndaza ndawuchasa umyalelo wakho ngekratshi.",
+    "Ndagxothwa eParadesi ndaza ndaqalekiswa nguAllah de kwaba yiMini yoMgwebo",
+    "Ndifungile ngamandla akho ukuba ndiza kubalahlekisa abakhonzi bakho, ngaphandle kwabo banyanisekileyo phakathi kwabo",
+    "Ndaba lutshaba ebantwini, ndihlebela uAdam nomkakhe eParadesi ukuba abalahlekise."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "U-Abu Jahl",
+        "UHaman",
+        "UBal'am ibn Ba'ura",
+        "I-Iblis",
+        "U-Al-Walid ibn al-Mughira"
+      ],
+      "answer": "I-Iblis"
+    },
+    "trial": {
+      "label": "Uvavanyo/Isiganeko",
+      "options": [
+        "Ukwakha inqaba ende kaFaro",
+        "Ukwenza ithole legolide ebantwini",
+        "Ukwakha umkhombe ukuze usinde kumkhukula",
+        "Ukwala ukuqubuda kuAdam",
+        "Ukumba iqula lekharavani enxaniweyo"
+      ],
+      "answer": "Ukwala ukuqubuda kuAdam"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "Umyalelo wokuqubuda kuAdam",
+        "Umkhombe",
+        "Inqaba ende",
+        "Indlu engcwele",
+        "Ithole legolide"
+      ],
+      "answer": "Umyalelo wokuqubuda kuAdam"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "Ukugxothwa kunye nesiqalekiso kude kube yiMini yoMgwebo",
+        "Ukuphoswa emlilweni nokusindiswa kungenzakalanga",
+        "Ukuginywa yintlanzi enkulu",
+        "Ukuphakanyiswa kwisikhundla esiphezulu",
+        "Ukuntywiliselwa nguFaro nabantu bakhe"
+      ],
+      "answer": "Ukugxothwa kunye nesiqalekiso kude kube yiMini yoMgwebo"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

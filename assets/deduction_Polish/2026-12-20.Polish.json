@@ -1,0 +1,61 @@
+{
+  "title": "Wieża wzniesiona na tle nieba",
+  "intro": "Wyobraź sobie, że stoisz na królewskim dworze, gdzie władza przemawia z absolutną pewnością siebie, a jedna zaufana osoba otrzymuje rozkaz zbudowania czegoś niemożliwego. Ta osoba porusza się między tronem a glinianym piecem, mając misję, która stanowi wyzwanie dla samych niebios. Podążaj za wskazówkami i odkryj, kim jest ta osoba.",
+  "clues": [
+    "Służyłem na dworze potężnego władcy, który rościł sobie prawo do władzy nad niebem i ziemią.",
+    "Dostałem zadanie, którego nie zleciłby żadnemu zwykłemu budowniczemu.",
+    "Mój władca chciał ujrzeć Boga, którego odrzucał, wznosząc się ponad chmury.",
+    "Zebrałem glinę i wypaliłem cegły, aby wznieść konstrukcję, która miała sięgnąć nieba.",
+    "Stałem obok władcy, który sprzeciwiał się prorokowi wzywającemu ludzi do jedynego prawdziwego Boga.",
+    "Jestem Haman, tym, któremu nakazano zbudować wieżę, aby faraon mógł wspiąć się do nieba."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Namrud",
+        "Karun",
+        "Dhul-Qarnayn",
+        "Talut",
+        "Haman"
+      ],
+      "answer": "Haman"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Rzeźbienie domów w górach",
+        "Połykanie lin i lasek magików",
+        "Kopanie studni dla spragnionej armii",
+        "Zbudowanie wysokiej wieży, aby sięgnąć nieba",
+        "Budowa dużej arki, aby przetrwać potop"
+      ],
+      "answer": "Zbudowanie wysokiej wieży, aby sięgnąć nieba"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Złoty cielec",
+        "Arka",
+        "Kaaba",
+        "Wysoka wieża zbudowana z wypalanej gliny",
+        "Studnia Zamzam"
+      ],
+      "answer": "Wysoka wieża zbudowana z wypalanej gliny"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Zostałem prorokiem i posłany do nowego narodu",
+        "Zostałem pochłonięty przez ziemię wraz z moimi skarbami",
+        "Uwierzyłem, żałowałem i zostałem uratowany przed utonięciem",
+        "Plan faraona został ujawniony i wieża nie mogła sięgnąć nieba",
+        "Zostałem wrzucony w ogień, który stał się chłodny i spokojny"
+      ],
+      "answer": "Plan faraona został ujawniony i wieża nie mogła sięgnąć nieba"
+    }
+  },
+  "verseRef": "40:37",
+  "arabic": "أَسْبَـٰبَ ٱلسَّمَـٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَـٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ كَـٰذِبًۭا ۚ وَكَذَٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِ ۚ وَمَا كَيْدُ فِرْعَوْنَ إِلَّا فِى تَبَابٍۢ",
+  "verse": "The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar.\" And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin. (40:37)"
+}

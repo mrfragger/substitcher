@@ -1,0 +1,61 @@
+{
+  "title": "Posłaniec, który ostrzegał przed Baalem",
+  "intro": "Śledzisz ostrzeżenie posłańca w Koranie, gdzie lud zostaje wezwany do odwrócenia się od fałszywego obiektu kultu i zwrócenia się ku najlepszemu ze stwórców. Podążaj za wskazówkami prowadzącymi od szeroko zakrojonej misji do wyjątkowego, końcowego hołdu i zidentyfikuj postać stojącą za tą historią.",
+  "clues": [
+    "Zostałem wysłany jako posłaniec do mojego ludu.",
+    "Mój lud mnie odrzucił, z wyjątkiem tych szczerych sług Allaha wśród nich.",
+    "Zapytałem mój lud, czy nie będą się bać Allaha.",
+    "Ostrzegałem ich przed wzywaniem Baala i porzucaniem najlepszego ze stwórców, Allaha, ich Pana i Pana ich przodków.",
+    "Bóg zesłał na mnie pokój i zaliczył mnie do grona wierzących sług.",
+    "Bóg pozostawił mi pomyślną wzmiankę wśród przyszłych pokoleń."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Prorok Hud",
+        "Prorok Szuajb",
+        "Prorok Al-Jasa",
+        "Prorok Ilyas",
+        "Prorok Salih"
+      ],
+      "answer": "Prorok Ilyas"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Być połkniętym przez wielką rybę",
+        "Odwołanie ludzi od wzywania Baala",
+        "Budowa arki",
+        "Rozstąpienie się morza",
+        "Wrzucenie do ognia"
+      ],
+      "answer": "Odwołanie ludzi od wzywania Baala"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Ba'l",
+        "Złoty cielec",
+        "Płonący krzew",
+        "Arka",
+        "Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Utonięcie w powodzi",
+        "Rozstąpienie się morza",
+        "Pozytywna wzmianka pozostawiona przez późniejsze pokolenia",
+        "Wrzucenie do ognia",
+        "Być połkniętym przez wielką rybę"
+      ],
+      "answer": "Pozytywna wzmianka pozostawiona przez późniejsze pokolenia"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Asmana garşy galdyrylan diň",
+  "intro": "Güýjüň doly ynam bilen gürleşýän we ynamdar bir adamyň mümkin däl zady gurmagy tabşyrylýan şa köşgünde durandygyňyzy göz öňüne getiriň. Bu adam tagt bilen palçyk peçiň arasynda hereket edýär we gökleriň özüne garşy durýan bir missiýa tabşyrylýar. Yzarlamalary yzarlaň we bu adamyň kimdigini anyklaň.",
+  "clues": [
+    "Men gökleriň we ýeriň üstünden häkimiýet talap eden güýçli hökümdaryň köşgünde gulluk etdim.",
+    "Maňa hiç bir adaty gurluşykçynyň ýerine ýetirmegi soralmajak bir iş berildi.",
+    "Hökümdarym bulutlaryň üstünden galmak arkaly inkär eden Hudaýyna seretmek isledi.",
+    "Men asmana ýetip biljek gurluş gurmak üçin palçyk ýygnadym we kerpiçleri ýakdym.",
+    "Men adamlary ýeke-täk hakyky Hudaýa çagyrýan pygambere garşy çykan hökümdaryň ýanynda durdum.",
+    "Men Haman, Fyrownyň göklere çykmagy üçin diň gurmaga tabşyrylan adam."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kim?",
+      "options": [
+        "Namrud",
+        "Karun",
+        "Zul-Karneýn",
+        "Talut",
+        "Haman"
+      ],
+      "answer": "Haman"
+    },
+    "trial": {
+      "label": "Synag/Waka",
+      "options": [
+        "Daglara öýleri oýmak",
+        "Jadygöýleriň halatlaryny we taýajyklaryny ýuwutmak",
+        "Suwsuz goşun üçin guýy gazmak",
+        "Göklere ýetmek üçin beýik diň gurmak",
+        "Suw joşmasyndan aman galmak üçin uly gämi gurmak"
+      ],
+      "answer": "Göklere ýetmek üçin beýik diň gurmak"
+    },
+    "location": {
+      "label": "Esasy element",
+      "options": [
+        "Altyn göle",
+        "Sandyk",
+        "Käbe",
+        "Bişirilen toýundan gurlan beýik diň",
+        "Zemzem guýusy"
+      ],
+      "answer": "Bişirilen toýundan gurlan beýik diň"
+    },
+    "outcome": {
+      "label": "Netije",
+      "options": [
+        "Men pygamber boldum we täze bir millete iberildim",
+        "Meni ýer hazynalarym bilen birlikde ýuwutdy",
+        "Men ynandym, toba etdim we suwa gark bolmakdan halas boldum",
+        "Fyrownyň plany paş boldy we diň asmana ýetip bilmedi",
+        "Meni oda taşladylar, ol otly ..."
+      ],
+      "answer": "Fyrownyň plany paş boldy we diň asmana ýetip bilmedi"
+    }
+  },
+  "verseRef": "40:37",
+  "arabic": "أَسْبَـٰبَ ٱلسَّمَـٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَـٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ كَـٰذِبًۭا ۚ وَكَذَٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِ ۚ وَمَا كَيْدُ فِرْعَوْنَ إِلَّا فِى تَبَابٍۢ",
+  "verse": "The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar.\" And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin. (40:37)"
+}

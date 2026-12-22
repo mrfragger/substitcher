@@ -1,0 +1,61 @@
+{
+  "title": "O Escoteiro Alado Trazendo Notícias Distantes",
+  "intro": "Imagine uma jornada rápida através de uma vasta distância, onde um único relato trazido de volta a um governante poderoso poderia decidir entre punição e perdão. Você está prestes a seguir os passos de um pequeno mensageiro cujas palavras trouxeram notícias de uma terra distante, um trono e uma forma de culto diferente daquela do próprio povo do governante. Ouça com atenção, pois cada detalhe deste relato provém do próprio Alcorão.",
+  "clues": [
+    "Eu conseguia falar, e minhas palavras eram compreendidas por um profeta que entendia a linguagem dos pássaros.",
+    "Estive ausente quando meu governante inspecionou as aves, e retornei rapidamente com notícias de um local que eu havia examinado.",
+    "Fui ameaçado de punição ou morte, a menos que apresentasse uma justificativa clara para minha ausência.",
+    "Meu governante disse que testaria meu relatório para ver se eu estava falando a verdade ou se eu estava entre os mentirosos.",
+    "Eu voei para uma terra distante e vi o que os anfitriões do meu governante não tinham visto, incluindo um povo que adorava outros deuses além de Alá.",
+    "Relatei sobre uma mulher em Sabá que recebeu um trono e governou um grande povo, e que se prostrou ao sol ao lado de Alá."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "O Corvo enviado por Alá",
+        "A poupa (Hud-hud)",
+        "A Formiga do Vale",
+        "A camela de Salih",
+        "A Baleia que Engoliu Yunus"
+      ],
+      "answer": "A poupa (Hud-hud)"
+    },
+    "trial": {
+      "label": "Teste/Evento",
+      "options": [
+        "Recebendo a ordem de entrar no vale das formigas",
+        "Trazendo notícias de Saba para Sulayman.",
+        "Ser engolido por um peixe enorme",
+        "Ser enviado para buscar água para Ibrahim",
+        "Ser obrigado a beber água de um rio como teste."
+      ],
+      "answer": "Trazendo notícias de Saba para Sulayman."
+    },
+    "location": {
+      "label": "Elemento chave",
+      "options": [
+        "O jardim dos dois jardins",
+        "O vale das formigas",
+        "A caverna dos adormecidos",
+        "A terra de Sabá",
+        "O mar que dividiu"
+      ],
+      "answer": "A terra de Sabá"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "É abatido por sua ausência.",
+        "Sulayman o poupa depois que isso traz uma autoridade clara e notícias.",
+        "É engolido por um grande peixe.",
+        "Isso leva as pessoas ao vale das formigas.",
+        "Foi enviado para buscar água para Ibrahim."
+      ],
+      "answer": "Sulayman o poupa depois que isso traz uma autoridade clara e notícias."
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

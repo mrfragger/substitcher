@@ -1,0 +1,61 @@
+{
+  "title": "Ba'l pygambere garşy duýduryş beren pygamber",
+  "intro": "Siz Gurhanda bir halkyň ýalan sežde edilýän zatdan iň gowy ýaradyjylara tarap çagyrylýan habarçynyň duýduryşyny yzarlaýarsyňyz. Giň missiýadan özboluşly jemleýji hormata çenli alamatlara eýeriň we wakanyň arkasyndaky şahsyýeti anyklaň.",
+  "clues": [
+    "Men öz kowmuma ilçi hökmünde iberildim.",
+    "Meniň kowumym meni inkär etdi, diňe olaryň arasynda Allanyň yhlasly bendeleri bar.",
+    "Men öz halkymdan Alladan gorkmazlarmy diýip soradym.",
+    "Men olara Ba'la ýüzlenmekden we ýaradylanlaryň iň gowusy bolan, özleriniň we ata-babalarynyň Rebbi bolan Allany terk etmekden duýduryş berdim.",
+    "Allatagala maňa salam iberdi we meni iman eden bendeleriň arasynda diýip öwüt berdi.",
+    "Allatagala soňky nesiller arasynda meniň üçin gowy at galdyrdy."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kim?",
+      "options": [
+        "Hud pygamber",
+        "Şuaýb pygamber",
+        "Pygamber Al-Ýasa",
+        "Ylýas pygamber",
+        "Salih pygamber"
+      ],
+      "answer": "Ylýas pygamber"
+    },
+    "trial": {
+      "label": "Synag/Waka",
+      "options": [
+        "Uly balyk tarapyndan ýuwutulýar",
+        "Ba'ly çagyrmakdan adamlary daşlaşdyrmak",
+        "Gämi gurmak",
+        "Deňzi bölmek",
+        "Oda taşlanmak"
+      ],
+      "answer": "Ba'ly çagyrmakdan adamlary daşlaşdyrmak"
+    },
+    "location": {
+      "label": "Esasy element",
+      "options": [
+        "Ba'l",
+        "Altyn göle",
+        "Ýanýan gyrymsy agaç",
+        "Gämi",
+        "Käbe"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Netije",
+      "options": [
+        "Suw joşmasynda gark bolmak",
+        "Deňziň bölünmegi",
+        "Soňky nesiller arasynda galan gowy agzama",
+        "Oda taşlanmak",
+        "Uly balyk tarapyndan ýuwutulýar"
+      ],
+      "answer": "Soňky nesiller arasynda galan gowy agzama"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

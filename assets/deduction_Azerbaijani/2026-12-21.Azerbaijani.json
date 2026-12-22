@@ -1,0 +1,61 @@
+{
+  "title": "Bə'l peyğəmbərinə qarşı xəbərdarlıq edən elçi",
+  "intro": "Siz Quranda bir elçinin xəbərdarlığını izləyirsiniz, burada bir xalq yalançı ibadət obyektindən ən yaxşı yaradıcılara doğru çağırılır. Geniş bir missiyadan unikal bir yekun ehtirama qədər ipuçlarını izləyin və hekayənin arxasındakı fiquru müəyyən edin.",
+  "clues": [
+    "Mən öz qövmümə elçi olaraq göndərildim.",
+    "Qövmüm məni təkzib etdi, yalnız Allahın ixlaslı qulları istisna olmaqla.",
+    "Mən xalqımdan Allahdan qorxmayacaqlarını soruşdum.",
+    "Mən onları Bə'lə dua etməkdən və yaradanların ən yaxşısı olan, həm özlərinin, həm də atalarının Rəbbi olan Allahı tərk etməkdən çəkindirdim.",
+    "Allah mənə salam göndərdi və məni mömin bəndələrdən biri kimi vəsf etdi.",
+    "Allah sonrakı nəsillər arasında mənim üçün xoş bir xatirə qoydu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Hud peyğəmbər",
+        "Şüeyb peyğəmbər",
+        "Peyğəmbər Əl-Yəsa",
+        "İlyas peyğəmbər",
+        "Peyğəmbər Saleh"
+      ],
+      "answer": "İlyas peyğəmbər"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Böyük bir balığın udması",
+        "Bir xalqı Bə'l'i çağırmaqdan uzaqlaşdırmaq",
+        "Gəmi tikmək",
+        "Dənizi ayırmaq",
+        "Oda atılmaq"
+      ],
+      "answer": "Bir xalqı Bə'l'i çağırmaqdan uzaqlaşdırmaq"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Ba'l",
+        "Qızıl buzov",
+        "Yanan kol",
+        "Gəmi",
+        "Kəbə"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Daşqında boğulma",
+        "Dənizin ayrılması",
+        "Sonrakı nəsillər arasında xoş bir xatirə qalıb",
+        "Oda atılmaq",
+        "Böyük bir balığın udması"
+      ],
+      "answer": "Sonrakı nəsillər arasında xoş bir xatirə qalıb"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

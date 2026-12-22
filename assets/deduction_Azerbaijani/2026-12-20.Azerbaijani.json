@@ -1,0 +1,61 @@
+{
+  "title": "Göyə qarşı qaldırılan qüllə",
+  "intro": "Gücün tam əminliklə danışdığı və etibarlı bir şəxsin qeyri-mümkün bir şey qurmaq əmri aldığı bir kral sarayında dayandığınızı təsəvvür edin. Bu şəxs taxtla gil soba arasında hərəkət edir və göylərin özlərinə meydan oxuyan bir missiya yerinə yetirir. İpuçları izləyin və bu şəxsin kim olduğunu aşkar edin.",
+  "clues": [
+    "Mən göylər və yer üzərində hakimiyyət iddia edən güclü bir hökmdarın sarayında xidmət edirdim.",
+    "Mənə adi inşaatçıdan yerinə yetirməsi istənməyəcək bir tapşırıq verildi.",
+    "Hökmdarım buludların üzərindən qalxaraq inkar etdiyi Tanrıya baxmaq istədi.",
+    "Göyə çatacaq bir bina ucaltmaq üçün gil yığdım və kərpic bişirdim.",
+    "Mən insanları tək həqiqi Allaha çağıran bir peyğəmbərə qarşı çıxan bir hökmdarın yanında dayanmışdım.",
+    "Mən Hamanam, fironun göylərə qalxması üçün bir qüllə tikmək əmri verilən şəxs."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Nəmrud",
+        "Qarun",
+        "Zül-Qərneyn",
+        "Talut",
+        "Haman"
+      ],
+      "answer": "Haman"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Dağlara evlər yonmaq",
+        "Sehrbazların iplərini və əsalarını udmaq",
+        "Susuz bir ordu üçün quyu qazmaq",
+        "Göylərə çatmaq üçün hündür bir qüllə tikmək",
+        "Daşqından sağ çıxmaq üçün böyük bir gəmi tikmək"
+      ],
+      "answer": "Göylərə çatmaq üçün hündür bir qüllə tikmək"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Qızıl buzov",
+        "Gəmi",
+        "Kəbə",
+        "Bişmiş gildən tikilmiş hündür bir qüllə",
+        "Zəmzəm quyusu"
+      ],
+      "answer": "Bişmiş gildən tikilmiş hündür bir qüllə"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Mən peyğəmbər oldum və yeni bir millətə göndərildim",
+        "Xəzinələrimlə birlikdə yer üzü tərəfindən uduldum",
+        "İnandım, tövbə etdim və boğulmaqdan xilas oldum",
+        "Fironun planı ifşa olundu və qüllə göylərə çata bilmədi",
+        "Mən sərin və dinc bir oda atıldım"
+      ],
+      "answer": "Fironun planı ifşa olundu və qüllə göylərə çata bilmədi"
+    }
+  },
+  "verseRef": "40:37",
+  "arabic": "أَسْبَـٰبَ ٱلسَّمَـٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَـٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ كَـٰذِبًۭا ۚ وَكَذَٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِ ۚ وَمَا كَيْدُ فِرْعَوْنَ إِلَّا فِى تَبَابٍۢ",
+  "verse": "The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar.\" And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin. (40:37)"
+}

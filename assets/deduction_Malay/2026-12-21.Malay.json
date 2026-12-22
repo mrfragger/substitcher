@@ -1,0 +1,61 @@
+{
+  "title": "Utusan yang Memberi Amaran terhadap Ba'l",
+  "intro": "Anda sedang menjejaki amaran seorang utusan dalam al-Quran, di mana suatu kaum diseru menjauhi objek penyembahan palsu kepada pencipta yang terbaik. Ikuti petunjuk daripada misi yang luas kepada penghormatan penutup yang unik, dan kenal pasti tokoh di sebalik cerita tersebut.",
+  "clues": [
+    "Aku diutus sebagai utusan kepada kaumku.",
+    "Kaumku telah mendustakanku, kecuali hamba-hamba Allah yang ikhlas di antara mereka.",
+    "Aku bertanya kepada kaumku adakah mereka tidak takut kepada Allah.",
+    "Aku telah memperingatkan mereka agar tidak menyeru Ba'l dan meninggalkan pencipta terbaik, Allah, Tuhan mereka dan Tuhan nenek moyang mereka.",
+    "Allah menurunkan kedamaian kepadaku dan menggambarkan aku sebagai salah seorang hamba yang beriman.",
+    "Allah meninggalkan bagiku sebutan yang baik di kalangan generasi kemudian."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Siapakah Saya?",
+      "options": [
+        "Nabi Hud",
+        "Nabi Syuaib",
+        "Nabi Al-Yasa",
+        "Nabi Ilyas",
+        "Nabi Saleh"
+      ],
+      "answer": "Nabi Ilyas"
+    },
+    "trial": {
+      "label": "Percubaan/Acara",
+      "options": [
+        "Ditelan oleh ikan besar",
+        "Menyeru kaum supaya tidak menyeru Ba'l",
+        "Membina bahtera",
+        "Membelah laut",
+        "Dicampakkan ke dalam api"
+      ],
+      "answer": "Menyeru kaum supaya tidak menyeru Ba'l"
+    },
+    "location": {
+      "label": "Elemen Utama",
+      "options": [
+        "Ba'l",
+        "Anak lembu emas",
+        "Semak yang terbakar",
+        "Bahtera itu",
+        "Kaabah"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Hasilnya",
+      "options": [
+        "Lemas dalam banjir",
+        "Pembelahan laut",
+        "Sebutan yang baik ditinggalkan di kalangan generasi kemudian",
+        "Dicampakkan ke dalam api",
+        "Ditelan oleh ikan besar"
+      ],
+      "answer": "Sebutan yang baik ditinggalkan di kalangan generasi kemudian"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Gökyüzüne Yükselen Kule",
+  "intro": "Gücün mutlak bir güvenle hüküm sürdüğü bir kraliyet sarayında durduğunuzu ve güvenilir bir kişinin imkansız bir şey inşa etmekle görevlendirildiğini hayal edin. Bu kişi, bir taht ile bir kil fırını arasında gidip gelir ve göklerin kendisini bile zorlayan bir görevle yükümlüdür. İpuçlarını takip edin ve bu kişinin kim olduğunu ortaya çıkarın.",
+  "clues": [
+    "Gökyüzü ve yeryüzü üzerinde otorite sahibi olduğunu iddia eden güçlü bir hükümdarın sarayında görev yaptım.",
+    "Bana sıradan bir inşaatçının yapması istenmeyecek bir görev verildi.",
+    "Hükümdarım, bulutların üzerine çıkarak inkar ettiği bir Tanrı'yı ​​görmek istedi.",
+    "Gökyüzüne uzanması amaçlanan bir yapı inşa etmek için kil topladım ve tuğlaları pişirdim.",
+    "İnsanları tek gerçek Tanrı'ya çağıran bir peygambere karşı çıkan bir yöneticinin yanında durdum.",
+    "Ben Haman'ım, Firavun'un göğe çıkabilmesi için kule inşa etmekle görevlendirilen kişiyim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Namrud",
+        "Karun",
+        "Zülkarneyn",
+        "Talut",
+        "Haman"
+      ],
+      "answer": "Haman"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "Dağların içine evler oymak",
+        "Sihirbazların iplerini ve sopalarını yutmak",
+        "Susamış bir ordu için kuyu kazmak",
+        "Gökyüzüne ulaşmak için yüksek bir kule inşa etmek",
+        "Selden kurtulmak için büyük bir gemi inşa etmek."
+      ],
+      "answer": "Gökyüzüne ulaşmak için yüksek bir kule inşa etmek"
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "altın buzağı",
+        "Nuh'un Gemisi",
+        "Kabe",
+        "Pişmiş kilden yapılmış yüksek bir kule.",
+        "Zemzem kuyusu"
+      ],
+      "answer": "Pişmiş kilden yapılmış yüksek bir kule."
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Peygamber oldum ve yeni bir millete gönderildim.",
+        "Ben ve hazinelerim yerin dibine girdik.",
+        "İman ettim, tövbe ettim ve boğulmaktan kurtuldum.",
+        "Firavunun planı açığa çıktı ve kule göğe ulaşamadı.",
+        "Kendimi soğuyup huzur veren bir ateşin içine atılmış buldum."
+      ],
+      "answer": "Firavunun planı açığa çıktı ve kule göğe ulaşamadı."
+    }
+  },
+  "verseRef": "40:37",
+  "arabic": "أَسْبَـٰبَ ٱلسَّمَـٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَـٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ كَـٰذِبًۭا ۚ وَكَذَٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِ ۚ وَمَا كَيْدُ فِرْعَوْنَ إِلَّا فِى تَبَابٍۢ",
+  "verse": "The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar.\" And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin. (40:37)"
+}

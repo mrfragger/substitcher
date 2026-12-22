@@ -1,0 +1,61 @@
+{
+  "title": "Il-Messaġġier li Wissa kontra Ba'l",
+  "intro": "Qed issegwi twissija ta' messaġġier fil-Koran, fejn poplu jiġi msejjaħ 'il bogħod minn oġġett falz ta' qima lejn l-aqwa ħallieqa. Segwi l-indikazzjonijiet minn missjoni wiesgħa għal tribut uniku tal-għeluq, u identifika l-figura wara l-istorja.",
+  "clues": [
+    "Intbgħatt bħala messaġġier lill-poplu tiegħi.",
+    "In-nies tiegħi ċaħduni, ħlief għall-qaddejja sinċieri ta’ Alla fosthom.",
+    "Staqsejt lin-nies tiegħi jekk jibżgħux minn Alla.",
+    "Jiena wissejthom biex ma jsejħux lil Ba'l u ma jħallux lill-aqwa ħallieqa, Alla, Sidhom u l-Mulej ta' missirijiethom.",
+    "Alla bagħatli l-paċi u ddeskrivieni bħala wieħed mill-qaddejja li jemmnu.",
+    "Alla ħallieli semma favorevoli fost il-ġenerazzjonijiet ta’ wara."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "Profeta Hud",
+        "Il-Profeta Shuayb",
+        "Il-Profeta Al-Yasa",
+        "Profeta Ilyas",
+        "Il-Profeta Salih"
+      ],
+      "answer": "Profeta Ilyas"
+    },
+    "trial": {
+      "label": "Prova/Avveniment",
+      "options": [
+        "Nibla’ minn ħuta kbira",
+        "Sejħa lil nies biex ma jsejħux lil Ba'l",
+        "Il-bini ta’ arka",
+        "Nifirdu l-baħar",
+        "Li tintrema fin-nar"
+      ],
+      "answer": "Sejħa lil nies biex ma jsejħux lil Ba'l"
+    },
+    "location": {
+      "label": "Element Ewlieni",
+      "options": [
+        "Ba'l",
+        "L-għoġol tad-deheb",
+        "L-għollieq jaqbad",
+        "L-arka",
+        "Il-Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Riżultat",
+      "options": [
+        "Għerqa f'għargħar",
+        "Firda tal-baħar",
+        "Tifkira favorevoli li tħalliet fost il-ġenerazzjonijiet ta’ wara",
+        "Li tintefa’ fin-nar",
+        "Nibla’ minn ħuta kbira"
+      ],
+      "answer": "Tifkira favorevoli li tħalliet fost il-ġenerazzjonijiet ta’ wara"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

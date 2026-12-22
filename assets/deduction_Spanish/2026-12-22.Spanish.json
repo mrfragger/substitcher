@@ -1,0 +1,61 @@
+{
+  "title": "El explorador alado que trae noticias lejanas",
+  "intro": "Imagina seguir un viaje vertiginoso a través de una vasta distancia, donde un solo informe llevado a un poderoso gobernante podía decidir entre el castigo y el perdón. Estás a punto de seguir los pasos de un humilde mensajero cuyas palabras traían noticias de una tierra lejana, un trono y una forma de culto distinta a la del pueblo del gobernante. Escucha con atención, pues cada detalle de este relato proviene del Corán.",
+  "clues": [
+    "Yo podía hablar, y mis palabras eran comprendidas por un profeta que entendía el lenguaje de los pájaros.",
+    "Estuve ausente cuando mi superior examinó las aves, y regresé rápidamente con noticias de un lugar que había inspeccionado.",
+    "Me amenazaron con castigo o muerte a menos que presentara una autorización clara para justificar mi ausencia.",
+    "Mi gobernante dijo que pondría a prueba mi informe para ver si yo decía la verdad o si era uno de los mentirosos.",
+    "Había volado a una tierra lejana y visto lo que el ejército de mi gobernante no había visto, incluyendo un pueblo que adoraba a otros dioses además de Alá.",
+    "Informé sobre una mujer en Saba a la que se le había dado un trono y que gobernaba sobre un gran pueblo, que se postraba ante el sol en lugar de ante Alá."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "El cuervo enviado por Alá",
+        "La abubilla (Hud-hud)",
+        "La hormiga del valle",
+        "La camella de Salih",
+        "La ballena que se tragó a Yunus"
+      ],
+      "answer": "La abubilla (Hud-hud)"
+    },
+    "trial": {
+      "label": "Prueba/Evento",
+      "options": [
+        "Se le ordenó entrar en el valle de las hormigas.",
+        "Noticias de Saba a Sulayman",
+        "Ser tragado por un gran pez",
+        "Ser enviado a buscar agua para Ibrahim",
+        "Que se le ordene beber de un río como prueba"
+      ],
+      "answer": "Noticias de Saba a Sulayman"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "El jardín de dos jardines",
+        "El valle de las hormigas",
+        "La cueva de los durmientes",
+        "La tierra de Saba",
+        "El mar que dividió"
+      ],
+      "answer": "La tierra de Saba"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Se le sacrifica por su ausencia.",
+        "Sulayman lo perdona después de que trae una autoridad clara y noticias",
+        "Es engullido por un pez grande.",
+        "Conduce a la gente al valle de las hormigas.",
+        "Se le envía a buscar agua para Ibrahim."
+      ],
+      "answer": "Sulayman lo perdona después de que trae una autoridad clara y noticias"
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

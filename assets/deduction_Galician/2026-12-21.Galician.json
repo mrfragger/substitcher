@@ -1,0 +1,61 @@
+{
+  "title": "O mensaxeiro que advertiu contra Ba'l",
+  "intro": "Estás a rastrexar a advertencia dun mensaxeiro no Corán, onde un pobo é chamado a afastarse dun falso obxecto de adoración cara ao mellor dos creadores. Segue as pistas desde unha ampla misión ata unha homenaxe final única e identifica a figura que se agocha tras a historia.",
+  "clues": [
+    "Fun enviado como mensaxeiro para o meu pobo.",
+    "O meu pobo negoume, agás os servos sinceros de Alá que hai entre eles.",
+    "Pregunteille ao meu pobo se non temerían a Alá.",
+    "Advertínlles de non invocar a Baal e deixar atrás ao mellor dos creadores, Alá, o seu Señor e o Señor dos seus antepasados.",
+    "Alá enviou a paz sobre min e describiume como un dos servos crentes.",
+    "Alá deixou para min unha mención favorable entre as xeracións posteriores."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quen son eu?",
+      "options": [
+        "Profeta Hud",
+        "Profeta Shuayb",
+        "Profeta Al-Yasa",
+        "Profeta Ilyas",
+        "Profeta Salih"
+      ],
+      "answer": "Profeta Ilyas"
+    },
+    "trial": {
+      "label": "Proba/Evento",
+      "options": [
+        "Ser tragado por un gran peixe",
+        "Chamando a un pobo para que non invoque a Ba'l",
+        "Construíndo unha arca",
+        "Separando o mar",
+        "Ser lanzado a un lume"
+      ],
+      "answer": "Chamando a un pobo para que non invoque a Ba'l"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "Ba'l",
+        "O becerro de ouro",
+        "A sarza ardente",
+        "A arca",
+        "A Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Afogarse nunha inundación",
+        "Separación do mar",
+        "Unha mención favorable deixada entre as xeracións posteriores",
+        "Ser lanzado ao lume",
+        "Ser tragado por un gran peixe"
+      ],
+      "answer": "Unha mención favorable deixada entre as xeracións posteriores"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Intumwa yaburiye kuri Ba'l",
+  "intro": "Urimo gukurikirana umuburo w'intumwa muri Korowani, aho abantu bahamagarirwa kuva mu kintu cy'ikinyoma cyo gusengwa bakajya ku baremyi beza. Kurikiza ibimenyetso kuva ku butumwa bugari kugeza ku muhango udasanzwe wo gusoza, hanyuma umenye umuntu uri inyuma y'inkuru.",
+  "clues": [
+    "Natumwe kuba intumwa ku bwoko bwanjye.",
+    "Abantu banjye baranyihakanye, uretse abagaragu b'Imana b'inyangamugayo muri bo.",
+    "Nabajije abantu banjye niba batatinya Imana.",
+    "Nababuriye ko batagomba kwiyambaza Baali no gusiga Umuremyi mwiza, Allah, Umwami wabo n'Umwami w'abasekuruza babo.",
+    "Allah yanyoherereje amahoro kandi ansobanura ko ndi mu bagaragu bemeye Imana.",
+    "Imana yansigiye izina ryiza mu bisekuruza bizaza."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndi nde?",
+      "options": [
+        "Umuhanuzi Hud",
+        "Intumwa Shuayb",
+        "Intumwa Al-Yasa",
+        "Intumwa Ilyas",
+        "Intumwa Salih"
+      ],
+      "answer": "Intumwa Ilyas"
+    },
+    "trial": {
+      "label": "Igeragezwa/Ikibazo",
+      "options": [
+        "Kumirwa n'ifi nini",
+        "Guhamagarira abantu kuva aho batakambira Ba'l",
+        "Kubaka ubwato",
+        "Gutandukanya inyanja",
+        "Gutabwa mu muriro"
+      ],
+      "answer": "Guhamagarira abantu kuva aho batakambira Ba'l"
+    },
+    "location": {
+      "label": "Ikintu cy'ingenzi",
+      "options": [
+        "Ba'l",
+        "Inyana ya zahabu",
+        "Igihuru cyakaga",
+        "Inkuge",
+        "Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Ibisubizo",
+      "options": [
+        "Kurohama mu myuzure",
+        "Gutandukanya inyanja",
+        "Igitekerezo cyiza cyasigaye mu bisekuru byakurikiyeho",
+        "Gutabwa mu muriro",
+        "Kumirwa n'ifi nini"
+      ],
+      "answer": "Igitekerezo cyiza cyasigaye mu bisekuru byakurikiyeho"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

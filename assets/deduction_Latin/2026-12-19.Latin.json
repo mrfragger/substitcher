@@ -1,0 +1,61 @@
+{
+  "title": "Recusatio quae fatum signavit",
+  "intro": "Mox personam convenies cuius historia in oboedientia et superbia incipit, ubi una recusatio fatum aeternum mutat. Hic homo inter iustos in veneratione stetit, tamen contumaciam elegit cum iussus est se humiliare coram alia creatura. Indicia sequere a primo mandato ad ultimam maledictionem, et detege quis haec anima contumax vere sit.",
+  "clues": [
+    "Ex igne sine fumo creatus sum et Deum inter angelos diu adoravi.",
+    "Iussi sum Adamo prosternere, sed recusavi, affirmans me eo meliorem esse.",
+    "Dixi me non adoraturum esse ei quem ex luto creavisti, et mandatum tuum cum superbia provocavi.",
+    "Expulsus sum e Paradiso et maledictus ab Allah usque ad Diem Iudicii.",
+    "Iuravi per potentiam tuam, me seducturum servos tuos, exceptis iis qui sinceri sunt inter eos.",
+    "Inimicus factus sum generi humano, Adamo et uxori eius in Paradiso susurrans ut eos in errorem inducerem."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Abu Jahl",
+        "Aman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "Turrim altam Pharaoni aedificans",
+        "Facientes vitulum aureum pro populo",
+        "Arcam aedificans ad diluvium superandum",
+        "Recusatio prostrationis ad Adamum",
+        "Puteum fodiens sitienti caravanae"
+      ],
+      "answer": "Recusatio prostrationis ad Adamum"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Mandatum prostrandi Adamo",
+        "Arca",
+        "Turris alta",
+        "Domus sacra",
+        "Vitulus aureus"
+      ],
+      "answer": "Mandatum prostrandi Adamo"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "Expulsio et maledictio usque ad diem iudicii",
+        "In ignem proiectus et incolumis servatus",
+        "Ab magno pisce deglutitus",
+        "Ad altum gradum evectus",
+        "Submergens cum Pharaone et populo eius"
+      ],
+      "answer": "Expulsio et maledictio usque ad diem iudicii"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

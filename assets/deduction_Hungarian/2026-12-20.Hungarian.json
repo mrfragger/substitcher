@@ -1,0 +1,61 @@
+{
+  "title": "Az ég felé magasodó torony",
+  "intro": "Képzeld el, hogy egy királyi udvarban állsz, ahol a hatalom teljes magabiztossággal beszél, és egy megbízható személyt arra utasítanak, hogy építsen valami lehetetlent. Ez a személy egy trón és egy agyagkohó között mozog, és olyan küldetéssel bízzák meg, amely magát az eget is kihívás elé állítja. Kövesd a nyomokat, és derítsd ki, ki ez a személy.",
+  "clues": [
+    "Egy hatalmas uralkodó udvarában szolgáltam, aki az ég és a föld feletti hatalmat követelte magától.",
+    "Olyan feladatot kaptam, amit egyetlen átlagos építőmestertől sem kérnének meg.",
+    "Az uralkodóm egy olyan Istenre akart tekinteni, akit tagadott, azzal, hogy a felhők fölé emelkedett.",
+    "Agyagot gyűjtöttem és téglákat égetettem, hogy felépítsek egy égig érő építményt.",
+    "Egy uralkodó mellett álltam, aki ellenezte a prófétát, aki az egyetlen igaz Istenhez hívta az embereket.",
+    "Én vagyok Hámán, akinek tornyot kellett építenie, hogy a fáraó feljuthasson az égbe."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Namrud",
+        "Qarun",
+        "Dhul-Qarnayn",
+        "Talut",
+        "Hámán"
+      ],
+      "answer": "Hámán"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Házak faragása hegyekbe",
+        "A mágusok köteleinek és botjainak lenyelése",
+        "Kútásás egy szomjas seregnek",
+        "Magas tornyot építve, hogy elérje az eget",
+        "Egy nagy bárka építése az özönvíz túlélésére"
+      ],
+      "answer": "Magas tornyot építve, hogy elérje az eget"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "Az aranyborjú",
+        "A bárka",
+        "A Kába",
+        "Egy magas torony, sült agyagból építve",
+        "A Zamzam kútja"
+      ],
+      "answer": "Egy magas torony, sült agyagból építve"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Próféta lettem, és egy új nemzethez küldtek el",
+        "Elnyelt a föld a kincseimmel együtt.",
+        "Hittem, megbántam, és megmenekültem a fulladástól",
+        "A fáraó terve lelepleződött, és a torony nem érhette el az eget",
+        "Bedobtak egy tűzbe, ami hűvössé és békéssé vált"
+      ],
+      "answer": "A fáraó terve lelepleződött, és a torony nem érhette el az eget"
+    }
+  },
+  "verseRef": "40:37",
+  "arabic": "أَسْبَـٰبَ ٱلسَّمَـٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَـٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ كَـٰذِبًۭا ۚ وَكَذَٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِ ۚ وَمَا كَيْدُ فِرْعَوْنَ إِلَّا فِى تَبَابٍۢ",
+  "verse": "The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar.\" And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin. (40:37)"
+}

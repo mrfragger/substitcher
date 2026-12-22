@@ -1,0 +1,61 @@
+{
+  "title": "Ba'l-en aurka ohartarazi zuen mezularia",
+  "intro": "Koranean mezulari baten abisua jarraitzen ari zara, non herri bat gurtza-objektu faltsu batetik urrundu eta sortzaile onenarengana deitzen den. Jarraitu pistak misio zabal batetik amaierako omenaldi berezi bateraino, eta identifikatu istorioaren atzean dagoen pertsonaia.",
+  "clues": [
+    "Nire herriarentzat mezulari gisa bidali ninduten.",
+    "Nire herriak ukatu egin nau, haien artean dauden Allahren zerbitzari zintzoak izan ezik.",
+    "Nire herriari galdetu nion ea ez ote zioten Allahri beldurrik izango.",
+    "Ba'l-i dei egiteko eta sortzaile onena, Ala, haien Jauna eta haien arbasoen Jauna, uzteko ohartarazi nien.",
+    "Ala-k bakea bidali zidan eta zerbitzari sinestunen artean nagoela deskribatu ninduen.",
+    "Ala-k aipamen faboragarria utzi zidan ondorengo belaunaldien artean."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Hud profeta",
+        "Shuayb profeta",
+        "Al-Yasa profeta",
+        "Ilyas profeta",
+        "Salih profeta"
+      ],
+      "answer": "Ilyas profeta"
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Arrain handi batek irentsi izana",
+        "Herri bat Ba'l-i dei egitetik aldentzea",
+        "Arka bat eraikitzea",
+        "Itsasoa zatitzen.",
+        "Sutara botata egotea."
+      ],
+      "answer": "Herri bat Ba'l-i dei egitetik aldentzea"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Ba'l",
+        "Urrezko txahala",
+        "Sasi erretzailea",
+        "Arka",
+        "Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Uholde batean itotzea",
+        "Itsasoaren banaketa.",
+        "Geroko belaunaldien artean utzitako aipamen onuragarria",
+        "Sutara botata egotea.",
+        "Arrain handi batek irentsi izana"
+      ],
+      "answer": "Geroko belaunaldien artean utzitako aipamen onuragarria"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

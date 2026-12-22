@@ -1,0 +1,61 @@
+{
+  "title": "Taeva vastu kerkiv torn",
+  "intro": "Kujuta ette, et seisad kuninglikus õukonnas, kus võim räägib absoluutse enesekindlusega ja ühele usaldusväärsele isikule antakse käsk ehitada midagi võimatut. See isik liigub trooni ja saviahju vahet, ülesandeks on missioon, mis seab proovile taevad ise. Jälgi vihjeid ja saa teada, kes see isik on.",
+  "clues": [
+    "Ma teenisin võimsa valitseja õukonnas, kes väitis end olevat võimul taeva ja maa üle.",
+    "Mulle anti ülesanne, mida ühelgi tavalisel ehitajal ei palutaks täita.",
+    "Mu valitseja tahtis vaadata Jumalat, keda ta eitas, pilvede kohale tõustes.",
+    "Kogusin savi ja põletasin telliseid, et püstitada taevani ulatuv ehitis.",
+    "Seisin valitseja kõrval, kes oli vastu prohvetile, kes kutsus inimesi ainsa tõelise Jumala juurde.",
+    "Mina olen Haman, kellele anti käsk ehitada torn, et vaarao saaks taevasse ronida."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Namrud",
+        "Qarun",
+        "Dhul-Qarnayn",
+        "Talut",
+        "Haman"
+      ],
+      "answer": "Haman"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Kodude raiumine mägedesse",
+        "Mustkunstnike köite ja keppide neelamine",
+        "Janusele armeele kaevu kaevamine",
+        "Kõrge torni ehitamine taeva poole",
+        "Suure laeva ehitamine üleujutuse üleelamiseks"
+      ],
+      "answer": "Kõrge torni ehitamine taeva poole"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Kuldvasikas",
+        "Laegas",
+        "Kaaba",
+        "Kõrge küpsetatud savist ehitatud torn",
+        "Zamzami kaev"
+      ],
+      "answer": "Kõrge küpsetatud savist ehitatud torn"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Minust sai prohvet ja mind saadeti uue rahva juurde",
+        "Maa neelas mind koos mu aaretega alla",
+        "Ma uskusin, kahetsesin ja mind päästeti uppumisest",
+        "Vaarao plaan paljastati ja torn ei ulatunud taevasse",
+        "Mind visati tulle, mis muutus jahedaks ja rahulikuks"
+      ],
+      "answer": "Vaarao plaan paljastati ja torn ei ulatunud taevasse"
+    }
+  },
+  "verseRef": "40:37",
+  "arabic": "أَسْبَـٰبَ ٱلسَّمَـٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَـٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ كَـٰذِبًۭا ۚ وَكَذَٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِ ۚ وَمَا كَيْدُ فِرْعَوْنَ إِلَّا فِى تَبَابٍۢ",
+  "verse": "The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar.\" And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin. (40:37)"
+}

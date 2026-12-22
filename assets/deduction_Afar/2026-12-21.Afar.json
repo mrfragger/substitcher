@@ -1,0 +1,61 @@
+{
+  "title": "Baalih Digaala Abte Farmoyti.",
+  "intro": "Atu farmoyti takkaawisso Qur'aanak addal, ummatta dirab qibaadah duyyek iroh tan ginook meqeh tan ginoona fanah seecimta. fidin farmook ilaa baxsale alfentih massakaxxa fan tan rortitte katayaay, aydaaduk derret yan muuci baxis.",
+  "clues": [
+    "Anu inni ummattah farmoytah ruubeh suge.",
+    "Yi-ummat yoo dirabboyseh, keenik fanak yallih meqe naqaida akke waytek.",
+    "Anu inni ummattal essereeh, Yallak meysitta mara.",
+    "Baalih seeco abaanam kee gineenit muquk yayse gineenit Yallaay ken Rabbii kee ken abbobtih Rabbi cabaanamak ken diggah.",
+    "Yalli yol nagayna yoo ruubeeh, yoo baxxaqiseh muuminiin naqoosah fanak kinniimil.",
+    "Yalli yoh cabeh faxxima galabxago sarra horah fanal."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Anu miyyaay?",
+      "options": [
+        "Huud farmoyti",
+        "Shuayb farmoyta",
+        "Yasa yallih farmoyti",
+        "Nabiyyi Ilyaas",
+        "Nabi Saaliih"
+      ],
+      "answer": "Nabiyyi Ilyaas"
+    },
+    "trial": {
+      "label": "Gibbatu/Tekkooka",
+      "options": [
+        "Kaxxa kullumti yanxuqe",
+        "Baalih seecok ummatta yayxeereenimi.",
+        "Doonik xisaanam",
+        "Baddi baxsi",
+        "Girat qidaanam"
+      ],
+      "answer": "Ummatta Baalih seecok eyxeeraanama."
+    },
+    "location": {
+      "label": "Lafa le liyyitte",
+      "options": [
+        "Ba'l",
+        "dahabak tan ruga",
+        "cararta caxa",
+        "Doonik",
+        "Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Xalu",
+      "options": [
+        "Weeqi addat yaadeenim",
+        "Baddi baxsi",
+        "Sarra horah fanat bicale galabxago raqte",
+        "Girat qidaanam",
+        "Kaxxa kullumti yanxuqe"
+      ],
+      "answer": "Sarra horah fanat bicale galabxago raqte"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

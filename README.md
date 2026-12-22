@@ -19,7 +19,9 @@ Opus chaptered audiobook player, encoder and editor with colored subtitles and f
 - Edit Metadata (chapters, author, title) of opus audiobook
 - Paste List of text to rename files, two surah lists
 - denoise audio with DeepFilterNet3 (36MB for runtime and model).  Old audio with static, hiss, keyboard clicking, fan noise removes all that noise and leaves just the speech. ~22x realtime speed on Mac M1.
-- if encounter an offset mp3 error then one or more mp3s are defective.  Fix by re-encoding just that directory with ` mkdir -p out && for f in *.mp3; do ffmpeg -nostdin -loglevel error -err_detect ignore_err -i "$f" -vn -f wav -     | lame -V2 --vbr-new --silent - "out/$f"; done`
+- if encounter an offset mp3 error then one or more mp3s are defective.  Fix by re-encoding just that directory with source below.  It'll move originals to source directory and new ones are ready to process
+-  `mkdir -p source && for f in *.mp3; do [ -e "source/$f" ] && { echo "skip: source/$f exists" >&2; continue; }; mv -- "$f" source/ && ffmpeg -nostdin -loglevel error -err_detect ignore_err -i "source/$f" -vn -f wav - | lame -V2 --vbr-new --silent - "./$f"; done`
+- Previously every mp3 was re-encoded to avoid this situation but it takes more time.  This is such a rare occurence it's best to just deal with the offset errors.  Usually you will see that it stopped Auto-Create Quran Verse by Verse audiobook.  It's usually an offset error due to a corrupt mp3 although the sound is still fine.
 
 ![](images/encode.jpg)
 
@@ -506,6 +508,7 @@ paru -S substitcher-bin
 
 - all are free and most are open source
 - Transnomino, file-renamer https://www.transnomino.com
+- Hayate, file manager, durations https://revivals47.github.io/hayate-app/
 - Lulu, open-source firewall https://objective-see.org/products/lulu.html
 - Stats, menu bar stats monitoring https://github.com/exelban/stats
 - Mole, for terminal, cleans up disk space https://github.com/tw93/Mole

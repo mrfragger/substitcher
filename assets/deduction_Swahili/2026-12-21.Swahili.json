@@ -1,0 +1,61 @@
+{
+  "title": "Mjumbe Aliyeonya Dhidi ya Baali",
+  "intro": "Unafuatilia onyo la mjumbe katika Quran, ambapo watu wanaitwa kutoka kwenye kitu cha uongo cha kuabudiwa kuelekea kwa waumbaji bora. Fuata vidokezo kutoka kwa misheni pana hadi heshima ya kipekee ya mwisho, na utambue mtu aliye nyuma ya hadithi.",
+  "clues": [
+    "Nilitumwa kama mjumbe kwa watu wangu.",
+    "Watu wangu walinikanusha, isipokuwa waja waaminifu wa Mwenyezi Mungu miongoni mwao.",
+    "Niliwauliza watu wangu kama hawatamuogopa Mwenyezi Mungu.",
+    "Niliwaonya dhidi ya kumwita Ba'l na kumwacha mbora wa waumbaji, Mwenyezi Mungu, Mola wao na Mola wa mababu zao.",
+    "Mwenyezi Mungu aliniletea amani na akanielezea kama miongoni mwa waja waumini.",
+    "Mwenyezi Mungu aliniachia sifa njema miongoni mwa vizazi vilivyofuata."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Nabii Hud",
+        "Nabii Shuayb",
+        "Mtume Al-Yasa",
+        "Nabii Ilyas",
+        "Nabii Salih"
+      ],
+      "answer": "Nabii Ilyas"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Kumezwa na samaki mkubwa",
+        "Kuwaita watu waache kumwita Ba'l",
+        "Kujenga safina",
+        "Kugawanya bahari",
+        "Kutupwa motoni"
+      ],
+      "answer": "Kuwaita watu waache kumwita Ba'l"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Ba'l",
+        "Ndama wa dhahabu",
+        "Kichaka kinachowaka moto",
+        "Safina",
+        "Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Kuzama katika mafuriko",
+        "Kugawanyika kwa bahari",
+        "Kutajwa vizuri kumeachwa miongoni mwa vizazi vilivyofuata",
+        "Kutupwa motoni",
+        "Kumezwa na samaki mkubwa"
+      ],
+      "answer": "Kutajwa vizuri kumeachwa miongoni mwa vizazi vilivyofuata"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

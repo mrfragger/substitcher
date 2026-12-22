@@ -1,0 +1,61 @@
+{
+  "title": "Il rifiuto che ha sigillato un destino",
+  "intro": "Stai per incontrare una figura la cui storia inizia con obbedienza e orgoglio, dove un singolo rifiuto cambia un destino eterno. Quest'individuo si unì ai giusti nell'adorazione, eppure scelse la disobbedienza quando gli fu comandato di umiliarsi di fronte a un'altra creatura. Segui gli indizi, dal primo comando all'ultima maledizione, e scopri chi è veramente quest'anima ribelle.",
+  "clues": [
+    "Sono stato creato da fuoco senza fumo e ho adorato Allah tra gli angeli per lungo tempo",
+    "Mi fu comandato di prostrarmi ad Adamo, ma mi rifiutai, affermando di essere migliore di lui.",
+    "Ho detto che non mi sarei inchinato a colui che hai creato dall'argilla, e ho sfidato il tuo comando con orgoglio.",
+    "Sono stato espulso dal Paradiso e maledetto da Allah fino al Giorno del Giudizio.",
+    "Ho giurato per la Tua potenza che avrei sviato i Tuoi servi, eccetto quelli sinceri tra di loro.",
+    "Sono diventato un nemico dell'umanità, sussurrando ad Adamo e a sua moglie in Paradiso di indurli in errore."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "Abu Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Prova/Evento",
+      "options": [
+        "Costruire un'alta torre per il faraone",
+        "Creare un vitello d'oro per il popolo",
+        "Costruire un'arca per sopravvivere a un'alluvione",
+        "Rifiutandosi di prostrarsi ad Adamo",
+        "Scavare un pozzo per una carovana assetata"
+      ],
+      "answer": "Rifiutandosi di prostrarsi ad Adamo"
+    },
+    "location": {
+      "label": "Elemento chiave",
+      "options": [
+        "Il comando di prostrarsi ad Adamo",
+        "Un'arca",
+        "Una torre alta",
+        "Una casa sacra",
+        "Un vitello dorato"
+      ],
+      "answer": "Il comando di prostrarsi ad Adamo"
+    },
+    "outcome": {
+      "label": "Risultato",
+      "options": [
+        "Espulsione e maledizione fino al Giorno del Giudizio",
+        "Essere gettato nel fuoco e salvato illeso",
+        "Essere inghiottito da un grande pesce",
+        "Essere elevato a una posizione elevata",
+        "Annegando con il faraone e il suo popolo"
+      ],
+      "answer": "Espulsione e maledizione fino al Giorno del Giudizio"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

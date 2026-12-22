@@ -1,0 +1,61 @@
+{
+  "title": "Sendiboðinn sem varaði við Ba'l",
+  "intro": "Þú ert að rekja viðvörun sendiboða í Kóraninum, þar sem fólk er kallað frá fölskum tilbeiðsluhlut og í átt að bestu sköpunarmönnum. Fylgdu vísbendingunum frá víðtæku verkefni til einstakrar lokahyllingar og finndu persónuna á bak við söguna.",
+  "clues": [
+    "Ég var sendur sem sendiboði til fólks míns.",
+    "Þjóð mín afneitaði mér, nema einlægir þjónar Allahs á meðal þeirra.",
+    "Ég spurði fólk mitt hvort það myndi ekki óttast Allah.",
+    "Ég varaði þá við því að ákalla Ba'l og yfirgefa bestu skaparana, Allah, Drottin sinn og Drottin forfeðra sinna.",
+    "Allah sendi mér frið og lýsti mér sem meðal hinna trúuðu þjóna.",
+    "Allah skildi eftir mig jákvæða umfjöllun meðal síðari kynslóða."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hver er ég?",
+      "options": [
+        "Spámaðurinn Hud",
+        "Spámaðurinn Shuayb",
+        "Spámaðurinn Al-Yasa",
+        "Spámaðurinn Ilyas",
+        "Spámaðurinn Salih"
+      ],
+      "answer": "Spámaðurinn Ilyas"
+    },
+    "trial": {
+      "label": "Tilraun/Viðburður",
+      "options": [
+        "Að vera gleyptur af stórum fiski",
+        "Að kalla fólk frá því að ákalla Ba'l",
+        "Að smíða örk",
+        "Að kljúfa hafið",
+        "Að vera kastað í eld"
+      ],
+      "answer": "Að kalla fólk frá því að ákalla Ba'l"
+    },
+    "location": {
+      "label": "Lykilatriði",
+      "options": [
+        "Ba'l",
+        "Gullkalfurinn",
+        "Brennandi runninn",
+        "Örkina",
+        "Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Niðurstaða",
+      "options": [
+        "Að drukkna í flóði",
+        "Aðskilnaður hafsins",
+        "Góð umfjöllun eftir síðari kynslóðir",
+        "Að vera kastað í eld",
+        "Að vera gleyptur af stórum fiski"
+      ],
+      "answer": "Góð umfjöllun eftir síðari kynslóðir"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

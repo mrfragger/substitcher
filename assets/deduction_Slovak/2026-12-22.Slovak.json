@@ -1,0 +1,61 @@
+{
+  "title": "Okrídlený prieskumník prináša vzdialené správy",
+  "intro": "Predstavte si, že sledujete rýchlu cestu na obrovskú vzdialenosť, kde jediná správa doručená mocnému vládcovi môže rozhodnúť medzi trestom a milosťou. Chystáte sa sledovať kroky malého posla, ktorého slová prinášali správy o vzdialenej krajine, tróne a forme uctievania, ktorá sa líšila od tej, akú používali vládcovi ľudia. Pozorne počúvajte, pretože každý detail v tomto príbehu pochádza zo samotného Koránu.",
+  "clues": [
+    "Mohol som hovoriť a moje slová rozumel prorok, ktorý rozumel reči vtákov.",
+    "Bol som neprítomný, keď si môj vládca prezrel vtáky, a rýchlo som sa vrátil so správami z miesta, ktoré som si prezrel.",
+    "Hrozilo mi trestom alebo zabitím, ak nepredložím jasné oprávnenie na svoju neprítomnosť.",
+    "Môj vládca povedal, že preveri moju správu, aby zistil, či hovorím pravdu, alebo patrím medzi klamárov.",
+    "Odletel som do vzdialenej krajiny a videl som to, čo nevidel zástup môjho vládcu, vrátane ľudí, ktorí uctievali niekoho iného okrem Alaha.",
+    "Hlásil som o žene v Sabe, ktorej bol daný trón a vládla nad veľkým ľudom, ktorá sa klaňala slnku okrem Alaha."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Havran poslaný Alahom",
+        "Dudok (Hud-hud)",
+        "Mravec z údolia",
+        "Ťava zo Sáliha",
+        "Veľryba, ktorá prehltla Yunusa"
+      ],
+      "answer": "Dudok (Hud-hud)"
+    },
+    "trial": {
+      "label": "Skúšobná verzia/udalosť",
+      "options": [
+        "Dostal rozkaz vstúpiť do údolia mravcov",
+        "Prinášame správy zo Saby do Sulajmánu",
+        "Byť prehltnutý veľkou rybou",
+        "Poslaný hľadať vodu pre Ibrahima",
+        "Dostal príkaz piť z rieky ako skúšku"
+      ],
+      "answer": "Prinášame správy zo Saby do Sulajmánu"
+    },
+    "location": {
+      "label": "Kľúčový prvok",
+      "options": [
+        "Záhrada dvoch záhrad",
+        "Údolie mravcov",
+        "Jaskyňa spáčov",
+        "Krajina Saba",
+        "More, ktoré rozdelilo"
+      ],
+      "answer": "Krajina Saba"
+    },
+    "outcome": {
+      "label": "Výsledok",
+      "options": [
+        "Je zabitý pre svoju neprítomnosť",
+        "Sulayman ho ušetrí po tom, čo prinesie jasnú autoritu a správy",
+        "Prehltne ho veľká ryba",
+        "Vedie ľudí do údolia mravcov",
+        "Je poslané nájsť vodu pre Ibrahima."
+      ],
+      "answer": "Sulayman ho ušetrí po tom, čo prinesie jasnú autoritu a správy"
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

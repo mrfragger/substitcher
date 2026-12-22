@@ -1,0 +1,61 @@
+{
+  "title": "The Winged Scout Bearing Distant News",
+  "intro": "Imagine following a swift journey across a vast distance, where a single report brought back to a powerful ruler could decide between punishment and pardon. You are about to trace the steps of a small messenger whose words carried news of a distant land, a throne, and a form of worship unlike that of the ruler's own people. Listen closely, for every detail in this account comes from the Quran itself.",
+  "clues": [
+    "I could speak, and my words were understood by a prophet who understood the speech of birds.",
+    "I was absent when my ruler reviewed the birds, and I returned quickly with news from a place I had surveyed.",
+    "I was threatened with punishment or slaughter unless I brought a clear authority for my absence.",
+    "My ruler said he would test my report to see whether I was truthful or among the liars.",
+    "I had flown to a distant land and seen what my ruler's host had not seen, including a people who worshipped besides Allah.",
+    "I reported a woman in Saba who had been given a throne and ruled over a great people, who prostrated to the sun besides Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Who Am I?",
+      "options": [
+        "The Raven Sent by Allah",
+        "The Hoopoe (Hud-hud)",
+        "The Ant of the Valley",
+        "The She-Camel of Salih",
+        "The Whale That Swallowed Yunus"
+      ],
+      "answer": "The Hoopoe (Hud-hud)"
+    },
+    "trial": {
+      "label": "Trial/Event",
+      "options": [
+        "Being commanded to enter the valley of ants",
+        "Bringing news from Saba to Sulayman",
+        "Being swallowed by a great fish",
+        "Being sent to find water for Ibrahim",
+        "Being commanded to drink from a river as a test"
+      ],
+      "answer": "Bringing news from Saba to Sulayman"
+    },
+    "location": {
+      "label": "Key Element",
+      "options": [
+        "The garden of two gardens",
+        "The valley of the ants",
+        "The cave of the sleepers",
+        "The land of Saba",
+        "The sea that divided"
+      ],
+      "answer": "The land of Saba"
+    },
+    "outcome": {
+      "label": "Outcome",
+      "options": [
+        "It is slaughtered for its absence",
+        "Sulayman spares it after it brings a clear authority and news",
+        "It is swallowed by a great fish",
+        "It leads the people to the valley of ants",
+        "It is sent to find water for Ibrahim"
+      ],
+      "answer": "Sulayman spares it after it brings a clear authority and news"
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

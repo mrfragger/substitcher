@@ -1,0 +1,61 @@
+{
+  "title": "Nuntius Qui contra Ba'l Monuit",
+  "intro": "Monitum nuntii in Corano persequeris, ubi populus a falso cultus obiecto ad optimum creatorem vocatur. Indicia a lato mandato ad singularem finem tributi sequere, et personam post fabulam latentem identifica.",
+  "clues": [
+    "Missus sum nuntius ad populum meum.",
+    "Populus meus me negavit, exceptis sinceris servis Dei qui inter eos sunt.",
+    "Rogavi populum meum num Deum non timerent.",
+    "Monui eos ne Ba'l invocarent et optimum creatorum, Allah, Dominum suum et Dominum patrum suorum, relinquerent.",
+    "Allah mihi pacem misit et me inter servos credentes descripsit.",
+    "Allah mihi mentionem favorabilem apud generationes posteriores reliquit."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Propheta Hud",
+        "Propheta Shuayb",
+        "Propheta Al-Yasa",
+        "Propheta Ilyas",
+        "Propheta Salih"
+      ],
+      "answer": "Propheta Ilyas"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "Ab magno pisce deglutitus",
+        "Populum a invocatione Ba'l avocans",
+        "Arcam aedificans",
+        "Mare dividendo",
+        "In ignem coniectus"
+      ],
+      "answer": "Populum a invocatione Ba'l avocans"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Ba'l",
+        "Vitulus aureus",
+        "Rubus ardens",
+        "Arca",
+        "Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "Submersio in diluvio",
+        "Dissociatio maris",
+        "Mentio fausta inter posteriores generationes relicta",
+        "In ignem coniectus",
+        "Ab magno pisce deglutitus"
+      ],
+      "answer": "Mentio fausta inter posteriores generationes relicta"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

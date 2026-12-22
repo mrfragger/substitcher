@@ -1,0 +1,61 @@
+{
+  "title": "Ƙin yarda da ƙaddara da ta rufe wani abu",
+  "intro": "Za ka haɗu da wani mutum wanda labarinsa ya fara da biyayya da alfahari, inda ƙin yarda ɗaya ya canza ƙaddarar har abada. Wannan mutum ya tsaya a tsakanin masu adalci a cikin bauta, amma ya zaɓi ƙin yarda lokacin da aka umarce shi da ya ƙasƙantar da kansa a gaban wani halitta. Bi alamun daga umarni na farko zuwa la'ana ta ƙarshe, kuma ka gano ko wanene wannan rai mai taurin kai da gaske.",
+  "clues": [
+    "An halicce ni daga wuta mara hayaƙi kuma na daɗe ina bauta wa Allah a cikin mala'iku",
+    "An umarce ni da in yi wa Adamu sujada, amma na ƙi, ina da'awar cewa na fi shi kyau.",
+    "Na ce ba zan yi sujada ga wanda ka halitta daga laka ba, kuma na ƙalubalantar umarninka da alfahari",
+    "An kore ni daga Aljanna kuma Allah ya la'ance ni har zuwa Ranar Alkiyama",
+    "Na yi rantsuwa da ikonKa cewa zan ɓatar da bayinka, sai waɗanda suka yi gaskiya daga cikinsu.",
+    "Na zama maƙiyi ga ɗan adam, ina yi wa Adamu da matarsa ​​rada a Aljanna don in ɓatar da su"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wanene Ni?",
+      "options": [
+        "Abu Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Gwaji/Taron",
+      "options": [
+        "Gina wa Fir'auna babban hasumiya",
+        "Yin ɗan maraƙin zinare ga mutane",
+        "Gina jirgi don tsira daga ambaliyar ruwa",
+        "Ƙin yin sujada ga Adamu",
+        "Haƙa rijiya don ayari mai ƙishirwa"
+      ],
+      "answer": "Ƙin yin sujada ga Adamu"
+    },
+    "location": {
+      "label": "Babban Sinadari",
+      "options": [
+        "Umarnin yin sujada ga Adam",
+        "Jirgin ruwa",
+        "Babban hasumiya",
+        "Gida mai tsarki",
+        "Ɗan maraƙi na zinariya"
+      ],
+      "answer": "Umarnin yin sujada ga Adam"
+    },
+    "outcome": {
+      "label": "Sakamako",
+      "options": [
+        "Kore da la'ana har zuwa Ranar Sakamako",
+        "An jefa shi cikin wuta aka cece shi ba tare da ya ji rauni ba",
+        "Babban kifi ya haɗiye shi",
+        "Ana ɗaga shi zuwa babban matsayi",
+        "Nutsewa cikin ruwa tare da Fir'auna da mutanensa"
+      ],
+      "answer": "Kore da la'ana har zuwa Ranar Sakamako"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

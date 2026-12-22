@@ -1,0 +1,61 @@
+{
+  "title": "The Tower Raised against the Sky",
+  "intro": "Imagine standing in a royal court where power speaks with absolute confidence, and one trusted figure is commanded to build something impossible. This individual moves between a throne and a furnace of clay, tasked with a mission that challenges the heavens themselves. Follow the clues and uncover who this person is.",
+  "clues": [
+    "I served in the court of a powerful ruler who claimed authority over the heavens and the earth.",
+    "I was given a task that no ordinary builder would be asked to perform.",
+    "My ruler wanted to look upon a God he denied, by rising above the clouds.",
+    "I gathered clay and fired bricks to raise a structure meant to reach the sky.",
+    "I stood beside a ruler who opposed a prophet calling people to the one true God.",
+    "I am Haman, the one commanded to build a tower so Pharaoh could climb to the heavens."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Who Am I?",
+      "options": [
+        "Namrud",
+        "Qarun",
+        "Dhul-Qarnayn",
+        "Talut",
+        "Haman"
+      ],
+      "answer": "Haman"
+    },
+    "trial": {
+      "label": "Trial/Event",
+      "options": [
+        "Carving homes into mountains",
+        "Swallowing the ropes and staffs of the magicians",
+        "Digging a well for a thirsty army",
+        "Building a high tower to reach the heavens",
+        "Building a large ark to survive a flood"
+      ],
+      "answer": "Building a high tower to reach the heavens"
+    },
+    "location": {
+      "label": "Key Element",
+      "options": [
+        "The golden calf",
+        "The Ark",
+        "The Kaaba",
+        "A tall tower built of baked clay",
+        "The well of Zamzam"
+      ],
+      "answer": "A tall tower built of baked clay"
+    },
+    "outcome": {
+      "label": "Outcome",
+      "options": [
+        "I became a prophet and was sent to a new nation",
+        "I was swallowed by the earth along with my treasures",
+        "I believed, repented, and was saved from drowning",
+        "Pharaoh's plan was exposed and the tower could not reach the heavens",
+        "I was thrown into a fire that became cool and peaceful"
+      ],
+      "answer": "Pharaoh's plan was exposed and the tower could not reach the heavens"
+    }
+  },
+  "verseRef": "40:37",
+  "arabic": "أَسْبَـٰبَ ٱلسَّمَـٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَـٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ كَـٰذِبًۭا ۚ وَكَذَٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِ ۚ وَمَا كَيْدُ فِرْعَوْنَ إِلَّا فِى تَبَابٍۢ",
+  "verse": "The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar.\" And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin. (40:37)"
+}

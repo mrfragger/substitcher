@@ -1,0 +1,61 @@
+{
+  "title": "Die Weigerung, die ein Schicksal besiegelte",
+  "intro": "Sie werden nun einer Gestalt begegnen, deren Geschichte mit Gehorsam und Stolz beginnt und in der eine einzige Weigerung ein ewiges Schicksal verändert. Dieser Mensch stand unter den Gerechten im Gottesdienst, doch widersetzte er sich dem Gebot, sich vor der Schöpfung zu demütigen. Folgen Sie den Spuren vom ersten Gebot bis zum endgültigen Fluch und enthüllen Sie, wer diese trotzige Seele wirklich ist.",
+  "clues": [
+    "Ich wurde aus rauchlosem Feuer erschaffen und betete lange Zeit Allah unter den Engeln an.",
+    "Mir wurde befohlen, mich vor Adam niederzuwerfen, doch ich weigerte mich und behauptete, ich sei besser als er.",
+    "Ich sagte, ich würde mich nicht vor einem aus Lehm Geschaffenen beugen, und ich widersetzte mich stolz deinem Gebot.",
+    "Ich wurde aus dem Paradies vertrieben und von Allah bis zum Tag des Gerichts verflucht.",
+    "Ich schwor bei Deiner Macht, dass ich Deine Diener nicht in die Irre führen würde, außer denen, die aufrichtig unter ihnen sind.",
+    "Ich wurde zum Feind der Menschheit und flüsterte Adam und seiner Frau im Paradies zu, sie vom rechten Weg abzubringen."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Abu Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Prozess/Veranstaltung",
+      "options": [
+        "Bau eines hohen Turms für den Pharao",
+        "Ein goldenes Kalb für das Volk herstellen",
+        "Eine Arche bauen, um eine Flut zu überleben",
+        "Er weigerte sich, sich vor Adam niederzuwerfen.",
+        "Einen Brunnen für eine durstige Karawane graben"
+      ],
+      "answer": "Er weigerte sich, sich vor Adam niederzuwerfen."
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Der Befehl, sich vor Adam niederzuwerfen.",
+        "Eine Arche",
+        "Ein hoher Turm",
+        "Ein heiliges Haus",
+        "Ein goldenes Kalb"
+      ],
+      "answer": "Der Befehl, sich vor Adam niederzuwerfen."
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Verbannung und ein Fluch bis zum Jüngsten Tag",
+        "Ins Feuer geworfen und unverletzt gerettet",
+        "Von einem großen Fisch verschluckt werden",
+        "Auf einen hohen Posten erhoben werden",
+        "Ertrinken mit dem Pharao und seinem Volk"
+      ],
+      "answer": "Verbannung und ein Fluch bis zum Jüngsten Tag"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

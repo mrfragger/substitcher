@@ -1,0 +1,61 @@
+{
+  "title": "O Mensageiro que Advertiu contra Ba'l",
+  "intro": "Você está seguindo os passos de um mensageiro no Alcorão, que chama as pessoas a se afastarem de um falso objeto de adoração e a se voltarem para o melhor dos criadores. Siga as pistas, desde uma missão abrangente até uma homenagem final singular, e identifique a figura por trás da história.",
+  "clues": [
+    "Fui enviado como mensageiro ao meu povo.",
+    "Meu povo me negou, exceto os servos sinceros de Alá dentre eles.",
+    "Perguntei ao meu povo se eles não temeriam a Deus.",
+    "Eu os adverti contra invocar Ba'l e abandonar o melhor dos criadores, Allah, seu Senhor e o Senhor de seus antepassados.",
+    "Alá enviou paz sobre mim e me descreveu como estando entre os servos crentes.",
+    "Alá me concedeu uma menção favorável entre as gerações futuras."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "Profeta Hud",
+        "Profeta Shuayb",
+        "Profeta Al-Yasa",
+        "Profeta Ilyas",
+        "Profeta Salih"
+      ],
+      "answer": "Profeta Ilyas"
+    },
+    "trial": {
+      "label": "Teste/Evento",
+      "options": [
+        "Ser engolido por um peixe enorme",
+        "Afastar um povo da invocação de Baal",
+        "Construindo uma arca",
+        "Abrindo o mar",
+        "Ser jogado no fogo"
+      ],
+      "answer": "Afastar um povo da invocação de Baal"
+    },
+    "location": {
+      "label": "Elemento chave",
+      "options": [
+        "Ba'l",
+        "O bezerro de ouro",
+        "A sarça ardente",
+        "A arca",
+        "A Caaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Afogamento em uma enchente",
+        "Abertura do mar",
+        "Uma menção favorável deixada entre as gerações posteriores.",
+        "Ser lançado ao fogo",
+        "Ser engolido por um peixe enorme"
+      ],
+      "answer": "Uma menção favorável deixada entre as gerações posteriores."
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

@@ -12,6 +12,7 @@ import 'translation_various_gujarati.dart';
 import 'translation_various_hebrew.dart';
 import 'translation_various_iranun.dart';
 import 'translation_various_kannada.dart';
+import 'translation_various_katlaniyah.dart';
 import 'translation_various_kazakh.dart';
 import 'translation_various_kinyarwanda.dart';
 import 'translation_various_kirundi.dart';
@@ -26,11 +27,13 @@ import 'translation_various_marathi.dart';
 import 'translation_various_moore.dart';
 import 'translation_various_punjabi.dart';
 import 'translation_various_romanian.dart';
+import 'translation_various_shona.dart';
 import 'translation_various_somali.dart';
 import 'translation_various_swedish.dart';
 import 'translation_various_ukrainian.dart';
 import 'translation_various_yao.dart';
 import 'translation_various_yoruba.dart';
+import 'translation_various_zulu.dart';
 
 const List<String> variousTranslationLanguages = [
   'Belarusian',
@@ -47,6 +50,7 @@ const List<String> variousTranslationLanguages = [
   'Hebrew',
   'Iranun',
   'Kannada',
+  'Katlaniyah',
   'Kazakh',
   'Kinyarwanda',
   'Kirundi',
@@ -61,11 +65,13 @@ const List<String> variousTranslationLanguages = [
   'Moore',
   'Punjabi',
   'Romanian',
+  'Shona',
   'Somali',
   'Swedish',
   'Ukrainian',
   'Yao',
   'Yoruba',
+  'Zulu',
 ];
 
 String? getVariousTranslation(String language, int surah, int ayah) {
@@ -84,6 +90,7 @@ String? getVariousTranslation(String language, int surah, int ayah) {
     case 'Hebrew':       return getVariousTranslationHebrew(surah, ayah);
     case 'Iranun':       return getVariousTranslationIranun(surah, ayah);
     case 'Kannada':      return getVariousTranslationKannada(surah, ayah);
+    case 'Katlaniyah':   return getVariousTranslationCatalan(surah, ayah);
     case 'Kazakh':       return getVariousTranslationKazakh(surah, ayah);
     case 'Kinyarwanda':  return getVariousTranslationKinyarwanda(surah, ayah);
     case 'Kirundi':      return getVariousTranslationKirundi(surah, ayah);
@@ -98,11 +105,13 @@ String? getVariousTranslation(String language, int surah, int ayah) {
     case 'Moore':        return getVariousTranslationMoore(surah, ayah);
     case 'Punjabi':      return getVariousTranslationPunjabi(surah, ayah);
     case 'Romanian':     return getVariousTranslationRomanian(surah, ayah);
+    case 'Shona':        return getVariousTranslationShona(surah, ayah);
     case 'Somali':       return getVariousTranslationSomali(surah, ayah);
     case 'Swedish':      return getVariousTranslationSwedish(surah, ayah);
     case 'Ukrainian':    return getVariousTranslationUkrainian(surah, ayah);
     case 'Yao':          return getVariousTranslationYao(surah, ayah);
     case 'Yoruba':       return getVariousTranslationYoruba(surah, ayah);
+    case 'Zulu':        return getVariousTranslationZulu(surah, ayah);
     default: return null;
   }
 }

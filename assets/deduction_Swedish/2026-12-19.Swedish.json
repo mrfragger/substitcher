@@ -1,0 +1,61 @@
+{
+  "title": "Vägranen som beseglade ett öde",
+  "intro": "Du är på väg att möta en figur vars historia börjar i lydnad och stolthet, där en enda vägran förändrar ett evigt öde. Denna individ stod bland de rättfärdiga i dyrkan, men valde trots när han befalldes att ödmjuka sig inför en annan skapelse. Följ ledtrådarna från det första budet till den sista förbannelsen och avslöja vem denna trotsiga själ verkligen är.",
+  "clues": [
+    "Jag skapades av rökfri eld och dyrkade Allah bland änglarna under lång tid.",
+    "Jag blev befalld att falla ner inför Adam, men jag vägrade och påstod att jag var bättre än honom",
+    "Jag sa att jag inte skulle böja mig för en Du skapade av lera, och jag utmanade Din befallning med stolthet",
+    "Jag blev utvisad från paradiset och förbannad av Allah fram till domedagen",
+    "Jag svor vid din makt att jag skulle vilseleda dina tjänare, utom de som är uppriktiga bland dem",
+    "Jag blev en fiende till mänskligheten och viskade till Adam och hans hustru i paradiset att leda dem vilse"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Abu Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Test/Evenemang",
+      "options": [
+        "Bygga ett högt torn åt farao",
+        "Att göra en guldkalv åt folket",
+        "Att bygga en ark för att överleva en översvämning",
+        "Vägrar att falla ner för Adam",
+        "Gräver en brunn för en törstig husvagn"
+      ],
+      "answer": "Vägrar att falla ner för Adam"
+    },
+    "location": {
+      "label": "Nyckelelement",
+      "options": [
+        "Befallningen att falla ner inför Adam",
+        "En ark",
+        "Ett högt torn",
+        "Ett heligt hus",
+        "En gyllene kalv"
+      ],
+      "answer": "Befallningen att falla ner inför Adam"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Utvisning och en förbannelse fram till domens dag",
+        "Att bli kastad i elden och räddad oskadd",
+        "Att bli uppslukad av en stor fisk",
+        "Att bli uppfostrad till en hög ställning",
+        "Att drunkna med farao och hans folk"
+      ],
+      "answer": "Utvisning och en förbannelse fram till domens dag"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Mesagerul care a avertizat împotriva lui Ba'l",
+  "intro": "Urmărești avertismentul unui mesager în Coran, unde un popor este chemat să se îndepărteze de un obiect fals de venerație și să se îndrepte către cel mai bun dintre creatori. Urmărește indiciile de la o misiune amplă până la un omagiu final unic și identifică figura din spatele poveștii.",
+  "clues": [
+    "Am fost trimis ca mesager pentru poporul meu.",
+    "Poporul meu m-a tăgăduit, cu excepția slujitorilor sinceri ai lui Allah dintre ei.",
+    "I-am întrebat pe poporul meu dacă nu se vor teme de Allah.",
+    "I-am avertizat să nu-L invoce pe Ba'l și să-L părăsească pe cel mai bun dintre creatori, pe Allah, Domnul lor și Domnul strămoșilor lor.",
+    "Allah a trimis pace asupra mea și m-a descris ca fiind printre slujitorii credincioși.",
+    "Allah mi-a lăsat o pomenire favorabilă printre generațiile viitoare."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cine sunt eu?",
+      "options": [
+        "Profetul Hud",
+        "Profetul Șuayb",
+        "Profetul Al-Yasa",
+        "Profetul Ilia",
+        "Profetul Salih"
+      ],
+      "answer": "Profetul Ilia"
+    },
+    "trial": {
+      "label": "Proces/Eveniment",
+      "options": [
+        "Fiind înghițit de un pește mare",
+        "Chemarea unui popor de la a-l invoca pe Ba'l",
+        "Construirea unei arce",
+        "Despărțind marea",
+        "A fi aruncat în foc"
+      ],
+      "answer": "Chemarea unui popor de la a-l invoca pe Ba'l"
+    },
+    "location": {
+      "label": "Element cheie",
+      "options": [
+        "Ba'l",
+        "Vițelul de aur",
+        "Rugul aprins",
+        "Arca",
+        "Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Rezultat",
+      "options": [
+        "Înecarea într-o inundație",
+        "Despărțirea mării",
+        "O mențiune favorabilă lăsată în rândul generațiilor ulterioare",
+        "Fiind aruncat în foc",
+        "Fiind înghițit de un pește mare"
+      ],
+      "answer": "O mențiune favorabilă lăsată în rândul generațiilor ulterioare"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

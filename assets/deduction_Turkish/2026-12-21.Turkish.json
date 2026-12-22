@@ -1,0 +1,61 @@
+{
+  "title": "Ba'l'e Karşı Uyarıda Bulunan Elçi",
+  "intro": "Kur'an'da bir elçinin uyarısının izini sürüyorsunuz; burada bir topluluk, yanlış bir tapınma nesnesinden uzaklaştırılıp en iyi yaratıcıya yöneltiliyor. Geniş bir misyondan eşsiz bir kapanış övgüsüne kadar ipuçlarını takip edin ve hikayenin ardındaki kişiyi belirleyin.",
+  "clues": [
+    "Halkıma elçi olarak gönderildim.",
+    "Halkım beni inkâr etti; ancak aralarındaki samimi Allah kulları müstesna.",
+    "Halkıma Allah'tan korkmayacaklar mı diye sordum.",
+    "Onları Ba'l'e tapmaktan ve yaratıcıların en hayırlısı olan, Rableri ve atalarının Rabbi Allah'ı terk etmekten sakınmaları konusunda uyardım.",
+    "Allah bana selam gönderdi ve beni mümin kullarından biri olarak nitelendirdi.",
+    "Allah, gelecek nesiller arasında benim için hayırlı bir an bıraktı."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Peygamber Hud",
+        "Peygamber Şuayb",
+        "Peygamber El-Yasa",
+        "Peygamber İlyas",
+        "Peygamber Salih"
+      ],
+      "answer": "Peygamber İlyas"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "Büyük bir balık tarafından yutulmak",
+        "Bir halkı Ba'l'e dua etmekten uzaklaştırmak.",
+        "Bir gemi inşa etmek",
+        "denizi ikiye ayırmak",
+        "ateşe atılmak"
+      ],
+      "answer": "Bir halkı Ba'l'e dua etmekten uzaklaştırmak."
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Ba'l",
+        "altın buzağı",
+        "Yanan çalı",
+        "Gemi",
+        "Kabe"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "selde boğulmak",
+        "Denizin yarılması",
+        "Sonraki nesiller arasında olumlu bir şekilde anıldı.",
+        "ateşe atılmak",
+        "Büyük bir balık tarafından yutulmak"
+      ],
+      "answer": "Sonraki nesiller arasında olumlu bir şekilde anıldı."
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

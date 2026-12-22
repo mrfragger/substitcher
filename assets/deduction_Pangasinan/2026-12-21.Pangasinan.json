@@ -1,0 +1,61 @@
+{
+  "title": "Say Mensahero ya Angipasakbay sumpad Ba'l",
+  "intro": "Nasusubaybayan mo so pasakbay na sakey a mensahero diad Quran, ya ditan et saray totoo et tinawag ya onarawi ed sakey a palson bengatla ya dadayewen da ya onla ed sankaabigan iran managgawa. Tumboken iray pakapatnagan manlapud malaknab a misyon ya anggad nikadkaduman pansampot a panangigalang, tan amtaen so pigura ed benegan na istorya.",
+  "clues": [
+    "Nibaki ak bilang mensahero ed saray totook.",
+    "Ag ak inawat na totook, likud ed saray masimoon ya lingkor nen Allah ed limog da.",
+    "Tinepetan ko ray totook no kasin ag ira ontakot ed si Allah.",
+    "Pinasakbayan ko ra sumpad panawag ed Ba'l tan pangitalirak ed sankaabigan ya manamalsa, si Allah, say Katawan da tan say Katawan na inmuunan atateng da.",
+    "Angibaki si Allah na kareenan ed siak tan indeskribe to ak bilang sakey ed saray mananisian aripen.",
+    "Si Allah so angitilak ed siak na maabig a panangibaga ed limog na ontumbok iran kailalakan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Siopa ak?",
+      "options": [
+        "Propeta Hud",
+        "Propeta Shuayb",
+        "Propeta Al-Yasa",
+        "Propeta Ilyas",
+        "Propeta Salih"
+      ],
+      "answer": "Propeta Ilyas"
+    },
+    "trial": {
+      "label": "Trial/Event",
+      "options": [
+        "Say inakmon na baleg a sira",
+        "Panawag ed sakey a totoo ya onarawi ed panawag ed si Ba'l",
+        "Manggagawa na biong",
+        "Say pangibiig ed dayat",
+        "Say pangibantak ed apoy"
+      ],
+      "answer": "Panawag ed sakey a totoo ya onarawi ed panawag ed si Ba'l"
+    },
+    "location": {
+      "label": "Manunan Elemento",
+      "options": [
+        "Ba'l",
+        "Say balitok a baka",
+        "Say manpopoolan a kakiewan",
+        "Say biong",
+        "Say Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Pansumpalan",
+      "options": [
+        "Nalner ed delap",
+        "Say inkaapag-apag na dayat",
+        "Sakey a paborablin abitla so atilak ed limog na saray ontumbok a kailalakan",
+        "Say pangibantak ed apoy",
+        "Say inakmon na baleg a sira"
+      ],
+      "answer": "Sakey a paborablin abitla so atilak ed limog na saray ontumbok a kailalakan"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

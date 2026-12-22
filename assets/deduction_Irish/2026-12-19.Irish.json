@@ -1,0 +1,61 @@
+{
+  "title": "An Diúltú a Shéalaigh Cinniúint",
+  "intro": "Tá tú ar tí bualadh le duine a dtosaíonn a scéal i ngéilleadh agus i mbród, áit a n-athraíonn diúltú amháin cinniúint shíoraí. Sheas an duine seo i measc na bhfíréan in adhradh, ach roghnaigh sé dúshlán nuair a ordaíodh dó umhlú os comhair créatúir eile. Lean na leideanna ón gcéad ordú go dtí an mallacht dheireanach, agus faigh amach cé hé an t-anam dúshlánach seo i ndáiríre.",
+  "clues": [
+    "Cruthaíodh mé as tine gan deatach agus rinne mé adhradh d’Allah i measc na n-aingeal ar feadh i bhfad.",
+    "Ordaíodh dom géilleadh do Ádhamh, ach dhiúltaigh mé, ag maíomh go raibh mé níos fearr ná é",
+    "Dúirt mé nach ndéanfainn claonadh chun duine a chruthaigh tú as cré, agus chuir mé dúshlán d’ordaithe le bród",
+    "Díbríodh mé as Parthas agus chuir Allah mallacht orm go dtí Lá an Bhreithiúnais.",
+    "Mhionnaigh mé ar do chumhacht go gcuirfinn do shearbhóntaí amú, ach amháin iad siúd atá macánta ina measc.",
+    "Rinneadh namhaid díom don chine daonna, ag cogarnaigh le hÁdhamh agus a bhean chéile i bParthas chun iad a chur ar strae"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Abu Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Ag tógáil túir ard do Pharaoh",
+        "Ag déanamh lao óir don phobal",
+        "Áirc a thógáil chun maireachtáil i ndiaidh tuile",
+        "Ag diúltú géilleadh do Ádhamh",
+        "Ag tochailt tobar do charbhán tartmhar"
+      ],
+      "answer": "Ag diúltú géilleadh do Ádhamh"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "An t-ordú chun géilleadh do Ádhamh",
+        "Áirc",
+        "Túr ard",
+        "Teach naofa",
+        "Lao órga"
+      ],
+      "answer": "An t-ordú chun géilleadh do Ádhamh"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Díbirt agus mallacht go dtí Lá an Bhreithiúnais",
+        "Á chaitheamh isteach sa tine agus á shábháil gan dochar",
+        "Á shlogadh ag iasc mór",
+        "Á ardú go dtí stáisiún ard",
+        "Ag bádh le Pharaoh agus a mhuintir"
+      ],
+      "answer": "Díbirt agus mallacht go dtí Lá an Bhreithiúnais"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

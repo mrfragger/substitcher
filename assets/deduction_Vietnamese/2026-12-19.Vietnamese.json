@@ -1,0 +1,61 @@
+{
+  "title": "Lời từ chối đã định đoạt số phận.",
+  "intro": "Bạn sắp gặp một nhân vật mà câu chuyện bắt đầu từ sự vâng lời và kiêu hãnh, nơi một sự từ chối duy nhất đã thay đổi số phận vĩnh hằng. Cá nhân này đứng giữa những người công chính trong sự thờ phượng, nhưng lại chọn cách bất tuân khi bị ra lệnh phải khiêm nhường trước một tạo vật khác. Hãy lần theo manh mối từ mệnh lệnh đầu tiên đến lời nguyền rủa cuối cùng, và khám phá xem linh hồn bất khuất này thực sự là ai.",
+  "clues": [
+    "Tôi được tạo ra từ lửa không khói và đã thờ phụng Allah cùng các thiên thần trong một thời gian dài.",
+    "Tôi được lệnh phải phủ phục trước Adam, nhưng tôi đã từ chối, cho rằng mình cao quý hơn ông ấy.",
+    "Tôi đã nói rằng tôi sẽ không cúi đầu trước kẻ mà Ngài tạo ra từ đất sét, và tôi đã thách thức mệnh lệnh của Ngài với lòng kiêu hãnh.",
+    "Tôi bị đuổi khỏi Thiên đường và bị Allah nguyền rủa cho đến Ngày Phán xét.",
+    "Tôi đã thề trước quyền năng của Ngài rằng tôi sẽ không lừa dối các tôi tớ của Ngài, ngoại trừ những người thành thật trong số họ.",
+    "Ta đã trở thành kẻ thù của nhân loại, thì thầm với Adam và vợ ông ta ở Thiên đường để dẫn dắt họ lạc lối."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tôi là ai?",
+      "options": [
+        "Abu Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Thử nghiệm/Sự kiện",
+      "options": [
+        "Xây dựng một tòa tháp cao cho Pharaoh",
+        "Tạo ra một con bê vàng cho người dân",
+        "Xây dựng một chiếc thuyền cứu sinh để sống sót qua trận lụt",
+        "Từ chối phủ phục trước Adam",
+        "Đào giếng cho một đoàn lữ hành khát nước"
+      ],
+      "answer": "Từ chối phủ phục trước Adam"
+    },
+    "location": {
+      "label": "Yếu tố chính",
+      "options": [
+        "Mệnh lệnh phủ phục trước Adam",
+        "Một con tàu Noah",
+        "Một tòa tháp cao",
+        "Một ngôi nhà linh thiêng",
+        "Con bê vàng"
+      ],
+      "answer": "Mệnh lệnh phủ phục trước Adam"
+    },
+    "outcome": {
+      "label": "Kết quả",
+      "options": [
+        "Bị trục xuất và bị nguyền rủa cho đến Ngày Phán Xét.",
+        "Bị ném vào lửa mà vẫn được cứu sống không hề hấn gì.",
+        "Bị một con cá lớn nuốt chửng",
+        "Được thăng tiến lên vị trí cao",
+        "Chết đuối cùng Pharaoh và dân chúng của ông ta"
+      ],
+      "answer": "Bị trục xuất và bị nguyền rủa cho đến Ngày Phán Xét."
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Der geflügelte Kundschafter bringt ferne Nachrichten",
+  "intro": "Stell dir vor, du begleitest eine rasante Reise über weite Strecken, wo ein einziger Bericht an einen mächtigen Herrscher über Strafe oder Begnadigung entscheiden kann. Du wirst nun den Spuren eines kleinen Boten folgen, dessen Worte von einem fernen Land, einem Thron und einer Form der Anbetung berichteten, die sich von der des Volkes des Herrschers unterschied. Hör genau zu, denn jedes Detail dieser Erzählung stammt aus dem Koran selbst.",
+  "clues": [
+    "Ich konnte sprechen, und meine Worte wurden von einem Propheten verstanden, der die Sprache der Vögel verstand.",
+    "Ich war abwesend, als mein Herrscher die Vögel inspizierte, und kehrte schnell mit Neuigkeiten von einem Ort zurück, den ich vermessen hatte.",
+    "Mir wurde mit Bestrafung oder dem Tod gedroht, falls ich keine eindeutige Begründung für meine Abwesenheit vorlegen würde.",
+    "Mein Herrscher sagte, er werde meinen Bericht prüfen, um festzustellen, ob ich die Wahrheit sage oder zu den Lügnern gehöre.",
+    "Ich war in ein fernes Land geflogen und hatte Dinge gesehen, die der Gastgeber meines Herrschers nicht gesehen hatte, darunter ein Volk, das neben Allah andere Götter anbetete.",
+    "Ich berichtete von einer Frau in Saba, die einen Thron erhalten hatte und über ein großes Volk herrschte, das sich neben Allah auch vor der Sonne niederwarf."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Der Rabe, gesandt von Allah",
+        "Der Wiedehopf (Hud-hud)",
+        "Die Ameise des Tals",
+        "Die Kamelstute von Salih",
+        "Der Wal, der Yunus verschluckte"
+      ],
+      "answer": "Der Wiedehopf (Hud-hud)"
+    },
+    "trial": {
+      "label": "Prozess/Veranstaltung",
+      "options": [
+        "Ihm wurde befohlen, das Tal der Ameisen zu betreten.",
+        "Neuigkeiten aus Saba nach Sulayman",
+        "Von einem großen Fisch verschluckt werden",
+        "Ausgesandt, um Wasser für Ibrahim zu finden",
+        "Als Test dazu aufgefordert zu werden, aus einem Fluss zu trinken."
+      ],
+      "answer": "Neuigkeiten aus Saba nach Sulayman"
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Der Garten zweier Gärten",
+        "Das Tal der Ameisen",
+        "Die Höhle der Schläfer",
+        "Das Land Saba",
+        "Das Meer, das teilte"
+      ],
+      "answer": "Das Land Saba"
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Es wird wegen seiner Abwesenheit geschlachtet.",
+        "Sulayman verschont es, nachdem es eine klare Autorität und Neuigkeiten vermittelt.",
+        "Es wird von einem großen Fisch verschluckt",
+        "Es führt die Menschen ins Tal der Ameisen.",
+        "Es wird ausgesandt, um Wasser für Ibrahim zu finden."
+      ],
+      "answer": "Sulayman verschont es, nachdem es eine klare Autorität und Neuigkeiten vermittelt."
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

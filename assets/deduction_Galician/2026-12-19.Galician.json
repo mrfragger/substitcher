@@ -1,0 +1,61 @@
+{
+  "title": "A negativa que selou un destino",
+  "intro": "Estás a piques de coñecer a unha figura cuxa historia comeza na obediencia e o orgullo, onde unha soa negativa cambia un destino eterno. Este individuo estivo entre os xustos en adoración, pero elixiu a rebeldía cando se lle ordenou humillarse ante outra creación. Segue as pistas desde a primeira orde ata a maldición final e descubre quen é realmente esta alma desafiante.",
+  "clues": [
+    "Fun creado de lume sen fume e adorei a Alá entre os anxos durante moito tempo",
+    "Ordenáronme que me postrase ante Adán, pero negueime, alegando que era mellor ca el",
+    "Dixen que non me inclinaría ante alguén que creaches de arxila, e desafiei a túa orde con orgullo",
+    "Fun expulsado do Paraíso e maldito por Alá ata o Día do Xuízo",
+    "Xurei polo teu poder que enganaría os teus servos, agás os que son sinceros entre eles",
+    "Convertinme nun inimigo da humanidade, susurrándolle a Adán e á súa muller no Paraíso que os levase por mal camiño"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quen son eu?",
+      "options": [
+        "Abu Jahl",
+        "Amán",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Proba/Evento",
+      "options": [
+        "Construíndo unha torre alta para o faraón",
+        "Facendo un becerro de ouro para o pobo",
+        "Construíndo unha arca para sobrevivir a unha inundación",
+        "Negándose a prostrarse ante Adán",
+        "Cavando un pozo para unha caravana sedenta"
+      ],
+      "answer": "Negándose a prostrarse ante Adán"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "A orde de postrarse ante Adán",
+        "Unha arca",
+        "Unha torre alta",
+        "Unha casa sagrada",
+        "Un becerro de ouro"
+      ],
+      "answer": "A orde de postrarse ante Adán"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Expulsión e unha maldición ata o Día do Xuízo",
+        "Ser lanzado ao lume e salvado ileso",
+        "Ser tragado por un gran peixe",
+        "Ser elevado a unha posición elevada",
+        "Afogándose co faraón e o seu pobo"
+      ],
+      "answer": "Expulsión e unha maldición ata o Día do Xuízo"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

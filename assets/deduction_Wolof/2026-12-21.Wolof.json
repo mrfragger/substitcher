@@ -1,0 +1,61 @@
+{
+  "title": "Yonent bi waroon ci Ba’l",
+  "intro": "Yaa ngi topp àrtu bu ab ndaw ci Al Quran, fu ñuy woo askan wi ñu bàyyi jaamu lu dul dëgg, ñu dem ci boroom bi gëna baax ci sàkkkat yi. Toppal tegtal yi tàmbalee ci misioŋ bu yaatu ba ci sargal bu mujj bu amul fenn, nga xàmmee nit ki ci ginaaw jaar-jaar bi.",
+  "clues": [
+    "Dañu ma yónni ma nekk ndaw ci sama askan.",
+    "Sama askan weddi na ma, lu dul jaamu Yàlla yu dëggu yi ci ñoom.",
+    "Laaj naa sama askan ndax duñu ragal Yàlla?",
+    "Dégaloon naa leen ci tudd Ba'l ak bàyyi ki gën ci bindkat yi, di Yàlla seen Boroom di Boroom seeni maam.",
+    "Yàlla wàccee na ma jàmm, teg na ma ci jaam ñi gëm.",
+    "Yàlla bàyyi na ma tudde bu rafet ci samay mbokk yu ci topp."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Man Kan laa?",
+      "options": [
+        "Boroom bi Hud",
+        "Boroom bi Shuayb",
+        "Al Yasa",
+        "Ilyas",
+        "Boroom bi Salih"
+      ],
+      "answer": "Ilyas"
+    },
+    "trial": {
+      "label": "Jàngat/Xew-xew",
+      "options": [
+        "Jën wu mag wann ko",
+        "Woo askan wi ñu baña woo Ba'l",
+        "Tabax gaal",
+        "Xaajale géej gi",
+        "ñu sànni la ci safara"
+      ],
+      "answer": "Woo askan wi ñu baña woo Ba'l"
+    },
+    "location": {
+      "label": "Ëlëm bu am solo",
+      "options": [
+        "Ba'l",
+        "Nagu wurus bi",
+        "Bush buy tàkk",
+        "Gaal gi",
+        "Kaaba gi"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Njureef",
+      "options": [
+        "Di féey ci mbënd",
+        "Xaajale géej gi",
+        "ñu bàyyi ko ci xeetu nit ñi ci ginaaw",
+        "ñu sànni leen ci safara",
+        "Jën wu mag wann ko"
+      ],
+      "answer": "ñu bàyyi ko ci xeetu nit ñi ci ginaaw"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

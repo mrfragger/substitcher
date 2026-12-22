@@ -1,0 +1,61 @@
+{
+  "title": "Panolakan Anu Ngukuhkeun Nasib",
+  "intro": "Anjeun bade tepang sareng hiji tokoh anu caritana dimimitian ku kataatan sareng kareueus, dimana hiji panolakan ngarobih takdir anu langgeng. Ieu jalmi nangtung di antara jalma-jalma soleh dina ibadah, tapi milih ngalawan nalika diparentahkeun pikeun rendah diri di payuneun ciptaan anu sanés. Turutan petunjuk ti paréntah kahiji dugi ka kutukan terakhir, sareng ungkap saha sabenerna jiwa anu ngalawan ieu.",
+  "clues": [
+    "Abdi diciptakeun tina seuneu anu teu aya haseupna sareng ibadah ka Allah di antara para malaikat salami lami",
+    "Kuring diparentahkeun sujud ka Adam, tapi kuring nolak, ngaku yen kuring leuwih hade tibatan anjeunna",
+    "Abdi parantos nyarios yén abdi moal sujud ka hiji jalmi anu Anjeun ciptakeun tina taneuh liat, sareng abdi nantang paréntah Anjeun kalayan adigung.",
+    "Abdi diusir ti surga sareng dilaknat ku Allah dugi ka dinten kiamat",
+    "Demi kakawasaan Gusti, abdi sumpah yén abdi bakal nyasarkeun hamba-hamba Gusti, kajaba jalma-jalma anu ikhlas di antara aranjeunna.",
+    "Kuring jadi musuh manusa, ngaharéwos ka Adam jeung pamajikanana di Surga pikeun nyasarkeun maranéhna."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Saha Abdi?",
+      "options": [
+        "Abu Jahal",
+        "Haman",
+        "Bal'am bin Ba'ura",
+        "Iblis",
+        "Al-Walid bin al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Uji Coba/Acara",
+      "options": [
+        "Ngawangun munara anu jangkung pikeun Firaun",
+        "Nyieun anak sapi emas pikeun jalma-jalma",
+        "Ngawangun bahtera pikeun salamet tina banjir",
+        "Nolak sujud ka Adam",
+        "Ngali sumur pikeun kafilah anu haus"
+      ],
+      "answer": "Nolak sujud ka Adam"
+    },
+    "location": {
+      "label": "Unsur konci",
+      "options": [
+        "Paréntah pikeun sujud ka Adam",
+        "Hiji bahtera",
+        "Menara anu luhur",
+        "Imah suci",
+        "Anak sapi emas"
+      ],
+      "answer": "Paréntah pikeun sujud ka Adam"
+    },
+    "outcome": {
+      "label": "Hasil",
+      "options": [
+        "Pangusiran jeung kutukan nepi ka Poé Kiamat",
+        "Dialungkeun kana seuneu teras disalametkeun teu cilaka",
+        "Ditelan ku lauk badag",
+        "Diangkat ka tingkat anu luhur",
+        "Tilelep bareng jeung Fir'aun jeung baladna"
+      ],
+      "answer": "Pangusiran jeung kutukan nepi ka Poé Kiamat"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

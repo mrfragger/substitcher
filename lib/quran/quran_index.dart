@@ -38,6 +38,7 @@ import 'quran_index_Iranun.dart';
 import 'quran_index_Italian.dart';
 import 'quran_index_Japanese.dart';
 import 'quran_index_Kannada.dart';
+import 'quran_index_Katlaniyah.dart';
 import 'quran_index_Kazakh.dart';
 import 'quran_index_Khmer.dart';
 import 'quran_index_Kinyarwanda.dart';
@@ -106,7 +107,7 @@ const List<int> quranVerseCounts = [
   28, 28, 20, 56, 40, 31, 50, 40, 46, 42, // 71-80
   29, 19, 36, 25, 22, 17, 19, 26, 30, 20, // 81-90
   15, 21, 11, 8, 8, 19, 5, 8, 8, 11, // 91-100
-  11, 8, 4, 5, 7, 3, 6, 3, 5, 4, // 101-110
+  11, 8, 3, 9, 5, 4, 7, 3, 6, 3, // 101-110
   5, 4, 5, 6, // 111-114
 ];
 
@@ -573,6 +574,7 @@ const List<String> availableQuranIndexLanguages = [
   'Italian',
   'Japanese',
   'Kannada',
+  'Katlaniyah',
   'Kazakh',
   'Khmer',
   'Kinyarwanda',
@@ -604,7 +606,7 @@ const List<String> availableQuranIndexLanguages = [
   'Romanian',
   'Russian',
   'Serbian',
-  'Shona *',
+  'Shona',
   'Sinhalese',
   'Slovak *',
   'Somali',
@@ -625,7 +627,7 @@ const List<String> availableQuranIndexLanguages = [
   'Xhosa *',
   'Yao',
   'Yoruba',
-  'Zulu *',
+  'Zulu',
 ];
 
 String getQuranIndexRaw(String language) {
@@ -710,6 +712,8 @@ String getQuranIndexRaw(String language) {
       return quranIndexJapaneseRaw;
     case 'Kannada':
       return quranIndexKannadaRaw;
+    case 'Katlaniyah':
+      return quranIndexKatlaniyahRaw;
     case 'Kazakh':
       return quranIndexKazakhRaw;
     case 'Khmer':
@@ -772,7 +776,7 @@ String getQuranIndexRaw(String language) {
       return quranIndexRussianRaw;
     case 'Serbian':
       return quranIndexSerbianRaw;
-    case 'Shona *':
+    case 'Shona':
       return quranIndexShonaRaw;
     case 'Sinhalese':
       return quranIndexSinhaleseRaw;
@@ -814,7 +818,7 @@ String getQuranIndexRaw(String language) {
       return quranIndexYaoRaw;
     case 'Yoruba':
       return quranIndexYorubaRaw;
-    case 'Zulu *':
+    case 'Zulu':
       return quranIndexZuluRaw;
     default:
       return quranIndexRaw;

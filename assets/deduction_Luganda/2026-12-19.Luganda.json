@@ -1,0 +1,61 @@
+{
+  "title": "Okugaana Okussaako Enkomerero",
+  "intro": "Ogenda okusisinkana ffiga emboozi ye etandikira mu buwulize n’amalala, ng’okugaana omulundi gumu kukyusa enkomerero ey’olubeerera. Ono ssekinnoomu yayimirira mu batuukirivu mu kusinza, naye ate yalonda okujeemera bwe yalagirwa okwetoowaza mu maaso g’ekitonde ekirala. Goberera obubonero okuva ku kiragiro ekisooka okutuuka ku kikolimo ekisembayo, era ozuule ani ddala emmeeme eno ejeemera.",
+  "clues": [
+    "Natondebwa okuva mu muliro ogutaliimu mukka era nasinza Allah mu ba malayika okumala ebbanga ddene",
+    "Nnalagirwa okuvunnama eri Adamu, naye ne ηηaana, nga ŋŋamba nti mmusinga",
+    "Nagamba nti sijja kufukamira eri oyo Ggwe watonda okuva mu bbumba, era ne nsomooza ekiragiro Kyo n’amalala",
+    "Nagobebwa mu Jjana ne nkolimirwa Allah okutuusa ku lunaku lw’enkomerero",
+    "Nalayira n’amaanyi go nti nja kubuzaabuza abaddu bo, okuggyako abo abeesimbu mu bo",
+    "Nafuuka omulabe w’obuntu, nga nkuba Adamu ne mukyala we mu Jjana okubabuzaabuza"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nze Ani?",
+      "options": [
+        "Abu Jahl",
+        "Kamani",
+        "Bal’am ibn Ba’ura",
+        "Ibis",
+        "Al-Walid ibn al-Mughira, omuwandiisi w’ebitabo"
+      ],
+      "answer": "Ibis"
+    },
+    "trial": {
+      "label": "Okugezesebwa/Ekibaddewo",
+      "options": [
+        "Okuzimba omunaala omuwanvu ogwa Falaawo",
+        "Okukolera abantu ennyana eya zaabu",
+        "Okuzimba eryato okusobola okuwona amataba",
+        "Okugaana okuvunnama eri Adamu",
+        "Okusima oluzzi olw’akabangali akalumwa ennyonta"
+      ],
+      "answer": "Okugaana okuvunnama eri Adamu"
+    },
+    "location": {
+      "label": "Ekintu Ekikulu",
+      "options": [
+        "Ekiragiro ky’okuvunnama eri Adamu",
+        "Eryato",
+        "Omunaala omuwanvu",
+        "Ennyumba entukuvu",
+        "Ennyana eya zaabu"
+      ],
+      "answer": "Ekiragiro ky’okuvunnama eri Adamu"
+    },
+    "outcome": {
+      "label": "Ebivudemu",
+      "options": [
+        "Okugobwa n’ekikolimo okutuusa ku lunaku lw’enkomerero",
+        "Okusuulibwa mu muliro ne bataasibwa nga tebafunye buzibu",
+        "Okumira ekyennyanja ekinene",
+        "Okukuzibwa ku siteegi eya waggulu",
+        "Okubbira mu mazzi ne Falaawo n’abantu be"
+      ],
+      "answer": "Okugobwa n’ekikolimo okutuusa ku lunaku lw’enkomerero"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

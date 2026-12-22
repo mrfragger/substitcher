@@ -1,0 +1,61 @@
+{
+  "title": "Skrzydlaty Zwiadowca Niosący Odległe Wiadomości",
+  "intro": "Wyobraź sobie, że odbywasz szybką podróż przez rozległy obszar, gdzie jeden raport dostarczony potężnemu władcy mógł decydować o karze lub ułaskawieniu. Za chwilę podążysz śladami małego posłańca, którego słowa niosły wieści o odległej krainie, tronie i formie kultu innej niż ta, którą praktykował lud władcy. Słuchaj uważnie, bo każdy szczegół tej opowieści pochodzi z samego Koranu.",
+  "clues": [
+    "Potrafiłem mówić, a moje słowa zrozumiał prorok, który rozumiał mowę ptaków.",
+    "Nie było mnie, gdy mój władca dokonywał przeglądu ptaków, więc szybko wróciłem z wiadomościami z miejsca, które zbadałem.",
+    "Grożono mi karą lub śmiercią, jeśli nie przedstawię wyraźnego powodu mojej nieobecności.",
+    "Mój władca powiedział, że sprawdzi mój raport, aby sprawdzić, czy jestem prawdomówny, czy też należę do grona kłamców.",
+    "Poleciałem do dalekiej krainy i zobaczyłem to, czego nie widziały wojska mojego władcy, w tym ludzi, którzy czcili oprócz Allaha.",
+    "Opowiedziałem o kobiecie w Sabie, której dano tron ​​i która rządziła wielkim ludem i która oddawała pokłon słońcu, obok Allaha."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Kruk wysłany przez Allaha",
+        "Dudek (Hud-hud)",
+        "Mrówka z Doliny",
+        "Wielbłądzica Salih",
+        "Wieloryb, który połknął Yunusa"
+      ],
+      "answer": "Dudek (Hud-hud)"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Otrzymanie rozkazu wejścia do doliny mrówek",
+        "Przynosimy wieści z Saby do Sulayman",
+        "Być połkniętym przez wielką rybę",
+        "Wysłano mnie, abym znalazł wodę dla Ibrahima",
+        "Otrzymanie polecenia wypicia wody z rzeki jako testu"
+      ],
+      "answer": "Przynosimy wieści z Saby do Sulayman"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Ogród dwóch ogrodów",
+        "Dolina mrówek",
+        "Jaskinia Śpiących",
+        "Ziemia Saby",
+        "Morze, które się podzieliło"
+      ],
+      "answer": "Ziemia Saby"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Jest zabijany z powodu swojej nieobecności",
+        "Sulayman oszczędza go, ponieważ przynosi on jasny autorytet i wiadomości",
+        "Został połknięty przez wielką rybę",
+        "Prowadzi ludzi do doliny mrówek",
+        "Wysłano go, aby znalazł wodę dla Ibrahima"
+      ],
+      "answer": "Sulayman oszczędza go, ponieważ przynosi on jasny autorytet i wiadomości"
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

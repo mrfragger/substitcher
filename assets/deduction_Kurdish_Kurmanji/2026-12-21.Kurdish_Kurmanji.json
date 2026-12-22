@@ -1,0 +1,61 @@
+{
+  "title": "Peyamnêrê ku li dijî Ba'l hişyar kir",
+  "intro": "Tu di Quranê de hişyariya peyamberekî dişopînî, ku tê de gelek ji tiştekî perestinê yê derewîn ber bi afirînerên herî baş ve têne gazîkirin. Nîşanên ji mîsyonek berfireh bigire heya rêzgirtinek dawîn a bêhempa bişopînin, û kesayetiya li pişt çîrokê nas bikin.",
+  "clues": [
+    "Ez wek pêxemberek ji bo gelê xwe hatim şandin.",
+    "Gelê min min înkar kir, ji bilî bendeyên Xwedê yên dilpak ên ku di nav wan de bûn.",
+    "Min ji gelê xwe pirsî gelo ew ji Xwedê natirsin.",
+    "Min ew hişyar kirin ku gazî Ba'l nekin û afirînerê herî baş, Xwedê, Xwedayê wan û Xwedayê bav û kalên wan, terk nekin.",
+    "Xwedê selam li ser min şand û min wekî yek ji bendeyên bawermend wesifand.",
+    "Xwedê di nav nifşên paşerojê de ji min re behsa baş hişt."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Pêxember Hûd",
+        "Pêxember Şûayb",
+        "Pêxember El-Yasa",
+        "Pêxember Îlyas",
+        "Pêxember Salih"
+      ],
+      "answer": "Pêxember Îlyas"
+    },
+    "trial": {
+      "label": "Ceribandin/Bûyer",
+      "options": [
+        "Ji aliyê masiyek mezin ve tê daqurtandin",
+        "Gazîkirina gelekî ji gazîkirina Be'l",
+        "Avakirina keştîyekê",
+        "Deryayê ji hev vediqetînin",
+        "Tê avêtin nav agir"
+      ],
+      "answer": "Gazîkirina gelekî ji gazîkirina Be'l"
+    },
+    "location": {
+      "label": "Hêmana Sereke",
+      "options": [
+        "Ba'l",
+        "Golika zêrîn",
+        "Dara şewitî",
+        "Keştiya",
+        "Kebe"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Netîce",
+      "options": [
+        "Di lehiyê de dixeniqe",
+        "Parvekirina deryayê",
+        "Navekî baş ku di nav nifşên paşîn de maye",
+        "Avêtina nav agir",
+        "Ji aliyê masiyek mezin ve tê daqurtandin"
+      ],
+      "answer": "Navekî baş ku di nav nifşên paşîn de maye"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

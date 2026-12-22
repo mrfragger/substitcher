@@ -1,0 +1,61 @@
+{
+  "title": "De geflügelte Scout, deen wäit Neiegkeeten dréit",
+  "intro": "Stellt Iech vir, Dir maacht eng séier Rees iwwer eng grouss Distanz, wou een eenzege Bericht, deen un e mächtege Herrscher zréckbruecht gëtt, tëscht Strof a Begnadegung entscheede kéint. Dir wäert elo d'Schrëtt vun engem klenge Messenger verfollegen, deem seng Wierder Neiegkeeten iwwer e wäit Land, en Troun an eng Form vu Gottesdéngscht vermëttelt hunn, déi anescht ass wéi déi vum eegene Vollek vum Herrscher. Lauschtert gutt zou, well all Detail an dësem Bericht kënnt aus dem Koran selwer.",
+  "clues": [
+    "Ech konnt schwätzen, a meng Wierder goufe vun engem Prophet verstanen, deen d'Ried vu Vigel verstanen huet.",
+    "Ech war net do, wéi mäi Lineal d'Vullen iwwerpréift huet, an ech sinn séier mat Neiegkeeten vun enger Plaz zréckkomm, déi ech iwwerpréift hat.",
+    "Ech gouf mat Strof oder Ermuerdung menacéiert, ausser ech géif eng kloer Autorisatioun fir meng Absenz matbréngen.",
+    "Mäi Herrscher sot, hie géif mäi Bericht iwwerpréiwen, fir ze kucken, ob ech wouer wier oder zu de Léigner gehéieren.",
+    "Ech war an e wäit Land geflunn a gesinn, wat den Här vu mengem Herrscher net gesinn hat, dorënner e Vollek, dat nieft Allah ugebiet huet.",
+    "Ech hunn iwwer eng Fra zu Saba bericht, déi en Troun krut a iwwer e grousst Vollek regéiert huet, déi sech nieft Allah virun der Sonn verbeugt huet."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "De Kueb, dee vun Allah geschéckt gouf",
+        "Den Hoopoe (Hud-hud)",
+        "D'Ameis vum Dall",
+        "D'Kamelfra vum Salih",
+        "De Wal, deen de Yunus verschléckt huet"
+      ],
+      "answer": "Den Hoopoe (Hud-hud)"
+    },
+    "trial": {
+      "label": "Prozess/Evenement",
+      "options": [
+        "Befeeler kréien, an d'Dall vun den Ameisen eranzegoen",
+        "Neiegkeeten vu Saba op Sulayman bréngen",
+        "Vun engem grousse Fësch verschléckt ginn",
+        "Geschéckt gi fir Waasser fir den Ibrahim ze sichen",
+        "Als Test gëtt de Befehl kritt, aus engem Floss ze drénken"
+      ],
+      "answer": "Neiegkeeten vu Saba op Sulayman bréngen"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "De Gaart vun zwéi Gäert",
+        "D'Dall vun den Ameisen",
+        "D'Höhl vun de Schlofer",
+        "D'Land vu Saba",
+        "D'Mier, dat sech gedeelt huet"
+      ],
+      "answer": "D'Land vu Saba"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Et gëtt wéinst senger Absenz geschluecht",
+        "De Sulayman spuert et nodeems et eng kloer Autoritéit an Neiegkeeten bréngt",
+        "Et gëtt vun engem grousse Fësch verschléckt",
+        "Et féiert d'Leit an d'Dall vun den Ameisen",
+        "Et gëtt geschéckt fir Waasser fir den Ibrahim ze sichen"
+      ],
+      "answer": "De Sulayman spuert et nodeems et eng kloer Autoritéit an Neiegkeeten bréngt"
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

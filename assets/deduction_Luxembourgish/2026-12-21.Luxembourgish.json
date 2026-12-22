@@ -1,0 +1,61 @@
+{
+  "title": "De Messenger, deen virum Ba'l gewarnt huet",
+  "intro": "Dir verfollegt d'Warnung vun engem Bote am Koran, wou e Vollek vun engem falschen Objet vun der Verehrung ewechgeruff gëtt a Richtung vun de beschte Schëpfer. Follegt den Hiweiser vun enger breeder Missioun bis zu enger eenzegaarteger Schlusshomm, an identifizéiert d'Figur hannert der Geschicht.",
+  "clues": [
+    "Ech gouf als Bote zu menge Leit geschéckt.",
+    "Mäi Vollek huet mech ofgeleent, ausser den oprechte Dénger vu Gott ënnert hinnen.",
+    "Ech hunn mäi Vollek gefrot, ob si Allah net fäerten géifen.",
+    "Ech hunn si gewarnt, Ba'l net unzeruffen an déi bescht Schëpfer, Allah, hiren Här an den Här vun hire Virgänger, ze verloossen.",
+    "Allah huet mir Fridden geschenkt a mech als ee vun de gleewegen Dénger beschriwwen.",
+    "Allah huet mir eng positiv Erwähnung bei spéidere Generatiounen hannerlooss."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "Prophet Hud",
+        "Prophet Schoayb",
+        "De Prophet Al-Yasa",
+        "Prophet Ilyas",
+        "Prophet Salih"
+      ],
+      "answer": "Prophet Ilyas"
+    },
+    "trial": {
+      "label": "Prozess/Evenement",
+      "options": [
+        "Vun engem grousse Fësch verschléckt ginn",
+        "E Vollek vum Uruff op Ba'l ewechruffen",
+        "Eng Ark bauen",
+        "D'Mier trennen",
+        "An e Feier gehäit ginn"
+      ],
+      "answer": "E Vollek vum Uruff op Ba'l ewechruffen"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "Ba'l",
+        "Dat gëllent Kalb",
+        "De brennende Busch",
+        "D'Ark",
+        "D'Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Erdrénken an enger Iwwerschwemmung",
+        "Trennung vum Mier",
+        "Eng positiv Erwähnung, déi spéider Generatiounen hannerlooss hunn",
+        "An e Feier gehäit ginn",
+        "Vun engem grousse Fësch verschléckt ginn"
+      ],
+      "answer": "Eng positiv Erwähnung, déi spéider Generatiounen hannerlooss hunn"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

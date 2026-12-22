@@ -1,0 +1,61 @@
+{
+  "title": "Avslaget som beseglet en skjebne",
+  "intro": "Du er i ferd med å møte en skikkelse hvis historie begynner i lydighet og stolthet, hvor en enkelt avslag endrer en evig skjebne. Denne personen sto blant de rettferdige i tilbedelse, men valgte trass da han ble befalt å ydmyke seg for en annen skapning. Følg ledetrådene fra den første befalingen til den siste forbannelsen, og avdekk hvem denne trassige sjelen egentlig er.",
+  "clues": [
+    "Jeg ble skapt av røykfri ild og tilba Allah blant englene i lang tid.",
+    "Jeg ble befalt å kaste meg ned for Adam, men jeg nektet og hevdet at jeg var bedre enn ham.",
+    "Jeg sa at jeg ikke ville bøye meg for en Du skapte av leire, og jeg utfordret Din befaling med stolthet",
+    "Jeg ble utvist fra paradiset og forbannet av Allah inntil dommedag",
+    "Jeg sverget ved din makt at jeg skulle villede dine tjenere, unntatt de som er oppriktige blant dem",
+    "Jeg ble en fiende av menneskeheten, og hvisket til Adam og hans kone i Paradis om å villede dem"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Abu Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Prøve/arrangement",
+      "options": [
+        "Bygge et høyt tårn for farao",
+        "Lage en gullkalv for folket",
+        "Å bygge en ark for å overleve en flom",
+        "Nekter å bøye seg for Adam",
+        "Graver en brønn for en tørst campingvogn"
+      ],
+      "answer": "Nekter å bøye seg for Adam"
+    },
+    "location": {
+      "label": "Nøkkelelement",
+      "options": [
+        "Befalingen om å bøye seg for Adam",
+        "En ark",
+        "Et høyt tårn",
+        "Et hellig hus",
+        "En gullkalv"
+      ],
+      "answer": "Befalingen om å bøye seg for Adam"
+    },
+    "outcome": {
+      "label": "Utfall",
+      "options": [
+        "Utvisning og en forbannelse frem til dommedag",
+        "Blir kastet i ilden og reddet uskadd",
+        "Å bli slukt av en stor fisk",
+        "Å bli oppdratt til en høy stasjon",
+        "Drukning med farao og hans folk"
+      ],
+      "answer": "Utvisning og en forbannelse frem til dommedag"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

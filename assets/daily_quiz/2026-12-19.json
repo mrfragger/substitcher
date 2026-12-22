@@ -1,0 +1,707 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "أَوْقَاتُ الْيَوْمِ وَالسَّاعَةُ",
+        "nameEn": "Times of day and the Hour",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "يَوْمِ",
+            "en": "a day",
+            "ref": "54:19",
+            "verse": "إِنَّآ أَرْسَلْنَا عَلَيْهِمْ رِيحًۭا صَرْصَرًۭا فِى يَوْمِ نَحْسٍۢ مُّسْتَمِرٍّۢ",
+            "verseEn": "Indeed, We sent upon them a screaming wind on a day of continuous misfortune,"
+          },
+          {
+            "ar": "بِٱلَّيْلِ",
+            "en": "by the night",
+            "ref": "6:60",
+            "verse": "وَهُوَ ٱلَّذِى يَتَوَفَّىٰكُم بِٱلَّيْلِ وَيَعْلَمُ مَا جَرَحْتُم بِٱلنَّهَارِ ثُمَّ يَبْعَثُكُمْ فِيهِ لِيُقْضَىٰٓ أَجَلٌۭ مُّسَمًّۭى ۖ ثُمَّ إِلَيْهِ مَرْجِعُكُمْ ثُمَّ يُنَبِّئُكُم بِمَا كُنتُمْ تَعْمَلُونَ",
+            "verseEn": "And it is He who takes your souls by night and knows what you have committed by day. Then He revives you therein [i.e., by day] that a specified term may be fulfilled. Then to Him will be your return; then He will inform you about what you used to do."
+          },
+          {
+            "ar": "نَهَارًا",
+            "en": "(by) day",
+            "ref": "10:50",
+            "verse": "قُلْ أَرَءَيْتُمْ إِنْ أَتَىٰكُمْ عَذَابُهُۥ بَيَـٰتًا أَوْ نَهَارًۭا مَّاذَا يَسْتَعْجِلُ مِنْهُ ٱلْمُجْرِمُونَ",
+            "verseEn": "Say, \"Have you considered: if His punishment should come to you by night or by day - for which [aspect] of it would the criminals be impatient?\""
+          },
+          {
+            "ar": "ٱلسَّاعَةِ",
+            "en": "(of) the Hour",
+            "ref": "16:77",
+            "verse": "وَلِلَّهِ غَيْبُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَمَآ أَمْرُ ٱلسَّاعَةِ إِلَّا كَلَمْحِ ٱلْبَصَرِ أَوْ هُوَ أَقْرَبُ ۚ إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌۭ",
+            "verseEn": "And to Allāh belongs the unseen [aspects] of the heavens and the earth. And the command for the Hour is not but as a glance of the eye or even nearer. Indeed, Allāh is over all things competent."
+          }
+        ]
+      },
+      {
+        "name": "الْجَمَاعَاتُ الدِّينِيَّةُ",
+        "nameEn": "Religious communities named in the Qur'an",
+        "color": "green",
+        "items": [
+          {
+            "ar": "آمَنُوا",
+            "en": "believe[d]",
+            "ref": "4:94",
+            "verse": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا ضَرَبْتُمْ فِى سَبِيلِ ٱللَّهِ فَتَبَيَّنُوا۟ وَلَا تَقُولُوا۟ لِمَنْ أَلْقَىٰٓ إِلَيْكُمُ ٱلسَّلَـٰمَ لَسْتَ مُؤْمِنًۭا تَبْتَغُونَ عَرَضَ ٱلْحَيَوٰةِ ٱلدُّنْيَا فَعِندَ ٱللَّهِ مَغَانِمُ كَثِيرَةٌۭ ۚ كَذَٰلِكَ كُنتُم مِّن قَبْلُ فَمَنَّ ٱللَّهُ عَلَيْكُمْ فَتَبَيَّنُوٓا۟ ۚ إِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًۭا",
+            "verseEn": "O you who have believed, when you go forth [to fight] in the cause of Allāh, investigate; and do not say to one who gives you [a greeting of] peace, \"You are not a believer,\" aspiring for the goods of worldly life; for with Allāh are many acquisitions. You [yourselves] were like that before; then Allāh conferred His favor [i.e., guidance] upon you, so investigate. Indeed Allāh is ever, of what you do, Aware."
+          },
+          {
+            "ar": "هَادُوا",
+            "en": "were Jews",
+            "ref": "22:17",
+            "verse": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَٱلَّذِينَ هَادُوا۟ وَٱلصَّـٰبِـِٔينَ وَٱلنَّصَـٰرَىٰ وَٱلْمَجُوسَ وَٱلَّذِينَ أَشْرَكُوٓا۟ إِنَّ ٱللَّهَ يَفْصِلُ بَيْنَهُمْ يَوْمَ ٱلْقِيَـٰمَةِ ۚ إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍۢ شَهِيدٌ",
+            "verseEn": "Indeed, those who have believed and those who were Jews and the Sabeans and the Christians and the Magians and those who associated with Allāh - Allāh will judge between them on the Day of Resurrection. Indeed Allāh is, over all things, Witness."
+          },
+          {
+            "ar": "نَصَارَىٰ",
+            "en": "(are) Christians",
+            "ref": "5:82",
+            "verse": "۞ لَتَجِدَنَّ أَشَدَّ ٱلنَّاسِ عَدَٰوَةًۭ لِّلَّذِينَ ءَامَنُوا۟ ٱلْيَهُودَ وَٱلَّذِينَ أَشْرَكُوا۟ ۖ وَلَتَجِدَنَّ أَقْرَبَهُم مَّوَدَّةًۭ لِّلَّذِينَ ءَامَنُوا۟ ٱلَّذِينَ قَالُوٓا۟ إِنَّا نَصَـٰرَىٰ ۚ ذَٰلِكَ بِأَنَّ مِنْهُمْ قِسِّيسِينَ وَرُهْبَانًۭا وَأَنَّهُمْ لَا يَسْتَكْبِرُونَ",
+            "verseEn": "You will surely find the most intense of the people in animosity toward the believers [to be] the Jews and those who associate others with Allāh; and you will find the nearest of them in affection to the believers those who say, \"We are Christians.\" That is because among them are priests and monks and because they are not arrogant."
+          },
+          {
+            "ar": "الصَّابِئِينَ",
+            "en": "and the Sabians ",
+            "ref": "2:62",
+            "verse": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَٱلَّذِينَ هَادُوا۟ وَٱلنَّصَـٰرَىٰ وَٱلصَّـٰبِـِٔينَ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ وَعَمِلَ صَـٰلِحًۭا فَلَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+            "verseEn": "Indeed, those who believed and those who were Jews or Christians or Sabeans [before Prophet Muḥammad (ﷺ)] - those [among them] who believed in Allāh and the Last Day and did righteousness - will have their reward with their Lord, and no fear will there be concerning them, nor will they grieve."
+          }
+        ]
+      },
+      {
+        "name": "أَسْمَاءُ الشَّيْطَانِ وَأَلْقَابُهُ فِي الْقُرْآنِ",
+        "nameEn": "Names and epithets of Satan in the Qur'an",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "إِبْلِيسَ",
+            "en": "Iblis",
+            "ref": "18:50",
+            "verse": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ كَانَ مِنَ ٱلْجِنِّ فَفَسَقَ عَنْ أَمْرِ رَبِّهِۦٓ ۗ أَفَتَتَّخِذُونَهُۥ وَذُرِّيَّتَهُۥٓ أَوْلِيَآءَ مِن دُونِى وَهُمْ لَكُمْ عَدُوٌّۢ ۚ بِئْسَ لِلظَّـٰلِمِينَ بَدَلًۭا",
+            "verseEn": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He was of the jinn and departed from [i.e., disobeyed] the command of his Lord. Then will you take him and his descendants as allies other than Me while they are enemies to you? Wretched it is for the wrongdoers as an exchange."
+          },
+          {
+            "ar": "ٱلشَّيْطَٰنُ",
+            "en": "the Shaitaan",
+            "ref": "6:68",
+            "verse": "وَإِذَا رَأَيْتَ ٱلَّذِينَ يَخُوضُونَ فِىٓ ءَايَـٰتِنَا فَأَعْرِضْ عَنْهُمْ حَتَّىٰ يَخُوضُوا۟ فِى حَدِيثٍ غَيْرِهِۦ ۚ وَإِمَّا يُنسِيَنَّكَ ٱلشَّيْطَـٰنُ فَلَا تَقْعُدْ بَعْدَ ٱلذِّكْرَىٰ مَعَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+            "verseEn": "And when you see those who engage in [offensive] discourse concerning Our verses, then turn away from them until they enter into another conversation. And if Satan should cause you to forget, then do not remain after the reminder with the wrongdoing people."
+          },
+          {
+            "ar": "رَجِيمٌ",
+            "en": "(are) expelled",
+            "ref": "15:34",
+            "verse": "قَالَ فَٱخْرُجْ مِنْهَا فَإِنَّكَ رَجِيمٌۭ",
+            "verseEn": "[Allāh] said, \"Then depart from it, for indeed, you are expelled."
+          },
+          {
+            "ar": "عَدُوٌّ",
+            "en": "an enemy",
+            "ref": "6:142",
+            "verse": "وَمِنَ ٱلْأَنْعَـٰمِ حَمُولَةًۭ وَفَرْشًۭا ۚ كُلُوا۟ مِمَّا رَزَقَكُمُ ٱللَّهُ وَلَا تَتَّبِعُوا۟ خُطُوَٰتِ ٱلشَّيْطَـٰنِ ۚ إِنَّهُۥ لَكُمْ عَدُوٌّۭ مُّبِينٌۭ",
+            "verseEn": "And of the grazing livestock are carriers [of burdens] and those [too] small. Eat of what Allāh has provided for you and do not follow the footsteps of Satan. Indeed, he is to you a clear enemy."
+          }
+        ]
+      },
+      {
+        "name": "كَلِمَاتٌ لَهَا مَعْنًى حِسِّيٌّ وَمَعْنًى مَجَازِيٌّ",
+        "nameEn": "Words with both a literal and a figurative sense",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "نُورٌ",
+            "en": "a light",
+            "ref": "5:15",
+            "verse": "يَـٰٓأَهْلَ ٱلْكِتَـٰبِ قَدْ جَآءَكُمْ رَسُولُنَا يُبَيِّنُ لَكُمْ كَثِيرًۭا مِّمَّا كُنتُمْ تُخْفُونَ مِنَ ٱلْكِتَـٰبِ وَيَعْفُوا۟ عَن كَثِيرٍۢ ۚ قَدْ جَآءَكُم مِّنَ ٱللَّهِ نُورٌۭ وَكِتَـٰبٌۭ مُّبِينٌۭ",
+            "verseEn": "O People of the Scripture, there has come to you Our Messenger making clear to you much of what you used to conceal of the Scripture and overlooking much. There has come to you from Allāh a light and a clear Book [i.e., the Qur’ān]"
+          },
+          {
+            "ar": "صِرَٰطٌ",
+            "en": "(is) the way",
+            "ref": "15:41",
+            "verse": "قَالَ هَـٰذَا صِرَٰطٌ عَلَىَّ مُسْتَقِيمٌ",
+            "verseEn": "[Allāh] said, \"This is a path [of return] to Me [that is] straight."
+          },
+          {
+            "ar": "ٱلْمِيزَانَ",
+            "en": "and the weight",
+            "ref": "7:85",
+            "verse": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًۭا ۗ قَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَـٰهٍ غَيْرُهُۥ ۖ قَدْ جَآءَتْكُم بَيِّنَةٌۭ مِّن رَّبِّكُمْ ۖ فَأَوْفُوا۟ ٱلْكَيْلَ وَٱلْمِيزَانَ وَلَا تَبْخَسُوا۟ ٱلنَّاسَ أَشْيَآءَهُمْ وَلَا تُفْسِدُوا۟ فِى ٱلْأَرْضِ بَعْدَ إِصْلَـٰحِهَا ۚ ذَٰلِكُمْ خَيْرٌۭ لَّكُمْ إِن كُنتُم مُّؤْمِنِينَ",
+            "verseEn": "And to [the people of] Madyan [We sent] their brother Shuʿayb. He said, \"O my people, worship Allāh; you have no deity other than Him. There has come to you clear evidence from your Lord. So fulfill the measure and weight and do not deprive people of their due and cause not corruption upon the earth after its reformation. That is better for you, if you should be believers."
+          },
+          {
+            "ar": "أَصْلِ",
+            "en": "(the) bottom",
+            "ref": "37:64",
+            "verse": "إِنَّهَا شَجَرَةٌۭ تَخْرُجُ فِىٓ أَصْلِ ٱلْجَحِيمِ",
+            "verseEn": "Indeed, it is a tree issuing from the bottom of the Hellfire,"
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "أموال",
+    "display": "أَمْوَالًا",
+    "hint": "Wealth and possessions granted in abundance alongside children",
+    "verseRef": "17:6",
+    "arabicVerse": "ثُمَّ رَدَدْنَا لَكُمُ ٱلْكَرَّةَ عَلَيْهِمْ وَأَمْدَدْنَـٰكُم بِأَمْوَٰلٍۢ وَبَنِينَ وَجَعَلْنَـٰكُمْ أَكْثَرَ نَفِيرًا",
+    "verse": "17:6 - Then We gave back to you a return victory over them. And We reinforced you with wealth and sons and made you more numerous in manpower."
+  },
+  "scramble": {
+    "verseRef": "67:15",
+    "reference": "Surah Al-Mulk (67:15)",
+    "segments": [
+      "words 1-3",
+      "words 4-6",
+      "words 7-9",
+      "words 10-12",
+      "words 13-14"
+    ],
+    "translations": [
+      "He (is) the One Who made",
+      "for you the earth subservient",
+      "so walk in (the) paths thereof",
+      "and eat of His provision",
+      "and to Him (is) the Resurrection"
+    ],
+    "hint": "Allah made the earth subservient to mankind so they may walk its paths, eat from His provision, and remember the resurrection to Him.",
+    "arabic": "هُوَ ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ ذَلُولًۭا فَٱمْشُوا۟ فِى مَنَاكِبِهَا وَكُلُوا۟ مِن رِّزْقِهِۦ ۖ وَإِلَيْهِ ٱلنُّشُورُ",
+    "words": [
+      "هُوَ ٱلَّذِى جَعَلَ",
+      "لَكُمُ ٱلْأَرْضَ ذَلُولًۭا",
+      "فَٱمْشُوا۟ فِى مَنَاكِبِهَا",
+      "وَكُلُوا۟ مِن رِّزْقِهِۦ ۖ",
+      "وَإِلَيْهِ ٱلنُّشُورُ"
+    ],
+    "verseEn": "It is He who made the earth tame for you - so walk among its slopes and eat of His provision - and to Him is the resurrection."
+  },
+  "roothive": {
+    "center": "ن",
+    "outer": [
+      "ء",
+      "ه",
+      "ش",
+      "ي",
+      "ا",
+      "م"
+    ],
+    "root": {
+      "letters": "نشا",
+      "display": "ن ش ا",
+      "translit": "n-sh-ʾ",
+      "meaning": "The core idea is bringing something into being and letting it grow or rise. Its words describe how things are created and raised and lifted upward as they emerge.",
+      "occurrences": 28,
+      "lemmaCount": 7
+    },
+    "words": [
+      {
+        "w": "امن",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "آمَنَ",
+            "gloss": "believe",
+            "type": "verb",
+            "root": "أمن",
+            "count": 537,
+            "ref": "2:13",
+            "pos": 6,
+            "alt": [
+              "believed",
+              "believes"
+            ],
+            "form": 4
+          },
+          {
+            "lemma": "أَمِنَ",
+            "gloss": "entrusts",
+            "type": "verb",
+            "root": "أمن",
+            "count": 20,
+            "ref": "2:283",
+            "pos": 11,
+            "alt": [
+              "feel secure"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "آمِن",
+            "gloss": "secure",
+            "type": "active participle",
+            "root": "أمن",
+            "count": 16,
+            "ref": "2:126",
+            "pos": 8,
+            "alt": [
+              "safe",
+              "safely"
+            ]
+          },
+          {
+            "lemma": "أَمْن",
+            "gloss": "security",
+            "type": "noun",
+            "root": "أمن",
+            "count": 5,
+            "ref": "24:55",
+            "pos": 26
+          }
+        ]
+      },
+      {
+        "w": "شان",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "شَأْن",
+            "gloss": "matter",
+            "type": "noun",
+            "root": "شأن",
+            "count": 4,
+            "ref": "10:61",
+            "pos": 4,
+            "alt": [
+              "any situation"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نهي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نُهَى",
+            "gloss": "intelligence",
+            "type": "noun",
+            "root": "نهي",
+            "count": 2,
+            "ref": "20:54",
+            "pos": 9
+          }
+        ]
+      },
+      {
+        "w": "هين",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "هَيِّن",
+            "gloss": "easy for",
+            "type": "noun",
+            "root": "هون",
+            "count": 3,
+            "ref": "19:9",
+            "pos": 7,
+            "alt": [
+              "easy",
+              "insignificant"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "امنه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَمَنَة",
+            "gloss": "security",
+            "type": "noun",
+            "root": "أمن",
+            "count": 2,
+            "ref": "3:154",
+            "pos": 7
+          }
+        ]
+      },
+      {
+        "w": "امين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَمِين",
+            "gloss": "trustworthy",
+            "type": "adjective",
+            "root": "أمن",
+            "count": 14,
+            "ref": "7:68",
+            "pos": 7,
+            "alt": [
+              "trusted",
+              "secure"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اناء",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "آناء",
+            "gloss": "hours",
+            "type": "noun",
+            "root": "أني",
+            "count": 3,
+            "ref": "3:113",
+            "pos": 11
+          }
+        ]
+      },
+      {
+        "w": "انشا",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "أَنشَأَ",
+            "gloss": "produced",
+            "type": "verb",
+            "root": "نشأ",
+            "count": 20,
+            "ref": "6:141",
+            "pos": 3,
+            "alt": [
+              "produce"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انيه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "آنِيَة",
+            "gloss": "boiling",
+            "type": "active participle",
+            "root": "أني",
+            "count": 2,
+            "ref": "88:5",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "اهان",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَهانَ",
+            "gloss": "allah humiliates",
+            "type": "verb",
+            "root": "هون",
+            "count": 2,
+            "ref": "22:18",
+            "pos": 27,
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "ايمن",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَيْمَن",
+            "gloss": "right",
+            "type": "adjective",
+            "root": "يمن",
+            "count": 3,
+            "ref": "19:52",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "شنان",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "شَنَآن",
+            "gloss": "hatred",
+            "type": "noun",
+            "root": "شنأ",
+            "count": 2,
+            "ref": "5:2",
+            "pos": 29
+          }
+        ]
+      },
+      {
+        "w": "منام",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَنام",
+            "gloss": "dream",
+            "type": "noun",
+            "root": "نوم",
+            "count": 4,
+            "ref": "8:43",
+            "pos": 5,
+            "alt": [
+              "sleep"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "منشي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مُنشِئ",
+            "gloss": "producers",
+            "type": "active participle",
+            "root": "نشأ",
+            "count": 1,
+            "ref": "56:72",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "مهين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُهِين",
+            "gloss": "humiliating",
+            "type": "active participle",
+            "root": "هون",
+            "count": 14,
+            "ref": "2:90",
+            "pos": 27
+          },
+          {
+            "lemma": "مَهِين",
+            "gloss": "despised",
+            "type": "adjective",
+            "root": "مهن",
+            "count": 4,
+            "ref": "32:8",
+            "pos": 8,
+            "alt": [
+              "insignificant",
+              "worthless"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نايم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "نائِم",
+            "gloss": "asleep",
+            "type": "active participle",
+            "root": "نوم",
+            "count": 2,
+            "ref": "7:97",
+            "pos": 9,
+            "alt": [
+              "were asleep"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نشاه",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "نَشْأَة",
+            "gloss": "creation",
+            "type": "noun",
+            "root": "نشأ",
+            "count": 3,
+            "ref": "29:20",
+            "pos": 12,
+            "alt": [
+              "bringing forth"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "هنيي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "هَنِيئ",
+            "gloss": "satisfaction",
+            "type": "noun",
+            "root": "هنأ",
+            "count": 4,
+            "ref": "4:4",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "يمين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "يَمِين",
+            "gloss": "oaths",
+            "type": "noun",
+            "root": "يمن",
+            "count": 65,
+            "ref": "5:108",
+            "pos": 12,
+            "alt": [
+              "right"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "امانه",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَمانَة",
+            "gloss": "trusts",
+            "type": "noun",
+            "root": "أمن",
+            "count": 4,
+            "ref": "4:58",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "انشاء",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "إِنشاء",
+            "gloss": "creation",
+            "type": "verbal noun",
+            "root": "نشأ",
+            "count": 1,
+            "ref": "56:35",
+            "pos": 3
+          }
+        ]
+      },
+      {
+        "w": "ايمان",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "إِيمان",
+            "gloss": "faith",
+            "type": "verbal noun",
+            "root": "أمن",
+            "count": 45,
+            "ref": "3:173",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "مهيمن",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مُهَيْمِن",
+            "gloss": "guardian",
+            "type": "active participle",
+            "root": "همن",
+            "count": 2,
+            "ref": "5:48",
+            "pos": 11
+          }
+        ]
+      },
+      {
+        "w": "ميمنه",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مَيْمَنَة",
+            "gloss": "right",
+            "type": "noun",
+            "root": "يمن",
+            "count": 3,
+            "ref": "56:8",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "ناشيه",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "ناشِئَة",
+            "gloss": "rising",
+            "type": "active participle",
+            "root": "نشأ",
+            "count": 1,
+            "ref": "73:6",
+            "pos": 2
+          }
+        ]
+      }
+    ],
+    "otherFamily": [
+      {
+        "lemma": "يُنَشَّؤُا۟",
+        "gloss": "is brought up",
+        "type": "verb",
+        "root": "نشأ",
+        "count": 1,
+        "ref": "43:18",
+        "pos": 2,
+        "form": 2
+      },
+      {
+        "lemma": "مُنشَآت",
+        "gloss": "elevated",
+        "type": "passive participle",
+        "root": "نشأ",
+        "count": 1,
+        "ref": "55:24",
+        "pos": 3
+      }
+    ],
+    "maxScore": 62,
+    "featuredRoot": "نشأ"
+  }
+}

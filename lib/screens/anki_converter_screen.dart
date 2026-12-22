@@ -1681,7 +1681,7 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
                   backgroundColor: Colors.cyan.shade900,
                   foregroundColor: Colors.white,
                 ),
-                child: const Text('Unzip 85 Quran Translations'),
+                child: const Text('Unzip 88 Quran Translations'),
               ),
               Tooltip(
                 message: 'One English translation so Split vtt cues works, auto-deleted afterwards',

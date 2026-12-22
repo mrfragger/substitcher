@@ -1,0 +1,61 @@
+{
+  "title": "L'esploratore alato che porta notizie lontane",
+  "intro": "Immaginate di seguire un rapido viaggio attraverso una vasta distanza, dove un singolo resoconto giunto a un potente sovrano potrebbe decidere tra punizione e perdono. State per ripercorrere le orme di un piccolo messaggero le cui parole portavano notizie di una terra lontana, di un trono e di una forma di culto diversa da quella del popolo del sovrano. Ascoltate attentamente, perché ogni dettaglio di questo racconto proviene dal Corano stesso.",
+  "clues": [
+    "Potevo parlare e le mie parole furono comprese da un profeta che capiva il linguaggio degli uccelli.",
+    "Ero assente quando il mio sovrano passò in rassegna gli uccelli, e tornai subito con notizie da un luogo che avevo ispezionato.",
+    "Sono stato minacciato di punizione o di macello se non avessi presentato una valida giustificazione per la mia assenza.",
+    "Il mio sovrano ha detto che avrebbe esaminato il mio rapporto per verificare se fossi sincero o se fossi tra i bugiardi.",
+    "Ero volato in una terra lontana e avevo visto ciò che l'esercito del mio sovrano non aveva visto, compreso un popolo che adorava divinità diverse da Allah.",
+    "Ho riferito di una donna a Saba che aveva ricevuto un trono e governava su un grande popolo, e che si prostrava al sole oltre ad Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "Il corvo inviato da Allah",
+        "L'Upupa (Hud-hud)",
+        "La formica della valle",
+        "La cammella di Salih",
+        "La balena che inghiottì Yunus"
+      ],
+      "answer": "L'Upupa (Hud-hud)"
+    },
+    "trial": {
+      "label": "Prova/Evento",
+      "options": [
+        "Ricevere l'ordine di entrare nella valle delle formiche",
+        "Portare notizie da Saba a Sulayman",
+        "Essere inghiottito da un grande pesce",
+        "Essere inviato a cercare acqua per Ibrahim",
+        "Essere obbligato a bere da un fiume come prova"
+      ],
+      "answer": "Portare notizie da Saba a Sulayman"
+    },
+    "location": {
+      "label": "Elemento chiave",
+      "options": [
+        "Il giardino dei due giardini",
+        "La valle delle formiche",
+        "La grotta dei dormienti",
+        "La terra di Saba",
+        "Il mare che divideva"
+      ],
+      "answer": "La terra di Saba"
+    },
+    "outcome": {
+      "label": "Risultato",
+      "options": [
+        "Viene massacrato per la sua assenza",
+        "Sulayman lo risparmia dopo aver portato una chiara autorità e notizie",
+        "Viene inghiottito da un grande pesce",
+        "Conduce le persone nella valle delle formiche",
+        "Viene inviato a cercare acqua per Ibrahim"
+      ],
+      "answer": "Sulayman lo risparmia dopo aver portato una chiara autorità e notizie"
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

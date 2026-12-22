@@ -1,0 +1,61 @@
+{
+  "title": "Ang Pagtanggi na Nagselyo ng Isang Kapalaran",
+  "intro": "Malapit mo nang makilala ang isang pigura na ang kwento ay nagsisimula sa pagsunod at pagmamataas, kung saan ang isang pagtanggi lamang ang magpapabago sa isang walang hanggang kapalaran. Ang indibidwal na ito ay nakatayo kasama ng mga matuwid sa pagsamba, ngunit pinili ang pagsuway nang utusan na magpakumbaba sa harap ng ibang nilikha. Sundan ang mga pahiwatig mula sa unang utos hanggang sa huling sumpa, at tuklasin kung sino talaga ang mapanghimagsik na kaluluwang ito.",
+  "clues": [
+    "Ako ay nilikha mula sa apoy na walang usok at sumamba sa Allah kasama ng mga anghel sa mahabang panahon",
+    "Inutusan akong magpatirapa kay Adan, ngunit tumanggi ako, na sinasabing mas mabuti ako kaysa sa kanya",
+    "Sinabi kong hindi ako yuyukod sa isa na Iyong nilikha mula sa luwad, at hinamon ko ang Iyong utos nang may pagmamalaki",
+    "Ako ay pinalayas mula sa Paraiso at isinumpa ng Allah hanggang sa Araw ng Paghuhukom",
+    "Sumumpa ako sa Iyong kapangyarihan na ililigaw ko ang Iyong mga lingkod, maliban sa mga tapat sa kanila",
+    "Ako ay naging kaaway ng sangkatauhan, bumubulong kay Adan at sa kanyang asawa sa Paraiso upang iligaw sila"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Sino Ako?",
+      "options": [
+        "Abu Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Pagsubok/Kaganapan",
+      "options": [
+        "Paggawa ng mataas na tore para sa Paraon",
+        "Paggawa ng ginintuang guya para sa mga tao",
+        "Paggawa ng arka upang makaligtas sa baha",
+        "Ang pagtangging magpatirapa kay Adan",
+        "Paghuhukay ng balon para sa isang uhaw na karaban"
+      ],
+      "answer": "Ang pagtangging magpatirapa kay Adan"
+    },
+    "location": {
+      "label": "Pangunahing Elemento",
+      "options": [
+        "Ang utos na magpatirapa kay Adan",
+        "Isang arka",
+        "Isang mataas na tore",
+        "Isang sagradong bahay",
+        "Isang ginintuang guya"
+      ],
+      "answer": "Ang utos na magpatirapa kay Adan"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Pagpapatalsik at isang sumpa hanggang sa Araw ng Paghuhukom",
+        "Inihagis sa apoy at naligtas nang hindi nasaktan",
+        "Nilunok ng isang malaking isda",
+        "Pagtaas sa mataas na antas",
+        "Nalunod kasama si Paraon at ang kanyang mga tao"
+      ],
+      "answer": "Pagpapatalsik at isang sumpa hanggang sa Araw ng Paghuhukom"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

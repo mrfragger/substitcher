@@ -1,0 +1,61 @@
+{
+  "title": "Siivekäs partiolainen kantaa kaukaisia ​​uutisia",
+  "intro": "Kuvittele seuraavasi nopeaa matkaa valtavan välimatkan halki, jossa yksi ainoa voimakkaalle hallitsijalle tuotu raportti voi ratkaista rangaistuksen ja armahduksen välillä. Olet juuri seuraamassa pienen sanansaattajan jalanjälkiä, jonka sanat toivat uutisia kaukaisesta maasta, valtaistuimesta ja palvonnan muodosta, joka oli erilainen kuin hallitsijan oman kansan. Kuuntele tarkkaan, sillä jokainen tämän kertomuksen yksityiskohta on peräisin itse Koraanista.",
+  "clues": [
+    "Osasin puhua, ja profeetta, joka ymmärsi lintujen puhetta, ymmärsi sanani.",
+    "Olin poissa, kun viivoittimeni tarkasteli lintuja, ja palasin nopeasti mukanani uutisia paikasta, jonka olin tutkinut.",
+    "Minua uhattiin rangaistuksella tai teurastuksella, ellei minulla olisi selkeää valtuutusta poissaololleni.",
+    "Hallitsijani sanoi testaavansa raporttini nähdäkseen, olinko totuudenmukainen vai valehtelijoiden joukossa.",
+    "Olin lentänyt kaukaiseen maahan ja nähnyt sellaista, mitä hallitsijani joukko ei ollut nähnyt, mukaan lukien ihmisiä, jotka palvoivat muita kuin Allahia.",
+    "Kerroin Sabassa asuvasta naisesta, jolle oli annettu valtaistuin ja joka hallitsi suurta kansaa, joka kumarsi aurinkoa Allahin sijaan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Allahin lähettämä korppi",
+        "Harjalintu (Hud-hud)",
+        "Laakson muurahainen",
+        "Salihin naaraskameli",
+        "Valas, joka nielaisi Yunuksen"
+      ],
+      "answer": "Harjalintu (Hud-hud)"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Käsketään astumaan muurahaisten laaksoon",
+        "Tuo uutisia Sabasta Sulaymaniin",
+        "Suuren kalan nielaisemaksi joutuminen",
+        "Lähetetään etsimään vettä Ibrahimille",
+        "Käskettiin juomaan joesta testinä"
+      ],
+      "answer": "Tuo uutisia Sabasta Sulaymaniin"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Kahden puutarhan puutarha",
+        "Muurahaisten laakso",
+        "Nukkujien luola",
+        "Saban maa",
+        "Meri, joka jakoi"
+      ],
+      "answer": "Saban maa"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Se teurastetaan sen poissaolon vuoksi",
+        "Sulayman säästää sen sen jälkeen, kun se tuo selkeän auktoriteetin ja uutiset",
+        "Suuri kala nielaisee sen",
+        "Se johtaa ihmiset muurahaislaaksoon",
+        "Se lähetetään etsimään vettä Ibrahimille"
+      ],
+      "answer": "Sulayman säästää sen sen jälkeen, kun se tuo selkeän auktoriteetin ja uutiset"
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

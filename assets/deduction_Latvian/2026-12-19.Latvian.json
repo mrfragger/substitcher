@@ -1,0 +1,61 @@
+{
+  "title": "Atteikums, kas apzīmogoja likteni",
+  "intro": "Jūs tūlīt satiksiet personību, kuras stāsts sākas ar paklausību un lepnumu, kur viena atteikšanās maina mūžīgu likteni. Šis indivīds stāvēja starp taisnīgajiem pielūgsmē, tomēr izvēlējās nepakļauties, kad viņam tika pavēlēts pazemoties citas radības priekšā. Sekojiet norādēm no pirmās pavēles līdz pēdējam lāstam un atklājiet, kas patiesībā ir šī nepakļāvīgā dvēsele.",
+  "clues": [
+    "Es tiku radīts no bezdūmu uguns un ilgu laiku pielūdzu Allāhu eņģeļu vidū.",
+    "Man pavēlēja paklanīties Ādama priekšā, tomēr es atteicos, apgalvojot, ka esmu labāks par viņu.",
+    "Es teicu, ka nepakļaušos tam, ko Tu esi radījis no māla, un ar lepnumu izaicināju Tavu pavēli",
+    "Mani izraidīja no Paradīzes un Allāha nolādēja līdz Tiesas dienai",
+    "Es zvērēju pie Tava spēka, ka maldināšu Tavus kalpus, izņemot tos, kas viņu vidū ir patiesi,",
+    "Es kļuvu par cilvēces ienaidnieku, čukstot Ādamam un viņa sievai Paradīzē, lai viņus maldinātu"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Abu Džahls",
+        "Hamans",
+        "Balāms ibn Baura",
+        "Iblis",
+        "Al-Valīds ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Augsta torņa celtniecība faraonam",
+        "Zelta teļa darināšana tautai",
+        "Šķirsta būvēšana, lai pārdzīvotu plūdus",
+        "Atteikšanās paklanīties Ādama priekšā",
+        "Akas rakšana izslāpušam karavānam"
+      ],
+      "answer": "Atteikšanās paklanīties Ādama priekšā"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Pavēle ​​paklanīties Ādama priekšā",
+        "Šķirsts",
+        "Augsts tornis",
+        "Svēta māja",
+        "Zelta teļš"
+      ],
+      "answer": "Pavēle ​​paklanīties Ādama priekšā"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Izraidīšana un lāsts līdz Tiesas dienai",
+        "Iemests ugunī un izglābts neskarts",
+        "Tikt norītai lielai zivij",
+        "Pacelts augstā amatā",
+        "Slīkšana kopā ar faraonu un viņa ļaudīm"
+      ],
+      "answer": "Izraidīšana un lāsts līdz Tiesas dienai"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

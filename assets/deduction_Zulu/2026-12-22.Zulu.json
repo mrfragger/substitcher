@@ -1,0 +1,61 @@
+{
+  "title": "Izindaba Ezikude Zokubuka Ama-Winged Scout",
+  "intro": "Cabanga ngohambo olusheshayo oluya kude kakhulu, lapho umbiko owodwa olethwa kumbusi onamandla anganquma phakathi kwesijeziso nokuxolelwa. Usuzolandela izinyathelo zesithunywa esincane esimazwi aso aphethe izindaba zezwe elikude, isihlalo sobukhosi, kanye nohlobo lokukhulekela olungafani nolwabantu bombusi. Lalela ngokucophelela, ngoba yonke imininingwane ekule ndaba ivela kwiQuran uqobo.",
+  "clues": [
+    "Bengikwazi ukukhuluma, futhi amazwi ami aqondwa ngumprofethi owayeqonda inkulumo yezinyoni.",
+    "Ngangingekho lapho umbusi wami ehlola izinyoni, futhi ngabuya ngokushesha nezindaba ezivela endaweni engangiyihlolile.",
+    "Ngasongelwa ngesijeziso noma ngokubulawa ngaphandle kokuthi ngilethe igunya elicacile lokungabikho kwami.",
+    "Umbusi wami uthe uzohlola umbiko wami ukuze abone ukuthi ngikhuluma iqiniso noma ngiphakathi kwabaqambimanga.",
+    "Ngangindize ngaya ezweni elikude ngabona lokho umninindlu wombusi wami ayengakuboni, kuhlanganise nabantu ababekhonza ngaphandle kuka-Allah.",
+    "Ngibike ngowesifazane eSaba owayenikwe isihlalo sobukhosi futhi wabusa phezu kwabantu abakhulu, ababekhothamela ilanga ngaphandle kuka-Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ngingubani mina?",
+      "options": [
+        "Igwababa Elithunyelwe Ngu-Allah",
+        "I-Hoopoe (i-Hud-hud)",
+        "Intuthwane Yesigodi",
+        "Ikamela Lensikazi likaSalih",
+        "Umkhomo Owagwinya iYunus"
+      ],
+      "answer": "I-Hoopoe (i-Hud-hud)"
+    },
+    "trial": {
+      "label": "Isivivinyo/Umcimbi",
+      "options": [
+        "Uyalwa ukuba angene esigodini sezintuthwane",
+        "Ukuletha izindaba ezivela eSaba kuya eSulayman",
+        "Ukugwinywa yinhlanzi enkulu",
+        "Ukuthunywa ukuyofuna amanzi ka-Ibrahim",
+        "Ukuyalwa ukuba uphuze emfuleni njengesivivinyo"
+      ],
+      "answer": "Ukuletha izindaba ezivela eSaba kuya eSulayman"
+    },
+    "location": {
+      "label": "Isici Esiyinhloko",
+      "options": [
+        "Ingadi yezingadi ezimbili",
+        "Isigodi sezintuthwane",
+        "Umhume wabalele",
+        "Izwe laseSaba",
+        "Ulwandle olwahlukanisa"
+      ],
+      "answer": "Izwe laseSaba"
+    },
+    "outcome": {
+      "label": "Umphumela",
+      "options": [
+        "Ihlatshwa ngenxa yokungabikho kwayo",
+        "USulayman uyayigcina ngemuva kokuba ilethe igunya nezindaba ezicacile",
+        "Igwinywa yinhlanzi enkulu",
+        "Iholela abantu esigodini sezintuthwane",
+        "Kuthunyelwa ukuyofuna amanzi ka-Ibrahim"
+      ],
+      "answer": "USulayman uyayigcina ngemuva kokuba ilethe igunya nezindaba ezicacile"
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Y Gwrthodiad a Seliodd Dynged",
+  "intro": "Rydych chi ar fin cwrdd â ffigwr y mae ei stori'n dechrau mewn ufudd-dod a balchder, lle mae un gwrthodiad yn newid tynged dragwyddol. Safodd yr unigolyn hwn ymhlith y cyfiawn mewn addoliad, ond dewisodd herfeiddio pan orchmynnwyd iddo ostyngu o flaen creadigaeth arall. Dilynwch y cliwiau o'r gorchymyn cyntaf i'r felltith olaf, a datgelwch pwy yw'r enaid herfeiddiol hwn mewn gwirionedd.",
+  "clues": [
+    "Cefais fy nghreu o dân di-fwg ac roeddwn i'n addoli Allah ymhlith yr angylion am amser hir.",
+    "Gorchmynnwyd i mi ymostwng i Adda, ond gwrthodais, gan honni fy mod yn well nag ef",
+    "Dywedais na fyddwn yn plygu i un a greaist o glai, a heriais Dy orchymyn â balchder",
+    "Cefais fy ngyrru allan o Baradwys a'm melltithio gan Allah hyd Ddydd y Farn",
+    "Tyngais wrth Dy nerth y byddwn yn camarwain Dy weision, ac eithrio'r rhai sy'n ddiffuant yn eu plith",
+    "Daethum yn elyn i ddynoliaeth, gan sibrwd wrth Adda a'i wraig ym Mharadwys i'w harwain ar gyfeiliorn"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Pwy ydw i?",
+      "options": [
+        "Abu Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Treial/Digwyddiad",
+      "options": [
+        "Adeiladu tŵr uchel i'r Pharo",
+        "Gwneud llo aur i'r bobl",
+        "Adeiladu arch i oroesi llifogydd",
+        "Gwrthod ymostwng i Adda",
+        "Cloddio ffynnon i garafán sychedig"
+      ],
+      "answer": "Gwrthod ymostwng i Adda"
+    },
+    "location": {
+      "label": "Elfen Allweddol",
+      "options": [
+        "Y gorchymyn i ymostwng i Adda",
+        "Arch",
+        "Tŵr uchel",
+        "Tŷ cysegredig",
+        "Llo aur"
+      ],
+      "answer": "Y gorchymyn i ymostwng i Adda"
+    },
+    "outcome": {
+      "label": "Canlyniad",
+      "options": [
+        "Alltudio a melltith tan Ddydd y Farn",
+        "Cael ei daflu i'r tân a'i achub heb ei niweidio",
+        "Cael eich llyncu gan bysgodyn mawr",
+        "Cael eich codi i safle uchel",
+        "Boddi gyda Pharo a'i bobl"
+      ],
+      "answer": "Alltudio a melltith tan Ddydd y Farn"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

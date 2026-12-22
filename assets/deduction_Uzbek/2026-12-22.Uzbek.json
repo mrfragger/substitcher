@@ -1,0 +1,61 @@
+{
+  "title": "Qanotli skaut uzoq yangiliklarni olib yuradi",
+  "intro": "Kuchli hukmdorga yetkazilgan bitta xabar jazo va afv o'rtasida qaror qabul qilishi mumkin bo'lgan uzoq masofani bosib o'tayotganingizni tasavvur qiling. Siz so'zlari uzoq yurt, taxt va hukmdorning o'z xalqidan farqli o'laroq ibodat shakli haqidagi xabarlarni yetkazgan kichik bir elchining qadamlarini kuzatib borasiz. Diqqat bilan tinglang, chunki bu hikoyadagi har bir tafsilot Qur'onning o'zidan olingan.",
+  "clues": [
+    "Men gapira olardim va so'zlarimni qushlarning nutqini tushunadigan payg'ambar tushunardi.",
+    "Chizgichim qushlarni ko'zdan kechirayotganida men yo'q edim va men tezda ko'zdan kechirgan joydan yangiliklar bilan qaytib keldim.",
+    "Agar yo'qligim uchun aniq dalil keltirmasam, menga jazo yoki qirg'in bilan tahdid qilishdi.",
+    "Hukmdorim rostgo'y ekanligimni yoki yolg'onchilar orasida ekanligimni tekshirish uchun hisobotimni tekshirib ko'rishini aytdi.",
+    "Men uzoq yurtga uchib borib, hukmdorimning qo'shinlari ko'rmagan narsalarni, jumladan, Allohdan boshqa ibodat qiladigan qavmni ko'rdim.",
+    "Men Saba’da taxt berilgan va Allohdan boshqa quyoshga sajda qilgan buyuk qavm ustidan hukmronlik qilgan bir ayol haqida xabar berdim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Alloh tomonidan yuborilgan qarg'a",
+        "Huppoe (Hud-hud)",
+        "Vodiy chumolisi",
+        "Solihning urg'ochi tuyasi",
+        "Yunusni yutib yuborgan kit"
+      ],
+      "answer": "Huppoe (Hud-hud)"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Chumolilar vodiysiga kirishga buyruq berilmoqda",
+        "Sulaymonga Saba'dan yangiliklar yetkazish",
+        "Katta baliq tomonidan yutib yuborilmoqda",
+        "Ibrohim uchun suv topish uchun yuborilmoqda",
+        "Sinov sifatida daryodan ichish buyurilgan"
+      ],
+      "answer": "Sulaymonga Saba'dan yangiliklar yetkazish"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Ikki bog'ning bog'i",
+        "Chumolilar vodiysi",
+        "Uxlab yotganlar g'ori",
+        "Saba yurti",
+        "Ikkiga bo'lingan dengiz"
+      ],
+      "answer": "Saba yurti"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Uning yo'qligi uchun so'yiladi",
+        "Sulaymon aniq hujjat va xabar keltirganidan keyin uni saqlab qoladi",
+        "Uni katta baliq yutib yuboradi",
+        "Bu odamlarni chumolilar vodiysiga olib boradi",
+        "U Ibrohim uchun suv topish uchun yuboriladi."
+      ],
+      "answer": "Sulaymon aniq hujjat va xabar keltirganidan keyin uni saqlab qoladi"
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

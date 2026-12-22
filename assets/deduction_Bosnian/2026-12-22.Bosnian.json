@@ -1,0 +1,61 @@
+{
+  "title": "Krilati izviđač nosi daleke vijesti",
+  "intro": "Zamislite da pratite brzo putovanje preko ogromne udaljenosti, gdje jedan izvještaj donesen moćnom vladaru može odlučiti između kazne i pomilovanja. Spremate se pratiti korake malog glasnika čije su riječi nosile vijesti o dalekoj zemlji, prijestolju i obliku obožavanja koji se razlikuje od onog koji ima vladarov narod. Pažljivo slušajte, jer svaki detalj u ovom izvještaju dolazi iz samog Kur'ana.",
+  "clues": [
+    "Mogao sam govoriti, a moje riječi je razumio prorok koji je razumio govor ptica.",
+    "Bio sam odsutan kada je moj vladar pregledao ptice i brzo sam se vratio s vijestima s mjesta koje sam istražio.",
+    "Prijetili su mi kaznom ili klanjem ukoliko ne donesem jasno opravdanje za svoje odsustvo.",
+    "Moj vladar je rekao da će provjeriti moj izvještaj kako bi vidio da li govorim istinu ili spadam među lažljivce.",
+    "Odletio sam u daleku zemlju i vidio ono što domaćini mog vladara nisu vidjeli, uključujući i ljude koji su obožavali nekoga, a ne Allaha.",
+    "Izvijestio sam o ženi u Sabi kojoj je dat prijestolje i koja je vladala velikim narodom, koja se klanjala suncu, pored Allaha."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko sam ja?",
+      "options": [
+        "Gavran kojeg je poslao Allah",
+        "Pupavac (Hud-hud)",
+        "Mrav iz doline",
+        "Salihova kamila",
+        "Kit koji je progutao Junusa"
+      ],
+      "answer": "Pupavac (Hud-hud)"
+    },
+    "trial": {
+      "label": "Proba/Događaj",
+      "options": [
+        "Dobio je naredbu da uđe u dolinu mrava",
+        "Donosim vijesti iz Sabe Sulejmanu",
+        "Biti progutan od strane velike ribe",
+        "Poslan da pronađe vodu za Ibrahima",
+        "Naređeno mu je da pije iz rijeke kao test"
+      ],
+      "answer": "Donosim vijesti iz Sabe Sulejmanu"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Vrt od dva vrta",
+        "Dolina mrava",
+        "Pećina spavača",
+        "Zemlja Saba",
+        "More koje je podijelilo"
+      ],
+      "answer": "Zemlja Saba"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Kolje se zbog njegovog odsustva",
+        "Sulejman ga pošteđuje nakon što donese jasan autoritet i vijesti",
+        "Proguta ga velika riba",
+        "Vodi ljude u dolinu mrava",
+        "Poslano je da pronađe vodu za Ibrahima."
+      ],
+      "answer": "Sulejman ga pošteđuje nakon što donese jasan autoritet i vijesti."
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

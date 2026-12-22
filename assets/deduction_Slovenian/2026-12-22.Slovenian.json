@@ -1,0 +1,61 @@
+{
+  "title": "Krilati izvidnik prinaša oddaljene novice",
+  "intro": "Predstavljajte si, da sledite hitremu potovanju na ogromne razdalje, kjer lahko eno samo poročilo, ki ga prinesete mogočnemu vladarju, odloči med kaznijo in pomilostitvijo. Kmalu boste sledili stopinjam majhnega glasnika, čigar besede so prinašale novice o oddaljeni deželi, prestolu in obliki čaščenja, ki ni bila značilna za vladarjevo ljudstvo. Pozorno poslušajte, saj vsaka podrobnost v tem poročilu izvira iz samega Korana.",
+  "clues": [
+    "Lahko sem govoril in moje besede je razumel prerok, ki je razumel govor ptic.",
+    "Ko je moj vladar pregledoval ptice, me ni bilo, zato sem se hitro vrnil z novicami iz kraja, ki sem si ga ogledal.",
+    "Grozili so mi s kaznijo ali zakolom, če ne bom predložil jasnega pooblastila za svojo odsotnost.",
+    "Moj vladar je rekel, da bo preveril moje poročilo, da bi videl, ali govorim resnico ali sem med lažnivci.",
+    "Odletel sem v daljno deželo in videl, česar gostitelji mojega vladarja niso videli, vključno z ljudstvom, ki je častilo druge poleg Alaha.",
+    "Poročal sem o ženski v Sabi, ki je dobila prestol in je vladala velikemu ljudstvu, ki se je poleg Alaha poklonila soncu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Krokar, ki ga je poslal Alah",
+        "Udlec (Hud-hud)",
+        "Mravlja iz doline",
+        "Salihova kamela",
+        "Kit, ki je pogoltnil Yunusa"
+      ],
+      "answer": "Udlec (Hud-hud)"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "Ukazano mu je, naj vstopi v dolino mravelj",
+        "Prinaša novice iz Sabe v Sulayman",
+        "Biti pogoltnjen s strani velike ribe",
+        "Poslan je bil iskat vodo za Ibrahima.",
+        "Ukaz, naj pijejo iz reke kot preizkus"
+      ],
+      "answer": "Prinaša novice iz Sabe v Sulayman"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Vrt dveh vrtov",
+        "Dolina mravelj",
+        "Jama spečih",
+        "Dežela Saba",
+        "Morje, ki je razdelilo"
+      ],
+      "answer": "Dežela Saba"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Zaklajo ga zaradi odsotnosti",
+        "Sulejman mu prizanese, potem ko prinese jasno avtoriteto in novice",
+        "Požre ga velika riba",
+        "Vodi ljudi v dolino mravelj",
+        "Poslan je, da najde vodo za Ibrahima."
+      ],
+      "answer": "Sulejman mu prizanese, potem ko prinese jasno avtoriteto in novice"
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

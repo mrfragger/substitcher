@@ -1,0 +1,61 @@
+{
+  "title": "Le refus qui scella un destin",
+  "intro": "Vous êtes sur le point de rencontrer un personnage dont l'histoire commence par l'obéissance et l'orgueil, où un simple refus bouleverse son destin éternel. Cet individu se tenait parmi les justes, en adoration, mais choisit la rébellion lorsqu'on lui ordonna de s'humilier devant une autre créature. Suivez les indices, du premier ordre à la malédiction finale, et découvrez la véritable nature de cette âme rebelle.",
+  "clues": [
+    "J'ai été créé à partir d'un feu sans fumée et j'ai adoré Allah parmi les anges pendant longtemps.",
+    "On m'a ordonné de me prosterner devant Adam, mais j'ai refusé, prétendant être meilleur que lui.",
+    "J'ai dit que je ne m'inclinerais pas devant celui que Tu as créé d'argile, et j'ai défié Ton commandement avec fierté.",
+    "J'ai été expulsé du Paradis et maudit par Allah jusqu'au Jour du Jugement.",
+    "J'ai juré par Ta puissance que j'égarerais Tes serviteurs, excepté ceux qui sont sincères parmi eux.",
+    "Je suis devenu un ennemi de l'humanité, murmurant à Adam et à sa femme au Paradis pour les égarer."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Abou Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Essai/Événement",
+      "options": [
+        "Construction d'une haute tour pour le pharaon",
+        "Fabriquer un veau d'or pour le peuple",
+        "Construire une arche pour survivre à une inondation",
+        "Refusant de se prosterner devant Adam",
+        "Creuser un puits pour une caravane assoiffée"
+      ],
+      "answer": "Refusant de se prosterner devant Adam"
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "L'ordre de se prosterner devant Adam",
+        "Une arche",
+        "Une haute tour",
+        "Une maison sacrée",
+        "Un veau doré"
+      ],
+      "answer": "L'ordre de se prosterner devant Adam"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "Expulsion et malédiction jusqu'au Jour du Jugement",
+        "Être jeté dans le feu et sauvé indemne",
+        "Être avalé par un grand poisson",
+        "Être élevé à un poste élevé",
+        "Noyade avec Pharaon et son peuple"
+      ],
+      "answer": "Expulsion et malédiction jusqu'au Jour du Jugement"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

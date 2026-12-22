@@ -1,0 +1,61 @@
+{
+  "title": "Umthunywa Owalumkisa NgoBhali",
+  "intro": "Ulandela isilumkiso somthunywa kwiQuran, apho abantu babizelwa ukuba basuke kwinto yobuxoki yokunqulwa besiya kubadali ababalaseleyo. Landela izikhokelo ukusuka kumsebenzi obanzi ukuya kwindumiso yokuvala ekhethekileyo, kwaye uchonge umntu osemva kwebali.",
+  "clues": [
+    "Ndithunywe njengomthunywa kubantu bakowethu.",
+    "Abantu bam bandikhanyele, ngaphandle kwabakhonzi abanyanisekileyo baka-Allah phakathi kwabo.",
+    "Ndibabuzile abantu bam ukuba abasayi kumoyika na uAllah.",
+    "Ndabalumkisa ukuba bangabizi kuBhali baze bashiye oyena mdali ulungileyo, uAllah, iNkosi yabo kunye neNkosi yooyisemkhulu babo.",
+    "U-Allah undithumelele uxolo waza wandichaza njengomntu ophakathi kwabakhonzi abakholwayo.",
+    "U-Allah undishiyele igama elihle phakathi kwezizukulwana ezizayo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "Umprofeti uHud",
+        "Umprofeti uShuayb",
+        "Umprofeti u-Al-Yasa",
+        "Umprofeti uIlyas",
+        "Umprofeti uSalih"
+      ],
+      "answer": "Umprofeti uIlyas"
+    },
+    "trial": {
+      "label": "Uvavanyo/Isiganeko",
+      "options": [
+        "Ukuginywa yintlanzi enkulu",
+        "Ukubiza abantu ukuba bangabi sabiza uBhali",
+        "Ukwakha umkhombe",
+        "Ukwahlula ulwandle",
+        "Ukuphoswa emlilweni"
+      ],
+      "answer": "Ukubiza abantu ukuba bangabi sabiza uBhali"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "UBa'l",
+        "Ithole legolide",
+        "Isihlahla esitshayo",
+        "Ityeya",
+        "IKaaba"
+      ],
+      "answer": "UBa'l"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "Ukurhaxwa yimvula enkulu",
+        "Ukwahlulwa kolwandle",
+        "Isalatha kakuhle isizukulwana esilandelayo",
+        "Ukuphoswa emlilweni",
+        "Ukuginywa yintlanzi enkulu"
+      ],
+      "answer": "Isalatha kakuhle isizukulwana esilandelayo"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Sanansaattaja, joka varoitti Ba'lista",
+  "intro": "Jäljität sanansaattajan varoitusta Koraanissa, jossa kansaa kutsutaan pois väärästä palvonnan kohteesta ja kääntymään parhaiden luojien puoleen. Seuraa vihjeitä laajasta tehtävästä ainutlaatuiseen päätöskunnianosoitukseen ja tunnista tarinan takana oleva hahmo.",
+  "clues": [
+    "Minut lähetettiin sanansaattajaksi kansalleni.",
+    "Kansani kielsi minut, paitsi heidän joukossaan olevat vilpittömät Allahin palvelijat.",
+    "Kysyin ihmisiltäni, pelkäisivätkö he Allahia.",
+    "Varoitin heitä huutamasta avuksi Baali ja hylkäämästä parhainta luojaa, Allahia, Herraansa ja esi-isiensä Herraa.",
+    "Allah lähetti minulle rauhan ja kuvaili minua uskovien palvelijoiden joukkoon kuuluvaksi.",
+    "Allah jätti minulle suotuisan maineen myöhempien sukupolvien keskuudessa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Profeetta Hud",
+        "Profeetta Shuayb",
+        "Profeetta Al-Yasa",
+        "Profeetta Ilja",
+        "Profeetta Salih"
+      ],
+      "answer": "Profeetta Ilja"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Suuren kalan nielaisemaksi joutuminen",
+        "Kutsuen kansaa pois Ba'lin avuksi huutamisesta",
+        "Arkin rakentaminen",
+        "Meren jakaminen",
+        "Heitetään tuleen"
+      ],
+      "answer": "Kutsuen kansaa pois Ba'lin avuksi huutamisesta"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Ba'l",
+        "Kultainen vasikka",
+        "Palava pensas",
+        "Arkki",
+        "Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Hukkuminen tulvassa",
+        "Meren jakautuminen",
+        "Myönteinen maininta myöhempien sukupolvien keskuudessa",
+        "Heitetään tuleen",
+        "Suuren kalan nielaisemaksi joutuminen"
+      ],
+      "answer": "Myönteinen maininta myöhempien sukupolvien keskuudessa"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

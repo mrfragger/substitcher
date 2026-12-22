@@ -1,0 +1,61 @@
+{
+  "title": "A Szárnyas Cserkész Távoli Híreket Hoz",
+  "intro": "Képzeld el, hogy egy gyors utazást követsz egy hatalmas távolságon keresztül, ahol egyetlen jelentés, amit egy hatalmas uralkodónak eljuttatnak, eldöntheti a büntetés és a kegyelem között. Egy apró hírvivő nyomdokait követed, akinek szavai egy távoli földről, egy trónról és egy olyan vallási formáról szólnak, amely különbözik az uralkodó saját népétől. Figyelj jól, mert a beszámoló minden részlete magából a Koránból származik.",
+  "clues": [
+    "Tudtam beszélni, és szavaimat megértette egy próféta, aki értette a madarak beszédét.",
+    "Nem voltam jelen, amikor a vonalzóm szemügyre vette a madarakat, ezért gyorsan visszatértem egy korábban felmért helyről érkező hírekkel.",
+    "Büntetéssel vagy lemészárlással fenyegettek, hacsak nem mutatok fel egyértelmű felhatalmazást a távollétemre.",
+    "Az uralkodóm azt mondta, megvizsgálja a jelentésemet, hogy kiderüljön, igazat mondok-e, vagy a hazugok közé tartozom.",
+    "Egy távoli földre repültem, és láttam azt, amit uralkodóm serege nem látott, beleértve egy olyan népet is, akik Allahon kívül másokat is imádtak.",
+    "Jelentettem egy sábai asszonyt, aki trónt kapott, és egy nagy nép felett uralkodott, akik Allah helyett a nap előtt borultak le."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Allah által küldött holló",
+        "A búbos banka (Hud-hud)",
+        "A völgy hangya",
+        "Salih teve",
+        "A bálna, amely lenyelte Yunust"
+      ],
+      "answer": "A búbos banka (Hud-hud)"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Parancsot kapnak, hogy lépjenek be a hangyák völgyébe",
+        "Híreket hozunk Sabából Sulaymanba",
+        "Egy nagy hal lenyelte",
+        "Ibrahimnak vizet keresni küldték",
+        "Parancsot kaptak, hogy próbaképpen igyanak egy folyóból"
+      ],
+      "answer": "Híreket hozunk Sabából Sulaymanba"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "A két kert kertje",
+        "A hangyák völgye",
+        "Az alvók barlangja",
+        "Sába földje",
+        "A tenger, amely kettévált"
+      ],
+      "answer": "Sába földje"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "A hiánya miatt lemészárolják",
+        "Sulayman megkíméli, miután egyértelmű tekintélyt és híreket hoz",
+        "Egy nagy hal nyelte le",
+        "A hangyák völgyébe vezeti az embereket",
+        "Ibrahimnak vizet keresnek."
+      ],
+      "answer": "Sulayman megkíméli, miután egyértelmű tekintélyt és híreket hoz"
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

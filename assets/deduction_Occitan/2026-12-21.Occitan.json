@@ -1,0 +1,61 @@
+{
+  "title": "Lo Messatgièr qu'avertiguèt contra Ba'l",
+  "intro": "Traçatz un avertiment de messatgièr dins l'Alcoran, ont un pòble es cridat luènh d'un fals objècte de culte cap al melhor dels creators. Seguissètz los indicis d'una mission larga fins a un omenatge de clausura unic, e identificatz la figura darrièr l'istòria.",
+  "clues": [
+    "Foguèri mandat coma messatgièr a mon pòble.",
+    "Mon pòble me neguèt, levat los servidors sincèrs d'Allah d'entre eles.",
+    "Demandèri a mon pòble se aurián pas paur d'Allah.",
+    "Los avertiguèri de pas invocar Ba'l e de daissar lo melhor dels creators, Allah, lor Senhor e lo Senhor de lors aujòls.",
+    "Allah me mandèt la patz e me descriguèt coma d'entre los servicials cresents.",
+    "Allah me daissèt una mencion favorabla entre las generacions seguentas."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui soi ieu?",
+      "options": [
+        "Profèta Hud",
+        "Profèta Shuayb",
+        "Profèta Al-Yasa",
+        "Lo profèta Ilyas",
+        "Profèta Salih"
+      ],
+      "answer": "Lo profèta Ilyas"
+    },
+    "trial": {
+      "label": "Ensag/Eveniment",
+      "options": [
+        "Èsser engolit per un grand peis",
+        "Cridar un pòble luènh de cridar a Ba'l",
+        "Bastir una arca",
+        "Despartint la mar",
+        "Èsser getat dins un fuòc"
+      ],
+      "answer": "Cridar un pòble luènh de cridar a Ba'l"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Ba'l",
+        "Lo vedèl d'aur",
+        "L'arbust ardent",
+        "L'arca",
+        "La Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "S'afogar dins una inondacion",
+        "Despartiment de la mar",
+        "Una mencion favorabla daissada demest las generacions posterioras",
+        "Èsser getat dins un fuòc",
+        "Èsser engolit per un grand peis"
+      ],
+      "answer": "Una mencion favorabla daissada demest las generacions posterioras"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

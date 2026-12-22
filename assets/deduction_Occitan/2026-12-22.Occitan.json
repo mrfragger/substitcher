@@ -1,0 +1,61 @@
+{
+  "title": "L'escot alat portant de novèlas luènhas",
+  "intro": "Imaginatz de seguir un viatge rapid a travèrs una distància vasta, ont un sol rapòrt tornat a un governant poderós poiriá decidir entre castig e perdon. Sètz a mand de traçar los passes d'un pichon messatgièr que sas paraulas portavan de novèlas d'una tèrra luènha, d'un tròn, e d'una forma de culte diferenta d'aquela del pròpri pòble del sobeiran. Escotatz plan, perque cada detalh d'aqueste compte ven de l'Alcoran meteis.",
+  "clues": [
+    "Ieu podiái parlar, e mas paraulas èran compresas per un profèta qu'enteniá lo parlar dels aucèls.",
+    "Èri absent quand mon règla revisèt los aucèls, e tornèri rapidament amb de novèlas d'un luòc qu'aviái enquestat.",
+    "Èri menaçat de castig o de tuariá levat se portèssi una autoritat clara per mon abséncia.",
+    "Mon regent diguèt que testariá mon rapòrt per veire s'èri vertadièr o demest los mentidors.",
+    "Aviái volat cap a una tèrra luènha e vist çò que l'òste de mon regent aviá pas vist, dont un pòble qu'adorava en mai d'Allah.",
+    "Raportèri una femna a Saba qu'aviá recebut un tròn e governava sus un grand pòble, que se prostrava al solelh en mai d'Allah."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui soi ieu?",
+      "options": [
+        "Lo Corb Mandat per Allah",
+        "Lo Hoopoe (Hud-hud)",
+        "La Formiga de la Vall",
+        "La camèla de Salih",
+        "La balena qu'engulhèt Yunus"
+      ],
+      "answer": "Lo Hoopoe (Hud-hud)"
+    },
+    "trial": {
+      "label": "Ensag/Eveniment",
+      "options": [
+        "Essent comandat d'intrar dins la val de las formigas",
+        "Portant de novèlas de Saba a Sulayman",
+        "Èsser engolit per un grand peis",
+        "Èsser mandat per trobar d'aiga per Ibrahim",
+        "Èsser comandat de beure d'un riu coma una pròva"
+      ],
+      "answer": "Portant de novèlas de Saba a Sulayman"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Lo jardin de dos jardins",
+        "La val de las formigas",
+        "La cauna dels dormidors",
+        "La tèrra de Saba",
+        "La mar que dividís"
+      ],
+      "answer": "La tèrra de Saba"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Es tuada per son abséncia",
+        "Sulayman l'esparnha après que pòrte una autoritat clara e de novèlas",
+        "Es engolida per un grand peis",
+        "Mena lo pòble a la val de las formigas",
+        "Es mandat per trobar d'aiga per Ibrahim"
+      ],
+      "answer": "Sulayman l'esparnha après que pòrte una autoritat clara e de novèlas"
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

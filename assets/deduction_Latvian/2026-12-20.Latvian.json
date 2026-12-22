@@ -1,0 +1,61 @@
+{
+  "title": "Tornis, kas paceļas pret debesīm",
+  "intro": "Iedomājieties, ka stāvat karaliskajā galmā, kur vara runā ar absolūtu pārliecību, un vienai uzticamai personai tiek pavēlēts uzcelt kaut ko neiespējamu. Šī persona pārvietojas starp troni un māla krāsni, un viņai ir uzdots uzdevums, kas izaicina pašas debesis. Sekojiet norādēm un atklājiet, kas ir šī persona.",
+  "clues": [
+    "Es kalpoju varena valdnieka galmā, kurš pretendēja uz varu pār debesīm un zemi.",
+    "Man tika dots uzdevums, ko nevienam parastam celtniekam nelūgtu veikt.",
+    "Mans valdnieks vēlējās uzlūkot Dievu, kuru viņš noliedza, paceļoties virs mākoņiem.",
+    "Es savācu mālu un apdedzināju ķieģeļus, lai uzceltu konstrukciju, kurai bija paredzēts sasniegt debesis.",
+    "Es stāvēju blakus valdniekam, kurš iebilda pret pravieti, kas aicināja cilvēkus pie vienīgā patiesā Dieva.",
+    "Es esmu Hamans, kuram pavēlēja uzcelt torni, lai faraons varētu uzkāpt debesīs."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Namrud",
+        "Koruns",
+        "Dhul-Qarnayn",
+        "Taluts",
+        "Hamans"
+      ],
+      "answer": "Hamans"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Māju grebšana kalnos",
+        "Norijot burvju virves un nūjas",
+        "Akas rakšana izslāpušajai armijai",
+        "Augsta torņa celtniecība, lai sasniegtu debesis",
+        "Liela šķirsta būvniecība, lai pārdzīvotu plūdus"
+      ],
+      "answer": "Augsta torņa celtniecība, lai sasniegtu debesis"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Zelta teļš",
+        "Arka",
+        "Kaaba",
+        "Augsts tornis, kas celts no cepta māla",
+        "Zamzama aka"
+      ],
+      "answer": "Augsts tornis, kas celts no cepta māla"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Es kļuvu par pravieti un tiku sūtīts pie jaunas tautas",
+        "Mani aprija zeme kopā ar maniem dārgumiem",
+        "Es noticēju, nožēloju grēkus un tiku izglābts no slīkšanas",
+        "Faraona plāns tika atmaskots, un tornis nevarēja sasniegt debesis",
+        "Mani iemet ugunī, kas kļuva vēsa un mierīga"
+      ],
+      "answer": "Faraona plāns tika atmaskots, un tornis nevarēja sasniegt debesis"
+    }
+  },
+  "verseRef": "40:37",
+  "arabic": "أَسْبَـٰبَ ٱلسَّمَـٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَـٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ كَـٰذِبًۭا ۚ وَكَذَٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِ ۚ وَمَا كَيْدُ فِرْعَوْنَ إِلَّا فِى تَبَابٍۢ",
+  "verse": "The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar.\" And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin. (40:37)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Il messaggero che mise in guardia contro Ba'l",
+  "intro": "Stai seguendo le tracce di un messaggero nel Corano, un avvertimento che invita un popolo ad abbandonare un falso oggetto di culto per avvicinarsi al migliore dei creatori. Segui gli indizi, da un'ampia missione a un singolare tributo finale, e identifica la figura che si cela dietro questa storia.",
+  "clues": [
+    "Sono stato inviato come messaggero al mio popolo.",
+    "Il mio popolo mi ha rinnegato, eccetto i sinceri servitori di Allah tra di loro.",
+    "Ho chiesto al mio popolo se non temessero Allah.",
+    "Li ho messi in guardia dal invocare Ba'l e dall'abbandonare il migliore dei creatori, Allah, il loro Signore e il Signore dei loro antenati.",
+    "Allah mi ha donato la pace e mi ha annoverato tra i servi credenti.",
+    "Allah mi ha fatto godere di una buona reputazione anche tra le generazioni future."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "Profeta Hud",
+        "Profeta Shuayb",
+        "Profeta Al-Yasa",
+        "Il profeta Ilia",
+        "Profeta Salih"
+      ],
+      "answer": "Il profeta Ilia"
+    },
+    "trial": {
+      "label": "Prova/Evento",
+      "options": [
+        "Essere inghiottito da un grande pesce",
+        "Chiamare un popolo lontano dal invocare Ba'l",
+        "Costruire un'arca",
+        "Dividere il mare",
+        "Essere gettato nel fuoco"
+      ],
+      "answer": "Chiamare un popolo lontano dal invocare Ba'l"
+    },
+    "location": {
+      "label": "Elemento chiave",
+      "options": [
+        "Ba'l",
+        "Il vitello d'oro",
+        "Il roveto ardente",
+        "L'arca",
+        "La Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Risultato",
+      "options": [
+        "Annegare in un'alluvione",
+        "Separazione del mare",
+        "Un ricordo positivo tramandato dalle generazioni successive",
+        "Essere gettato nel fuoco",
+        "Essere inghiottito da un grande pesce"
+      ],
+      "answer": "Un ricordo positivo tramandato dalle generazioni successive"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

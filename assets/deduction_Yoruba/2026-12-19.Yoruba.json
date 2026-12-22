@@ -1,0 +1,61 @@
+{
+  "title": "Ìkọ̀sílẹ̀ Tí Ó Dá Àyànmọ́ Mú",
+  "intro": "O fẹ́rẹ̀ pàdé ẹni kan tí ìtàn rẹ̀ bẹ̀rẹ̀ pẹ̀lú ìgbọràn àti ìgbéraga, níbi tí ìkọ̀sílẹ̀ kan ṣoṣo ti yí àyànmọ́ ayérayé padà. Ẹni yìí dúró láàrín àwọn olódodo nínú ìjọsìn, síbẹ̀ ó yan ìkọ̀sílẹ̀ nígbà tí a pàṣẹ fún un láti rẹ ara rẹ̀ sílẹ̀ níwájú ẹ̀dá mìíràn. Tẹ̀lé àwọn àmì láti àṣẹ àkọ́kọ́ títí dé ègún ìkẹyìn, kí o sì ṣàwárí ẹni tí ọkàn aláìgbọràn yìí jẹ́ ní tòótọ́.",
+  "clues": [
+    "Wọ́n dá mi láti inú iná tí kò ní èéfín, mo sì ń jọ́sìn fún Ọlọ́run láàrín àwọn áńgẹ́lì fún ìgbà pípẹ́.",
+    "Wọ́n pàṣẹ fún mi láti forí balẹ̀ fún Ádámù, síbẹ̀ mo kọ̀, mo sọ pé mo sàn ju òun lọ",
+    "Mo sọ pé n kò ní tẹrí ba fún ẹni tí ìwọ dá láti amọ̀, mo sì fi ìgbéraga pe àṣẹ rẹ níjà.",
+    "Wọ́n lé mi jáde kúrò ní Párádísè, Allāhu sì fi mí bú títí di ọjọ́ ìdájọ́",
+    "Mo fi agbára Rẹ búra pé èmi yóò tan àwọn ẹrú Rẹ jẹ, àyàfi àwọn tí wọ́n jẹ́ olóòótọ́ nínú wọn",
+    "Mo di ọ̀tá sí aráyé, mo ń sọ̀rọ̀ kẹ́lẹ́kẹ́lẹ́ sí Ádámù àti ìyàwó rẹ̀ ní Párádísè láti tàn wọ́n jẹ"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Abu Jahl",
+        "Hámánì",
+        "Bálámù ibn Báúrà",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Ìdánwò/Ìṣẹ̀lẹ̀",
+      "options": [
+        "Kíkọ́ ilé ìṣọ́ gíga kan fún Fáráò",
+        "Ṣíṣe ère ọmọ màlúù wúrà fún àwọn ènìyàn",
+        "Kíkọ́ ọkọ̀ ojú omi láti ye ìkún omi kan",
+        "Kíkọ̀ láti foríbalẹ̀ fún Ádámù",
+        "Wíwa kànga fún ọkọ̀ akẹ́rù tí òùngbẹ ń gbẹ"
+      ],
+      "answer": "Kíkọ̀ láti foríbalẹ̀ fún Ádámù"
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Àṣẹ láti wólẹ̀ fún Ádámù",
+        "Ọkọ̀ ayọ́kẹ́lẹ́ kan",
+        "Ilé gogoro gíga kan",
+        "Ilé mímọ́ kan",
+        "Ọmọ màlúù wúrà kan"
+      ],
+      "answer": "Àṣẹ láti wólẹ̀ fún Ádámù"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "Lílé kúrò àti ègún títí di ọjọ́ ìdájọ́",
+        "Jíjẹ́ tí wọ́n jù sínú iná tí wọ́n sì gbà là láìfarapa",
+        "Jíjẹ́ tí ẹja ńlá gbé mì",
+        "Gbígbé sókè sí ipò gíga kan",
+        "Bí Fáráò àti àwọn ènìyàn rẹ̀ ṣe ń rì sínú omi"
+      ],
+      "answer": "Lílé kúrò àti ègún títí di ọjọ́ ìdájọ́"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

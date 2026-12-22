@@ -1,0 +1,61 @@
+{
+  "title": "Keeldumine, mis pitseeris saatuse",
+  "intro": "Sa kohtud peagi tegelasega, kelle lugu algab kuulekuses ja uhkuses, kus üksainus keeldumine muudab igavest saatust. See inimene seisis õigemeelsete seas kummardamises, kuid valis vastuhaku, kui tal kästi teise loodu ees alanduda. Jälgi vihjeid esimesest käsust kuni viimase needuseni ja paljasta, kes see trotslik hing tegelikult on.",
+  "clues": [
+    "Mind loodi suitsuvabast tulest ja ma kummardasin pikka aega inglite seas Allahi.",
+    "Mul kästi Aadama ees kummardada, aga ma keeldusin, väites, et olen temast parem",
+    "Ma ütlesin, et ma ei kummarda selle ees, kelle Sa savist lõid, ja vaidlustasin Su käsu uhkusega.",
+    "Mind saadeti paradiisist välja ja Allah needis mind kuni kohtupäevani",
+    "Ma vandusin su vägevuse juures, et eksin su sulaseid, välja arvatud neid, kes nende seas on siirad",
+    "Minust sai inimkonna vaenlane, sosistades Aadamale ja ta naisele paradiisis, et neid eksiteele juhtida"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Abu Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Vaaraole kõrge torni ehitamine",
+        "Kuldvasika valmistamine rahvale",
+        "Laeva ehitamine veeuputuse üleelamiseks",
+        "Keeldudes Aadama ees kummardamast",
+        "Januse haagissuvila jaoks kaevu kaevamine"
+      ],
+      "answer": "Keeldudes Aadama ees kummardamast"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Käsk Aadama ees kummardada",
+        "Laev",
+        "Kõrge torn",
+        "Püha maja",
+        "Kuldne vasikas"
+      ],
+      "answer": "Käsk Aadama ees kummardada"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Väljasaatmine ja needus kuni kohtupäevani",
+        "Tulle visatud ja vigastusteta päästetud",
+        "Suure kala poolt alla neelatud",
+        "Kõrgele seisusele tõusmine",
+        "Uppumine koos vaarao ja tema rahvaga"
+      ],
+      "answer": "Väljasaatmine ja needus kuni kohtupäevani"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

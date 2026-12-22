@@ -1,0 +1,61 @@
+{
+  "title": "Sparnuotasis skautas praneša tolimas naujienas",
+  "intro": "Įsivaizduokite, kad sekate greita kelione per didžiulį atstumą, kur viena galingam valdovui grąžinta žinia gali nuspręsti tarp bausmės ir malonės. Jūs tuoj atseksite mažo pasiuntinio pėdomis, kurio žodžiai pranešė apie tolimą šalį, sostą ir garbinimo formą, kitokią nei valdovo paties žmonės. Atidžiai klausykite, nes kiekviena šio pasakojimo detalė yra iš paties Korano.",
+  "clues": [
+    "Aš galėjau kalbėti, ir mano žodžius suprato pranašas, kuris suprato paukščių kalbą.",
+    "Manęs nebuvo, kai mano valdovas apžiūrėjo paukščius, ir greitai grįžau su naujienomis iš vietos, kurią buvau apžiūrėjęs.",
+    "Man buvo grasinama bausme arba žudymu, nebent pateiksiu aiškų savo nebuvimo įgaliojimą.",
+    "Mano valdovas pasakė, kad patikrins mano pranešimą, ar aš sakau tiesą, ar esu vienas iš melagių.",
+    "Buvau nuskridęs į tolimą šalį ir pamačiau tai, ko nematė mano valdovo kareivija, įskaitant žmones, kurie garbino kitus, o ne Alachą.",
+    "Aš pranešiau apie moterį Saboje, kuriai buvo duotas sostas ir kuri valdė didžius žmones, kurie lenkėsi saulei, o ne Alachui."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Alacho siųstas varnas",
+        "Kukutis (Hud-hud)",
+        "Slėnio skruzdėlė",
+        "Saliha kupranugarė",
+        "Banginis, kuris prarijo Juną"
+      ],
+      "answer": "Kukutis (Hud-hud)"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Įsakymas įeiti į skruzdėlių slėnį",
+        "Praneša naujienas iš Sabos į Suleimaną",
+        "Praryti didelės žuvies",
+        "Siunčiamas ieškoti vandens Ibrahimui",
+        "Įsakymas gerti iš upės kaip išbandymą"
+      ],
+      "answer": "Praneša naujienas iš Sabos į Suleimaną"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Dviejų sodų sodas",
+        "Skruzdėlių slėnis",
+        "Miegančiųjų ola",
+        "Sabos žemė",
+        "Jūra, kuri padalijo"
+      ],
+      "answer": "Sabos žemė"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Jis paskerdžiamas dėl jo nebuvimo",
+        "Sulaymanas to nepagailėjo, kai tai atneš aiškų autoritetą ir naujienas",
+        "Jį praryja didelė žuvis",
+        "Tai veda žmones į skruzdėlių slėnį",
+        "Jis siunčiamas ieškoti vandens Ibrahimui."
+      ],
+      "answer": "Sulaymanas to nepagailėjo, kai tai atneš aiškų autoritetą ir naujienas"
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

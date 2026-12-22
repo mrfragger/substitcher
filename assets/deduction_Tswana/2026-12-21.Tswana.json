@@ -1,0 +1,61 @@
+{
+  "title": "Morongwa yo o Tlhagisitseng kgatlhanong le Ba’le",
+  "intro": "O latedisa tlhagiso ya morongwa mo Quran, fa batho ba bidiwang go tswa mo selong sa kobamelo sa maaka go ya kwa go ba ba gaisang ba babopi. Latela dintlha go tswa mo thomong e e anameng go ya kwa tlotla e e kgethegileng ya go tswalela, mme o supe setshwantsho se se kwa morago ga kgang.",
+  "clues": [
+    "Ke ne ke romilwe jaaka morongwa kwa bathong ba gaetsho.",
+    "Batho ba me ba ne ba ntatola, fa e se batlhanka ba ba tlhoafetseng ba ga Allah mo gare ga bone.",
+    "Ke ne ka botsa batho ba me gore a ga ba kitla ba boifa Allah.",
+    "Ke ne ka ba tlhagisa kgatlhanong le go bitsa Ba’l le go tlogela yo o gaisang wa babopi, Allah, Morena wa bone le Morena wa borraabonemogologolwane.",
+    "Allah o ne a nthomelela kagiso mme a ntlhalosa ke le mongwe wa batlhanka ba ba dumelang.",
+    "Allah o ne a ntlogelela go umakiwa go go molemo mo gare ga dikokomana tsa moragonyana."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Moporofeti Hud",
+        "Moporofeti Shuayb",
+        "Moporofeti Al-Yasa",
+        "Moporofeti Ilyas",
+        "Moporofeti Salih"
+      ],
+      "answer": "Moporofeti Ilyas"
+    },
+    "trial": {
+      "label": "Teko/Tiragalo",
+      "options": [
+        "Go mediwa ke tlhapi e kgolo",
+        "Go bitsa batho kgakala le go bitsa Bale",
+        "Go aga araka",
+        "Go kgaoganya lewatle",
+        "Go latlhelwa mo molelong"
+      ],
+      "answer": "Go bitsa batho kgakala le go bitsa Bale"
+    },
+    "location": {
+      "label": "Elemente ya Botlhokwa",
+      "options": [
+        "Ba'l",
+        "Namane ya gauta",
+        "Setlhatshana se se tukang",
+        "Areka",
+        "Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Botso",
+      "options": [
+        "Go nwela mo morwaleleng",
+        "Go kgaogana ga lewatle",
+        "Go umakiwa go go molemo go go tlogetsweng mo gare ga dikokomana tsa moragonyana",
+        "Go latlhelwa mo molelong",
+        "Go mediwa ke tlhapi e kgolo"
+      ],
+      "answer": "Go umakiwa go go molemo go go tlogetsweng mo gare ga dikokomana tsa moragonyana"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

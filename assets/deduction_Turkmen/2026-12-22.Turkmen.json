@@ -1,0 +1,61 @@
+{
+  "title": "Ganatly Skaut Uzak Habarlary Aýdý",
+  "intro": "Güýçli hökümdara getirilýän ýekeje habar jeza bilen bagyşlamagyň arasynda karar berip biljek uzak aralyklara çalt syýahat edýändigiňizi göz öňüne getiriň. Siz uzak ýer, tagt we hökümdaryň öz halkynyňkydan tapawutly ybadat görnüşi baradaky habarlary sözleri bilen ýetirýän kiçi bir elçiniň ädimlerini yzarlamaga taýýarlanýarsyňyz. Üns beriň, sebäbi bu gürrüňdäki her bir jikme-jiklik Gurhanyň özünden gelip çykýar.",
+  "clues": [
+    "Men gepläp bilýärdim, we sözlerimi guşlaryň gepleýşini düşünen pygamber düşünip bilýärdi.",
+    "Çyzgyçym guşlary gözden geçirende men ýokdym we gözden geçiren ýerimden habar bilen derrew gaýdyp geldim.",
+    "Ýoklugymyň anyk subutnamasyny getirmesem, jezalandyryljakdygymy ýa-da gyryljakdygymy aýdyp haýbat atdylar.",
+    "Hökümdarym meniň hakykatçydygymy ýa-da ýalançylaryň arasyndadygymy bilmek üçin hasabatymy barlajakdygyny aýtdy.",
+    "Men uzak bir ýurda uçup gitdim we hökümdarymyň goşunynyň görmedik zatlaryny, şol sanda Alladan başga ybadat edýän halky gördüm.",
+    "Men Sabada tagt berlen we uly bir kowumyň üstünden höküm süren, Alladan başga Güne sežde edýän bir aýalyň bardygyny habar berdim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kim?",
+      "options": [
+        "Allanyň iberen gargasy",
+        "Hupu (Hud-hud)",
+        "Jülgäniň Garynjasy",
+        "Salihiň düýesi",
+        "Ýunusy ýuwdan kit"
+      ],
+      "answer": "Hupu (Hud-hud)"
+    },
+    "trial": {
+      "label": "Synag/Waka",
+      "options": [
+        "Garynjalaryň jülgesine girmegiň tabşyrylmagy",
+        "Sabadan Süleýmana habar getirmek",
+        "Uly balyk tarapyndan ýuwutulýar",
+        "Ibrahim üçin suw tapmak üçin iberilýär",
+        "Synag hökmünde derýadan içmegiň tabşyrylmagy"
+      ],
+      "answer": "Sabadan Süleýmana habar getirmek"
+    },
+    "location": {
+      "label": "Esasy element",
+      "options": [
+        "Iki bagyň bagy",
+        "Garynjalaryň jülgesi",
+        "Uklap ýatanlaryň gowagy",
+        "Saba ýurdy",
+        "Bölünen deňiz"
+      ],
+      "answer": "Saba ýurdy"
+    },
+    "outcome": {
+      "label": "Netije",
+      "options": [
+        "Ol ýoklugy üçin gyrylýar",
+        "Süleýman aýdyň bir ygtyýar we habar getirenden soň ony saklaýar",
+        "Ony uly balyk ýuwudýar",
+        "Ol adamlary garynjalaryň jülgesine alyp barýar",
+        "Ol Ybraýym üçin suw tapmak üçin iberilýär"
+      ],
+      "answer": "Süleýman aýdyň bir ygtyýar we habar getirenden soň ony saklaýar"
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

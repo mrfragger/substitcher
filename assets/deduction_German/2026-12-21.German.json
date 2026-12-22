@@ -1,0 +1,61 @@
+{
+  "title": "Der Bote, der vor Ba'l warnte",
+  "intro": "Sie folgen der Warnung eines Boten im Koran, der ein Volk von einem falschen Götzenbild abwendet und es dem besten Schöpfer zuwendet. Verfolgen Sie die Spuren von einer umfassenden Mission bis hin zu einem einzigartigen abschließenden Lobgesang und identifizieren Sie die Person hinter dieser Geschichte.",
+  "clues": [
+    "Ich wurde als Bote zu meinem Volk gesandt.",
+    "Mein Volk verleugnete mich, außer den aufrichtigen Dienern Allahs unter ihnen.",
+    "Ich fragte mein Volk, ob sie Allah nicht fürchten würden.",
+    "Ich habe sie davor gewarnt, Ba'l anzurufen und den besten Schöpfer, Allah, ihren Herrn und den Herrn ihrer Vorfahren, zu verlassen.",
+    "Allah sandte mir Frieden und bezeichnete mich als einen der gläubigen Diener.",
+    "Allah hat mir ein gutes Andenken bei den späteren Generationen hinterlassen."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Prophet Hud",
+        "Prophet Shuayb",
+        "Prophet Al-Yasa",
+        "Prophet Ilyas",
+        "Prophet Salih"
+      ],
+      "answer": "Prophet Ilyas"
+    },
+    "trial": {
+      "label": "Prozess/Veranstaltung",
+      "options": [
+        "Von einem großen Fisch verschluckt werden",
+        "Ein Volk davon abhalten, Ba'l anzurufen",
+        "Eine Arche bauen",
+        "Das Meer teilen",
+        "Ins Feuer geworfen werden"
+      ],
+      "answer": "Ein Volk davon abhalten, Ba'l anzurufen"
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Ba'l",
+        "Das goldene Kalb",
+        "Der brennende Dornbusch",
+        "Die Arche",
+        "Die Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Ertrinken in einer Flut",
+        "Teilung des Meeres",
+        "Ein positiver Hinweis, der unter späteren Generationen erhalten blieb.",
+        "Ins Feuer geworfen werden",
+        "Von einem großen Fisch verschluckt werden"
+      ],
+      "answer": "Ein positiver Hinweis, der unter späteren Generationen erhalten blieb."
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

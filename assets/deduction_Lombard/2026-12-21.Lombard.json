@@ -1,0 +1,61 @@
+{
+  "title": "El messagger che g’ha avvertì cuntra Ba’l",
+  "intro": "Te stà tracciand un avvertiment de un messagger in del Coran, indué un popul l’è ciamà luntan de un fals uget de cult vers el mej di creatur. Segui i indizi de una grand missiun a un umagg de chiusura ünich e identifica la figüra derè de la storia.",
+  "clues": [
+    "Mi sun stà mandà cuma messagger al me popul.",
+    "El me popul m’ha negad, senza i sincer servidor de Allah intra de lor.",
+    "Ho domandà al me popul se g’havaria minga pagüra de Allah.",
+    "I g’ho avvertì de invocar Ba’l e de lassà el mej di creatur, Allah, el luur Signur e el Signur di luur antenà.",
+    "Allah l’ha mandad la pas sora de mi e l’ha descrivud comè intra i servidor credents.",
+    "Allah l’ha lassà per mi una menziun favorevul intra i generaziun sucesif."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sun mi?",
+      "options": [
+        "Profeta Hud",
+        "El prufeta Shuayb",
+        "Profeta Al Yasa",
+        "Profeta Ilyas",
+        "Profeta Salih"
+      ],
+      "answer": "Profeta Ilyas"
+    },
+    "trial": {
+      "label": "Prova/Event",
+      "options": [
+        "Vesser inglutid da un grand pess",
+        "Ciamar un popul luntan de invocar Ba'l",
+        "Costruir un'arca",
+        "Separand el mar",
+        "Vesser butad ind un fœg"
+      ],
+      "answer": "Ciamar un popul luntan de invocar Ba'l"
+    },
+    "location": {
+      "label": "Element chiave",
+      "options": [
+        "Ba'l",
+        "El vitell dorà",
+        "El busc in früsa",
+        "L'arca",
+        "La Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Resultad",
+      "options": [
+        "Anegare in una inondazione",
+        "Separazion del mar",
+        "Una menziun favurevul lassada intra i generaziun sucesif",
+        "Vesser butad ind un fœg",
+        "Vesser inglutid da un grand pess"
+      ],
+      "answer": "Una menziun favurevul lassada intra i generaziun sucesif"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

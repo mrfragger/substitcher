@@ -1,0 +1,61 @@
+{
+  "title": "Sendebudet som advarte mot Ba'l",
+  "intro": "Du sporer en budbringers advarsel i Koranen, der et folk blir kalt bort fra et falskt tilbedelsesobjekt og henvendt til de beste skaperne. Følg ledetrådene fra et bredt oppdrag til en unik avsluttende hyllest, og identifiser personen bak historien.",
+  "clues": [
+    "Jeg ble sendt som et budbringer til mitt folk.",
+    "Mitt folk fornektet meg, bortsett fra Allahs oppriktige tjenere blant dem.",
+    "Jeg spurte folket mitt om de ikke ville frykte Allah.",
+    "Jeg advarte dem mot å påkalle Ba'l og forlate de beste skaperne, Allah, deres Herre og deres forfedres Herre.",
+    "Allah sendte fred over meg og beskrev meg som en av de troende tjenerne.",
+    "Allah etterlot meg en gunstig omtale blant senere generasjoner."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Profeten Hud",
+        "Profeten Shuayb",
+        "Profeten Al-Yasa",
+        "Profeten Ilyas",
+        "Profeten Salih"
+      ],
+      "answer": "Profeten Ilyas"
+    },
+    "trial": {
+      "label": "Prøve/arrangement",
+      "options": [
+        "Å bli slukt av en stor fisk",
+        "Å kalle et folk bort fra å påkalle Ba'l",
+        "Å bygge en ark",
+        "Å dele havet",
+        "Å bli kastet i en ild"
+      ],
+      "answer": "Å kalle et folk bort fra å påkalle Ba'l"
+    },
+    "location": {
+      "label": "Nøkkelelement",
+      "options": [
+        "Ba'l",
+        "Gullkalven",
+        "Den brennende busken",
+        "Arken",
+        "Kabaen"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Utfall",
+      "options": [
+        "Drukning i en flom",
+        "Delingen av havet",
+        "En positiv omtale etterlatt blant senere generasjoner",
+        "Å bli kastet i en ild",
+        "Å bli slukt av en stor fisk"
+      ],
+      "answer": "En positiv omtale etterlatt blant senere generasjoner"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

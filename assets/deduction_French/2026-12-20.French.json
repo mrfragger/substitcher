@@ -1,0 +1,61 @@
+{
+  "title": "La tour dressée contre le ciel",
+  "intro": "Imaginez-vous dans une cour royale où le pouvoir s'exprime avec une assurance absolue, et où une figure de confiance reçoit l'ordre de construire l'impossible. Cet individu évolue entre un trône et une forge d'argile, investi d'une mission qui défie les cieux eux-mêmes. Suivez les indices et découvrez son identité.",
+  "clues": [
+    "J'ai servi à la cour d'un souverain puissant qui prétendait avoir autorité sur les cieux et la terre.",
+    "On m'a confié une tâche qu'aucun constructeur ordinaire n'aurait eu à accomplir.",
+    "Mon souverain voulait contempler un Dieu qu'il reniait, en s'élevant au-dessus des nuages.",
+    "J'ai ramassé de l'argile et cuit des briques pour ériger une structure destinée à atteindre le ciel.",
+    "Je me suis tenu aux côtés d'un dirigeant qui s'opposait à un prophète appelant le peuple au seul vrai Dieu.",
+    "Je suis Haman, celui à qui l'on a ordonné de construire une tour pour que Pharaon puisse monter jusqu'aux cieux."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Namrud",
+        "Qarun",
+        "Dhul-Qarnayn",
+        "Talut",
+        "Haman"
+      ],
+      "answer": "Haman"
+    },
+    "trial": {
+      "label": "Essai/Événement",
+      "options": [
+        "Creuser des maisons dans les montagnes",
+        "Avaler les cordes et les bâtons des magiciens",
+        "Creuser un puits pour une armée assoiffée",
+        "Construire une haute tour pour atteindre les cieux",
+        "Construire une grande arche pour survivre à une inondation"
+      ],
+      "answer": "Construire une haute tour pour atteindre les cieux"
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "Le veau d'or",
+        "L'Arche",
+        "La Kaaba",
+        "Une haute tour construite en argile cuite",
+        "Le puits de Zamzam"
+      ],
+      "answer": "Une haute tour construite en argile cuite"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "Je suis devenu prophète et j'ai été envoyé dans une nouvelle nation",
+        "J'ai été englouti par la terre avec mes trésors.",
+        "J'ai cru, je me suis repenti et j'ai été sauvé de la noyade.",
+        "Le plan du pharaon fut démasqué et la tour ne put atteindre les cieux.",
+        "J'ai été jeté dans un feu qui est devenu froid et paisible"
+      ],
+      "answer": "Le plan du pharaon fut démasqué et la tour ne put atteindre les cieux."
+    }
+  },
+  "verseRef": "40:37",
+  "arabic": "أَسْبَـٰبَ ٱلسَّمَـٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَـٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ كَـٰذِبًۭا ۚ وَكَذَٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِ ۚ وَمَا كَيْدُ فِرْعَوْنَ إِلَّا فِى تَبَابٍۢ",
+  "verse": "The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar.\" And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin. (40:37)"
+}

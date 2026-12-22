@@ -1,0 +1,61 @@
+{
+  "title": "A sorsot megpecsételő elutasítás",
+  "intro": "Egy olyan alakkal fogsz találkozni, akinek a története az engedelmességben és a büszkeségben kezdődik, ahol egyetlen visszautasítás megváltoztat egy örök sorsot. Ez a személy az igazak között állt az imádatban, mégis a dacot választotta, amikor egy másik teremtmény előtti megalázkodásra parancsolták neki. Kövesd a nyomokat az első parancstól az utolsó átokig, és fedezd fel, hogy ki is ez a dacos lélek valójában.",
+  "clues": [
+    "Füst nélküli tűzből teremtettek, és sokáig az angyalok között imádtam Allahot.",
+    "Azt a parancsot kaptam, hogy boruljak le Ádám előtt, de én mégis megtagadtam, azt állítva, hogy jobb vagyok nála.",
+    "Azt mondtam, nem fogok meghajolni egy előtt, akit agyagból alkottál, és büszkén kérdőjeleztem meg parancsodat.",
+    "Kiűztek a Paradicsomból, és Allah átkozott engem az ítélet napjáig",
+    "Megesküdtem a hatalmadra, hogy félrevezetem szolgáidat, kivéve azokat, akik őszinték közöttük,",
+    "Az emberiség ellenségévé váltam, és azt suttogtam Ádámnak és feleségének a Paradicsomban, hogy tévútra vezessem őket."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Abu Dzsahl",
+        "Hámán",
+        "Bálám ibn Baura",
+        "Iblisz",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblisz"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Magas torony építése a fáraónak",
+        "Aranyborjút készítenek a népnek",
+        "Bárkaépítés az özönvíz túlélésére",
+        "Nem hajlandó leborulni Ádám előtt",
+        "Kútásás egy szomjas lakókocsinak"
+      ],
+      "answer": "Nem hajlandó leborulni Ádám előtt"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "A parancs, hogy Ádám előtt leboruljunk",
+        "Egy bárka",
+        "Egy magas torony",
+        "Egy szent ház",
+        "Egy aranyborjú"
+      ],
+      "answer": "A parancs, hogy Ádám előtt leboruljunk"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Kiutasítás és átok az ítélet napjáig",
+        "Tűzbe vetve és sértetlenül megmentve",
+        "Egy nagy hal lenyelte",
+        "Magas rangra emeltetés",
+        "A fáraóval és népével együtt fulladva"
+      ],
+      "answer": "Kiutasítás és átok az ítélet napjáig"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

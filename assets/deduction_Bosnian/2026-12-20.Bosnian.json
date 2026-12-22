@@ -1,0 +1,61 @@
+{
+  "title": "Toranj podignut protiv neba",
+  "intro": "Zamislite da stojite na kraljevskom dvoru gdje moć govori s apsolutnim samopouzdanjem, a jednoj pouzdanoj osobi je naređeno da izgradi nešto nemoguće. Ova osoba se kreće između prijestolja i peći od gline, zadužena za misiju koja izaziva sama nebesa. Pratite tragove i otkrijte ko je ta osoba.",
+  "clues": [
+    "Služio sam na dvoru moćnog vladara koji je tvrdio da ima vlast nad nebom i zemljom.",
+    "Dobio sam zadatak koji nijedan običan građevinar ne bi morao izvršiti.",
+    "Moj vladar je želio pogledati Boga kojeg je poricao, uzdižući se iznad oblaka.",
+    "Sakupljao sam glinu i pečene cigle kako bih podigao strukturu koja će dosezati do neba.",
+    "Stajao sam pored vladara koji se protivio proroku koji je pozivao ljude jedinom istinskom Bogu.",
+    "Ja sam Haman, onaj kojem je naređeno da sagradi kulu kako bi se faraon mogao popeti na nebesa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko sam ja?",
+      "options": [
+        "Namrud",
+        "Karun",
+        "Zul-Karnajn",
+        "Talut",
+        "Haman"
+      ],
+      "answer": "Haman"
+    },
+    "trial": {
+      "label": "Proba/Događaj",
+      "options": [
+        "Urezivanje kuća u planine",
+        "Gutanje užadi i štapova mađioničara",
+        "Kopanje bunara za žednu vojsku",
+        "Gradeći visoku kulu da dosegne nebesa",
+        "Izgradnja velike arke za preživljavanje poplave"
+      ],
+      "answer": "Gradeći visoku kulu da dosegne nebesa"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Zlatno tele",
+        "Kovčeg",
+        "Kaba",
+        "Visoka kula izgrađena od pečene gline",
+        "Bunar Zemzam"
+      ],
+      "answer": "Visoka kula izgrađena od pečene gline"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Postao sam prorok i bio sam poslan novoj naciji",
+        "Progutala me zemlja zajedno sa mojim blagom",
+        "Vjerovao sam, pokajao se i bio spašen od utapanja",
+        "Faraonov plan je otkriven i toranj nije mogao dosegnuti nebesa.",
+        "Bačen sam u vatru koja je postala hladna i mirna"
+      ],
+      "answer": "Faraonov plan je otkriven i toranj nije mogao dosegnuti nebesa."
+    }
+  },
+  "verseRef": "40:37",
+  "arabic": "أَسْبَـٰبَ ٱلسَّمَـٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَـٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ كَـٰذِبًۭا ۚ وَكَذَٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِ ۚ وَمَا كَيْدُ فِرْعَوْنَ إِلَّا فِى تَبَابٍۢ",
+  "verse": "The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar.\" And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin. (40:37)"
+}

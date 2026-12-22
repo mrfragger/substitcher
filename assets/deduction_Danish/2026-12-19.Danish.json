@@ -1,0 +1,61 @@
+{
+  "title": "Afvisningen der beseglede en skæbne",
+  "intro": "Du er ved at møde en skikkelse, hvis historie begynder i lydighed og stolthed, hvor en enkelt afvisning ændrer en evig skæbne. Denne person stod blandt de retfærdige i tilbedelse, men valgte trods, da han blev beordret til at ydmyge sig over for en anden skabning. Følg ledetrådene fra den første befaling til den sidste forbandelse, og afdæk, hvem denne trodsige sjæl virkelig er.",
+  "clues": [
+    "Jeg blev skabt af røgfri ild og tilbad Allah blandt englene i lang tid.",
+    "Jeg blev beordret til at kaste mig ned for Adam, men jeg nægtede og påstod, at jeg var bedre end ham",
+    "Jeg sagde, at jeg ikke ville bøje mig for en, du skabte af ler, og jeg udfordrede din befaling med stolthed",
+    "Jeg blev udvist fra Paradis og forbandet af Allah indtil Dommedag",
+    "Jeg svor ved din magt, at jeg ville vildlede dine tjenere, undtagen dem, der er oprigtige iblandt dem.",
+    "Jeg blev en fjende af menneskeheden og hviskede til Adam og hans kone i Paradis om at føre dem på afveje."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Abu Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura",
+        "Iblis",
+        "Al-Walid ibn al-Mughira"
+      ],
+      "answer": "Iblis"
+    },
+    "trial": {
+      "label": "Prøve/begivenhed",
+      "options": [
+        "Bygger et højt tårn til Farao",
+        "Laver en guldkalv til folket",
+        "At bygge en ark for at overleve en oversvømmelse",
+        "Nægter at kaste sig ned for Adam",
+        "Graver en brønd til en tørstig campingvogn"
+      ],
+      "answer": "Nægter at kaste sig ned for Adam"
+    },
+    "location": {
+      "label": "Nøgleelement",
+      "options": [
+        "Befalingen om at kaste sig ned for Adam",
+        "En ark",
+        "Et højt tårn",
+        "Et helligt hus",
+        "En guldkalv"
+      ],
+      "answer": "Befalingen om at kaste sig ned for Adam"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Udvisning og en forbandelse indtil dommedag",
+        "At blive kastet i ilden og reddet uskadt",
+        "At blive slugt af en stor fisk",
+        "At blive ophøjet til en høj stilling",
+        "Druknede med Farao og hans folk"
+      ],
+      "answer": "Udvisning og en forbandelse indtil dommedag"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

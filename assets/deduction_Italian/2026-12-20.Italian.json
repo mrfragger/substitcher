@@ -1,0 +1,61 @@
+{
+  "title": "La torre che si erge contro il cielo",
+  "intro": "Immaginate di trovarvi a corte, dove il potere parla con assoluta sicurezza e una figura fidata riceve l'incarico di costruire qualcosa di impossibile. Quest'individuo si muove tra un trono e una fornace d'argilla, con una missione che sfida i cieli stessi. Seguite gli indizi e scoprite chi è.",
+  "clues": [
+    "Ho prestato servizio alla corte di un potente sovrano che rivendicava autorità sui cieli e sulla terra.",
+    "Mi è stato affidato un compito che nessun costruttore comune verrebbe mai chiesto di svolgere.",
+    "Il mio sovrano voleva contemplare un Dio che rinnegava, elevandosi al di sopra delle nuvole.",
+    "Ho raccolto argilla e cotto mattoni per erigere una struttura destinata a raggiungere il cielo.",
+    "Mi sono trovato al fianco di un sovrano che si opponeva a un profeta che invitava le persone all'unico vero Dio.",
+    "Io sono Haman, colui al quale fu comandato di costruire una torre affinché il faraone potesse ascendere al cielo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "Namrud",
+        "Qarun",
+        "Dhul-Qarnayn",
+        "Talut",
+        "Haman"
+      ],
+      "answer": "Haman"
+    },
+    "trial": {
+      "label": "Prova/Evento",
+      "options": [
+        "Costruire case nelle montagne",
+        "Ingoiare le corde e i bastoni dei maghi",
+        "Scavare un pozzo per un esercito assetato",
+        "Costruire un'alta torre per raggiungere il cielo",
+        "Costruire una grande arca per sopravvivere a un'alluvione"
+      ],
+      "answer": "Costruire un'alta torre per raggiungere il cielo"
+    },
+    "location": {
+      "label": "Elemento chiave",
+      "options": [
+        "Il vitello d'oro",
+        "L'Arca",
+        "La Kaaba",
+        "Una torre alta costruita in argilla cotta",
+        "Il pozzo di Zamzam"
+      ],
+      "answer": "Una torre alta costruita in argilla cotta"
+    },
+    "outcome": {
+      "label": "Risultato",
+      "options": [
+        "Sono diventato profeta e sono stato inviato in una nuova nazione",
+        "Sono stato inghiottito dalla terra insieme ai miei tesori",
+        "Ho creduto, mi sono pentito e sono stato salvato dall'annegamento.",
+        "Il piano del faraone fu smascherato e la torre non poté raggiungere il cielo.",
+        "Sono stato gettato in un fuoco che poi è diventato fresco e pacifico"
+      ],
+      "answer": "Il piano del faraone fu smascherato e la torre non poté raggiungere il cielo."
+    }
+  },
+  "verseRef": "40:37",
+  "arabic": "أَسْبَـٰبَ ٱلسَّمَـٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَـٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ كَـٰذِبًۭا ۚ وَكَذَٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِ ۚ وَمَا كَيْدُ فِرْعَوْنَ إِلَّا فِى تَبَابٍۢ",
+  "verse": "The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar.\" And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin. (40:37)"
+}

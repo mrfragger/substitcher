@@ -1,0 +1,61 @@
+{
+  "title": "Ukwenqaba Okwaqinisekisa Isiphetho",
+  "intro": "Usuzohlangana nomuntu ondaba yakhe iqala ngokulalela nokuziqhenya, lapho ukwenqaba okukodwa kushintsha khona isiphetho saphakade. Lo muntu wema phakathi kwabalungile ekukhulekeleni, kodwa wakhetha ukungalaleli lapho eyalwa ukuba azithobe phambi kwesinye isidalwa. Landela izinkomba kusukela emyalweni wokuqala kuya esiqalekisweni sokugcina, bese wembula ukuthi ungubani ngempela lo mphefumulo ongenamahloni.",
+  "clues": [
+    "Ngadalwa ngomlilo ongenantuthu futhi ngakhuleka u-Allah phakathi kwezingelosi isikhathi eside",
+    "Ngayalwa ukuba ngikhothamele u-Adamu, kodwa ngenqaba, ngithi ngingcono kunaye",
+    "Ngithe angizukukhothamela lowo owamdala ngobumba, futhi ngaphikisa umyalo wakho ngokuziqhenya",
+    "Ngaxoshwa ePharadesi futhi ngaqalekiswa ngu-Allah kuze kube uSuku Lokwahlulela",
+    "Ngafunga ngamandla Akho ukuthi ngizodukisa izinceku Zakho, ngaphandle kwalabo abaqotho phakathi kwazo",
+    "Ngaba yisitha kubantu, ngihlebela u-Adamu nomkakhe ePharadesi ukuba abadukise"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ngingubani mina?",
+      "options": [
+        "U-Abu Jahl",
+        "UHamani",
+        "UBal'am ibn Ba'ura",
+        "I-Iblis",
+        "U-Al-Walid ibn al-Mughira"
+      ],
+      "answer": "I-Iblis"
+    },
+    "trial": {
+      "label": "Isivivinyo/Umcimbi",
+      "options": [
+        "Ukwakha umbhoshongo ophakeme kaFaro",
+        "Ukwenzela abantu ithole legolide",
+        "Ukwakha umkhumbi ukuze usinde kuzamcolo",
+        "Ukwenqaba ukukhothamela u-Adamu",
+        "Ukumba umthombo wekharavani eyomile"
+      ],
+      "answer": "Ukwenqaba ukukhothamela u-Adamu"
+    },
+    "location": {
+      "label": "Isici Esiyinhloko",
+      "options": [
+        "Umyalo wokukhothamela u-Adamu",
+        "Umkhumbi",
+        "Umbhoshongo ophakeme",
+        "Indlu engcwele",
+        "Ithole legolide"
+      ],
+      "answer": "Umyalo wokukhothamela u-Adamu"
+    },
+    "outcome": {
+      "label": "Umphumela",
+      "options": [
+        "Ukuxoshwa kanye nesiqalekiso kuze kube uSuku Lokwahlulela",
+        "Ukuphonswa emlilweni futhi kusindiswe kungalimalanga",
+        "Ukugwinywa yinhlanzi enkulu",
+        "Ukuphakanyiswa endaweni ephezulu",
+        "Ukucwila kukaFaro nabantu bakhe"
+      ],
+      "answer": "Ukuxoshwa kanye nesiqalekiso kuze kube uSuku Lokwahlulela"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

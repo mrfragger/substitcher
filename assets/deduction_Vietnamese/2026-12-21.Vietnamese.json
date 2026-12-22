@@ -1,0 +1,61 @@
+{
+  "title": "Sứ giả cảnh báo chống lại Ba'l",
+  "intro": "Bạn đang lần theo lời cảnh báo của một sứ giả trong Kinh Qur'an, nơi một dân tộc được kêu gọi từ bỏ đối tượng thờ cúng sai lạc để hướng tới Đấng Tạo Hóa tối cao. Hãy lần theo các manh mối từ một sứ mệnh rộng lớn đến một lời tri ân kết thúc độc đáo, và xác định nhân vật đứng sau câu chuyện.",
+  "clues": [
+    "Tôi được cử đi làm sứ giả cho dân tộc mình.",
+    "Dân chúng của ta đã chối bỏ ta, ngoại trừ những người thành tâm phụng sự Allah trong số họ.",
+    "Tôi đã hỏi người dân của mình rằng liệu họ có không kính sợ Allah hay không.",
+    "Tôi đã cảnh báo họ không nên cầu khẩn Ba'l và bỏ rơi Đấng Tạo Hóa tối cao, Allah, Chúa tể của họ và Chúa tể tổ tiên họ.",
+    "Allah đã ban bình an cho tôi và mô tả tôi là một trong những tín đồ trung thành.",
+    "Allah đã ban cho tôi một lời khen ngợi tốt đẹp từ các thế hệ sau."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tôi là ai?",
+      "options": [
+        "Tiên tri Hud",
+        "Tiên tri Shuayb",
+        "Tiên tri Al-Yasa",
+        "Tiên tri Ilyas",
+        "Tiên tri Salih"
+      ],
+      "answer": "Tiên tri Ilyas"
+    },
+    "trial": {
+      "label": "Thử nghiệm/Sự kiện",
+      "options": [
+        "Bị một con cá lớn nuốt chửng",
+        "Kêu gọi mọi người từ bỏ việc cầu nguyện với Ba'l",
+        "Xây dựng một con tàu Noah",
+        "Rẽ biển",
+        "Bị ném vào lửa"
+      ],
+      "answer": "Kêu gọi mọi người từ bỏ việc cầu nguyện với Ba'l"
+    },
+    "location": {
+      "label": "Yếu tố chính",
+      "options": [
+        "Ba'l",
+        "Con bê vàng",
+        "Bụi cây bốc cháy",
+        "Con tàu Noah",
+        "Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Kết quả",
+      "options": [
+        "Chết đuối trong trận lũ lụt",
+        "Chia đôi biển",
+        "Một lời khen ngợi được lưu truyền trong các thế hệ sau.",
+        "Bị ném vào lửa",
+        "Bị một con cá lớn nuốt chửng"
+      ],
+      "answer": "Một lời khen ngợi được lưu truyền trong các thế hệ sau."
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

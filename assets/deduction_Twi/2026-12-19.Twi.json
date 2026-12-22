@@ -1,0 +1,61 @@
+{
+  "title": "Pow a Ɛsɔɔ Nkrabea Bi Nsɔano",
+  "intro": "Worebɛhyia onipa bi a n’asɛm fi ase wɔ osetie ne ahantan mu, baabi a pow biako pɛ sesa daa nkrabea. Saa onipa yi gyinaa treneefo mu wɔ ɔsom mu, nanso ɔpaw asoɔden bere a wɔhyɛɛ no ​​sɛ ɔmmrɛ ne ho ase wɔ abɔde foforo anim no. Di nsɛnkyerɛnne a efi ahyɛde a edi kan no so kosi nnome a etwa to no akyi, na da onii ko a ɔkra a ɔyɛ ɔsɔretiafo yi yɛ ankasa no adi.",
+  "clues": [
+    "Wɔbɔɔ me firii ogya a wusiw nni mu na mesom Allah wɔ abɔfoɔ no mu kyɛree",
+    "Wɔhyɛɛ me sɛ menkotow nkyerɛ Adam, nanso mepowee, na mekae sɛ meye sen no",
+    "Mekaa sɛ merenkotow obiako a Wode dɔte abɔ no, na mede ahantan twaa W’ahyɛde mpoa",
+    "Wɔpam me firii Paradise na Allah domee me kɔsii Atemmuo Da no",
+    "Mede W’ahoɔden kaa ntam sɛ mɛdaadaa Wo nkoa, gyese wɔn a wodi nokware wɔ wɔn mu",
+    "Mebɛyɛɛ adesamma tamfo, na mebɔɔ ​​Adam ne ne yere asereserew wɔ Paradise sɛ wɔmfa wɔn nkɔ"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Meyɛ Henanom?",
+      "options": [
+        "Abu Jahl",
+        "Haman",
+        "Bal'am ibn Ba'ura na ɔyɛ ɔbarima",
+        "Iblis na ɔkyerɛwee",
+        "Al-Walid ibn al-Mughira na ɔyɛ ɔbaa"
+      ],
+      "answer": "Iblis na ɔkyerɛwee"
+    },
+    "trial": {
+      "label": "Sɔhwɛ/Asɛm a esii",
+      "options": [
+        "Abantenten a ɛkorɔn a wɔresi ama Farao",
+        "Sika nantwi ba a wɔreyɛ ama nkurɔfo no",
+        "Adaka a wɔresi na ama wɔanya nkwa wɔ nsuyiri mu",
+        "Pow a wɔpow sɛ wɔbɛkotow Adam",
+        "Abura a wɔretu ama akwantufo a sukɔm de wɔn"
+      ],
+      "answer": "Pow a wɔpow sɛ wɔbɛkotow Adam"
+    },
+    "location": {
+      "label": "Ade Titiriw",
+      "options": [
+        "Ahyɛde a ɛne sɛ wɔnkotow Adam",
+        "Adaka bi",
+        "Abantenten a ɛkorɔn",
+        "Ofie kronkron bi",
+        "Sikakɔkɔɔ nantwi ba"
+      ],
+      "answer": "Ahyɛde a ɛne sɛ wɔnkotow Adam"
+    },
+    "outcome": {
+      "label": "Nsunsuansoɔ",
+      "options": [
+        "Pam ne nnome kosi Atemmu Da no",
+        "Wɔtow no gu ogya mu na wogyee no nkwa a hwee anyɛ no",
+        "Mpataa kɛse bi a ɔbɛmene no",
+        "Wɔama wɔn so akɔ gyinabea a ɛkorɔn",
+        "Mene Farao ne ne nkurɔfo"
+      ],
+      "answer": "Pam ne nnome kosi Atemmu Da no"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

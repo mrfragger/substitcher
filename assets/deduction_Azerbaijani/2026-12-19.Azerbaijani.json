@@ -1,0 +1,61 @@
+{
+  "title": "Taleyi Həll Edən İmtina",
+  "intro": "Siz hekayəsi itaət və qürurla başlayan, tək bir imtinanın əbədi taleyi dəyişdirdiyi bir şəxsiyyətlə qarşılaşacaqsınız. Bu şəxs ibadətdə salehlər arasında idi, lakin başqa bir məxluq qarşısında təvazökar olmaq əmri verildikdə itaətsizliyi seçdi. İlk əmrdən son lənətə qədər ipuçlarını izləyin və bu itaətsiz ruhun əslində kim olduğunu aşkar edin.",
+  "clues": [
+    "Mən tüstüsüz oddan yaradılmışam və uzun müddət mələklərin arasında Allaha ibadət etmişəm.",
+    "Mənə Adəmə səcdə etmək əmr edildi, amma mən ondan daha yaxşı olduğumu iddia edərək imtina etdim.",
+    "Palçıqdan yaratdığına baş əyməyəcəyəm dedim və əmrinə qürurla meydan oxudum",
+    "Mən Cənnətdən qovuldum və Qiyamət gününə qədər Allah tərəfindən lənətləndim.",
+    "Sənin qüdrətinə and içdim ki, bəndələrindən yalnız sadiq olanları azdıracağam.",
+    "Mən insanlığa düşmən oldum, Cənnətdə Adəm və onun həyat yoldaşına pıçıldayaraq onları yoldan çıxartdım."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Əbu Cəhil",
+        "Haman",
+        "Bəl’am ibn Baura",
+        "İblis",
+        "Əl-Valid ibn əl-Muğira"
+      ],
+      "answer": "İblis"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Firon üçün hündür bir qüllə tikmək",
+        "Xalq üçün qızıl buzov düzəltmək",
+        "Daşqından sağ çıxmaq üçün gəmi tikmək",
+        "Adəmə səcdə etməkdən imtina etmək",
+        "Susuz karvan üçün quyu qazmaq"
+      ],
+      "answer": "Adəmə səcdə etməkdən imtina etmək"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Adəmə səcdə etmək əmri",
+        "Bir gəmi",
+        "Hündür bir qüllə",
+        "Müqəddəs bir ev",
+        "Qızıl buzov"
+      ],
+      "answer": "Adəmə səcdə etmək əmri"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Qiyamət gününə qədər qovulma və lənət",
+        "Oda atılıb sağ-salamat xilas olmaq",
+        "Böyük bir balığın udması",
+        "Yüksək bir stansiyaya qaldırılır",
+        "Firon və onun xalqı ilə birlikdə boğulmaq"
+      ],
+      "answer": "Qiyamət gününə qədər qovulma və lənət"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

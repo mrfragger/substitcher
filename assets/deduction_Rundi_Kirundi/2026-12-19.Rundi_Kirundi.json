@@ -1,0 +1,61 @@
+{
+  "title": "Ukwanka kwashize ikidodo ku mpera",
+  "intro": "Ugiye guhura n’umuntu inkuru yiwe itangura mu kwumvira no kwirata, aho kwanka kumwe gusa guhindura iherezo ry’ibihe bidahera. Uwo muntu yari ahagaze mu bagororotsi mu gusenga, yamara yahisemwo gutera umugere igihe yategekwa kwicisha bugufi imbere y’ikindi kiremwa. Kurikiza ibimenyetso kuva kw’itegeko rya mbere gushika ku muvumo wa nyuma, maze uhishure uwo mutima w’umunyaruyeri uwo ari we vy’ukuri.",
+  "clues": [
+    "Naremwe n'umuriro utagira umwotsi kandi narasenga Allah mu bamarayika igihe kirekire .",
+    "Nategetswe gupfukamira Adamu, yamara naranse, mvuga ko ndamuruta .",
+    "Navuze ko ntazopfukamira uwo waremye mw’ibumba, kandi nararwanya itegeko ryawe n’ubwibone .",
+    "Narirukanwe muri Paradizo ndavumwa na Allah gushika ku musi w'urubanza .",
+    "Narahiye ububasha bwawe ko nzozimiza abasavyi bawe, kiretse abafise umutima ukunze muri bo .",
+    "Nacitse umwansi w’abantu, nsemerera Adamu n’umugore wiwe mw’Iparadizo ngo abazimize ."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Jewe ndi nde?",
+      "options": [
+        "Abu Yahli",
+        "Hamani",
+        "Balumu mwene Ba'ura",
+        "Iblisi",
+        "Al-Walidi ibn al-Mughira"
+      ],
+      "answer": "Iblisi"
+    },
+    "trial": {
+      "label": "Igerageza/Ivyabaye",
+      "options": [
+        "Kubakira Farawoni umunara muremure .",
+        "Gukorera abantu inyana y'inzahabu .",
+        "Kubaka ubwato kugira ngo umuntu ashobore kurokoka umwuzure",
+        "Kwanka gupfukama imbere ya Adamu .",
+        "Kwimba iriba ry’umugwi w’abantu banyotewe"
+      ],
+      "answer": "Kwanka gupfukama imbere ya Adamu ."
+    },
+    "location": {
+      "label": "Ikintu nyamukuru",
+      "options": [
+        "Itegeko ryo gupfukamira Adamu .",
+        "Ubwato",
+        "Umunara muremure",
+        "Inzu nyeranda",
+        "Inyana y'inzahabu"
+      ],
+      "answer": "Itegeko ryo gupfukamira Adamu ."
+    },
+    "outcome": {
+      "label": "Ingaruka",
+      "options": [
+        "Ukwirukanwa n’umuvumo gushika ku musi w’urubanza .",
+        "Kujugunywa mu muriro no gukizwa ata co bakoze .",
+        "Kumirwa n'ifi nini .",
+        "Kuduzwa ku kibanza co hejuru .",
+        "Kurohama hamwe na Farawoni n'abantu biwe ."
+      ],
+      "answer": "Ukwirukanwa n’umuvumo gushika ku musi w’urubanza ."
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

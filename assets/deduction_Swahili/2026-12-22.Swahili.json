@@ -1,0 +1,61 @@
+{
+  "title": "Habari za Mbali za Skauti Mwenye Mabawa",
+  "intro": "Hebu fikiria kufuatia safari ya haraka katika umbali mrefu, ambapo ripoti moja iliyoletwa kwa mtawala mwenye nguvu inaweza kuamua kati ya adhabu na msamaha. Unakaribia kufuatilia hatua za mjumbe mdogo ambaye maneno yake yalibeba habari za nchi ya mbali, kiti cha enzi, na aina ya ibada tofauti na ile ya watu wa mtawala mwenyewe. Sikiliza kwa makini, kwa kuwa kila undani katika simulizi hii unatoka kwenye Quran yenyewe.",
+  "clues": [
+    "Ningeweza kuzungumza, na maneno yangu yalieleweka na nabii aliyeelewa usemi wa ndege.",
+    "Sikuwapo wakati mtawala wangu alipowachunguza ndege, na nilirudi haraka na habari kutoka mahali nilipokuwa nimewachunguza.",
+    "Nilitishiwa kuadhibiwa au kuchinjwa isipokuwa nilete uthibitisho dhahiri wa kutokuwepo kwangu.",
+    "Mtawala wangu alisema angejaribu ripoti yangu ili aone kama mimi ni mkweli au miongoni mwa waongo.",
+    "Nilikuwa nimeruka hadi nchi ya mbali na kuona kile ambacho mwenyeji wa mtawala wangu hakuwa amekiona, ikiwa ni pamoja na watu waliokuwa wakiabudu badala ya Mwenyezi Mungu.",
+    "Nilimripoti mwanamke mmoja huko Saba ambaye alipewa kiti cha enzi na kutawala watu wakubwa, waliosujudu jua badala ya Mwenyezi Mungu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Kunguru Aliyetumwa na Mwenyezi Mungu",
+        "Hudihudi (Hud-hud)",
+        "Chungu wa Bonde",
+        "Ngamia Jike wa Salih",
+        "Nyangumi Aliyemmeza Yunus"
+      ],
+      "answer": "Hudihudi (Hud-hud)"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Kuamriwa kuingia katika bonde la sisimizi",
+        "Kuleta habari kutoka Saba hadi Sulayman",
+        "Kumezwa na samaki mkubwa",
+        "Kutumwa kumtafutia Ibrahim maji",
+        "Kuamriwa kunywa kutoka mtoni kama jaribio"
+      ],
+      "answer": "Kuleta habari kutoka Saba hadi Sulayman"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Bustani ya bustani mbili",
+        "Bonde la mchwa",
+        "Pango la wanaolala",
+        "Nchi ya Saba",
+        "Bahari iliyogawanyika"
+      ],
+      "answer": "Nchi ya Saba"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Inachinjwa kwa kutokuwepo kwake",
+        "Sulayman anaiacha baada ya kuleta mamlaka na habari zilizo wazi",
+        "Inamezwa na samaki mkubwa",
+        "Inawaongoza watu kwenye bonde la sisimizi",
+        "Imetumwa kumtafutia Ibrahim maji"
+      ],
+      "answer": "Sulayman anaiacha baada ya kuleta mamlaka na habari zilizo wazi"
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

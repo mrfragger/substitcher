@@ -1,0 +1,61 @@
+{
+  "title": "De boodschapper die waarschuwde tegen Ba'l",
+  "intro": "Je volgt de waarschuwing van een boodschapper in de Koran, waarin een volk wordt opgeroepen zich af te wenden van een vals object van aanbidding en zich te richten op de beste der scheppers. Volg de aanwijzingen van een brede missie naar een uniek slotwoord en identificeer de persoon achter het verhaal.",
+  "clues": [
+    "Ik werd als boodschapper naar mijn volk gestuurd.",
+    "Mijn volk heeft mij verloochend, behalve de oprechte dienaren van Allah onder hen.",
+    "Ik vroeg mijn volk of zij Allah niet zouden vrezen.",
+    "Ik waarschuwde hen ervoor om Ba'l aan te roepen en de beste der scheppers, Allah, hun Heer en de Heer van hun voorouders, te verlaten.",
+    "Allah heeft vrede over mij gebracht en mij beschreven als behorend tot de gelovige dienaren.",
+    "Allah heeft mij een gunstige naam nagelaten bij latere generaties."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wie ben ik?",
+      "options": [
+        "Profeet Hud",
+        "Profeet Shuayb",
+        "Profeet Al-Yasa",
+        "Profeet Ilja",
+        "Profeet Salih"
+      ],
+      "answer": "Profeet Ilja"
+    },
+    "trial": {
+      "label": "Proef/Evenement",
+      "options": [
+        "Opgeslokt worden door een grote vis",
+        "Een volk ervan weerhouden Ba'l aan te roepen.",
+        "Een ark bouwen",
+        "De zee splijten",
+        "In een vuur gegooid worden"
+      ],
+      "answer": "Een volk ervan weerhouden Ba'l aan te roepen."
+    },
+    "location": {
+      "label": "Sleutelelement",
+      "options": [
+        "Ba'l",
+        "Het gouden kalf",
+        "De brandende struik",
+        "De ark",
+        "De Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Resultaat",
+      "options": [
+        "Verdrinken tijdens een overstroming",
+        "Splijting van de zee",
+        "Een gunstige vermelding achtergelaten bij latere generaties.",
+        "In een vuur geworpen worden",
+        "Opgeslokt worden door een grote vis"
+      ],
+      "answer": "Een gunstige vermelding achtergelaten bij latere generaties."
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

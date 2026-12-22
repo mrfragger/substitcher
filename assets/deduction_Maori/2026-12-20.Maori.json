@@ -1,0 +1,61 @@
+{
+  "title": "Te Pourewa i Whakaarahia ki te Rangi",
+  "intro": "Whakaarohia kei te tū koe i roto i tētahi kōti kingi, kei reira te mana e kōrero ana me te tino māia, ā, ka whakahaua tētahi tangata pono kia hanga i tētahi mea kāore e taea. Ka neke tēnei tangata i waenga i tētahi torona me tētahi oumu paru, he misioni e wero ana i ngā rangi tonu. Whāia ngā tohu ka kitea ko wai tēnei tangata.",
+  "clues": [
+    "I mahi ahau i roto i te kooti o tētahi rangatira kaha, nāna i kī te mana o te rangi me te whenua.",
+    "I homai ki ahau tētahi mahi kāore e tonoa kia mahia e tētahi kaihanga noa.",
+    "I hiahia taku rangatira ki te titiro atu ki tētahi Atua i whakakahoretia e ia, mā te kake ki runga ake i ngā kapua.",
+    "I kohia e au te uku, i tahuna hoki ngā pereki hei whakaara i tētahi hanganga i hangaia kia eke ki te rangi.",
+    "I tū ahau i te taha o tētahi rangatira i whakahē i tētahi poropiti e karanga ana i te iwi ki te Atua pono kotahi.",
+    "Ko Hāmana ahau, te mea i whakahaua kia hanga he pourewa kia piki ai a Parao ki te rangi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Namrud",
+        "Karauna",
+        "Dhul-Qarnayn",
+        "Taluta",
+        "Hāmana"
+      ],
+      "answer": "Hāmana"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te whakairo i ngā whare ki ngā maunga",
+        "Te horomi i ngā taura me ngā tokotoko a ngā tohunga makutu",
+        "Te keri i tētahi puna mō te ope taua matewai",
+        "Te hanga i tētahi pourewa teitei hei eke ki te rangi",
+        "Te hanga i tētahi āka nui hei oranga mō te waipuke"
+      ],
+      "answer": "Te hanga i tētahi pourewa teitei hei eke ki te rangi"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "Te kuao kau koura",
+        "Te Āraka",
+        "Te Kaaba",
+        "He pourewa teitei i hangaia ki te uku tunua",
+        "Te puna o Zamzam"
+      ],
+      "answer": "He pourewa teitei i hangaia ki te uku tunua"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I riro ahau hei poropiti, ā, i tonoa ahau ki tētahi iwi hou",
+        "I horomia ahau e te whenua me aku taonga",
+        "I whakapono ahau, i ripeneta, ā, i whakaorangia ahau i te toremitanga",
+        "I whakakitea te mahere a Parao, ā, kāore i taea e te pourewa te eke ki te rangi",
+        "I maka ahau ki roto i te ahi i whakamatao, i rangimārie hoki"
+      ],
+      "answer": "I whakakitea te mahere a Parao, ā, kāore i taea e te pourewa te eke ki te rangi"
+    }
+  },
+  "verseRef": "40:37",
+  "arabic": "أَسْبَـٰبَ ٱلسَّمَـٰوَٰتِ فَأَطَّلِعَ إِلَىٰٓ إِلَـٰهِ مُوسَىٰ وَإِنِّى لَأَظُنُّهُۥ كَـٰذِبًۭا ۚ وَكَذَٰلِكَ زُيِّنَ لِفِرْعَوْنَ سُوٓءُ عَمَلِهِۦ وَصُدَّ عَنِ ٱلسَّبِيلِ ۚ وَمَا كَيْدُ فِرْعَوْنَ إِلَّا فِى تَبَابٍۢ",
+  "verse": "The ways into the heavens - so that I may look at the deity of Moses; but indeed, I think he is a liar.\" And thus was made attractive to Pharaoh the evil of his deed, and he was averted from the [right] way. And the plan of Pharaoh was not except in ruin. (40:37)"
+}

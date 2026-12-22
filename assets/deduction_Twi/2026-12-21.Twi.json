@@ -1,0 +1,61 @@
+{
+  "title": "Ɔsomafoɔ a Ɔbɔɔ kɔkɔ wɔ Ba’l ho",
+  "intro": "Worehwehwɛ ɔbɔfo kɔkɔbɔ bi wɔ Kur’aan mu, baabi a wɔfrɛ nkurɔfoɔ bi sɛ wɔnfiri atoro som bi ho kɔ adebɔfoɔ a wɔyɛ papa no so. Di nsɛnkyerɛnne a efi asɛmpatrɛw adwuma a ɛtrɛw mu kɔ ayɛyɛde soronko bi a wɔde wie so no akyi, na kyerɛ onipa a ɔwɔ asɛm no akyi.",
+  "clues": [
+    "Wɔsomaa me sɛ ɔbɔfoɔ kɔɔ me nkurɔfoɔ nkyɛn.",
+    "Me nkurofoo poo me, gyese Allah nkoa a wodi nokware a woka wan mu.",
+    "Mebisaa me nkurɔfoɔ sɛ wɔrensuro Allah anaa.",
+    "Mebɔɔ wɔn kɔkɔ sɛ wɔnmfrɛ Ba’l na wɔngyaw abɔfoɔ a wɔyɛ papa, Allah, wɔn Awurade ne wɔn agyanom Awurade.",
+    "Allah somaa asomdwoe baa me so na okaa me ho asem se meka nkoa agyidifoo no ho.",
+    "Allah gyaa din pa maa me wo awo ntoatoasoo a edii akyire no mu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Meyɛ Henanom?",
+      "options": [
+        "Odiyifo Hud",
+        "Ɔkɔmhyɛni Shuayb",
+        "Ɔkɔmhyɛni Al-Yasa",
+        "Odiyifo Ilyas",
+        "Ɔkɔmhyɛni Salih"
+      ],
+      "answer": "Odiyifo Ilyas"
+    },
+    "trial": {
+      "label": "Sɔhwɛ/Asɛm a esii",
+      "options": [
+        "Mpataa kɛse bi a ɔbɛmene no",
+        "Nkurɔfo bi a wɔbɛfrɛ wɔn afiri Ba’l a wɔbɛfrɛ wɔn ho",
+        "Adaka a wɔresi",
+        "Po no mu mpaapaemu",
+        "Wɔtow no gu ogya mu"
+      ],
+      "answer": "Nkurɔfo bi a wɔbɛfrɛ wɔn afiri Ba’l a wɔbɛfrɛ wɔn ho"
+    },
+    "location": {
+      "label": "Ade Titiriw",
+      "options": [
+        "Ba'l",
+        "Sikakɔkɔɔ nantwi ba no",
+        "Kwae a ɛrehyew no",
+        "Adaka no",
+        "Kaaba no"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Nsunsuansoɔ",
+      "options": [
+        "Nsuyiri a ɛremene no",
+        "Po no mu mpaapaemu",
+        "Wɔkaa asɛm pa a wogyaw wɔ awo ntoatoaso a ɛbaa akyiri yi mu",
+        "Wɔtow no gu ogya mu",
+        "Mpataa kɛse bi a ɔbɛmene no"
+      ],
+      "answer": "Wɔkaa asɛm pa a wogyaw wɔ awo ntoatoaso a ɛbaa akyiri yi mu"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

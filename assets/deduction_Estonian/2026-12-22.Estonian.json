@@ -1,0 +1,61 @@
+{
+  "title": "Tiivuline skaut kannab kaugeid uudiseid",
+  "intro": "Kujutage ette, et läbite kiire teekonna läbi tohutu vahemaa, kus üksainus võimsale valitsejale edastatud teade võib otsustada karistuse ja armuandmise vahel. Te olete kohe-kohe jälgedes väikese sõnumitooja jälgedes, kelle sõnad kandsid uudiseid kaugest maast, troonist ja valitseja enda rahva omast erinevast kummardamisvormist. Kuulake tähelepanelikult, sest iga selle loo detail pärineb Koraanist endast.",
+  "clues": [
+    "Ma oskasin rääkida ja prohvet, kes mõistis lindude keelt, sai mu sõnadest aru.",
+    "Ma ei viibinud kohal, kui mu joonlaud linde üle vaatas, ja naasin kiiresti uudistega kohast, mida olin varem vaadelnud.",
+    "Mind ähvardati karistuse või tapmisega, kui ma ei esitaks selget volitust oma äraoleku kohta.",
+    "Mu valitseja ütles, et ta kontrollib mu aruannet, et näha, kas ma räägin tõesõna või olen valetajate hulgas.",
+    "Olin lennanud kaugele maale ja näinud seda, mida mu valitseja väed polnud näinud, sealhulgas rahvast, kes kummardasid teisi peale Allahi.",
+    "Ma teatasin naisest Sabal, kellele oli antud troon ja kes valitses suure rahva üle, kes kummardas päikese ees peale Allahi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Allahi saadetud ronk",
+        "Kägukana (Hud-hud)",
+        "Orgu sipelgas",
+        "Salihi emane kaamel",
+        "Vaal, kes Yunuse alla neelas"
+      ],
+      "answer": "Kägukana (Hud-hud)"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Käskitakse siseneda sipelgate orgu",
+        "Toome uudiseid Sabalt Sulaymani",
+        "Suure kala poolt alla neelatud",
+        "Saadetakse Ibrahimile vett otsima",
+        "Käskiti proovida jõest juua"
+      ],
+      "answer": "Toome uudiseid Sabalt Sulaymani"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Kahe aia aed",
+        "Sipelgate org",
+        "Magajate koobas",
+        "Saba maa",
+        "Meri, mis jagunes"
+      ],
+      "answer": "Saba maa"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "See tapetakse selle puudumise pärast",
+        "Sulayman säästab seda pärast seda, kui see toob selge autoriteedi ja uudised",
+        "Selle neelab alla suur kala",
+        "See viib inimesed sipelgate orgu",
+        "See saadetakse Ibrahimile vett otsima"
+      ],
+      "answer": "Sulayman säästab seda pärast seda, kui see toob selge autoriteedi ja uudised"
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Te Karere i Whakatūpato mō Pa'l",
+  "intro": "Kei te whai koe i te whakatūpato a te karere i roto i te Quran, e karangahia ana te iwi kia mawehe atu i tētahi mea karakia teka ki te hunga hanga pai rawa atu. Whāia ngā tohu mai i tētahi kaupapa whānui ki tētahi whakanui whakamutunga ahurei, ka tautuhi i te tangata kei muri i te kōrero.",
+  "clues": [
+    "I tonoa ahau hei karere ki tōku iwi.",
+    "I whakakahoretia ahau e tōku iwi, engari ko ngā pononga pono a Allah i roto i a rātou.",
+    "I pātai atu ahau ki tōku iwi, mehemea rānei rātou e wehi ana i a Allah.",
+    "I whakatūpato ahau i a rātou kia kaua e karanga ki a Paara, kia kaua hoki e whakarērea te hunga hanga pai rawa atu, a Allah, tō rātou Ariki, me te Ariki o ō rātou tūpuna.",
+    "I homai e Allah te rangimārie ki runga i ahau, ā, i whakaahua mai ia i ahau hei pononga whakapono.",
+    "I waiho e Allah he ingoa pai mōku i roto i ngā whakatupuranga o muri mai."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Poropiti a Hūta",
+        "Poropiti Shuayb",
+        "Poropiti Al-Yasa",
+        "Poropiti a Iria",
+        "Poropiti Salih"
+      ],
+      "answer": "Poropiti a Iria"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te horomia e te ika nui",
+        "Te karanga i te iwi kia kaua e karanga ki a Paara",
+        "Te hanga i tētahi āka",
+        "Te wehewehe i te moana",
+        "Te maka ki roto i te ahi"
+      ],
+      "answer": "Te karanga i te iwi kia kaua e karanga ki a Paara"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "Pāra",
+        "Te kuao kau koura",
+        "Te rakau e mura ana",
+        "Te āaka",
+        "Te Kaaba"
+      ],
+      "answer": "Pāra"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "Te toremitanga i roto i te waipuke",
+        "Te wehenga o te moana",
+        "He kōrero pai i waihotia i roto i ngā whakatupuranga o muri mai",
+        "Te maka ki roto i te ahi",
+        "Te horomia e te ika nui"
+      ],
+      "answer": "He kōrero pai i waihotia i roto i ngā whakatupuranga o muri mai"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

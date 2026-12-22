@@ -403,6 +403,7 @@ class AllahHighlighter {
       'Allahovoj', 'Allahova', 'Allahovog', 'Allahovom', 'Allahovih',
       'Allahove', 'Allahovu', 'Allahovi', 'Allahov', 'Allahu', 'Allaha', 'Allah',
     ],
+    'Catalan': ['Al\u00B7lah', 'Creador', 'Senyor', 'Déu'],
     'Cebuano': [
       'Allah',
       'Ginoo',
@@ -732,6 +733,7 @@ class AllahHighlighter {
 
   static const Map<String, String> _languageAliases = {
     'Bangla': 'Bengali',
+    'Katlaniyah': 'Catalan',
     'Filipino': 'Tagalog',
     'PersianAfghan': 'Persian',
     'Mossi': 'Moore',

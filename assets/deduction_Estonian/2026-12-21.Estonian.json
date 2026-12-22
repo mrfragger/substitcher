@@ -1,0 +1,61 @@
+{
+  "title": "Sõnumitooja, kes hoiatas Ba'li eest",
+  "intro": "Sa jälgid Koraanis sõnumitooja hoiatust, kus rahvast kutsutakse eemale valest kummardamisobjektist ja pöörduma parimate loojate poole. Jälgi vihjeid laiaulatuslikust missioonist kuni ainulaadse lõpuaustusavalduseni ja tuvasta loo taga peituv tegelane.",
+  "clues": [
+    "Mind saadeti sõnumitoojaks oma rahva juurde.",
+    "Mu rahvas salgas mind, välja arvatud nende seas olevad siirad Allahi teenijad.",
+    "Ma küsisin oma inimestelt, kas nad ei karda Allahi.",
+    "Ma hoiatasin neid Baali appi hüüdmise ja parima looja, Allahi, oma Issanda ja esivanemate Issanda hülgamise eest.",
+    "Allah saatis mulle rahu ja kirjeldas mind usklike sulaste seas.",
+    "Allah jättis mulle hilisemate põlvede seas hea maine."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Prohvet Hud",
+        "Prohvet Shuayb",
+        "Prohvet Al-Yasa",
+        "Prohvet Ilja",
+        "Prohvet Salih"
+      ],
+      "answer": "Prohvet Ilja"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Suure kala poolt alla neelatud",
+        "Rahva kutsumine eemale Ba'li appikutsumast",
+        "Laeva ehitamine",
+        "Mere lahutamine",
+        "Tulle viskamine"
+      ],
+      "answer": "Rahva kutsumine eemale Ba'li appikutsumast"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Ba'l",
+        "Kuldvasikas",
+        "Põlev põõsas",
+        "Laev",
+        "Kaaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Uppumine üleujutuses",
+        "Mere lahkuminek",
+        "Hilisemate põlvkondade seas jäetud soodne mainimine",
+        "Tulle heidetud",
+        "Suure kala poolt alla neelatud"
+      ],
+      "answer": "Hilisemate põlvkondade seas jäetud soodne mainimine"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}

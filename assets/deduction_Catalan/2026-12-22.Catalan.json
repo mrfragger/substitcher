@@ -1,0 +1,61 @@
+{
+  "title": "L'explorador alat que porta notícies llunyanes",
+  "intro": "Imagineu-vos seguir un viatge ràpid a través d'una vasta distància, on un únic informe portat a un poderós governant podria decidir entre el càstig i el perdó. Esteu a punt de resseguir els passos d'un petit missatger les paraules del qual portaven notícies d'una terra llunyana, un tron ​​i una forma de culte diferent de la del propi poble del governant. Escolteu atentament, perquè cada detall d'aquest relat prové del mateix Alcorà.",
+  "clues": [
+    "Podia parlar, i les meves paraules van ser enteses per un profeta que entenia el llenguatge dels ocells.",
+    "Jo era absent quan el meu regle revisava els ocells, i vaig tornar ràpidament amb notícies d'un lloc que havia estudiat.",
+    "Em van amenaçar amb un càstig o una matança si no portava una autorització clara per a la meva absència.",
+    "El meu governant va dir que posaria a prova el meu informe per veure si era sincer o un dels mentiders.",
+    "Havia volat a una terra llunyana i havia vist el que l'exèrcit del meu governant no havia vist, inclòs un poble que adorava a més d'Al·là.",
+    "Vaig informar d'una dona de Saba a qui li havien donat un tron ​​i governava sobre un gran poble, que es prostrava davant el sol al costat d'Al·là."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui sóc jo?",
+      "options": [
+        "El corb enviat per Al·là",
+        "La puput (Hud-hud)",
+        "La formiga de la vall",
+        "La camella de Salih",
+        "La balena que es va empassar Yunus"
+      ],
+      "answer": "La puput (Hud-hud)"
+    },
+    "trial": {
+      "label": "Prova/Esdeveniment",
+      "options": [
+        "Rebent l'ordre d'entrar a la vall de les formigues",
+        "Portant notícies de Saba a Sulayman",
+        "Ser engolit per un gran peix",
+        "Ser enviat a buscar aigua per a Ibrahim",
+        "Rebre l'ordre de beure d'un riu com a prova"
+      ],
+      "answer": "Portant notícies de Saba a Sulayman"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "El jardí dels dos jardins",
+        "La vall de les formigues",
+        "La cova dels dorments",
+        "La terra de Saba",
+        "El mar que va dividir"
+      ],
+      "answer": "La terra de Saba"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "És sacrificat per la seva absència",
+        "Sulayman ho estalvia després que porti una autoritat i notícies clares.",
+        "Se l'empassa un gran peix",
+        "Condueix la gent a la vall de les formigues",
+        "S'envia a buscar aigua per a Ibrahim"
+      ],
+      "answer": "Sulayman ho estalvia després que porti una autoritat i notícies clares."
+    }
+  },
+  "verseRef": "27:22",
+  "arabic": "فَمَكَثَ غَيْرَ بَعِيدٍۢ فَقَالَ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِۦ وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍۢ يَقِينٍ",
+  "verse": "But he [i.e., the hoopoe] stayed not long and said, \"I have encompassed [in knowledge] that which you have not encompassed, and I have come to you from Sheba with certain news. (27:22)"
+}

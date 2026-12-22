@@ -1,0 +1,61 @@
+{
+  "title": "Diidmada Shaacisay Masiir",
+  "intro": "Waxaad ku dhowdahay inaad la kulanto qof sheekadiisu ku bilaabato addeecid iyo kibir, halkaas oo diidmo keliya ay beddesho qaddar weligeed ah. Qofkani wuxuu ka dhex taagnaa kuwa xaqa ah cibaadada, haddana wuxuu doortay diidmo markii la amray inuu is-hoosaysiiyo abuur kale. Raac tilmaamaha laga soo bilaabo amarkii ugu horreeyay ilaa habaarkii ugu dambeeyay, oo soo bandhig cidda dhabta ah ee naftan caasi ah.",
+  "clues": [
+    "Waxaa la iga abuuray dab aan qiiq lahayn, waxaana Alle ka caabudi jiray malaa'igta muddo dheer.",
+    "Waxaa la i faray inaan u sujuudo Aadan, haddana waan diiday, anigoo sheeganaya inaan ka fiicanahay isaga.",
+    "Waxaan idhi uma sujuudi doono mid aad ka abuurtay dhoobo, amarkaagana waxaan ku xujeeyay kibir.",
+    "Jannada ayaa la iga saaray, Alle ayaana nacladay ilaa maalinta qiyaamaha.",
+    "Waxaan ku dhaartay xooggaaga inaan marin habaabinayo addoommadaada, marka laga reebo kuwa daacadda ah oo ka mid ah",
+    "Waxaan noqday cadow aadanaha, anigoo ku hoos hadlaya Aadan iyo xaaskiisa Jannada si aan u marin habaabiyo"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Abu Jahl",
+        "Haamaan",
+        "Balcaam ibnu Ba'ura",
+        "Ibliis",
+        "Al-Walid ibnu Al-Mughira"
+      ],
+      "answer": "Ibliis"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "Dhisidda munaarad dheer oo Fircoon u ah",
+        "Samaynta weyl dahab ah oo loogu talagalay dadka",
+        "Samaynta doon si aad uga badbaado daad",
+        "Diidmada u sujuudidda Aadan",
+        "Ceel u qodaya gaari haraadan"
+      ],
+      "answer": "Diidmada u sujuudidda Aadan"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Amarka ah in loo sujuudo Aadan",
+        "Markab",
+        "Munaarad dheer",
+        "Guri barakeysan",
+        "Wur dahab ah"
+      ],
+      "answer": "Amarka ah in loo sujuudo Aadan"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Cayrin iyo habaar ilaa Maalinta Qiyaame",
+        "Dab lagu tuuray oo la badbaadiyay isagoon wax dhaawac ah gaarin",
+        "Kalluun weyn oo liqaya",
+        "In loo qaado boos sare",
+        "Isagoo la qaraqmay Fircoon iyo dadkiisii"
+      ],
+      "answer": "Cayrin iyo habaar ilaa Maalinta Qiyaame"
+    }
+  },
+  "verseRef": "17:61",
+  "arabic": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ قَالَ ءَأَسْجُدُ لِمَنْ خَلَقْتَ طِينًۭا",
+  "verse": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He said, \"Should I prostrate to one You created from clay?\" (17:61)"
+}

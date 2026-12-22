@@ -1,0 +1,61 @@
+{
+  "title": "Glasnik, ki je svaril pred Ba'lom",
+  "intro": "V Koranu sledite poslančevemu opozorilu, kjer so ljudje pozvani stran od lažnega predmeta čaščenja in se usmerijo k najboljšemu stvarniku. Sledite namigom od širokega poslanstva do edinstvenega zaključnega poklona in prepoznajte osebo, ki stoji za zgodbo.",
+  "clues": [
+    "Poslan sem bil kot sel k svojemu ljudstvu.",
+    "Moje ljudstvo me je zanikalo, razen iskrenih Alahovih služabnikov med njimi.",
+    "Vprašal sem svoje ljudstvo, ali se ne bodo bali Alaha.",
+    "Opozoril sem jih, naj ne kličejo Ba'la in ne zapustijo najboljšega stvarnika, Alaha, svojega Gospoda in Gospoda svojih prednikov.",
+    "Allah mi je poslal mir in me opisal kot enega od vernih služabnikov.",
+    "Allah mi je pustil ugoden spomin med poznejšimi generacijami."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Prerok Hud",
+        "Prerok Šuajb",
+        "Prerok Al-Jasa",
+        "Prerok Iljas",
+        "Prerok Salih"
+      ],
+      "answer": "Prerok Iljas"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "Biti pogoltnjen s strani velike ribe",
+        "Klicanje ljudi stran od klicanja Ba'la",
+        "Gradnja barke",
+        "Ločevanje morja",
+        "Biti vržen v ogenj"
+      ],
+      "answer": "Klicanje ljudi stran od klicanja Ba'la"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Ba'l",
+        "Zlato tele",
+        "Goreči grm",
+        "Skrinja",
+        "Kaba"
+      ],
+      "answer": "Ba'l"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Utapljanje v poplavi",
+        "Ločitev morja",
+        "Poznejše generacije so pustile ugoden spomin",
+        "Biti vržen v ogenj",
+        "Biti pogoltnjen s strani velike ribe"
+      ],
+      "answer": "Poznejše generacije so pustile ugoden spomin"
+    }
+  },
+  "verseRef": "37:130",
+  "arabic": "سَلَـٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+  "verse": "\"Peace upon Elias.\" (37:130)"
+}
