@@ -14,7 +14,7 @@ jobs:
     steps:
       - name: Build vtracer
         run: |
-          cargo install vtracer-cli --version 1.0.0-alpha.4 --root "$PWD/vt"
+          cargo install vtracer-cli --version 1.0.0 --root "$PWD/vt"
           mkdir -p out
           cp vt/bin/vtracer out/vtracer
           strip out/vtracer

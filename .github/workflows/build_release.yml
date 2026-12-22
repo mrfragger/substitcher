@@ -212,8 +212,6 @@ jobs:
             macos-build/SubStitcher-macOS-arm64.dmg
             linux-appimage-build/substitcher-*.AppImage
             windows-build/SubStitcher-Windows-x64.zip
-            # android-build/substitcher-android-arm64.apk
-            # linux-flatpak-build/substitcher-x64.flatpak
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
