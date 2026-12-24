@@ -421,11 +421,9 @@ try Pause mode 2s, Hide Chapter Title, Shuffle
 - Save Animated svg which each second reveals the 5 color groups, holds 3s, then each 3s shows next favorite palette then back to 1st favorite then stops. 
 - Lazy load them on html..  Specify height and width to get lazy load ot work.
 
-## Juz Video Capture (macOS)
+## Quran Juz Video Capture (macOS)
 
 SubStitcher can record Quran Juz videos on its own, one file per Juz, and then compress them in a batch. It records the app window as you see it, so subtitle fonts, colours and placement look exactly as they do on screen.
-
-### Requirements
 
 - macOS 15 or newer
 - **Screen & System Audio Recording** permission (quit and reopen SubStitcher after allowing it)
@@ -433,43 +431,18 @@ SubStitcher can record Quran Juz videos on its own, one file per Juz, and then c
 - For compression only: Homebrew ffmpeg (`brew install ffmpeg`). The bundled ffmpeg is not used because it lacks x264 and x265 as it's LGPL licensed.
 - For hiding the volume pop-up only: **Accessibility** permission
 
-### How to use
-
 1. Set up the window, fonts and subtitle placement the way you want the videos to look.
 2. Open the **Quran** tab and press **Capture**, next to **Record** in the Juz section.
 3. Choose your settings and press **Start capture**.
 
 Each Juz is played from its first ayah to its last while being recorded. When all are done, they are compressed one at a time. The title bar shows progress, for example `Capturing Juz 20 (27:56 to 29:45) (up to Juz 22) — Esc stops`.
 
-### Capture settings
+recommended Capture and Encoding settings (settings are persistent)
 
-| Setting | Options | Recommended |
-|---|---|---|
-| From Juz / To Juz | 1–30 | 1 to 30 |
-| Frame rate | 30 or 60 fps | 30 fps |
-| Capture codec | H.264 or HEVC | HEVC |
-| Area | Whole window, or drag to select part of it | Whole window |
-| Save to | Any folder | `~/Movies/SubStitcher Capture` |
-| Skip Juz already captured | On / off | On |
-| Hide the volume pop-up while recording | On / off | On |
-
-### Encoding settings
-
-| Setting | Options | Recommended |
-|---|---|---|
-| Encode all after capturing | On / off | On |
-| Resolution | Original, 1080p, 720p (never upscales) | 1080p |
-| Video | x265 or x264 | x265 |
-| CRF | 28 (smaller), 23 (better), 18 (best) | 18 |
-| Audio | AAC or Opus | Opus |
-| Bitrate | 16k, 32k, 192k | 32k |
-| Delete originals after a successful encode | On / off (only deletes if the new file is smaller) | On |
-
-Settings are remembered between launches.
-
-### Output
-
-Videos are saved in a subfolder named after the audiobook, without the surah range and year:
+- 30fps hevc (x265), area, skip Juz already captured on, hide volume pop-up on
+- encode after capturing on, resolution 720p
+- video x265, CRF 18, Audio opus, bitrate 32k
+- delete originals on
 
 ```
 SubStitcher Capture/
@@ -480,8 +453,6 @@ SubStitcher Capture/
 ```
 
 With **Skip Juz already captured** on, you can stop and resume later. A Juz that was captured but not yet compressed is encoded in the next run.
-
-### While capturing
 
 - Recording happens in real time.
 - The window stays on top, and the Mac is kept awake.
