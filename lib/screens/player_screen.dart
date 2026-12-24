@@ -66,6 +66,8 @@ import '../widgets/caption_edit_overlay.dart';
 import '../widgets/youtube_dialog.dart';
 import '../widgets/quran_panel.dart';
 import '../widgets/quran_list_panel.dart';
+import '../widgets/juz_capture_dialog.dart';
+import '../services/juz_capture_service.dart';
 import '../quran/quran_index.dart';
 import '../quran/quran_verse_search_index.dart';
 import '../quran/surah_names.dart';
@@ -457,6 +459,12 @@ class _PlayerScreenState extends State<PlayerScreen>
   int _quranQueueFilteredIndex = 0;
   bool _navigatingFromQueue = false;
 
+  // Capture: Juz videos, recorded one after another.
+  bool _capturingJuz = false;
+  bool _captureCancelled = false;
+  /// Completes when the last ayah of the Juz being recorded has played.
+  Completer<void>? _captureDone;
+
   bool _fontCycleActive = false;
   int _fontCycleInterval = 4;
   int _fontCycleCueCounter = 0;
@@ -582,7 +590,7 @@ class _PlayerScreenState extends State<PlayerScreen>
     _adhanClockService = AdhanClockService();
     _adhanClockService.initialize();
     _adhanClockService.setMainPlayerPauseCallback(() async {
-      if (_isPlaying) {
+      if (_isPlaying && !_capturingJuz) {
         await player.pause();
       }
     });
@@ -628,6 +636,7 @@ class _PlayerScreenState extends State<PlayerScreen>
   @override
   void dispose() {
     _isDisposed = true;
+    if (_capturingJuz) NativeCapture.stop();
     _saveDefaultSettings();
     WidgetsBinding.instance.removeObserver(this);
     WakelockPlus.disable();
@@ -895,7 +904,7 @@ class _PlayerScreenState extends State<PlayerScreen>
 
   Future<void> _navigateToQuranVerse(
       QuranVerseRef ref, int filteredIndex,
-      {bool isRangeRepeatNav = false}) async {
+      {bool isRangeRepeatNav = false, bool startPlaying = true}) async {
     // Capture before it is reset below.
     final fromQueue = _navigatingFromQueue;
     if (!_navigatingFromQueue) {
@@ -939,8 +948,12 @@ class _PlayerScreenState extends State<PlayerScreen>
     }
     final needsNewFile = currentPath != targetOpusPath;
     if (needsNewFile) {
+      // While capturing, nothing may sound before the right verse is cued.
+      if (_capturingJuz) await player.pause();
       await _loadQuranVttForFile(targetOpusPath);
-      await _openAudiobook(targetOpusPath);
+      await _openAudiobook(targetOpusPath, _capturingJuz);
+      // The file's history may have turned shuffle back on.
+      if (_capturingJuz) _shuffleEnabled = false;
       await _waitForPlayerReady();
       _refreshQuranJuzDurations();
     }
@@ -1011,7 +1024,7 @@ class _PlayerScreenState extends State<PlayerScreen>
 
       // Small settle time so the decoder drops any leftover buffer.
       await Future.delayed(const Duration(milliseconds: 300));
-      await player.play();
+      if (startPlaying) await player.play();
     } finally {
       _suppressPauseSideEffects = false;
     }
@@ -1184,6 +1197,8 @@ class _PlayerScreenState extends State<PlayerScreen>
     } else {
       player.pause();
       _quranQueue = null;
+      final done = _captureDone;
+      if (done != null && !done.isCompleted) done.complete();
     }
     return true;
   }
@@ -1297,7 +1312,8 @@ class _PlayerScreenState extends State<PlayerScreen>
   }
 
   void _updateWakelock() {
-    if (_isPlaying && (_subtitles.isNotEmpty || _isYouTubeStream)) {
+    if (_capturingJuz ||
+        (_isPlaying && (_subtitles.isNotEmpty || _isYouTubeStream))) {
       WakelockPlus.enable();
     } else {
       WakelockPlus.disable();
@@ -5128,6 +5144,8 @@ class _PlayerScreenState extends State<PlayerScreen>
   }
 
   void _updateCurrentSubtitle() {
+    // Keeps the next ayah from flashing into the end of a captured Juz.
+    if (_capturingJuz && (_captureDone?.isCompleted ?? false)) return;
     if (_subtitles.isEmpty) {
       if (_currentSubtitleText.isNotEmpty) {
         setState(() {
@@ -8188,6 +8206,18 @@ class _PlayerScreenState extends State<PlayerScreen>
       focusNode: _focusNode,
       autofocus: true,
       onKeyEvent: (node, event) {
+        // While capturing, only Esc (stop) and M (adhan clock) do anything.
+        if (_capturingJuz) {
+          if (event is KeyDownEvent &&
+              event.logicalKey == LogicalKeyboardKey.escape) {
+            _cancelJuzCapture();
+          } else if (event is KeyDownEvent &&
+              event.logicalKey == LogicalKeyboardKey.keyM &&
+              !HardwareKeyboard.instance.isShiftPressed) {
+            setState(() => _showAdhanOverlay = !_showAdhanOverlay);
+          }
+          return KeyEventResult.handled;
+        }
         if (event is KeyDownEvent &&
             event.logicalKey == LogicalKeyboardKey.enter &&
             _showPanel &&
@@ -9198,6 +9228,9 @@ class _PlayerScreenState extends State<PlayerScreen>
                 _buildNoAudiobook()
               else
                 _buildPlayer(),
+              // Swallows hover and clicks on the player so none show up in
+              // the video. The adhan clock sits above it and stays usable.
+              if (_capturingJuz) const Positioned.fill(child: AbsorbPointer()),
               if (_showAdhanOverlay && _imagePath == null)
                 AdhanClockOverlay(
                   adhanService: _adhanClockService,
@@ -9633,6 +9666,8 @@ class _PlayerScreenState extends State<PlayerScreen>
                   quranIndexLanguage: _quranIndexLanguage,
                   onQuranLanguageChanged: _onQuranLanguageChanged,
                   quranJuzDurations: _quranJuzDurations,
+                  onCaptureRequested:
+                      Platform.isMacOS ? _openJuzCapture : null,
                   quranAyahDurations: _quranAyahDurations,
                   getLastQuranVerseByVerse: () {
                     for (final h in _history) {
@@ -11401,6 +11436,294 @@ class _PlayerScreenState extends State<PlayerScreen>
     } finally {
       _suppressCycleIncrement = false;
     }
+  }
+
+  // ───────────────────────────── Juz capture ──────────────────────────────
+
+  Future<void> _openJuzCapture() async {
+    if (_capturingJuz) return;
+    if (!_isQuranVerseByVerse || _currentAudiobook == null) {
+      await _showCaptureMessage(
+          'Load a Quran Verse by Verse audiobook first, then press Capture.');
+      return;
+    }
+    setState(() => _showPanel = false);
+    final settings = await CaptureSettings.load();
+    while (true) {
+      if (!mounted) return;
+      final action = await showCaptureSettingsDialog(context, settings);
+      await settings.save();
+      if (!mounted) return;
+      if (action == null) {
+        _focusNode.requestFocus();
+        return;
+      }
+      if (action == CaptureAction.start) break;
+      final area = await showCaptureAreaSelector(context);
+      if (area != null) settings.area = area;
+    }
+    await _runJuzCapture(settings);
+  }
+
+  /// The loaded reciter's audiobook that contains [surah].
+  String? _quranFileForSurah(int surah, String currentPath) {
+    final rangeKey = getRangeKeyForSurah(surah);
+    if (rangeKey == null) return null;
+    final base = path.basename(currentPath);
+    final suffix = base.replaceFirst(RegExp(r'^.*?\d{3}-\d{3} '), '');
+    final language =
+        RegExp(r'^Quran (.+?) - \d{3}-\d{3} ').firstMatch(base)?.group(1) ??
+            'Arabic';
+    return path.join(
+        path.dirname(currentPath), 'Quran $language - $rangeKey $suffix');
+  }
+
+  Future<void> _runJuzCapture(CaptureSettings settings) async {
+    final bookPath = _currentAudiobook!.path;
+    // "Quran quranenc English - 025-036 (Rowwad) Verse by Verse (2026)"
+    // becomes "Quran quranenc English - (Rowwad) Verse by Verse".
+    final folderName = path
+        .basenameWithoutExtension(bookPath)
+        .replaceFirst(RegExp(r'\d{3}-\d{3}\s+'), '')
+        .replaceFirst(RegExp(r'\s*\(\d{4}(-\d{4})?\)$'), '');
+    final outputDir = path.join(settings.folder, folderName);
+
+    // Fail before hours of recording, not in the middle.
+    BatchEncoder? encoder;
+    if (settings.encode) {
+      encoder = await BatchEncoder.find();
+      if (encoder == null) {
+        await _showCaptureMessage(
+            'Homebrew ffmpeg was not found. Install it with “brew install ffmpeg”, or turn encoding off.');
+        return;
+      }
+    }
+    final missing = <String>{};
+    for (var juz = settings.fromJuz; juz <= settings.toJuz; juz++) {
+      for (final segment in juzSegments[juz - 1]) {
+        final file = _quranFileForSurah(segment.surah, bookPath);
+        if (file == null || !await File(file).exists()) {
+          missing.add(file == null
+              ? 'Surah ${segment.surah}'
+              : path.basename(file));
+        }
+      }
+    }
+    if (missing.isNotEmpty) {
+      await _showCaptureMessage('Missing audiobooks:\n${missing.join('\n')}');
+      return;
+    }
+    try {
+      if (!await NativeCapture.permission()) {
+        await _showCaptureMessage(
+            'Allow SubStitcher under System Settings → Privacy & Security → Screen & System Audio Recording, then quit and reopen it.');
+        return;
+      }
+      if (settings.hideVolume && !await NativeCapture.accessibility()) {
+        await _showCaptureMessage(
+            'To hide the volume pop-up, allow SubStitcher under System Settings → Privacy & Security → Accessibility, then press Capture again. Or untick the option.');
+        return;
+      }
+      await Directory(outputDir).create(recursive: true);
+    } catch (e) {
+      await _showCaptureMessage('Capture could not start: $e');
+      return;
+    }
+    if (!mounted) return;
+
+    final shuffleBefore = _shuffleEnabled;
+    final pauseModeBefore = _pauseMode;
+    final window = _nativeWindow;
+    final titleBefore = window?.title;
+    _sleepTimer?.cancel();
+    _sleepTimer = null;
+    _pauseModeTimer?.cancel();
+    _nextPauseTime = null;
+    setState(() {
+      _capturingJuz = true;
+      _captureCancelled = false;
+      _shuffleEnabled = false;
+      _pauseMode = PauseMode.disabled;
+      _sleepDuration = null;
+      _showWordOverlay = false;
+      _showPanel = false;
+    });
+    _updateWakelock();
+    _focusNode.requestFocus();
+
+    final toEncode = <String>[];
+    var captured = 0;
+    String? problem;
+    try {
+      for (var juz = settings.fromJuz; juz <= settings.toJuz; juz++) {
+        if (_captureCancelled || !mounted) break;
+        final name = 'Juz ${juz.toString().padLeft(2, '0')}';
+        final file = path.join(outputDir, '$name.mp4');
+        final hasOriginal = await File(file).exists();
+        final hasCompressed =
+            await File(BatchEncoder.outputFor(file)).exists();
+        if (settings.skipExisting && (hasOriginal || hasCompressed)) {
+          if (hasOriginal && !hasCompressed) toEncode.add(file);
+          continue;
+        }
+        final first = juzSegments[juz - 1].first;
+        final last = juzSegments[juz - 1].last;
+        window?.title = 'Capturing Juz $juz '
+            '(${first.surah}:${first.from} to ${last.surah}:${last.to}) '
+            '(up to Juz ${settings.toJuz}) — Esc stops';
+        await _captureOneJuz(juz, file, settings);
+        toEncode.add(file);
+        captured++;
+      }
+    } catch (e) {
+      if (!_captureCancelled) problem = '$e';
+    } finally {
+      NativeCapture.onFailure(null);
+      _captureDone = null;
+      await player.pause();
+      _quranQueue = null;
+      _pendingStopRef = null;
+      if (titleBefore != null) window?.title = titleBefore;
+      if (mounted) {
+        setState(() {
+          _capturingJuz = false;
+          _shuffleEnabled = shuffleBefore;
+          _pauseMode = pauseModeBefore;
+        });
+        _updateWakelock();
+      }
+    }
+
+    var results = <String>[];
+    if (mounted &&
+        !_captureCancelled &&
+        encoder != null &&
+        toEncode.isNotEmpty) {
+      results = await showBatchEncodeDialog(
+        context,
+        encoder: encoder,
+        settings: settings,
+        probe: _ffmpeg,
+        files: toEncode,
+      );
+    }
+    await _showCaptureMessage([
+      if (_captureCancelled) 'Capture stopped.',
+      if (problem != null) 'Capture stopped by a problem: $problem',
+      'Captured $captured Juz. Saved in $outputDir',
+      ...results,
+    ].join('\n'));
+  }
+
+  Future<void> _captureOneJuz(
+      int juz, String file, CaptureSettings settings) async {
+    final refs = [
+      for (final s in juzSegments[juz - 1])
+        QuranVerseRef(
+          surah: s.surah,
+          fromAyah: s.from,
+          toAyah: s.to,
+          isFullSurah: false,
+        ),
+    ];
+
+    // Cue the first ayah, paused, with the rest of the Juz queued behind it.
+    await player.pause();
+    _captureDone = null;
+    _lastRangeEndAt = null;
+    _pendingStopRef = null;
+    _quranQueue = refs.sublist(1);
+    _quranQueueFilteredIndex = 0;
+    _navigatingFromQueue = true;
+    await _navigateToQuranVerse(refs.first, 0, startPlaying: false);
+    final chapters = _currentAudiobook?.chapters ?? [];
+    if (_pendingStopRef == null ||
+        _currentChapterIndex >= chapters.length ||
+        !chapters[_currentChapterIndex]
+            .title
+            .startsWith(refs.first.chapterIdStart)) {
+      throw Exception('Could not cue the start of Juz $juz');
+    }
+    if (_subtitles.isEmpty) {
+      throw Exception('No subtitles are loaded for Juz $juz');
+    }
+    if (_captureCancelled || !mounted) throw Exception('Cancelled');
+    ScaffoldMessenger.of(context).clearSnackBars();
+    await Future.delayed(const Duration(milliseconds: 600));
+
+    final part = '${path.withoutExtension(file)}.part.mp4';
+    final done = Completer<void>();
+    // An error before anyone awaits the future must not go unhandled.
+    done.future.ignore();
+    _captureDone = done;
+    NativeCapture.onFailure((message) {
+      if (!done.isCompleted) done.completeError(Exception(message));
+    });
+
+    var lastPosition = Duration.zero;
+    var stuck = 0;
+    Timer? watchdog;
+    try {
+      if (await File(part).exists()) await File(part).delete();
+      await NativeCapture.start(part, settings);
+      await Future.delayed(const Duration(milliseconds: 300));
+      await player.play();
+      watchdog = Timer.periodic(const Duration(seconds: 1), (_) {
+        if (done.isCompleted) return;
+        if (_captureCancelled) {
+          done.completeError(Exception('Cancelled'));
+          return;
+        }
+        stuck = _currentPosition == lastPosition ? stuck + 1 : 0;
+        lastPosition = _currentPosition;
+        if (stuck >= 45) {
+          done.completeError(
+              Exception('Playback stopped for 45 seconds during Juz $juz'));
+        }
+      });
+      await done.future;
+      await NativeCapture.stop();
+      if (await File(file).exists()) await File(file).delete();
+      await File(part).rename(file);
+    } catch (_) {
+      // A partial video is never kept.
+      try {
+        await NativeCapture.stop();
+      } catch (_) {}
+      if (await File(part).exists()) await File(part).delete();
+      rethrow;
+    } finally {
+      watchdog?.cancel();
+    }
+  }
+
+  void _cancelJuzCapture() {
+    _captureCancelled = true;
+    final done = _captureDone;
+    if (done != null && !done.isCompleted) {
+      done.completeError(Exception('Cancelled'));
+    }
+  }
+
+  Future<void> _showCaptureMessage(String message) async {
+    if (!mounted) return;
+    await showDialog<void>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: const Text('Capture', style: TextStyle(fontSize: 16)),
+        content: SizedBox(
+          width: 520,
+          child: SingleChildScrollView(child: SelectableText(message)),
+        ),
+        actions: [
+          FilledButton(
+              autofocus: true,
+              onPressed: () => Navigator.pop(ctx),
+              child: const Text('OK')),
+        ],
+      ),
+    );
+    if (mounted) _focusNode.requestFocus();
   }
 
   Future<void> _toggleFullscreen() async {

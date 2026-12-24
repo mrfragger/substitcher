@@ -69,6 +69,7 @@ class QuranPanel extends StatefulWidget {
   final HistoryItem? lastQuranAudiobook;
   final Function(String)? onOpenAudiobook;
   final VoidCallback? onUnloadQuranAudiobook;
+  final VoidCallback? onCaptureRequested;
 
   const QuranPanel({
     super.key,
@@ -104,6 +105,7 @@ class QuranPanel extends StatefulWidget {
     this.lastQuranAudiobook,
     this.onOpenAudiobook,
     this.onUnloadQuranAudiobook,
+    this.onCaptureRequested,
     this.currentAyah,
   });
 
@@ -552,6 +554,35 @@ class _QuranPanelState extends State<QuranPanel> {
             ),
           ),
         ));
+        if (widget.onCaptureRequested != null) {
+          spans.add(WidgetSpan(
+            alignment: PlaceholderAlignment.middle,
+            child: Padding(
+              padding: const EdgeInsets.only(left: 8),
+              child: InkWell(
+                onTap: widget.onCaptureRequested,
+                borderRadius: BorderRadius.circular(4),
+                child: Container(
+                  padding:
+                      const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                  decoration: BoxDecoration(
+                    color: Colors.red.withAlpha(30),
+                    borderRadius: BorderRadius.circular(4),
+                    border: Border.all(color: Colors.red.withAlpha(160)),
+                  ),
+                  child: const Text(
+                    'Capture',
+                    style: TextStyle(
+                      color: Colors.redAccent,
+                      fontSize: 12,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ));
+        }
       }
     }
 

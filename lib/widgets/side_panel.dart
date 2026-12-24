@@ -244,6 +244,7 @@ class SidePanel extends StatelessWidget {
   final String quranIndexLanguage;
   final Function(String) onQuranLanguageChanged;
   final List<int>? quranJuzDurations;
+  final VoidCallback? onCaptureRequested;
   final Map<String, Duration>? quranAyahDurations;
   final Function(QuranVerseRef range, int repeatCount)? onRepeatRangeRequested;
   final Function(String)? onLoadQuranAudiobook;
@@ -437,6 +438,7 @@ class SidePanel extends StatelessWidget {
     required this.onDeleteSearch,
     this.onRepeatRangeRequested,
     this.quranJuzDurations,
+    this.onCaptureRequested,
     this.quranAyahDurations,
     this.getLastQuranVerseByVerse,
     this.onLoadQuranAudiobook,
@@ -940,6 +942,7 @@ class SidePanel extends StatelessWidget {
           lastQuranAudiobook: getLastQuranVerseByVerse?.call(),
           onOpenAudiobook: onLoadQuranAudiobook ?? onOpenAudiobook,
           onUnloadQuranAudiobook: onUnloadQuranAudiobook,
+          onCaptureRequested: onCaptureRequested,
         );
         case PanelMode.quranList:
           return QuranListPanel(
