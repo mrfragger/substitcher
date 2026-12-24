@@ -1,0 +1,61 @@
+{
+  "title": "Y Ddinas wedi'i Chwyldroi ar Wawr",
+  "intro": "Rydych chi'n olrhain cymuned a grybwyllir yn y Quran, pobl a dderbyniodd negesydd a rhybudd, ond a ddewisodd wrthod yn hytrach na myfyrio. Dilynwch eu stori trwy chwe chliw, o rybudd cyffredinol i foment olaf gyda'r wawr, a datgelwch pwy oeddent.",
+  "clues": [
+    "Pobl oeddem ni yr anfonwyd negesydd atynt, a gwrthodom ef",
+    "Gwnaethom weithredoedd cywilyddus yn gyhoeddus a chawsom ein rhybuddio yn eu herbyn",
+    "Fe geisiom ymosod ar y gwesteion a ddaeth i gartref ein negesydd",
+    "Dallwyd ein llygaid, ond fe barhaon ni yn ein gwrthodiad",
+    "Cafodd ein dinas ei dymchwel a syrthiodd glaw o gerrig arnom",
+    "Cipiodd chwyth nerthol ni ar godiad haul, gan ein gadael ni wedi ein troi drosodd yn ein hanheddau"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Pwy ydw i?",
+      "options": [
+        "Pobl Thamud",
+        "Pobl Lut",
+        "Pobl 'Ad",
+        "Pobl Madyan",
+        "Pobl Nuh"
+      ],
+      "answer": "Pobl Lut"
+    },
+    "trial": {
+      "label": "Treial/Digwyddiad",
+      "options": [
+        "Gwrthod eu negesydd a cheisio ymosod ar ei westeion",
+        "Gofyn am fwrdd wedi'i ledaenu o'r nefoedd",
+        "Yn mynnu bod camel benywaidd yn dod allan o'r graig",
+        "Adeiladu tŵr fel y gallai rheolwr edrych ar y nefoedd",
+        "Cael eich achub mewn arch rhag llifogydd"
+      ],
+      "answer": "Gwrthod eu negesydd a cheisio ymosod ar ei westeion"
+    },
+    "location": {
+      "label": "Elfen Allweddol",
+      "options": [
+        "Camel benywaidd yn dod allan o'r graig",
+        "Gardd wedi'i llyncu gan y ddaear",
+        "Bwrdd wedi'i ledaenu o'r nefoedd",
+        "Dinas wedi'i dymchwel gyda cherrig yn bwrw glaw arni",
+        "Arch yn arnofio ar lifogydd mawr"
+      ],
+      "answer": "Dinas wedi'i dymchwel gyda cherrig yn bwrw glaw arni"
+    },
+    "outcome": {
+      "label": "Canlyniad",
+      "options": [
+        "Fe'u hachubwyd a rhoddwyd bwrdd o'r nefoedd iddynt",
+        "Fe'u llyncwyd gan y ddaear",
+        "Cipiodd chwyth nerthol hwy ar godiad haul",
+        "Fe'u trawyd gan daran fellt ar ôl mynnu camel benywaidd",
+        "Fe'u dinistriwyd gan wynt cryf am saith noson"
+      ],
+      "answer": "Cipiodd chwyth nerthol hwy ar godiad haul"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

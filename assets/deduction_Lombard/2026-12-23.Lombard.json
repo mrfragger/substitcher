@@ -1,0 +1,61 @@
+{
+  "title": "I testimoni visin ai foss brüsant",
+  "intro": "Figürate una scena descritta in del Coran indué un grupp se mett intorn a un fœuch che g’han preparà, e vardan una prova dolorusa che la se desvilupa per i credent che se refüdan de bandonà la sò fede. Chesta figüra l’è maledeta in rivelaziun per chel che l’è stà fà in chel sit, e i detai che vegnen dopu rivelan una storia de persecuziun vista de visin.",
+  "clues": [
+    "Num erem un popul in una terra indove la fed l’era contraria.",
+    "G’hem scavà di büs in de la terra.",
+    "G’hem impienì quei büs cun fœuch e carburant.",
+    "Sem sentà intorn al fööch cuma testimoni.",
+    "G’hem vist quel che l’era stà fatt ai credent che g’havevan minga vuu de s’alzar de la sò fed.",
+    "Quei credent l’eran odiad de noi domà perché credeven in Allah, l’Onnipotent, el Lodabil."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sun mi?",
+      "options": [
+        "El popul de Lut",
+        "El popul de Thamud",
+        "I compagn de la fossa",
+        "La gent de 'Ad",
+        "El popul de Shuayb"
+      ],
+      "answer": "I compagn de la fossa"
+    },
+    "trial": {
+      "label": "Prova/Event",
+      "options": [
+        "Vesser butad ind un pozz",
+        "Vesser affogad ind un'inondazion",
+        "Vesser inglutid da un grand pess",
+        "Brüsar credent in di büs pien de fœuch",
+        "Trasfurmà en pedra"
+      ],
+      "answer": "Brüsar credent in di büs pien de fœuch"
+    },
+    "location": {
+      "label": "Element chiave",
+      "options": [
+        "Un pozz in Egitt",
+        "Una caverna in una montagna",
+        "Foss pien de fœg",
+        "La panza de un grand pess",
+        "Un busc in früsa"
+      ],
+      "answer": "Foss pien de fœg"
+    },
+    "outcome": {
+      "label": "Resultad",
+      "options": [
+        "Maledet per perseguì i credent",
+        "Dat un regn",
+        "Lestà sü cuma un prufet",
+        "Salvà dal anegament",
+        "Inglutì da un grand pess"
+      ],
+      "answer": "Maledet per perseguì i credent"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

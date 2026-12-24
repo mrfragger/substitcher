@@ -1,0 +1,61 @@
+{
+  "title": "Quyosh chiqishida ag'darilgan shahar",
+  "intro": "Siz Qur'onda tilga olingan jamoani, payg'ambar va ogohlantirishni olgan, ammo mulohaza qilish o'rniga rad etishni tanlagan qavmni kuzatmoqdasiz. Ularning hikoyasini oltita ishora orqali kuzatib boring, umumiy ogohlantirishdan tong otguncha va ular kimligini aniqlang.",
+  "clues": [
+    "Biz payg'ambar yuborilgan qavm edik, uni rad etdik.",
+    "Biz omma oldida sharmandali ishlar qildik va ulardan ogohlantirildik",
+    "Biz xabarchimizning uyiga kelgan mehmonlarga hujum qilishga harakat qildik",
+    "Ko'zlarimiz ko'r edi, ammo biz rad etishda davom etdik",
+    "Shahrimiz ag'darilib, ustimizga toshlar yog'di",
+    "Quyosh chiqayotgan paytda bizni kuchli bir ovoz tutdi va bizni uylarimizda ag'dar-to'ntar qilib qo'ydi"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Samud qavmi",
+        "Lut qavmi",
+        "Od qavmi",
+        "Madyan xalqi",
+        "Nuh qavmi"
+      ],
+      "answer": "Lut qavmi"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Ularning elchilarini rad etish va mehmonlariga hujum qilishga urinish",
+        "Jannatdan dasturxon yozilishini so'rash",
+        "Qoyadan urg'ochi tuya chiqishini talab qilish",
+        "Hukmdor osmonga qarashi uchun minora qurish",
+        "To'fondan kemada qutqarilish"
+      ],
+      "answer": "Ularning elchilarini rad etish va mehmonlariga hujum qilishga urinish"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Toshdan chiqayotgan urg'ochi tuya",
+        "Yer yutib yuborgan bog'",
+        "Osmondan yoyilgan dasturxon",
+        "Shahar ustiga toshlar yog'ib ag'darilib ketdi",
+        "Katta suv toshqini ustida suzib yurgan kema"
+      ],
+      "answer": "Shahar ustiga toshlar yog'ib ag'darilib ketdi"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Ular najot topdilar va jannatdan dasturxon berildilar",
+        "Ularni yer yutib yubordi",
+        "Quyosh chiqishi bilan ularni kuchli bir ovoz tutdi",
+        "Ular urg'ochi tuya talab qilganlaridan keyin chaqmoq chaqishiga uchradilar",
+        "Ular yetti kecha davomida kuchli shamol bilan vayron bo'ldilar."
+      ],
+      "answer": "Quyosh chiqishi bilan ularni kuchli bir ovoz tutdi"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

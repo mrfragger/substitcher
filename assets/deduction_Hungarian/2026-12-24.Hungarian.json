@@ -1,0 +1,61 @@
+{
+  "title": "A felborult város napkeltekor",
+  "intro": "Egy, a Koránban említett közösség történetét követed nyomon, akik hírvivőt és figyelmeztetést kaptak, mégis az elutasítást választották a megfontolás helyett. Kövesd történetüket hat nyomon keresztül, egy általános figyelmeztetéstől a hajnali utolsó pillanatig, és fedezd fel, kik is voltak ők.",
+  "clues": [
+    "Olyan nép voltunk, akikhez küldött egy hírnök, és mi elutasítottuk őt,",
+    "Szégyenteljes tetteket követtünk el nyilvánosan, és figyelmeztettek minket ellenük",
+    "Megpróbáltuk megtámadni a küldöttünk otthonába érkező vendégeket",
+    "Szemünk vak volt, mégis kitartottunk az elutasítás mellett",
+    "Városunkat feldöntötték, és kőzápor zúdult ránk",
+    "Napkeltekor hatalmas robbanás ragadott el minket, és otthonainkban földet borított minket."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Thamud népe",
+        "Lut népe",
+        "Az 'Ad népe",
+        "Madyan népe",
+        "Nuh népe"
+      ],
+      "answer": "Lut népe"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Elutasítja hírnöküket és megtámadja vendégeit",
+        "Mennyből terített asztalt kérek",
+        "Követelve, hogy egy nőstény teve előbújjon a sziklából",
+        "Tornyot építeni, hogy az uralkodó az eget nézhesse",
+        "Megmenekülés egy bárkában az özönvíz elől"
+      ],
+      "answer": "Elutasítja hírnöküket és megtámadja vendégeit"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "Egy sziklából előbukkanó nőstény teve",
+        "Egy kert, amit elnyelt a föld",
+        "Egy mennyből terített asztal",
+        "Egy város, amire kövek záporoznak, feldőlt",
+        "Egy bárka úszik egy nagy árvízen"
+      ],
+      "answer": "Egy város, amire kövek záporoznak, feldőlt"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Megmenekültek és mennyei asztalt kaptak",
+        "Elnyelte őket a föld",
+        "Napkeltekor hatalmas robbanás ragadta el őket",
+        "Villámcsapás csapott le rájuk, miután egy nőstény tevét követeltek",
+        "Hét éjszakán át tomboló heves szél pusztította őket"
+      ],
+      "answer": "Napkeltekor hatalmas robbanás ragadta el őket"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

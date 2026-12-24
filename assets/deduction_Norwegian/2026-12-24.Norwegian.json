@@ -1,0 +1,61 @@
+{
+  "title": "Den veltede byen ved soloppgang",
+  "intro": "Du sporer et samfunn nevnt i Koranen, et folk som mottok et budbringer og en advarsel, men som valgte avvisning fremfor refleksjon. Følg historien deres gjennom seks ledetråder, fra en generell advarsel til et siste øyeblikk ved daggry, og avdekk hvem de var.",
+  "clues": [
+    "Vi var et folk som fikk et budbringer, og vi forkastet ham",
+    "Vi begikk skammelige handlinger offentlig og ble advart mot dem",
+    "Vi forsøkte å angripe gjestene som kom til budbringerens hjem",
+    "Våre øyne var blinde, men vi fortsatte å avvise dem.",
+    "Byen vår ble styrtet ned, og et regn av steiner falt over oss",
+    "En mektig vindpust grep oss ved soloppgang og etterlot oss veltet rundt i våre boliger"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Folket i Thamud",
+        "Folket i Lut",
+        "Folket i 'Ad",
+        "Folket i Madyan",
+        "Folket i Nuh"
+      ],
+      "answer": "Folket i Lut"
+    },
+    "trial": {
+      "label": "Prøve/arrangement",
+      "options": [
+        "Avviser budbringeren sin og prøver å angripe gjestene hans",
+        "Ber om et bord dekket fra himmelen",
+        "Krever at en hunnkamel skal komme ut av fjellet",
+        "Å bygge et tårn slik at en hersker kunne se opp på himmelen",
+        "Å bli reddet fra en flom i en ark"
+      ],
+      "answer": "Avviser budbringeren sin og prøver å angripe gjestene hans"
+    },
+    "location": {
+      "label": "Nøkkelelement",
+      "options": [
+        "En hunnkamel som kommer ut av steinen",
+        "En hage slukt av jorden",
+        "Et bord dekket fra himmelen",
+        "En by som raste ned, og steiner regnet over den",
+        "En ark som flyter på en stor flom"
+      ],
+      "answer": "En by veltet med steiner som regnet over den"
+    },
+    "outcome": {
+      "label": "Utfall",
+      "options": [
+        "De ble frelst og fikk et bord fra himmelen",
+        "De ble slukt av jorden",
+        "En mektig vindpust grep dem ved soloppgang",
+        "De ble truffet av et tordenkile etter å ha krevd en hunnkamel",
+        "De ble ødelagt av en voldsom vind i syv netter"
+      ],
+      "answer": "En mektig vindpust grep dem ved soloppgang"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

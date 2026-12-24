@@ -1,0 +1,61 @@
+{
+  "title": "Magaalaa Gargalfamte yeroo Biiftuu Baatu",
+  "intro": "Hawaasa Qur'aana keessatti caqafame, ummata ergamaa fi akeekkachiisa argate, ammas yaada calaqqisiisuu irra diduu filate hordofaa jirta. Seenaa isaanii karaa ragaalee ja’a hordofaa, akeekkachiisa waliigalaa irraa kaasee hanga yeroo dhumaa barii, eenyu akka turan saaxilaa.",
+  "clues": [
+    "Nuti ummata ergamaan itti ergame waan turreef, isa ganne",
+    "Hojii qaanii ummata duratti hojjanne, irraa akeekkachiifamne",
+    "Keessummoota gara mana ergamaa keenyaa dhufan rukutuu barbaanne",
+    "Ijji keenya jaamaa ture, taʼus diduu keenya irratti cimne",
+    "Magaalaan keenya garagaltee roobni dhagaa nutti roobe",
+    "Dhohinsi guddaan tokko yeroo aduun baatu nu qabee, mana jireenyaa keenya keessatti garagalchinee nu hafe"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ani Eenyu?",
+      "options": [
+        "Ummata Thamud",
+        "Ummanni Luut",
+        "Ummanni 'Ad",
+        "Uummata Madyan",
+        "Ummanni Nuh"
+      ],
+      "answer": "Ummanni Luut"
+    },
+    "trial": {
+      "label": "Yaali/Taatee",
+      "options": [
+        "Ergamaa isaanii diduu fi keessummoota isaa rukutuu barbaaduu",
+        "Minjaala samii irraa babal'ate gaafachuu",
+        "Gaala dubartii dhagaa keessaa ba'uu gaafachuu",
+        "Bulchaan tokko samii akka ilaalu masaraa ijaaruu",
+        "Bishaan badiisaa irraa doonii keessatti fayyuu"
+      ],
+      "answer": "Ergamaa isaanii diduu fi keessummoota isaa rukutuu barbaaduu"
+    },
+    "location": {
+      "label": "Qaama Ijoo",
+      "options": [
+        "Gaala dubaraa dhagaa keessaa baatee jirtu",
+        "Iddoo biqiltuu dacheen liqimsite",
+        "Minjaala samii irraa babal'ate",
+        "Magaalaan tokko dhagaa itti roobeen garagalte",
+        "Doonii lolaa guddaa irra yaaʼu"
+      ],
+      "answer": "Magaalaan tokko dhagaa itti roobee garagalte"
+    },
+    "outcome": {
+      "label": "Bu'aa",
+      "options": [
+        "Isaan fayyanii samii irraa minjaalli kennameef",
+        "Lafaan liqimfame",
+        "Dhohinsi cimaan tokko yeroo aduun baatu isaan qabate",
+        "Gaala dubaraa gaafatanii booda qilleensi bokkaa rukutame",
+        "Halkan torbaaf qilleensa hamaadhaan barbadaa’aniiru"
+      ],
+      "answer": "Dhohinsi cimaan tokko yeroo aduun baatu isaan qabate"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

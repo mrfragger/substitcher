@@ -1,0 +1,61 @@
+{
+  "title": "Apvirtęs miestas saulėtekio metu",
+  "intro": "Jūs sekate bendruomenę, paminėtą Korane – žmones, kurie gavo pasiuntinį ir įspėjimą, bet pasirinko atstūmimą, o ne apmąstymą. Sekite jų istoriją per šešias užuominas – nuo ​​bendro įspėjimo iki paskutinės akimirkos auštant – ir atskleiskite, kas jie buvo.",
+  "clues": [
+    "Mes buvome tauta, kuriai buvo atsiųstas pasiuntinys, bet mes jį atmetėme,",
+    "Mes viešai darėme gėdingus darbus ir buvome dėl jų įspėti",
+    "Mes bandėme užpulti svečius, kurie atėjo į mūsų pasiuntinio namus",
+    "Mūsų akys buvo užmerktos, tačiau mes atkakliai siekėme atmetimo",
+    "Mūsų miestas buvo apverstas ir ant mūsų užkrito akmenų lietus",
+    "Saulėtekio metu mus užklupo galingas sprogimas, palikdamas mus parvirtusius savo būstuose"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Tamudo žmonės",
+        "Luto žmonės",
+        "„Ad“ žmonės",
+        "Madjano žmonės",
+        "Nuh žmonės"
+      ],
+      "answer": "Luto žmonės"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Atmesdamas savo pasiuntinį ir siekdamas užpulti jo svečius",
+        "Prašymas iš dangaus padengto stalo",
+        "Reikalaujant, kad kupranugarė išlįstų iš uolos",
+        "Bokšto statyba, kad valdovas galėtų žvelgti į dangų",
+        "Išgelbėjimas arkoje nuo tvano"
+      ],
+      "answer": "Atmesdamas savo pasiuntinį ir siekdamas užpulti jo svečius"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Iš uolos išnyra kupranugarė",
+        "Sodas, kurį prarijo žemė",
+        "Iš dangaus išklotas stalas",
+        "Miestas apvirto, ant jo byrėjo akmenys",
+        "Arka, plūduriuojanti didžiuliame potvynyje"
+      ],
+      "answer": "Miestas apvirto, ant jo byrėjo akmenys"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Jie buvo išgelbėti ir jiems buvo duotas stalas iš dangaus",
+        "Juos prarijo žemė",
+        "Saulėtekio metu juos užklupo galingas sprogimas",
+        "Juos trenkė žaibas, kai jie pareikalavo kupranugario",
+        "Septynias naktis juos naikino smarkus vėjas"
+      ],
+      "answer": "Saulėtekio metu juos užklupo galingas sprogimas"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

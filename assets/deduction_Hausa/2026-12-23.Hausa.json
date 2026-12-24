@@ -1,0 +1,61 @@
+{
+  "title": "Shaidun da ke kusa da ramukan da ke ƙonewa",
+  "intro": "Ka yi tunanin wani yanayi da aka bayyana a cikin Alƙur'ani inda wata ƙungiya ta zauna a kusa da wuta da suka shirya, tana kallon wata jarabawa mai raɗaɗi da ke faruwa ga masu imani waɗanda suka ƙi barin imaninsu. An la'anci wannan adadi a cikin wahayi saboda abin da aka yi a wannan wurin, kuma cikakkun bayanai da suka biyo baya sun bayyana labarin tsanantawa da aka gani a kusa.",
+  "clues": [
+    "Mu mutane ne a ƙasar da ake adawa da addini.",
+    "Mun haƙa ramuka a cikin ƙasa.",
+    "Mun cika waɗannan ramukan da wuta da mai.",
+    "Mun zauna a kusa da wutar a matsayin shaida.",
+    "Mun ga abin da aka yi wa masu bi waɗanda ba za su juya daga imaninsu ba.",
+    "Mu dai mun ƙi waɗannan muminai ne kawai saboda sun yi imani da Allah Maɗaukakin Sarki, Abin godiya."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wanene Ni?",
+      "options": [
+        "Mutanen Lutu",
+        "Mutanen Samudawa",
+        "Sahabban Madatsar Ruwa",
+        "Mutanen 'Ad",
+        "Mutanen Shuaib"
+      ],
+      "answer": "Sahabban Madatsar Ruwa"
+    },
+    "trial": {
+      "label": "Gwaji/Taron",
+      "options": [
+        "Ana jefa shi cikin rijiya",
+        "Nutsewa cikin ambaliyar ruwa",
+        "Babban kifi ya haɗiye shi",
+        "Ƙona masu imani a cikin ramuka masu cike da wuta",
+        "Ana mayar da shi dutse"
+      ],
+      "answer": "Ƙona masu imani a cikin ramuka masu cike da wuta"
+    },
+    "location": {
+      "label": "Babban Sinadari",
+      "options": [
+        "Rijiya a Masar",
+        "Kogo a cikin dutse",
+        "Raguna cike da wuta",
+        "Cikin babban kifi",
+        "Daji mai ƙonewa"
+      ],
+      "answer": "Raguna cike da wuta"
+    },
+    "outcome": {
+      "label": "Sakamako",
+      "options": [
+        "La'ananne saboda tsananta wa masu bi",
+        "An ba shi mulki",
+        "An tashe shi a matsayin annabi",
+        "An ceto daga nutsewa",
+        "Wani babban kifi ya haɗiye shi"
+      ],
+      "answer": "La'ananne saboda tsananta wa masu bi"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

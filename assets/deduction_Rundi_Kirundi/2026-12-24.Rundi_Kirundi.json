@@ -1,0 +1,61 @@
+{
+  "title": "Igisagara cahindukiye igihe izuba rirashe",
+  "intro": "Uriko urakurikirana umuryango uvugwa muri Korowani, abantu baronse intumwa n’imburi, yamara bahisemwo kwanka aho kwiyumvira. Kurikiza inkuru yabo biciye ku bimenyetso bitandatu, kuva ku ngabisho rusangi gushika ku mwanya wa nyuma wo mu gatondo, maze umenye abo bari.",
+  "clues": [
+    "Twari ubwoko bwatumweko intumwa, turayihinyura .",
+    "Twarakoze ibikorwa vy’agaterasoni mu ruhame kandi twaragabishijwe ku bijanye na vyo .",
+    "Twararondeye gutera abashitsi baza mu nzu y’intumwa yacu .",
+    "Amaso yacu yari yahumye, yamara twagumye mu kwanka kwacu .",
+    "Igisagara cacu caratembagajwe maze imvura y'amabuye iradugwako .",
+    "Igisasu gikomeye caradufashe izuba rirashe, kidusiga dutembagaye mu bibanza twabamwo ."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Jewe ndi nde?",
+      "options": [
+        "Abantu b'i Tamudi .",
+        "Abantu ba Luti .",
+        "Abantu bo muri 'Ad .",
+        "Abantu bo muri Madiyani",
+        "Abantu b'i Nuh"
+      ],
+      "answer": "Abantu ba Luti ."
+    },
+    "trial": {
+      "label": "Igerageza/Ivyabaye",
+      "options": [
+        "Kwanka intumwa yabo no kurondera gutera abashitsi biwe .",
+        "Gusaba ameza apfutse avuye mw'ijuru .",
+        "Gusaba ingamiya y'ingore isohoke mu rutare",
+        "Kubaka umunara kugira ngo umutware ashobore kuraba ijuru .",
+        "Gukizwa mu bwato umwuzure ."
+      ],
+      "answer": "Kwanka intumwa yabo no kurondera gutera abashitsi biwe ."
+    },
+    "location": {
+      "label": "Ikintu nyamukuru",
+      "options": [
+        "Ingamiya y'ingore ivuye mu rutare",
+        "Umurima wamizwe n'isi .",
+        "Imeza yasaguwe ivuye mw'ijuru .",
+        "Igisagara caratembagajwe n'amabuye aragwako .",
+        "Ubwato bureremba ku mwuzure munini ."
+      ],
+      "answer": "Igisagara caratembagajwe n'amabuye aragwako ."
+    },
+    "outcome": {
+      "label": "Ingaruka",
+      "options": [
+        "Barakize bahabwa ameza ava mw'ijuru .",
+        "Baramizwe n'isi + .",
+        "Igisasu gikomeye carabafashe izuba rirashe .",
+        "Baciye bakubitwa n’inkuba bamaze gusaba ingamiya y’ingore .",
+        "Baratikizwa n’umuyaga ukaze amajoro indwi ."
+      ],
+      "answer": "Igisasu gikomeye carabafashe izuba rirashe ."
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

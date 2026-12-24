@@ -1,0 +1,61 @@
+{
+  "title": "Ekibuga Ekimenyese ku Sunrise",
+  "intro": "Olondoola ekitundu ekyogerwako mu Quran, abantu abaafuna omubaka n’okulabulwa, naye ne balonda okugaana okusinga okufumiitiriza. Goberera emboozi yaabwe ng’oyita mu bubonero mukaaga, okuva ku kulabula okwa bulijjo okutuuka ku kaseera akasembayo ku makya, era ozuule kye baali.",
+  "clues": [
+    "Twali bantu abaasindikibwa omubaka, ne tumugaana",
+    "Twakola ebikolwa eby’ensonyi mu lujjudde ne batulabulwa",
+    "Twafuba okukuba abagenyi abajja mu maka g’omubaka waffe",
+    "Amaaso gaffe gaali gazibye amaaso, naye ne tunywerera ku kugaana kwaffe",
+    "Ekibuga kyaffe kyamenyeka era enkuba ey’amayinja n’etutonnya",
+    "Okubwatuka okw’amaanyi kwatukwata ng’enjuba evuddeyo, ne tuleka nga tukyuse mu bifo mwe twabeeranga"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nze Ani?",
+      "options": [
+        "Abantu b’e Thamudi",
+        "Abantu ba Lut",
+        "Abantu ba 'Ad",
+        "Abantu b’e Madyan",
+        "Abantu b’e Nuh"
+      ],
+      "answer": "Abantu ba Lut"
+    },
+    "trial": {
+      "label": "Okugezesebwa/Ekibaddewo",
+      "options": [
+        "Okugaana omubaka waabwe n’okunoonya okukuba abagenyi be",
+        "Okusaba emmeeza eyabunye okuva mu ggulu",
+        "Okusaba engamiya enkazi eve mu lwazi",
+        "Okuzimba omunaala omufuzi asobole okutunuulira eggulu",
+        "Okulokolebwa mu lyato okuva mu mataba"
+      ],
+      "answer": "Okugaana omubaka waabwe n’okunoonya okukuba abagenyi be"
+    },
+    "location": {
+      "label": "Ekintu Ekikulu",
+      "options": [
+        "Engamiya enkazi ng’eva mu lwazi",
+        "Olusuku olumira ensi",
+        "Emmeeza eyabunye okuva mu ggulu",
+        "Ekibuga kyakyuka n’amayinja ne gakitonnyako",
+        "Eryato eryalengejja ku mataba amangi"
+      ],
+      "answer": "Ekibuga kyakyuka n’amayinja ne gakitonnyako"
+    },
+    "outcome": {
+      "label": "Ebivudemu",
+      "options": [
+        "Baalokolebwa ne baweebwa emmeeza okuva mu ggulu",
+        "Baali bamira ensi",
+        "Okubwatuka okw’amaanyi kwabakwata ng’enjuba evuddeyo",
+        "Baakubiddwa okubwatuka kw’enkuba oluvannyuma lw’okusaba engamiya enkazi",
+        "Baasaanyizibwawo empewo ey’amaanyi okumala ekiro musanvu"
+      ],
+      "answer": "Okubwatuka okw’amaanyi kwabakwata ng’enjuba evuddeyo"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

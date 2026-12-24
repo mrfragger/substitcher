@@ -1,0 +1,61 @@
+{
+  "title": "Testes iuxta Fossas Ardentes",
+  "intro": "Finge scaenam in Corano descriptam, ubi coetus circa ignem quem paraverunt sedet, spectans acerbum iudicium credentibus qui fidem suam deserere recusant. Hic persona in revelatione maledicta est propter ea quae in illo loco facta sunt, et singula quae sequuntur historiam persecutionis prope visae revelant.",
+  "clues": [
+    "Populus eramus in terra ubi fides adversabatur.",
+    "Foveas in terra fodimus.",
+    "Foveas illas igne et combustibili implevimus.",
+    "Circa ignem testes sedimus.",
+    "Vidimus quae fiebant fidelibus qui a fide sua averti non volebant.",
+    "Illi credentes a nobis odio habebantur solum quia in Allah, Omnipotentem, Laudabilem, crediderunt."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Populus Lut",
+        "Populus Thamud",
+        "Socii Fossae",
+        "Populus 'Ad",
+        "Populus Shuaybensis"
+      ],
+      "answer": "Socii Fossae"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "In puteum coniectus",
+        "In diluvio submersus",
+        "Ab magno pisce deglutitus",
+        "Fideles ardentes in foveis ignibus plenis",
+        "In lapidem mutatus"
+      ],
+      "answer": "Fideles ardentes in foveis ignibus plenis"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Puteus in Aegypto",
+        "Spelunca in monte",
+        "Fossae igne repletae",
+        "Venter piscis magni",
+        "Rubus ardens"
+      ],
+      "answer": "Fossae igne repletae"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "Maledictus ob persecutionem fidelium",
+        "Datum regno",
+        "Erectus ut propheta",
+        "Servatus a submersione",
+        "A magno pisce deglutitus"
+      ],
+      "answer": "Maledictus ob persecutionem fidelium"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Bandar Terbalik Ketika Matahari Terbit",
+  "intro": "Anda sedang menjejaki sebuah komuniti yang disebut dalam al-Quran, sebuah kaum yang menerima utusan dan amaran, namun memilih penolakan daripada refleksi. Ikuti kisah mereka melalui enam petunjuk, daripada amaran umum hingga saat terakhir subuh, dan bongkar siapa mereka.",
+  "clues": [
+    "Kami adalah kaum yang diutus kepada mereka seorang rasul, lalu kami mendustakannya",
+    "Kami melakukan perbuatan keji di khalayak ramai dan telah diberi amaran terhadapnya",
+    "Kami cuba menyerang tetamu yang datang ke rumah utusan kami",
+    "Mata kami buta, namun kami tetap menolak",
+    "Bandar kami telah terbalik dan hujan batu telah menimpa kami",
+    "Satu letupan kuat melanda kami ketika matahari terbit, menyebabkan kami terbalik di tempat tinggal kami"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Siapakah Saya?",
+      "options": [
+        "Kaum Tsamud",
+        "Kaum Luth",
+        "Kaum 'Ad",
+        "Orang Madyan",
+        "Kaum Nabi Nuh"
+      ],
+      "answer": "Kaum Luth"
+    },
+    "trial": {
+      "label": "Percubaan/Acara",
+      "options": [
+        "Menolak utusan mereka dan cuba menyerang tetamunya",
+        "Meminta meja yang terbentang dari syurga",
+        "Menuntut unta betina keluar dari batu",
+        "Membina menara supaya pemerintah dapat melihat ke langit",
+        "Diselamatkan di dalam bahtera daripada banjir"
+      ],
+      "answer": "Menolak utusan mereka dan cuba menyerang tetamunya"
+    },
+    "location": {
+      "label": "Elemen Utama",
+      "options": [
+        "Seekor unta betina muncul dari batu",
+        "Sebuah taman yang ditelan bumi",
+        "Sebuah meja yang terbentang dari syurga",
+        "Sebuah bandar terbalik dengan batu-batu menghujaninya",
+        "Sebuah bahtera terapung di atas banjir besar"
+      ],
+      "answer": "Sebuah bandar terbalik dengan batu-batu menghujaninya"
+    },
+    "outcome": {
+      "label": "Hasilnya",
+      "options": [
+        "Mereka diselamatkan dan diberi hidangan dari syurga",
+        "Mereka ditelan bumi",
+        "Satu letupan kuat menyambar mereka ketika matahari terbit",
+        "Mereka disambar petir setelah meminta seekor unta betina",
+        "Mereka musnah akibat angin kencang selama tujuh malam"
+      ],
+      "answer": "Satu letupan kuat menyambar mereka ketika matahari terbit"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

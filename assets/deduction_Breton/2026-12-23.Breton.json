@@ -1,0 +1,61 @@
+{
+  "title": "An Testoù e-kichen ar poulloù-tan",
+  "intro": "Soñjit en ur skeudenn deskrivet er C'horan ma vez azezet ur strollad tro-dro d'un tan o deus prientet, o sellet ouzh ur prosez poanius o c'hoarvezout evit ar gredennerien a nac'h dilezel o feiz. Milliget eo ar skeudenn-se en diskuliadur evit ar pezh a oa bet graet el lec'h-se, hag ar munudoù da heul a ziskouez un istor heskinerezh bet gwelet a-dost.",
+  "clues": [
+    "Ur bobl e oamp en ur vro ma oa enebet ouzh ar feiz.",
+    "Toullañ a reomp toulloù en douar.",
+    "Leuniet hon eus ar poulloù-se gant tan ha trelosk.",
+    "Azezet omp tro-dro d'an tan evel testoù.",
+    "Gwelet hon eus ar pezh a veze graet d'ar feizidi na felle ket dezho distreiñ diouzh o feiz.",
+    "Kasaet e oa bet ar gredennerien-se ganeomp nemet abalamour ma kredent en Allah, an Hollc'halloudek, ar Meuleudi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Piv on-me ?",
+      "options": [
+        "Pobl Lut",
+        "Pobl Thamud",
+        "Kompagnuned ar Foz",
+        "Tud 'Ad",
+        "Pobl Shuayb"
+      ],
+      "answer": "Kompagnuned ar Foz"
+    },
+    "trial": {
+      "label": "Prouenn/Darvoud",
+      "options": [
+        "Bezañ taolet en ur puñs",
+        "Bezañ beuzet en ul liñvadenn",
+        "Bezañ lonket gant ur pesk bras",
+        "Deviñ ar gredennerien e poulloù leun a dan",
+        "Bezañ troet e maen"
+      ],
+      "answer": "Deviñ ar gredennerien e poulloù leun a dan"
+    },
+    "location": {
+      "label": "Elfenn bennañ",
+      "options": [
+        "Ur puñs en Egipt",
+        "Ur c'hev en ur menez",
+        "Toulloù leun a dan",
+        "Kof ur pesk bras",
+        "Ur vodenn o teviñ"
+      ],
+      "answer": "Toulloù leun a dan"
+    },
+    "outcome": {
+      "label": "Disoc'h",
+      "options": [
+        "Milliget evit bezañ heskinet ar feizidi",
+        "Roet eur rouantelezh",
+        "Savet evel profed",
+        "Saveteet diouzh ar beuziñ",
+        "Lonket gant ur pesk bras"
+      ],
+      "answer": "Milliget evit bezañ heskinet ar feizidi"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

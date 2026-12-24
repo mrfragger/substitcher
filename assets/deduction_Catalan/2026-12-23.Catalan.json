@@ -1,0 +1,61 @@
+{
+  "title": "Els testimonis al costat dels pous ardents",
+  "intro": "Imagineu una escena descrita a l'Alcorà on un grup seu al voltant d'un foc que han preparat, observant com es desenvolupa una prova dolorosa per als creients que es neguen a abandonar la seva fe. Aquesta figura està maleïda en la revelació pel que es va fer en aquell lloc, i els detalls que segueixen revelen una història de persecució presenciada de prop.",
+  "clues": [
+    "Érem un poble en una terra on la fe s'oposava.",
+    "Vam cavar clots a la terra.",
+    "Vam omplir aquells pous amb foc i combustible.",
+    "Vam seure al voltant del foc com a testimonis.",
+    "Vam veure el que es va fer als creients que no es van apartar de la seva fe.",
+    "Aquells creients eren odiats per nosaltres només perquè creien en Al·là, el Totpoderós, el Digne de Lloança."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui sóc jo?",
+      "options": [
+        "La gent de Lut",
+        "La gent de Thamud",
+        "Els companys de la trinxera",
+        "La gent d'Ad",
+        "El poble de Shuayb"
+      ],
+      "answer": "Els companys de la trinxera"
+    },
+    "trial": {
+      "label": "Prova/Esdeveniment",
+      "options": [
+        "Ser llançat a un pou",
+        "Ofegar-se en una inundació",
+        "Ser engolit per un gran peix",
+        "Creients cremant en pous plens de foc",
+        "Convertir-se en pedra"
+      ],
+      "answer": "Creients cremant en pous plens de foc"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Un pou a Egipte",
+        "Una cova en una muntanya",
+        "Pous plens de foc",
+        "El ventre d'un gran peix",
+        "Un arbust ardent"
+      ],
+      "answer": "Pous plens de foc"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Maleït per perseguir els creients",
+        "Donat un regne",
+        "Exaltat com a profeta",
+        "Salvat d'ofegar-se",
+        "Engolit per un gran peix"
+      ],
+      "answer": "Maleït per perseguir els creients"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Idolobha Eligumbuqelwe E-Sunrise",
+  "intro": "Ulandela umphakathi okukhulunywe ngawo kwiQuran, abantu abathole isithunywa kanye nesixwayiso, kodwa bakhetha ukwenqatshwa kunokuzindla. Landela indaba yabo ngezinkomba eziyisithupha, kusukela esixwayisweni esijwayelekile kuya emzuzu wokugcina ekuseni, bese uthola ukuthi bangobani.",
+  "clues": [
+    "Sasingabantu abathunyelwa isithunywa kubo, futhi samlahla",
+    "Senze izenzo ezihlazisayo esidlangalaleni futhi saxwayiswa ngazo",
+    "Sifune ukuhlasela izivakashi ezifike ekhaya lesithunywa sethu",
+    "Amehlo ethu ayephuphuthekile, kodwa saqhubeka nokulahlwa kwethu",
+    "Idolobha lethu lagumbuqelwa futhi imvula yamatshe yasithela phezu kwethu",
+    "Ukuqhuma okukhulu kwasibamba ekuphumeni kwelanga, kwasishiya sigumbuqelwe ezindlini zethu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ngingubani mina?",
+      "options": [
+        "Abantu baseThamud",
+        "Abantu bakaLut",
+        "Abantu be-'Ad",
+        "Abantu baseMadyan",
+        "Abantu baseNuh"
+      ],
+      "answer": "Abantu bakaLut"
+    },
+    "trial": {
+      "label": "Isivivinyo/Umcimbi",
+      "options": [
+        "Ukwenqaba isithunywa sabo nokufuna ukuhlasela izivakashi zakhe",
+        "Ukucela itafula elibekwe ezulwini",
+        "Ukufuna ikamela lensikazi liphume edwaleni",
+        "Ukwakha umbhoshongo ukuze umbusi akwazi ukubuka amazulu",
+        "Ukusindiswa emkhunjini esikhukhuleni"
+      ],
+      "answer": "Ukwenqaba isithunywa sabo nokufuna ukuhlasela izivakashi zakhe"
+    },
+    "location": {
+      "label": "Isici Esiyinhloko",
+      "options": [
+        "Ikamela lensikazi liphuma edwaleni",
+        "Insimu egwinywe umhlaba",
+        "Itafula elibekwe ezulwini",
+        "Umuzi ugumbuqelwe ngamatshe awela phezu kwawo",
+        "Umkhumbi untanta phezu kukazamcolo omkhulu"
+      ],
+      "answer": "Umuzi ugumbuqelwe ngamatshe awela phezu kwawo"
+    },
+    "outcome": {
+      "label": "Umphumela",
+      "options": [
+        "Basindiswa futhi banikwa itafula elivela ezulwini",
+        "Bagwinywa umhlaba",
+        "Ukuqhuma okukhulu kwababamba ekuphumeni kwelanga",
+        "Bashaywa yizulu ngemuva kokufuna ikamela lensikazi",
+        "Babhujiswa umoya onamandla ubusuku obuyisikhombisa"
+      ],
+      "answer": "Ukuqhuma okukhulu kwababamba ekuphumeni kwelanga"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

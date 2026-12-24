@@ -1,0 +1,61 @@
+{
+  "title": "Ìlú tí ó yípadà ní Ìlà Oòrùn",
+  "intro": "O n tọpa àwùjọ kan tí a mẹ́nu kàn nínú Al-Quran, àwọn ènìyàn tí wọ́n gba ìránṣẹ́ àti ìkìlọ̀, ṣùgbọ́n tí wọ́n yan ìkọ̀sílẹ̀ dípò ìrònú. Tẹ̀lé ìtàn wọn nípasẹ̀ àmì mẹ́fà, láti ìkìlọ̀ gbogbogbòò sí àkókò ìkẹyìn ní òwúrọ̀, kí o sì ṣàwárí ẹni tí wọ́n jẹ́.",
+  "clues": [
+    "A jẹ́ ènìyàn kan tí a rán ìránṣẹ́ sí, a sì kọ̀ ọ́ sílẹ̀,",
+    "A ṣe àwọn ìwà ìtìjú ní gbangba, wọ́n sì kìlọ̀ fún wa nípa wọn",
+    "A gbìyànjú láti kọlu àwọn àlejò tí wọ́n wá sí ilé ìránṣẹ́ wa.",
+    "Ojú wa fọ́, síbẹ̀ a tẹpẹlẹ mọ́ ìkọ̀sílẹ̀ wa",
+    "Ìlú wa wó lulẹ̀, òjò òkúta sì rọ̀ sí wa lórí",
+    "Afẹ́fẹ́ ńlá kan gbá wa ní àsìkò tí oòrùn ń yọ, ó sì mú wa wó lulẹ̀ ní ilé wa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Àwọn ará Thamuud",
+        "Àwọn ènìyàn Lúùtù",
+        "Àwọn ènìyàn 'Ad",
+        "Àwọn ènìyàn Madyan",
+        "Àwọn ènìyàn Nóà"
+      ],
+      "answer": "Àwọn ènìyàn Lúùtù"
+    },
+    "trial": {
+      "label": "Ìdánwò/Ìṣẹ̀lẹ̀",
+      "options": [
+        "Kíkọ̀ ìránṣẹ́ wọn sílẹ̀, wọ́n sì ń wá ọ̀nà láti fipá kọlu àwọn àlejò rẹ̀",
+        "Bíbéèrè fún tábìlì láti ọ̀run",
+        "Wọ́n ń béèrè pé kí abo ràkúnmí jáde láti inú àpáta",
+        "Kíkọ́ ilé gogoro kan kí alákòóso lè wo ojú ọ̀run",
+        "Ìgbàlà nínú ọkọ̀ ojú omi láti inú ìkún omi"
+      ],
+      "answer": "Kíkọ̀ ìránṣẹ́ wọn sílẹ̀, wọ́n sì ń wá ọ̀nà láti fipá kọlu àwọn àlejò rẹ̀"
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Abo ràkúnmí kan tó ń jáde láti inú àpáta",
+        "Ọgbà kan tí ilẹ̀ gbé mì",
+        "Tábìlì kan tí a tẹ́ sílẹ̀ láti ọ̀run",
+        "Ìlú kan wó lulẹ̀ pẹ̀lú òkúta tí òjò rọ̀ lé lórí rẹ̀",
+        "Ọkọ̀ ojú omi kan tó ń léfòó lórí ìkún omi ńlá"
+      ],
+      "answer": "Ìlú kan wó lulẹ̀ pẹ̀lú òkúta tí òjò rọ̀ lé lórí rẹ̀"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "Wọ́n gbà wọ́n là, wọ́n sì fún wọn ní tábìlì láti ọ̀run",
+        "Ayé gbé wọn mì",
+        "Ariwo nla kan gbá wọn mú ní àsìkò tí oòrùn ń yọ",
+        "Ààrá ààrá gbá wọn lẹ́yìn tí wọ́n béèrè fún abo ràkúnmí",
+        "Afẹ́fẹ́ líle kan pa wọ́n run fún òru méje"
+      ],
+      "answer": "Ariwo nla kan gbá wọn mú ní àsìkò tí oòrùn ń yọ"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

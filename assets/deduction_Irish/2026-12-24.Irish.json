@@ -1,0 +1,61 @@
+{
+  "title": "An Chathair Bunaithe ag Éirí na Gréine",
+  "intro": "Tá tú ag rianú pobail a luaitear sa Chorán, pobal a fuair teachtaire agus rabhadh, ach a roghnaigh diúltú thar machnamh. Lean a scéal trí shé leid, ó rabhadh ginearálta go dtí nóiméad deiridh ag breacadh an lae, agus faigh amach cé hiad.",
+  "clues": [
+    "Ba phobal muid ar cuireadh teachtaire chucu, agus dhiúltaíomar dó",
+    "Rinneamar gníomhartha náireacha go poiblí agus tugadh rabhadh dúinn ina gcoinne.",
+    "D’iarramar ionsaí a dhéanamh ar na haíonna a tháinig chuig teach ár dteachtaire",
+    "Bhí ár súile dallta, ach leanamar orainn ag diúltú.",
+    "Cuireadh ár gcathair bun os cionn agus thit báisteach chloch orainn.",
+    "Rug pléasc mór orainn ag éirí na gréine, ag fágáil sinn bun os cionn inár dtithe cónaithe"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Muintir Thamud",
+        "Muintir Lut",
+        "Muintir 'Ad",
+        "Muintir Madyan",
+        "Muintir Nuh"
+      ],
+      "answer": "Muintir Lut"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Ag diúltú dá dteachtaire agus ag iarraidh ionsaí a dhéanamh ar a aíonna",
+        "Ag iarraidh boird atá leagtha amach ó neamh",
+        "Ag éileamh ar chamall baineann teacht amach as an gcarraig",
+        "Ag tógáil túir ionas go bhféadfadh rialóir breathnú ar na flaithis",
+        "A bheith sábháilte in áirc ó thuile"
+      ],
+      "answer": "Ag diúltú dá dteachtaire agus ag iarraidh ionsaí a dhéanamh ar a aíonna"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "Camall baineann ag teacht amach as an gcarraig",
+        "Gairdín a shlogtar ag an talamh",
+        "Tábla scaipthe ó neamh",
+        "Cathair bun os cionn agus clocha ag cur báistí uirthi",
+        "Áirc ag snámh ar thuile mhór"
+      ],
+      "answer": "Cathair bun os cionn agus clocha ag cur báistí uirthi"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Sábháladh iad agus tugadh bord dóibh ó neamh.",
+        "Slogadh iad ag an talamh",
+        "Rug pléasc mór orthu ag éirí na gréine",
+        "Bhuail tintreach iad tar éis dóibh camall baineann a éileamh.",
+        "Scriosadh iad le gaoth fhoréigneach ar feadh seacht n-oíche"
+      ],
+      "answer": "Rug pléasc mór orthu ag éirí na gréine"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

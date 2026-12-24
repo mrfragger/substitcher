@@ -1,0 +1,61 @@
+{
+  "title": "Zvapupu Zviri Parutivi Pemakomba Anopfuta",
+  "intro": "Fungidzira chiitiko chinotsanangurwa muKorani apo boka revanhu rakagara rakakomberedza moto wavakagadzirira, vachitarisa muedzo unorwadza uchiitika kune vatendi vanoramba kusiya kutenda kwavo. Munhu uyu akatukwa mukuratidzwa kwezvakaitwa panzvimbo iyoyo, uye ruzivo runotevera runoratidza nyaya yekutambudzwa yakaonekwa pedyo.",
+  "clues": [
+    "Taiva vanhu munyika yaipikiswa nekutenda.",
+    "Takachera makomba muvhu.",
+    "Takazadza makomba iwayo nemoto nemafuta.",
+    "Takagara takatenderedza moto sezvapupu.",
+    "Takaona zvakaitwa kuvatendi vasingade kusiya kutenda kwavo.",
+    "Vatendi ivavo takavavenga nekuti vaitenda muna Allah, Wemasimbaose, Anofanira Kurumbidzwa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Vanhu veLut",
+        "Vanhu veThamud",
+        "Shamwari dzeMugero",
+        "Vanhu ve'Ad",
+        "Vanhu veShuayb"
+      ],
+      "answer": "Shamwari dzeMugero"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Kukandwa mutsime",
+        "Kunyudzwa mumafashamo",
+        "Kumedzwa nehove huru",
+        "Kupisa vatendi mumakomba azere nemoto",
+        "Kushandurwa kuita dombo"
+      ],
+      "answer": "Kupisa vatendi mumakomba azere nemoto"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Tsime muIjipita",
+        "Bako riri mugomo",
+        "Makomba azere nemoto",
+        "Dumbu rehove huru",
+        "Gwenzi rinopfuta"
+      ],
+      "answer": "Makomba azere nemoto"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Vakatukwa nekuda kwekutambudza vatendi",
+        "Kupiwa umambo",
+        "Akamutswa semuprofita",
+        "Kuponeswa kubva mukunyura",
+        "Yakamedzwa nehove huru"
+      ],
+      "answer": "Vakatukwa nekuda kwekutambudza vatendi"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

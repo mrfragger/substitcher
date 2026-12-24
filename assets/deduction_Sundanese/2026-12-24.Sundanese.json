@@ -1,0 +1,61 @@
+{
+  "title": "Kota Nu Rubuh Nalika Panonpoé Tilelep",
+  "intro": "Anjeun nuju nyusur hiji komunitas anu disebutkeun dina Al-Quran, hiji kaum anu nampi utusan sareng peringatan, tapi milih ditolak tibatan merenung. Turutan caritana ngalangkungan genep petunjuk, ti ​​peringatan umum dugi ka momen terakhir nalika subuh, sareng ungkap saha aranjeunna.",
+  "clues": [
+    "Kami teh hiji kaum anu diutus ka anjeunna hiji utusan, terus kami nolak anjeunna",
+    "Kami ngalakukeun kalakuan anu ngérakeun di tempat umum sareng parantos diperingatkan ngeunaan éta",
+    "Kami narékahan pikeun nyerang tamu anu sumping ka bumi utusan kami",
+    "Panon urang lolong, tapi urang tetep nolak",
+    "Kota urang digulingkeun sareng hujan batu murag ka urang",
+    "Hiji ledakan anu kuat ngagebug kami nalika subuh, ngajantenkeun kami tibalik di bumi kami"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Saha Abdi?",
+      "options": [
+        "Kaom Tsamud",
+        "Kaom Luth",
+        "Kaom 'Ad",
+        "Urang Madyan",
+        "Kaum Nabi Nuh"
+      ],
+      "answer": "Kaom Luth"
+    },
+    "trial": {
+      "label": "Uji Coba/Acara",
+      "options": [
+        "Nolak utusanana sareng hoyong nyerang tamu-tamuna",
+        "Nyuhunkeun méja anu disayagikeun ti sawarga",
+        "Ngajurung onta bikang kaluar tina batu",
+        "Ngawangun munara supaya pamingpin bisa ningali ka langit",
+        "Disalametkeun dina bahtera tina banjir"
+      ],
+      "answer": "Nolak utusanana sareng hoyong nyerang tamu-tamuna"
+    },
+    "location": {
+      "label": "Unsur konci",
+      "options": [
+        "Onta bikang kaluar tina batu",
+        "Kebon anu dikurebkeun ku bumi",
+        "Méja anu dibentang ti sawarga",
+        "Kota nu ditinggang ku batu nu ngagebrét",
+        "Bahtera nu ngambang dina banjir gede"
+      ],
+      "answer": "Kota nu ditinggang ku batu nu ngagebrét"
+    },
+    "outcome": {
+      "label": "Hasil",
+      "options": [
+        "Aranjeunna disalametkeun sareng dipasihan méja ti sawarga",
+        "Aranjeunna ditelan ku bumi",
+        "Hiji ledakan anu kuat ngarebut aranjeunna nalika subuh",
+        "Aranjeunna disamber halilintar saatos nungtut onta bikang",
+        "Aranjeunna ancur ku angin anu tarik salami tujuh peuting"
+      ],
+      "answer": "Hiji ledakan anu kuat ngarebut aranjeunna nalika subuh"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

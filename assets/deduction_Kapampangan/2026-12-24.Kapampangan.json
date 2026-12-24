@@ -1,0 +1,61 @@
+{
+  "title": "Ing Mebaldug a Lakanbalen keng Aldo",
+  "intro": "Tutukyan me ing metung a komunidad a mebanggit keng Quran, metung a tau na tinanggap metung a tubud ampo metung a babala, pero pinili da ing pamagtakwil kesa keng pamag-isip. Tukian me ing karelang istorya kapamilatan da reng anam a clue, manibat king metung a pangkabilugan a babala angga king metung a tauling penandit king abak, at abalu mu nung ninu la.",
+  "clues": [
+    "Metung kaming balen nung nu mitubud ing metung a tubud, at tinanggi mi ya",
+    "Dinapat kaming makarine a dapat king publiku at mibabala kami laban kareti",
+    "Sinubukan ming sakupan ding bisitang dinatang king bale ning kekaming tubud",
+    "mebulag la reng mata mi, pero menatili kami keng kekaming pamagtaksil",
+    "Mebaldug ya ing kekaming siudad at menabu kekami ing uran a batu",
+    "Metung a masikan a sabog ing menabu kekami keng sinlag ning aldo, at likuan na kaming makabaldug keng kekaming tuknangan"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ninu Aku?",
+      "options": [
+        "Ding tau ning Thamud",
+        "Ding Balen ning Lut",
+        "Ding Tau ning 'Ad",
+        "Ding Tau ning Madyan",
+        "Ding Tau ning Nuh"
+      ],
+      "answer": "Ding Balen ning Lut"
+    },
+    "trial": {
+      "label": "Trial/Event",
+      "options": [
+        "Tatanggian da ing karelang tubud at pagnasan dang sakupan ding bisita na",
+        "Manyawad yang lamesa a makalat ibat banua",
+        "Manyawad yang babaing kamelyu a lumual ibat keng batu",
+        "Patalakad yang tore para akit ne ning metung a pekapun ing banua",
+        "Ing pamagligtas king metung a daung ibat king albug"
+      ],
+      "answer": "Tatanggian da ing karelang tubud at pagnasan dang sakupan ding bisita na"
+    },
+    "location": {
+      "label": "Key Element",
+      "options": [
+        "metung a babaing kamelyu a lulual keng batu",
+        "Metung a hardin a linasun ning gabun",
+        "Metung a lamesa a makalat ibat banua",
+        "Metung a siudad a mibagsak uli da ring batu a uran babo na",
+        "Metung a daung a lulutang king maragul a albug"
+      ],
+      "answer": "Metung a siudad a mibagsak uli da ring batu a uran babo na"
+    },
+    "outcome": {
+      "label": "Kelabasan",
+      "options": [
+        "Miligtas la at midinan lang lamesa ibat banua",
+        "Melaklak la king gabun",
+        "Metung a masikan a sabog ing sinakup karela inyang sinlag ya ing aldo",
+        "menabu la keng duldul kaybat dang inawad ing babaing kamelyu",
+        "Linisak la king masikan a angin kilub ding pitung bengi"
+      ],
+      "answer": "Metung a masikan a sabog ing sinakup karela inyang sinlag ya ing aldo"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

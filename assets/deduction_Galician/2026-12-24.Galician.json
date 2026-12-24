@@ -1,0 +1,61 @@
+{
+  "title": "A cidade volcada ao amencer",
+  "intro": "Estás a rastrexar unha comunidade mencionada no Corán, un pobo que recibiu un mensaxeiro e unha advertencia, pero que elixiu o rexeitamento en lugar da reflexión. Segue a súa historia a través de seis pistas, desde unha advertencia xeral ata un momento final ao amencer, e descubre quen eran.",
+  "clues": [
+    "Eramos un pobo ao que se lle enviou un mensaxeiro, e rexeitamolo",
+    "Cometemos actos vergoñentos en público e fomos advertidos contra eles",
+    "Tentamos agredir os hóspedes que viñeron á casa do noso mensaxeiro",
+    "Os nosos ollos estaban cegos, pero persistimos no noso rexeitamento",
+    "A nosa cidade foi destruída e unha choiva de pedras caeu sobre nós",
+    "Unha forte explosión agarrounos ao amencer, deixándonos tirados nas nosas casas"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quen son eu?",
+      "options": [
+        "A xente de Thamud",
+        "A xente de Lut",
+        "A xente de 'Ad",
+        "A xente de Madyan",
+        "A xente de Nuh"
+      ],
+      "answer": "A xente de Lut"
+    },
+    "trial": {
+      "label": "Proba/Evento",
+      "options": [
+        "Rexeitando o seu mensaxeiro e buscando agredir os seus convidados",
+        "Pedindo unha mesa feita dende o ceo",
+        "Esixindo que unha cameloa saia da rocha",
+        "Construíndo unha torre para que un gobernante puidese mirar o ceo",
+        "Ser salvado nunha arca dun diluvio"
+      ],
+      "answer": "Rexeitando o seu mensaxeiro e buscando agredir os seus convidados"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "Unha cameloa saíndo dunha rocha",
+        "Un xardín tragado pola terra",
+        "Unha mesa posta dende o ceo",
+        "Unha cidade derrubada con pedras chovendo sobre ela",
+        "Unha arca flotando sobre unha gran inundación"
+      ],
+      "answer": "Unha cidade derrubada con pedras chovendo sobre ela"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Foron salvados e déuselles unha mesa do ceo",
+        "Foron tragados pola terra",
+        "Unha forte explosión colleunos ao amencer",
+        "Foron alcanzados por un raio despois de esixir unha cameloa",
+        "Foron destruídos por un vento violento durante sete noites"
+      ],
+      "answer": "Unha forte explosión colleunos ao amencer"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

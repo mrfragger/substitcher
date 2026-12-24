@@ -1,0 +1,61 @@
+{
+  "title": "Basupi ba ba Fa thoko ga Dikhuti Tse di Tukang",
+  "intro": "Akanya fela pono e e tlhalosiwang mo Quran e mo go yone setlhopha sengwe se ntseng go dikologa molelo o ba o baakantseng, se lebile tsheko e e botlhoko e diragala mo badumeding ba ba ganang go tlogela tumelo ya bone. Palo e no e hutsitswe mo tshenolong ka ntlha ya se se dirilweng mo lefelong leo, mme dintlha tse di latelang di senola kgang ya pogiso e e bonweng gaufi.",
+  "clues": [
+    "Re ne re le batho ba ba neng ba le mo lefatsheng le tumelo e neng e ganediwa mo go lone.",
+    "Re ne ra epa mesima mo mmung.",
+    "Re ne ra tlatsa mesima eo ka molelo le lookwane.",
+    "Re ne ra nna go dikologa molelo re le basupi.",
+    "Re bone se se neng se dirwa mo badumeding ba ba neng ba se kitla ba tlogela tumelo ya bone.",
+    "Badumedi bao ba ne ba tlhoilwe ke rona fela ka gonne ba ne ba dumela mo go Allah, Mothatayotlhe, Mopako."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Batho ba Lute",
+        "Batho ba Thamude",
+        "Batsala ba Mosele",
+        "Batho ba 'Ad",
+        "Batho ba Shuayb"
+      ],
+      "answer": "Batsala ba Mosele"
+    },
+    "trial": {
+      "label": "Teko/Tiragalo",
+      "options": [
+        "Go latlhelwa mo sedibeng",
+        "Go nwelwa ke morwalela",
+        "Go mediwa ke tlhapi e kgolo",
+        "Go fisa badumedi mo dikhuting tse di tletseng molelo",
+        "Go fetolwa go nna letlapa"
+      ],
+      "answer": "Go fisa badumedi mo dikhuting tse di tletseng molelo"
+    },
+    "location": {
+      "label": "Elemente ya Botlhokwa",
+      "options": [
+        "Sediba kwa Egepeto",
+        "Logaga mo thabeng",
+        "Dikhuti tse di tletseng molelo",
+        "Mpa ya tlhapi e kgolo",
+        "Setlhatshana se se tukang"
+      ],
+      "answer": "Dikhuti tse di tletseng molelo"
+    },
+    "outcome": {
+      "label": "Botso",
+      "options": [
+        "O hutsitswe ka ntlha ya go bogisa badumedi",
+        "A filwe bogosi",
+        "Go tsositswe go nna moporofeti",
+        "O pholositswe gore a se ka a nwela",
+        "E meditswe ke tlhapi e kgolo"
+      ],
+      "answer": "O hutsitswe ka ntlha ya go bogisa badumedi"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

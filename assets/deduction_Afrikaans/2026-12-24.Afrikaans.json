@@ -1,0 +1,61 @@
+{
+  "title": "Die Omgekeerde Stad by Sonsopkoms",
+  "intro": "Jy volg 'n gemeenskap wat in die Koran genoem word, 'n volk wat 'n boodskapper en 'n waarskuwing ontvang het, maar verwerping bo besinning gekies het. Volg hul storie deur ses leidrade, van 'n algemene waarskuwing tot 'n laaste oomblik met dagbreek, en ontdek wie hulle was.",
+  "clues": [
+    "Ons was 'n volk aan wie 'n boodskapper gestuur is, en ons het hom verwerp",
+    "Ons het skandelike dade in die openbaar gepleeg en is daarteen gewaarsku",
+    "Ons het probeer om die gaste wat na ons boodskapper se huis gekom het, aan te val.",
+    "Ons oë was verblind, maar ons het volhard in ons verwerping",
+    "Ons stad is omvergewerp en 'n reën van klippe het op ons geval",
+    "'n Magtige windvlaag het ons met sonsopkoms getref en ons omgekeer in ons wonings gelaat"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wie is ek?",
+      "options": [
+        "Die mense van Thamud",
+        "Die mense van Lut",
+        "Die mense van 'Ad",
+        "Die mense van Madyan",
+        "Die mense van Nuh"
+      ],
+      "answer": "Die mense van Lut"
+    },
+    "trial": {
+      "label": "Proefneming/Gebeurtenis",
+      "options": [
+        "Verwerp hul boodskapper en probeer sy gaste aanval",
+        "Vra vir 'n tafel uit die hemel",
+        "Eis dat 'n kameelwyfie uit die rots te voorskyn kom",
+        "Die bou van 'n toring sodat 'n heerser na die hemel kon kyk",
+        "Om in 'n ark van 'n vloed gered te word"
+      ],
+      "answer": "Verwerp hul boodskapper en probeer sy gaste aanval"
+    },
+    "location": {
+      "label": "Sleutelelement",
+      "options": [
+        "'n Kameelwyfie wat uit die rots te voorskyn kom",
+        "'n Tuin wat deur die aarde ingesluk word",
+        "'n Tafel uit die hemel gedek",
+        "'n Stad omgekeer met klippe wat daarop reën",
+        "'n Ark wat op 'n groot vloed dryf"
+      ],
+      "answer": "'n Stad omgekeer met klippe wat daarop reën"
+    },
+    "outcome": {
+      "label": "Uitkoms",
+      "options": [
+        "Hulle is gered en het 'n tafel uit die hemel gekry",
+        "Hulle is deur die aarde ingesluk",
+        "'n Magtige vlaag het hulle met sonsopkoms getref",
+        "Hulle is deur 'n weerligstraal getref nadat hulle 'n kameelwyfie geëis het",
+        "Hulle is sewe nagte lank deur 'n hewige wind vernietig"
+      ],
+      "answer": "'n Magtige vlaag het hulle met sonsopkoms getref"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Déi ëmgekippte Stad bei Sonnenopgang",
+  "intro": "Dir verfollegt eng Communautéit, déi am Koran ernimmt gëtt, e Vollek, dat e Bote an eng Warnung krut, awer d'Ofleenung iwwer d'Reflexioun gewielt huet. Verfollegt hir Geschicht duerch sechs Hiweiser, vun enger allgemenger Warnung bis zu engem leschte Moment um Sonnenopgang, a fannt eraus, wien si waren.",
+  "clues": [
+    "Mir waren e Vollek, zu deem e Bote geschéckt gouf, a mir hunn hien ofgeleent",
+    "Mir hunn ëffentlech schändlech Dote begaangen a goufe virun hinne gewarnt.",
+    "Mir wollten d'Gäscht ugräifen, déi bei eisen Messenger komm sinn.",
+    "Eis Aen ware blann, awer mir hunn eis Ofleenung weidergefouert",
+    "Eis Stad gouf ëmgekéiert an e Reen vu Steng ass op eis gefall",
+    "E mächtege Wandstouss huet eis bei Sonnenopgang erwëscht an eis an eise Wunnengen ëmgekippt."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "D'Leit vun Thamud",
+        "D'Leit vu Lut",
+        "D'Leit vun 'Ad",
+        "D'Leit vu Madyan",
+        "D'Leit vun Nuh"
+      ],
+      "answer": "D'Leit vu Lut"
+    },
+    "trial": {
+      "label": "Prozess/Evenement",
+      "options": [
+        "Hire Messenger ofleenen a probéieren seng Gäscht unzegräifen",
+        "Frot no engem Dësch aus dem Himmel",
+        "Fuerdert, datt e Kamel aus dem Fiels erauskënnt",
+        "En Tuerm bauen, fir datt e Herrscher an den Himmel kucke kéint",
+        "Gerett ginn an enger Ark virun enger Iwwerschwemmung"
+      ],
+      "answer": "Hire Messenger ofleenen a probéieren seng Gäscht unzegräifen"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "E Kamel, dat aus dem Fiels erauskënnt",
+        "E Gaart, dee vun der Äerd verschléckt gëtt",
+        "En Dësch aus dem Himmel gedeckt",
+        "Eng Stad, déi iwwerstuerzt ass, mat Steng, déi drop gereent hunn",
+        "Eng Ark, déi op enger grousser Iwwerschwemmung schwëmmt"
+      ],
+      "answer": "Eng Stad, déi iwwerstuerzt ass, mat Steng, déi drop gereent hunn"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Si goufe gerett a kruten en Dësch vum Himmel",
+        "Si goufe vun der Äerd verschléckt",
+        "E mächtege Wandstouss huet si bei Sonnenopgang erwëscht",
+        "Si goufe vun engem Donnerschlag getraff, nodeems si e Kamell gefuerdert haten.",
+        "Si goufe siwe Nuechte laang vun engem staarke Wand zerstéiert"
+      ],
+      "answer": "E mächtege Wandstouss huet si bei Sonnenopgang erwëscht"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

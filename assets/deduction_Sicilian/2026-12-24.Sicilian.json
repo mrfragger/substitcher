@@ -1,0 +1,61 @@
+{
+  "title": "La Città Cavucata a l'Alba",
+  "intro": "Stai tracciannu 'na cumunità citata nnô Coranu, nu pòpulu ca ricivìu nu messaggeru e n’avvertimentu, ma scigghiù u rifiutu supra a riflissioni. Segui la sò storia attraversu sei indizi, di n'avvertimentu ginirali a n'urtimu mumentu all'alba, e scopri cu èrunu.",
+  "clues": [
+    "Eramu nu pòpulu a cui fu mannatu nu missaggeru, e lu rifiutamu",
+    "Committemu fatti virgognosi 'n pubbricu e fuimu avvirtiti contra di iḍḍi",
+    "Circamu d'assartari l'ospiti ca arrivaru â casa dû nostru missaggeru",
+    "Li nostri occhi èranu ciechi, ma insistimu ntô nostru rifiutu",
+    "La nostra cità fu avucata e supra di nui cascò na chioggia di petri",
+    "Na forti scattatina ci pigghiò all'alba, lassannuci canciati ntê nostri abbitazzioni"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sugnu iu?",
+      "options": [
+        "Lu pòpulu di Thamud",
+        "Lu pòpulu di Lut",
+        "Lu pòpulu di 'Ad",
+        "Lu pòpulu di Madyan",
+        "Lu pòpulu di Nuh"
+      ],
+      "answer": "Lu pòpulu di Lut"
+    },
+    "trial": {
+      "label": "Pruva/Eventu",
+      "options": [
+        "Rifiutannu lu sò missaggeru e circannu d'assartari li sò ospiti",
+        "Dumannannu na tavula stinnuta dû celu",
+        "Chiediri ca na camidda nesci dâ roccia",
+        "Custruiri na turri accussì nu suvranu putissi taliari lu celu",
+        "Essiri sarvatu nta n'arca di n'alluvioni"
+      ],
+      "answer": "Rifiutannu lu sò missaggeru e circannu d'assartari li sò ospiti"
+    },
+    "location": {
+      "label": "Elementu chiavi",
+      "options": [
+        "Na camidda ca nesci dâ roccia",
+        "Nu jardinu agghiuttu dâ terra",
+        "Na tàula stinnuta dû celu",
+        "Na città ruvintata di petri ca ci chiovunu",
+        "N'arca galleggianti supra na granni allagamentu"
+      ],
+      "answer": "Na città ruvintata di petri ca ci chiovunu"
+    },
+    "outcome": {
+      "label": "Risurtatu",
+      "options": [
+        "Furu sarvati e ci dèsiru na tavula dû celu",
+        "Foru nghiuttiti dâ terra",
+        "Na forti scattatina li pigghiò a l'alba",
+        "Furu culpiti di nu saentu doppu aviri addumannatu na fimmina camidda",
+        "Foru distruggiuti di nu ventu viulentu pi setti notti"
+      ],
+      "answer": "Na forti scattatina li pigghiò all'alba"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

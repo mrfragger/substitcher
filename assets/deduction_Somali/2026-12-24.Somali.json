@@ -1,0 +1,61 @@
+{
+  "title": "Magaalada La Rogay ee Qorrax-soo-baxa",
+  "intro": "Waxaad raadinaysaa bulsho lagu sheegay Qur'aanka, dad helay rasuul iyo digniin, haddana doortay diidmo halkii ay ka fekeri lahaayeen. La soco sheekadooda lix tilmaamood, laga bilaabo digniin guud ilaa daqiiqaddii ugu dambaysay ee waaberiga, oo soo bandhig cidda ay ahaayeen.",
+  "clues": [
+    "Waxaan ahayn dad rasuul loo diray, waana diidnay isaga.",
+    "Waxaan ku sameynay falal ceeb ah fagaare, waana nalooga digay.",
+    "Waxaan isku daynay inaan weerarno martida timid guriga rasuulkayaga.",
+    "Indhaheennu way indho tireen, haddana waan ku adkaysannay diidmadeenna.",
+    "Magaaladii waa la rogay, roob dhagaxyo ah ayaa nagu soo da'ay",
+    "Qarax xooggan ayaa na qabsaday qorrax soo baxa, taasoo naga dhigtay inaan ku rogmanno guryaheenna"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Reer Thamuud",
+        "Reer Luudh",
+        "Dadka 'Ad'",
+        "Dadka reer Madyan",
+        "Reer Nuux"
+      ],
+      "answer": "Reer Luudh"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "Iyagoo diidaya rasuulkoodii oo doonaya inay weeraraan martidiisii",
+        "Weydiisashada miis samada laga soo qaaday",
+        "Dalbashada geel ka soo baxaysa dhagaxa",
+        "Dhisidda munaarad si taliye uu u eego samada",
+        "In lagu badbaadiyo doonnida daad"
+      ],
+      "answer": "Iyagoo diidaya rasuulkoodii oo doonaya inay weeraraan martidiisii"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Geel ka soo baxaysa dhagax",
+        "Beer uu dhulku liqay",
+        "Miis samada laga soo fidiyay",
+        "Magaalo la rogmaday oo dhagaxyo ku da'ayaan",
+        "Doon dul sabeynaysa daad weyn"
+      ],
+      "answer": "Magaalo la rogmaday oo dhagaxyo ku da'ayaan"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Waa la badbaadiyay oo miis samada laga siiyay",
+        "Dhulku wuu liqay.",
+        "Qarax xooggan ayaa qabsaday qorrax soo baxa",
+        "Waxaa ku dhacay onkod ka dib markii ay dalbadeen hashii geela.",
+        "Waxaa toddoba habeen ku burburiyay dabayl xoog leh"
+      ],
+      "answer": "Qarax xooggan ayaa qabsaday qorrax soo baxa"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

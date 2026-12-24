@@ -1,0 +1,61 @@
+{
+  "title": "Prevrnuti grad u zoru",
+  "intro": "Pratite zajednicu spomenutu u Kur'anu, ljude koji su primili poslanika i upozorenje, ali su ipak odabrali odbacivanje umjesto razmišljanja. Pratite njihovu priču kroz šest tragova, od općeg upozorenja do posljednjeg trenutka u zoru, i otkrijte ko su oni bili.",
+  "clues": [
+    "Bili smo narod kojem je poslanik poslan, a mi smo ga poricali.",
+    "Javno smo počinili sramotna djela i bili smo upozoreni na njih",
+    "Nastojali smo napasti goste koji su dolazili u dom našeg glasnika",
+    "Naše su oči bile zaslijepljene, ali smo ipak istrajali u odbacivanju",
+    "Naš grad je srušen i kiša kamenja je pala na nas",
+    "Snažan udar udara nas je zahvatio u zoru, ostavivši nas prevrnute u našim nastambama"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko sam ja?",
+      "options": [
+        "Narod Semuda",
+        "Lutov narod",
+        "Ljudi iz 'Ad",
+        "Ljudi iz Madyana",
+        "Nuhov narod"
+      ],
+      "answer": "Lutov narod"
+    },
+    "trial": {
+      "label": "Proba/Događaj",
+      "options": [
+        "Odbacujući njihovog glasnika i pokušavajući napasti njegove goste",
+        "Tražeći stol postavljen s neba",
+        "Zahtijeva da deva izađe iz stijene",
+        "Izgradnja tornja kako bi vladar mogao gledati u nebo",
+        "Biti spašen u arci od potopa"
+      ],
+      "answer": "Odbacujući njihovog glasnika i pokušavajući napasti njegove goste"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Kamila izlazi iz stijene",
+        "Vrt koji je progutala zemlja",
+        "Stol postavljen s neba",
+        "Grad prevrnut, a kamenje je padalo po njemu",
+        "Arka koja pluta na velikoj poplavi"
+      ],
+      "answer": "Grad prevrnut, a kamenje je padalo po njemu"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Bili su spašeni i data im je trpeza s neba",
+        "Progutala ih je zemlja",
+        "Snažan udar udara ih je zahvatio u zoru",
+        "Udarila ih je groma nakon što su tražili kamilu",
+        "Uništavao ih je siloviti vjetar sedam noći"
+      ],
+      "answer": "Snažan udar udara ih je zahvatio u zoru"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

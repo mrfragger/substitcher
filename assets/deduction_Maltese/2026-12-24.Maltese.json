@@ -1,0 +1,61 @@
+{
+  "title": "Il-Belt Maqluba max-Xemx",
+  "intro": "Qed issegwi komunità msemmija fil-Koran, poplu li rċieva messaġġier u twissija, iżda għażel ir-rifjut minflok ir-riflessjoni. Segwi l-istorja tagħhom permezz ta’ sitt ħjiel, minn twissija ġenerali sal-mument finali mas-sebħ, u skopri min kienu.",
+  "clues": [
+    "Konna poplu li ntbagħatlu messaġġier, u ċaħduh",
+    "Kkommettejna għemejjel tal-mistħija fil-pubbliku u ġejna mwissija kontrihom",
+    "Fittixna li nattakkaw lill-mistednin li ġew fid-dar tal-messaġġier tagħna",
+    "Għajnejna kienu mgħottija, iżda aħna persistajna fir-rifjut tagħna",
+    "Il-belt tagħna nqalbet u waqgħet xita ta’ ġebel fuqna",
+    "Tifqigħa qawwija qabditna max-xemx tiżreġ, u ħallietna maqlubin fid-djar tagħna"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "Il-Poplu ta’ Thamud",
+        "In-Nies ta’ Lut",
+        "In-Nies ta' 'Ad",
+        "Il-Poplu ta' Madyan",
+        "Il-Poplu ta’ Nuh"
+      ],
+      "answer": "In-Nies ta’ Lut"
+    },
+    "trial": {
+      "label": "Prova/Avveniment",
+      "options": [
+        "Jiċħdu lill-messaġġier tagħhom u jfittxu li jattakkaw lill-mistednin tiegħu",
+        "Nitolbu mejda mifruxa mis-sema",
+        "Titlob li ġemela toħroġ mill-blat",
+        "Nibnu torri sabiex ħakkiem ikun jista’ jħares lejn is-smewwiet",
+        "Li tkun salvat f'arka minn għargħar"
+      ],
+      "answer": "Jiċħdu lill-messaġġier tagħhom u jfittxu li jattakkaw lill-mistednin tiegħu"
+    },
+    "location": {
+      "label": "Element Ewlieni",
+      "options": [
+        "Ġemela ħierġa minn blat",
+        "Ġnien miblugħ mill-art",
+        "Mejda mqiegħda mis-sema",
+        "Belt maqluba b’xita ta’ ġebel fuqha",
+        "Arka f’wiċċ l-ilma fuq dilluvju kbir"
+      ],
+      "answer": "Belt maqluba b’xita ta’ ġebel fuqha"
+    },
+    "outcome": {
+      "label": "Riżultat",
+      "options": [
+        "Huma ġew salvati u ngħataw mejda mis-sema",
+        "Inbelgħu mill-art",
+        "Splużjoni qawwija qabdithom max-xemx tiżreġ",
+        "Intlaqtu minn sajjetta wara li talbu ġemela",
+        "Ġew meqruda minn riħ qawwi għal sebat iljieli"
+      ],
+      "answer": "Splużjoni qawwija qabdithom max-xemx tiżreġ"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Ang Nabali nga Siyudad sa Pagsubang sa Adlaw",
+  "intro": "Imong gisubay ang usa ka komunidad nga gihisgutan sa Quran, usa ka katawhan nga nakadawat og mensahero ug pasidaan, apan mipili sa pagsalikway kaysa pagpamalandong. Sunda ang ilang istorya pinaagi sa unom ka timailhan, gikan sa kinatibuk-ang pasidaan hangtod sa katapusang gutlo sa kaadlawon, ug hibaloi kon kinsa sila.",
+  "clues": [
+    "Kami usa ka katawhan nga gipadalaan ug mensahero, ug among gisalikway siya",
+    "Nakahimo kami ug mga makauulaw nga buhat sa publiko ug gipasidan-an kami batok niini",
+    "Naningkamot mi nga atakehon ang mga bisita nga miadto sa balay sa among mensahero",
+    "Nabuta ang among mga mata, apan nagpadayon kami sa among pagsalikway",
+    "Ang among siyudad nabalintong ug ang ulan sa mga bato mibundak kanamo",
+    "Usa ka kusog nga pagbuto ang miigo kanamo sa pagsubang sa adlaw, nga nagbilin kanamo nga natumba sa among mga pinuy-anan"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kinsa Ako?",
+      "options": [
+        "Ang Katawhan sa Thamud",
+        "Ang Katawhan ni Lut",
+        "Ang mga Tawo sa 'Ad",
+        "Ang mga Tawo sa Madyan",
+        "Ang Katawhan ni Nuh"
+      ],
+      "answer": "Ang Katawhan ni Lut"
+    },
+    "trial": {
+      "label": "Pagsulay/Hingpit",
+      "options": [
+        "Pagsalikway sa ilang mensahero ug pagtinguha sa pag-atake sa iyang mga bisita",
+        "Nangayo og lamesa nga giandam gikan sa langit",
+        "Pagpangayo og babayeng kamelyo nga mogawas gikan sa bato",
+        "Pagtukod og tore aron ang usa ka magmamando makatan-aw sa langit",
+        "Naluwas sa arka gikan sa baha"
+      ],
+      "answer": "Pagsalikway sa ilang mensahero ug pagtinguha sa pag-atake sa iyang mga bisita"
+    },
+    "location": {
+      "label": "Pangunang Elemento",
+      "options": [
+        "Usa ka bayeng kamelyo nga migawas gikan sa bato",
+        "Usa ka tanaman nga gilamoy sa yuta",
+        "Usa ka lamesa nga gibuklad gikan sa langit",
+        "Usa ka siyudad ang natumba nga giulanan og mga bato",
+        "Usa ka arka nga naglutaw sa dakong baha"
+      ],
+      "answer": "Usa ka siyudad ang natumba nga giulanan og mga bato"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Naluwas sila ug gihatagan ug lamesa gikan sa langit",
+        "Gilamoy sila sa yuta",
+        "Usa ka kusog nga pagbuto ang miigo kanila sa pagsubang sa adlaw",
+        "Naigo sila sa dalugdog human mangayo og bayeng kamelyo",
+        "Nalaglag sila sa kusog nga hangin sulod sa pito ka gabii"
+      ],
+      "answer": "Usa ka kusog nga pagbuto ang miigo kanila sa pagsubang sa adlaw"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

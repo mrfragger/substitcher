@@ -1,0 +1,61 @@
+{
+  "title": "D'Zeugen nieft de brennende Gruef",
+  "intro": "Stellt Iech eng Szen vir, déi am Koran beschriwwe gëtt, wou eng Grupp ronderëm e Feier sëtzt, dat se virbereet hunn, a kuckt, wéi eng schmerzhafte Prüfung sech fir Gleeweg ofspillt, déi sech weigeren, hire Glawen opzeginn. Dës Figur ass an der Offenbarung verflucht fir dat, wat op där Plaz gemaach gouf, an d'Detailer, déi duerno kommen, weisen eng Geschicht vu Verfollegung, déi een aus der Noperschaft erlieft huet.",
+  "clues": [
+    "Mir waren e Vollek an engem Land, wou de Glawen dogéint war.",
+    "Mir hunn Lächer an der Äerd gegruewen.",
+    "Mir hunn déi Lächer mat Feier a Brennstoff gefëllt.",
+    "Mir souzen als Zeie ronderëm d'Feier.",
+    "Mir hunn gesinn, wat mat Gleewegen gemaach gouf, déi sech net vun hirem Glawen ofwenden wollten.",
+    "Déi Gleeweg goufen vun eis nëmme gehaasst, well si un Allah, den Allmächtegen, de Luewenswäerte, gegleeft hunn."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "D'Leit vu Lut",
+        "D'Leit vun Thamud",
+        "D'Begleeder vum Trench",
+        "D'Leit vun 'Ad",
+        "D'Leit vu Shuayb"
+      ],
+      "answer": "D'Begleeder vum Trench"
+    },
+    "trial": {
+      "label": "Prozess/Evenement",
+      "options": [
+        "An e Brunn gehäit ginn",
+        "An enger Iwwerschwemmung erdronk sinn",
+        "Vun engem grousse Fësch verschléckt ginn",
+        "Verbrennend Gleeweger a Feier gefëllte Gruef",
+        "Zu Steen verwandelt ginn"
+      ],
+      "answer": "Verbrennend Gleeweger a Feier gefëllte Gruef"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "E Brunn an Ägypten",
+        "Eng Höhl an engem Bierg",
+        "Lächer gefëllt mat Feier",
+        "De Bauch vun engem grousse Fësch",
+        "E brennende Busch"
+      ],
+      "answer": "Lächer gefëllt mat Feier"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Verfluch fir d'Verfollegung vu Gleewegen",
+        "E Kinnekräich ginn",
+        "Als Prophet opgewuess",
+        "Vum Ertrénken gerett",
+        "Vun engem grousse Fësch verschléckt"
+      ],
+      "answer": "Verfluch fir d'Verfollegung vu Gleewegen"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

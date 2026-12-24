@@ -1,0 +1,61 @@
+{
+  "title": "Vidnerne ved siden af ​​de brændende gruber",
+  "intro": "Forestil dig en scene beskrevet i Koranen, hvor en gruppe sidder omkring et bål, de har forberedt, og ser en smertefuld prøvelse udfolde sig for troende, der nægter at opgive deres tro. Denne figur er forbandet i åbenbaringen for, hvad der blev gjort på det sted, og de følgende detaljer afslører en historie om forfølgelse, som man har set på tæt hold.",
+  "clues": [
+    "Vi var et folk i et land, hvor tro var imod.",
+    "Vi gravede huller i jorden.",
+    "Vi fyldte disse huller med ild og brændsel.",
+    "Vi sad omkring bålet som vidner.",
+    "Vi så, hvad der blev gjort mod troende, som ikke ville vende sig bort fra deres tro.",
+    "Disse troende var kun hadede af os, fordi de troede på Allah, den Almægtige, den Prisværdige."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Luts folk",
+        "Thamuds folk",
+        "Ledsagerne af skyttegraven",
+        "Folket i 'Ad",
+        "Shuaybs folk"
+      ],
+      "answer": "Ledsagerne af skyttegraven"
+    },
+    "trial": {
+      "label": "Prøve/begivenhed",
+      "options": [
+        "At blive kastet i en brønd",
+        "At drukne i en oversvømmelse",
+        "At blive slugt af en stor fisk",
+        "Brændende troende i ildfyldte gruber",
+        "At blive forvandlet til sten"
+      ],
+      "answer": "Brændende troende i ildfyldte gruber"
+    },
+    "location": {
+      "label": "Nøgleelement",
+      "options": [
+        "En brønd i Egypten",
+        "En hule i et bjerg",
+        "Gruber fyldt med ild",
+        "Maven på en stor fisk",
+        "En brændende busk"
+      ],
+      "answer": "Gruber fyldt med ild"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Forbandet for at forfølge troende",
+        "Givet et kongerige",
+        "Opfostret som profet",
+        "Reddet fra drukning",
+        "Slugt af en stor fisk"
+      ],
+      "answer": "Forbandet for at forfølge troende"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

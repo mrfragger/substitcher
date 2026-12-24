@@ -1,0 +1,61 @@
+{
+  "title": "Saray Tasi ed abay na saray manpopoolan a abot",
+  "intro": "Isipen pa so sakey ya eksena ya adeskribe ed Quran ya walay sakey a grupo ya akayurong ed kaliberliber na apoy ya imparaan da, ya manbabantay na ansakisakit ya subok ya nagagawa parad saray mananisia ya agda labay ya taynanan so pananisia ra. Sayan pigura et sinumpa ed panangiparungtal lapud agawa ed saman a pasen, tan saray detalye ya ontumbok so mangipapatnag na istorya na panamasegsegang ya anengneng ya asingger.",
+  "clues": [
+    "Sakey kamin totoo ed bansa ya sumlang so pananisia.",
+    "Nankotkot kami na saray abot ed dalin.",
+    "Pinano mi iratan ya abot na apoy tan gasolina.",
+    "Inyurong mi ed kaliberliber na apoy bilang tasi.",
+    "Anengneng mi no antoy gagawaen ed saray mananisia ya ag ira mangibeneg ed pananisia ra.",
+    "Saraman a mananisia et binusol mi lapud manisia ira ed si Allah, say Makapanyarin-amin, say Makapadinayew."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Siopa ak?",
+      "options": [
+        "Saray Totoo nen Lut",
+        "Saray totoo nen Thamud",
+        "Saray Kaiba na Kanal",
+        "Saray Totoo na 'Ad",
+        "Saray Totoo ed Shuayb"
+      ],
+      "answer": "Saray Kaiba na Kanal"
+    },
+    "trial": {
+      "label": "Trial/Event",
+      "options": [
+        "Say pangibantak ed bobon",
+        "Nalner ed delap",
+        "Say inakmon na baleg a sira",
+        "Poolan iray mananisia ed saray abot a napnoy apoy",
+        "Say pagmaliw ya bato"
+      ],
+      "answer": "Poolan iray mananisia ed saray abot a napnoy apoy"
+    },
+    "location": {
+      "label": "Manunan Elemento",
+      "options": [
+        "Sakey a bobon ed Ehipto",
+        "Sakey ya ungib ed palandey",
+        "Saray abot ya napno na apoy",
+        "Say eges na baleg a sira",
+        "Sakey a manpopoolan a kakiewan"
+      ],
+      "answer": "Saray abot ya napno na apoy"
+    },
+    "outcome": {
+      "label": "Pansumpalan",
+      "options": [
+        "Nasamba lapud impamasegsegang tod saray mananisia",
+        "Naikdan na panarian",
+        "Pinaalagey bilang propeta",
+        "Nisalba ed inkalelemes",
+        "Inakmon na baleg a sira"
+      ],
+      "answer": "Nasamba lapud impamasegsegang tod saray mananisia"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

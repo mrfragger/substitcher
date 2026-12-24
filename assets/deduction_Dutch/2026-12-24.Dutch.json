@@ -1,0 +1,61 @@
+{
+  "title": "De omgekeerde stad bij zonsopgang",
+  "intro": "Je volgt het spoor van een gemeenschap die in de Koran wordt genoemd, een volk dat een boodschapper en een waarschuwing ontving, maar ervoor koos deze te verwerpen in plaats van erover na te denken. Volg hun verhaal aan de hand van zes aanwijzingen, van een algemene waarschuwing tot een laatste moment bij zonsopgang, en ontdek wie zij waren.",
+  "clues": [
+    "Wij waren een volk tot wie een boodschapper werd gezonden, en wij verwierpen hem.",
+    "We begingen schandelijke daden in het openbaar en werden daarvoor gewaarschuwd.",
+    "We probeerden de gasten die naar het huis van onze boodschapper waren gekomen aan te vallen.",
+    "Onze ogen waren verblind, maar toch bleven we volhardend in onze afwijzing.",
+    "Onze stad werd verwoest en een regen van stenen viel op ons neer.",
+    "Een enorme explosie overviel ons bij zonsopgang en zette onze huizen plat."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wie ben ik?",
+      "options": [
+        "Het volk van Thamud",
+        "De inwoners van Lut",
+        "De inwoners van 'Ad",
+        "De inwoners van Madyan",
+        "Het volk van Nuh"
+      ],
+      "answer": "De inwoners van Lut"
+    },
+    "trial": {
+      "label": "Proef/Evenement",
+      "options": [
+        "Ze verwierpen hun boodschapper en probeerden zijn gasten aan te vallen.",
+        "Een hemelse tafel vol lekkernijen wensen",
+        "Eisen dat een kameel uit de rots tevoorschijn komt",
+        "Een toren bouwen zodat een heerser naar de hemel kon kijken.",
+        "Gered worden in een ark tijdens een overstroming."
+      ],
+      "answer": "Ze verwierpen hun boodschapper en probeerden zijn gasten aan te vallen."
+    },
+    "location": {
+      "label": "Sleutelelement",
+      "options": [
+        "Een kameelvrouw die uit een rots tevoorschijn komt",
+        "Een tuin die door de aarde is opgeslokt.",
+        "Een tafel gedekt uit de hemel",
+        "Een stad die op zijn kop staat, met stenen die erop neerregenen.",
+        "Een ark die drijft op een grote vloedgolf"
+      ],
+      "answer": "Een stad die op zijn kop staat, met stenen die erop neerregenen."
+    },
+    "outcome": {
+      "label": "Resultaat",
+      "options": [
+        "Zij werden gered en ontvingen een tafel uit de hemel.",
+        "Ze werden door de aarde verzwolgen.",
+        "Een enorme explosie overviel hen bij zonsopgang.",
+        "Ze werden getroffen door een blikseminslag nadat ze om een ​​kameel hadden gevraagd.",
+        "Ze werden zeven nachten lang verwoest door een hevige wind."
+      ],
+      "answer": "Een enorme explosie overviel hen bij zonsopgang."
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

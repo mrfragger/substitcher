@@ -1,0 +1,61 @@
+{
+  "title": "Inti jalsu tuqin T’unjata Marka",
+  "intro": "Jumax mä comunidad Quran ukan arsut ukar thaqhasktaxa, mä jaqinakaw mä yatiyiri ukat mä iwxt’äw katuqapxäna, ukampirus lup’iñat sipans jan iyawsañ ajllipxäna. Suxta p’iqinchawinakampiw sarnaqäwip arktañama, mä general advertencia ukhat mä qhipa pacha alwa pachakama, ukat khitinakas jupanakax uk uñt’ayañamawa.",
+  "clues": [
+    "Nanakasti mä yatiyiri khithatäpkäna uka markapäpjjayätwa, jupar apanukupjjayätwa",
+    "Jaqenak nayraqatan phenqʼasiñwa lurapjjerïta ukat jan walinak lurañat ewjjtʼapjjetäna",
+    "Mensajejan utapar jutapkäna uka invitadonakaruw nuwañ munapjjta",
+    "Nayranakajajj chʼamaktʼayatäjjänwa, ukhampachasa jan walit uñtʼatäñatakiw chʼamachasipjjayäta",
+    "Markasajj tʼunjatäjjänwa ukat qalanak jallu purintatapatjja",
+    "Inti jalsunx mä jach’a phallawiw katuntapxitu, ukat utanakajanx t’ijt’ataw qhiparapxitu"
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Khitis nayajja?",
+      "options": [
+        "Thamud markankir jaqinakax",
+        "Jaqinakax Lut",
+        "Jaqinakax ‘Ad",
+        "Madyan markankir jaqinakax",
+        "Jaqinakax Nuh"
+      ],
+      "answer": "Jaqinakax Lut"
+    },
+    "trial": {
+      "label": "Yant’awi/Evento",
+      "options": [
+        "Mensajeropar jan iyawsasa ukat invitadonakapar nuwantañ thaqhasa",
+        "Alaxpachat jalsut mä mesa mayiña",
+        "Mä warmi camello qalat mistuña mayiña",
+        "Mä torre luraña ukhamat mä apnaqirix alaxpachar uñtañapataki",
+        "Uma jalsut mä arcan qhespiyatäña"
+      ],
+      "answer": "Mensajeropar jan iyawsasa ukat invitadonakapar nuwantañ thaqhasa"
+    },
+    "location": {
+      "label": "Elemento Clave ukax mä juk’a pachanakanwa",
+      "options": [
+        "Qalat mistur mä camello warmi",
+        "Uraqin manq’antat mä jardina",
+        "Mä mesa alaxpachat jalnaqt’ata",
+        "Mä markax qalanakamp jallu purintatampiw t'unjatäna",
+        "Mä arcajj jachʼa uma jalsu patjjan jalnaqkäna"
+      ],
+      "answer": "Mä markax qalanakamp jallu purintatampiw t'unjatäna"
+    },
+    "outcome": {
+      "label": "Utjiri",
+      "options": [
+        "Jupanakarojj qhespiyatäpjjänwa, alajjpachat mä mesa churapjjarakïna",
+        "Uraqin manqʼantatäpxänwa",
+        "Inti jalsunxa mä jachʼa phallawiw jupanakar katuntäna",
+        "Jupanakax mä camello warmir mayipxatapatx mä qhixu qhixumpiw ch’allt’asipxäna",
+        "Paqallq arumaw mä jachʼa thayampi tʼunjatäpjjäna"
+      ],
+      "answer": "Inti jalsunxa mä jachʼa phallawiw jupanakar katuntäna"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

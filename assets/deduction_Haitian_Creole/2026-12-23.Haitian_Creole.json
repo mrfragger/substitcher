@@ -1,0 +1,61 @@
+{
+  "title": "Temwen yo bò twou dife yo",
+  "intro": "Imajine yon sèn ki dekri nan Koran an kote yon gwoup chita bò yon dife yo te prepare, ap gade yon eprèv douloure dewoule pou kwayan ki refize abandone lafwa yo. Pèsonaj sa a modi nan revelasyon pou sa ki te fèt nan plas sa a, epi detay ki vin apre yo revele yon istwa pèsekisyon yo te wè deprè.",
+  "clues": [
+    "Nou te yon pèp nan yon peyi kote lafwa te opoze.",
+    "Nou fouye twou nan tè a.",
+    "Nou te ranpli twou sa yo ak dife ak gaz.",
+    "Nou te chita bò dife a kòm temwen.",
+    "Nou te wè sa yo te fè kwayan ki pa t vle vire do bay lafwa yo.",
+    "Nou te rayi kwayan sa yo sèlman paske yo te kwè nan Allah, Toupisan an, Sila a ki merite louwanj."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki moun mwen ye?",
+      "options": [
+        "Moun Lut yo",
+        "Moun Thamud yo",
+        "Konpayon Tranche a",
+        "Moun 'Ad yo",
+        "Moun Shuayb yo"
+      ],
+      "answer": "Konpayon Tranche a"
+    },
+    "trial": {
+      "label": "Pwosè/Evènman",
+      "options": [
+        "Yo jete l nan yon pi",
+        "Nwaye nan yon inondasyon",
+        "Yon gwo pwason vale l",
+        "Kwayan k ap boule nan twou plen dife",
+        "Yo tounen wòch"
+      ],
+      "answer": "Kwayan k ap boule nan twou plen dife"
+    },
+    "location": {
+      "label": "Eleman kle",
+      "options": [
+        "Yon pi nan peyi Lejip",
+        "Yon gwòt nan yon mòn",
+        "Twou plen dife",
+        "Vant yon gwo pwason",
+        "Yon ti touf bwa ​​k ap boule"
+      ],
+      "answer": "Twou plen dife"
+    },
+    "outcome": {
+      "label": "Rezilta",
+      "options": [
+        "Madichon paske yo pèsekite kwayan yo",
+        "Yo bay yon wayòm",
+        "Leve tankou yon pwofèt",
+        "Sove anba nwaye",
+        "Yon gwo pwason vale l"
+      ],
+      "answer": "Madichon paske yo pèsekite kwayan yo"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

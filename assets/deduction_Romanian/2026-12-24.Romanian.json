@@ -1,0 +1,61 @@
+{
+  "title": "Orașul răsturnat la răsărit",
+  "intro": "Urmărești o comunitate menționată în Coran, un popor care a primit un mesager și un avertisment, dar a ales respingerea în locul reflecției. Urmărește povestea lor prin șase indicii, de la un avertisment general până la un moment final în zori, și descoperă cine erau.",
+  "clues": [
+    "Am fost un popor căruia i-a fost trimis un mesager și l-am respins",
+    "Am comis fapte rușinoase în public și am fost avertizați împotriva lor",
+    "Am încercat să-i atacăm pe oaspeții care au venit la casa mesagerului nostru.",
+    "Ochii ne erau orbiți, totuși am persistat în respingerea noastră",
+    "Orașul nostru a fost răsturnat și o ploaie de pietre a căzut peste noi",
+    "O rafală puternică ne-a cuprins la răsăritul soarelui, lăsându-ne răsturnați în casele noastre"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cine sunt eu?",
+      "options": [
+        "Oamenii din Thamud",
+        "Oamenii din Lut",
+        "Oamenii din 'Ad",
+        "Oamenii din Madyan",
+        "Oamenii din Nuh"
+      ],
+      "answer": "Oamenii din Lut"
+    },
+    "trial": {
+      "label": "Proces/Eveniment",
+      "options": [
+        "Respingându-l pe mesagerul lor și căutând să-i atace oaspeții",
+        "Cerând o masă pregătită din ceruri",
+        "Cerând ca o cămilă să iasă din stâncă",
+        "Construirea unui turn pentru ca un conducător să poată privi cerul",
+        "Salvarea într-o arcă de la potop"
+      ],
+      "answer": "Respingându-l pe mesagerul lor și căutând să-i atace oaspeții"
+    },
+    "location": {
+      "label": "Element cheie",
+      "options": [
+        "O cămilă care iese din stâncă",
+        "O grădină înghițită de pământ",
+        "O masă pregătită din ceruri",
+        "Un oraș răsturnat, cu o ploaie de pietre peste el",
+        "O arcă plutind pe un mare potop"
+      ],
+      "answer": "Un oraș răsturnat, cu o ploaie de pietre peste el"
+    },
+    "outcome": {
+      "label": "Rezultat",
+      "options": [
+        "Ei au fost mântuiți și li s-a dat o masă din ceruri",
+        "Au fost înghițiți de pământ",
+        "O explozie puternică i-a cuprins la răsăritul soarelui",
+        "Au fost loviți de un trăsnet după ce au cerut o cămilă",
+        "Au fost distruși de un vânt puternic timp de șapte nopți"
+      ],
+      "answer": "O explozie puternică i-a cuprins la răsăritul soarelui"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

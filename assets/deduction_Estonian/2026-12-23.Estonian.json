@@ -1,0 +1,61 @@
+{
+  "title": "Tunnistajad põlevate aukude ääres",
+  "intro": "Kujutage ette Koraanis kirjeldatud stseeni, kus grupp istub enda valmistatud lõkke ümber ja vaatab pealt valusat katsumust usklikele, kes keelduvad oma usust loobumast. See tegelane on ilmutuses neetud selle eest, mis selles kohas tehti, ja järgnevad detailid paljastavad lähedalt nähtud tagakiusamise loo.",
+  "clues": [
+    "Me olime rahvas maal, kus usule vastu seati.",
+    "Me kaevasime maasse augud.",
+    "Me täitsime need augud tule ja kütusega.",
+    "Istusime tunnistajatena tule ümber.",
+    "Me nägime, mida tehti usklikega, kes ei pöördunud oma usust ära.",
+    "Neid usklikke vihkasime me ainult sellepärast, et nad uskusid Allahi, Kõigeväelisesse, Kiidetavasse."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Luti rahvas",
+        "Thamudi rahvas",
+        "Kaeviku kaaslased",
+        "'Ad'i inimesed",
+        "Shuaybi rahvas"
+      ],
+      "answer": "Kaeviku kaaslased"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Kaevu heidetud",
+        "Uppumine üleujutuses",
+        "Suure kala poolt alla neelatud",
+        "Usklike põletamine tulega täidetud aukudes",
+        "Kiviks muutumine"
+      ],
+      "answer": "Usklike põletamine tulega täidetud aukudes"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Kaev Egiptuses",
+        "Koobas mäes",
+        "Tulega täidetud augud",
+        "Suure kala kõht",
+        "Põlev põõsas"
+      ],
+      "answer": "Tulega täidetud augud"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Neetud usklike tagakiusamise pärast",
+        "Kuningriigile antud",
+        "Üles tõstetud prohvetiks",
+        "Päästetud uppumisest",
+        "Suur kala neelas alla"
+      ],
+      "answer": "Neetud usklike tagakiusamise pärast"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

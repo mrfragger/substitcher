@@ -1,0 +1,61 @@
+{
+  "title": "Yonayotgan chuqurlar yonidagi guvohlar",
+  "intro": "Qur'onda tasvirlangan bir manzarani tasavvur qiling-a, unda bir guruh o'zlari tayyorlagan olov atrofida o'tirib, o'z dinlaridan voz kechishni istamagan mo'minlar uchun og'riqli sinovlar boshlanishini tomosha qilmoqda. Bu shaxs vahiyda o'sha joyda qilingan ishlar uchun la'natlangan va undan keyingi tafsilotlar yaqindan guvoh bo'lgan ta'qiblar hikoyasini ochib beradi.",
+  "clues": [
+    "Biz iymonga qarshi bo'lgan yurtda yashovchi xalq edik.",
+    "Biz yerda chuqurlar qazdik.",
+    "Biz o'sha chuqurlarni olov va yoqilg'i bilan to'ldirib qo'ydik.",
+    "Biz guvoh sifatida olov atrofida o'tirdik.",
+    "Biz o'z e'tiqodidan qaytmagan imonlilarga nima qilinganini ko'rdik.",
+    "Biz o'sha mo'minlarni faqat Qodir va Maqtovga sazovor Allohga ishonganliklari uchun yomon ko'rardik."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Lut qavmi",
+        "Samud qavmi",
+        "Xandaqdagi sahobalar",
+        "Od qavmi",
+        "Shuayb qavmi"
+      ],
+      "answer": "Xandaqdagi sahobalar"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Quduqqa tashlanmoqda",
+        "To'fonda cho'kib ketish",
+        "Katta baliq tomonidan yutib yuborilmoqda",
+        "Olov bilan to'ldirilgan chuqurlarda yonayotgan mo'minlar",
+        "Toshga aylanmoqda"
+      ],
+      "answer": "Olov bilan to'ldirilgan chuqurlarda yonayotgan mo'minlar"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Misrdagi quduq",
+        "Tog'dagi g'or",
+        "Olov bilan to'ldirilgan chuqurlar",
+        "Katta baliqning qorni",
+        "Yonayotgan buta"
+      ],
+      "answer": "Olov bilan to'ldirilgan chuqurlar"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Mo'minlarni ta'qib qilgani uchun la'natlangan",
+        "Shohlik berilgan",
+        "Payg'ambar sifatida ulg'aygan",
+        "Cho'kishdan qutqarildi",
+        "Katta baliq yutib yubordi"
+      ],
+      "answer": "Mo'minlarni ta'qib qilgani uchun la'natlangan"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

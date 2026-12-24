@@ -1,0 +1,61 @@
+{
+  "title": "Kutha sing Jungkir Wayah Srengenge Esuk",
+  "intro": "Kowé lagi nglacak sawijining komunitas sing kasebut ing Al-Qur'an, sawijining kaum sing nampa utusan lan peringatan, nanging milih ditolak tinimbang direnungake. Tindakake critane liwat enem petunjuk, saka peringatan umum nganti wayah pungkasan nalika subuh, lan temokna sapa sejatine dheweke.",
+  "clues": [
+    "Kita iku umat sing diutus utusan, lan kita nolak dheweke",
+    "Kita nindakake tumindak sing ngisin-isini ing ngarepe wong akeh lan dielingake supaya ora nglakoni",
+    "Kita ngupaya nyerang tamu sing teka ing omah utusan kita",
+    "Mripat kita wis wuta, nanging kita tetep nolak",
+    "Kutha kita digulingake lan udan watu tiba ing kita",
+    "Ledakan gedhe nyerang kita nalika srengenge munggah, nggawe kita kebalik ing omah kita"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Sapa Aku?",
+      "options": [
+        "Kaum Tsamud",
+        "Kaum Luth",
+        "Wong-wong 'Ad",
+        "Wong-wong Madyan",
+        "Kaum Nabi Nuh"
+      ],
+      "answer": "Kaum Luth"
+    },
+    "trial": {
+      "label": "Uji Coba/Acara",
+      "options": [
+        "Nolak utusane lan ngupaya nyerang tamu-tamune",
+        "Njaluk meja sing disedhiyakake saka swarga",
+        "Nuntut unta wadon metu saka watu",
+        "Mbangun menara supaya penguasa bisa ndeleng langit",
+        "Dislametake ing prau saka banjir"
+      ],
+      "answer": "Nolak utusane lan ngupaya nyerang tamu-tamune"
+    },
+    "location": {
+      "label": "Unsur Kunci",
+      "options": [
+        "Unta wadon metu saka watu",
+        "Kebon sing diuntal bumi",
+        "Meja sing diumbulake saka swarga",
+        "Kutha sing digulingake dihujani watu",
+        "Bahtera sing ngambang ing banjir gedhe"
+      ],
+      "answer": "Kutha sing digulingake dihujani watu"
+    },
+    "outcome": {
+      "label": "Asil",
+      "options": [
+        "Wong-wong mau dislametake lan diwenehi meja saka swarga",
+        "Wong-wong mau padha diuntal dening bumi",
+        "Ledakan gedhe nggebug dheweke nalika srengenge munggah",
+        "Dheweke disamber bledhek sawise nuntut unta wadon",
+        "Wong-wong mau dirusak dening angin gedhe sajrone pitung wengi"
+      ],
+      "answer": "Ledakan gedhe nggebug dheweke nalika srengenge munggah"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

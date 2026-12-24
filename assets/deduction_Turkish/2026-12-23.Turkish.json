@@ -1,0 +1,61 @@
+{
+  "title": "Yanan Çukurların Yanındaki Şahitler",
+  "intro": "Kur'an'da anlatılan bir sahneyi hayal edin: Bir grup insan, hazırladıkları ateşin etrafında oturmuş, inançlarından vazgeçmeyi reddeden müminler için acı verici bir imtihanın yaşanmasını izliyor. Bu kişi, o yerde yapılanlar yüzünden vahiyde lanetlenmiştir ve ardından gelen ayrıntılar, yakından tanık olunan bir zulüm öyküsünü ortaya koymaktadır.",
+  "clues": [
+    "Biz, inancın düşmanca karşılandığı bir ülkede yaşayan bir halktık.",
+    "Toprağa çukurlar kazdık.",
+    "O çukurları ateş ve yakacakla doldurduk.",
+    "Bizler ateşin etrafında oturup şahit olduk.",
+    "İnançlarından dönmeyen müminlere neler yapıldığını gördük.",
+    "O müminlerden nefret etmemizin tek sebebi, her şeye gücü yeten, övgüye layık Allah'a inanmalarıydı."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Lut Halkı",
+        "Thamud Halkı",
+        "Siper Yoldaşları",
+        "'Ad Halkı",
+        "Şuayb Halkı"
+      ],
+      "answer": "Siper Yoldaşları"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "kuyuya atılmak",
+        "selde boğulmak",
+        "Büyük bir balık tarafından yutulmak",
+        "İnananları ateş dolu çukurlarda yakmak",
+        "Taşa dönüştürülmek"
+      ],
+      "answer": "İnananları ateş dolu çukurlarda yakmak"
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Mısır'da bir kuyu",
+        "Dağdaki bir mağara",
+        "ateşle dolu çukurlar",
+        "Büyük bir balığın karnı",
+        "Yanan bir çalı"
+      ],
+      "answer": "ateşle dolu çukurlar"
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "İnananlara zulmettiği için lanetlendi.",
+        "Bir krallık verildiğinde",
+        "Peygamber olarak yetiştirildi",
+        "Boğulmaktan kurtarıldı",
+        "Büyük bir balık tarafından yutuldu"
+      ],
+      "answer": "İnananlara zulmettiği için lanetlendi."
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

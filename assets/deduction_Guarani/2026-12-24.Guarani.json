@@ -1,0 +1,61 @@
+{
+  "title": "Pe Táva Ojereva’ekue Kuarahy Osẽvo",
+  "intro": "Peẽ petraza hína peteĩ comunidad oñeñe’ẽva Corán-pe, peteĩ pueblo orrecibíva peteĩ mensajero ha peteĩ advertencia, jepeve oiporavo pe rechazo pe reflexión rangue. Pesegui hembiasakue seis pista rupive, peteĩ advertencia general guive peteĩ momento paha ko’ẽmbotávo peve, ha peikuaauka mávapa ha’ekuéra.",
+  "clues": [
+    "Ore ningo peteĩ puévlo oñemondohápe peteĩ mensahéro, ha romboyke chupe",
+    "Rojapo umi mbaʼe oporomondýiva en púvliko ha roñeadverti hesekuéra",
+    "Roheka ro’ataka umi invitado oúva ore mensajero rógape",
+    "Ore resa resa’ỹi, upéicharõ jepe ropersisti ore rechazo-pe",
+    "Ore táva ojere ha ho'a ore ári ita ama",
+    "Peteĩ explosión mbarete orejagarra kuarahy osẽvo, orehejávo rojere ore rógape"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mávapa che?",
+      "options": [
+        "Umi Tavayguakuéra Támud-gua",
+        "Tavayguakuéra Lut",
+        "Umi Tavayguakuéra 'Ad",
+        "Umi Tavayguakuéra Madyan-gua",
+        "Umi Tavayguakuéra Nuh"
+      ],
+      "answer": "Tavayguakuéra Lut"
+    },
+    "trial": {
+      "label": "Juicio/Evento rehegua",
+      "options": [
+        "Ombotovévo imensajero-pe ha ohekávo oinupã invitado-kuérape",
+        "Ojerurévo peteĩ mesa ojeipysóva yvágagui",
+        "Ojerurévo peteĩ kaméllo kuña osê itagui",
+        "Omopu’ãvo peteĩ tórre ikatu hağuáicha peteĩ mburuvicha omaña yvágare",
+        "Ojesalva peteĩ árkape peteĩ dilúviogui"
+      ],
+      "answer": "Ombotovévo imensajero-pe ha ohekávo oinupã invitado-kuérape"
+    },
+    "location": {
+      "label": "Elemento Clave rehegua",
+      "options": [
+        "Peteĩ kaméllo kuña osẽva itagui",
+        "Peteĩ yvotyty otragámava yvy",
+        "Peteĩ mesa ojepysóva yvágagui",
+        "Peteĩ táva ojere ha ita oky hi’ári",
+        "Peteĩ árka otyryrýva peteĩ ama guasu ári"
+      ],
+      "answer": "Peteĩ táva ojere ha ita oky hi’ári"
+    },
+    "outcome": {
+      "label": "Sẽ",
+      "options": [
+        "Ojesalva chupekuéra ha oñeme’ẽ chupekuéra peteĩ mesa yvágagui",
+        "Haʼekuéra otragáma pe yvy",
+        "Peteĩ explosión mbarete ojagarra chupekuéra kuarahy osẽvo",
+        "Ojekutu chupekuéra peteĩ arasunu ojerure rire peteĩ kaméllo kuña",
+        "Siete pyhare pukukue ohundi chupekuéra yvytu hatã"
+      ],
+      "answer": "Peteĩ explosión mbarete ojagarra chupekuéra kuarahy osẽvo"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

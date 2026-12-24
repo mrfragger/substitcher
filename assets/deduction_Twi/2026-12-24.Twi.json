@@ -1,0 +1,61 @@
+{
+  "title": "Kurow a Wɔadan no wɔ Owia Apuei",
+  "intro": "Worehwehwɛ mpɔtam bi a wɔaka wɔn ho asɛm wɔ Kur’aan mu, nkurɔfoɔ a wɔnyaa ɔbɔfoɔ ne kɔkɔbɔ, nanso wɔpaw pow sene adwendwene. Di wɔn asɛm no akyi denam nsɛnkyerɛnne asia so, efi kɔkɔbɔ a wɔde ma wɔ ɔkwan a ɛkɔ akyiri so kosi bere a etwa to wɔ anɔpatutuutu so, na da nnipa ko a na wɔyɛ adi.",
+  "clues": [
+    "Na yɛyɛ nkurɔfo a wɔsomaa ɔbɔfo kɔ yɛn nkyɛn, na yɛpo no",
+    "Yɛyɛɛ aniwu nneyɛe wɔ baguam na wɔbɔɔ yɛn kɔkɔ wɔ ho",
+    "Yɛhwehwɛɛ sɛ yɛbɛtow ahyɛ ahɔho a wɔbaa yɛn somafo fie no so",
+    "Ná yɛn ani afura, nanso yɛkɔɔ so pow no",
+    "Wɔdanee yɛn kurow no na abo osu tɔe guu yɛn so",
+    "Ɔpae a ano yɛ den bi gyee yɛn bere a owia apuei no, na ɛmaa yɛdanee yɛn ho wɔ yɛn atrae"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Meyɛ Henanom?",
+      "options": [
+        "Nnipa a wɔwɔ Thamud",
+        "Nnipa a wɔwɔ Lut",
+        "Nnipa a wɔwɔ ‘Ad",
+        "Nnipa a Wɔte Madyan",
+        "Nnipa a wɔwɔ Nuh"
+      ],
+      "answer": "Nnipa a wɔwɔ Lut"
+    },
+    "trial": {
+      "label": "Sɔhwɛ/Asɛm a esii",
+      "options": [
+        "Wɔn somafo a wɔpow wɔn na wɔhwehwɛ sɛ wɔbɛtow ahyɛ n’ahɔho so",
+        "Ɔsrɛ sɛ wɔmma no pon a wɔatrɛw mu afi soro",
+        "Ahwehwɛ sɛ yoma-bere fi ɔbotan mu ba",
+        "Abantenten a wɔbɛkyekye sɛnea ɛbɛyɛ a sodifo bi betumi ahwɛ ɔsoro",
+        "Wɔgyee wɔn nkwa wɔ adaka mu firii nsuyiri mu"
+      ],
+      "answer": "Wɔn somafo a wɔpow wɔn na wɔhwehwɛ sɛ wɔbɛtow ahyɛ n’ahɔho so"
+    },
+    "location": {
+      "label": "Ade Titiriw",
+      "options": [
+        "Yoma babea bi a ofi ɔbotan mu repue",
+        "Turo a asase amene",
+        "Pono bi a ɛtrɛw fi soro",
+        "Kurow bi bubui a abo tɔe guu so",
+        "Adaka bi a ɛrehuruhuruw wɔ nsuyiri kɛse bi so"
+      ],
+      "answer": "Kurow bi bubui a abo tɔe guu so"
+    },
+    "outcome": {
+      "label": "Nsunsuansoɔ",
+      "options": [
+        "Wogyee wɔn nkwa na wɔmaa wɔn pon fi soro",
+        "Asase no menee wɔn",
+        "Ɔtopae a ano yɛ den bi gyee wɔn bere a owia apuei no",
+        "Aprannaa bɔɔ wɔn bere a wɔhwehwɛɛ yoma abere no akyi",
+        "Mframa a ano yɛ den sɛee wɔn anadwo ason"
+      ],
+      "answer": "Ɔtopae a ano yɛ den bi gyee wɔn bere a owia apuei no"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

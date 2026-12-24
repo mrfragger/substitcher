@@ -1,0 +1,61 @@
+{
+  "title": "Die umgestürzte Stadt bei Sonnenaufgang",
+  "intro": "Sie folgen den Spuren einer im Koran erwähnten Gemeinschaft, eines Volkes, das einen Gesandten und eine Warnung empfing, sich aber für Ablehnung statt Besinnung entschied. Verfolgen Sie ihre Geschichte anhand von sechs Hinweisen, von einer allgemeinen Warnung bis zu einem letzten Augenblick im Morgengrauen, und entdecken Sie, wer sie waren.",
+  "clues": [
+    "Wir waren ein Volk, zu dem ein Bote gesandt wurde, und wir wiesen ihn zurück.",
+    "Wir begingen schändliche Taten in der Öffentlichkeit und wurden davor gewarnt.",
+    "Wir versuchten, die Gäste anzugreifen, die zum Haus unseres Boten kamen.",
+    "Unsere Augen waren verblendet, doch wir hielten an unserer Ablehnung fest.",
+    "Unsere Stadt wurde umgestürzt und ein Steinhagel fiel auf uns herab.",
+    "Ein gewaltiger Sturm erfasste uns bei Sonnenaufgang und warf unsere Häuser um."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Das Volk von Thamud",
+        "Das Volk von Lut",
+        "Die Leute von 'Ad",
+        "Das Volk von Madyan",
+        "Das Volk von Nuh"
+      ],
+      "answer": "Das Volk von Lut"
+    },
+    "trial": {
+      "label": "Prozess/Veranstaltung",
+      "options": [
+        "Er wies ihren Boten zurück und versuchte, seine Gäste anzugreifen.",
+        "Ich bitte um eine himmlische Tischdekoration.",
+        "Sie verlangte, dass eine Kamelstute aus dem Felsen hervortritt.",
+        "Errichtung eines Turms, damit ein Herrscher zum Himmel blicken konnte.",
+        "In einer Arche vor einer Flut gerettet werden"
+      ],
+      "answer": "Er wies ihren Boten zurück und versuchte, seine Gäste anzugreifen."
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Eine Kamelstute, die aus einem Felsen auftaucht",
+        "Ein Garten, der von der Erde verschluckt wurde",
+        "Ein vom Himmel gedeckter Tisch",
+        "Eine Stadt, die umgestürzt ist, von Steinen bedeckt",
+        "Eine Arche, die auf einer großen Flut treibt"
+      ],
+      "answer": "Eine Stadt, die umgestürzt ist, von Steinen bedeckt"
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Sie wurden gerettet und erhielten einen Tisch vom Himmel.",
+        "Sie wurden von der Erde verschluckt",
+        "Ein gewaltiger Sturm erfasste sie bei Sonnenaufgang.",
+        "Sie wurden vom Blitz getroffen, nachdem sie eine Kamelstute verlangt hatten.",
+        "Sie wurden sieben Nächte lang von einem heftigen Wind zerstört."
+      ],
+      "answer": "Ein gewaltiger Sturm erfasste sie bei Sonnenaufgang."
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

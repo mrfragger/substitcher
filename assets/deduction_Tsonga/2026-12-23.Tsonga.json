@@ -1,0 +1,61 @@
+{
+  "title": "Timbhoni Leti Nga Etlhelo Ka Migodi Leyi Hisaka",
+  "intro": "Anakanya hi xivono lexi hlamuseriweke eka Quran laha ntlawa wu tshameke wu rhendzela ndzilo lowu wu wu lunghiseleleke, wu hlalela ndzingo lowu vavaka lowu humelelaka eka vapfumeri lava alaka ku tshika ripfumelo ra vona. Xifaniso lexi xi rhukaniwile eka nhlavutelo hikwalaho ka leswi endliweke endhawini yoleyo, naswona vuxokoxoko lebyi landzelaka byi paluxa xitori xa nxaniso lexi voniweke ekusuhi.",
+  "clues": [
+    "A hi ri vanhu etikweni leri ripfumelo a ri kanetiwa.",
+    "Hi cele migodi emisaveni.",
+    "Hi tate migodi yoleyo hi ndzilo ni mafurha.",
+    "Hi tshame hi rhendzele ndzilo tanihi timbhoni.",
+    "Hi vone leswi a swi endliwa eka vapfumeri lava a va nga ta fularhela ripfumelo ra vona.",
+    "Vapfumeri volavo a va vengiwa hi hina ntsena hikuva a va pfumela eka Allah, Lowa Matimba Hinkwawo, Loyi a Dzunisiwaka."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Xana Ndzi mani?",
+      "options": [
+        "Vanhu va Lut",
+        "Vanhu va le Thamud",
+        "Vaseketeri va Mugodi",
+        "Vanhu va 'Ad",
+        "Vanhu va le Shuayb"
+      ],
+      "answer": "Vaseketeri va Mugodi"
+    },
+    "trial": {
+      "label": "Xikambelo/Xiendlakalo",
+      "options": [
+        "Ku hoxiwa exihlobyeni",
+        "Ku nwela eka ndhambi",
+        "Ku mitiwa hi nhlampfi leyikulu",
+        "Ku hisa vapfumeri emigodini leyi taleke hi ndzilo",
+        "Ku hundzuriwa ribye"
+      ],
+      "answer": "Ku hisa vapfumeri emigodini leyi taleke hi ndzilo"
+    },
+    "location": {
+      "label": "Xiphemu xa Nkoka",
+      "options": [
+        "Xihlovo xa le Egipta",
+        "Bako leri nga entshaveni",
+        "Migodi leyi taleke hi ndzilo",
+        "Xitombo xa nhlampfi leyikulu",
+        "Xihlahla lexi pfurhaka"
+      ],
+      "answer": "Migodi leyi taleke hi ndzilo"
+    },
+    "outcome": {
+      "label": "Mbuyelo",
+      "options": [
+        "Ku rhukaniwa hi ku xanisa vapfumeri",
+        "Ku nyikiwe mfumo",
+        "U pfuxiwile tanihi muprofeta",
+        "Ku ponisiwa eka ku nwela",
+        "Ku mitiwa hi nhlampfi leyikulu"
+      ],
+      "answer": "Ku rhukaniwa hi ku xanisa vapfumeri"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

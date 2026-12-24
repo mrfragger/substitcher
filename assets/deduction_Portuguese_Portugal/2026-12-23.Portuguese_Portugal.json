@@ -1,0 +1,61 @@
+{
+  "title": "As Testemunhas ao Lado das Fossas de Queima",
+  "intro": "Imagine uma cena descrita no Alcorão, onde um grupo se reúne ao redor de uma fogueira que prepararam, observando um doloroso julgamento para os crentes que se recusam a abandonar sua fé. Essa figura é amaldiçoada na revelação pelo que aconteceu naquele lugar, e os detalhes que se seguem revelam uma história de perseguição presenciada de perto.",
+  "clues": [
+    "Éramos um povo numa terra onde a fé era rejeitada.",
+    "Cavamos buracos na terra.",
+    "Enchemos aqueles buracos com fogo e combustível.",
+    "Sentamo-nos ao redor da fogueira como testemunhas.",
+    "Vimos o que foi feito aos crentes que não se afastaram da sua fé.",
+    "Esses crentes eram odiados por nós apenas porque acreditavam em Alá, o Todo-Poderoso, o Louvável."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "O povo de Lut",
+        "O povo de Thamud",
+        "Os Companheiros da Trincheira",
+        "O povo de 'Ad",
+        "O povo de Shuayb"
+      ],
+      "answer": "Os Companheiros da Trincheira"
+    },
+    "trial": {
+      "label": "Teste/Evento",
+      "options": [
+        "Ser jogado em um poço",
+        "Ser afogado em uma enchente",
+        "Ser engolido por um peixe enorme",
+        "Crentes sendo queimados em fossos cheios de fogo",
+        "Ser transformado em pedra"
+      ],
+      "answer": "Crentes sendo queimados em fossos cheios de fogo"
+    },
+    "location": {
+      "label": "Elemento chave",
+      "options": [
+        "Um poço no Egito",
+        "Uma caverna em uma montanha",
+        "Poços cheios de fogo",
+        "A barriga de um peixe grande",
+        "Uma sarça ardente"
+      ],
+      "answer": "Poços cheios de fogo"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Amaldiçoado por perseguir os crentes",
+        "Dado um reino",
+        "Elevado como profeta",
+        "Salvo do afogamento",
+        "Engolido por um peixe enorme"
+      ],
+      "answer": "Amaldiçoado por perseguir os crentes"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

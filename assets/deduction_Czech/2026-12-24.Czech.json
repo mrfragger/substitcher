@@ -1,0 +1,61 @@
+{
+  "title": "Převrácené město při východu slunce",
+  "intro": "Sledujete komunitu zmíněnou v Koránu, lid, který obdržel posla a varování, ale dal přednost odmítnutí před zamyšlením. Sledujte jejich příběh prostřednictvím šesti indicií, od obecného varování až po poslední okamžik za úsvitu, a odhalte, kdo byli.",
+  "clues": [
+    "Byli jsme lidem, k němuž byl vyslán posel, a my jsme ho odmítli",
+    "Veřejně jsme se dopustili hanebných činů a byli jsme před nimi varováni",
+    "Snažili jsme se napadnout hosty, kteří přišli do domu našeho posla",
+    "Naše oči byly zaslepené, přesto jsme setrvávali ve svém odmítání",
+    "Naše město bylo zbořeno a na nás padal déšť kamení",
+    "Za úsvitu nás zastihl silný poryv větru a nechal nás převrácené v našich příbytcích"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Lidé z Thamudu",
+        "Lutův lid",
+        "Lidé z 'Ad",
+        "Lidé z Madyanu",
+        "Lidé z Nuha"
+      ],
+      "answer": "Lutův lid"
+    },
+    "trial": {
+      "label": "Zkušební verze/událost",
+      "options": [
+        "Odmítajíce jejich posla a snažící se napadnout jeho hosty",
+        "Žádám o stůl prostřený z nebe",
+        "Požadující, aby se velbloudice vynořila ze skály",
+        "Stavba věže, aby vládce mohl hledět na nebesa",
+        "Být zachráněn v arše před potopou"
+      ],
+      "answer": "Odmítajíce jejich posla a snažící se napadnout jeho hosty"
+    },
+    "location": {
+      "label": "Klíčový prvek",
+      "options": [
+        "Velbloudice vycházející ze skály",
+        "Zahrada pohlcená zemí",
+        "Stůl prostřený z nebe",
+        "Město převrácené a na něj prší kamení",
+        "Archa plující na velké potopě"
+      ],
+      "answer": "Město převrácené a na něj prší kamení"
+    },
+    "outcome": {
+      "label": "Výsledek",
+      "options": [
+        "Byli spaseni a dostali stůl z nebe",
+        "Byli pohlceni zemí",
+        "Při východu slunce je zachvátil silný poryv větru",
+        "Zasáhl je blesk poté, co požadovali velbloudičku.",
+        "Sedm nocí je ničil prudký vítr"
+      ],
+      "answer": "Při východu slunce je zachvátil silný poryv větru"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

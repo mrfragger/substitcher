@@ -1,0 +1,61 @@
+{
+  "title": "Wuro Ɓooyngo e Fuɗnaange",
+  "intro": "Oɗon njiyloo renndo ngo Quraana haali, leñol keɓngol nulaaɗo e jeertinaango, kono suɓiima jaɓde e miijaade. Rewrude e daartol maɓɓe e nder nate jeegom, gila e jeertinaango huuɓtodinngo haa e sahaa cakkitiiɗo fajiri, e udditde hol ɓe ngonnoo.",
+  "clues": [
+    "Enen ngonnoo ko leñol ngol nelaaɗo neldaa, en calii ɗum",
+    "Min mbaɗii golle hersiniiɗe e yeeso yimɓe, min njeertinaama heen",
+    "Min njiɗi ko ƴattaade hoɓɓe arɓe e galle nulaaɗo amen",
+    "Gite amen ɓuuɓnaama, kono min tiiɗnii e jaɓde amen",
+    "Wuro amen yani, toɓo kaaƴe yani e amen",
+    "Puccitgol mawngol nanngi en e fuɗnaange, acci en e ɓuuɓde e nder hoɗorɗe men"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hol ko ngonmi?",
+      "options": [
+        "Yimɓe Samuuda",
+        "Yimɓe Luut",
+        "Yimɓe 'Ad",
+        "Yimɓe Madyanaaɓe",
+        "Yimɓe Nuuhu"
+      ],
+      "answer": "Yimɓe Luut"
+    },
+    "trial": {
+      "label": "Ñaawoore/Kewu",
+      "options": [
+        "Jaɓde nelaaɗo maɓɓe e yiɗde fiyde hoɓɓe makko",
+        "Ñaagaade taabal yaajngal gila asamaan",
+        "Ɗaɓɓude gelooɗi debbo yalta e haayre",
+        "Mahde suudu toowndu mbele laamɗo ina waawa ndaarde asamaan",
+        "Hisneede e nder laana e ilam"
+      ],
+      "answer": "Jaɓde nelaaɗo maɓɓe e yiɗde fiyde hoɓɓe makko"
+    },
+    "location": {
+      "label": "Elemen keyɗo",
+      "options": [
+        "Gelooɗi debbo ina njalta e haayre",
+        "Jardiin mo leydi muɗi",
+        "Taabal yaajngal gila dow asamaan",
+        "Wuro ɓuuɓngo, kaaƴe ina toɓa e dow mum",
+        "Laana ina ɓuuɓtoo e dow ilam mawɗam"
+      ],
+      "answer": "Wuro ɓuuɓngo, kaaƴe ina toɓa e dow mum"
+    },
+    "outcome": {
+      "label": "Keeɓal",
+      "options": [
+        "Ɓe kisnaama, ɓe ndokkaama taabal ummoraade dow asamaan",
+        "Leydi moɗi ɓe",
+        "Puccu mawngu nanngi ɓe nde naange fuɗi",
+        "Ɓe piyi ɗum ko ƴiiƴam caggal nde ɓe ɗaɓɓi gelooɗi debbo",
+        "Henndu bonndu halki ɗe jemmaaji joweeɗiɗi"
+      ],
+      "answer": "Puccu mawngu nanngi ɓe nde naange fuɗi"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

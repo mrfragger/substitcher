@@ -1,0 +1,61 @@
+{
+  "title": "Umi Testígo oĩva umi yvykua hendýva ykére",
+  "intro": "Peñeimagina peteĩ escena oñemombe’úva Corán-pe peteĩ grupo oguapyhápe peteĩ tata ombosako’iva’ekue jerére, ohechávo peteĩ juicio hasýva ojedesarrolla umi ogueroviávape ĝuarã ombotovéva oheja haĝua ijerovia. Ko figura oñemaldeci revelación-pe umi mba’e ojejapova’ekuére upe tendápe, ha umi detalle oúva upe rire ohechauka peteĩ tembiasakue persecución rehegua ojehechava’ekue aty’ígui.",
+  "clues": [
+    "Ore haʼe vaʼekue peteĩ puévlo oĩva peteĩ tetãme oñembohováihápe jerovia.",
+    "Rojo’o yvykua yvýpe.",
+    "Romyenyhẽ umi yvykua tata ha kombustívlegui.",
+    "Roguapy tata jerére testigo ramo.",
+    "Rohecha mba'épa ojejapo umi ogueroviávare ndojehejareimo'ãiva ijeroviagui.",
+    "Umi ogueroviávape ore ndocha’éi ojerovia haguére Allah-re añoite, pe Ipu’akapáva, pe Ojeguerohorýva."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mávapa che?",
+      "options": [
+        "Tavayguakuéra Lut",
+        "Umi Tavayguakuéra Támud-gua",
+        "Umi Compañeros de la Zanja",
+        "Umi Tavayguakuéra 'Ad",
+        "Umi Tavayguakuéra Shuayb-pegua"
+      ],
+      "answer": "Umi Compañeros de la Zanja"
+    },
+    "trial": {
+      "label": "Juicio/Evento rehegua",
+      "options": [
+        "Ojeity peteĩ ykuápe",
+        "Ojejahoga haguére peteĩ inundación-pe",
+        "Ojetragávo peteĩ pira tuicháva",
+        "Ohapývo umi ogueroviávape umi yvykua henyhẽva tatagui",
+        "Ojejapóvo chugui ita"
+      ],
+      "answer": "Ohapývo umi ogueroviávape umi yvykua henyhẽva tatagui"
+    },
+    "location": {
+      "label": "Elemento Clave rehegua",
+      "options": [
+        "Peteĩ ykua oĩva Egiptope",
+        "Peteĩ itakua oĩva peteĩ yvyty ári",
+        "Yvykua henyhẽva tatagui",
+        "Pira guasu rye",
+        "Peteĩ ka’avo hendýva"
+      ],
+      "answer": "Yvykua henyhẽva tatagui"
+    },
+    "outcome": {
+      "label": "Sẽ",
+      "options": [
+        "Ojemaldeci opersegi haguére umi ogueroviávape",
+        "Oñeme’ẽ chupe peteĩ rréino",
+        "Oñemopu’ã proféta ramo",
+        "Ojesalva oñembohypa haguã",
+        "Otragákuri peteĩ pira guasu"
+      ],
+      "answer": "Ojemaldeci opersegi haguére umi ogueroviávape"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

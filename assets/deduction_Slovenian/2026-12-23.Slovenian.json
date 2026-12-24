@@ -1,0 +1,61 @@
+{
+  "title": "Priče ob gorečih jamah",
+  "intro": "Predstavljajte si prizor, opisan v Koranu, kjer skupina sedi okoli ognja, ki so ga pripravili, in opazuje bolečo preizkušnjo, ki se odvija za vernike, ki nočejo opustiti svoje vere. Ta lik je v razodetju preklet zaradi tega, kar se je zgodilo na tem mestu, podrobnosti, ki sledijo, pa razkrivajo zgodbo o preganjanju, ki smo mu bili priča od blizu.",
+  "clues": [
+    "Bili smo ljudje v deželi, kjer so veri nasprotovali.",
+    "Izkopali smo jame v zemlji.",
+    "Te jame smo napolnili z ognjem in gorivom.",
+    "Sedeli smo okoli ognja kot priče.",
+    "Videli smo, kaj se je zgodilo vernikom, ki se niso odvrnili od svoje vere.",
+    "Te vernike smo sovražili samo zato, ker so verjeli v Alaha, Vsemogočnega, Hvalevrednega."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Lutovo ljudstvo",
+        "Ljudje iz Thamuda",
+        "Spremljevalci jarka",
+        "Ljudje iz 'Ad",
+        "Prebivalci Šuajba"
+      ],
+      "answer": "Spremljevalci jarka"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "Biti vržen v vodnjak",
+        "Utopitev v poplavi",
+        "Biti pogoltnjen s strani velike ribe",
+        "Sežiganje vernikov v ognjenih jamah",
+        "Spremenjen v kamen"
+      ],
+      "answer": "Sežiganje vernikov v ognjenih jamah"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Vodnjak v Egiptu",
+        "Jama v gori",
+        "Jame, polne ognja",
+        "Trebuh velike ribe",
+        "Goreči grm"
+      ],
+      "answer": "Jame, polne ognja"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Preklet zaradi preganjanja vernikov",
+        "Dano kraljestvo",
+        "Vzgojen kot prerok",
+        "Rešen pred utopitvijo",
+        "Pogoltnila ga je velika riba"
+      ],
+      "answer": "Preklet zaradi preganjanja vernikov"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Dëkk biñ daaneel ci penku jant bi",
+  "intro": "Yaa ngi topp askan wuñ wax ci Al Quran, askan wu jot ndaw ak àrtu, waaye ñu tànn bañ ci kaw xalaat. Toppal seen jaar-jaar ci juróom benni tegtal, dalee ko ci àrtu bu mag ba ci waxtu bu mujj ci fajar, nga xam ñooy kan.",
+  "clues": [
+    "Nun ay xeet la woon yu ñu yónni woon ab ndaw, nu weddi ko",
+    "Nu def jëf yu ruslu ci kanam ñépp te ñu artu nu ci loolu",
+    "Nu ngi doon jéema dóor gan yi ñëwoon ci kër sunu ndaw",
+    "Sunuy bët dañu muur, waaye nu wéy di bañ",
+    "Sunu dëkk dafa daanu, xeer yu bari wàcci ci sunu kaw",
+    "Bi jant bi fenkee, nu am mbëkk bu am doole, nu bàyyi nu tëdd ci sunuy dëkkuwaay"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Man Kan laa?",
+      "options": [
+        "Waa Samud",
+        "Waa Lut",
+        "waa 'Ad",
+        "Waa Madyan",
+        "waa Nuh"
+      ],
+      "answer": "Waa Lut"
+    },
+    "trial": {
+      "label": "Jàngat/Xew-xew",
+      "options": [
+        "Dañu bañ seen ndaw, ba noppi di jéema song gan yi",
+        "Laaj taabal ju tasaaroo ci asamaan si",
+        "Laaj gaam bu jigéen génn ci xeer",
+        "Tabax ab tour ngir njiit mëna xool asamaan si",
+        "Mucc ci gaal ci mbënd"
+      ],
+      "answer": "Dañu bañ seen ndaw, ba noppi di jéema song gan yi"
+    },
+    "location": {
+      "label": "Ëlëm bu am solo",
+      "options": [
+        "Gaam bu jigéen bu génn ci xeer",
+        "Jardin bu suuf wann",
+        "Taabal bu tasaaroo ci asamaan si",
+        "Dëkk bu tass, xeer di taw ci kawam",
+        "Ark buy féey ci kaw mbënd mu mag"
+      ],
+      "answer": "Dëkk bu tass, xeer di taw ci kawam"
+    },
+    "outcome": {
+      "label": "Njureef",
+      "options": [
+        "Ñu mucc, ñu jox leen taabal ci asamaan",
+        "Suuf daal di leen wann.",
+        "Bi jant bi fenkee, mu am lu am doole lu leen jàpp",
+        "Dënd ak melax moo leen dóor ginaaw bi ñu laajee benn gaam bu jigéen",
+        "Ngelaw lu metti yàq leen ci diiru juróom ñaari guddi"
+      ],
+      "answer": "Bi jant bi fenkee, mu am lu am doole lu leen jàpp"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

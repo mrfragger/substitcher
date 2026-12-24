@@ -1,0 +1,61 @@
+{
+  "title": "Motse o Phetohileng Ha Letsatsi le Chaba",
+  "intro": "U ntse u latela sechaba se boletsoeng ho Quran, batho ba ileng ba amohela lenģosa le temoso, empa ba khetha ho lahloa ho feta ho nahana. Latela pale ea bona ka lintlha tse tšeletseng, ho tloha temosong e akaretsang ho isa motsotsong oa ho qetela ha mafube a hlaha, 'me u senole hore na ke bo-mang.",
+  "clues": [
+    "Re ne re le sechaba seo lenģosa le neng le rometsoe ho sona, 'me ra mo hana",
+    "Re entse liketso tse hlabisang lihlong phatlalatsa 'me ra lemosoa khahlanong le tsona",
+    "Re ne re batla ho hlasela baeti ba tlileng lapeng la lenģosa la rona",
+    "Mahlo a rona a ne a foufalitsoe, empa re ile ra tsitlallela ho lahloa ha rona",
+    "Motse oa rona o ile oa heletsoa 'me ra oeloa ke pula ea majoe",
+    "Ho ile ha hlaha pherekano e matla, ea re siea re ntse re phethoha matlong a rona."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke mang?",
+      "options": [
+        "Batho ba Thamud",
+        "Batho ba Lute",
+        "Batho ba 'Ad",
+        "Batho ba Madyan",
+        "Batho ba Nuh"
+      ],
+      "answer": "Batho ba Lute"
+    },
+    "trial": {
+      "label": "Nyeoe/Ketsahalo",
+      "options": [
+        "Ho hana lenģosa la bona le ho batla ho hlasela baeti ba hae",
+        "Ho kopa tafole e betliloeng leholimong",
+        "Ho batla hore kamele e tšehali e tsoe lefikeng",
+        "Ho haha ​​tora e le hore 'musi a ka sheba maholimo",
+        "Ho pholosoa ka arekeng moroallong"
+      ],
+      "answer": "Ho hana lenģosa la bona le ho batla ho hlasela baeti ba hae"
+    },
+    "location": {
+      "label": "Karolo ea Bohlokoa",
+      "options": [
+        "Kamele e tšehali e tsoa lefikeng",
+        "Serapa se metsoang ke lefatše",
+        "Tafole e pharalletseng ho tsoa leholimong",
+        "Motse o heleditsweng ka majwe a o nesetsang",
+        "Areka e phaphametseng holim'a moroallo o moholo"
+      ],
+      "answer": "Motse o heleditsweng ka majwe a o nesetsang"
+    },
+    "outcome": {
+      "label": "Sephetho",
+      "options": [
+        "Ba ile ba pholosoa 'me ba fuoa tafole e tsoang leholimong",
+        "Ba ile ba metsoa ke lefats'e",
+        "Ho phatloha ho matla ha letsatsi le chaba ba ile ba tšoaroa ke modumo o matla.",
+        "Ba ile ba otloa ke sealuma ka mor'a ho batla kamele e tšehali",
+        "Ba ile ba timetsoa ke moea o matla ka masiu a supileng"
+      ],
+      "answer": "Ho phatloha ho matla ha letsatsi le chaba ba ile ba tšoaroa ke modumo o matla."
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

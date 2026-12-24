@@ -1,0 +1,61 @@
+{
+  "title": "Los testigos junto a las fosas de cremación",
+  "intro": "Imagina una escena del Corán donde un grupo se sienta alrededor de una hoguera que ellos mismos prepararon, presenciando una dolorosa prueba para los creyentes que se niegan a abandonar su fe. Esta figura es maldecida en la revelación por lo ocurrido en ese lugar, y los detalles que siguen revelan una historia de persecución presenciada de cerca.",
+  "clues": [
+    "Éramos un pueblo en una tierra donde la fe era rechazada.",
+    "Cavamos hoyos en la tierra.",
+    "Llenamos esos pozos de fuego y combustible.",
+    "Nos sentamos alrededor del fuego como testigos.",
+    "Vimos lo que se les hizo a los creyentes que no quisieron renunciar a su fe.",
+    "Esos creyentes eran odiados por nosotros únicamente porque creían en Alá, el Todopoderoso, el Digno de Alabanza."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "El pueblo de Lut",
+        "El pueblo de Thamud",
+        "Los Compañeros de la Trinchera",
+        "La gente de 'Ad",
+        "El pueblo de Shuayb"
+      ],
+      "answer": "Los Compañeros de la Trinchera"
+    },
+    "trial": {
+      "label": "Prueba/Evento",
+      "options": [
+        "Ser arrojado a un pozo",
+        "Morir ahogado en una inundación",
+        "Ser tragado por un gran pez",
+        "Creyentes ardientes en fosas llenas de fuego",
+        "Ser convertido en piedra"
+      ],
+      "answer": "Creyentes ardientes en fosas llenas de fuego"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "Un pozo en Egipto",
+        "Una cueva en una montaña",
+        "Fosas llenas de fuego",
+        "El vientre de un gran pez",
+        "Una zarza ardiente"
+      ],
+      "answer": "Fosas llenas de fuego"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Malditos por perseguir a los creyentes",
+        "Dado un reino",
+        "Elevado como profeta",
+        "Salvado de ahogarse",
+        "Engullido por un gran pez"
+      ],
+      "answer": "Malditos por perseguir a los creyentes"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

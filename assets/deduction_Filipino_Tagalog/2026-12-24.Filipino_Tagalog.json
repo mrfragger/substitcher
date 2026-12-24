@@ -1,0 +1,61 @@
+{
+  "title": "Ang Binaligtad na Lungsod sa Pagsikat ng Araw",
+  "intro": "Sinusubaybayan mo ang isang komunidad na nabanggit sa Quran, isang bayang nakatanggap ng mensahero at babala, ngunit pinili ang pagtanggi kaysa sa pagninilay-nilay. Sundan ang kanilang kwento sa anim na pahiwatig, mula sa isang pangkalahatang babala hanggang sa huling sandali ng pagbubukang-liwayway, at tuklasin kung sino sila.",
+  "clues": [
+    "Kami ay isang bayang pinadalhan ng isang sugo, at aming tinanggihan siya",
+    "Nakagawa kami ng mga kahiya-hiyang gawain sa publiko at binalaan laban sa mga ito",
+    "Tinangka naming saktan ang mga panauhing pumunta sa bahay ng aming mensahero",
+    "Nabulag ang aming mga mata, ngunit patuloy pa rin kaming tumanggi",
+    "Ang aming lungsod ay binaligtad at bumuhos sa amin ang ulan ng mga bato",
+    "Isang malakas na pagsabog ang bumungad sa amin pagsikat ng araw, na nag-iwan sa amin na natumba sa aming mga tahanan"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Sino Ako?",
+      "options": [
+        "Ang mga Tao ng Thamud",
+        "Ang mga Tao ni Lut",
+        "Ang mga Tao ng 'Ad",
+        "Ang mga Tao ng Madyan",
+        "Ang mga Tao ni Nuh"
+      ],
+      "answer": "Ang mga Tao ni Lut"
+    },
+    "trial": {
+      "label": "Pagsubok/Kaganapan",
+      "options": [
+        "Pagtanggi sa kanilang mensahero at paghangad na saktan ang kanyang mga bisita",
+        "Humihingi ng mesa na inihain mula sa langit",
+        "Paghingi ng babaeng kamelyo na lumabas mula sa bato",
+        "Paggawa ng tore upang ang isang pinuno ay makatingin sa kalangitan",
+        "Ang pagkaligtas sa loob ng arka mula sa baha"
+      ],
+      "answer": "Pagtanggi sa kanilang mensahero at paghangad na saktan ang kanyang mga bisita"
+    },
+    "location": {
+      "label": "Pangunahing Elemento",
+      "options": [
+        "Isang babaeng kamelyo na lumalabas mula sa bato",
+        "Isang hardin na nilamon ng lupa",
+        "Isang mesa na inihain mula sa langit",
+        "Isang lungsod ang nabaligtad at inuulan ng mga bato",
+        "Isang arka na lumulutang sa gitna ng isang malaking baha"
+      ],
+      "answer": "Isang lungsod ang nabaligtad at inuulan ng mga bato"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Sila ay naligtas at binigyan ng hapag mula sa langit",
+        "Nilamon sila ng lupa",
+        "Isang malakas na pagsabog ang sumalubong sa kanila sa pagsikat ng araw",
+        "Tinamaan sila ng kidlat matapos humingi ng isang kamelyong babae",
+        "Nawasak sila ng malakas na hangin sa loob ng pitong gabi"
+      ],
+      "answer": "Isang malakas na pagsabog ang sumalubong sa kanila sa pagsikat ng araw"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

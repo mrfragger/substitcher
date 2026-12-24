@@ -1,0 +1,61 @@
+{
+  "title": "Guta Rakakundwa Pakubuda Kwezuva",
+  "intro": "Uri kutsvaga vanhu vanotaurwa muKorani, vanhu vakagamuchira mutumwa nenyevero, asi vakasarudza kurambwa pane kufungisisa. Tevedzera nyaya yavo kuburikidza nezviratidzo zvitanhatu, kubva panyevero kusvika panguva yekupedzisira mambakwedza, wobva waziva kuti vaiva vanaani.",
+  "clues": [
+    "Taiva vanhu vakatumirwa nhume, uye takamuramba",
+    "Takaita mabasa anonyadzisa pachena uye takanyeverwa kuti tisaaite",
+    "Takaedza kurwisa vaenzi vakauya kumba kwemutumwa wedu",
+    "Maziso edu akapofumadzwa, asi takaramba tichiramba",
+    "Guta redu rakaparadzwa uye mvura yematombo yakatiwira",
+    "Kuputika kukuru kwakatibata zuva richibuda, zvikatisiya tava kudonha mudzimba dzedu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Vanhu veThamud",
+        "Vanhu veLut",
+        "Vanhu ve'Ad",
+        "Vanhu vekuMadyan",
+        "Vanhu veNuh"
+      ],
+      "answer": "Vanhu veLut"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Kuramba mutumwa wavo uye kutsvaga kurwisa vaenzi vake",
+        "Kukumbira tafura yakarongwa kubva kudenga",
+        "Kuda kuti ngamera hadzi ibude padombo",
+        "Kuvaka shongwe kuitira kuti mutongi agone kutarisa denga",
+        "Kuponeswa muareka kubva mumafashamo"
+      ],
+      "answer": "Kuramba mutumwa wavo uye kutsvaga kurwisa vaenzi vake"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Ngamera hadzi ichibuda padombo",
+        "Bindu rakamedzwa nenyika",
+        "Tafura yakapararira kubva kudenga",
+        "Guta rakaparadzwa nematombo achinaya pamusoro paro",
+        "Areka iri kuyangarara pamusoro pemafashamo makuru"
+      ],
+      "answer": "Guta rakaparadzwa nematombo achinaya pamusoro paro"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Vakaponeswa uye vakapihwa tafura kubva kudenga",
+        "Vakamedzwa nenyika",
+        "Kubvunda kukuru kwakavabata pakubuda kwezuva",
+        "Vakarohwa nemheni mushure mekunge vakumbira ngamera hadzi",
+        "Vakaparadzwa nemhepo ine simba kwehusiku hunomwe"
+      ],
+      "answer": "Kubvunda kukuru kwakavabata pakubuda kwezuva"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

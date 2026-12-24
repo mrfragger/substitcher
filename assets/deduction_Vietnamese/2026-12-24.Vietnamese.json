@@ -1,0 +1,61 @@
+{
+  "title": "Thành phố bị lật đổ lúc bình minh",
+  "intro": "Bạn đang lần theo dấu vết của một cộng đồng được nhắc đến trong Kinh Qur'an, một dân tộc đã nhận được sứ giả và lời cảnh báo, nhưng lại chọn cách chối bỏ thay vì suy ngẫm. Hãy theo dõi câu chuyện của họ qua sáu manh mối, từ lời cảnh báo chung chung đến khoảnh khắc cuối cùng lúc bình minh, và khám phá xem họ là ai.",
+  "clues": [
+    "Chúng ta là một dân tộc được phái đến, nhưng chúng ta đã chối bỏ người ấy.",
+    "Chúng tôi đã phạm những hành vi đáng xấu hổ nơi công cộng và đã bị cảnh cáo về những hành vi đó.",
+    "Chúng tôi đã tìm cách tấn công những vị khách đến nhà người đưa tin của chúng tôi.",
+    "Mắt chúng ta đã bị che mờ, nhưng chúng ta vẫn ngoan cố từ chối.",
+    "Thành phố của chúng tôi bị đảo lộn và một trận mưa đá trút xuống chúng tôi.",
+    "Một tiếng nổ lớn ập đến lúc bình minh, khiến chúng tôi bị lật nhà cửa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tôi là ai?",
+      "options": [
+        "Người dân Thamud",
+        "Người dân Lut",
+        "Người dân 'Ad",
+        "Người dân Madyan",
+        "Người dân Nuh"
+      ],
+      "answer": "Người dân Lut"
+    },
+    "trial": {
+      "label": "Thử nghiệm/Sự kiện",
+      "options": [
+        "Từ chối người đưa tin của họ và tìm cách tấn công khách của ông ta.",
+        "Cầu xin một bữa tiệc thịnh soạn như từ thiên đường",
+        "Yêu cầu một con lạc đà cái chui ra từ tảng đá",
+        "Xây dựng một tòa tháp để người cai trị có thể nhìn lên bầu trời.",
+        "Được cứu sống trên một con tàu khỏi trận lụt."
+      ],
+      "answer": "Từ chối người đưa tin của họ và tìm cách tấn công khách của ông ta."
+    },
+    "location": {
+      "label": "Yếu tố chính",
+      "options": [
+        "Một con lạc đà cái xuất hiện từ tảng đá.",
+        "Một khu vườn bị đất nuốt chửng",
+        "Một bữa tiệc thịnh soạn như từ trên trời rơi xuống.",
+        "Một thành phố bị đảo lộn bởi những cơn mưa đá trút xuống.",
+        "Một con thuyền Noah trôi nổi trên trận đại hồng thủy."
+      ],
+      "answer": "Một thành phố bị đảo lộn bởi những cơn mưa đá trút xuống."
+    },
+    "outcome": {
+      "label": "Kết quả",
+      "options": [
+        "Họ đã được cứu rỗi và được ban cho một bữa tiệc từ thiên đường.",
+        "Chúng bị đất nuốt chửng",
+        "Một luồng gió mạnh ập đến họ lúc bình minh.",
+        "Họ bị sét đánh sau khi đòi một con lạc đà cái.",
+        "Chúng đã bị một cơn gió dữ dội tàn phá suốt bảy đêm."
+      ],
+      "answer": "Một luồng gió mạnh ập đến họ lúc bình minh."
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

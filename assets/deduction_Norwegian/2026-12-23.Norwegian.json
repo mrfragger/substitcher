@@ -1,0 +1,61 @@
+{
+  "title": "Vitnene ved siden av brenngropene",
+  "intro": "Se for deg en scene beskrevet i Koranen der en gruppe sitter rundt et bål de har forberedt, og ser en smertefull prøvelse utfolde seg for troende som nekter å forlate sin tro. Denne skikkelsen er forbannet i åpenbaringen for det som ble gjort på det stedet, og detaljene som følger avslører en historie om forfølgelse som ble sett på nært hold.",
+  "clues": [
+    "Vi var et folk i et land der troen var imot.",
+    "Vi gravde groper i jorden.",
+    "Vi fylte disse gropene med ild og brensel.",
+    "Vi satt rundt bålet som vitner.",
+    "Vi så hva som ble gjort mot troende som ikke ville vende seg bort fra sin tro.",
+    "Disse troende ble hatet av oss bare fordi de trodde på Allah, den allmektige, den prisverdige."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Folket i Lut",
+        "Folket i Thamud",
+        "Grøftens følgesvenner",
+        "Folket i 'Ad",
+        "Folket i Shuayb"
+      ],
+      "answer": "Grøftens følgesvenner"
+    },
+    "trial": {
+      "label": "Prøve/arrangement",
+      "options": [
+        "Å bli kastet i en brønn",
+        "Å drukne i en flom",
+        "Å bli slukt av en stor fisk",
+        "Brennende troende i ildfylte groper",
+        "Blir forvandlet til stein"
+      ],
+      "answer": "Brennende troende i ildfylte groper"
+    },
+    "location": {
+      "label": "Nøkkelelement",
+      "options": [
+        "En brønn i Egypt",
+        "En hule i et fjell",
+        "Groper fylt med ild",
+        "Magen til en stor fisk",
+        "En brennende busk"
+      ],
+      "answer": "Groper fylt med ild"
+    },
+    "outcome": {
+      "label": "Utfall",
+      "options": [
+        "Forbannet for å ha forfulgt troende",
+        "Gitt et kongerike",
+        "Oppvokst som profet",
+        "Reddet fra drukning",
+        "Svelget av en stor fisk"
+      ],
+      "answer": "Forbannet for å ha forfulgt troende"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

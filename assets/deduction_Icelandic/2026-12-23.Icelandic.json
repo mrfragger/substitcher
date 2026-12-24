@@ -1,0 +1,61 @@
+{
+  "title": "Vottarnir við brennandi gryfjurnar",
+  "intro": "Ímyndaðu þér atriði sem lýst er í Kóraninum þar sem hópur situr við eld sem þeir hafa útbúið og horfir á sársaukafulla raun gerast fyrir trúaða sem neita að yfirgefa trú sína. Þessi persóna er bölvuð í opinberun fyrir það sem var gert á þeim stað, og smáatriðin sem fylgja sýna sögu um ofsóknir sem við höfum orðið vitni að af návígi.",
+  "clues": [
+    "Við vorum fólk í landi þar sem trú var andvíg.",
+    "Við grófum gryfjur í jörðina.",
+    "Við fylltum þessar gryfjur með eldi og eldsneyti.",
+    "Við sátum umhverfis eldinn sem vitni.",
+    "Við sáum hvað var gert við trúaða sem vildu ekki snúa baki við trú sinni.",
+    "Þessir trúuðu voru einungis hötaðir af okkur vegna þess að þeir trúðu á Allah, hinn almáttuga, hinn lofsverða."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hver er ég?",
+      "options": [
+        "Fólkið í Lút",
+        "Fólkið í Thamud",
+        "Félagar skotgrafarinnar",
+        "Fólkið í 'Ad",
+        "Fólkið í Shuayb"
+      ],
+      "answer": "Félagar skotgrafarinnar"
+    },
+    "trial": {
+      "label": "Tilraun/Viðburður",
+      "options": [
+        "Að vera kastað í brunn",
+        "Að drukkna í flóði",
+        "Að vera gleyptur af stórum fiski",
+        "Brennandi trúaðir í eldfylltum gryfjum",
+        "Að verða að steini"
+      ],
+      "answer": "Brennandi trúaðir í eldfylltum gryfjum"
+    },
+    "location": {
+      "label": "Lykilatriði",
+      "options": [
+        "Brunnur í Egyptalandi",
+        "Helli í fjalli",
+        "Gryfjur fullar af eldi",
+        "Magi stórfisks",
+        "Brennandi runni"
+      ],
+      "answer": "Gryfjur fullar af eldi"
+    },
+    "outcome": {
+      "label": "Niðurstaða",
+      "options": [
+        "Bölvaður fyrir að ofsækja trúaða",
+        "Gefið konungsríki",
+        "Upprisinn sem spámaður",
+        "Bjargað frá drukknun",
+        "Gleypt af stórum fiski"
+      ],
+      "answer": "Bölvaður fyrir að ofsækja trúaða"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Prevrátené mesto pri východe slnka",
+  "intro": "Sledujete komunitu spomínanú v Koráne, ľudí, ktorí dostali posla a varovanie, no namiesto zamyslenia sa rozhodli odmietnuť. Sledujte ich príbeh prostredníctvom šiestich indícií, od všeobecného varovania až po posledný okamih za úsvitu, a odhaľte, kto boli.",
+  "clues": [
+    "Boli sme ľudom, ku ktorému bol vyslaný posol, a my sme ho odmietli.",
+    "Verejne sme sa dopustili hanebných skutkov a boli sme pred nimi varovaní",
+    "Snažili sme sa napadnúť hostí, ktorí prišli do domu nášho posla",
+    "Naše oči boli zaslepené, no napriek tomu sme vytrvali v našom odmietnutí",
+    "Naše mesto bolo zrútené a padal na nás dážď z kameňov",
+    "Pri východe slnka nás zastihol silný vietor a nechal nás prevrátených v našich príbytkoch"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Ľudia z Thamudu",
+        "Lutov ľud",
+        "Ľudia z Adu",
+        "Ľudia z Madyanu",
+        "Ľudia z Nuha"
+      ],
+      "answer": "Lutov ľud"
+    },
+    "trial": {
+      "label": "Skúšobná verzia/udalosť",
+      "options": [
+        "Odmietajú ich posla a snažia sa napadnúť jeho hostí",
+        "Žiadam o stôl prestretý z neba",
+        "Žiadajúc, aby sa ťava vynorila zo skaly",
+        "Postavenie veže, aby sa vládca mohol pozerať na nebo",
+        "Byť zachránený v korábe pred potopou"
+      ],
+      "answer": "Odmietajú ich posla a snažia sa napadnúť jeho hostí"
+    },
+    "location": {
+      "label": "Kľúčový prvok",
+      "options": [
+        "Ťava vychádzajúca zo skaly",
+        "Záhrada pohltená zemou",
+        "Stôl prestretý z neba",
+        "Mesto prevrátené a naň pršalo kamene",
+        "Archa plávajúca na veľkej potope"
+      ],
+      "answer": "Mesto prevrátené a naň pršalo kamene"
+    },
+    "outcome": {
+      "label": "Výsledok",
+      "options": [
+        "Boli spasení a dostali stôl z neba",
+        "Zem ich pohltila",
+        "Pri východe slnka ich zastihol silný výbuch vetra",
+        "Zasiahol ich blesk po tom, čo si vyžiadali ťavu.",
+        "Sedem nocí ich ničil prudký vietor"
+      ],
+      "answer": "Pri východe slnka ich zastihol silný výbuch vetra"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Kota yang Terbalik Saat Matahari Terbit",
+  "intro": "Anda sedang menelusuri sebuah komunitas yang disebutkan dalam Al-Quran, kaum yang menerima seorang utusan dan peringatan, namun memilih penolakan daripada perenungan. Ikuti kisah mereka melalui enam petunjuk, dari peringatan umum hingga momen terakhir di waktu subuh, dan temukan siapa mereka sebenarnya.",
+  "clues": [
+    "Kita adalah kaum yang telah diutus seorang utusan, namun kita menolaknya.",
+    "Kami melakukan perbuatan memalukan di depan umum dan telah diperingatkan untuk tidak melakukannya.",
+    "Kami berusaha menyerang para tamu yang datang ke rumah utusan kami.",
+    "Mata kita dibutakan, namun kita tetap teguh dalam penolakan kita.",
+    "Kota kami terbalik dan hujan batu menghujani kami.",
+    "Ledakan dahsyat menerjang kami saat matahari terbit, membuat kami terbalik di tempat tinggal kami."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Siapakah Saya?",
+      "options": [
+        "Kaum Thamud",
+        "Orang-orang Lut",
+        "Orang-orang 'Ad",
+        "Penduduk Madyan",
+        "Orang-orang Nuh"
+      ],
+      "answer": "Orang-orang Lut"
+    },
+    "trial": {
+      "label": "Percobaan/Acara",
+      "options": [
+        "Menolak utusan mereka dan berusaha menyerang para tamunya",
+        "Meminta hidangan meja dari surga",
+        "Meminta seekor unta betina muncul dari bebatuan.",
+        "Membangun menara agar penguasa dapat memandang langit.",
+        "Diselamatkan dari banjir di dalam bahtera"
+      ],
+      "answer": "Menolak utusan mereka dan berusaha menyerang para tamunya"
+    },
+    "location": {
+      "label": "Elemen Kunci",
+      "options": [
+        "Seekor unta betina muncul dari balik bebatuan.",
+        "Sebuah taman yang ditelan oleh bumi.",
+        "Hidangan yang disajikan seperti dari surga.",
+        "Kota yang porak-poranda dan dihujani batu",
+        "Sebuah bahtera yang mengapung di tengah banjir besar."
+      ],
+      "answer": "Kota yang porak-poranda dan dihujani batu"
+    },
+    "outcome": {
+      "label": "Hasil",
+      "options": [
+        "Mereka diselamatkan dan diberi meja dari surga.",
+        "Mereka ditelan oleh bumi.",
+        "Ledakan dahsyat menerjang mereka saat matahari terbit.",
+        "Mereka disambar petir setelah meminta seekor unta betina.",
+        "Mereka hancur diterjang angin kencang selama tujuh malam."
+      ],
+      "answer": "Ledakan dahsyat menerjang mereka saat matahari terbit."
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

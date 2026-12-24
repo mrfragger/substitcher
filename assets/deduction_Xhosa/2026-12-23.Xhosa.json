@@ -1,0 +1,61 @@
+{
+  "title": "AmaNgqina Asecaleni Kwemigodi Evuthayo",
+  "intro": "Khawucinge ngomboniso ochazwe kwiQuran apho iqela lihleli lijikeleze umlilo abalilungiseleleyo, libukele uvavanyo olubuhlungu lusenzeka kumakholwa angavumiyo ukulahla ukholo lwawo. Lo mntu uqalekisiwe kwisityhilelo ngenxa yoko kwenzeka kuloo ndawo, kwaye iinkcukacha ezilandelayo zityhila ibali lentshutshiso elibonwe kufutshane.",
+  "clues": [
+    "Sasingabantu kwilizwe apho ukholo lwaluchaswa khona.",
+    "Sigrumbe imingxuma emhlabeni.",
+    "Sizalise loo migxobhozo ngomlilo nangepetroli.",
+    "Sahlala phantsi sijikeleze umlilo njengamangqina.",
+    "Sibone oko kwenziwa kumakholwa angavumiyo ukushiya ukholo lwawo.",
+    "Abo bakholwayo babethiywe sithi kuphela kuba babekholelwa kuAllah, uSomandla, uMdumisi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "Abantu bakaLut",
+        "Abantu baseThamud",
+        "Amaqabane eMfuleni",
+        "Abantu be-'Ad",
+        "Abantu baseShuayb"
+      ],
+      "answer": "Amaqabane eMfuleni"
+    },
+    "trial": {
+      "label": "Uvavanyo/Isiganeko",
+      "options": [
+        "Ukuphoswa emthonjeni",
+        "Ukuntywiliselwa kwisikhukula",
+        "Ukuginywa yintlanzi enkulu",
+        "Ukutshisa amakholwa kwimihadi egcwele umlilo",
+        "Ukuguqulwa kube lilitye"
+      ],
+      "answer": "Ukutshisa amakholwa kwimihadi egcwele umlilo"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "Iqula eJiphutha",
+        "Umqolomba entabeni",
+        "Imingxuma ezele ngumlilo",
+        "Isisu sentlanzi enkulu",
+        "Isihlahla esitshayo"
+      ],
+      "answer": "Imingxuma ezele ngumlilo"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "Baqalekisiwe ngenxa yokutshutshisa amakholwa",
+        "Unikwe ubukumkani",
+        "Wavuswa njengomprofeti",
+        "Ndisindisiwe ekutshoneni emanzini",
+        "Iginywe yintlanzi enkulu"
+      ],
+      "answer": "Baqalekisiwe ngenxa yokutshutshisa amakholwa"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

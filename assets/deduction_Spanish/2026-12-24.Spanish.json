@@ -1,0 +1,61 @@
+{
+  "title": "La ciudad derribada al amanecer",
+  "intro": "Estás siguiendo la pista de una comunidad mencionada en el Corán, un pueblo que recibió un mensajero y una advertencia, pero que prefirió el rechazo a la reflexión. Sigue su historia a través de seis pistas, desde una advertencia general hasta un momento final al amanecer, y descubre quiénes eran.",
+  "clues": [
+    "Éramos un pueblo al que se nos envió un mensajero, y lo rechazamos.",
+    "Cometimos actos vergonzosos en público y fuimos advertidos al respecto.",
+    "Intentamos agredir a los huéspedes que llegaron a la casa de nuestro mensajero.",
+    "Nuestros ojos estaban cegados, pero persistimos en nuestro rechazo.",
+    "Nuestra ciudad fue arrasada y una lluvia de piedras cayó sobre nosotros.",
+    "Una poderosa ráfaga nos sorprendió al amanecer, dejándonos volcados en nuestras viviendas."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "El pueblo de Thamud",
+        "El pueblo de Lut",
+        "La gente de 'Ad",
+        "El pueblo de Madyan",
+        "El pueblo de Nuh"
+      ],
+      "answer": "El pueblo de Lut"
+    },
+    "trial": {
+      "label": "Prueba/Evento",
+      "options": [
+        "Rechazando a su mensajero y tratando de agredir a sus invitados.",
+        "Pidiendo una mesa puesta desde el cielo",
+        "Exigiendo que una camella emerja de la roca.",
+        "Construir una torre para que un gobernante pudiera contemplar los cielos.",
+        "Ser salvado de un diluvio en un arca"
+      ],
+      "answer": "Rechazando a su mensajero y tratando de agredir a sus invitados."
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "Una camella emergiendo de la roca",
+        "Un jardín engullido por la tierra.",
+        "Una mesa servida desde el cielo",
+        "Una ciudad arrasada por una lluvia de piedras.",
+        "Un arca flotando en un gran diluvio"
+      ],
+      "answer": "Una ciudad arrasada por una lluvia de piedras."
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Fueron salvados y recibieron una mesa del cielo.",
+        "Fueron engullidos por la tierra.",
+        "Una poderosa ráfaga los sorprendió al amanecer.",
+        "Les cayó un rayo después de exigir una camella.",
+        "Fueron destruidos por un viento violento durante siete noches."
+      ],
+      "answer": "Una poderosa ráfaga los sorprendió al amanecer."
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

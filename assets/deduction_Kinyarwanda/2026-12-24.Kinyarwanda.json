@@ -1,0 +1,61 @@
+{
+  "title": "Umujyi Wahinduriwe Izuba",
+  "intro": "Urimo gukurikirana umuryango uvugwa muri Korowani, abantu bahawe intumwa n'umuburo, ariko bahitamo kwangwa kuruta gutekereza. Kurikira inkuru yabo mu bimenyetso bitandatu, kuva ku muburo rusange kugeza ku munota wa nyuma mu gitondo, hanyuma umenye abo ari bo.",
+  "clues": [
+    "Twari ubwoko bwatumweho intumwa, ariko twaramwanze",
+    "Twakoze ibikorwa biteye isoni mu ruhame kandi twaburiwe ko tutabikora",
+    "Twashatse gutera abashyitsi baje mu rugo rw'intumwa yacu",
+    "Amaso yacu yari yahumye, nyamara twakomeje kwanga",
+    "Umujyi wacu warasenyutse maze imvura y'amabuye iratugwaho",
+    "Igisasu gikomeye cyadufashe izuba rirashe, kidusiga dusenyutse mu ngo zacu"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndi nde?",
+      "options": [
+        "Abaturage ba Thamud",
+        "Abantu ba Lut",
+        "Abantu bo muri 'Ad",
+        "Abaturage ba Madyan",
+        "Abantu ba Nuh"
+      ],
+      "answer": "Abantu ba Lut"
+    },
+    "trial": {
+      "label": "Igeragezwa/Ikibazo",
+      "options": [
+        "Kwanga intumwa yabo no gushaka gutera abashyitsi be",
+        "Gusaba ameza aturuka mu ijuru",
+        "Gusaba ingamiya y'ingore kuva mu rutare",
+        "Kubaka umunara kugira ngo umutegetsi ashobore kureba ijuru",
+        "Gukizwa mu bwato kubera umwuzure"
+      ],
+      "answer": "Kwanga intumwa yabo no gushaka gutera abashyitsi be"
+    },
+    "location": {
+      "label": "Ikintu cy'ingenzi",
+      "options": [
+        "Ingamiya y'ingore iva mu rutare",
+        "Ubusitani bwamizwe n'isi",
+        "Ameza yateruwe aturutse mu ijuru",
+        "Umugi warasenyutse, amabuye arawugwaho",
+        "Ubwato buri kureremba hejuru y'umwuzure ukomeye"
+      ],
+      "answer": "Umugi warasenyutse, amabuye arawugwaho"
+    },
+    "outcome": {
+      "label": "Ibisubizo",
+      "options": [
+        "Barakijijwe kandi bahabwa ameza aturutse mu ijuru",
+        "Bamizwe n'isi",
+        "Ijwi rikomeye ryarabafashe izuba rirashe",
+        "Bakubiswe n'inkuba nyuma yo gusaba ingamiya y'ingore",
+        "Bashenywe n'umuyaga mwinshi mu gihe cy'amajoro arindwi"
+      ],
+      "answer": "Ijwi rikomeye ryarabafashe izuba rirashe"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

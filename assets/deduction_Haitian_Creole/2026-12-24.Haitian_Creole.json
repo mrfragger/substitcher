@@ -1,0 +1,61 @@
+{
+  "title": "Vil ki ranvèse a nan solèy leve",
+  "intro": "W ap trase tras yon kominote yo mansyone nan Koran an, yon pèp ki te resevwa yon mesaje ak yon avètisman, men ki te chwazi rejè olye refleksyon. Swiv istwa yo atravè sis endis, soti nan yon avètisman jeneral rive nan yon dènye moman nan douvanjou, epi dekouvri kiyès yo te ye.",
+  "clues": [
+    "Nou te yon pèp yo te voye yon mesaje ba li, epi nou te rejte li",
+    "Nou te fè move zak an piblik epi yo te avèti nou kont yo",
+    "Nou te chache atake envite ki te vin lakay mesaje nou an",
+    "Je nou te bouche, men nou te pèsiste nan rejè nou an",
+    "Vil nou an te ranvèse epi yon lapli wòch te tonbe sou nou",
+    "Yon gwo van te pran nou nan leve solèy la, li te kite nou chavire nan kay nou yo"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki moun mwen ye?",
+      "options": [
+        "Moun Thamud yo",
+        "Moun Lut yo",
+        "Moun 'Ad yo",
+        "Moun Madyan yo",
+        "Moun Nou yo"
+      ],
+      "answer": "Moun Lut yo"
+    },
+    "trial": {
+      "label": "Pwosè/Evènman",
+      "options": [
+        "Yo rejte mesaje yo a epi yo chache atake envite l yo",
+        "Mande yon tab ki soti nan syèl la",
+        "Mande pou yon chamo soti nan wòch la",
+        "Bati yon gwo kay won pou yon chèf te ka gade syèl la",
+        "Sove nan yon lach anba yon delij"
+      ],
+      "answer": "Yo rejte mesaje yo a epi yo chache atake envite l yo"
+    },
+    "location": {
+      "label": "Eleman kle",
+      "options": [
+        "Yon chamo k ap soti nan yon wòch",
+        "Yon jaden tè ​​a vale",
+        "Yon tab ki soti nan syèl la",
+        "Yon vil ki ranvèse ak wòch k ap tonbe sou li",
+        "Yon lach k ap flote sou yon gwo delij"
+      ],
+      "answer": "Yon vil ki ranvèse ak wòch k ap tonbe sou li"
+    },
+    "outcome": {
+      "label": "Rezilta",
+      "options": [
+        "Yo te sove epi yo te ba yo yon tab ki soti nan syèl la",
+        "Latè te vale yo",
+        "Yon gwo van te pran yo nan solèy leve",
+        "Yo te resevwa yon kout zeklè apre yo te fin mande yon chamo",
+        "Yo te detwi pa yon gwo van pandan sèt nwit"
+      ],
+      "answer": "Yon gwo van te pran yo nan solèy leve"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Say Atumba ya Syudad ed Isabi na Agew",
+  "intro": "Nasusubaybayan mo so sakey a komunidad ya abitla ed Quran, sakey a totoon akaawat na mensahero tan pasakbay, balet ta pinili ra so ag-inmabobon nen say pannonot. Tumboken so istorya ra panamegley na anemiran pakapatnagan, manlapud sakey a pasakbay anggad unor a bekta ed kabuasan, tan amtaen no siopa ra.",
+  "clues": [
+    "Sakey itayon totoon angibakian na sakey a mensahero, tan sikatoy impulisay tayo",
+    "Nanggawa kami na makapabaing iran gawa ed publiko tan pinasakbayan kami sumpad saratan",
+    "Sinalik ya atakien iray bisita ya linma ed abung na mensahero mi",
+    "Nabulag iray mata mi, balet ta nantultuloy kami ed impangipulisay mi",
+    "Abaliw so syudad mi tan inuran na bato ed sikami",
+    "Sakey a mabiskeg a sabog so sinmabi ed sikami nen binmetag so banwa, a tinaynan to kamin atumba ed saray ayaman mi"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Siopa ak?",
+      "options": [
+        "Saray totoo nen Thamud",
+        "Saray Totoo nen Lut",
+        "Saray Totoo na 'Ad",
+        "Saray Totoo ed Madyan",
+        "Saray Totoo ed Nuh"
+      ],
+      "answer": "Saray Totoo nen Lut"
+    },
+    "trial": {
+      "label": "Trial/Event",
+      "options": [
+        "Ipulisay toy mensahero ra tan labay ton atakien iray bisita to",
+        "Mankekerew na lamisaan ya akaunat manlapud tawen",
+        "Mankekerew na kabatyan a kamelyo ya ompaway ed bato",
+        "Manggawa na tori pian nanengneng na sakey a manuley so katawenan",
+        "Nisalba ed sakey a biong manlapud delap"
+      ],
+      "answer": "Ipulisay toy mensahero ra tan labay ton atakien iray bisita to"
+    },
+    "location": {
+      "label": "Manunan Elemento",
+      "options": [
+        "Sakey a kabatyan a kamelyo ya ompapaway ed bato",
+        "Sakey a hardin ya inakmon na dalin",
+        "Sakey a lamisaan ya akabuskag manlapud tawen",
+        "Sakey a syudad ya atumba lapud saray bato ya onuran ed tapew to",
+        "Sakey a biong ya onleletaw ed baleg a delap"
+      ],
+      "answer": "Sakey a syudad ya atumba lapud saray bato ya onuran ed tapew to"
+    },
+    "outcome": {
+      "label": "Pansumpalan",
+      "options": [
+        "Nilaban ira tan naitdan ira na lamisaan a nanlapud tawen",
+        "Sikaray inakmon na dalin",
+        "Sakey a mabiskeg a sabog so sinmabi ed sikara nen binmetag so banwa",
+        "Sikaray tinamaan na kirmat kayari dan kinmerew na kabatyan a kamelyo",
+        "Sikaray dineral na maksil a dagem ed loob na pitoran labi"
+      ],
+      "answer": "Sakey a mabiskeg a sabog so sinmabi ed sikara nen binmetag so banwa"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

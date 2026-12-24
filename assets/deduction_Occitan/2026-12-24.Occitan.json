@@ -1,0 +1,61 @@
+{
+  "title": "La vila revirada al levar del solelh",
+  "intro": "Traçatz una comunautat mencionada dins l'Alcoran, un pòble que recebèt un messatgièr e un avertiment, e mai causiguèt lo refús puslèu que la reflexion. Seguissètz lor istòria a travèrs sièis indicis, d'un avertiment general a un moment final a l'alba, e descobrissètz qui èran.",
+  "clues": [
+    "Èrem un pòble al qual èra mandat un messatgièr, e lo refusèrem",
+    "Cometèrem de faches vergonhós en public e foguèrem avertits contra eles",
+    "Cerquèrem d'assautar los convidats que venguèron a l'ostal de nòstre messatgièr",
+    "Nòstres uèlhs èran avegats, pasmens persistèrem dins nòstre refús",
+    "Nòstra vila foguèt capvirada e una pluèja de pèiras nos tombèt",
+    "Un poderós esclat nos prenguèt al levar del solelh, nos daissant capvirats dins nòstres abitatges"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui soi ieu?",
+      "options": [
+        "Lo pòble de Thamud",
+        "Lo Pòble de Lut",
+        "La Gente de 'Ad",
+        "Lo pòble de Madyan",
+        "Lo pòble de Nuh"
+      ],
+      "answer": "Lo Pòble de Lut"
+    },
+    "trial": {
+      "label": "Ensag/Eveniment",
+      "options": [
+        "Rebutant lor messatgièr e cercant d'assalhar sos convidats",
+        "Demandant una taula espandida del cèl",
+        "Exigir qu'una camèla sortís de la ròca",
+        "Bastir una torre per qu'un regent poguèsse agachar los cèls",
+        "Èsser salvat dins una arca d'un inondacion"
+      ],
+      "answer": "Rebutant lor messatgièr e cercant d'assalhar sos convidats"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Una camèla que sortís de la ròca",
+        "Un jardin engolit per la tèrra",
+        "Una taula espandida del cèl",
+        "Una vila capvirada amb de pèiras que li ploran",
+        "Una arca flotant sus un grand deluvi"
+      ],
+      "answer": "Una vila capvirada amb de pèiras que li ploran"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Foguèron salvats e donèron una taula del cèl",
+        "Foguèron engolits per la tèrra",
+        "Un poderós esclat los prenguèt a l'alba del solelh",
+        "Foguèron tustats per un tron ​​après aver exigit una camèla",
+        "Foguèron destruits per un vent violent pendent sèt nuèches"
+      ],
+      "answer": "Un poderós esclat los prenguèt a l'alba del solelh"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Mashahidi Kando ya Mashimo Yanayowaka Moto",
+  "intro": "Hebu fikiria tukio lililoelezwa katika Quran ambapo kundi limeketi kuzunguka moto waliouandaa, wakitazama jaribio chungu likitokea kwa waumini wanaokataa kuacha imani yao. Mtu huyu amelaaniwa katika ufunuo kwa kile kilichofanyika mahali hapo, na maelezo yanayofuata yanaonyesha hadithi ya mateso iliyoshuhudiwa kwa karibu.",
+  "clues": [
+    "Tulikuwa watu katika nchi ambayo imani ilikuwa kinyume.",
+    "Tulichimba mashimo ardhini.",
+    "Tulijaza mashimo hayo kwa moto na mafuta.",
+    "Tuliketi kuzunguka moto kama mashahidi.",
+    "Tuliona kile kilichofanywa kwa waumini ambao hawakutaka kuiacha imani yao.",
+    "Waumini hao walichukiwa nasi kwa sababu tu walimwamini Mwenyezi Mungu, Mwenye Nguvu Zote, Mwenye Kusifiwa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Watu wa Lut",
+        "Watu wa Thamud",
+        "Masahaba wa Handaki",
+        "Watu wa 'Ad",
+        "Watu wa Shuayb"
+      ],
+      "answer": "Masahaba wa Handaki"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Kutupwa kwenye kisima",
+        "Kuzama katika mafuriko",
+        "Kumezwa na samaki mkubwa",
+        "Kuwachoma waumini katika mashimo yaliyojaa moto",
+        "Kugeuzwa kuwa jiwe"
+      ],
+      "answer": "Kuwachoma waumini katika mashimo yaliyojaa moto"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Kisima huko Misri",
+        "Pango mlimani",
+        "Mashimo yaliyojaa moto",
+        "Tumbo la samaki mkubwa",
+        "Kichaka kinachowaka moto"
+      ],
+      "answer": "Mashimo yaliyojaa moto"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Amelaaniwa kwa kuwatesa waumini",
+        "Kupewa ufalme",
+        "Aliinuliwa kama nabii",
+        "Nimeokolewa kutokana na kuzama",
+        "Imemezwa na samaki mkubwa"
+      ],
+      "answer": "Amelaaniwa kwa kuwatesa waumini"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

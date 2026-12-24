@@ -1,0 +1,61 @@
+{
+  "title": "Hin umturnaða borg við sólarupprás",
+  "intro": "Þú ert að rekja samfélag sem getið er um í Kóraninum, fólk sem fékk boðbera og viðvörun en kaus höfnun fram yfir íhugun. Fylgdu sögu þeirra með sex vísbendingum, frá almennri viðvörun til lokastundar í dögun, og afhjúpaðu hverjir þeir voru.",
+  "clues": [
+    "Við vorum fólk sem sendiboði var sendur til og við höfnuðum honum.",
+    "Við frömdum skammarleg verk opinberlega og vorum vöruð við þeim.",
+    "Við reyndum að ráðast á gestina sem komu heim til sendiboða okkar.",
+    "Augun okkar voru blind, en samt héldum við áfram að hafna okkur",
+    "Borg okkar var umturnað og steinaregn féll á okkur",
+    "Öflug vindhviða greip okkur við sólarupprás og skildi okkur eftir um koll í híbýlum okkar"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hver er ég?",
+      "options": [
+        "Fólkið í Thamud",
+        "Fólkið í Lút",
+        "Fólkið í 'Ad",
+        "Fólkið í Madyan",
+        "Fólkið í Nuh"
+      ],
+      "answer": "Fólkið í Lút"
+    },
+    "trial": {
+      "label": "Tilraun/Viðburður",
+      "options": [
+        "Að hafna sendiboða sínum og reyna að ráðast á gesti hans",
+        "Að biðja um borð sem er búið af himnum",
+        "Að krefjast þess að úlfaldi komi upp úr klettinum",
+        "Að byggja turn svo að stjórnandi gæti horft til himins",
+        "Að vera bjargað í örk frá flóði"
+      ],
+      "answer": "Að hafna sendiboða sínum og reyna að ráðast á gesti hans"
+    },
+    "location": {
+      "label": "Lykilatriði",
+      "options": [
+        "Úlfaldakvenna kemur upp úr klettinum",
+        "Garður gleyptur af jörðinni",
+        "Borð af himni breitt",
+        "Borgin hrundi og steinar rignuðu yfir hana",
+        "Örk sem flýtur á miklu flóði"
+      ],
+      "answer": "Borgin hrundi og steinar rignuðu yfir hana"
+    },
+    "outcome": {
+      "label": "Niðurstaða",
+      "options": [
+        "Þeim var bjargað og þeim var gefið borð af himni",
+        "Þau voru gleypt af jörðinni",
+        "Öflugur vindur greip þá við sólarupprás",
+        "Þau urðu fyrir þrumuveðri eftir að hafa krafist úlfalda.",
+        "Þeir voru eyðilagðir af ofsafengnum vindi í sjö nætur"
+      ],
+      "answer": "Öflugur vindur greip þá við sólarupprás"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Adansefo a Wɔwɔ Amoa a Ɛrehyew no Ho",
+  "intro": "Fa no sɛ tebea bi a wɔaka ho asɛm wɔ Kur’aan mu a kuw bi te ogya a wɔasiesie ho, hwɛ sɔhwɛ a ɛyɛ yaw a ɛrekɔ so ama agyidifo a wɔpow sɛ wobegyae wɔn gyidi no. Wɔadome saa onipa yi wɔ adiyisɛm mu wɔ nea wɔyɛe wɔ saa beae no ho, na nsɛm a ɛkɔ akyiri a edi hɔ no da ɔtaa ho asɛm bi a wohuu no yiye adi.",
+  "clues": [
+    "Ná yɛyɛ nkurɔfo a wɔwɔ asase bi a wɔsɔre tia gyidi so.",
+    "Yetutuu amena wɔ asase mu.",
+    "Yɛde ogya ne pɛtro hyɛɛ saa amena no ma.",
+    "Yɛtraa ogya no ho hyiae sɛ adansefo.",
+    "Yehuu nea wɔyɛɛ agyidifo a wɔrensan mfi wɔn gyidi ho.",
+    "Saa agyidifoa no, yen tan no, enam se wogye Allah, Otumfoo, Ddomfoa no die nkoaa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Meyɛ Henanom?",
+      "options": [
+        "Nnipa a wɔwɔ Lut",
+        "Nnipa a wɔwɔ Thamud",
+        "Ahokafoɔ a Wɔwɔ Trench no mu",
+        "Nnipa a wɔwɔ ‘Ad",
+        "Nnipa a wɔwɔ Shuayb"
+      ],
+      "answer": "Ahokafoɔ a Wɔwɔ Trench no mu"
+    },
+    "trial": {
+      "label": "Sɔhwɛ/Asɛm a esii",
+      "options": [
+        "Wɔtow wɔn gu abura mu",
+        "Nsuyiri a ɛremene no",
+        "Mpataa kɛse bi a ɔbɛmene no",
+        "Agyidifo a wɔrehyew wɔn wɔ amena a ogya ahyɛ mu ma mu",
+        "Sɛ wɔdan no ɔbo"
+      ],
+      "answer": "Agyidifo a wɔrehyew wɔn wɔ amena a ogya ahyɛ mu ma mu"
+    },
+    "location": {
+      "label": "Ade Titiriw",
+      "options": [
+        "Abura bi a ɛwɔ Misraim",
+        "Ɔbodan bi a ɛwɔ bepɔw bi so",
+        "Amena a ogya ahyɛ mu ma",
+        "Mpataa kɛse bi yafunu",
+        "Kwae a ɛrehyew"
+      ],
+      "answer": "Amena a ogya ahyɛ mu ma"
+    },
+    "outcome": {
+      "label": "Nsunsuansoɔ",
+      "options": [
+        "Wɔadome wɔn sɛ wɔtaa agyidifoɔ",
+        "Wɔama no ahenni",
+        "Wɔtetee no sɛ odiyifo",
+        "Wɔgyee no fii nsuo a ɛbɛmene no mu",
+        "Mpataa kɛse bi amene no"
+      ],
+      "answer": "Wɔadome wɔn sɛ wɔtaa agyidifoɔ"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

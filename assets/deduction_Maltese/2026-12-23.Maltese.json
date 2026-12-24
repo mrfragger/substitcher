@@ -1,0 +1,61 @@
+{
+  "title": "Ix-Xhieda Ħdejn il-Ħofor Jaħarqu",
+  "intro": "Immaġina xena deskritta fil-Koran fejn grupp joqgħod madwar nar li ħejjew, jara prova ta’ wġigħ tiżvolġi għal dawk li jemmnu li jirrifjutaw li jabbandunaw il-fidi tagħhom. Din il-figura hija misħuta fir-rivelazzjoni għal dak li sar f’dak il-post, u d-dettalji li jsegwu jiżvelaw storja ta’ persekuzzjoni li ġiet osservata mill-qrib.",
+  "clues": [
+    "Konna poplu f’art fejn il-fidi kienet opposta.",
+    "Ħafferna ħofor fl-art.",
+    "Imlejna dawk il-ħofor bin-nar u l-fjuwil.",
+    "Qgħadna madwar in-nar bħala xhieda.",
+    "Rajna x’sar lil dawk li jemmnu li ma ridux jitbiegħdu mill-fidi tagħhom.",
+    "Dawk il-kredenti kienu mibgħuda minna biss għax emmnu f’Alla, li Jista’ Kollox, li Jistħoqqlu t-tifħir."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "In-Nies ta’ Lut",
+        "Il-Poplu ta’ Thamud",
+        "Il-Kumpanji tat-Trinka",
+        "In-Nies ta' 'Ad",
+        "Il-Poplu ta’ Shuayb"
+      ],
+      "answer": "Il-Kumpanji tat-Trinka"
+    },
+    "trial": {
+      "label": "Prova/Avveniment",
+      "options": [
+        "Li tkun mitfugħ f’bir",
+        "Li tkun mgħarraq f'għargħar",
+        "Nibla’ minn ħuta kbira",
+        "Ninħarqu l-fidili f'ħofor mimlija bin-nar",
+        "Li tinbidel f'ġebla"
+      ],
+      "answer": "Ninħarqu l-fidili f'ħofor mimlija bin-nar"
+    },
+    "location": {
+      "label": "Element Ewlieni",
+      "options": [
+        "Bir fl-Eġittu",
+        "Għar f’muntanja",
+        "Ħofor mimlija bin-nar",
+        "Iż-żaqq ta’ ħuta kbira",
+        "Siġra taqbad"
+      ],
+      "answer": "Ħofor mimlija bin-nar"
+    },
+    "outcome": {
+      "label": "Riżultat",
+      "options": [
+        "Misħut talli ppersegwita lil dawk li jemmnu",
+        "Mogħti saltna",
+        "Imqajjem bħala profeta",
+        "Salvat mill-għarqa",
+        "Mibela’ minn ħuta kbira"
+      ],
+      "answer": "Misħut talli ppersegwita lil dawk li jemmnu"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

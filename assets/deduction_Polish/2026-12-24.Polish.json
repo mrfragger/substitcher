@@ -1,0 +1,61 @@
+{
+  "title": "Przewrócone miasto o wschodzie słońca",
+  "intro": "Śledzisz losy społeczności wspomnianej w Koranie – ludu, który otrzymał posłańca i ostrzeżenie, ale zamiast refleksji wybrał odrzucenie. Prześledź ich historię, podążając sześcioma tropami – od ogólnego ostrzeżenia po ostatnią chwilę o świcie – i odkryj, kim byli.",
+  "clues": [
+    "Byliśmy ludem, do którego został wysłany posłaniec, a my go odrzuciliśmy",
+    "Dopuściliśmy się haniebnych czynów publicznie i zostaliśmy przed nimi ostrzeżeni",
+    "Chcieliśmy zaatakować gości, którzy przybyli do domu naszego posłańca",
+    "Nasze oczy były zaślepione, a mimo to trwaliśmy w odrzuceniu",
+    "Nasze miasto zostało zburzone, a na nas spadł deszcz kamieni",
+    "O wschodzie słońca porwał nas potężny podmuch, który wywrócił nas do góry nogami w naszych domach"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Ludzie z Thamud",
+        "Ludzie Lut",
+        "Ludzie z „Ad”",
+        "Ludzie Madyanu",
+        "Ludzie Nuh"
+      ],
+      "answer": "Ludzie Lut"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Odrzucając swojego posłańca i próbując zaatakować jego gości",
+        "Prosząc o stół nakryty z nieba",
+        "Żądanie, aby wielbłądzica wyłoniła się ze skały",
+        "Zbudowanie wieży, aby władca mógł patrzeć w niebo",
+        "Ocalenie w arce przed potopem"
+      ],
+      "answer": "Odrzucając swojego posłańca i próbując zaatakować jego gości"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Wielbłądzica wyłaniająca się ze skały",
+        "Ogród pochłonięty przez ziemię",
+        "Stół zastawiony z nieba",
+        "Miasto przewrócone, na które spadały kamienie",
+        "Arka dryfująca po wielkim potopie"
+      ],
+      "answer": "Miasto przewrócone, na które spadały kamienie"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Zostali zbawieni i dano im stół z nieba",
+        "Zostali pochłonięci przez ziemię",
+        "O wschodzie słońca porwał ich potężny wybuch",
+        "Zostali uderzeni piorunem po tym, jak zażądali wielbłądzicy",
+        "Zostali zniszczeni przez gwałtowny wiatr trwający siedem nocy"
+      ],
+      "answer": "O wschodzie słońca porwał ich potężny wybuch"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

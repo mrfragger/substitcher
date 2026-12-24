@@ -1,0 +1,61 @@
+{
+  "title": "Den væltede by ved solopgang",
+  "intro": "Du sporer et samfund nævnt i Koranen, et folk der modtog et budbringer og en advarsel, men valgte afvisning frem for refleksion. Følg deres historie gennem seks spor, fra en generel advarsel til et sidste øjeblik ved daggry, og afdæk hvem de var.",
+  "clues": [
+    "Vi var et folk, til hvem et budbringer blev sendt, og vi afviste ham",
+    "Vi begik skamfulde gerninger offentligt og blev advaret imod dem",
+    "Vi forsøgte at overfalde de gæster, der kom til vores budbringers hjem.",
+    "Vores øjne var blinde, men vi insisterede på vores afvisning.",
+    "Vores by blev styrtet ned, og en regn af sten faldt ned over os",
+    "En voldsom vindstød greb os ved solopgang og efterlod os væltet omkuld i vores boliger"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Thamuds folk",
+        "Luts folk",
+        "Folket i 'Ad",
+        "Madyans folk",
+        "Folket i Nuh"
+      ],
+      "answer": "Luts folk"
+    },
+    "trial": {
+      "label": "Prøve/begivenhed",
+      "options": [
+        "Afviser deres budbringer og forsøger at angribe hans gæster",
+        "Beder om et bord dækket fra himlen",
+        "Kræver at en hunkamel skal komme frem fra klippen",
+        "At bygge et tårn, så en hersker kunne se op på himlen",
+        "At blive reddet fra en oversvømmelse i en ark"
+      ],
+      "answer": "Afviser deres budbringer og forsøger at angribe hans gæster"
+    },
+    "location": {
+      "label": "Nøgleelement",
+      "options": [
+        "En hunkamel, der dukker op fra klippen",
+        "En have opslugt af jorden",
+        "Et bord dækket fra himlen",
+        "En by, der væltede ned, og sten regnede ned over den",
+        "En ark, der flyder på en stor oversvømmelse"
+      ],
+      "answer": "En by, der væltede ned, og sten regnede ned over den"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "De blev frelst og fik et bord fra himlen",
+        "De blev opslugt af jorden",
+        "En voldsom vindstød greb dem ved solopgang",
+        "De blev ramt af et tordenvejr efter at have krævet en hunkamel",
+        "De blev ødelagt af en voldsom vind i syv nætter"
+      ],
+      "answer": "En voldsom vindstød greb dem ved solopgang"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Kaatunut kaupunki auringonnousun aikaan",
+  "intro": "Seuraat Koraanissa mainittua yhteisöä, kansaa, joka sai sanansaattajan ja varoituksen, mutta valitsi hylkäämisen miettimisen sijaan. Seuraa heidän tarinaansa kuuden vihjeen avulla yleisestä varoituksesta viimeiseen hetkeen aamunkoitteessa ja paljasta, keitä he olivat.",
+  "clues": [
+    "Me olimme kansa, jolle lähetettiin sanansaattaja, mutta me hylkäsimme hänet",
+    "Teimme häpeällisiä tekoja julkisesti ja meitä varoitettiin niistä",
+    "Yritimme hyökätä lähettiläämme kotiin tulleiden vieraiden kimppuun",
+    "Silmämme olivat sokeat, mutta me jatkoimme torjumistamme",
+    "Kaupunkimme kukistui ja kivisade satoi päällemme",
+    "Mahtava räjähdys valtasi meidät auringonnousun aikaan ja jätti meidät kaatuneiksi asunnoihimme."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Thamudin kansa",
+        "Lutin kansa",
+        "'Ad:n ihmiset",
+        "Madyanin kansa",
+        "Nuhin kansa"
+      ],
+      "answer": "Lutin kansa"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Hylkäsivät sanansaattajansa ja yrittivät hyökätä vieraidensa kimppuun",
+        "Taivaasta katetun pöydän pyytäminen",
+        "Vaatii naaraskamelin nousevan kalliosta",
+        "Tornin rakentaminen, jotta hallitsija voisi katsoa taivasta",
+        "Pelastuminen arkissa vedenpaisumuksesta"
+      ],
+      "answer": "Hylkäsivät sanansaattajansa ja yrittivät hyökätä vieraidensa kimppuun"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Naaraskameli nousee kalliosta",
+        "Maan nielaisema puutarha",
+        "Taivaasta katettu pöytä",
+        "Kaupunki kaatui ja sen päälle satoi kiviä",
+        "Arkki kelluu suuren tulvan päällä"
+      ],
+      "answer": "Kaupunki kaatui ja sen päälle satoi kiviä"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "He pelastuivat ja heille annettiin pöytä taivaasta",
+        "Maa nielaisi heidät",
+        "Mahtava räjähdys valtasi heidät auringonnousun aikaan",
+        "Heihin iski ukkonen heidän vaadittuaan naaraskamelia",
+        "Ne tuhoutuivat seitsemän yön ajan voimakkaan tuulen alla"
+      ],
+      "answer": "Mahtava räjähdys valtasi heidät auringonnousun aikaan"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Jiji Lililopinduliwa Jua Linapochomoza",
+  "intro": "Unafuatilia jamii iliyotajwa katika Quran, watu waliopokea mjumbe na onyo, lakini wakachagua kukataliwa badala ya kutafakari. Fuatilia hadithi yao kupitia vidokezo sita, kuanzia onyo la jumla hadi dakika ya mwisho alfajiri, na ugundue walikuwa akina nani.",
+  "clues": [
+    "Tulikuwa watu ambao mjumbe alitumwa kwao, nasi tukamkataa",
+    "Tulifanya matendo ya aibu hadharani na tulionywa dhidi yake",
+    "Tulitaka kuwashambulia wageni waliokuja nyumbani kwa mjumbe wetu",
+    "Macho yetu yalipofushwa, lakini tuliendelea kukataliwa kwetu",
+    "Mji wetu ulipinduliwa na mvua ya mawe ikatunyeshea",
+    "Mlipuko mkubwa ulitupata wakati wa mapambazuko, na kutuacha tukiwa tumepinduka katika nyumba zetu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Watu wa Thamud",
+        "Watu wa Lut",
+        "Watu wa 'Ad",
+        "Watu wa Madyan",
+        "Watu wa Nuh"
+      ],
+      "answer": "Watu wa Lut"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Kumkataa mjumbe wao na kutaka kuwashambulia wageni wake",
+        "Kuomba meza iliyopangwa kutoka mbinguni",
+        "Kudai ngamia jike atoke kwenye mwamba",
+        "Kujenga mnara ili mtawala aweze kutazama mbingu",
+        "Kuokolewa ndani ya safina kutokana na mafuriko"
+      ],
+      "answer": "Kumkataa mjumbe wao na kutaka kuwashambulia wageni wake"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Ngamia jike akitoka kwenye mwamba",
+        "Bustani iliyomezwa na ardhi",
+        "Meza iliyopangwa kutoka mbinguni",
+        "Mji uliopinduliwa na mawe yakinyesha juu yake",
+        "Safina ikielea juu ya mafuriko makubwa"
+      ],
+      "answer": "Mji uliopinduliwa na mawe yakinyesha juu yake"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Waliokolewa na kupewa meza kutoka mbinguni",
+        "Walimezwa na ardhi",
+        "Mlipuko mkubwa uliwapata wakati wa mapambazuko",
+        "Walipigwa na radi baada ya kudai ngamia jike",
+        "Waliangamizwa na upepo mkali kwa usiku saba"
+      ],
+      "answer": "Mlipuko mkubwa uliwapata wakati wa mapambazuko"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

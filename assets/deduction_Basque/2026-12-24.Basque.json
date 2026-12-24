@@ -1,0 +1,61 @@
+{
+  "title": "Iraulitako hiria egunsentian",
+  "intro": "Koranean aipatzen den komunitate baten jarraipena egiten ari zara, mezulari bat eta abisu bat jaso zituen herri bat, baina hausnarketaren gainetik errefusa aukeratu zuena. Jarraitu haien istorioa sei pistaren bidez, abisu orokor batetik hasi eta egunsentiko azken unera arte, eta jakin nor ziren.",
+  "clues": [
+    "Mezulari bat bidali zioten herria ginen, eta hura arbuiatu genuen",
+    "Jendaurrean ekintza lotsagarriak egin genituen eta horien aurka ohartarazi gintuzten",
+    "Gure mezulariaren etxera etorri ziren gonbidatuak erasotzen saiatu ginen",
+    "Gure begiak itsututa zeuden, baina gure ukoari eutsi genion",
+    "Gure hiria irauli egin zen eta harri-jasa erori zitzaigun gainera",
+    "Egunsentian eztanda handi batek harrapatu gintuen, gure etxeetan hankaz gora utziz"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Thamudeko jendea",
+        "Luteko jendea.",
+        "'Ad-eko jendea",
+        "Madyango jendea.",
+        "Nuh-eko jendea"
+      ],
+      "answer": "Luteko jendea."
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Haien mezularia baztertuz eta bere gonbidatuak erasotzen saiatuz",
+        "Zerutik mahai bat eskatuz",
+        "Gamelu eme bat harkaitzetik ateratzeko eskatzen",
+        "Dorre bat eraikitzea agintari batek zerua ikusi ahal izateko",
+        "Uholde batetik arka batean salbatua izatea"
+      ],
+      "answer": "Haien mezularia baztertuz eta bere gonbidatuak erasotzen saiatuz"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Gamelu eme bat harkaitzetik ateratzen",
+        "Lurrak irentsitako lorategia",
+        "Zerutik mahai bat prestatua",
+        "Harriak gainean erortzen ari diren hiri bat irauli da",
+        "Uholde handi baten gainean flotatzen ari den arka bat"
+      ],
+      "answer": "Harriak gainean erortzen ari diren hiri bat irauli da"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Salbatu egin ziren eta zeruko mahai bat eman zitzaien",
+        "Lurrak irentsi zituen.",
+        "Eztanda handi batek harrapatu zituen egunsentian",
+        "Gamelu eme bat eskatu ondoren tximista batek jo zituen",
+        "Zazpi gauz haize bortitz batek suntsitu zituen"
+      ],
+      "answer": "Eztanda handi batek harrapatu zituen egunsentian"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

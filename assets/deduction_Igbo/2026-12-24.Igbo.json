@@ -1,0 +1,61 @@
+{
+  "title": "Obodo E Tigharịrị n'Ọnwụ",
+  "intro": "Ị na-achọ obodo a kpọrọ aha na Quran, ndị natara onye ozi na ịdọ aka ná ntị, ma họrọ ịjụ kama ịtụgharị uche. Soro akụkọ ha site na ihe ngosi isii, site na ịdọ aka ná ntị izugbe ruo n'oge ikpeazụ n'isi ụtụtụ, wee chọpụta onye ha bụ.",
+  "clues": [
+    "Anyị bụ ndị e zigara onye ozi, anyị jụkwara ya",
+    "Anyị mere ihe ihere n'ihu ọha, a dọrọkwa anyị aka ná ntị megide ha",
+    "Anyị chọrọ ịwakpo ndị ọbịa bịara n'ụlọ onye ozi anyị.",
+    "Anya anyị kpuru ìsì, mana anyị nọgidere na-ajụ ya",
+    "E tipịara obodo anyị, mmiri ozuzo nke nkume wee dakwasị anyị.",
+    "Oké ifufe jidere anyị mgbe anyanwụ na-awa, wee hapụ anyị ka anyị daa n'ụlọ anyị"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ònye ka m bụ?",
+      "options": [
+        "Ndị Temọd",
+        "Ndị Lut",
+        "Ndị 'Ad",
+        "Ndị Midian",
+        "Ndị Noa"
+      ],
+      "answer": "Ndị Lut"
+    },
+    "trial": {
+      "label": "Nnwale/Ihe Omume",
+      "options": [
+        "Ịjụ onye ozi ha ma chọọ ịwakpo ndị ọbịa ya",
+        "Ịrịọ maka tebụl e kesara site n'eluigwe",
+        "Ịchọ ka nne kamel si n'okwute pụta",
+        "Ịrụ ụlọ elu ka onye ọchịchị wee nwee ike ile anya n'eluigwe",
+        "Ịzọpụta n'ime ụgbọ site na idei mmiri"
+      ],
+      "answer": "Ịjụ onye ozi ha ma chọọ ịwakpo ndị ọbịa ya"
+    },
+    "location": {
+      "label": "Isi Ihe",
+      "options": [
+        "Nne kamel na-apụta site na nkume",
+        "Ubi nke ala loro",
+        "Tebụl si n'eluigwe gbasaa",
+        "Obodo gbagọrọ agbagọ, nkume na-ezokwa ya",
+        "Ụgbọ mmiri na-ese n'elu oké idei mmiri"
+      ],
+      "answer": "Obodo gbagọrọ agbagọ, nkume na-ezokwa ya"
+    },
+    "outcome": {
+      "label": "Nsonaazụ",
+      "options": [
+        "A zọpụtara ha ma nye ha tebụl site n'eluigwe",
+        "Ala loda ha",
+        "Oké ifufe jidere ha mgbe anyanwụ na-awa",
+        "Egbe eluigwe tiri ha mgbe ha rịọrọ kamel ka ha bịa",
+        "Oké ifufe bibiri ha ruo abalị asaa"
+      ],
+      "answer": "Oké ifufe jidere ha mgbe anyanwụ na-awa"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

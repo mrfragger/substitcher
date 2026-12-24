@@ -1,0 +1,61 @@
+{
+  "title": "Bajarê Werziyayî di Rojhilatê de",
+  "intro": "Tu dişopînî civatekê ku di Quranê de behsa wê tê kirin, gelek kesên ku peyamber û hişyariyek wergirtine, lê dîsa jî redkirin li şûna hizirkirinê hilbijartine. Çîroka wan bi şeş nîşanan bişopîne, ji hişyariyek giştî bigire heta kêliya dawî ya sibehê, û kifş bike ka ew kî bûn.",
+  "clues": [
+    "Em gelek bûn ku pêxemberek ji bo wan hatibû şandin, lê me ew red kir",
+    "Me li ber çavan kiryarên şermok kirin û li dijî wan hatin hişyarkirin",
+    "Me xwest êrîşî mêvanên ku hatibûn mala peyamnêrê me bikin.",
+    "Çavên me kor bûn, lê dîsa jî me di redkirina xwe de israr kir",
+    "Bajarê me hate hilweşandin û baranek ji keviran li ser me barî",
+    "Bi rojhilatinê re teqînek mezin me girt, em di xanîyên xwe de serûbin kirin"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Gelê Semûdê",
+        "Gelê Lût",
+        "Gelê Adê",
+        "Gelê Medyenê",
+        "Gelê Nûh"
+      ],
+      "answer": "Gelê Lût"
+    },
+    "trial": {
+      "label": "Ceribandin/Bûyer",
+      "options": [
+        "Qasidê xwe red dikin û hewl didin êrîşî mêvanên wî bikin",
+        "Daxwaza sifreyekê ji bihuştê vekirî dikim",
+        "Daxwaza derketina deveyekî ji zinaran",
+        "Avakirina bircê da ku serwer bikaribe li ezmanan binêre",
+        "Rizgarbûn di keştiyekê de ji lehiyê"
+      ],
+      "answer": "Qasidê xwe red dikin û hewl didin êrîşî mêvanên wî bikin"
+    },
+    "location": {
+      "label": "Hêmana Sereke",
+      "options": [
+        "Deveyekî ji zinaran derdikeve",
+        "Baxçeyek ku erdê daqurtand",
+        "Sifreyek ji bihuştê vebûye",
+        "Bajarekî ku kevir li ser dibarin hilweşiya",
+        "Keştiyek li ser lehiyê mezin diherike"
+      ],
+      "answer": "Bajarekî ku kevir li ser dibarin hilweşiya"
+    },
+    "outcome": {
+      "label": "Netîce",
+      "options": [
+        "Ew xilas bûn û sifreyek ji bihuştê hat dayîn",
+        "Ew ji aliyê erdê ve hatin xwarê",
+        "Bi rojhilatinê re teqînek mezin wan girt",
+        "Piştî ku deveyek xwestin, birûsk li wan ket.",
+        "Ew ji aliyê bayekî tund ve heft şevan hatin wêrankirin"
+      ],
+      "answer": "Bi rojhilatinê re teqînek mezin wan girt"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

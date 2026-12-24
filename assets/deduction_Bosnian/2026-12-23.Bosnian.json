@@ -1,0 +1,61 @@
+{
+  "title": "Svjedoci pored gorućih jama",
+  "intro": "Zamislite scenu opisanu u Kur'anu gdje grupa sjedi oko vatre koju su pripremili, posmatrajući bolno iskušenje koje se odvija za vjernike koji odbijaju napustiti svoju vjeru. Ova figura je prokleta u objavi zbog onoga što se dogodilo na tom mjestu, a detalji koji slijede otkrivaju priču o progonu kojoj se svjedočilo izbliza.",
+  "clues": [
+    "Bili smo narod u zemlji u kojoj se vjera protivila.",
+    "Kopali smo jame u zemlji.",
+    "Napunili smo te jame vatrom i gorivom.",
+    "Sjedili smo oko vatre kao svjedoci.",
+    "Vidjeli smo šta je učinjeno vjernicima koji se nisu htjeli odvratiti od svoje vjere.",
+    "Te vjernike smo mrzili samo zato što su vjerovali u Allaha, Svemogućeg, Hvaljenog."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko sam ja?",
+      "options": [
+        "Lutov narod",
+        "Narod Semuda",
+        "Pratitelji rova",
+        "Ljudi iz 'Ad",
+        "Ljudi iz Šuajba"
+      ],
+      "answer": "Pratitelji rova"
+    },
+    "trial": {
+      "label": "Proba/Događaj",
+      "options": [
+        "Biti bačen u bunar",
+        "Utapanje u poplavi",
+        "Biti progutan od strane velike ribe",
+        "Spaljivanje vjernika u jamama ispunjenim vatrom",
+        "Pretvoren u kamen"
+      ],
+      "answer": "Spaljivanje vjernika u jamama ispunjenim vatrom"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Bunar u Egiptu",
+        "Pećina u planini",
+        "Jame ispunjene vatrom",
+        "Utroba velike ribe",
+        "Gorući grm"
+      ],
+      "answer": "Jame ispunjene vatrom"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Proklet zbog progona vjernika",
+        "Dato kraljevstvo",
+        "Uzdignut kao prorok",
+        "Spašen od utapanja",
+        "Progutala ga je velika riba"
+      ],
+      "answer": "Proklet zbog progona vjernika"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

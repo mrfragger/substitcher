@@ -1,0 +1,61 @@
+{
+  "title": "Ang mga Saksi sa Tabi ng mga Nagliliyab na Lubak",
+  "intro": "Gunigunihin ang isang eksena na inilarawan sa Quran kung saan ang isang grupo ay nakaupo sa paligid ng apoy na kanilang inihanda, pinapanood ang isang masakit na pagsubok na nagaganap para sa mga mananampalataya na tumatangging talikuran ang kanilang pananampalataya. Ang pigurang ito ay isinumpa sa rebelasyon dahil sa ginawa sa lugar na iyon, at ang mga detalyeng kasunod ay nagpapakita ng isang kuwento ng pag-uusig na nasaksihan nang malapitan.",
+  "clues": [
+    "Tayo ay mga tao sa isang lupain kung saan ang pananampalataya ay sinasalungat.",
+    "Naghukay kami ng mga hukay sa lupa.",
+    "Pinuno namin ng apoy at panggatong ang mga hukay na iyon.",
+    "Naupo kami sa paligid ng apoy bilang mga saksi.",
+    "Nakita natin ang ginawa sa mga mananampalataya na hindi tumalikod sa kanilang pananampalataya.",
+    "Ang mga mananampalatayang iyon ay kinapootan lamang natin dahil naniwala sila kay Allah, ang Makapangyarihan sa lahat, ang Kapuri-puri."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Sino Ako?",
+      "options": [
+        "Ang mga Tao ni Lut",
+        "Ang mga Tao ng Thamud",
+        "Ang mga Kasama ng Trench",
+        "Ang mga Tao ng 'Ad",
+        "Ang mga Tao ng Shuayb"
+      ],
+      "answer": "Ang mga Kasama ng Trench"
+    },
+    "trial": {
+      "label": "Pagsubok/Kaganapan",
+      "options": [
+        "Pagtatapon sa balon",
+        "Nalunod sa baha",
+        "Nilunok ng isang malaking isda",
+        "Nasusunog na mga mananampalataya sa mga hukay na puno ng apoy",
+        "Pagiging bato"
+      ],
+      "answer": "Nasusunog na mga mananampalataya sa mga hukay na puno ng apoy"
+    },
+    "location": {
+      "label": "Pangunahing Elemento",
+      "options": [
+        "Isang balon sa Ehipto",
+        "Isang kuweba sa bundok",
+        "Mga hukay na puno ng apoy",
+        "Ang tiyan ng isang malaking isda",
+        "Isang nasusunog na palumpong"
+      ],
+      "answer": "Mga hukay na puno ng apoy"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Isinumpa dahil sa pag-uusig sa mga mananampalataya",
+        "Binigyan ng kaharian",
+        "Itinaas bilang isang propeta",
+        "Nailigtas mula sa pagkalunod",
+        "Nilunok ng isang malaking isda"
+      ],
+      "answer": "Isinumpa dahil sa pag-uusig sa mga mananampalataya"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

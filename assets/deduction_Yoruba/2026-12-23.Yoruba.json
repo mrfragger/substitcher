@@ -1,0 +1,61 @@
+{
+  "title": "Àwọn Ẹlẹ́rìí tí wọ́n wà lẹ́gbẹ̀ẹ́ àwọn ihò tí ń jóná",
+  "intro": "Fojú inú wo ìṣẹ̀lẹ̀ kan tí a ṣàpèjúwe nínú Al-Quran níbi tí àwùjọ kan jókòó yí iná tí wọ́n múra sílẹ̀ ká, tí wọ́n ń wo ìdánwò líle kan tí ń ṣẹlẹ̀ fún àwọn onígbàgbọ́ tí wọ́n kọ̀ láti fi ìgbàgbọ́ wọn sílẹ̀. A fi ègún fún ẹni yìí nínú ìfihàn fún ohun tí a ṣe ní ibẹ̀, àti àwọn kúlẹ̀kúlẹ̀ tí ó tẹ̀lé e fi ìtàn inúnibíni tí a rí ní ṣókí hàn.",
+  "clues": [
+    "A jẹ́ ènìyàn ní ilẹ̀ kan tí wọ́n ti ń tako ìgbàgbọ́.",
+    "A gbẹ́ àwọn ihò sínú ilẹ̀.",
+    "A fi iná àti epo kún àwọn ihò wọ̀nyẹn.",
+    "A jókòó yí iná náà ká gẹ́gẹ́ bí ẹlẹ́rìí.",
+    "A rí ohun tí a ṣe sí àwọn onígbàgbọ́ tí wọn kò yípadà kúrò nínú ìgbàgbọ́ wọn.",
+    "Àwa kórìíra àwọn onígbàgbọ́ wọ̀nyẹn kìkì nítorí pé wọ́n gbàgbọ́ nínú Allah, Olódùmarè, Ẹni tí a yìn."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Àwọn ènìyàn Lúùtù",
+        "Àwọn ará Thamuud",
+        "Àwọn Alábàákẹ́gbẹ́ ní Ìgòkè",
+        "Àwọn ènìyàn 'Ad",
+        "Àwọn ará Shuaib"
+      ],
+      "answer": "Àwọn Alábàákẹ́gbẹ́ ní Ìgòkè"
+    },
+    "trial": {
+      "label": "Ìdánwò/Ìṣẹ̀lẹ̀",
+      "options": [
+        "Jíjẹ́ ẹni tí a jù sínú kànga kan",
+        "Jíjẹ́ ẹni tí ó rì sínú ìkún omi",
+        "Jíjẹ́ tí ẹja ńlá gbé mì",
+        "Sísun àwọn onígbàgbọ́ nínú àwọn ihò tí iná kún",
+        "Jíjẹ́ tí a yípadà sí òkúta"
+      ],
+      "answer": "Sísun àwọn onígbàgbọ́ nínú àwọn ihò tí iná kún"
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Kànga kan ní Íjíbítì",
+        "Ihò kan nínú òkè kan",
+        "Àwọn ihò tí iná kún",
+        "Ikùn ẹja ńlá kan",
+        "Igbó kan tó ń jó"
+      ],
+      "answer": "Àwọn ihò tí iná kún"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "Ègún fún inúnibíni àwọn onígbàgbọ́",
+        "Ti a fun ni ijọba kan",
+        "A gbé e dìde gẹ́gẹ́ bí wòlíì",
+        "A gbà á kúrò nínú rírì",
+        "Ẹja ńlá kan gbé mì"
+      ],
+      "answer": "Ègún fún inúnibíni àwọn onígbàgbọ́"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

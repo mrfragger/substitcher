@@ -1,0 +1,61 @@
+{
+  "title": "Motse o o Menotsweng fa Letsatsi le Tlhaba",
+  "intro": "O latedisa setšhaba se se umakilweng mo Quran, batho ba ba amogetseng morongwa le tlhagiso, le fa go ntse jalo ba tlhopha go ganwa go na le go akanya. Latela kgang ya bone ka dintlha di le thataro, go tswa mo tlhagisong ka kakaretso go ya kwa motsotsong wa bofelo ka mahube, mme o ribolole gore e ne e le bomang.",
+  "clues": [
+    "Re ne re le batho ba go neng go rometswe morongwa kwa go bone, mme ra mo gana .",
+    "Re ne ra dira ditiro tse di tlhabisang ditlhong mo bathong mme ra tlhagisiwa kgatlhanong le tsone .",
+    "Re ne re batla go tlhasela baeng ba ba neng ba tla kwa legaeng la morongwa wa rona",
+    "Matlho a rona a ne a foufaditswe, le fa go ntse jalo re ne ra ganelela mo go ganeng ga rona .",
+    "Motse wa rona o ne wa menolwa mme pula ya matlapa ya re wela .",
+    "Go thunya go go maatla go ne ga re tshwara fa letsatsi le tlhaba, ga re tlogela re pitikologile mo matlong a rona ."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Batho ba Thamude",
+        "Batho ba Lute",
+        "Batho ba 'Ad",
+        "Batho ba Madyan",
+        "Batho ba Nuh"
+      ],
+      "answer": "Batho ba Lute"
+    },
+    "trial": {
+      "label": "Teko/Tiragalo",
+      "options": [
+        "Go gana morongwa wa bone le go batla go tlhasela baeng ba gagwe",
+        "Go kopa tafole e e anamisitsweng go tswa kwa legodimong",
+        "Go batla gore kamela e namagadi e tswe mo lefikeng",
+        "Go aga tora gore mmusi a kgone go leba kwa magodimong",
+        "Go bolokwa mo arakeng mo morwaleleng"
+      ],
+      "answer": "Go gana morongwa wa bone le go batla go tlhasela baeng ba gagwe"
+    },
+    "location": {
+      "label": "Elemente ya Botlhokwa",
+      "options": [
+        "Kamela e namagadi e tswa mo lefikeng",
+        "Tshingwana e e meditsweng ke lefatshe",
+        "Tafole e e neng e aname go tswa kwa legodimong",
+        "Motse o menotswe ka matlapa a nele mo godimo ga one",
+        "Areka e e kokobetseng mo morwaleleng o mogolo"
+      ],
+      "answer": "Motse o menotswe ka matlapa a nele mo godimo ga one"
+    },
+    "outcome": {
+      "label": "Botso",
+      "options": [
+        "Ba pholositswe mme ba fiwa tafole e e tswang kwa legodimong .",
+        "Ba ne ba mediwa ke lefatshe .",
+        "Go thunya go go maatla go ne ga ba tshwara fa letsatsi le tlhaba",
+        "Ba ne ba itewa ke legadima morago ga go batla kamela e namagadi",
+        "Di ne tsa senngwa ke phefo e e maatla ka masigo a le supa ."
+      ],
+      "answer": "Go thunya go go maatla go ne ga ba tshwara fa letsatsi le tlhaba"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

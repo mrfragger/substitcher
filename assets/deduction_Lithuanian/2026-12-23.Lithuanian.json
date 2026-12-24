@@ -1,0 +1,61 @@
+{
+  "title": "Liudytojai prie degančių duobių",
+  "intro": "Įsivaizduokite Korane aprašytą sceną, kurioje grupė žmonių sėdi aplink paruoštą ugnį ir stebi skausmingą išbandymą tikintiesiems, kurie atsisako atsisakyti savo tikėjimo. Ši figūra apreiškime prakeikta už tai, kas buvo padaryta toje vietoje, o toliau pateiktos detalės atskleidžia iš arti matytos persekiojimo istoriją.",
+  "clues": [
+    "Mes buvome žmonės krašte, kuriame tikėjimas buvo priešinamas.",
+    "Kasėme duobes žemėje.",
+    "Mes pripildėme tas duobes ugnimi ir kuru.",
+    "Mes sėdėjome aplink ugnį kaip liudininkai.",
+    "Matėme, kas buvo daroma su tikinčiaisiais, kurie nenorėjo nusigręžti nuo savo tikėjimo.",
+    "Tų tikinčiųjų mes nekentėme tik todėl, kad jie tikėjo Alachu, Visagaliu, Garbingu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Luto žmonės",
+        "Tamudo žmonės",
+        "Tranšėjos palydovai",
+        "„Ad“ žmonės",
+        "Šuaibo žmonės"
+      ],
+      "answer": "Tranšėjos palydovai"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Įmetimas į šulinį",
+        "Skęstant potvynyje",
+        "Praryti didelės žuvies",
+        "Degantys tikintieji ugnies pilnose duobėse",
+        "Paverčiamas akmeniu"
+      ],
+      "answer": "Degantys tikintieji ugnies pilnose duobėse"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Šulinys Egipte",
+        "Ola kalne",
+        "Duobės, pripildytos ugnies",
+        "Didžiosios žuvies pilvas",
+        "Degantis krūmas"
+      ],
+      "answer": "Duobės, pripildytos ugnies"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Prakeiktas už tikinčiųjų persekiojimą",
+        "Suteikta karalystė",
+        "Iškeltas kaip pranašas",
+        "Išgelbėtas nuo skendimo",
+        "Prarijo didelė žuvis"
+      ],
+      "answer": "Prakeiktas už tikinčiųjų persekiojimą"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

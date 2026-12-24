@@ -1,0 +1,61 @@
+{
+  "title": "La Renversita Urbo ĉe Sunleviĝo",
+  "intro": "Vi spuras komunumon menciitan en la Korano, popolon kiu ricevis mesaĝiston kaj averton, tamen elektis malakcepton anstataŭ reflektadon. Sekvu ilian rakonton per ses indicoj, de ĝenerala averto ĝis fina momento ĉe tagiĝo, kaj malkovru kiuj ili estis.",
+  "clues": [
+    "Ni estis popolo, al kiu mesaĝisto estis sendita, kaj ni lin malakceptis",
+    "Ni faris hontajn agojn publike kaj estis avertitaj kontraŭ ili",
+    "Ni provis ataki la gastojn, kiuj venis al la hejmo de nia mesaĝisto",
+    "Niaj okuloj estis blindigitaj, tamen ni persistis en nia malakcepto",
+    "Nia urbo estis renversita kaj pluvo da ŝtonoj falis sur nin",
+    "Potenca blovo kaptis nin ĉe sunleviĝo, lasante nin renversitaj en niaj loĝejoj"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kiu Mi Estas?",
+      "options": [
+        "La popolo de Thamud",
+        "La popolo de Lut",
+        "La Homoj de 'Ad",
+        "La popolo de Madyan",
+        "La popolo de Nuh"
+      ],
+      "answer": "La popolo de Lut"
+    },
+    "trial": {
+      "label": "Testo/Okazaĵo",
+      "options": [
+        "Malakceptante ilian mesaĝiston kaj celante ataki liajn gastojn",
+        "Petante tablon kovritan el la ĉielo",
+        "Postulante, ke kamelo eliru el roko",
+        "Konstruante turon por ke reganto povu rigardi la ĉielon",
+        "Estante savita en arkeo de diluvo"
+      ],
+      "answer": "Malakceptante ilian mesaĝiston kaj celante ataki liajn gastojn"
+    },
+    "location": {
+      "label": "Ŝlosila Elemento",
+      "options": [
+        "Kamelo eliranta el roko",
+        "Ĝardeno englutita de la tero",
+        "Tablo aranĝita el la ĉielo",
+        "Urbo renversita kun ŝtonoj pluvantaj sur ĝin",
+        "Arkeo flosanta sur granda diluvo"
+      ],
+      "answer": "Urbo renversita kun ŝtonoj pluvantaj sur ĝin"
+    },
+    "outcome": {
+      "label": "Rezulto",
+      "options": [
+        "Ili estis savitaj kaj ricevis tablon el la ĉielo",
+        "Ili estis englutitaj de la tero",
+        "Potenca eksplodo kaptis ilin ĉe sunleviĝo",
+        "Ili estis trafitaj de tondrokojno post postulado de kamelo",
+        "Ili estis detruitaj de furioza vento dum sep noktoj"
+      ],
+      "answer": "Potenca eksplodo kaptis ilin ĉe sunleviĝo"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "La città rovesciata all'alba",
+  "intro": "Stai seguendo le tracce di una comunità menzionata nel Corano, un popolo che ricevette un messaggero e un avvertimento, ma che scelse il rifiuto anziché la riflessione. Segui la loro storia attraverso sei indizi, da un avvertimento generale a un momento finale all'alba, e scopri chi erano.",
+  "clues": [
+    "Eravamo un popolo al quale fu inviato un messaggero, e lo rifiutammo.",
+    "Abbiamo commesso azioni vergognose in pubblico e siamo stati avvertiti di non farlo.",
+    "Abbiamo cercato di aggredire gli ospiti che si recavano a casa del nostro messaggero.",
+    "I nostri occhi erano accecati, eppure persistemmo nel nostro rifiuto",
+    "La nostra città fu rovesciata e una pioggia di pietre cadde su di noi.",
+    "Una violenta esplosione ci ha colti all'alba, lasciandoci sconvolti nelle nostre abitazioni."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "Il popolo di Thamud",
+        "Il popolo di Lutero",
+        "Il popolo di 'Ad",
+        "Il popolo di Madyan",
+        "Il popolo di Nuh"
+      ],
+      "answer": "Il popolo di Lutero"
+    },
+    "trial": {
+      "label": "Prova/Evento",
+      "options": [
+        "Rifiutando il loro messaggero e cercando di aggredire i suoi ospiti",
+        "Chiedere una tavola imbandita dal cielo",
+        "Pretendere che una cammella emerga dalla roccia",
+        "Costruire una torre affinché un sovrano potesse guardare il cielo",
+        "Essere salvati da un diluvio in un'arca"
+      ],
+      "answer": "Rifiutando il loro messaggero e cercando di aggredire i suoi ospiti"
+    },
+    "location": {
+      "label": "Elemento chiave",
+      "options": [
+        "Una cammella che emerge da una roccia",
+        "Un giardino inghiottito dalla terra",
+        "Una tavola imbandita dal cielo",
+        "Una città rovesciata, con pietre che piovevano su di essa",
+        "Un'arca che galleggia su un grande diluvio"
+      ],
+      "answer": "Una città rovesciata, con pietre che piovevano su di essa"
+    },
+    "outcome": {
+      "label": "Risultato",
+      "options": [
+        "Furono salvati e ricevettero una tavola dal cielo",
+        "Furono inghiottiti dalla terra",
+        "Una potente esplosione li colse all'alba",
+        "Furono colpiti da un fulmine dopo aver richiesto una cammella",
+        "Furono distrutti da un vento violento per sette notti"
+      ],
+      "answer": "Una potente esplosione li colse all'alba"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

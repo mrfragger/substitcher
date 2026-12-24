@@ -1,0 +1,61 @@
+{
+  "title": "Les témoins près des fosses ardentes",
+  "intro": "Imaginez une scène décrite dans le Coran où un groupe, réuni autour d'un feu qu'il a allumé, assiste à une épreuve douloureuse infligée à des croyants qui refusent d'abjurer leur foi. Ce personnage est maudit dans la révélation pour ce qui s'est passé en ce lieu, et les détails qui suivent révèlent une histoire de persécution vécue de près.",
+  "clues": [
+    "Nous étions un peuple vivant dans un pays où la foi était combattue.",
+    "Nous avons creusé des fosses dans la terre.",
+    "Nous avons rempli ces fosses de feu et de combustible.",
+    "Nous étions assis autour du feu, témoins de la scène.",
+    "Nous avons vu ce qui a été fait aux croyants qui ont refusé d'abjurer leur foi.",
+    "Ces croyants étaient haïs par nous uniquement parce qu'ils croyaient en Allah, le Tout-Puissant, le Digne de louange."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Le peuple de Lut",
+        "Le peuple de Thamud",
+        "Les Compagnons de la Tranchée",
+        "Les habitants de 'Ad",
+        "Le peuple de Shuayb"
+      ],
+      "answer": "Les Compagnons de la Tranchée"
+    },
+    "trial": {
+      "label": "Essai/Événement",
+      "options": [
+        "Être jeté dans un puits",
+        "Se noyer dans une inondation",
+        "Être avalé par un grand poisson",
+        "Brûler des croyants dans des fosses remplies de feu",
+        "Être transformé en pierre"
+      ],
+      "answer": "Brûler des croyants dans des fosses remplies de feu"
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "Un puits en Égypte",
+        "Une grotte dans une montagne",
+        "Fosses remplies de feu",
+        "Le ventre d'un gros poisson",
+        "Un buisson ardent"
+      ],
+      "answer": "Fosses remplies de feu"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "Maudits pour avoir persécuté les croyants",
+        "Étant donné un royaume",
+        "Élevé comme prophète",
+        "Sauvé de la noyade",
+        "Avalé par un gros poisson"
+      ],
+      "answer": "Maudits pour avoir persécuté les croyants"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

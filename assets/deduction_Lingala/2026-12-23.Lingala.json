@@ -1,0 +1,61 @@
+{
+  "title": "Batatoli pembeni ya mabulu oyo ezali kozika",
+  "intro": "Kanisa esika moko oyo elimbolami na Coran epai wapi etuluku moko bafandi zingazinga ya mɔ́tɔ oyo babongisaki, bazali kotala ndenge momekano moko ya mpasi ezali kosalema mpo na bandimi oyo baboyi kotika kondima na bango. Motángo oyo alakelami mabe na emoniseli mpo na oyo esalemaki na esika wana, mpe makambo mikemike oyo elandi emonisi lisolo moko ya minyoko oyo emonanaki penepene.",
+  "clues": [
+    "Tozalaki bato na mboka oyo kondima ezalaki kotɛmɛla.",
+    "Totimolaki mabulu na mabele.",
+    "Totondisaki mabulu wana na mɔtɔ mpe na esansi.",
+    "Tofandaki zingazinga ya mɔtɔ lokola batatoli.",
+    "Tomonaki oyo esalemaki na bandimi oyo bakotika kondima na bango te.",
+    "Bandimi wana bayinamaki na biso kaka mpo ete bandimaki Allah, Mozwi-ya-Nguya-Nyonso, oyo abongi na lokumu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nazali Nani?",
+      "options": [
+        "Bato ya Lut",
+        "Bato ya Thamud",
+        "Ba Compagnons ya Fosse",
+        "Bato ya 'Ad",
+        "Bato ya Shuayb"
+      ],
+      "answer": "Ba Compagnons ya Fosse"
+    },
+    "trial": {
+      "label": "Momekano/Evenement",
+      "options": [
+        "Kobwakama na libulu ya mai",
+        "Kozinda na mpela",
+        "Komelama na mbisi monene",
+        "Kozikisa bandimi na mabulu oyo etondi na mɔ́tɔ",
+        "Kobongwana libanga"
+      ],
+      "answer": "Kozikisa bandimi na mabulu oyo etondi na mɔ́tɔ"
+    },
+    "location": {
+      "label": "Elemento ya ntina",
+      "options": [
+        "Libulu moko na Ezipito",
+        "Libulu moko oyo ezali na ngomba moko",
+        "Mabulu oyo etondi na mɔtɔ",
+        "Libumu ya mbisi monene",
+        "Nzete moko oyo ezali kozika"
+      ],
+      "answer": "Mabulu oyo etondi na mɔtɔ"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Alakelami mabe mpo na konyokola bandimi",
+        "Bapesaki bokonzi moko",
+        "Atokwamaki lokola mosakoli",
+        "Abikisami na kozinda na mai",
+        "Emelamaki na mbisi moko monene"
+      ],
+      "answer": "Alakelami mabe mpo na konyokola bandimi"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

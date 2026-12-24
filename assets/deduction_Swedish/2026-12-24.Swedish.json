@@ -1,0 +1,61 @@
+{
+  "title": "Den omkullkastade staden vid soluppgången",
+  "intro": "Du spårar ett samhälle som nämns i Koranen, ett folk som tog emot ett budbärare och en varning, men valde avvisande framför eftertanke. Följ deras historia genom sex ledtrådar, från en allmän varning till ett sista ögonblick i gryningen, och avslöja vilka de var.",
+  "clues": [
+    "Vi var ett folk till vilket en budbärare sändes, och vi förkastade honom",
+    "Vi begick skamliga handlingar offentligt och varnades för dem",
+    "Vi försökte attackera gästerna som kom till vår budbärares hem",
+    "Våra ögon var förblindade, men vi envisades med vårt avvisande",
+    "Vår stad vältedes och ett regn av stenar föll över oss",
+    "En mäktig vindpust grep tag i oss vid soluppgången och lämnade oss omkullvända i våra boningar"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Folket i Thamud",
+        "Luts folk",
+        "Folket i 'Ad",
+        "Madyans folk",
+        "Folket i Nuh"
+      ],
+      "answer": "Luts folk"
+    },
+    "trial": {
+      "label": "Test/Evenemang",
+      "options": [
+        "Avvisar sin budbärare och försöker attackera hans gäster",
+        "Be om ett bord dukat från himlen",
+        "Kräva att en honkamel ska komma upp ur klippan",
+        "Att bygga ett torn så att en härskare kunde se upp mot himlen",
+        "Att bli räddad i en ark från en översvämning"
+      ],
+      "answer": "Avvisar sin budbärare och försöker attackera hans gäster"
+    },
+    "location": {
+      "label": "Nyckelelement",
+      "options": [
+        "En honkamel som kommer ut ur klippan",
+        "En trädgård uppslukad av jorden",
+        "Ett bord dukat från himlen",
+        "En stad som vältades omkull av stenar som regnade över den",
+        "En ark som flyter på en stor flod"
+      ],
+      "answer": "En stad som vältades omkull av stenar som regnade över den"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "De blev frälsta och fick ett bord från himlen",
+        "De slukades av jorden",
+        "En mäktig vindpust grep tag i dem vid soluppgången",
+        "De träffades av en åskblixt efter att ha krävt en kamelhona",
+        "De förstördes av en våldsam vind i sju nätter"
+      ],
+      "answer": "En mäktig vindpust grep tag i dem vid soluppgången"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

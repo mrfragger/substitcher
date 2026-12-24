@@ -1,0 +1,61 @@
+{
+  "title": "Lekukoak erretzen ari diren zuloen ondoan",
+  "intro": "Imajinatu Koranean deskribatutako eszena bat, non talde bat prestatu duten suaren inguruan eserita dagoen, fedea uzteari uko egiten dioten sinestunen aurkako proba mingarri bat ikusten. Pertsonaia hau errebelazio batean madarikatua dago leku hartan egindakoagatik, eta ondorengo xehetasunek gertutik ikusitako jazarpen istorio bat agerian uzten dute.",
+  "clues": [
+    "Fedea aurka zegoen lurralde bateko jendea ginen.",
+    "Lurrean zuloak egin genituen.",
+    "Zulo horiek suz eta erregaiz bete genituen.",
+    "Suaren inguruan eseri ginen lekuko gisa.",
+    "Ikusi genuen zer egin zitzaien fedetik aldendu nahi ez zuten sinestunei.",
+    "Sinestun horiek gorrotatzen genituen Alagan, Ahalguztidunarengan, Gorespenezkoarengan sinesten zutelako bakarrik."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Luteko jendea.",
+        "Thamudeko jendea",
+        "Lubakiaren Lagunak",
+        "'Ad-eko jendea",
+        "Shuaybeko jendea"
+      ],
+      "answer": "Lubakiaren Lagunak"
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Putzu batera botata izatea",
+        "Uholde batean itota egotea",
+        "Arrain handi batek irentsi izana",
+        "Suz betetako zuloetan sinestunak erretzen",
+        "Harri bihurtuta egotea."
+      ],
+      "answer": "Suz betetako zuloetan sinestunak erretzen"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Egiptoko putzu bat",
+        "Mendi bateko kobazulo bat",
+        "Suz betetako zuloak.",
+        "Arrain handi baten sabela",
+        "Sasi erretzen ari den bat"
+      ],
+      "answer": "Suz betetako zuloak."
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Madarikatua sinestunei jazartzeagatik",
+        "Erresuma bat emanda.",
+        "Profeta gisa altxatua.",
+        "Itotzetik salbatua.",
+        "Arrain handi batek irentsi du"
+      ],
+      "answer": "Madarikatua sinestunei jazartzeagatik"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

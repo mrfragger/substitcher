@@ -1,0 +1,61 @@
+{
+  "title": "Markhaatiyaasha ku sugan Godadka Gubanaya",
+  "intro": "Bal qiyaas muuqaal lagu sharraxay Qur'aanka oo koox ay ku hareeraysan yihiin dab ay diyaariyeen, iyagoo daawanaya tijaabo xanuun badan oo loo geysanayo mu'miniinta diidaya inay ka tagaan iimaankooda. Tiradan waxaa lagu habaaray muujinta waxa lagu sameeyay meeshaas, faahfaahinta xigtana waxay muujinaysaa sheeko cadaadis ah oo si dhow loo arkay.",
+  "clues": [
+    "Waxaan ahayn dad ku nool dhul ay iimaanku ka soo horjeedaan.",
+    "Godad ayaan dhulka ka qodnay.",
+    "Waxaan godadkaas ku buuxinay dab iyo shidaal.",
+    "Waxaan ku fadhiisanay hareeraha dabka annagoo markhaatiyaal ah.",
+    "Waxaan aragnay waxa lagu sameeyay mu'miniinta aan ka leexan doonin iimaankooda.",
+    "Mu'miniintaas waxaa na necbaa oo keliya sababtoo ah waxay rumaysnaayeen Alle, Ilaaha Qaadirka ah, ee la Mahadiyo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Reer Luudh",
+        "Reer Thamuud",
+        "Asxaabta Godka",
+        "Dadka 'Ad'",
+        "Reer Shucayb"
+      ],
+      "answer": "Asxaabta Godka"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "Ceel lagu tuurayo",
+        "In lagu qarqiyo daad",
+        "Kalluun weyn oo liqaya",
+        "Ku gubaya mu'miniinta godad dab ka buuxaan",
+        "In dhagax loo beddelo"
+      ],
+      "answer": "Ku gubaya mu'miniinta godad dab ka buuxaan"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Ceel ku yaal Masar",
+        "God ku yaal buur",
+        "Godadka oo dab ka buuxa",
+        "Caloosha kalluunka weyn",
+        "Geed gubanaya"
+      ],
+      "answer": "Godadka oo dab ka buuxa"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Habaaran yahay kuwa silcinaya rumaystayaasha",
+        "Sidii boqortooyo la siiyay",
+        "Nebi ahaan baa loo sara kiciyey",
+        "Laga badbaadiyay qarqidda",
+        "Waxaa liqay kalluun weyn"
+      ],
+      "answer": "Habaaran yahay kuwa silcinaya rumaystayaasha"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

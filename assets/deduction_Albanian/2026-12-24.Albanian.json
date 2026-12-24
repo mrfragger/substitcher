@@ -1,0 +1,61 @@
+{
+  "title": "Qyteti i përmbysur në lindjen e diellit",
+  "intro": "Po gjurmoni një komunitet të përmendur në Kuran, një popull që mori një të dërguar dhe një paralajmërim, por zgjodhi refuzimin në vend të reflektimit. Ndiqni historinë e tyre përmes gjashtë të dhënave, nga një paralajmërim i përgjithshëm deri në një moment të fundit në agim, dhe zbuloni se kush ishin ata.",
+  "clues": [
+    "Ne ishim një popull që iu dërgua një i dërguar, por ne e mohuam atë",
+    "Ne kryem vepra të turpshme publikisht dhe u paralajmëruam kundër tyre",
+    "Ne kërkuam të sulmonim mysafirët që erdhën në shtëpinë e lajmëtarit tonë",
+    "Sytë tanë ishin të verbuar, megjithatë ne vazhduam në refuzimin tonë",
+    "Qyteti ynë u përmbys dhe një shi gurësh ra mbi ne",
+    "Një shpërthim i fuqishëm na përfshiu në agim, duke na lënë të përmbysur në banesat tona."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kush jam unë?",
+      "options": [
+        "Populli i Themudit",
+        "Populli i Lutit",
+        "Populli i Adit",
+        "Populli i Medjenit",
+        "Populli i Nuhut"
+      ],
+      "answer": "Populli i Lutit"
+    },
+    "trial": {
+      "label": "Provë/Ngjarje",
+      "options": [
+        "Duke refuzuar lajmëtarin e tyre dhe duke u përpjekur të sulmojnë mysafirët e tij",
+        "Duke kërkuar një tryezë të shtruar nga qielli",
+        "Duke kërkuar që një deve të dalë nga shkëmbi",
+        "Ndërtimi i një kulle që një sundimtar të mund të shikonte qiellin",
+        "Të shpëtosh në një arkë nga një përmbytje"
+      ],
+      "answer": "Duke refuzuar lajmëtarin e tyre dhe duke u përpjekur të sulmojnë mysafirët e tij"
+    },
+    "location": {
+      "label": "Elementi kyç",
+      "options": [
+        "Një deve që del nga shkëmbi",
+        "Një kopsht i gëlltitur nga toka",
+        "Një tryezë e shtrirë nga qielli",
+        "Një qytet i përmbysur me gurë që bien mbi të",
+        "Një arkë që lundron mbi një përmbytje të madhe"
+      ],
+      "answer": "Një qytet i përmbysur me gurë që bien mbi të"
+    },
+    "outcome": {
+      "label": "Rezultati",
+      "options": [
+        "Ata u shpëtuan dhe iu dha një tryezë nga qielli",
+        "Ata u gëlltitën nga toka",
+        "Një shpërthim i fuqishëm i përfshiu ata në agim",
+        "Ata u goditën nga një rrufe pasi kërkuan një deve femër",
+        "Ata u shkatërruan nga një erë e fortë për shtatë netë"
+      ],
+      "answer": "Një shpërthim i fuqishëm i përfshiu ata në agim"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

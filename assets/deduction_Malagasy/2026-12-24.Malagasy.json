@@ -1,0 +1,61 @@
+{
+  "title": "Ny Tanàna Nirodana tamin'ny Fiposahan'ny Masoandro",
+  "intro": "Manara-maso vondrom-piarahamonina iray voalaza ao amin'ny CORAN ianao, vahoaka izay nandray iraka sy fampitandremana, nefa nifidy ny fandavana toy izay ny fisaintsainana. Araho ny tantaran'izy ireo amin'ny alalan'ny fanoroana enina, manomboka amin'ny fampitandremana ankapobeny ka hatramin'ny fotoana farany amin'ny fiposahan'ny masoandro, ary fantaro hoe iza izy ireo.",
+  "clues": [
+    "Vahoaka nirahina iraka izahay, nefa nolavinay izy",
+    "Nanao zavatra mahamenatra teo imason'olona izahay ary nampitandremana ny amin'izany",
+    "Nikasa ny hanafika ireo vahiny tonga tao an-tranon'ny irakay izahay",
+    "Jamba ny masonay, nefa mbola nanohy ny fandavanay ihany izahay",
+    "Nirodana ny tanànanay ary nilatsaka taminay ny orana vato",
+    "Nisy rivotra mahery namely anay tamin'ny fiposahan'ny masoandro, ka namela anay ho lavo tao an-tranonay."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Ny vahoakan'ny Thamoud",
+        "Ny vahoakan'i Lota",
+        "Ny Vahoakan'i 'Ad",
+        "Ny Vahoakan'i Madyana",
+        "Ny Vahoakan'i Noa"
+      ],
+      "answer": "Ny vahoakan'i Lota"
+    },
+    "trial": {
+      "label": "Fitsapana/Hetsika",
+      "options": [
+        "Mandà ny irakany ary mitady hanafika ny vahininy",
+        "Mangataka latabatra voavelatra avy any an-danitra",
+        "Mitaky rameva vavy hivoaka avy ao anaty vatolampy",
+        "Fanorenana tilikambo mba hahafahan'ny mpitondra mijery ny lanitra",
+        "Voavonjy tao anaty sambofiara tamin'ny safodrano"
+      ],
+      "answer": "Mandà ny irakany ary mitady hanafika ny vahininy"
+    },
+    "location": {
+      "label": "Singa fototra",
+      "options": [
+        "Ramevavavy mivoaka avy ao anaty vatolampy",
+        "Zaridaina voatelin'ny tany",
+        "Latabatra mivelatra avy any an-danitra",
+        "Tanàna iray noravana ka nisy vato nilatsaka taminy",
+        "Sambofiara mitsingevana eo ambonin'ny tondra-drano lehibe"
+      ],
+      "answer": "Tanàna iray noravana ka nisy vato nilatsaka taminy"
+    },
+    "outcome": {
+      "label": "vokatra",
+      "options": [
+        "Voavonjy izy ireo ary nomena latabatra avy any an-danitra",
+        "Natelin'ny tany izy ireo",
+        "Nisy fipoahana mahery vaika namely azy ireo tamin'ny fiposahan'ny masoandro",
+        "Voadona varatra izy ireo rehefa avy nangataka rameva vavy",
+        "Noravan'ny rivotra mahery nandritra ny fito alina izy ireo"
+      ],
+      "answer": "Nisy fipoahana mahery vaika namely azy ireo tamin'ny fiposahan'ny masoandro"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

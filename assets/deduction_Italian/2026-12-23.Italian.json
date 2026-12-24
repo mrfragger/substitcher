@@ -1,0 +1,61 @@
+{
+  "title": "I testimoni accanto alle fosse di combustione",
+  "intro": "Immaginate una scena descritta nel Corano in cui un gruppo di persone siede attorno a un fuoco che ha acceso, osservando lo svolgersi di una dolorosa prova per i credenti che si rifiutano di abbandonare la propria fede. Questa figura viene maledetta nella rivelazione per ciò che è accaduto in quel luogo, e i dettagli che seguono svelano una storia di persecuzione a cui si è assistito da vicino.",
+  "clues": [
+    "Eravamo un popolo in una terra dove la fede era osteggiata.",
+    "Abbiamo scavato delle fosse nella terra.",
+    "Abbiamo riempito quelle fosse di fuoco e combustibile.",
+    "Sedemmo intorno al fuoco come testimoni.",
+    "Abbiamo visto cosa è stato fatto ai credenti che non hanno voluto rinnegare la propria fede.",
+    "Quei credenti erano odiati da noi solo perché credevano in Allah, l'Onnipotente, il Degno di lode."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "Il popolo di Lutero",
+        "Il popolo di Thamud",
+        "I compagni della trincea",
+        "Il popolo di 'Ad",
+        "Il popolo di Shuayb"
+      ],
+      "answer": "I compagni della trincea"
+    },
+    "trial": {
+      "label": "Prova/Evento",
+      "options": [
+        "Essere gettato in un pozzo",
+        "Annegare in un'alluvione",
+        "Essere inghiottito da un grande pesce",
+        "Bruciare i credenti in fosse piene di fuoco",
+        "Essere trasformato in pietra"
+      ],
+      "answer": "Bruciare i credenti in fosse piene di fuoco"
+    },
+    "location": {
+      "label": "Elemento chiave",
+      "options": [
+        "Un pozzo in Egitto",
+        "Una grotta in montagna",
+        "Fosse riempite di fuoco",
+        "Il ventre di un grande pesce",
+        "Un roveto ardente"
+      ],
+      "answer": "Fosse riempite di fuoco"
+    },
+    "outcome": {
+      "label": "Risultato",
+      "options": [
+        "Maledetto per aver perseguitato i credenti",
+        "Dato un regno",
+        "Elevato come profeta",
+        "Salvato dall'annegamento",
+        "Inghiottito da un grande pesce"
+      ],
+      "answer": "Maledetto per aver perseguitato i credenti"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Vittnena bredvid de brinnande groparna",
+  "intro": "Föreställ dig en scen som beskrivs i Koranen där en grupp sitter runt en eld de förberett och ser en smärtsam prövning utspela sig för troende som vägrar att överge sin tro. Denna figur är förbannad i uppenbarelsen för vad som gjordes på den platsen, och detaljerna som följer avslöjar en berättelse om förföljelse som bevittnats på nära håll.",
+  "clues": [
+    "Vi var ett folk i ett land där tron ​​motarbetades.",
+    "Vi grävde gropar i jorden.",
+    "Vi fyllde groparna med eld och bränsle.",
+    "Vi satt runt elden som vittnen.",
+    "Vi såg vad som gjordes mot troende som inte vände sig bort från sin tro.",
+    "De troende hatades av oss endast för att de trodde på Allah, den Allsmäktige, den Prisvärde."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Luts folk",
+        "Folket i Thamud",
+        "Skyttegravens följeslagare",
+        "Folket i 'Ad",
+        "Shuaybs folk"
+      ],
+      "answer": "Skyttegravens följeslagare"
+    },
+    "trial": {
+      "label": "Test/Evenemang",
+      "options": [
+        "Att kastas i en brunn",
+        "Att drunkna i en översvämning",
+        "Att bli uppslukad av en stor fisk",
+        "Brinnande troende i eldfyllda gropar",
+        "Att förvandlas till sten"
+      ],
+      "answer": "Brinnande troende i eldfyllda gropar"
+    },
+    "location": {
+      "label": "Nyckelelement",
+      "options": [
+        "En brunn i Egypten",
+        "En grotta i ett berg",
+        "Gropar fyllda med eld",
+        "Magen på en stor fisk",
+        "En brinnande buske"
+      ],
+      "answer": "Gropar fyllda med eld"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Förbannad för att ha förföljt troende",
+        "Givet ett kungarike",
+        "Uppfostrad som profet",
+        "Räddad från drunkning",
+        "Slukad av en stor fisk"
+      ],
+      "answer": "Förbannad för att ha förföljt troende"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Ngā Kaiwhakaatu i te taha o ngā rua mura",
+  "intro": "Whakaarohia tētahi wāhanga i roto i te Quran e noho ana tētahi rōpū i te taha o te ahi i takaia e rātou, e mātakitaki ana i tētahi whakamātautau mamae e puta ana mō te hunga whakapono e kore e whakarērea tō rātou whakapono. Kua kanga tēnei tangata i roto i te whakakitenga mō ngā mahi i mahia i taua wāhi, ā, ko ngā taipitopito e whai ake nei e whakaatu ana i tētahi kōrero mō te whakatoi i kitea tata atu.",
+  "clues": [
+    "He iwi tātou i noho ki tētahi whenua i ātetehia ai te whakapono.",
+    "I keria e mātou he rua ki te whenua.",
+    "I whakakīia aua poka e mātou ki te ahi me te wahie.",
+    "I noho mātou i te taha o te ahi hei kaiwhakaatu.",
+    "I kite tātou i ngā mea i meatia ki te hunga whakapono kāore i tahuri ke i tō rātou whakapono.",
+    "I kinongia aua hunga whakapono e mātou nā te mea i whakapono rātou ki a Allah, te Kaha Rawa, te Whakamoemititia."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Te Iwi o Ruta",
+        "Te Iwi o Thamud",
+        "Ngā Hoa o te Āwhata",
+        "Te Iwi o 'Ad",
+        "Te Iwi o Shuayb"
+      ],
+      "answer": "Ngā Hoa o te Āwhata"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te maka ki roto i te puna",
+        "Te toremitanga i roto i te waipuke",
+        "Te horomia e te ika nui",
+        "Te tahunga o te hunga whakapono i roto i ngā poka kī tonu i te ahi",
+        "Te hurihanga hei kōhatu"
+      ],
+      "answer": "Te tahunga o te hunga whakapono i roto i ngā poka kī tonu i te ahi"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "He puna wai i Ihipa",
+        "He ana i roto i te maunga",
+        "Ngā poka kua whakakiia ki te ahi",
+        "Te puku o te ika nui",
+        "He rakau e mura ana"
+      ],
+      "answer": "Ngā poka kua whakakiia ki te ahi"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "Ka kanga mō te whakatoi i te hunga whakapono",
+        "I hoatu he rangatiratanga",
+        "I whakaarahia hei poropiti",
+        "I whakaorangia i te toremitanga",
+        "I horomia e te ika nui"
+      ],
+      "answer": "Ka kanga mō te whakatoi i te hunga whakapono"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

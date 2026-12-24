@@ -1,0 +1,61 @@
+{
+  "title": "Dhugaa Baatota Boolla Gubaa Cinaa",
+  "intro": "Mee mul’ata Qur’aana keessatti ibsame gareen tokko ibidda isaan qopheessan marsanii taa’anii, amantoota amantii isaanii dhiisuu didaniif qormaata dhukkubsataa ta’e akka raawwatamu ilaalaa yaadi. Lakkoofsi kun waan bakka sanatti raawwatameef mul’ata keessatti abaaramaa dha, bal’inni itti aanu immoo seenaa ari’atamaa dhiyeenyaan dhugaa ba’e mul’isa.",
+  "clues": [
+    "Biyya amantiin itti mormtu keessa ummata turre.",
+    "Lafa keessaa boolla qonnee.",
+    "Boolla sana ibiddaa fi boba'aan guutne.",
+    "Ragaa bahaa taanee naannoo ibiddaa teenye.",
+    "Amantoota amantii isaanii irraa hin deebine irratti wanti raawwatame argine.",
+    "Mu’mintoonni sun Rabbii olta’aa, Faarfataa ta’etti waan amananiif qofa nu biratti jibbamaniiru."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ani Eenyu?",
+      "options": [
+        "Ummanni Luut",
+        "Ummata Thamud",
+        "Sahaabonni Boollaa",
+        "Ummanni 'Ad",
+        "Ummanni Shuayb"
+      ],
+      "answer": "Sahaabonni Boollaa"
+    },
+    "trial": {
+      "label": "Yaali/Taatee",
+      "options": [
+        "Boolla bishaanii keessatti gatamuu",
+        "Lolaan liqimfamuu",
+        "Qurxummii guddaa tokkoon liqimfamuu",
+        "Amantoota boolla ibiddaan guutame keessatti gubuu",
+        "Gara dhagaatti jijjiiramuu"
+      ],
+      "answer": "Amantoota boolla ibiddaan guutame keessatti gubuu"
+    },
+    "location": {
+      "label": "Qaama Ijoo",
+      "options": [
+        "Boolla bishaanii Gibxiitti argamu",
+        "Holqa gaara keessa jiru",
+        "Boolla ibiddaan guutame",
+        "Garaa qurxummii guddaa",
+        "Bosona gubaa jiru"
+      ],
+      "answer": "Boolla ibiddaan guutame"
+    },
+    "outcome": {
+      "label": "Bu'aa",
+      "options": [
+        "Amantoota ari'ataniif abaaramaa",
+        "Mootummaa kennameef",
+        "Raajii ta'ee ka'e",
+        "Liqimfamuu irraa baraarame",
+        "Qurxummii guddaa tokkoon liqimfame"
+      ],
+      "answer": "Amantoota ari'ataniif abaaramaa"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Inti lluqsimuypi T’ikrasqa Llaqta",
+  "intro": "Quranpi rimasqa llaqtata qatipachkanki, huk llaqtata, paykunam chaskirqaku huk willakuqta hinaspa huk advertenciata, chaywanpas akllarqakum mana chaskisqa kayta yuyaymanaymantaqa. Willakuyninkuta qatipay soqta pistakunawan, huk advertencia generalmanta pacha achikyamuq qhepa kaq ratokama, hinaspa sut’inchay pikuna kasqankuta.",
+  "clues": [
+    "Ñoqaykuqa huk willakuq kachamuq llaqtan karqayku, chaymi payta wikch'upurqayku",
+    "Llapa runakunaq qayllanpi p’enqay ruwaykunata ruwaq kayku, chaymantapas advertiwarqankun",
+    "Mensajeroykupa wasinman hamuq invitadokunata maqayta munarqaniku",
+    "Ñawiykuqa ñawsayasqañam karqa, chaywanpas mana chaskisqanchikpiqa hinallam karqa",
+    "Llaqtaykutaq t’ikrakurqan, rumikunataq paramuwarqanku",
+    "Inti lluqsimuypi sinchi phawaymi hap’iwarqanku, chaymi tiyasqaykupi t’ikrasqa qheparqayku"
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Pitaq kani?",
+      "options": [
+        "Thamud llaqtapi runakuna",
+        "Lutpa Runakuna",
+        "Runakuna 'Ad",
+        "Madyan llaqta runakuna",
+        "Nuh llaqtapi Runakuna"
+      ],
+      "answer": "Lutpa Runakuna"
+    },
+    "trial": {
+      "label": "Prueba/Evento nisqa",
+      "options": [
+        "Willasqankuta mana chaskispa, invitadonkunata maqayta munaspa",
+        "Hanaq pachamanta mast’arisqa mesata mañakuy",
+        "Qaqamanta huk warmi camello lluqsinanpaq mañakuspa",
+        "Huk kamachikuq hanaq pachata qhawarinanpaq torreta ruway",
+        "Unu hunt’aymanta arcaqpi qespichisqa kay"
+      ],
+      "answer": "Willasqankuta mana chaskispa, invitadonkunata maqayta munaspa"
+    },
+    "location": {
+      "label": "Elemento Clave nisqa",
+      "options": [
+        "Qaqamanta lluqsimuq warmi camello",
+        "Allpawan millp’usqa huerta",
+        "Hanaq pachamanta mast’arisqa mesa",
+        "Huk llaqta rumikuna paramusqanwanmi tikrakururqa",
+        "Hatun unupi phawaykachaq arc"
+      ],
+      "answer": "Huk llaqta rumikuna paramusqanwanmi tikrakururqa"
+    },
+    "outcome": {
+      "label": "Tukusqa",
+      "options": [
+        "Qespichisqa kaspankun hanaq pachamanta huk mesata qorqanku",
+        "Paykunataqa allpapa millp'usqanmi karqaku",
+        "Inti lluqsimuypiqa sinchi phataymi paykunata hap’irqan",
+        "Paykunaqa huk warmi camellota mañakusqanku qhepamanmi huk t’oqyaywan tuparqanku",
+        "Paykunaqa qanchis tutam sinchi wayrawan chinkachisqa karqaku"
+      ],
+      "answer": "Inti lluqsimuypiqa sinchi phataymi paykunata hap’irqan"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

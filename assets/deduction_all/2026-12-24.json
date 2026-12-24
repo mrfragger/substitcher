@@ -1,0 +1,61 @@
+{
+  "title": "The Overturned City at Sunrise",
+  "intro": "You are tracing a community mentioned in the Quran, a people who received a messenger and a warning, yet chose rejection over reflection. Follow their story through six clues, from a general warning to a final moment at dawn, and uncover who they were.",
+  "clues": [
+    "We were a people to whom a messenger was sent, and we rejected him",
+    "We committed shameful deeds in public and were warned against them",
+    "We sought to assault the guests who came to our messenger's home",
+    "Our eyes were blinded, yet we persisted in our rejection",
+    "Our city was overturned and a rain of stones fell upon us",
+    "A mighty blast seized us at sunrise, leaving us overturned in our dwellings"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Who Am I?",
+      "options": [
+        "The People of Thamud",
+        "The People of Lut",
+        "The People of 'Ad",
+        "The People of Madyan",
+        "The People of Nuh"
+      ],
+      "answer": "The People of Lut"
+    },
+    "trial": {
+      "label": "Trial/Event",
+      "options": [
+        "Rejecting their messenger and seeking to assault his guests",
+        "Asking for a table spread from heaven",
+        "Demanding a she-camel emerge from rock",
+        "Building a tower so a ruler could look at the heavens",
+        "Being saved in an ark from a flood"
+      ],
+      "answer": "Rejecting their messenger and seeking to assault his guests"
+    },
+    "location": {
+      "label": "Key Element",
+      "options": [
+        "A she-camel emerging from rock",
+        "A garden swallowed by the earth",
+        "A table spread from heaven",
+        "A city overturned with stones raining upon it",
+        "An ark floating on a great flood"
+      ],
+      "answer": "A city overturned with stones raining upon it"
+    },
+    "outcome": {
+      "label": "Outcome",
+      "options": [
+        "They were saved and given a table from heaven",
+        "They were swallowed by the earth",
+        "A mighty blast seized them at sunrise",
+        "They were struck by a thunderbolt after demanding a she-camel",
+        "They were destroyed by a violent wind for seven nights"
+      ],
+      "answer": "A mighty blast seized them at sunrise"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

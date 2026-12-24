@@ -1,0 +1,61 @@
+{
+  "title": "La ville renversée au lever du soleil",
+  "intro": "Vous suivez les traces d'une communauté mentionnée dans le Coran, un peuple qui reçut un messager et un avertissement, mais qui choisit le rejet plutôt que la réflexion. Suivez leur histoire à travers six indices, d'un avertissement général à un moment final à l'aube, et découvrez qui ils étaient.",
+  "clues": [
+    "Nous étions un peuple auquel un messager avait été envoyé, et nous l'avons rejeté.",
+    "Nous avons commis des actes honteux en public et avons été mis en garde contre eux.",
+    "Nous avons cherché à agresser les invités qui étaient venus chez notre messager.",
+    "Nous étions aveuglés, et pourtant nous avons persisté dans notre refus.",
+    "Notre ville a été renversée et une pluie de pierres s'est abattue sur nous.",
+    "Une violente explosion nous a surpris au lever du soleil, nous laissant renversés dans nos habitations."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Le peuple de Thamud",
+        "Le peuple de Lut",
+        "Les habitants de 'Ad",
+        "Le peuple de Madyan",
+        "Le peuple de Noé"
+      ],
+      "answer": "Le peuple de Lut"
+    },
+    "trial": {
+      "label": "Essai/Événement",
+      "options": [
+        "Rejetant leur messager et cherchant à agresser ses invités",
+        "Demander un festin céleste",
+        "Exiger qu'une chamelle surgisse du rocher",
+        "Construire une tour pour qu'un souverain puisse contempler le ciel",
+        "Être sauvé d'un déluge dans une arche"
+      ],
+      "answer": "Rejetant leur messager et cherchant à agresser ses invités"
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "Une chamelle émergeant d'un rocher",
+        "Un jardin englouti par la terre",
+        "Une table dressée du ciel",
+        "Une ville renversée sous une pluie de pierres",
+        "Une arche flottant sur un grand déluge"
+      ],
+      "answer": "Une ville renversée sous une pluie de pierres"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "Ils furent sauvés et reçurent une table du ciel.",
+        "Ils furent engloutis par la terre",
+        "Une violente explosion les saisit au lever du soleil.",
+        "Ils furent frappés par la foudre après avoir exigé une chamelle.",
+        "Ils furent détruits par un vent violent pendant sept nuits."
+      ],
+      "answer": "Une violente explosion les saisit au lever du soleil."
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "A tanúk az égő gödrök mellett",
+  "intro": "Képzeljünk el egy Koránban leírt jelenetet, amelyben egy csoport egy általuk készített tűz körül ül, és egy fájdalmas megpróbáltatást figyelnek, amely a hívők számára bontakozik ki, akik nem hajlandók feladni hitüket. Ez az alak átokkal van megátkozva a kinyilatkoztatásban azért, ami azon a helyen történt, és a következő részletek egy közelről szemtanúja volt üldöztetésnek.",
+  "clues": [
+    "Egy olyan földön éltünk, ahol a hittel szemben álltak a dolgok.",
+    "Gödröket ástunk a földbe.",
+    "Tűzzel és üzemanyaggal töltöttük meg azokat a gödröket.",
+    "Tanúként ültünk a tűz körül.",
+    "Láttuk, mit tettek azokkal a hívőkkel, akik nem fordultak el a hitüktől.",
+    "Azokat a hívőket csak azért gyűlöltük, mert hittek Allahban, a Mindenhatóban, a Dicsőségre méltóban."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Lut népe",
+        "Thamud népe",
+        "Az árok társai",
+        "Az 'Ad népe",
+        "Shuajb népe"
+      ],
+      "answer": "Az árok társai"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Kútba vetve",
+        "Árvízbe fulladni",
+        "Egy nagy hal lenyelte",
+        "Hívők égnek tűzzel teli gödrökben",
+        "Kővé válni"
+      ],
+      "answer": "Hívők égnek tűzzel teli gödrökben"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "Egy kút Egyiptomban",
+        "Egy barlang egy hegyben",
+        "Tűzzel teli gödrök",
+        "Egy nagy hal hasa",
+        "Egy égő csipkebokor"
+      ],
+      "answer": "Tűzzel teli gödrök"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Átkozott a hívők üldözéséért",
+        "Adott egy királyság",
+        "Prófétaként nevelték fel",
+        "Megmentették a fulladástól",
+        "Egy nagy hal lenyelte"
+      ],
+      "answer": "Átkozott a hívők üldözéséért"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "De getuigen naast de brandende kuilen",
+  "intro": "Stel je een scène voor die in de Koran wordt beschreven, waarin een groep mensen rond een zelfgemaakt vuur zit en toekijkt hoe een pijnlijke beproeving zich ontvouwt voor gelovigen die weigeren hun geloof op te geven. Deze figuur wordt in de openbaring vervloekt voor wat er op die plek is gebeurd, en de details die volgen onthullen een verhaal van vervolging dat van dichtbij is meegemaakt.",
+  "clues": [
+    "Wij waren een volk in een land waar geloof werd tegengewerkt.",
+    "We groeven kuilen in de aarde.",
+    "We vulden die kuilen met vuur en brandstof.",
+    "We zaten als getuigen rond het vuur.",
+    "We zagen wat er gebeurde met gelovigen die hun geloof niet wilden opgeven.",
+    "Die gelovigen werden door ons gehaat, enkel en alleen omdat ze in Allah, de Almachtige, de Lofwaardige, geloofden."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wie ben ik?",
+      "options": [
+        "De inwoners van Lut",
+        "Het volk van Thamud",
+        "De metgezellen van de loopgraaf",
+        "De inwoners van 'Ad",
+        "De mensen van Shuayb"
+      ],
+      "answer": "De metgezellen van de loopgraaf"
+    },
+    "trial": {
+      "label": "Proef/Evenement",
+      "options": [
+        "In een put geworpen worden",
+        "Verdrinken tijdens een overstroming",
+        "Opgeslokt worden door een grote vis",
+        "Gelovigen verbranden in met vuur gevulde kuilen.",
+        "In steen veranderd worden"
+      ],
+      "answer": "Gelovigen verbranden in met vuur gevulde kuilen."
+    },
+    "location": {
+      "label": "Sleutelelement",
+      "options": [
+        "Een waterput in Egypte",
+        "Een grot in een berg",
+        "Kuilen gevuld met vuur",
+        "De buik van een grote vis",
+        "Een brandende struik"
+      ],
+      "answer": "Kuilen gevuld met vuur"
+    },
+    "outcome": {
+      "label": "Resultaat",
+      "options": [
+        "Vervloekt omdat ze gelovigen vervolgden.",
+        "Een koninkrijk gekregen",
+        "Verheven tot profeet",
+        "Gered van de verdrinking",
+        "Opgeslokt door een grote vis"
+      ],
+      "answer": "Vervloekt omdat ze gelovigen vervolgden."
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

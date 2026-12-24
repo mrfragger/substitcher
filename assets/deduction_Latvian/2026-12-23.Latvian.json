@@ -1,0 +1,61 @@
+{
+  "title": "Liecinieki pie degošajām bedrēm",
+  "intro": "Iedomājieties Korānā aprakstītu ainu, kur cilvēku grupa sēž ap pašu sagatavotu ugunskuru un vēro sāpīgu pārbaudījumu ticīgajiem, kuri atsakās atteikties no savas ticības. Šī persona atklāsmē ir nolādēta par to, kas tika darīts šajā vietā, un sekojošās detaļas atklāj tuvumā redzētu vajāšanas stāstu.",
+  "clues": [
+    "Mēs bijām tauta zemē, kur ticība tika pretstatīta.",
+    "Mēs rakām bedres zemē.",
+    "Mēs piepildījām šīs bedres ar uguni un degvielu.",
+    "Mēs sēdējām ap ugunskuru kā liecinieki.",
+    "Mēs redzējām, kas tika darīts ar ticīgajiem, kuri nenovērsās no savas ticības.",
+    "Šos ticīgos mēs ienīdu tikai tāpēc, ka viņi ticēja Allāham, Visvarenajam, Slavējamajam."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Lutas iedzīvotāji",
+        "Tamudas ļaudis",
+        "Tranšejas biedri",
+        "Reklāmas iedzīvotāji",
+        "Šuaibas iedzīvotāji"
+      ],
+      "answer": "Tranšejas biedri"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Iemešana akā",
+        "Noslīkšana plūdos",
+        "Tikt norītai lielai zivij",
+        "Ticīgo degšana ugunīs pilnās bedrēs",
+        "Pārvēršanās akmenī"
+      ],
+      "answer": "Ticīgo degšana ugunīs pilnās bedrēs"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Aka Ēģiptē",
+        "Ala kalnā",
+        "Ar uguni piepildītas bedres",
+        "Lielas zivs vēders",
+        "Degošs krūms"
+      ],
+      "answer": "Ar uguni piepildītas bedres"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Nolādēts par ticīgo vajāšanu",
+        "Dāvāta valstība",
+        "Celts par pravieti",
+        "Glābts no slīkšanas",
+        "Lielas zivs norīta"
+      ],
+      "answer": "Nolādēts par ticīgo vajāšanu"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

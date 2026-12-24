@@ -1,0 +1,61 @@
+{
+  "title": "Günəşin doğuşunda çevrilmiş şəhər",
+  "intro": "Siz Quranda adı çəkilən bir qövmü, elçi və xəbərdarlıq alan, lakin düşünməkdənsə rədd etməyi seçən bir qövmü izləyirsiniz. Onların hekayəsini ümumi bir xəbərdarlıqdan sübh çağı son anına qədər altı ipucu ilə izləyin və kim olduqlarını aşkar edin.",
+  "clues": [
+    "Biz elçi göndərilən bir qövm idik, onu yalançı hesab etdik.",
+    "Biz ictimaiyyət qarşısında utancverici işlər gördük və bunlara qarşı xəbərdarlıq aldıq",
+    "Elçimizin evinə gələn qonaqlara hücum etməyə çalışdıq",
+    "Gözlərimiz kor idi, amma rədd edilməyimizdə israr etdik",
+    "Şəhərimiz alt-üst oldu və üstümüzə daş yağışı yağdı",
+    "Günəş doğarkən bizi güclü bir səs bürüdü və evlərimizdə diz çökdürdü"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Səmud xalqı",
+        "Lut qövmü",
+        "Ad xalqı",
+        "Mədyən xalqı",
+        "Nuh peyğəmbərin qövmü"
+      ],
+      "answer": "Lut qövmü"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Elçilərini rədd edib qonaqlarına hücum etməyə çalışırlar",
+        "Göydən süfrə açılmasını diləmək",
+        "Qayadan çıxan dişi dəvəni tələb etmək",
+        "Bir hökmdarın göylərə baxa bilməsi üçün bir qüllə tikmək",
+        "Daşqından xilas olmaq üçün gəmidə"
+      ],
+      "answer": "Elçilərini rədd edib qonaqlarına hücum etməyə çalışırlar"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Qayadan çıxan dişi dəvə",
+        "Torpaq tərəfindən udulmuş bir bağ",
+        "Göydən açılmış süfrə",
+        "Üzərinə daş yağan bir şəhər",
+        "Böyük bir daşqının üzərində üzən bir gəmi"
+      ],
+      "answer": "Üzərinə daş yağan bir şəhər"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Onlar xilas oldular və cənnətdən bir süfrə verildi.",
+        "Onlar yer üzü tərəfindən uduldular",
+        "Günəş çağı onları güclü bir səs bürüdü",
+        "Dişi dəvə tələb etdikdən sonra ildırım vurdu",
+        "Onlar yeddi gecə şiddətli bir küləklə məhv edildilər."
+      ],
+      "answer": "Günəş çağı onları güclü bir səs bürüdü"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

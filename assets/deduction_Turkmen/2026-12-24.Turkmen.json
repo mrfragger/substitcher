@@ -1,0 +1,61 @@
+{
+  "title": "Gün dogýan wagty agdarylan şäher",
+  "intro": "Siz Kuranda agzalýan jemgyýeti, pygamber we duýduryş alan, ýöne oýlanmakdan has köp ret etmegi saýlan halky yzarlaýarsyňyz. Olaryň hekaýasyny alty alamat arkaly yzarlaň, umumy duýduryşdan başlap, daň atan soňky pursata çenli we olaryň kimdigini anyklaň.",
+  "clues": [
+    "Biz pygamber iberilen bir kowumdyk, ony ret etdik",
+    "Biz köpçüligiň öňünde utançly işleri etdik we olardan saklanmagymyz barada duýduryş berildi",
+    "Biz habarçymyzyň öýüne gelen myhmanlara hüjüm etmäge synanyşdyk",
+    "Gözlerimiz kör boldy, ýöne biz ret edilmegimizi dowam etdirdik",
+    "Şäherimiz agdaryldy we üstümize daş ýagyşy ýagdy",
+    "Gün dogýan mahaly bizi güýçli bir ses tutdy, öýlerimizde agdarylyp galdyk"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kim?",
+      "options": [
+        "Semud halky",
+        "Lut pygamberiň halky",
+        "Ad halky",
+        "Medýan halky",
+        "Nuh pygamberiň kowmy"
+      ],
+      "answer": "Lut pygamberiň halky"
+    },
+    "trial": {
+      "label": "Synag/Waka",
+      "options": [
+        "Olaryň elçisini ret edip, myhmanlaryna hüjüm etmäge synanyşýar",
+        "Jennetden ýazylyp berilýän stol dilemek",
+        "Däýäniň gaýadan çykmagyny talap etmek",
+        "Hökümdaryň asmana seredip bilmegi üçin diň gurmak",
+        "Gämide silden halas bolmak"
+      ],
+      "answer": "Olaryň elçisini ret edip, myhmanlaryna hüjüm etmäge synanyşýar"
+    },
+    "location": {
+      "label": "Esasy element",
+      "options": [
+        "Gaýadan çykýan dişi düýe",
+        "Ýer tarapyndan ýuwulan bag",
+        "Jennetden düşen stol",
+        "Üstüne daş ýagyp, agdarylan şäher",
+        "Beýik silde ýüzýän gämi"
+      ],
+      "answer": "Üstüne daş ýagyp, agdarylan şäher"
+    },
+    "outcome": {
+      "label": "Netije",
+      "options": [
+        "Olar halas boldular we jennetden bir stol berdiler",
+        "Olar ýer tarapyndan ýuwutyldy",
+        "Gün batanda olary güýçli bir ses tutdy",
+        "Olar düýe talap edenlerinden soň, ýyldyrym çakdy",
+        "Olar ýedi gije güýçli ýel bilen ýok edildi"
+      ],
+      "answer": "Gün batanda olary güýçli bir ses tutdy"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

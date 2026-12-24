@@ -1,0 +1,61 @@
+{
+  "title": "Ireo Vavolombelona eo akaikin'ny lavaka mirehitra",
+  "intro": "Alaivo sary an-tsaina ny sehatra iray voalaza ao amin'ny CORAN izay ahitana vondrona iray mipetraka manodidina ny afo izay nomaniny, mijery ny fitsapana mafy mitranga ho an'ireo mpino izay mandà tsy handao ny finoany. Voaozona ao amin'ny fanambarana io olona io noho izay natao tao amin'io toerana io, ary ny antsipiriany manaraka dia mampiseho tantaran'ny fanenjehana hita maso akaiky.",
+  "clues": [
+    "Vahoaka tao amin'ny tany izay nanohitra ny finoana isika.",
+    "Nihady lavaka tao anaty tany izahay.",
+    "Nofenoinay afo sy kitay ireo lavaka ireo.",
+    "Nipetraka nanodidina ny afo izahay ho vavolombelona.",
+    "Nahita izay natao tamin'ireo mpino izay tsy nety niala tamin'ny finoany izahay.",
+    "Ireo mpino ireo dia nankahalainay satria nino an'i Allah, Ilay Tsitoha, Ilay Mendrika Hoderaina izy ireo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Ny vahoakan'i Lota",
+        "Ny vahoakan'ny Thamoud",
+        "Ireo mpiara-dia amin'ny hady",
+        "Ny Vahoakan'i 'Ad",
+        "Ny vahoakan'i Shuayb"
+      ],
+      "answer": "Ireo mpiara-dia amin'ny hady"
+    },
+    "trial": {
+      "label": "Fitsapana/Hetsika",
+      "options": [
+        "Atsipy ao anaty lavadrano",
+        "Rendrika tao anaty tondra-drano",
+        "Voatelina trondro lehibe",
+        "Mandoro ireo mpino ao anaty lavaka feno afo",
+        "Ho lasa vato"
+      ],
+      "answer": "Mandoro ireo mpino ao anaty lavaka feno afo"
+    },
+    "location": {
+      "label": "Singa fototra",
+      "options": [
+        "Lavadrano iray any Ejipta",
+        "Lava-bato any an-tendrombohitra",
+        "Lavaka feno afo",
+        "Ny kibon'ny trondro lehibe iray",
+        "Kirihitra mirehitra"
+      ],
+      "answer": "Lavaka feno afo"
+    },
+    "outcome": {
+      "label": "vokatra",
+      "options": [
+        "Voaozona noho ny fanenjehana ny mpino",
+        "Nomena fanjakana",
+        "Natsangana ho mpaminany",
+        "Voavonjy tamin'ny fahafatesana an-drano",
+        "Natelina trondro lehibe iray"
+      ],
+      "answer": "Voaozona noho ny fanenjehana ny mpino"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

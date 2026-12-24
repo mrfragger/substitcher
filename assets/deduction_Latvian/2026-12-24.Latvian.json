@@ -1,0 +1,61 @@
+{
+  "title": "Apgāztā pilsēta saullēktā",
+  "intro": "Jūs sekojat līdzi kopienai, kas minēta Korānā, tautai, kas saņēma vēstnesi un brīdinājumu, tomēr izvēlējās noraidījumu, nevis pārdomas. Sekojiet viņu stāstam, izmantojot sešas norādes, sākot no vispārīga brīdinājuma līdz pēdējam brīdim rītausmā, un atklājiet, kas viņi bija.",
+  "clues": [
+    "Mēs bijām tauta, kurai tika sūtīts vēstnesis, un mēs viņu noraidījām",
+    "Mēs publiski izdarījām apkaunojošus darbus un tikām par tiem brīdināti",
+    "Mēs centāmies uzbrukt viesiem, kas ieradās mūsu vēstneša mājās",
+    "Mūsu acis bija apžilbinātas, tomēr mēs turpinājām noraidīt",
+    "Mūsu pilsēta tika apgāzta, un uz mums krita akmeņu lietus",
+    "Saullēktā mūs sagrāba spēcīgs vējš, atstājot mūs apgāztus mūsu mājokļos"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Tamudas ļaudis",
+        "Lutas iedzīvotāji",
+        "Reklāmas iedzīvotāji",
+        "Madjanas iedzīvotāji",
+        "Nuhas ļaudis"
+      ],
+      "answer": "Lutas iedzīvotāji"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Noraidot savu vēstnesi un cenšoties uzbrukt saviem viesiem",
+        "Lūgums pēc no debesīm klāta galda",
+        "Pieprasot, lai kamielis iznirst no klints",
+        "Torņa celtniecība, lai valdnieks varētu skatīties debesīs",
+        "Glābšanās šķirstā no plūdiem"
+      ],
+      "answer": "Noraidot savu vēstnesi un cenšoties uzbrukt saviem viesiem"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Kamielis iznirst no klints",
+        "Dārzs, ko norijusi zeme",
+        "No debesīm klāts galds",
+        "Pilsēta apgāzta, tai pāri krītot akmeņiem",
+        "Šķirsts peld lielos plūdos"
+      ],
+      "answer": "Pilsēta apgāzta, tai pāri krītot akmeņiem"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Viņi tika izglābti un viņiem tika dots galds no debesīm",
+        "Viņus aprija zeme",
+        "Saullēktā viņus satvēra spēcīgs sprādziens",
+        "Viņus skāra zibens pēc tam, kad viņi pieprasīja kamieli.",
+        "Septiņas naktis tos iznīcināja spēcīgs vējš"
+      ],
+      "answer": "Saullēktā viņus satvēra spēcīgs sprādziens"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

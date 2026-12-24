@@ -1,0 +1,61 @@
+{
+  "title": "La cità ribaltada a l’alba",
+  "intro": "Stai tracciand una comunità menziunada in del Coran, un popul che g’ha ricevü un messagger e un avvertiment, ma g’ha scernì el refuud inveci de la riflesiun. Segui la sò storia travers ses indizi, da un avvertiment general a un ültim mument a l’alba, e descüvri chi l’eran.",
+  "clues": [
+    "Num serem un popul induè l’era stà mandà un messagger, e nuèter l’emm refudà",
+    "G’hem commess di aziun vergognos en publich e sem stà avvertì cuntra de luur",
+    "G’hem cercà de atacà i ospit che rivavan a cà del noster messagger",
+    "I noster occ eren orb, e ancamò insistem in del noster refuud",
+    "La nostra cità l’è stada rumpida giò e una piœuva de sass l’è cascada sü de noi",
+    "Una forte esplusiun g’ha ciapà a l’alba, e g’ha lassà cavà giò in di noster cà"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sun mi?",
+      "options": [
+        "El popul de Thamud",
+        "El popul de Lut",
+        "La gent de 'Ad",
+        "El popul de Madyan",
+        "El popul de Nuh"
+      ],
+      "answer": "El popul de Lut"
+    },
+    "trial": {
+      "label": "Prova/Event",
+      "options": [
+        "Refudà luur messagger e cercà de atacà i sò ospit",
+        "Dumandar una taula spantegada del ciel",
+        "Dumandar che una camel la vegn fœura de la ròca",
+        "Costruir una tor inscì che un suvran pudeva vardar el ciel",
+        "Vèss salvà en un’arca de un diluvio"
+      ],
+      "answer": "Refudant luur messagger e cercand de atacà i sò ospit"
+    },
+    "location": {
+      "label": "Element chiave",
+      "options": [
+        "Una camel che vegn fœura de la ròca",
+        "Un giardin inglutì de la terra",
+        "Una taula spantegada del ciel",
+        "Una cità rumpida giò cun di sass che piovevan sü",
+        "Un'arca che gallegia sü una grand inondaziun"
+      ],
+      "answer": "Una cità rumpida giò cun di sass che piovevan sü"
+    },
+    "outcome": {
+      "label": "Resultad",
+      "options": [
+        "Sun stà salvà e g’han ricevü una tavul del ciel",
+        "Sun stà inglutì de la terra",
+        "Una forte esplusiun i g’ha ciapà a l’alba",
+        "Sun stà colpì de un fulmin dopu avegh dumandà una camel",
+        "Sun stà distrutt de un vent fort per set nott"
+      ],
+      "answer": "Una forte esplusiun i g’ha ciapà a l’alba"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

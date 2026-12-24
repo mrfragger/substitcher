@@ -1,0 +1,61 @@
+{
+  "title": "Dëshmitarët pranë gropave të djegies",
+  "intro": "Imagjinoni një skenë të përshkruar në Kuran ku një grup njerëzish rrinë ulur rreth një zjarri që kanë përgatitur, duke parë një sprovë të dhimbshme që zhvillohet për besimtarët që refuzojnë të braktisin besimin e tyre. Kjo figurë mallkohet në shpallje për atë që është bërë në atë vend, dhe detajet që vijojnë zbulojnë një histori persekutimi të dëshmuar nga afër.",
+  "clues": [
+    "Ne ishim një popull në një vend ku besimi ishte kundër.",
+    "Ne hapëm gropa në tokë.",
+    "I mbushëm ato gropa me zjarr dhe lëndë djegëse.",
+    "Ne u ulëm rreth zjarrit si dëshmitarë.",
+    "Ne pamë se çfarë u bëhej besimtarëve që nuk largoheshin nga besimi i tyre.",
+    "Ata besimtarë i urrenim vetëm sepse besonin në Allahun, të Plotfuqishmin, të Denjën për Lavdi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kush jam unë?",
+      "options": [
+        "Populli i Lutit",
+        "Populli i Themudit",
+        "Shokët e Hendekut",
+        "Populli i Adit",
+        "Populli i Shuajbit"
+      ],
+      "answer": "Shokët e Hendekut"
+    },
+    "trial": {
+      "label": "Provë/Ngjarje",
+      "options": [
+        "Duke u hedhur në një pus",
+        "Të mbyturit në një përmbytje",
+        "Të gëlltitur nga një peshk i madh",
+        "Besimtarë që digjen në gropa të mbushura me zjarr",
+        "Duke u shndërruar në gur"
+      ],
+      "answer": "Besimtarë që digjen në gropa të mbushura me zjarr"
+    },
+    "location": {
+      "label": "Elementi kyç",
+      "options": [
+        "Një pus në Egjipt",
+        "Një shpellë në një mal",
+        "Gropa të mbushura me zjarr",
+        "Barku i një peshku të madh",
+        "Një kaçubë që digjet"
+      ],
+      "answer": "Gropa të mbushura me zjarr"
+    },
+    "outcome": {
+      "label": "Rezultati",
+      "options": [
+        "I mallkuar për persekutimin e besimtarëve",
+        "I dhënë një mbretëri",
+        "I ngritur si profet",
+        "Shpëtuar nga mbytja",
+        "Gëlltitur nga një peshk i madh"
+      ],
+      "answer": "I mallkuar për persekutimin e besimtarëve"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Na Finnéithe Taobh leis na Poill Dóite",
+  "intro": "Samhlaigh radharc atá curtha síos sa Chorán ina suíonn grúpa timpeall tine a d’ullmhaigh siad, ag breathnú ar thriail phianmhar ag tarlú do chreidmhigh a dhiúltaíonn a gcreideamh a thréigean. Tá mallacht ar an bhfigiúr seo san nochtadh as an méid a rinneadh san áit sin, agus nochtann na sonraí a leanann scéal géarleanúna a chonaiceamar go dlúth.",
+  "clues": [
+    "Ba phobal muid i dtír inar cuireadh i gcoinne an chreidimh.",
+    "Thochail muid poill sa talamh.",
+    "Líonamar na poill sin le tine agus le breosla.",
+    "Shuíomar timpeall na tine mar fhinnéithe.",
+    "Chonaiceamar cad a rinneadh do chreidmhigh nár iompódh óna gcreideamh.",
+    "Ní raibh fuath againn do na creidmhigh sin ach toisc gur chreid siad in Allah, an Uilechumhachtach, an Molta."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Muintir Lut",
+        "Muintir Thamud",
+        "Compánaigh an Trinse",
+        "Muintir 'Ad",
+        "Muintir Shuayb"
+      ],
+      "answer": "Compánaigh an Trinse"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Á chaitheamh isteach i dtobar",
+        "A bheith báite i dtuilte",
+        "Á shlogadh ag iasc mór",
+        "Ag dó creidmhigh i bpoill lán tine",
+        "Á iompú ina chloch"
+      ],
+      "answer": "Ag dó creidmhigh i bpoill lán tine"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "Tobar san Éigipt",
+        "Uaimh i sliabh",
+        "Poill lán le tine",
+        "Bolg éisc mhóir",
+        "Tor dóite"
+      ],
+      "answer": "Poill lán le tine"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Mallacht air as géarleanúint a dhéanamh ar chreidmhigh",
+        "Tugadh ríocht dó",
+        "Tógadh suas mar fháidh",
+        "Sábháilte ó bháthadh",
+        "Slogtha ag iasc mór"
+      ],
+      "answer": "Mallacht air as géarleanúint a dhéanamh ar chreidmhigh"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

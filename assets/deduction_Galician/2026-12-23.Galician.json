@@ -1,0 +1,61 @@
+{
+  "title": "As testemuñas xunto aos pozos ardentes",
+  "intro": "Imaxina unha escena descrita no Corán onde un grupo se senta arredor dun lume que prepararon, observando como se desenvolve unha dolorosa proba para os crentes que se negan a abandonar a súa fe. Esta figura está maldita na revelación polo que se fixo nese lugar, e os detalles que seguen revelan unha historia de persecución presenciada de preto.",
+  "clues": [
+    "Éramos un pobo nunha terra onde a fe era oposta.",
+    "Cavamos pozos na terra.",
+    "Enchemos eses pozos de lume e combustible.",
+    "Sentámonos arredor do lume como testemuñas.",
+    "Vimos o que se lles fixo aos crentes que non se afastaban da súa fe.",
+    "Eses crentes eran odiados por nós só porque crían en Alá, o Todopoderoso, o Loable."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quen son eu?",
+      "options": [
+        "A xente de Lut",
+        "A xente de Thamud",
+        "Os compañeiros da trincheira",
+        "A xente de 'Ad",
+        "A xente de Shuayb"
+      ],
+      "answer": "Os compañeiros da trincheira"
+    },
+    "trial": {
+      "label": "Proba/Evento",
+      "options": [
+        "Ser lanzado a un pozo",
+        "Afogarse nunha inundación",
+        "Ser tragado por un gran peixe",
+        "Crentes ardendo en pozos cheos de lume",
+        "Converterse en pedra"
+      ],
+      "answer": "Crentes ardendo en pozos cheos de lume"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "Un pozo en Exipto",
+        "Unha cova nunha montaña",
+        "Pozos cheos de lume",
+        "A barriga dun gran peixe",
+        "Unha sarza ardente"
+      ],
+      "answer": "Pozos cheos de lume"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Maldito por perseguir aos crentes",
+        "Dado un reino",
+        "Resuscitado como profeta",
+        "Salvado de afogarse",
+        "Tragado por un gran peixe"
+      ],
+      "answer": "Maldito por perseguir aos crentes"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

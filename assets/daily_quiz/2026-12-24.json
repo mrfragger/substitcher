@@ -1,0 +1,727 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "أَلْفَاظُ النَّارِ فِي الْقُرْآنِ",
+        "nameEn": "Terms for the Hellfire in the Qur'an",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "ٱلنَّارِ",
+            "en": "the Fire",
+            "ref": "3:24",
+            "verse": "ذَٰلِكَ بِأَنَّهُمْ قَالُوا۟ لَن تَمَسَّنَا ٱلنَّارُ إِلَّآ أَيَّامًۭا مَّعْدُودَٰتٍۢ ۖ وَغَرَّهُمْ فِى دِينِهِم مَّا كَانُوا۟ يَفْتَرُونَ",
+            "verseEn": "That is because they say, \"Never will the Fire touch us except for [a few] numbered days,\" and [because] they were deluded in their religion by what they were inventing."
+          },
+          {
+            "ar": "جَهَنَّمُ",
+            "en": "(is) Hell",
+            "ref": "4:121",
+            "verse": "أُو۟لَـٰٓئِكَ مَأْوَىٰهُمْ جَهَنَّمُ وَلَا يَجِدُونَ عَنْهَا مَحِيصًۭا",
+            "verseEn": "The refuge of those will be Hell, and they will not find from it an escape."
+          },
+          {
+            "ar": "ٱلْجَحِيمِ",
+            "en": "(in) the Hellfire",
+            "ref": "37:163",
+            "verse": "إِلَّا مَنْ هُوَ صَالِ ٱلْجَحِيمِ",
+            "verseEn": "Except he who is to [enter and] burn in the Hellfire."
+          },
+          {
+            "ar": "سَقَرَ",
+            "en": "(of) Hell",
+            "ref": "54:48",
+            "verse": "يَوْمَ يُسْحَبُونَ فِى ٱلنَّارِ عَلَىٰ وُجُوهِهِمْ ذُوقُوا۟ مَسَّ سَقَرَ",
+            "verseEn": "The Day they are dragged into the Fire on their faces [it will be said], \"Taste the touch of Saqar.\""
+          }
+        ]
+      },
+      {
+        "name": "وَحَدَاتُ الزَّمَنِ الْمَذْكُورَةِ فِي الْقُرْآنِ",
+        "nameEn": "Units of time mentioned in the Qur'an",
+        "color": "green",
+        "items": [
+          {
+            "ar": "يَوْمَ",
+            "en": "(The) Day",
+            "ref": "80:34",
+            "verse": "يَوْمَ يَفِرُّ ٱلْمَرْءُ مِنْ أَخِيهِ",
+            "verseEn": "On the Day a man will flee from his brother"
+          },
+          {
+            "ar": "اللَّيْلَ",
+            "en": "the night",
+            "ref": "25:62",
+            "verse": "وَهُوَ ٱلَّذِى جَعَلَ ٱلَّيْلَ وَٱلنَّهَارَ خِلْفَةًۭ لِّمَنْ أَرَادَ أَن يَذَّكَّرَ أَوْ أَرَادَ شُكُورًۭا",
+            "verseEn": "And it is He who has made the night and the day in succession for whoever desires to remember or desires gratitude."
+          },
+          {
+            "ar": "الشَّهْرِ",
+            "en": "the month",
+            "ref": "2:217",
+            "verse": "يَسْـَٔلُونَكَ عَنِ ٱلشَّهْرِ ٱلْحَرَامِ قِتَالٍۢ فِيهِ ۖ قُلْ قِتَالٌۭ فِيهِ كَبِيرٌۭ ۖ وَصَدٌّ عَن سَبِيلِ ٱللَّهِ وَكُفْرٌۢ بِهِۦ وَٱلْمَسْجِدِ ٱلْحَرَامِ وَإِخْرَاجُ أَهْلِهِۦ مِنْهُ أَكْبَرُ عِندَ ٱللَّهِ ۚ وَٱلْفِتْنَةُ أَكْبَرُ مِنَ ٱلْقَتْلِ ۗ وَلَا يَزَالُونَ يُقَـٰتِلُونَكُمْ حَتَّىٰ يَرُدُّوكُمْ عَن دِينِكُمْ إِنِ ٱسْتَطَـٰعُوا۟ ۚ وَمَن يَرْتَدِدْ مِنكُمْ عَن دِينِهِۦ فَيَمُتْ وَهُوَ كَافِرٌۭ فَأُو۟لَـٰٓئِكَ حَبِطَتْ أَعْمَـٰلُهُمْ فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ ۖ وَأُو۟لَـٰٓئِكَ أَصْحَـٰبُ ٱلنَّارِ ۖ هُمْ فِيهَا خَـٰلِدُونَ",
+            "verseEn": "They ask you about the sacred month - about fighting therein. Say, \"Fighting therein is great [sin], but averting [people] from the way of Allāh and disbelief in Him and [preventing access to] al-Masjid al-Ḥarām and the expulsion of its people therefrom are greater [evil] in the sight of Allāh. And fitnah is greater than killing.\" And they will continue to fight you until they turn you back from your religion if they are able. And whoever of you reverts from his religion [to disbelief] and dies while he is a disbeliever - for those, their deeds have become worthless in this world and the Hereafter, and those are the companions of the Fire; they will abide therein eternally."
+          },
+          {
+            "ar": "سَنَةٍ",
+            "en": "year(s)",
+            "ref": "22:47",
+            "verse": "وَيَسْتَعْجِلُونَكَ بِٱلْعَذَابِ وَلَن يُخْلِفَ ٱللَّهُ وَعْدَهُۥ ۚ وَإِنَّ يَوْمًا عِندَ رَبِّكَ كَأَلْفِ سَنَةٍۢ مِّمَّا تَعُدُّونَ",
+            "verseEn": "And they urge you to hasten the punishment. But Allāh will never fail in His promise. And indeed, a day with your Lord is like a thousand years of those which you count."
+          }
+        ]
+      },
+      {
+        "name": "أَمْوَالٌ وَنَفَقَاتٌ وَزَكَاةٌ",
+        "nameEn": "Words for money, wealth and almsgiving in the Qur'an",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "ثَمَنٍ",
+            "en": "for a price",
+            "ref": "12:20",
+            "verse": "وَشَرَوْهُ بِثَمَنٍۭ بَخْسٍۢ دَرَٰهِمَ مَعْدُودَةٍۢ وَكَانُوا۟ فِيهِ مِنَ ٱلزَّٰهِدِينَ",
+            "verseEn": "And they sold him for a reduced price - a few dirhams - and they were, concerning him, of those content with little."
+          },
+          {
+            "ar": "نَفَقَاتُهُمْ",
+            "en": "their contributions",
+            "ref": "9:54",
+            "verse": "وَمَا مَنَعَهُمْ أَن تُقْبَلَ مِنْهُمْ نَفَقَـٰتُهُمْ إِلَّآ أَنَّهُمْ كَفَرُوا۟ بِٱللَّهِ وَبِرَسُولِهِۦ وَلَا يَأْتُونَ ٱلصَّلَوٰةَ إِلَّا وَهُمْ كُسَالَىٰ وَلَا يُنفِقُونَ إِلَّا وَهُمْ كَـٰرِهُونَ",
+            "verseEn": "And what prevents their expenditures from being accepted from them but that they have disbelieved in Allāh and in His Messenger and that they come not to prayer except while they are lazy and that they do not spend except while they are unwilling."
+          },
+          {
+            "ar": "أَمْوَالِهِمْ",
+            "en": "their wealth",
+            "ref": "2:262",
+            "verse": "ٱلَّذِينَ يُنفِقُونَ أَمْوَٰلَهُمْ فِى سَبِيلِ ٱللَّهِ ثُمَّ لَا يُتْبِعُونَ مَآ أَنفَقُوا۟ مَنًّۭا وَلَآ أَذًۭى ۙ لَّهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+            "verseEn": "Those who spend their wealth in the way of Allāh and then do not follow up what they have spent with reminders [of it] or [other] injury will have their reward with their Lord, and there will be no fear concerning them, nor will they grieve."
+          },
+          {
+            "ar": "الزَّكَاةَ",
+            "en": "zakah",
+            "ref": "5:55",
+            "verse": "إِنَّمَا وَلِيُّكُمُ ٱللَّهُ وَرَسُولُهُۥ وَٱلَّذِينَ ءَامَنُوا۟ ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤْتُونَ ٱلزَّكَوٰةَ وَهُمْ رَٰكِعُونَ",
+            "verseEn": "Your ally is none but Allāh and [therefore] His Messenger and those who have believed - those who establish prayer and give zakāh, and they bow [in worship]."
+          }
+        ]
+      },
+      {
+        "name": "اِتِّجَاهَاتٌ مَذْكُورَةٌ فِي الْقُرْآنِ",
+        "nameEn": "Directions mentioned in the Qur'an",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "قُبُلٍ",
+            "en": "before",
+            "ref": "3:143",
+            "verse": "وَلَقَدْ كُنتُمْ تَمَنَّوْنَ ٱلْمَوْتَ مِن قَبْلِ أَن تَلْقَوْهُ فَقَدْ رَأَيْتُمُوهُ وَأَنتُمْ تَنظُرُونَ",
+            "verseEn": "And you had certainly wished for death [i.e., martyrdom] before you encountered it, and you have [now] seen it [before you] while you were looking on."
+          },
+          {
+            "ar": "الْمَشْرِقُ",
+            "en": "(is) the east",
+            "ref": "2:142",
+            "verse": "۞ سَيَقُولُ ٱلسُّفَهَآءُ مِنَ ٱلنَّاسِ مَا وَلَّىٰهُمْ عَن قِبْلَتِهِمُ ٱلَّتِى كَانُوا۟ عَلَيْهَا ۚ قُل لِّلَّهِ ٱلْمَشْرِقُ وَٱلْمَغْرِبُ ۚ يَهْدِى مَن يَشَآءُ إِلَىٰ صِرَٰطٍۢ مُّسْتَقِيمٍۢ",
+            "verseEn": "The foolish among the people will say, \"What has turned them away from their qiblah, which they used to face?\" Say, \"To Allāh belongs the east and the west. He guides whom He wills to a straight path.\""
+          },
+          {
+            "ar": "الْمَغْرِبَيْنِ",
+            "en": "(of) the two Wests",
+            "ref": "55:17",
+            "verse": "رَبُّ ٱلْمَشْرِقَيْنِ وَرَبُّ ٱلْمَغْرِبَيْنِ",
+            "verseEn": "[He is] Lord of the two sunrises and Lord of the two sunsets."
+          },
+          {
+            "ar": "الْيَمِينِ",
+            "en": "the right",
+            "ref": "37:28",
+            "verse": "قَالُوٓا۟ إِنَّكُمْ كُنتُمْ تَأْتُونَنَا عَنِ ٱلْيَمِينِ",
+            "verseEn": "They will say, \"Indeed, you used to come at us from the right.\""
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "قلم",
+    "display": "قَلَم",
+    "hint": "The writing instrument sworn by at the opening of a surah named after it, used to record knowledge",
+    "verseRef": "68:1",
+    "arabicVerse": "نٓ ۚ وَٱلْقَلَمِ وَمَا يَسْطُرُونَ",
+    "verse": "68:1 - Nūn. By the pen and what they inscribe,"
+  },
+  "scramble": {
+    "verseRef": "26:62",
+    "reference": "Surah Ash-Shu'ara (26:62)",
+    "segments": [
+      "words 1",
+      "words 2-3",
+      "words 4-5",
+      "words 6"
+    ],
+    "translations": [
+      "He said Nay",
+      "indeed with me",
+      "(is) my Lord",
+      "He will guide me"
+    ],
+    "hint": "Musa's reply when Pharaoh's forces pursue him and his people are trapped at the sea: he declares with certainty that his Lord is with him and will guide him",
+    "arabic": "قَالَ كَلَّآ ۖ إِنَّ مَعِىَ رَبِّى سَيَهْدِينِ",
+    "words": [
+      "قَالَ كَلَّآ ۖ",
+      "إِنَّ مَعِىَ",
+      "رَبِّى",
+      "سَيَهْدِينِ"
+    ],
+    "verseEn": "[Moses] said, \"No! Indeed, with me is my Lord; He will guide me.\""
+  },
+  "roothive": {
+    "center": "ل",
+    "outer": [
+      "ص",
+      "ا",
+      "ت",
+      "م",
+      "ف",
+      "ي"
+    ],
+    "root": {
+      "letters": "فصل",
+      "display": "ف ص ل",
+      "translit": "f-ṣ-l",
+      "meaning": "The core idea is separation that makes a clear distinction between things. From this come words for explaining and detailing, deciding and judging, weaning, and making things manifest.",
+      "occurrences": 43,
+      "lemmaCount": 9
+    },
+    "words": [
+      {
+        "w": "اصل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَصْل",
+            "gloss": "bottom",
+            "type": "noun",
+            "root": "أصل",
+            "count": 3,
+            "ref": "37:64",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "افل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَفَلَ",
+            "gloss": "set",
+            "type": "verb",
+            "root": "أفل",
+            "count": 3,
+            "ref": "6:76",
+            "pos": 11,
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "الف",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَلْف",
+            "gloss": "thousand",
+            "type": "noun",
+            "root": "ألف",
+            "count": 14,
+            "ref": "2:96",
+            "pos": 13,
+            "alt": [
+              "thousands",
+              "two thousand"
+            ]
+          },
+          {
+            "lemma": "أَلَّفَ",
+            "gloss": "put affection",
+            "type": "verb",
+            "root": "ألف",
+            "count": 5,
+            "ref": "8:63",
+            "pos": 16,
+            "alt": [
+              "joins"
+            ],
+            "form": 2
+          },
+          {
+            "lemma": "أَلْفَ",
+            "gloss": "found",
+            "type": "verb",
+            "root": "لفو",
+            "count": 3,
+            "ref": "2:170",
+            "pos": 12,
+            "alt": [
+              "both found"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "امل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَمَل",
+            "gloss": "hope",
+            "type": "noun",
+            "root": "أمل",
+            "count": 2,
+            "ref": "18:46",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "صلي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "صَلَّى",
+            "gloss": "sends his blessings",
+            "type": "verb",
+            "root": "صلو",
+            "count": 12,
+            "ref": "3:39",
+            "pos": 5,
+            "alt": [
+              "praying",
+              "pray"
+            ],
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "فصل",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "فَصَّلَ",
+            "gloss": "explain",
+            "type": "verb",
+            "root": "فصل",
+            "count": 17,
+            "ref": "6:55",
+            "pos": 2,
+            "alt": [
+              "explained in detail",
+              "explains"
+            ],
+            "form": 2
+          },
+          {
+            "lemma": "فَصْل",
+            "gloss": "decisive",
+            "type": "noun",
+            "root": "فصل",
+            "count": 9,
+            "ref": "86:13",
+            "pos": 3
+          },
+          {
+            "lemma": "فَصَلَ",
+            "gloss": "judge",
+            "type": "verb",
+            "root": "فصل",
+            "count": 5,
+            "ref": "2:249",
+            "pos": 2,
+            "alt": [
+              "set out",
+              "departed"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "ليل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "لَيْل",
+            "gloss": "night",
+            "type": "noun",
+            "root": "ليل",
+            "count": 84,
+            "ref": "10:24",
+            "pos": 30,
+            "alt": [
+              "nights"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مال",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مال",
+            "gloss": "wealth",
+            "type": "noun",
+            "root": "مول",
+            "count": 86,
+            "ref": "2:188",
+            "pos": 13,
+            "alt": [
+              "any wealth",
+              "wealth of allah"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ملا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَلَأ",
+            "gloss": "chiefs",
+            "type": "noun",
+            "root": "ملأ",
+            "count": 30,
+            "ref": "11:38",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "ميل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَيْل",
+            "gloss": "deviation",
+            "type": "noun",
+            "root": "ميل",
+            "count": 2,
+            "ref": "4:27",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "اصلي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أُصْلِي",
+            "gloss": "burn",
+            "type": "verb",
+            "root": "صلي",
+            "count": 4,
+            "ref": "4:30",
+            "pos": 7,
+            "alt": [
+              "cast",
+              "soon i will drive"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اصيل",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَصِيل",
+            "gloss": "evening",
+            "type": "noun",
+            "root": "أصل",
+            "count": 7,
+            "ref": "7:205",
+            "pos": 12,
+            "alt": [
+              "evenings",
+              "afternoons"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "الاف",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "إِلاف",
+            "gloss": "familiarity",
+            "type": "verbal noun",
+            "root": "ألف",
+            "count": 2,
+            "ref": "106:1",
+            "pos": 1
+          }
+        ]
+      },
+      {
+        "w": "اليم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَلِيم",
+            "gloss": "painful",
+            "type": "adjective",
+            "root": "ألم",
+            "count": 72,
+            "ref": "2:10",
+            "pos": 9,
+            "alt": [
+              "painful punishment"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "املي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَمْلَى",
+            "gloss": "give respite",
+            "type": "verb",
+            "root": "ملو",
+            "count": 9,
+            "ref": "3:178",
+            "pos": 6,
+            "alt": [
+              "are dictated"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "فاصل",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "فاصِل",
+            "gloss": "deciders",
+            "type": "active participle",
+            "root": "فصل",
+            "count": 1,
+            "ref": "6:57",
+            "pos": 22
+          }
+        ]
+      },
+      {
+        "w": "فتيل",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "فَتِيل",
+            "gloss": "hair on a date-seed",
+            "type": "noun",
+            "root": "فتل",
+            "count": 3,
+            "ref": "4:49",
+            "pos": 14,
+            "alt": [
+              "hair on a date seed"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "فصال",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "فِصال",
+            "gloss": "weaning",
+            "type": "noun",
+            "root": "فصل",
+            "count": 3,
+            "ref": "2:233",
+            "pos": 36
+          }
+        ]
+      },
+      {
+        "w": "مالي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مالِئ",
+            "gloss": "fill",
+            "type": "active participle",
+            "root": "ملأ",
+            "count": 2,
+            "ref": "37:66",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "مصلي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُصَلّي",
+            "gloss": "pray",
+            "type": "active participle",
+            "root": "صلو",
+            "count": 3,
+            "ref": "70:22",
+            "pos": 2,
+            "alt": [
+              "prayed",
+              "to those who pray"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مفصل",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مُفَصَّل",
+            "gloss": "explained in detail",
+            "type": "passive participle",
+            "root": "فصل",
+            "count": 1,
+            "ref": "6:114",
+            "pos": 10
+          }
+        ]
+      },
+      {
+        "w": "مليت",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُلِئَتْ",
+            "gloss": "filled",
+            "type": "verb",
+            "root": "ملأ",
+            "count": 6,
+            "ref": "72:8",
+            "pos": 5,
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "مليم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُلِيم",
+            "gloss": "blameworthy",
+            "type": "active participle",
+            "root": "لوم",
+            "count": 2,
+            "ref": "37:142",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "تفصيل",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "تَفْصِيل",
+            "gloss": "detail",
+            "type": "verbal noun",
+            "root": "فصل",
+            "count": 5,
+            "ref": "17:12",
+            "pos": 23
+          }
+        ]
+      },
+      {
+        "w": "صلصال",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "صَلْصال",
+            "gloss": "clay",
+            "type": "noun",
+            "root": "صلصل",
+            "count": 4,
+            "ref": "15:26",
+            "pos": 5,
+            "alt": [
+              "sounding clay"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "فصيلت",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "فَصِيلَت",
+            "gloss": "nearest kindred",
+            "type": "noun",
+            "root": "فصل",
+            "count": 1,
+            "ref": "70:13",
+            "pos": 1
+          }
+        ]
+      }
+    ],
+    "otherFamily": [
+      {
+        "lemma": "مُفَصَّلَة",
+        "gloss": "manifest",
+        "type": "adjective",
+        "root": "فصل",
+        "count": 1,
+        "ref": "7:133",
+        "pos": 9
+      }
+    ],
+    "maxScore": 57,
+    "featuredRoot": "فصل"
+  }
+}

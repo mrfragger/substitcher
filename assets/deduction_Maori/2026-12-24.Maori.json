@@ -1,0 +1,61 @@
+{
+  "title": "Te Tāone Hurihuri i te Whitinga o te Rā",
+  "intro": "Kei te whai koe i tētahi hapori kua whakahuatia i roto i te Quran, he iwi i whiwhi karere me te whakatūpato, engari i whiriwhiri i te whakakorenga i te whakaaroaro. Whaia tā rātou kōrero mā roto i ngā tohu e ono, mai i te whakatūpato whānui ki te wā whakamutunga i te atatu, ka hurahia ko wai rātou.",
+  "clues": [
+    "He iwi mātou i tonoa mai he karere ki a mātou, ā, i whakakahoretia ia e mātou",
+    "I mahi mātou i ngā mahi whakama i te aroaro o te marea, ā, i whakatūpatohia mātou mō aua mahi",
+    "I whai mātou ki te whakaeke i ngā manuhiri i tae mai ki te kāinga o tā mātou karere",
+    "I pōuri ō mātou kanohi, heoi i tohe tonu mātou ki te whakakorekore",
+    "I hurihia tō mātou tāone, ā, i tau te ua kōhatu ki runga i a mātou",
+    "I te whitinga o te rā, ka pā mai te hau nui ki a mātou, ā, ka takahuri mātou i roto i ō mātou whare."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Te Iwi o Thamud",
+        "Te Iwi o Ruta",
+        "Te Iwi o 'Ad",
+        "Te Iwi o Madyan",
+        "Te Iwi o Noa"
+      ],
+      "answer": "Te Iwi o Ruta"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te whakakore i tā rātou karere, me te whai kia whakaekea ana manuhiri",
+        "E tono ana kia horahia he tēpu mai i te rangi",
+        "Te tono i te kamera uha kia puta mai i te toka",
+        "Te hanga i tētahi pourewa kia taea ai e te rangatira te titiro ki te rangi",
+        "Te whakaoranga i roto i te āka mai i te waipuke"
+      ],
+      "answer": "Te whakakore i tā rātou karere, me te whai kia whakaekea ana manuhiri"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "He kamera uha e puta mai ana i te toka",
+        "He māra i horomia e te whenua",
+        "He tēpu i horahia mai i te rangi",
+        "I hurihia te tāone e ngā kōhatu i uaina ki runga",
+        "He āka e mānu ana i runga i te waipuke nui"
+      ],
+      "answer": "I hurihia te tāone e ngā kōhatu i uaina ki runga"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I whakaorangia rātou, ā, i hoatu he tēpu i te rangi ki a rātou",
+        "I horomia rātou e te whenua",
+        "I te whitinga o te rā, ka pā mai he pahūtanga nui ki a rātou",
+        "I pāngia rātou e te whatitiri i muri i te tono i tētahi kamera uha",
+        "I whakangaromia rātou e te hau nui mō ngā pō e whitu"
+      ],
+      "answer": "I te whitinga o te rā, ka pā mai he pahūtanga nui ki a rātou"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

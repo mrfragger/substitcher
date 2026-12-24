@@ -1,0 +1,61 @@
+{
+  "title": "Prevrnjeno mesto ob sončnem vzhodu",
+  "intro": "Sledite skupnosti, omenjeni v Koranu, ljudstvu, ki je prejelo poslanca in opozorilo, a se je namesto premisleka odločilo za zavrnitev. Sledite njihovi zgodbi skozi šest namigov, od splošnega opozorila do zadnjega trenutka ob zori, in odkrijte, kdo so bili.",
+  "clues": [
+    "Bili smo ljudstvo, h kateremu je bil poslan poslanec, pa smo ga zavrnili.",
+    "Javno smo storili sramotna dejanja in bili smo pred njimi opozorjeni",
+    "Poskušali smo napasti goste, ki so prišli v dom našega poslanca",
+    "Naše oči so bile slepe, a smo vztrajali v zavrnitvi",
+    "Naše mesto se je podrlo in na nas je padel dež kamenja",
+    "Ob sončnem vzhodu nas je zajel močan sunek vetra in nas prevrnil v naših bivališčih."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Ljudje iz Thamuda",
+        "Lutovo ljudstvo",
+        "Ljudje iz 'Ad",
+        "Ljudje iz Madyana",
+        "Nuhovo ljudstvo"
+      ],
+      "answer": "Lutovo ljudstvo"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "Zavrnili so njihovega poslanca in poskušali napasti njegove goste",
+        "Prošnja za mizo, pogrnjeno iz nebes",
+        "Zahteva, da kamela izstopi iz skale",
+        "Gradnja stolpa, da bi vladar lahko gledal v nebesa",
+        "Rešenost v barki pred potopom"
+      ],
+      "answer": "Zavrnili so njihovega poslanca in poskušali napasti njegove goste"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Kamela, ki se dviga iz skale",
+        "Vrt, ki ga je pogoltnila zemlja",
+        "Miza, razgrnjena iz nebes",
+        "Mesto, prevrnjeno s dežjem kamenja",
+        "Barka, ki plava na veliki poplavi"
+      ],
+      "answer": "Mesto, prevrnjeno s dežjem kamenja"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Rešeni so bili in jim je bila dana miza iz nebes",
+        "Požrla jih je zemlja",
+        "Ob sončnem vzhodu jih je zajel močan sunek",
+        "Zadela jih je strela, potem ko so zahtevali kamelo",
+        "Sedem noči jih je uničeval silovit veter"
+      ],
+      "answer": "Ob sončnem vzhodu jih je zajel močan sunek"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

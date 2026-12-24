@@ -1,0 +1,61 @@
+{
+  "title": "cararta boodad xaqut tan sumaaqitte",
+  "intro": "Qur'aanak baxxaqimteh tan arac, butta bicsen girah dariifal daffeyteh, sinni diini cabaanam cineh yan mu'miniinil biyak le gibdaabinitteh addat geytimtam cubbus. Tama muuci woo aracal tekkeh tan caagiidah revelation addat abaaro leeh, ciggiltah tan oytitte kaadu xaynal tamixxigeh tan gicloh aydaadu kinnim qaddoysa.",
+  "clues": [
+    "Nanu ummattak sugne baaxol imaan elle sadak suge.",
+    "Nanu ardil boodad cotne.",
+    "Nanu woo boodad giraa kee siraglele kibne.",
+    "Nanu sumaaqitteh girah dariifal daffeyne.",
+    "Nanu nubleh maca tekkem muuminiinit sinni amaanak wadirih gacse waytaama.",
+    "Woo moominiini nee kah niqibem dibuk oson Yallah maysaasaay, fayla-le numuh numuk temeeteemih sabbata."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Anu miyyaay?",
+      "options": [
+        "Luut ummatta",
+        "Samuud ummatta",
+        "Boodoh agleelima",
+        "Aysaxaaxag ummatta",
+        "Shuaybih Ummatta ."
+      ],
+      "answer": "Boodoh agleelima"
+    },
+    "trial": {
+      "label": "Gibbatu/Tekkooka",
+      "options": [
+        "qeeli addat qidaanam",
+        "weeqi addat cule",
+        "Kaxxa kullumti yanxuqe",
+        "Girak kibbimte boodaditteh addat yaamineenit cararoosaanama",
+        "Xaa fan korsaanam"
+      ],
+      "answer": "Girak kibbimte boodaditteh addat yaamineenit cararoosaanama"
+    },
+    "location": {
+      "label": "Lafa le liyyitte",
+      "options": [
+        "Masril tan qeeli.",
+        "Qaleeli addat tan gabla",
+        "Booditte girak kibbimte",
+        "Kaxxa kullumti garba",
+        "cararta caxa"
+      ],
+      "answer": "Boodad girak kibbiimeh yan"
+    },
+    "outcome": {
+      "label": "Xalu",
+      "options": [
+        "Diini mara qansarisaanamih abaaro",
+        "Amoytiini yomcowwe",
+        "Nabiyyi akkuk ugte",
+        "Yaquruk cattiimeenih",
+        "Kaxxa kullumti yanxuqeh"
+      ],
+      "answer": "Diini mara qansarisaanamih abaaro"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

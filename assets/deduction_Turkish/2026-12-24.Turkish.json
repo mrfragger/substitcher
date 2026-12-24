@@ -1,0 +1,61 @@
+{
+  "title": "Gün doğarken devrilmiş şehir",
+  "intro": "Kur'an'da adı geçen bir topluluğun izini sürüyorsunuz; bir elçi ve bir uyarı alan, ancak düşünmek yerine reddetmeyi seçen bir halkın öyküsünü. Genel bir uyarıdan şafak vaktindeki son ana kadar altı ipucu üzerinden onların hikayesini takip edin ve kim olduklarını ortaya çıkarın.",
+  "clues": [
+    "Bizlere bir elçi gönderildi, biz ise onu reddettik.",
+    "Kamuoyu önünde utanç verici işler yaptık ve bunlardan sakınmamız konusunda uyarıldık.",
+    "Elçimizin evine gelen misafirlere saldırmayı amaçladık.",
+    "Gözlerimiz kör olmuştu, yine de reddetmekte ısrar ettik.",
+    "Şehrimiz yerle bir oldu ve üzerimize taş yağdı.",
+    "Gün doğarken müthiş bir patlama bizi yakaladı ve evlerimizin içinde savrulmamıza neden oldu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Thamud Halkı",
+        "Lut Halkı",
+        "'Ad Halkı",
+        "Madyan Halkı",
+        "Nuh Halkı"
+      ],
+      "answer": "Lut Halkı"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "Elçilerini reddedip misafirlerine saldırmaya çalıştılar.",
+        "Cennetten bir sofra düzeni istemek",
+        "Kayadan dişi bir devenin çıkmasını talep etmek",
+        "Hükümdarın gökyüzüne bakabilmesi için bir kule inşa etmek",
+        "Bir gemiyle selden kurtarılmak"
+      ],
+      "answer": "Elçilerini reddedip misafirlerine saldırmaya çalıştılar."
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Kayalıktan çıkan dişi bir deve",
+        "Toprak tarafından yutulmuş bir bahçe",
+        "Cennetten serilmiş bir sofra.",
+        "Üzerine taş yağan taşlarla yerle bir olmuş bir şehir.",
+        "Büyük bir selin üzerinde yüzen bir gemi"
+      ],
+      "answer": "Üzerine taş yağan taşlarla yerle bir olmuş bir şehir."
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Onlar kurtarıldılar ve onlara cennetten bir sofra verildi.",
+        "Onlar yerin dibine gömüldüler.",
+        "Güneş doğarken onları müthiş bir patlama vurdu.",
+        "Dişi bir deve talep ettikten sonra yıldırım çarptı onlara.",
+        "Yedi gece boyunca şiddetli bir rüzgar tarafından harap edildiler."
+      ],
+      "answer": "Güneş doğarken onları müthiş bir patlama vurdu."
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

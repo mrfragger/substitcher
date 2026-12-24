@@ -1,0 +1,61 @@
+{
+  "title": "Şahidên li kêleka çalên şewitandinê",
+  "intro": "Dîmenekê xeyal bikin ku di Quranê de hatiye vegotin ku tê de komek li dora agirê ku ji hêla wan ve hatiye amadekirin rûniştine û temaşe dikin ku ceribandinek bi êş ji bo bawermendên ku red dikin dev ji baweriya xwe berdin, diqewime. Ev kesayet di wehyê de ji ber tiştên ku li wê derê hatine kirin, tê nifirkirin, û hûrguliyên ku piştî wê çîroka zilmê ya ku ji nêz ve hatiye dîtin eşkere dikin.",
+  "clues": [
+    "Em gelekî li welatekî bûn ku bawerî lê dijberî bû.",
+    "Me di erdê de çal kolandin.",
+    "Me ew çal bi agir û mazot tijî kirin.",
+    "Em li dora agir rûniştin wekî şahid.",
+    "Me dît ku çi bi bawermendên ku ji baweriya xwe dûr neketin hat kirin.",
+    "Ew bawermend tenê ji ber ku wan bawerî bi Xwedayê Teala, yê ku her tiştî dide û pesnê wî dide, anîbûn, ji aliyê me ve nefret dihatin kirin."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Gelê Lût",
+        "Gelê Semûdê",
+        "Hevalên Xendekê",
+        "Gelê Adê",
+        "Gelê Şûayb"
+      ],
+      "answer": "Hevalên Xendekê"
+    },
+    "trial": {
+      "label": "Ceribandin/Bûyer",
+      "options": [
+        "Avêtina nav bîrekê",
+        "Di lehiyê de xeniqîn",
+        "Ji aliyê masiyek mezin ve tê daqurtandin",
+        "Bawermendan di çalên tijî agir de dişewitînin",
+        "Veguherandin kevir"
+      ],
+      "answer": "Bawermendan di çalên tijî agir de dişewitînin"
+    },
+    "location": {
+      "label": "Hêmana Sereke",
+      "options": [
+        "Kulîlkek li Misrê",
+        "Şikeftek li çiyayekî",
+        "Çalên bi agir tijî",
+        "Zikê masiyek mezin",
+        "Dareke dişewite"
+      ],
+      "answer": "Çalên bi agir tijî"
+    },
+    "outcome": {
+      "label": "Netîce",
+      "options": [
+        "Ji ber zilmkirina bawermendan hatiye lanetkirin",
+        "Padîşahiyek hatiye dayîn",
+        "Wek pêxemberek hat bilindkirin",
+        "Ji xeniqînê rizgar bû",
+        "Ji aliyê masiyek mezin ve hat daqurtandin"
+      ],
+      "answer": "Ji ber zilmkirina bawermendan hatiye lanetkirin"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

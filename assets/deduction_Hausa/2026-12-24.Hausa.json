@@ -1,0 +1,61 @@
+{
+  "title": "Birni Mai Juyawa a Sunrise",
+  "intro": "Kana bin diddigin wata al'umma da aka ambata a cikin Alqur'ani, mutanen da suka karɓi manzo da gargaɗi, amma suka zaɓi ƙin yarda maimakon tunani. Ku bi labarinsu ta hanyoyi shida, daga gargaɗin gabaɗaya zuwa lokacin ƙarshe da asuba, sannan ku gano ko su wanene.",
+  "clues": [
+    "Mu mutane ne da aka aiko wa manzo, kuma muka ƙi shi,",
+    "Mun aikata abubuwan kunya a bainar jama'a kuma an yi mana gargaɗi a kansu",
+    "Mun nemi mu kai wa baƙi hari waɗanda suka zo gidan manzonmu",
+    "Idanunmu sun makance, duk da haka mun dage a kan kin amincewa da mu",
+    "An kifar da birninmu, ruwan sama mai ƙarfi ya faɗo mana a kai.",
+    "Wata babbar iska ta kama mu da fitowar rana, ta bar mu a cikin gidajenmu"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wanene Ni?",
+      "options": [
+        "Mutanen Samudawa",
+        "Mutanen Lutu",
+        "Mutanen 'Ad",
+        "Mutanen Madyana",
+        "Mutanen Nuhu"
+      ],
+      "answer": "Mutanen Lutu"
+    },
+    "trial": {
+      "label": "Gwaji/Taron",
+      "options": [
+        "Sun ƙi manzonsu kuma suna neman su kai wa baƙinsa hari",
+        "Neman teburi daga sama",
+        "Neman raƙumi ya fito daga dutse",
+        "Gina hasumiya domin mai mulki ya kalli sammai",
+        "Ceton da aka yi a cikin jirgi daga ambaliyar ruwa"
+      ],
+      "answer": "Sun ƙi manzonsu kuma suna neman su kai wa baƙinsa hari"
+    },
+    "location": {
+      "label": "Babban Sinadari",
+      "options": [
+        "Raƙumi yana fitowa daga dutse",
+        "Lambun da ƙasa ta haɗiye",
+        "Teburi da aka shimfiɗa daga sama",
+        "Birni ya kife da duwatsu suna zuba a kansa",
+        "Jirgin ruwa yana shawagi a kan babban ambaliyar ruwa"
+      ],
+      "answer": "Birni ya kife da duwatsu suna zuba a kansa"
+    },
+    "outcome": {
+      "label": "Sakamako",
+      "options": [
+        "An cece su aka ba su teburi daga sama",
+        "Ƙasa ta haɗiye su",
+        "Wata babbar ƙara ta kama su a lokacin fitowar rana",
+        "Tsawa ta buge su bayan sun nemi raƙumi",
+        "Iska mai ƙarfi ta lalata su har tsawon dare bakwai"
+      ],
+      "answer": "Wata babbar ƙara ta kama su a lokacin fitowar rana"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Svedkovia pri horiacich jamách",
+  "intro": "Predstavte si scénu opísanú v Koráne, kde skupina sedí okolo ohňa, ktorý si pripravili, a sleduje bolestivú skúšku, ktorá sa odohráva pre veriacich, ktorí sa odmietajú vzdať svojej viery. Táto postava je v zjavení prekliata za to, čo sa na tomto mieste stalo, a nasledujúce detaily odhaľujú príbeh prenasledovania, ktorého sme boli svedkami zblízka.",
+  "clues": [
+    "Boli sme ľudia v krajine, kde sa viera stavala proti.",
+    "Vykopali sme jamy v zemi.",
+    "Naplnili sme tie jamy ohňom a palivom.",
+    "Sedeli sme okolo ohňa ako svedkovia.",
+    "Videli sme, čo sa dialo s veriacimi, ktorí sa neodvrátili od svojej viery.",
+    "Týchto veriacich sme nenávideli len preto, že verili v Alaha, Všemohúceho, Chvályhodného."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Lutov ľud",
+        "Ľudia z Thamudu",
+        "Spoločníci zo zákopu",
+        "Ľudia z Adu",
+        "Ľudia zo Šuajbu"
+      ],
+      "answer": "Spoločníci zo zákopu"
+    },
+    "trial": {
+      "label": "Skúšobná verzia/udalosť",
+      "options": [
+        "Byť hodený do studne",
+        "Utopenie sa v povodni",
+        "Byť prehltnutý veľkou rybou",
+        "Horiaci veriaci v ohňom naplnených jamách",
+        "Byť premenený na kameň"
+      ],
+      "answer": "Horiaci veriaci v ohňom naplnených jamách"
+    },
+    "location": {
+      "label": "Kľúčový prvok",
+      "options": [
+        "Studňa v Egypte",
+        "Jaskyňa v hore",
+        "Jamy plné ohňa",
+        "Brucho veľkej ryby",
+        "Horiaci ker"
+      ],
+      "answer": "Jamy plné ohňa"
+    },
+    "outcome": {
+      "label": "Výsledok",
+      "options": [
+        "Prekliaty za prenasledovanie veriacich",
+        "Dostal kráľovstvo",
+        "Povýšený ako prorok",
+        "Zachránený pred utopením",
+        "Prehltnuté veľkou rybou"
+      ],
+      "answer": "Prekliaty za prenasledovanie veriacich"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

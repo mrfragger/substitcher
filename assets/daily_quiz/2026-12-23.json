@@ -1,0 +1,721 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "أَشْجَارٌ وَنَبَاتَاتٌ مَذْكُورَةٌ فِي الْقُرْآنِ",
+        "nameEn": "Trees and plants named in the Qur'an",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "شَجَرَةِ",
+            "en": "[the] tree",
+            "ref": "7:20",
+            "verse": "فَوَسْوَسَ لَهُمَا ٱلشَّيْطَـٰنُ لِيُبْدِىَ لَهُمَا مَا وُۥرِىَ عَنْهُمَا مِن سَوْءَٰتِهِمَا وَقَالَ مَا نَهَىٰكُمَا رَبُّكُمَا عَنْ هَـٰذِهِ ٱلشَّجَرَةِ إِلَّآ أَن تَكُونَا مَلَكَيْنِ أَوْ تَكُونَا مِنَ ٱلْخَـٰلِدِينَ",
+            "verseEn": "But Satan whispered to them to make apparent to them that which was concealed from them of their private parts. He said, \"Your Lord did not forbid you this tree except that you become angels or become of the immortal.\""
+          },
+          {
+            "ar": "يَقْطِينٍ",
+            "en": "gourd",
+            "ref": "37:146",
+            "verse": "وَأَنۢبَتْنَا عَلَيْهِ شَجَرَةًۭ مِّن يَقْطِينٍۢ",
+            "verseEn": "And We caused to grow over him a gourd vine."
+          },
+          {
+            "ar": "نَخْلٍ",
+            "en": "and date-palms",
+            "ref": "26:148",
+            "verse": "وَزُرُوعٍۢ وَنَخْلٍۢ طَلْعُهَا هَضِيمٌۭ",
+            "verseEn": "And fields of crops and palm trees with softened fruit?"
+          },
+          {
+            "ar": "زَيْتُونًا",
+            "en": "And olive",
+            "ref": "80:29",
+            "verse": "وَزَيْتُونًۭا وَنَخْلًۭا",
+            "verseEn": "And olive and palm trees"
+          }
+        ]
+      },
+      {
+        "name": "أَسْمَاءُ النَّارِ وَأَوْصَافُهَا فِي الْقُرْآنِ",
+        "nameEn": "Names and descriptions of Hellfire in the Qur'an",
+        "color": "green",
+        "items": [
+          {
+            "ar": "جَهَنَّمَ",
+            "en": "(in) Hell",
+            "ref": "4:115",
+            "verse": "وَمَن يُشَاقِقِ ٱلرَّسُولَ مِنۢ بَعْدِ مَا تَبَيَّنَ لَهُ ٱلْهُدَىٰ وَيَتَّبِعْ غَيْرَ سَبِيلِ ٱلْمُؤْمِنِينَ نُوَلِّهِۦ مَا تَوَلَّىٰ وَنُصْلِهِۦ جَهَنَّمَ ۖ وَسَآءَتْ مَصِيرًا",
+            "verseEn": "And whoever opposes the Messenger after guidance has become clear to him and follows other than the way of the believers - We will give him what he has taken and drive him into Hell, and evil it is as a destination."
+          },
+          {
+            "ar": "سَقَرَ",
+            "en": "(into) Hell",
+            "ref": "74:26",
+            "verse": "سَأُصْلِيهِ سَقَرَ",
+            "verseEn": "I will drive him into Saqar."
+          },
+          {
+            "ar": "ٱلسَّعِيرِ",
+            "en": "the Blazing Fire",
+            "ref": "42:7",
+            "verse": "وَكَذَٰلِكَ أَوْحَيْنَآ إِلَيْكَ قُرْءَانًا عَرَبِيًّۭا لِّتُنذِرَ أُمَّ ٱلْقُرَىٰ وَمَنْ حَوْلَهَا وَتُنذِرَ يَوْمَ ٱلْجَمْعِ لَا رَيْبَ فِيهِ ۚ فَرِيقٌۭ فِى ٱلْجَنَّةِ وَفَرِيقٌۭ فِى ٱلسَّعِيرِ",
+            "verseEn": "And thus We have revealed to you an Arabic Qur’ān that you may warn the Mother of Cities [i.e., Makkah] and those around it and warn of the Day of Assembly, about which there is no doubt. A party will be in Paradise and a party in the Blaze."
+          },
+          {
+            "ar": "ٱلنَّارِ",
+            "en": "(of) the Fire",
+            "ref": "3:116",
+            "verse": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ لَن تُغْنِىَ عَنْهُمْ أَمْوَٰلُهُمْ وَلَآ أَوْلَـٰدُهُم مِّنَ ٱللَّهِ شَيْـًۭٔا ۖ وَأُو۟لَـٰٓئِكَ أَصْحَـٰبُ ٱلنَّارِ ۚ هُمْ فِيهَا خَـٰلِدُونَ",
+            "verseEn": "Indeed, those who disbelieve - never will their wealth or their children avail them against Allāh at all, and those are the companions of the Fire; they will abide therein eternally."
+          }
+        ]
+      },
+      {
+        "name": "نَعِيمُ الْجَنَّةِ لِلْمُتَّقِينَ",
+        "nameEn": "Blessings of Paradise for the righteous",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "أَنْهَارٌ",
+            "en": "(are) rivers",
+            "ref": "47:15",
+            "verse": "مَّثَلُ ٱلْجَنَّةِ ٱلَّتِى وُعِدَ ٱلْمُتَّقُونَ ۖ فِيهَآ أَنْهَـٰرٌۭ مِّن مَّآءٍ غَيْرِ ءَاسِنٍۢ وَأَنْهَـٰرٌۭ مِّن لَّبَنٍۢ لَّمْ يَتَغَيَّرْ طَعْمُهُۥ وَأَنْهَـٰرٌۭ مِّنْ خَمْرٍۢ لَّذَّةٍۢ لِّلشَّـٰرِبِينَ وَأَنْهَـٰرٌۭ مِّنْ عَسَلٍۢ مُّصَفًّۭى ۖ وَلَهُمْ فِيهَا مِن كُلِّ ٱلثَّمَرَٰتِ وَمَغْفِرَةٌۭ مِّن رَّبِّهِمْ ۖ كَمَنْ هُوَ خَـٰلِدٌۭ فِى ٱلنَّارِ وَسُقُوا۟ مَآءً حَمِيمًۭا فَقَطَّعَ أَمْعَآءَهُمْ",
+            "verseEn": "Is the description of Paradise, which the righteous are promised, wherein are rivers of water unaltered, rivers of milk the taste of which never changes, rivers of wine delicious to those who drink, and rivers of purified honey, in which they will have from all [kinds of] fruits and forgiveness from their Lord... [Are its inhabitants] like those who abide eternally in the Fire and are given to drink scalding water that will sever their intestines?"
+          },
+          {
+            "ar": "عِينٌ",
+            "en": "(having) beautiful eyes",
+            "ref": "37:48",
+            "verse": "وَعِندَهُمْ قَـٰصِرَٰتُ ٱلطَّرْفِ عِينٌۭ",
+            "verseEn": "And with them will be women limiting [their] glances, with large, [beautiful] eyes,"
+          },
+          {
+            "ar": "الْأَرَائِكِ",
+            "en": "[the] couches",
+            "ref": "36:56",
+            "verse": "هُمْ وَأَزْوَٰجُهُمْ فِى ظِلَـٰلٍ عَلَى ٱلْأَرَآئِكِ مُتَّكِـُٔونَ",
+            "verseEn": "They and their spouses - in shade, reclining on adorned couches."
+          },
+          {
+            "ar": "وِلْدَانٌ",
+            "en": "boys",
+            "ref": "56:17",
+            "verse": "يَطُوفُ عَلَيْهِمْ وِلْدَٰنٌۭ مُّخَلَّدُونَ",
+            "verseEn": "There will circulate among them young boys made eternal."
+          }
+        ]
+      },
+      {
+        "name": "أَزْوَاجٌ مِنَ الْمُتَضَادَّاتِ فِي الْقُرْآنِ",
+        "nameEn": "Pairs of opposites in the Qur'an",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "هَدَىٰ",
+            "en": "He guided (it)",
+            "ref": "20:50",
+            "verse": "قَالَ رَبُّنَا ٱلَّذِىٓ أَعْطَىٰ كُلَّ شَىْءٍ خَلْقَهُۥ ثُمَّ هَدَىٰ",
+            "verseEn": "He said, \"Our Lord is He who gave each thing its form and then guided [it].\""
+          },
+          {
+            "ar": "يُضِلُّهُ",
+            "en": "will misguide him",
+            "ref": "22:4",
+            "verse": "كُتِبَ عَلَيْهِ أَنَّهُۥ مَن تَوَلَّاهُ فَأَنَّهُۥ يُضِلُّهُۥ وَيَهْدِيهِ إِلَىٰ عَذَابِ ٱلسَّعِيرِ",
+            "verseEn": "It has been decreed for him [i.e., every devil] that whoever turns to him - he will misguide him and will lead him to the punishment of the Blaze."
+          },
+          {
+            "ar": "السَّمَاءِ",
+            "en": "the sky",
+            "ref": "7:162",
+            "verse": "فَبَدَّلَ ٱلَّذِينَ ظَلَمُوا۟ مِنْهُمْ قَوْلًا غَيْرَ ٱلَّذِى قِيلَ لَهُمْ فَأَرْسَلْنَا عَلَيْهِمْ رِجْزًۭا مِّنَ ٱلسَّمَآءِ بِمَا كَانُوا۟ يَظْلِمُونَ",
+            "verseEn": "But those who wronged among them changed [the words] to a statement other than that which had been said to them. So We sent upon them a punishment from the sky for the wrong that they were doing."
+          },
+          {
+            "ar": "الْأَرْضِ",
+            "en": "the earth",
+            "ref": "3:109",
+            "verse": "وَلِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۚ وَإِلَى ٱللَّهِ تُرْجَعُ ٱلْأُمُورُ",
+            "verseEn": "To Allāh belongs whatever is in the heavens and whatever is on the earth. And to Allāh will [all] matters be returned."
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "لبن",
+    "display": "لَبَنًا",
+    "hint": "A pure and palatable drink that Allah provides from cattle, described as a sign for people who reflect",
+    "verseRef": "16:66",
+    "arabicVerse": "وَإِنَّ لَكُمْ فِى ٱلْأَنْعَـٰمِ لَعِبْرَةًۭ ۖ نُّسْقِيكُم مِّمَّا فِى بُطُونِهِۦ مِنۢ بَيْنِ فَرْثٍۢ وَدَمٍۢ لَّبَنًا خَالِصًۭا سَآئِغًۭا لِّلشَّـٰرِبِينَ",
+    "verse": "16:66 - And indeed, for you in grazing livestock is a lesson. We give you drink from what is in their bellies - between excretion and blood - pure milk, palatable to drinkers."
+  },
+  "scramble": {
+    "verseRef": "21:9",
+    "reference": "Surah Al-Anbiya (21:9)",
+    "segments": [
+      "words 1-1",
+      "words 2-2",
+      "words 3-3",
+      "words 4-5"
+    ],
+    "translations": [
+      "Then We fulfilled (for) them",
+      "the promise and We saved them",
+      "and whom We willed",
+      "and We destroyed the transgressors"
+    ],
+    "hint": "Allah keeps His promise to His messengers: rescue for some, ruin for those who transgressed",
+    "arabic": "ثُمَّ صَدَقْنَـٰهُمُ ٱلْوَعْدَ فَأَنجَيْنَـٰهُمْ وَمَن نَّشَآءُ وَأَهْلَكْنَا ٱلْمُسْرِفِينَ",
+    "words": [
+      "ثُمَّ صَدَقْنَـٰهُمُ",
+      "ٱلْوَعْدَ فَأَنجَيْنَـٰهُمْ",
+      "وَمَن نَّشَآءُ",
+      "وَأَهْلَكْنَا ٱلْمُسْرِفِينَ"
+    ],
+    "verseEn": "Then We fulfilled for them the promise, and We saved them and whom We willed and destroyed the transgressors."
+  },
+  "roothive": {
+    "center": "ر",
+    "outer": [
+      "ي",
+      "س",
+      "ن",
+      "ت",
+      "ص",
+      "ا"
+    ],
+    "root": {
+      "letters": "نصر",
+      "display": "ن ص ر",
+      "translit": "n-ṣ-r",
+      "meaning": "The core idea is help and support, especially in need or difficulty. From this, words grow for helpers and for people who are helped or who seek help or who defend themselves with support.",
+      "occurrences": 158,
+      "lemmaCount": 10
+    },
+    "words": [
+      {
+        "w": "اري",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَرَيْ",
+            "gloss": "show",
+            "type": "verb",
+            "root": "رأي",
+            "count": 40,
+            "ref": "6:75",
+            "pos": 2,
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اسر",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَسَرَّ",
+            "gloss": "conceals",
+            "type": "verb",
+            "root": "سرر",
+            "count": 18,
+            "ref": "13:10",
+            "pos": 4,
+            "alt": [
+              "confided"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اصر",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَصَرُّ",
+            "gloss": "persists",
+            "type": "verb",
+            "root": "صرر",
+            "count": 4,
+            "ref": "45:8",
+            "pos": 7,
+            "form": 4
+          },
+          {
+            "lemma": "إِصْر",
+            "gloss": "burden",
+            "type": "noun",
+            "root": "أصر",
+            "count": 3,
+            "ref": "2:286",
+            "pos": 24
+          }
+        ]
+      },
+      {
+        "w": "راس",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "رَأْس",
+            "gloss": "heads",
+            "type": "noun",
+            "root": "رأس",
+            "count": 18,
+            "ref": "2:279",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "راي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "رَأَى",
+            "gloss": "see",
+            "type": "verb",
+            "root": "رأي",
+            "count": 271,
+            "ref": "2:55",
+            "pos": 8,
+            "alt": [
+              "saw",
+              "seen"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "رَأْى",
+            "gloss": "sight",
+            "type": "noun",
+            "root": "رأي",
+            "count": 2,
+            "ref": "3:13",
+            "pos": 17
+          }
+        ]
+      },
+      {
+        "w": "سار",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سارَ",
+            "gloss": "was traveling",
+            "type": "verb",
+            "root": "سير",
+            "count": 16,
+            "ref": "3:137",
+            "pos": 6,
+            "alt": [
+              "travel",
+              "traveled"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "سرر",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سُرُر",
+            "gloss": "thrones",
+            "type": "noun",
+            "root": "سرر",
+            "count": 6,
+            "ref": "15:47",
+            "pos": 9
+          }
+        ]
+      },
+      {
+        "w": "سير",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سَيْر",
+            "gloss": "movement",
+            "type": "noun",
+            "root": "سير",
+            "count": 2,
+            "ref": "52:10",
+            "pos": 3
+          }
+        ]
+      },
+      {
+        "w": "نار",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نار",
+            "gloss": "fire",
+            "type": "noun",
+            "root": "نور",
+            "count": 145,
+            "ref": "2:17",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "نصر",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "نَصْر",
+            "gloss": "victory",
+            "type": "noun",
+            "root": "نصر",
+            "count": 22,
+            "ref": "2:214",
+            "pos": 24,
+            "alt": [
+              "help",
+              "any help"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "يسر",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "يُسْر",
+            "gloss": "ease",
+            "type": "noun",
+            "root": "يسر",
+            "count": 7,
+            "ref": "18:88",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "اسري",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَسْرَى",
+            "gloss": "travel by night",
+            "type": "verb",
+            "root": "سري",
+            "count": 6,
+            "ref": "17:1",
+            "pos": 3,
+            "alt": [
+              "took"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اسير",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَسِير",
+            "gloss": "captives",
+            "type": "noun",
+            "root": "أسر",
+            "count": 4,
+            "ref": "2:85",
+            "pos": 17,
+            "alt": [
+              "prisoners of war"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "تيسر",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "تَيَسَّرَ",
+            "gloss": "is easy",
+            "type": "verb",
+            "root": "يسر",
+            "count": 2,
+            "ref": "73:20",
+            "pos": 28,
+            "form": 5
+          }
+        ]
+      },
+      {
+        "w": "سيرت",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "سُيِّرَتْ",
+            "gloss": "could be moved",
+            "type": "verb",
+            "root": "سير",
+            "count": 5,
+            "ref": "13:31",
+            "pos": 4,
+            "alt": [
+              "cause move",
+              "are moved away"
+            ],
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "صرصر",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "صَرْصَر",
+            "gloss": "furious",
+            "type": "adjective",
+            "root": "صرصر",
+            "count": 3,
+            "ref": "41:16",
+            "pos": 4,
+            "alt": [
+              "screaming"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ناصر",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "ناصِر",
+            "gloss": "helpers",
+            "type": "active participle",
+            "root": "نصر",
+            "count": 11,
+            "ref": "3:22",
+            "pos": 11,
+            "alt": [
+              "helper",
+              "any helper"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نصير",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "نَصِير",
+            "gloss": "any helper",
+            "type": "noun",
+            "root": "نصر",
+            "count": 35,
+            "ref": "2:107",
+            "pos": 17,
+            "alt": [
+              "helper",
+              "helpers"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "يسري",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "يُسْرَى",
+            "gloss": "to the ease",
+            "type": "noun",
+            "root": "يسر",
+            "count": 2,
+            "ref": "87:8",
+            "pos": 2,
+            "alt": [
+              "towards ease"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "يسير",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "يَسِير",
+            "gloss": "gradual",
+            "type": "noun",
+            "root": "يسر",
+            "count": 15,
+            "ref": "4:30",
+            "pos": 13,
+            "alt": [
+              "easy",
+              "little"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اسرار",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "إِسْرار",
+            "gloss": "secretly",
+            "type": "verbal noun",
+            "root": "سرر",
+            "count": 2,
+            "ref": "71:9",
+            "pos": 7
+          }
+        ]
+      },
+      {
+        "w": "انتصر",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "انتَصَرَ",
+            "gloss": "defends himself",
+            "type": "verb",
+            "root": "نصر",
+            "count": 7,
+            "ref": "42:41",
+            "pos": 2,
+            "form": 8
+          }
+        ]
+      },
+      {
+        "w": "تناصر",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "تَناصَرُ",
+            "gloss": "help one another",
+            "type": "verb",
+            "root": "نصر",
+            "count": 1,
+            "ref": "37:25",
+            "pos": 4,
+            "form": 6
+          }
+        ]
+      },
+      {
+        "w": "استنصر",
+        "family": true,
+        "points": 6,
+        "senses": [
+          {
+            "lemma": "اسْتَنصَرَ",
+            "gloss": "seek your help",
+            "type": "verb",
+            "root": "نصر",
+            "count": 2,
+            "ref": "8:72",
+            "pos": 31,
+            "alt": [
+              "sought his help"
+            ],
+            "form": 10
+          }
+        ]
+      },
+      {
+        "w": "استيسر",
+        "family": false,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "اسْتَيْسَرَ",
+            "gloss": "obtained with ease",
+            "type": "verb",
+            "root": "يسر",
+            "count": 2,
+            "ref": "2:196",
+            "pos": 8,
+            "form": 10
+          }
+        ]
+      },
+      {
+        "w": "نصراني",
+        "family": true,
+        "points": 6,
+        "senses": [
+          {
+            "lemma": "نَصْرانِيّ",
+            "gloss": "christians",
+            "type": "proper noun",
+            "root": "نصر",
+            "count": 15,
+            "ref": "2:111",
+            "pos": 10,
+            "alt": [
+              "christian"
+            ]
+          }
+        ]
+      }
+    ],
+    "otherFamily": [
+      {
+        "lemma": "مُنتَصِر",
+        "gloss": "supported",
+        "type": "active participle",
+        "root": "نصر",
+        "count": 4,
+        "ref": "18:43",
+        "pos": 11,
+        "alt": [
+          "help themselves",
+          "helping"
+        ]
+      },
+      {
+        "lemma": "مَنصُور",
+        "gloss": "helped",
+        "type": "passive participle",
+        "root": "نصر",
+        "count": 2,
+        "ref": "17:33",
+        "pos": 22
+      }
+    ],
+    "maxScore": 64,
+    "featuredRoot": "نصر"
+  }
+}

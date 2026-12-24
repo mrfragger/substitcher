@@ -1,0 +1,61 @@
+{
+  "title": "Todistajat palavien kuoppien vieressä",
+  "intro": "Kuvittele Koraanissa kuvattu kohtaus, jossa ryhmä istuu itse valmistamansa nuotion ympärillä ja seuraa tuskallista koettelemusta uskoville, jotka kieltäytyvät hylkäämästä uskoaan. Tämä hahmo on kirottu ilmestyksessä siitä, mitä tuossa paikassa tehtiin, ja seuraavat yksityiskohdat paljastavat läheltä nähdyn vainon tarinan.",
+  "clues": [
+    "Me olimme kansa maassa, jossa uskoa vastustettiin.",
+    "Kaivoimme kuoppia maahan.",
+    "Täytimme nuo kuopat tulella ja polttoaineella.",
+    "Istuimme todistajina nuotion ääressä.",
+    "Näimme, mitä tehtiin uskoville, jotka eivät kääntyneet pois uskostaan.",
+    "Me vihasimme noita uskovia vain siksi, että he uskoivat Allahiin, Kaikkivaltiaaseen, Ylistettyyn."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Lutin kansa",
+        "Thamudin kansa",
+        "Juoksuhaudan seuralaiset",
+        "'Ad:n ihmiset",
+        "Shuaybin kansa"
+      ],
+      "answer": "Juoksuhaudan seuralaiset"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Kaivoon heittäminen",
+        "Hukkuminen tulvaan",
+        "Suuren kalan nielaisemaksi joutuminen",
+        "Polttavat uskovia tulen täyttämissä kuopissa",
+        "Muuttuminen kiveksi"
+      ],
+      "answer": "Polttavat uskovia tulen täyttämissä kuopissa"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Kaivo Egyptissä",
+        "Luola vuoressa",
+        "Tulella täytetyt kuopat",
+        "Suuren kalan vatsa",
+        "Palava pensas"
+      ],
+      "answer": "Tulella täytetyt kuopat"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Kirottu uskovien vainoamisesta",
+        "Annettu valtakunta",
+        "Kasvatettu profeetaksi",
+        "Pelastettu hukkumiselta",
+        "Suuri kala nielaisi"
+      ],
+      "answer": "Kirottu uskovien vainoamisesta"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "La ciutat capgirada a la sortida del sol",
+  "intro": "Esteu seguint el rastre d'una comunitat esmentada a l'Alcorà, un poble que va rebre un missatger i un avís, però que va triar el rebuig per sobre de la reflexió. Seguiu la seva història a través de sis pistes, des d'un avís general fins a un moment final a l'alba, i descobriu qui eren.",
+  "clues": [
+    "Érem un poble a qui es va enviar un missatger, i el vam rebutjar",
+    "Vam cometre actes vergonyosos en públic i ens van advertir contra ells",
+    "Vam intentar assaltar els convidats que van venir a casa del nostre missatger",
+    "Els nostres ulls estaven encegats, però vam persistir en el nostre rebuig",
+    "La nostra ciutat va ser enderrocada i una pluja de pedres va caure sobre nosaltres",
+    "Una forta explosió ens va agafar a la sortida del sol, deixant-nos bolcats a les nostres cases"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui sóc jo?",
+      "options": [
+        "La gent de Thamud",
+        "La gent de Lut",
+        "La gent d'Ad",
+        "El poble de Madyan",
+        "El poble de Nuh"
+      ],
+      "answer": "La gent de Lut"
+    },
+    "trial": {
+      "label": "Prova/Esdeveniment",
+      "options": [
+        "Rebutjant el seu missatger i intentant agredir els seus convidats",
+        "Demanant una taula des del cel",
+        "Exigint que una camella surti de la roca",
+        "Construir una torre perquè un governant pogués mirar el cel",
+        "Ser salvat en una arca d'un diluvi"
+      ],
+      "answer": "Rebutjant el seu missatger i intentant agredir els seus convidats"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Una camella sortint de la roca",
+        "Un jardí engolit per la terra",
+        "Una taula parada des del cel",
+        "Una ciutat derrocada per la pluja de pedres",
+        "Una arca flotant sobre una gran inundació"
+      ],
+      "answer": "Una ciutat derrocada per la pluja de pedres"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Van ser salvats i van rebre una taula del cel",
+        "Van ser engolits per la terra",
+        "Una poderosa explosió els va atrapar a la sortida del sol",
+        "Van ser colpejats per un llamp després de demanar una camella",
+        "Van ser destruïts per un vent violent durant set nits"
+      ],
+      "answer": "Una poderosa explosió els va atrapar a la sortida del sol"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

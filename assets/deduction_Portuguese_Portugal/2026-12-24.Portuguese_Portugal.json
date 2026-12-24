@@ -1,0 +1,61 @@
+{
+  "title": "A cidade derrubada ao amanhecer",
+  "intro": "Você está rastreando uma comunidade mencionada no Alcorão, um povo que recebeu um mensageiro e uma advertência, mas escolheu a rejeição em vez da reflexão. Siga a história deles através de seis pistas, desde um aviso geral até um momento final ao amanhecer, e descubra quem eles eram.",
+  "clues": [
+    "Éramos um povo a quem foi enviado um mensageiro, e o rejeitamos.",
+    "Cometemos atos vergonhosos em público e fomos advertidos contra eles.",
+    "Procuramos agredir os hóspedes que vieram à casa do nosso mensageiro.",
+    "Nossos olhos foram cegados, mas persistimos em nossa rejeição.",
+    "Nossa cidade foi arrasada e uma chuva de pedras caiu sobre nós.",
+    "Uma forte explosão nos atingiu ao amanhecer, deixando-nos destroçados em nossas casas."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "O povo de Thamud",
+        "O povo de Lut",
+        "O povo de 'Ad",
+        "O povo de Madyan",
+        "O povo de Noé"
+      ],
+      "answer": "O povo de Lut"
+    },
+    "trial": {
+      "label": "Teste/Evento",
+      "options": [
+        "Rejeitando o mensageiro e tentando agredir seus convidados.",
+        "Pedindo uma mesa farta vinda diretamente do céu",
+        "Exigindo que uma camela emerja da rocha",
+        "Construir uma torre para que um governante pudesse contemplar os céus.",
+        "Ser salvo de um dilúvio em uma arca"
+      ],
+      "answer": "Rejeitando o mensageiro e tentando agredir seus convidados."
+    },
+    "location": {
+      "label": "Elemento chave",
+      "options": [
+        "Uma camela emergindo da rocha",
+        "Um jardim engolido pela terra",
+        "Uma mesa posta vinda dos céus",
+        "Uma cidade derrubada por uma chuva de pedras.",
+        "Uma arca flutuando em uma grande enchente"
+      ],
+      "answer": "Uma cidade derrubada por uma chuva de pedras."
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Eles foram salvos e receberam uma mesa celestial.",
+        "Eles foram engolidos pela terra.",
+        "Uma poderosa explosão os atingiu ao amanhecer.",
+        "Eles foram atingidos por um raio depois de exigirem uma camela.",
+        "Eles foram destruídos por um vento violento durante sete noites."
+      ],
+      "answer": "Uma poderosa explosão os atingiu ao amanhecer."
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

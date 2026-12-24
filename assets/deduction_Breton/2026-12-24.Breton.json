@@ -1,0 +1,61 @@
+{
+  "title": "Ar gêr distroet e-pad ar sav-heol",
+  "intro": "Emaoc'h o heuliañ ur gumuniezh meneget er C'horan, ur bobl he deus resevet ur c'hannad hag ur c'hemenn, met he deus dibabet nac'hañ e-lec'h prederiañ. Heuliit o istor dre c'hwec'h titour, adalek ur c'hemenn hollek betek ur mare diwezhañ da greisteiz, ha dizoloit piv e oant.",
+  "clues": [
+    "Ur bobl e oamp, da behini e oa bet kaset ur c'hannad, ha nac'het hon eus anezhañ",
+    "Oberoù mezhus hon eus graet dirak an dud ha diwallet e oamp bet a-enep dezho",
+    "Klasket hon eus tagañ an dud deuet da di hor c'hannad",
+    "Dall e oa hon daoulagad, koulskoude e kendalc'homp da nac'hañ",
+    "Hor c'hêr a voe diskaret hag ur glav mein a gouezhas warnomp",
+    "Ur c'hrennlazh kreñv a grogas ac'hanomp da sav-heol, o lezel ac'hanomp en hon annezoù"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Piv on-me ?",
+      "options": [
+        "Pobl Thamud",
+        "Pobl Lut",
+        "Tud 'Ad",
+        "Pobl Madyan",
+        "Pobl Nuh"
+      ],
+      "answer": "Pobl Lut"
+    },
+    "trial": {
+      "label": "Prouenn/Darvoud",
+      "options": [
+        "O nac'hañ o c'hannad hag o klask tagañ e c'houvidi",
+        "O c'houlenn un daol ledet eus an neñv",
+        "Goulenn a ra digant ur c'hañvalez dont er-maez eus ar roc'h",
+        "Sevel un tour evit ma c'hallfe ur rener sellet ouzh an neñvoù",
+        "Bezañ saveteet en un arc'h diouzh ul liñvadenn"
+      ],
+      "answer": "O nac'hañ o c'hannad hag o klask tagañ e c'houvidi"
+    },
+    "location": {
+      "label": "Elfenn bennañ",
+      "options": [
+        "Ur c'hañvalez o tont er-maez eus ar roc'h",
+        "Ul liorzh lonket gant an douar",
+        "Un daol ledet eus an neñv",
+        "Ur gêr distroet gant mein o kouezhañ warni",
+        "Un arc'h o nijal war ul liñvadenn vras"
+      ],
+      "answer": "Ur gêr distroet gant mein o kouezhañ warni"
+    },
+    "outcome": {
+      "label": "Disoc'h",
+      "options": [
+        "Saveteet e voent ha roet dezhe un daol eus an neñv",
+        "Lonket e voent gant an douar",
+        "Ur c'hrennlazh kreñv a dapas anezho da sav-heol",
+        "Tapet e oant bet gant un arnev goude bezañ goulennet ur c'hañvalez",
+        "Distrujet e voent gant un avel garv e-pad seizh nozvezh"
+      ],
+      "answer": "Ur c'hrennlazh kreñv a dapas anezho da sav-heol"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "OFakazi Eceleni Kwemigodi Evuthayo",
+  "intro": "Cabanga ngesimo esichazwe kwiQuran lapho iqembu lihlezi eduze komlilo abalilungiselele, libukele uvivinyo olubuhlungu lwenzeka kumakholwa enqaba ukulahla ukholo lwawo. Lo muntu uqalekisiwe ngokwembulwa ngalokho okwenziwa kuleyo ndawo, futhi imininingwane elandelayo yembula indaba yokushushiswa ebonwe eduze.",
+  "clues": [
+    "Sasingabantu ezweni lapho ukholo lwaluphikiswa khona.",
+    "Simbe imigodi emhlabathini.",
+    "Sigcwalise leyo migodi ngomlilo kanye nophethiloli.",
+    "Sahlala phansi sizungeze umlilo njengofakazi.",
+    "Sibone okwenziwa kumakholwa angavumanga ukufulathela ukholo lwawo.",
+    "Labo abakholwayo babezondwa yithi kuphela ngoba babekholelwa ku-Allah, uMninimandla onke, oDunyiswayo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ngingubani mina?",
+      "options": [
+        "Abantu bakaLut",
+        "Abantu baseThamud",
+        "Abangane Bomsele",
+        "Abantu be-'Ad",
+        "Abantu baseShuayb"
+      ],
+      "answer": "Abangane Bomsele"
+    },
+    "trial": {
+      "label": "Isivivinyo/Umcimbi",
+      "options": [
+        "Ukuphonswa emthonjeni",
+        "Ukuminza esikhukhuleni",
+        "Ukugwinywa yinhlanzi enkulu",
+        "Ukushisa amakholwa emigodini egcwele umlilo",
+        "Ukuphendulwa kube yitshe"
+      ],
+      "answer": "Ukushisa amakholwa emigodini egcwele umlilo"
+    },
+    "location": {
+      "label": "Isici Esiyinhloko",
+      "options": [
+        "Umthombo eGibhithe",
+        "Umhume entabeni",
+        "Imigodi egcwele umlilo",
+        "Isisu senhlanzi enkulu",
+        "Isihlahla esivuthayo"
+      ],
+      "answer": "Imigodi egcwele umlilo"
+    },
+    "outcome": {
+      "label": "Umphumela",
+      "options": [
+        "Baqalekisiwe ngokushushisa amakholwa",
+        "Unikezwe umbuso",
+        "Wavuswa njengomprofethi",
+        "Ngisindiswe ekuminzeni",
+        "Kugwinywe yinhlanzi enkulu"
+      ],
+      "answer": "Baqalekisiwe ngokushushisa amakholwa"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Ayro mawqah uddur korimte magaala",
+  "intro": "Atu Qur'aanak edde yabneh nan ayyunta, farmoyti kee maabitina geyteh tan ummatta, uxih reebu dooritteh tan ummatta. ken aydaadu kattat leceey takke rortittel, amo ladi maabitinaak xabba haanam maaci ellecabo uddur fan, kee oson miyya kinnoonum reebisaanama.",
+  "clues": [
+    "Nanu farmoyta kak ruuben ummattak sugneeh, kaa cinneh.",
+    "Nanu qaybi abne ummattal keenik takkaawisneh .",
+    "Nanu farmoyti buxa fan temeete qibinat maysattaka abnam fanna.",
+    "intiita nek inti maleelah sugte, uxih nanu ninni cinel garuqneh",
+    "Ni magaala tiggiriqqeh xaahi rob nel rade.",
+    "Ayro tawqe wak caylale bakaq nee yibbixeeh, ni sigmah addat korsneh nee cabte"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Anu miyyaay?",
+      "options": [
+        "Samuud ummatta",
+        "Luut ummatta",
+        "Aysaxaaxag ummatta",
+        "Madyan ummatta",
+        "Nuuc ummatta"
+      ],
+      "answer": "Luut ummatta"
+    },
+    "trial": {
+      "label": "Gibbatu/Tekkooka",
+      "options": [
+        "ken farmoyti cinnaanam kee kay qibinat maysattaka abaanam faxan",
+        "qaraanak fiddinowta korsi esseraanam",
+        "is gaali xaak tawqem esseraanam",
+        "kalqat xisaanam tonnal miraacini qaran yablem duudah",
+        "weeqi qawwalaylak doonik addat cattiimaanama"
+      ],
+      "answer": "ken farmoyti cinnaanam kee kay qibinat maysattaka abaanam faxan"
+    },
+    "location": {
+      "label": "Lafa le liyyitte",
+      "options": [
+        "is-gaali xaak tawqe",
+        "Baaxol yanxuqeh yan caxaaxuwi arac",
+        "Tarbeeza qaraanak fiddinowte",
+        "Magaala rob xaahi amol radde",
+        "kaxxa weeqi amol leeh amoh gexa doonik"
+      ],
+      "answer": "Magaala rob xaahi amol radde"
+    },
+    "outcome": {
+      "label": "Xalu",
+      "options": [
+        "oson cattiimeenih qaraanak tarbeeza tomcowweh",
+        "Oson baaxol yanxuqen.",
+        "Ayro tawqe wak caylale bakaq ken yibbixe",
+        "oson cankaxi yoogoreh is gaali essereenik geera",
+        "oson finqitteh caylale silaytut malcina bar"
+      ],
+      "answer": "Ayro tawqe wak caylale bakaq ken yibbixe"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Ümberpööratud linn päikesetõusul",
+  "intro": "Sa jälgid Koraanis mainitud kogukonda – rahvast, kes sai sõnumitooja ja hoiatuse, kuid valis tagasilükkamise mõtisklemise asemel. Jälgi nende lugu kuue vihje abil, alates üldisest hoiatusest kuni viimase hetkeni koidikul, ja saa teada, kes nad olid.",
+  "clues": [
+    "Me olime rahvas, kellele saadeti sõnumitooja, ja me hülgasime ta",
+    "Me sooritasime avalikult häbiväärseid tegusid ja meid hoiatati nende eest",
+    "Me püüdsime rünnata külalisi, kes tulid meie sõnumitooja koju",
+    "Meie silmad olid pimestatud, kuid me jäime oma tagasilükkamisele kindlaks",
+    "Meie linn kukutati ja meile sadas peale kivivihma",
+    "Päikesetõusul haaras meid võimas plahvatus, jättes meid oma eluruumidesse pikali"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Thamudi rahvas",
+        "Luti rahvas",
+        "'Ad'i inimesed",
+        "Madjani rahvas",
+        "Nuhi rahvas"
+      ],
+      "answer": "Luti rahvas"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Oma sõnumitooja tagasilükkamine ja külaliste ründamine",
+        "Taevast kaetud laua palumine",
+        "Nõudes emase kaameli kaljult ilmumist",
+        "Torni ehitamine, et valitseja saaks taevast vaadata",
+        "Päästmine laevas veeuputuse eest"
+      ],
+      "answer": "Oma sõnumitooja tagasilükkamine ja külaliste ründamine"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Kaljult kerkiv emane kaamel",
+        "Maa alla neelatud aed",
+        "Taevast kaetud laud",
+        "Linn, mis on ümber lükatud ja millele sajab kive",
+        "Suurel üleujutusel hõljuv laev"
+      ],
+      "answer": "Linn, mis on ümber lükatud ja millele sajab kive"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Nad päästeti ja neile anti taevast laud",
+        "Maa neelas nad alla",
+        "Päikesetõusul haaras neid võimas plahvatus",
+        "Pärast emase kaameli nõudmist tabas neid välk",
+        "Neid hävitas seitse ööd kestnud tugev tuul"
+      ],
+      "answer": "Päikesetõusul haaras neid võimas plahvatus"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

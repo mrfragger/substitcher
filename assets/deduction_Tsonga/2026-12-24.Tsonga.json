@@ -1,0 +1,61 @@
+{
+  "title": "Doroba leri Hundzukeke loko Dyambu Ri Huma",
+  "intro": "U landzelela vaaki lava boxiweke eka Quran, vanhu lava amukeleke murhumiwa na xilemukiso, hambiswiritano va hlawule ku ala ku tlula ku anakanyisisa. Landzelela xitori xa vona hi swikombiso swa tsevu, ku suka eka xilemukiso xo angarhela ku ya eka nkarhi wo hetelela hi ku hatlisa, kutani u paluxa leswaku a va ri vamani.",
+  "clues": [
+    "A hi ri vanhu lava ku rhumeriweke murhumiwa eka vona, naswona hi n’wi arile",
+    "Hi endle swiendlo leswi khomisaka tingana emahlweni ka vanhu naswona hi tsundzuxiwile hi swona",
+    "Hi lave ku hlasela vaendzi lava teke ekaya ra murhumiwa wa hina",
+    "Mahlo ya hina a ma pfarile, hambiswiritano hi phikelerile eku aleni ka hina",
+    "Muti wa hina wu mbundzumuxiwile kutani mpfula ya maribye yi hi wela",
+    "Ku buluka lokukulu ku hi khome loko dyambu ri huma, ku hi siya hi rhendzelekile etindhawini ta hina to tshama eka tona"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Xana Ndzi mani?",
+      "options": [
+        "Vanhu va le Thamud",
+        "Vanhu va Lut",
+        "Vanhu va 'Ad",
+        "Vanhu va le Madyan",
+        "Vanhu va le Nuh"
+      ],
+      "answer": "Vanhu va Lut"
+    },
+    "trial": {
+      "label": "Xikambelo/Xiendlakalo",
+      "options": [
+        "Ku ala murhumiwa wa vona ni ku lava ku hlasela vaendzi va yena",
+        "Ku kombela tafula leri hangalakeke ku suka etilweni",
+        "Ku lava kamela ya xisati ku huma eribyeni",
+        "Ku aka xihondzo leswaku mufumi a ta kota ku languta matilo",
+        "Ku ponisiwa engalaveni eka ndhambi"
+      ],
+      "answer": "Ku ala murhumiwa wa vona ni ku lava ku hlasela vaendzi va yena"
+    },
+    "location": {
+      "label": "Xiphemu xa Nkoka",
+      "options": [
+        "Kamela ya xisati leyi humaka eribyeni",
+        "Ntanga lowu mitiweke hi misava",
+        "Tafula leri hangalakeke ri huma etilweni",
+        "Muti wu mbundzumuxiwile hi maribye lama nga ni mpfula ehenhla ka wona",
+        "Ngalava leyi papamalaka ehenhla ka ndhambi leyikulu"
+      ],
+      "answer": "Muti wu mbundzumuxiwile hi maribye lama nga ni mpfula ehenhla ka wona"
+    },
+    "outcome": {
+      "label": "Mbuyelo",
+      "options": [
+        "Va ponisiwile kutani va nyikiwa tafula leri humaka etilweni",
+        "Va mitiwe hi misava",
+        "Ku buluka lokukulu ku va khome loko dyambu ri huma",
+        "Va biwe hi xidzedze endzhaku ko lava kamela ya xisati",
+        "Va lovisiwile hi mheho ya matimba ku ringana vusiku bya nkombo"
+      ],
+      "answer": "Ku buluka lokukulu ku va khome loko dyambu ri huma"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

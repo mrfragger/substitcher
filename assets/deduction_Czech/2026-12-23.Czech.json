@@ -1,0 +1,61 @@
+{
+  "title": "Svědkové u hořících jam",
+  "intro": "Představte si scénu popsanou v Koránu, kde skupina lidí sedí kolem ohně, který si sami připravili, a sleduje bolestnou zkoušku, která se odehrává pro věřící, kteří se odmítají vzdát své víry. Tato postava je ve zjevení prokleta za to, co se na tomto místě stalo, a následující detaily odhalují příběh pronásledování, kterého jsme byli svědky zblízka.",
+  "clues": [
+    "Byli jsme lidem v zemi, kde se víra stavěla proti nim.",
+    "Vykopali jsme jámy v zemi.",
+    "Naplnili jsme ty jámy ohněm a palivem.",
+    "Seděli jsme kolem ohně jako svědci.",
+    "Viděli jsme, co se stalo věřícím, kteří se neodvrátili od své víry.",
+    "Tyto věřící jsme nenáviděli jen proto, že věřili v Alláha, Všemohoucího, Chvályhodného."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Lutův lid",
+        "Lidé z Thamudu",
+        "Společníci z příkopu",
+        "Lidé z 'Ad",
+        "Lidé ze Šuajbu"
+      ],
+      "answer": "Společníci z příkopu"
+    },
+    "trial": {
+      "label": "Zkušební verze/událost",
+      "options": [
+        "Být vhozen do studny",
+        "Utonutí v povodni",
+        "Být spolknut velkou rybou",
+        "Hořící věřící v ohněm naplněných jámách",
+        "Být proměněn v kámen"
+      ],
+      "answer": "Hořící věřící v ohněm naplněných jámách"
+    },
+    "location": {
+      "label": "Klíčový prvek",
+      "options": [
+        "Studna v Egyptě",
+        "Jeskyně v hoře",
+        "Jámy plné ohně",
+        "Břicho velké ryby",
+        "Hořící keř"
+      ],
+      "answer": "Jámy plné ohně"
+    },
+    "outcome": {
+      "label": "Výsledek",
+      "options": [
+        "Prokletý za pronásledování věřících",
+        "Dostal království",
+        "Povýšen jako prorok",
+        "Zachráněn před utonutím",
+        "Spolknuto velkou rybou"
+      ],
+      "answer": "Prokletý za pronásledování věřících"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

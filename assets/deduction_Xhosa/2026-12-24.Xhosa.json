@@ -1,0 +1,61 @@
+{
+  "title": "Isixeko Esiguquliweyo Ekutshoneni Kwelanga",
+  "intro": "Ulandela uluntu olukhankanyiweyo kwiQuran, abantu abafumene isithunywa nesilumkiso, kodwa bakhetha ukungamkelwa kunokucamngca. Landela ibali labo ngezikhokelo ezintandathu, ukusuka kwisilumkiso esiqhelekileyo ukuya kumzuzu wokugqibela ekuzeni kokusa, uze ufumanise ukuba bangoobani.",
+  "clues": [
+    "Sasingabantu ababethunyelwe isithunywa kubo, kodwa samlahla",
+    "Senze izenzo ezihlazisayo esidlangalaleni kwaye salumkiswa ngazo",
+    "Sizame ukuhlasela iindwendwe ezize ekhayeni lomthunywa wethu",
+    "Amehlo ethu ayemfiliba, kodwa saqhubeka nokungawamkeli kwethu",
+    "Isixeko sethu sabhukuqwa kwaye imvula yamatye yasiwela phezu kwethu",
+    "Ukuqhuma okukhulu kwasibamba ekuphumeni kwelanga, kwasishiya sibhukuqiwe emakhayeni ethu"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "Abantu baseThamud",
+        "Abantu bakaLut",
+        "Abantu be-'Ad",
+        "Abantu baseMadyan",
+        "Abantu bakaNuh"
+      ],
+      "answer": "Abantu bakaLut"
+    },
+    "trial": {
+      "label": "Uvavanyo/Isiganeko",
+      "options": [
+        "Ukugatya umthunywa wabo nokufuna ukuhlasela iindwendwe zakhe",
+        "Ukucela itafile ebekwe ezulwini",
+        "Ukufuna ukuba inkamela yemazi iphume eliweni",
+        "Ukwakha inqaba ukuze umlawuli akwazi ukujonga amazulu",
+        "Ukusindiswa emkhombeni kwisikhukula"
+      ],
+      "answer": "Ukugatya umthunywa wabo nokufuna ukuhlasela iindwendwe zakhe"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "Inkamela yemazi iphuma eliweni",
+        "Igadi eginywe ngumhlaba",
+        "Itafile ebekwe ezulwini",
+        "Isixeko sibhukuqiwe ngamatye awela phezu kwaso",
+        "Umkhombe udada phezu komkhukula omkhulu"
+      ],
+      "answer": "Isixeko sibhukuqiwe ngamatye awela phezu kwaso"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "Basindiswa baza banikwa itafile evela ezulwini",
+        "Baginywa ngumhlaba",
+        "Babanjwa ngumsindo omkhulu ekuphumeni kwelanga",
+        "Babethwa yindudumo emva kokuba befune inkamela yemazi",
+        "Batshatyalaliswa ngumoya onamandla kangangeentsuku ezisixhenxe"
+      ],
+      "answer": "Babanjwa ngumsindo omkhulu ekuphumeni kwelanga"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

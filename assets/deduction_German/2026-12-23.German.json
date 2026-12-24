@@ -1,0 +1,61 @@
+{
+  "title": "Die Zeugen neben den Verbrennungsgruben",
+  "intro": "Stellen Sie sich eine im Koran beschriebene Szene vor: Eine Gruppe sitzt um ein selbst entzündetes Feuer und beobachtet, wie sich eine schmerzhafte Prüfung für Gläubige abspielt, die ihren Glauben nicht aufgeben wollen. Diese Person wird in der Offenbarung für das, was an diesem Ort geschah, verflucht, und die folgenden Details enthüllen eine Geschichte von Verfolgung, die aus nächster Nähe miterlebt wurde.",
+  "clues": [
+    "Wir waren ein Volk in einem Land, in dem der Glaube bekämpft wurde.",
+    "Wir gruben Gruben in die Erde.",
+    "Wir füllten diese Gruben mit Feuer und Brennstoff.",
+    "Wir saßen als Zeugen um das Feuer herum.",
+    "Wir haben gesehen, was mit Gläubigen geschah, die sich nicht von ihrem Glauben abwenden wollten.",
+    "Diese Gläubigen wurden von uns nur deshalb gehasst, weil sie an Allah, den Allmächtigen, den Lobenswerten, glaubten."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Das Volk von Lut",
+        "Das Volk von Thamud",
+        "Die Gefährten des Schützengrabens",
+        "Die Leute von 'Ad",
+        "Das Volk von Shuayb"
+      ],
+      "answer": "Die Gefährten des Schützengrabens"
+    },
+    "trial": {
+      "label": "Prozess/Veranstaltung",
+      "options": [
+        "In einen Brunnen geworfen werden",
+        "Ertrinken bei einer Überschwemmung",
+        "Von einem großen Fisch verschluckt werden",
+        "Verbrennende Gläubige in mit Feuer gefüllten Gruben",
+        "Zu Stein verwandelt werden"
+      ],
+      "answer": "Verbrennende Gläubige in mit Feuer gefüllten Gruben"
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Ein Brunnen in Ägypten",
+        "Eine Höhle in einem Berg",
+        "Gruben voller Feuer",
+        "Der Bauch eines großen Fisches",
+        "Ein brennender Busch"
+      ],
+      "answer": "Gruben voller Feuer"
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Verflucht, weil sie Gläubige verfolgten",
+        "Ein Königreich",
+        "Als Prophet auferweckt",
+        "Vor dem Ertrinken gerettet",
+        "Verschluckt von einem großen Fisch"
+      ],
+      "answer": "Verflucht, weil sie Gläubige verfolgten"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

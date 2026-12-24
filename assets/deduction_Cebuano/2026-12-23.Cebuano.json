@@ -1,0 +1,61 @@
+{
+  "title": "Ang mga Saksi Tapad sa Nagdilaab nga mga Lungag",
+  "intro": "Handurawa ang usa ka talan-awon nga gihulagway sa Quran diin ang usa ka grupo naglingkod palibot sa kalayo nga ilang giandam, nagtan-aw sa usa ka masakit nga pagsulay nga nahitabo alang sa mga magtutuo nga nagdumili sa pagbiya sa ilang pagtuo. Kini nga tawo gitunglo sa pagpadayag tungod sa gibuhat sa maong lugar, ug ang mga detalye nga mosunod nagpadayag sa usa ka istorya sa paglutos nga nasaksihan pag-ayo.",
+  "clues": [
+    "Kita mga katawhan sa usa ka yuta diin ang pagtuo gisupak.",
+    "Nagkalot kami og mga lungag sa yuta.",
+    "Among gipuno kadtong mga lungag og kalayo ug sugnod.",
+    "Naglingkod mi palibot sa kalayo isip mga saksi.",
+    "Nakita nato ang gibuhat ngadto sa mga magtutuo nga dili mobiya sa ilang pagtuo.",
+    "Kadtong mga magtutuo gidumtan namo tungod lamang kay sila mituo kang Allah, ang Makagagahum, ang Dalaygon."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kinsa Ako?",
+      "options": [
+        "Ang Katawhan ni Lut",
+        "Ang Katawhan sa Thamud",
+        "Ang mga Kauban sa Trench",
+        "Ang mga Tawo sa 'Ad",
+        "Ang mga tawo sa Shuayb"
+      ],
+      "answer": "Ang mga Kauban sa Trench"
+    },
+    "trial": {
+      "label": "Pagsulay/Hingpit",
+      "options": [
+        "Gitambog sa atabay",
+        "Nalumos sa baha",
+        "Gitulon sa usa ka dakong isda",
+        "Nagdilaab nga mga magtutuo sa mga lungag nga puno sa kalayo",
+        "Nahimong bato"
+      ],
+      "answer": "Nagdilaab nga mga magtutuo sa mga lungag nga puno sa kalayo"
+    },
+    "location": {
+      "label": "Pangunang Elemento",
+      "options": [
+        "Usa ka atabay sa Ehipto",
+        "Usa ka langob sa bukid",
+        "Mga lungag nga puno sa kalayo",
+        "Ang tiyan sa usa ka dakong isda",
+        "Usa ka nagdilaab nga sapinit"
+      ],
+      "answer": "Mga lungag nga puno sa kalayo"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Tinunglo tungod sa paglutos sa mga magtutuo",
+        "Gihatagan og gingharian",
+        "Gipatindog isip usa ka propeta",
+        "Naluwas gikan sa pagkalumos",
+        "Gitulon sa usa ka dakong isda"
+      ],
+      "answer": "Tinunglo tungod sa paglutos sa mga magtutuo"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}

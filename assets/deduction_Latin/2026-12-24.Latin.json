@@ -1,0 +1,61 @@
+{
+  "title": "Urbs Eversa Ortu Solis",
+  "intro": "Communitatem in Corano memoratam investigas, populum qui nuntium et monitionem accepit, sed tamen repudiationem prae meditatione elegit. Historiam eorum per sex indicia sequere, ab monitione generali ad momentum extremum aurorae, et detege qui fuerint.",
+  "clues": [
+    "Populus eramus ad quem nuntius missus est, et eum repudiavimus",
+    "Turpa in publico commisimus et contra ea moniti sumus.",
+    "Hospites qui ad domum nuntii nostri venerant oppugnare conati sumus.",
+    "Oculi nostri excaecati erant, tamen in repudiatione perseveravimus",
+    "Urbs nostra eversa est et pluvia lapidum in nos cecidit",
+    "Ingens flatus nos ortu solis rapuit, in domibus nostris eversos relinquens"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Populus Thamud",
+        "Populus Lut",
+        "Populus 'Ad",
+        "Populus Madyani",
+        "Populus Nuh"
+      ],
+      "answer": "Populus Lut"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "Nuntium eorum repudiantes et hospites eius oppugnare conantes",
+        "Mensam de caelo paratam petens",
+        "Postulans ut camelum e rupe emergat",
+        "Turrim aedificans ut princeps caelum spectare posset",
+        "Servatus in arca a diluvio"
+      ],
+      "answer": "Nuntium eorum repudiantes et hospites eius oppugnare conantes"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Camelus e rupe emergentis",
+        "Hortus a terra absorptus",
+        "Mensa de caelo parata",
+        "Urbs eversa lapidibus in eam pluentibus",
+        "Arca in magno diluvio fluitans"
+      ],
+      "answer": "Urbs eversa lapidibus in eam pluentibus"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "Servati sunt et mensa de caelo data est",
+        "A terra absorpti sunt",
+        "Ingens flatus eos ortu solis rapuit",
+        "Fulmine percussi sunt postquam camelam petierunt.",
+        "Vento vehementi septem noctes deleti sunt"
+      ],
+      "answer": "Ingens flatus eos ortu solis rapuit"
+    }
+  },
+  "verseRef": "15:73",
+  "arabic": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+  "verse": "So the shriek seized them at sunrise. (15:73)"
+}

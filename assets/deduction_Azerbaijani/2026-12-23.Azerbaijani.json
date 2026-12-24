@@ -1,0 +1,61 @@
+{
+  "title": "Yanan çuxurların yanında Şahidlər",
+  "intro": "Quranda təsvir edilən bir səhnəni təsəvvür edin. Bir qrup insan hazırladıqları odun ətrafında oturub imanlarından imtina etməkdən imtina edən möminlər üçün ağrılı bir sınaqın necə baş verdiyini izləyir. Bu şəxs vəhydə həmin yerdə baş verənlərə görə lənətlənir və sonrakı detallar yaxından şahid olduğu bir təqib hekayəsini ortaya qoyur.",
+  "clues": [
+    "Biz inancın əleyhinə olduğu bir diyarda yaşayan bir xalq idik.",
+    "Torpaqda çuxurlar qazdıq.",
+    "Biz o çuxurları od və yanacaqla doldurduq.",
+    "Şahid kimi odun ətrafında oturduq.",
+    "Biz imanlarından dönməyən möminlərə nə edildiyini gördük.",
+    "O möminlərə yalnız Uca və Tərifəlayiq Allaha iman gətirdikləri üçün nifrət edirdik."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Lut qövmü",
+        "Səmud xalqı",
+        "Xəndək Əshabı",
+        "Ad xalqı",
+        "Şuayb xalqı"
+      ],
+      "answer": "Xəndək Əshabı"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Quyuya atılmaq",
+        "Daşqında boğulma",
+        "Böyük bir balığın udması",
+        "Möminləri odla dolu çuxurlarda yandırmaq",
+        "Daşa çevrilmək"
+      ],
+      "answer": "Möminləri odla dolu çuxurlarda yandırmaq"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Misirdə bir quyu",
+        "Dağda bir mağara",
+        "Odla dolu çuxurlar",
+        "Böyük bir balığın qarnı",
+        "Yanan bir kol"
+      ],
+      "answer": "Odla dolu çuxurlar"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Möminləri təqib etdiyinə görə lənətlənib",
+        "Bir səltənət verildi",
+        "Peyğəmbər kimi böyüdülmüş",
+        "Boğulmaqdan xilas oldu",
+        "Böyük bir balıq tərəfindən uduldu"
+      ],
+      "answer": "Möminləri təqib etdiyinə görə lənətlənib"
+    }
+  },
+  "verseRef": "85:8",
+  "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "verse": "And they resented them not except because they believed in Allāh, the Exalted in Might, the Praiseworthy, (85:8)"
+}
