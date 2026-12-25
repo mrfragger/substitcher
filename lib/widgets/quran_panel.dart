@@ -4241,6 +4241,42 @@ class _QuranPanelState extends State<QuranPanel> {
     );
   }
 
+  /// Copies every result in [results] (not just the visible cards),
+  /// each with its source and reference, in on-screen order.
+  Future<void> _copyAllTafsir(List<Map<String, dynamic>> results) async {
+    final allText = results.map((r) {
+      final ayah = r['ayah'] as int;
+      final ref = ayah == 0 ? '${r['surah']}:intro' : '${r['surah']}:$ayah';
+      final text = (r['text'] as String).replaceAll(r'\n', '\n');
+      return '${r['source']} $ref\n$text';
+    }).join('\n\n');
+
+    await Clipboard.setData(ClipboardData(text: allText));
+    if (!mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        content: Text(
+            'Copied ${results.length} result${results.length == 1 ? '' : 's'}'),
+        duration: const Duration(seconds: 1),
+      ),
+    );
+  }
+
+  Widget _buildCopyAllButton(List<Map<String, dynamic>> results) {
+    return Align(
+      alignment: Alignment.centerRight,
+      child: TextButton.icon(
+        onPressed: () => _copyAllTafsir(results),
+        icon: const Icon(Icons.copy_all, size: 16),
+        label: const Text('Copy All', style: TextStyle(fontSize: 12)),
+        style: TextButton.styleFrom(
+          foregroundColor: Colors.tealAccent,
+          visualDensity: VisualDensity.compact,
+        ),
+      ),
+    );
+  }
+
   Widget _buildTafsirSection(BuildContext context) {
     return Container(
       margin: const EdgeInsets.fromLTRB(16, 0, 16, 4),
@@ -4538,7 +4574,8 @@ class _QuranPanelState extends State<QuranPanel> {
                   child: Text('No matches',
                       style: TextStyle(color: Colors.white38, fontSize: 12)),
                 )
-                else if (_tafsirSearchResults.isNotEmpty)
+                else if (_tafsirSearchResults.isNotEmpty) ...[
+                _buildCopyAllButton(_tafsirSearchResults),
                 Expanded(
                   child: ScrollablePositionedList.separated(
                     itemScrollController: _tafsirSearchItemScrollController,
@@ -4564,8 +4601,10 @@ class _QuranPanelState extends State<QuranPanel> {
                     },
                   ),
                 ),
+              ],
             ] else if (_tafsirResults.isNotEmpty) ...[
               const SizedBox(height: 8),
+              _buildCopyAllButton(_tafsirResults),
               Expanded(
                 child: ScrollablePositionedList.separated(
                   itemScrollController: _tafsirBrowseItemScrollController,
@@ -4830,7 +4869,8 @@ class _QuranPanelState extends State<QuranPanel> {
                     padding: EdgeInsets.zero,
                     constraints: const BoxConstraints(),
                     tooltip: 'Copy text',
-                    onPressed: () => Clipboard.setData(ClipboardData(text: text)),
+                    onPressed: () => Clipboard.setData(
+                        ClipboardData(text: text.replaceAll(r'\n', '\n'))),
                   ),
                 ],
               ),

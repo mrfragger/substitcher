@@ -1,0 +1,423 @@
+{
+  "translationConfigs": {
+    "gtxFreeAPI": {
+      "chunkSize": 5000,
+      "delayTime": 200,
+      "batchSize": 100
+    },
+    "edgeFreeAPI": {
+      "batchSize": 100
+    },
+    "google": {
+      "delayTime": 200,
+      "batchSize": 100
+    },
+    "deepl": {
+      "chunkSize": 5000,
+      "delayTime": 200,
+      "batchSize": 20
+    },
+    "deeplx": {
+      "chunkSize": 1000,
+      "delayTime": 200,
+      "batchSize": 10
+    },
+    "azure": {
+      "chunkSize": 10000,
+      "delayTime": 200,
+      "batchSize": 100
+    },
+    "qwenMt": {
+      "domains": "",
+      "model": "qwen-mt-flash",
+      "batchSize": 20
+    },
+    "translategemma": {
+      "model": "translategemma-4b-it",
+      "batchSize": 10,
+      "delayTime": 200
+    },
+    "milmmt": {
+      "model": "MiLMMT-46-4B-v1.0",
+      "batchSize": 10,
+      "delayTime": 200
+    },
+    "deepseek": {
+      "model": "deepseek-flash",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7,
+      "thinkingEffort": {}
+    },
+    "openai": {
+      "model": "gpt-6-luna",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "thinkingEffort": {}
+    },
+    "claude": {
+      "model": "claude-sonnet-5-6",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "thinkingEffort": {}
+    },
+    "gemini": {
+      "model": "gemini-helium",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "thinkingEffort": {}
+    },
+    "qwenPlatform": {
+      "model": "qwen3.8-flash",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7,
+      "thinkingEffort": {}
+    },
+    "moonshot": {
+      "model": "kimi-k3.1-pro",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "thinkingEffort": {}
+    },
+    "doubao": {
+      "model": "doubao-seed-2-1-turbo-260628",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7,
+      "thinkingEffort": {}
+    },
+    "mimo": {
+      "model": "mimo-v2.6-flash",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7,
+      "thinkingEffort": {}
+    },
+    "zhipu": {
+      "model": "glm-5.3-flash",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7,
+      "thinkingEffort": {}
+    },
+    "minimax": {
+      "model": "MiniMax-M3.1-Flash",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7,
+      "thinkingEffort": {}
+    },
+    "stepfun": {
+      "model": "step-3.5-flash",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7,
+      "thinkingEffort": {}
+    },
+    "qianfan": {
+      "model": "ernie-5.1",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7,
+      "thinkingEffort": {}
+    },
+    "mistral": {
+      "model": "mistral-small-latest",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7,
+      "thinkingEffort": {}
+    },
+    "grok": {
+      "model": "grok-4.7",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7,
+      "thinkingEffort": {}
+    },
+    "cohere": {
+      "model": "command-a-plus-05-2026",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7,
+      "thinkingEffort": {}
+    },
+    "yandex": {
+      "model": "yandexgpt-5.1",
+      "temperature": 0.7,
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50
+    },
+    "openrouter": {
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7,
+      "thinkingEffort": {}
+    },
+    "bailian": {
+      "model": "qwen3.8-flash",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7,
+      "thinkingEffort": {}
+    },
+    "tokenhub": {
+      "model": "hy4-flash",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7,
+      "thinkingEffort": {}
+    },
+    "siliconflow": {
+      "model": "deepseek-ai/DeepSeek-V4-Flash",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7,
+      "thinkingEffort": {}
+    },
+    "opencodeZen": {
+      "model": "deepseek-v4.1-flash",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7,
+      "thinkingEffort": {}
+    },
+    "opencodeGo": {
+      "model": "mimo-v2.6-flash",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7,
+      "thinkingEffort": {}
+    },
+    "groq": {
+      "model": "openai/gpt-oss-20b",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7,
+      "thinkingEffort": {}
+    },
+    "cerebras": {
+      "model": "gpt-oss-120b",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7,
+      "thinkingEffort": {}
+    },
+    "nvidia": {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "temperature": 0.7,
+      "thinkingEffort": {},
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50
+    },
+    "azureopenai": {
+      "model": "gpt-6.2-sol",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "thinkingEffort": {}
+    },
+    "llm": {
+      "model": "",
+      "temperature": 0.7,
+      "maxTokens": 0,
+      "sendSystemPrompt": true,
+      "batchSize": 10,
+      "contextBatchSize": 1,
+      "contextWindow": 30
+    },
+    "volcengine": {
+      "model": "doubao-seed-evolving",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7
+    },
+    "alibaba": {
+      "model": "qwen3.8-flash",
+      "batchSize": 20,
+      "contextBatchSize": 3,
+      "contextWindow": 50,
+      "temperature": 0.7,
+      "thinkingEffort": {}
+    }
+  },
+  "systemPrompt": "You are a professional translator. Respond only with the content, either translated or rewritten. Do not add explanations, comments, or any extra text.",
+  "userPrompt": "Please respect the original meaning, maintain the original format, and rewrite the following content in ${targetLanguage}.\n\n${content}",
+  "translationMethod": "gtxFreeAPI",
+  "sourceLanguage": "en",
+  "targetLanguage": "zh",
+  "targetLanguages": [
+    "zh",
+    "zh-hant",
+    "es",
+    "fr",
+    "de",
+    "ja",
+    "ko",
+    "hi",
+    "ar",
+    "ru",
+    "pt-br",
+    "id",
+    "vi",
+    "it",
+    "yue",
+    "pl",
+    "uk",
+    "nl",
+    "ro",
+    "el",
+    "hu",
+    "sv",
+    "cs",
+    "pt-pt",
+    "ca",
+    "sr",
+    "bg",
+    "hy",
+    "da",
+    "sq",
+    "fi",
+    "nb",
+    "sk",
+    "hr",
+    "be",
+    "scn",
+    "ka",
+    "lmo",
+    "lt",
+    "gl",
+    "bs",
+    "sl",
+    "mk",
+    "lv",
+    "et",
+    "is",
+    "mt",
+    "cy",
+    "ga",
+    "br",
+    "eu",
+    "yi",
+    "lb",
+    "oc",
+    "la",
+    "eo",
+    "tr",
+    "he",
+    "fa",
+    "ur",
+    "ps",
+    "prs",
+    "ckb",
+    "kmr",
+    "uz",
+    "kk",
+    "ky",
+    "tk",
+    "az",
+    "tg",
+    "mn",
+    "ba",
+    "tt",
+    "ug",
+    "bn",
+    "mr",
+    "te",
+    "ta",
+    "gu",
+    "kn",
+    "pa",
+    "ml",
+    "bho",
+    "mai",
+    "ne",
+    "si",
+    "as",
+    "gom",
+    "sa",
+    "dv",
+    "or",
+    "th",
+    "lo",
+    "my",
+    "km",
+    "ms",
+    "fil",
+    "jv",
+    "su",
+    "ace",
+    "pag",
+    "pam",
+    "ceb",
+    "sw",
+    "ha",
+    "am",
+    "ig",
+    "wo",
+    "xh",
+    "zu",
+    "af",
+    "om",
+    "st",
+    "tn",
+    "ts",
+    "mg",
+    "ln",
+    "aa",
+    "ff",
+    "rw",
+    "lg",
+    "rn",
+    "sn",
+    "so",
+    "tw",
+    "yo",
+    "ht",
+    "qu",
+    "ay",
+    "gn",
+    "mi"
+  ],
+  "multiLanguageMode": true,
+  "llmPresets": [],
+  "promptPresets": [],
+  "activePromptPresetId": "",
+  "glossaryPresets": [],
+  "activeGlossaryPresetId": "",
+  "glossaryEnabled": false,
+  "retryCount": 3,
+  "requestTimeoutSec": 180,
+  "removeChars": "",
+  "kind": "shareable",
+  "exportDate": "2026-12-24T19:47:53.965Z",
+  "version": "1.0"
+}

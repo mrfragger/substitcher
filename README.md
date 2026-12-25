@@ -421,7 +421,7 @@ try Pause mode 2s, Hide Chapter Title, Shuffle
 - Save Animated svg which each second reveals the 5 color groups, holds 3s, then each 3s shows next favorite palette then back to 1st favorite then stops. 
 - Lazy load them on html..  Specify height and width to get lazy load ot work.
 
-## Quran Juz Video Capture (macOS)
+### Quran Juz Video Capture (macOS)
 
 SubStitcher can record Quran Juz videos on its own, one file per Juz, and then compress them in a batch. It records the app window as you see it, so subtitle fonts, colours and placement look exactly as they do on screen.
 

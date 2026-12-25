@@ -1715,7 +1715,7 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
                 child: const Text('Split vtt cues'),
               ),
               Tooltip(
-                message: 'Automatically splits vtt cues for 85 translations for the\n '
+                message: 'Automatically splits vtt cues for 88 translations for the\n '
                     'current Quran verse by verse audiobook, may overwrite existing vtt',
                 waitDuration: const Duration(milliseconds: 400),
                 preferBelow: false,
