@@ -1,0 +1,61 @@
+{
+  "title": "Vládca, ktorý počul údolie hovoriť",
+  "intro": "Chystáte sa stretnúť postavu z Koránu, ktorej príbeh spája rozsiahle kráľovstvo, slabý hlas v údolí a znamenie, ktoré sa vyjasní až po smrti. Sledujte indície od najvšeobecnejších náznakov až po najkonkrétnejšie detaily a skúste pomenovať tohto Alahovho služobníka skôr, ako vám posledná indícia odhalí odpoveď.",
+  "clues": [
+    "Alah mi dal múdrosť a kráľovstvo a súdil som medzi ľuďmi.",
+    "Prosil som Alaha o kráľovstvo, ktoré by po mne nepatrilo nikomu",
+    "Armáda džinov, mužov a vtákov bola pre mňa zhromaždená",
+    "Počul som malé stvorenie v údolí, ktoré varovalo svojich obyvateľov pred mojou blížiacou sa armádou.",
+    "Usmial som sa nad tým, čo som počul, a modlil som sa, aby som bol vďačný za Alahove požehnania a konal spravodlivé skutky.",
+    "Po mojej smrti džinovia pokračovali vo svojej práci, až kým mi nejaký tvor zo zeme nezjedol palicu a ja som nespadol, takže o mojej smrti vedeli až vtedy."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Prorok Dawud",
+        "Prorok Júsuf",
+        "Prorok Músa",
+        "Prorok Sulajmán",
+        "Prorok Harun"
+      ],
+      "answer": "Prorok Sulajmán"
+    },
+    "trial": {
+      "label": "Skúšobná verzia/udalosť",
+      "options": [
+        "Dostal múdrosť a kráľovstvo a požiadal o kráľovstvo, aké sa nepodobá žiadnemu inému potom.",
+        "Hodený do studne bratmi a neskôr prepustený z väzenia v Egypte",
+        "Postavil koráb a povolal ľudí na palubu pred veľkou potopou",
+        "Po odchode v hneve ho prehltla veľká ryba.",
+        "Rozostúpilo more pre ľudí utekajúcich pred tyranom"
+      ],
+      "answer": "Dostal múdrosť a kráľovstvo a požiadal o kráľovstvo, aké sa nepodobá žiadnemu inému potom."
+    },
+    "location": {
+      "label": "Kľúčový prvok",
+      "options": [
+        "Horiaci ker na strane posvätného údolia",
+        "Jaskyňa, kde spáči zostávali roky",
+        "Studňa v Egypte, kde sa našiel kabát",
+        "Armáda džinov, mužov a vtákov sa pre mňa zhromaždila",
+        "Veľká archa postavená ďaleko od mora"
+      ],
+      "answer": "Armáda džinov, mužov a vtákov sa pre mňa zhromaždila"
+    },
+    "outcome": {
+      "label": "Výsledok",
+      "options": [
+        "Bol som vzatý k Alahovi po tom, čo mi bolo dané evanjelium",
+        "Bol som zachránený pred ohňom, ktorý sa stal chladným a pokojným",
+        "Dostal som syna menovaného v Knihe po radostnej zvesti",
+        "Džini pokračovali v práci aj po mojej smrti, až kým mi nejaký tvor nezjedol palicu a ja som nespadol.",
+        "Bol som povýšený na vysoké miesto a dostal som kráľovstvo v Egypte"
+      ],
+      "answer": "Džini pokračovali v práci aj po mojej smrti, až kým mi nejaký tvor nezjedol palicu a ja som nespadol."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

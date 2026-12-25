@@ -1,0 +1,61 @@
+{
+  "title": "Vodiyning gapini eshitgan hukmdor",
+  "intro": "Siz Qur'ondagi bir shaxs bilan uchrashmoqchisiz, uning hikoyasi ulkan saltanatni, vodiydagi kichkina ovozni va o'limdan keyingina aniq bo'lgan belgini birlashtiradi. Eng keng ko'lamli ishoralardan tortib, eng aniq tafsilotlargacha bo'lgan ishoralarga amal qiling va oxirgi ishora javobni ochib berishdan oldin bu Allohning bandasining ismini aytishga harakat qiling.",
+  "clues": [
+    "Menga Alloh tomonidan hikmat va saltanat berildi va men odamlar orasida hukm chiqardim.",
+    "Men Allohdan mendan keyin hech kimga tegishli bo'lmaydigan bir podshohlik so'radim",
+    "Men uchun jinlar, odamlar va qushlardan iborat qo'shin to'plandi.",
+    "Vodiydagi kichik bir jonzot o'z xalqini yaqinlashib kelayotgan qo'shinim haqida ogohlantirayotganini eshitdim",
+    "Eshitganlarimga tabassum qildim va Allohning ne'matlariga shukr qilish va solih amallar qilish uchun ibodat qildim.",
+    "Men o'lganimdan keyin jinlar o'z ishlarini davom ettirdilar, toki yer yuzidagi bir jonzot tayog'imni yeb qo'yguncha va men yiqilgunimcha, ular mening o'limim haqida faqat o'shanda bilishdi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Payg'ambar Dovud",
+        "Yusuf payg'ambar",
+        "Muso payg'ambar",
+        "Payg'ambar Sulaymon",
+        "Horun payg'ambar"
+      ],
+      "answer": "Payg'ambar Sulaymon"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Donolik va shohlik berdi va undan keyingisiga o'xshamagan shohlikni so'radi",
+        "Misrda aka-ukalar tomonidan quduqqa tashlangan va keyinchalik qamoqdan ozod qilingan",
+        "Buyuk to'fondan oldin kema qurdi va odamlarni kemaga chaqirdi",
+        "G'azab bilan ketganidan keyin katta baliq tomonidan yutib yuborildi",
+        "Zolimdan qochayotgan xalq uchun dengizni ikkiga bo'ldi"
+      ],
+      "answer": "Donolik va shohlik berdi va undan keyingisiga o'xshamagan shohlikni so'radi"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Muqaddas vodiy tomonidagi yonayotgan buta",
+        "Yillar davomida uxlab yotganlar qolib ketgan g'or",
+        "Misrda palto topilgan quduq",
+        "Men uchun jinlar, odamlar va qushlardan iborat qo'shin saf tortdi.",
+        "Dengizdan uzoqda qurilgan ulkan kema"
+      ],
+      "answer": "Men uchun jinlar, odamlar va qushlardan iborat qo'shin saf tortdi."
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Menga Xushxabar berilgandan keyin Allohga ko'tarildim.",
+        "Men salqin va osoyishta qilingan olovdan qutqarildim",
+        "Menga Kitobda xushxabar bilan nomlangan o'g'il berildi.",
+        "Jinlar o'limimdan keyin ham ishlashda davom etdi, toki bir jonzot tayog'imni yeb qo'yguncha va men yiqilgunimcha",
+        "Menga yuksak martaba ko'tarildi va Misrda shohlik berildi."
+      ],
+      "answer": "Jinlar o'limimdan keyin ham ishlashda davom etdi, toki bir jonzot tayog'imni yeb qo'yguncha va men yiqilgunimcha"
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

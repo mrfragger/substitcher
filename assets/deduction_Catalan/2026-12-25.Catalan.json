@@ -1,0 +1,61 @@
+{
+  "title": "El governant que va sentir parlar la vall",
+  "intro": "Estàs a punt de conèixer una figura de l'Alcorà, la història de la qual uneix un vast regne, una petita veu en una vall i un signe que només es va fer evident després de la mort. Segueix les pistes, des dels indicis més generals fins als detalls més específics, i intenta anomenar aquest servent d'Al·là abans que la pista final reveli la resposta.",
+  "clues": [
+    "Al·là em va donar saviesa i un regne, i vaig jutjar entre la gent",
+    "Vaig demanar a Al·là un regne que no pertanyés a ningú després de mi",
+    "Un exèrcit de djins, homes i ocells va ser reunit per a mi",
+    "Vaig sentir una petita criatura en una vall advertir a la seva gent sobre el meu exèrcit que s'acostava",
+    "Vaig somriure al que vaig sentir i vaig pregar per estar agraït per les benediccions d'Al·là i per fer bones obres.",
+    "Després de la meva mort, els djinn van continuar la seva feina fins que una criatura de la terra es va menjar el meu bastó i vaig caure, així que només llavors van saber de la meva mort."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui sóc jo?",
+      "options": [
+        "Profeta Dawud",
+        "Profeta Iússuf",
+        "Profeta Musa",
+        "Profeta Sulaiman",
+        "Profeta Harun"
+      ],
+      "answer": "Profeta Sulaiman"
+    },
+    "trial": {
+      "label": "Prova/Esdeveniment",
+      "options": [
+        "Va concedir saviesa i un regne i va demanar un regne com cap altre després",
+        "Llançat a un pou pels seus germans i més tard alliberat de la presó d'Egipte",
+        "Va construir una arca i va cridar la gent a bord abans d'un gran diluvi",
+        "Va ser engolit per un gran peix després de marxar enfadat",
+        "Va obrir el mar per un poble que fugia d'un tirà"
+      ],
+      "answer": "Va concedir saviesa i un regne i va demanar un regne com cap altre després"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Un arbust ardent al costat d'una vall sagrada",
+        "Una cova on els dorments romanien durant anys",
+        "Un pou a Egipte on es va trobar un abric",
+        "Un exèrcit de djins, homes i ocells reunits per a mi",
+        "Una gran arca construïda lluny del mar"
+      ],
+      "answer": "Un exèrcit de djins, homes i ocells reunits per a mi"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Vaig ser endut a Al·là després de rebre l'Evangeli",
+        "Em van salvar d'un foc que es va fer fresc i pacífic",
+        "Em van donar un fill que porta el nom del Llibre després d'una bona nova",
+        "El djinn va continuar treballant després de la meva mort fins que una criatura es va menjar el meu bastó i vaig caure",
+        "Vaig ser elevat a un lloc elevat i vaig tenir un regne a Egipte"
+      ],
+      "answer": "El djinn va continuar treballant després de la meva mort fins que una criatura es va menjar el meu bastó i vaig caure"
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

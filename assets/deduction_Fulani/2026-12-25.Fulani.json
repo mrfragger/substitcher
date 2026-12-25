@@ -1,0 +1,61 @@
+{
+  "title": "Laamiiɗo Nanɗo Falnde Haali",
+  "intro": "Aɗa jogori hawrude e limre ummoraade e Quraan nde daartol mum hawri e laamu mawngu, daande tokosere e nder falnde, e maande laaɓtunde tan ko caggal maayde. Rewta heen nate gila e nate ɓurɗe yaajde haa e nate ɓurɗe laaɓtude, eto-ɗaa innde oo maccuɗo Alla hade nate cakkitiiɗe ɗee feeñninde jaabawol ngol.",
+  "clues": [
+    "Ko Alla hokkaa-mi hakkille e laamu, mi ñaawi hakkunde yim6e",
+    "Mi ñaagiima Alla laamu ngu wontaa caggal am",
+    "Konu jinneeji, worɓe e colli ina njuɓɓinaa e am",
+    "Mi nanii tagoore tokosere e nder falnde ina jeertina yimɓe mum konu am ina ɓadii",
+    "Mi 6uucciima e ko nan-mi, mi 6uucciima yoo mi yettu barke Alla e wacfde golle peewcfe",
+    "Caggal maayde am, jinneeji ɗii njokki golle mum en haa tagoore leydi ñaami sawru am, mi yani, ko ɗuum waɗi ɓe nganndi maayde am tan ko ndeen"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hol ko ngonmi?",
+      "options": [
+        "Annabi Daawuuda",
+        "Annabi Yuusuf",
+        "Annabi Muusaa",
+        "Annabi Sileymaani",
+        "Annabi Haruna"
+      ],
+      "answer": "Annabi Sileymaani"
+    },
+    "trial": {
+      "label": "Ñaawoore/Kewu",
+      "options": [
+        "Hokkaama hakkille e laamu e naamnaade laamu ngu nanndaani e caggal mum",
+        "Banndiraaɓe mberli ɗum e nder ɓunndu, caggal ɗuum o yaltinaa e kasoo to leydi Ejipt",
+        "Mahi laana, noddi yimɓe e nder laana ko adii ilam mawɗam",
+        "Waɗii liɗɗi mawɗi caggal nde yalti e tikkere",
+        "Feccii maayo ngam leñol dognoowo tooñannge"
+      ],
+      "answer": "Hokkaama hakkille e laamu e naamnaade laamu ngu nanndaani e caggal mum"
+    },
+    "location": {
+      "label": "Elemen keyɗo",
+      "options": [
+        "Buubi ɓuuɓɗi e bannge falnde ceniinde",
+        "Ngaska ɗo ɗaaniiɓe keddii duuɓi",
+        "Ɓunndu to Misra ɗo koɗol tawaa",
+        "Konu jinneeji, worɓe e colli marsandi ngam am",
+        "Laana mawka mahiraa ko woɗɗi maayo"
+      ],
+      "answer": "Konu jinneeji, worɓe e colli marsandi ngam am"
+    },
+    "outcome": {
+      "label": "Keeɓal",
+      "options": [
+        "Mi ɓamtaama to Allah caggal nde ndokkaa-mi Linjiila",
+        "Mi hisnaama e yiite waɗaaɗo cooyɗo e jam",
+        "Mi hokkaama ɓiɗɗo gorko inniraaɗo e nder Deftere nde caggal kabaaru belɗo",
+        "Jinne oo ina golloo caggal maayde am haa tagoore ñaami sawru am, mi yani",
+        "Mi umminaama e nokku toowɗo, mi rokkaama laamu to Misra"
+      ],
+      "answer": "Jinne oo ina golloo caggal maayde am haa tagoore ñaami sawru am, mi yani"
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

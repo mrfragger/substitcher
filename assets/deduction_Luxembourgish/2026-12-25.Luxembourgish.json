@@ -1,0 +1,61 @@
+{
+  "title": "Den Herrscher, deen d'Dall schwätzen héieren huet",
+  "intro": "Dir wäert eng Figur aus dem Koran begéinen, där hir Geschicht e grousst Kinnekräich, eng kleng Stëmm an engem Dall an en Zeechen verbënnt, dat eréischt nom Doud kloer gouf. Follegt den Hiweiser vun de breetste Hiweiser bis zum spezifeschsten Detail, a probéiert dësen Dénger vun Allah ze nennen, ier de leschte Hiweis d'Äntwert verréit.",
+  "clues": [
+    "Mir gouf Wäisheet an e Kinnekräich vun Allah ginn, an ech hunn ënner de Leit geriicht",
+    "Ech hunn Allah ëm e Kinnekräich gefrot, dat no mir kengem gehéiert",
+    "Eng Arméi vu Djinn, Männer a Vigel gouf fir mech mobiliséiert",
+    "Ech hunn e klengt Wiesen an engem Dall héieren, dat seng Leit viru menger ukommender Arméi warnt",
+    "Ech hunn iwwer dat gelächelt, wat ech héieren hunn, a gebiet, fir dankbar fir Allahs Segen ze sinn a gerecht Doten ze maachen.",
+    "No mengem Doud hunn d'Djinn hir Aarbecht weidergefouert, bis eng Kreatur vun der Äerd mäi Staff giess huet an ech gefall sinn, sou datt si eréischt dunn vu mengem Doud woussten."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "Prophet Dawud",
+        "Prophet Yusuf",
+        "Prophet Musa",
+        "Prophet Sulaiman",
+        "Prophet Harun"
+      ],
+      "answer": "Prophet Sulaiman"
+    },
+    "trial": {
+      "label": "Prozess/Evenement",
+      "options": [
+        "Wäisheet an e Kinnekräich geschenkt a gefrot fir e Kinnekräich wéi keen anert duerno",
+        "Vun de Bridder an e Brunn gehäit a spéider aus dem Prisong an Ägypten befreit",
+        "Huet eng Ark gebaut a Leit u Bord geruff virun enger grousser Iwwerschwemmung",
+        "Gouf vun engem grousse Fësch verschléckt nodeems hien a Roserei fortgaangen ass",
+        "Huet d'Mier gespléckt fir e Vollek, dat virun engem Tyrann geflücht ass"
+      ],
+      "answer": "Wäisheet an e Kinnekräich geschenkt a gefrot fir e Kinnekräich wéi keen anert duerno"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "E brennende Busch op enger helleger Dallsäit",
+        "Eng Höhl, wou Schléifer Joer laang bliwwe sinn",
+        "E Brunn an Ägypten, wou e Mantel fonnt gouf",
+        "Eng Arméi vu Djinn, Männer a Vigel huet sech fir mech mobiliséiert",
+        "Eng grouss Ark wäit vum Mier gebaut"
+      ],
+      "answer": "Eng Arméi vu Djinn, Männer a Vigel huet sech fir mech mobiliséiert"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Ech gouf zu Allah opgeholl, nodeems ech d'Evangelium kritt hunn",
+        "Ech gouf virun engem Feier gerett, dat kill a friddlech gemaach gouf",
+        "Ech krut e Jong, deen am Buch genannt gouf, no enger gudder Noriicht",
+        "Den Djinn huet no mengem Doud weider geschafft, bis eng Kreatur mäi Staff giess huet an ech gefall sinn.",
+        "Ech gouf op eng héich Plaz erhuewen a krut e Kinnekräich an Ägypten"
+      ],
+      "answer": "Den Djinn huet no mengem Doud weider geschafft, bis eng Kreatur mäi Staff giess huet an ech gefall sinn."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

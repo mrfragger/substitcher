@@ -1,0 +1,61 @@
+{
+  "title": "Sarkin da ya ji Kwarin yana magana",
+  "intro": "Za ka haɗu da wani mutum daga Alƙur'ani wanda labarinsa ya haɗu da wata babbar masarauta, wata ƙaramar murya a cikin kwari, da kuma wata alama da ta bayyana bayan mutuwa. Bi alamun daga mafi faɗi na nuni zuwa mafi takamaiman bayani, sannan ka yi ƙoƙarin faɗin sunan wannan bawan Allah kafin alamar ƙarshe ta bayyana amsar.",
+  "clues": [
+    "Allah ya ba ni hikima da mulki, kuma na yi hukunci a tsakanin mutane",
+    "Na roƙi Allah mulki wanda ba zai zama na kowa ba bayana",
+    "An shirya rundunar aljanu, mutane, da tsuntsaye domin ni.",
+    "Na ji wata ƙaramar halitta a cikin wani kwari tana yi wa mutanenta gargaɗi game da rundunar da ke gabatowa",
+    "Na yi murmushi da abin da na ji, na kuma yi addu'ar godiya ga ni'imomin Allah da kuma yin ayyukan alheri.",
+    "Bayan mutuwata, aljanu suka ci gaba da aikinsu har sai da wani halitta daga cikin ƙasa ya ci sandata, na faɗi, don haka suka san mutuwata kawai a lokacin."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wanene Ni?",
+      "options": [
+        "Annabi Dawuda",
+        "Annabi Yusufu",
+        "Annabi Musa",
+        "Annabi Sulaiman",
+        "Annabi Haruna"
+      ],
+      "answer": "Annabi Sulaiman"
+    },
+    "trial": {
+      "label": "Gwaji/Taron",
+      "options": [
+        "Ba da hikima da mulki kuma ya nemi mulki ba kamar kowane bayan haka ba",
+        "'Yan'uwa sun jefa shi cikin rijiya, daga baya aka sake shi daga gidan yari a Masar",
+        "Gina jirgi ya kuma kira mutane kafin babban ambaliyar ruwa ya faru",
+        "Babban kifi ya haɗiye shi bayan ya tafi cikin fushi",
+        "Ya raba teku ga mutanen da ke guje wa azzalumi"
+      ],
+      "answer": "Ba da hikima da mulki kuma ya nemi mulki ba kamar kowane bayan haka ba"
+    },
+    "location": {
+      "label": "Babban Sinadari",
+      "options": [
+        "Daji mai ƙonewa a gefen kwarin alfarma",
+        "Kogo inda masu barci suka kasance tsawon shekaru",
+        "Rijiya a Masar inda aka sami wani abu mai kama da kwalta",
+        "Rundunar aljanu, mutane, da tsuntsaye sun taru a wurina",
+        "Babban jirgi da aka gina nesa da teku"
+      ],
+      "answer": "Rundunar aljanu, mutane, da tsuntsaye sun taru a wurina"
+    },
+    "outcome": {
+      "label": "Sakamako",
+      "options": [
+        "An ɗauke ni zuwa ga Allah bayan an ba ni Linjila",
+        "An cece ni daga wuta wadda aka sanya ta mai sanyi da kwanciyar hankali",
+        "An ba ni ɗa mai suna a cikin Littafi bayan an yi mini bushara mai daɗi",
+        "Aljani ya ci gaba da aiki bayan mutuwata har sai da wata halitta ta cinye sandar da na ke, ni kuma na faɗi.",
+        "An ɗaga ni zuwa wani babban matsayi kuma aka ba ni mulki a Masar"
+      ],
+      "answer": "Aljani ya ci gaba da aiki bayan mutuwata har sai da wata halitta ta cinye sandar da na ke, ni kuma na faɗi."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

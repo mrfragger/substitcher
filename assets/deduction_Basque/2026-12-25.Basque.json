@@ -1,0 +1,61 @@
+{
+  "title": "Haranaren Hitza Entzun Zuen Agintaria",
+  "intro": "Koraneko pertsonaia bat ezagutzear zaude, zeinaren istorioak erreinu zabal bat, haran bateko ahots txiki bat eta heriotzaren ondoren bakarrik argitzen den seinale bat lotzen dituen. Jarraitu pistak, pista zabalenetatik hasi eta xehetasun zehatzenetaraino, eta saiatu Alaren zerbitzari honen izena aurkitzen azken pistak erantzuna agerian utzi aurretik.",
+  "clues": [
+    "Jainkoak jakinduria eta erreinua eman zizkidan, eta jendearen artean epaitu nuen",
+    "Nire ondoren inori ere ez dagokion erreinua eskatu nion Alairi.",
+    "Jinn, gizon eta hegazti armada bat bildu zen niretzat",
+    "Haran bateko izaki txiki batek bere jendeari nire armada hurbiltzen ari zela ohartarazi zidan",
+    "Entzun nuenarekin irribarre egin nuen eta Alaren bedeinkapenengatik esker onekoa izateko eta ekintza zuzenak egiteko otoitz egin nuen.",
+    "Nire heriotzaren ondoren, jinn-ek beren lana jarraitu zuten lurreko izaki batek nire makila jan eta erori nintzen arte, beraz, orduan bakarrik jakin zuten nire heriotzaren berri."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Dawud profeta",
+        "Yusuf profeta",
+        "Musa profeta",
+        "Sulaiman profeta",
+        "Harun profeta"
+      ],
+      "answer": "Sulaiman profeta"
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Jakinduria eta erreinua eman zizkion eta ondoren beste inon ez bezalako erreinua eskatu zuen",
+        "Anaiek putzu batera bota zuten eta geroago Egiptoko espetxetik askatu zuten",
+        "Uholde handi baten aurretik, arka bat eraiki eta jendea ontzira deitu zuen",
+        "Haserre alde egin ondoren arrain handi batek irentsi zuen",
+        "Itsasoa zatitu zuen tirano batetik ihesi zihoan herri batentzat"
+      ],
+      "answer": "Jakinduria eta erreinua eman zizkion eta ondoren beste inon ez bezalako erreinua eskatu zuen"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Sasi erretzen ari den sastraka bat haran sakratu baten aldean",
+        "Urteetan lotan zeuden kobazulo bat",
+        "Egiptoko putzu batean beroki bat aurkitu zen",
+        "Jinn, gizon eta hegazti armada bat niretzat bildu zen",
+        "Itsasotik urrun eraikitako arka handi bat"
+      ],
+      "answer": "Jinn, gizon eta hegazti armada bat niretzat bildu zen"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Ebanjelioa eman ondoren, Ala-rengana eraman ninduten",
+        "Su fresko eta baketsu batetik salbatu ninduten",
+        "Berri on baten ondoren, Liburuan izendatutako seme bat eman zidaten",
+        "Jinn-ak lanean jarraitu zuen nire heriotzaren ondoren, harik eta izaki batek nire makila jan eta erori nintzen arte.",
+        "Goi mailako toki batera igo ninduten eta Egiptoko erreinua eman zidaten"
+      ],
+      "answer": "Jinn-ak lanean jarraitu zuen nire heriotzaren ondoren, harik eta izaki batek nire makila jan eta erori nintzen arte."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

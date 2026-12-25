@@ -1,0 +1,61 @@
+{
+  "title": "Der Herrscher, der das Tal sprechen hörte",
+  "intro": "Du wirst nun einer Gestalt aus dem Koran begegnen, deren Geschichte ein riesiges Königreich, eine leise Stimme im Tal und ein Zeichen, das sich erst nach dem Tod offenbarte, miteinander verbindet. Folge den Hinweisen, von den allgemeinsten Andeutungen bis hin zu den kleinsten Details, und versuche, diesen Diener Allahs zu benennen, bevor der letzte Hinweis die Antwort preisgibt.",
+  "clues": [
+    "Ich erhielt von Allah Weisheit und ein Königreich, und ich richtete unter den Menschen.",
+    "Ich bat Allah um ein Königreich, das nach mir niemandem mehr gehören würde.",
+    "Für mich wurde ein Heer aus Dschinn, Menschen und Vögeln aufgestellt.",
+    "Ich hörte ein kleines Wesen in einem Tal seine Artgenossen vor meiner herannahenden Armee warnen.",
+    "Ich lächelte über das Gehörte und betete darum, für Allahs Segen dankbar zu sein und rechtschaffene Taten zu vollbringen.",
+    "Nach meinem Tod setzten die Dschinn ihr Werk fort, bis ein Erdenwesen meinen Stab fraß und ich stürzte; daher erfuhren sie erst dann von meinem Tod."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Prophet Dawud",
+        "Prophet Yusuf",
+        "Prophet Musa",
+        "Prophet Sulaiman",
+        "Prophet Harun"
+      ],
+      "answer": "Prophet Sulaiman"
+    },
+    "trial": {
+      "label": "Prozess/Veranstaltung",
+      "options": [
+        "Ihm wurde Weisheit und ein Königreich gewährt, und er bat um ein Königreich, das anders war als alle anderen.",
+        "Von seinen Brüdern in einen Brunnen geworfen und später aus einem Gefängnis in Ägypten befreit.",
+        "Er baute eine Arche und rief die Menschen an Bord, bevor eine große Flut kam.",
+        "Wurde von einem großen Fisch verschluckt, nachdem er im Zorn weggegangen war.",
+        "Er teilte das Meer für ein Volk, das vor einem Tyrannen floh."
+      ],
+      "answer": "Ihm wurde Weisheit und ein Königreich gewährt, und er bat um ein Königreich, das anders war als alle anderen."
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Ein brennender Busch an einem heiligen Talhang",
+        "Eine Höhle, in der Schläfer jahrelang verweilten.",
+        "Ein Brunnen in Ägypten, in dem ein Mantel gefunden wurde",
+        "Ein Heer aus Dschinn, Menschen und Vögeln, das sich für mich aufgestellt hat",
+        "Eine große Arche, weit entfernt vom Meer gebaut"
+      ],
+      "answer": "Ein Heer aus Dschinn, Menschen und Vögeln, das sich für mich aufgestellt hat"
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Nachdem mir das Evangelium verkündet worden war, wurde ich zu Allah emporgehoben.",
+        "Ich wurde aus einem Feuer gerettet, das gelöscht und friedlich geworden war.",
+        "Mir wurde ein Sohn geschenkt, dessen Name im Buch steht, nachdem ich eine frohe Botschaft erhalten hatte.",
+        "Der Dschinn arbeitete auch nach meinem Tod weiter, bis ein Wesen meinen Stab fraß und ich stürzte.",
+        "Ich wurde in eine hohe Stellung erhoben und mir wurde ein Königreich in Ägypten gegeben."
+      ],
+      "answer": "Der Dschinn arbeitete auch nach meinem Tod weiter, bis ein Wesen meinen Stab fraß und ich stürzte."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

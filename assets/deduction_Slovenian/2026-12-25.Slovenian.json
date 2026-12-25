@@ -1,0 +1,61 @@
+{
+  "title": "Vladar, ki je slišal govoriti dolino",
+  "intro": "Spoznali boste osebnost iz Korana, katere zgodba povezuje ogromno kraljestvo, tih glas v dolini in znamenje, ki je postalo jasno šele po smrti. Sledite namigom od najsplošnejših namigov do najbolj specifičnih podrobnosti in poskusite poimenovati tega Alahovega služabnika, preden vam zadnji namig razkrije odgovor.",
+  "clues": [
+    "Alah mi je dal modrost in kraljestvo in sodil sem med ljudmi.",
+    "Prosil sem Alaha za kraljestvo, ki ne bi pripadalo nikomur po meni",
+    "Zame je bila zbrana vojska džinov, ljudi in ptic",
+    "Slišal sem majhno bitje v dolini, ki je opozarjalo svoje ljudi na mojo bližajočo se vojsko.",
+    "Nasmehnil sem se ob slišanem in molil, da bi bil hvaležen za Alahove blagoslove in da bi opravljal dobra dela.",
+    "Po moji smrti so džini nadaljevali svoje delo, dokler mi ni neko zemeljsko bitje pojedlo palice in sem padel, zato so za mojo smrt izvedeli šele takrat."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Prerok Davud",
+        "Prerok Jusuf",
+        "Prerok Musa",
+        "Prerok Sulejman",
+        "Prerok Harun"
+      ],
+      "answer": "Prerok Sulejman"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "Podeljena modrost in kraljestvo ter prosil za kraljestvo, kakršnega še ni bilo",
+        "Bratje so ga vrgli v vodnjak, kasneje pa so ga izpustili iz zapora v Egiptu.",
+        "Pred veliko poplavo je zgradil barko in nanjo poklical ljudi",
+        "Po jezi, ko je odšel, ga je pogoltnila velika riba.",
+        "Razprl je morje za ljudstvo, ki je bežalo pred tiraninom"
+      ],
+      "answer": "Podeljena modrost in kraljestvo ter prosil za kraljestvo, kakršnega še ni bilo"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Goreči grm na strani svete doline",
+        "Jama, kjer so spalci ostajali leta",
+        "Vodnjak v Egiptu, kjer so našli plašč",
+        "Vojska džinov, ljudi in ptic se je zbrala zame",
+        "Velika barka, zgrajena daleč od morja"
+      ],
+      "answer": "Vojska džinov, ljudi in ptic se je zbrala zame"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Po tem, ko sem prejel evangelij, sem bil dvignjen k Alahu.",
+        "Rešen sem bil pred ognjem, ki je postal hladen in miren",
+        "Po veseli novici sem dobil sina, imenovanega v Knjigi",
+        "Džini so po moji smrti še naprej delovali, dokler mi neko bitje ni pojedlo palice in sem padel.",
+        "Povzdignili so me na visok položaj in mi dali kraljestvo v Egiptu"
+      ],
+      "answer": "Džini so po moji smrti še naprej delovali, dokler mi neko bitje ni pojedlo palice in sem padel."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Mtawala Aliyesikia Bonde Likizungumza",
+  "intro": "Unakaribia kukutana na mtu kutoka Quran ambaye hadithi yake inaungana na ufalme mkubwa, sauti ndogo katika bonde, na ishara ambayo ilionekana wazi baada ya kifo. Fuata vidokezo kuanzia vidokezo vipana zaidi hadi maelezo mahususi zaidi, na jaribu kumtaja mtumishi huyu wa Mwenyezi Mungu kabla ya kidokezo cha mwisho kufichua jibu.",
+  "clues": [
+    "Nilipewa hekima na ufalme na Mwenyezi Mungu, na nikahukumu miongoni mwa watu",
+    "Nilimuomba Mwenyezi Mungu ufalme ambao hautakuwa wa yeyote baada yangu",
+    "Jeshi la majini, wanadamu, na ndege liliandaliwa kwa ajili yangu",
+    "Nilisikia kiumbe mdogo katika bonde akiwaonya watu wake kuhusu jeshi langu linalokaribia",
+    "Nilitabasamu kwa kile nilichosikia na kuomba ili nishukuru baraka za Mwenyezi Mungu na kutenda matendo mema.",
+    "Baada ya kifo changu, majini waliendelea na kazi yao hadi kiumbe wa ardhini alipokula fimbo yangu nami nikaanguka, kwa hivyo walijua tu kifo changu wakati huo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Nabii Daudi",
+        "Nabii Yusufu",
+        "Nabii Musa",
+        "Nabii Suleiman",
+        "Nabii Harun"
+      ],
+      "answer": "Nabii Suleiman"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Akapewa hekima na ufalme na akaomba ufalme usio na mfano wowote baada ya hapo.",
+        "Alitupwa kisimani na ndugu na baadaye akaachiliwa kutoka gerezani nchini Misri",
+        "Alijenga safina na kuwaita watu ndani kabla ya gharika kubwa",
+        "Alimezwa na samaki mkubwa baada ya kuondoka kwa hasira",
+        "Aligawanya bahari kwa ajili ya watu wanaomkimbia mtawala wa kiimla"
+      ],
+      "answer": "Akapewa hekima na ufalme na akaomba ufalme usio na mfano wowote baada ya hapo."
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Kichaka kinachowaka moto upande wa bonde takatifu",
+        "Pango ambalo walalaji walibaki kwa miaka mingi",
+        "Kisima huko Misri ambapo koti lilipatikana",
+        "Jeshi la majini, wanadamu, na ndege lilikusanyika kwa ajili yangu",
+        "Safina kubwa iliyojengwa mbali na bahari"
+      ],
+      "answer": "Jeshi la majini, wanadamu, na ndege lilikusanyika kwa ajili yangu"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Nilichukuliwa juu kwa Mwenyezi Mungu baada ya kupewa Injili",
+        "Niliokolewa kutoka kwa moto uliokuwa baridi na wa amani",
+        "Nilipewa mtoto wa kiume aliyetajwa katika Kitabu baada ya habari njema.",
+        "Jini liliendelea kufanya kazi baada ya kifo changu hadi kiumbe kilipokula fimbo yangu nami nikaanguka",
+        "Nililelewa mahali pa juu na kupewa ufalme huko Misri"
+      ],
+      "answer": "Jini liliendelea kufanya kazi baada ya kifo changu hadi kiumbe kilipokula fimbo yangu nami nikaanguka"
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Il-Ħakkiem li Sema’ l-Wied Jitkellem",
+  "intro": "Se tiltaqa' ma' figura mill-Koran li l-istorja tagħha tgħaqqad saltna vasta, leħen ċkejken f'wied, u sinjal li sar ċar biss wara l-mewt. Segwi l-ħjiel mill-aktar ħjiel ġenerali sal-aktar dettall speċifiku, u pprova semmi dan il-qaddej ta' Alla qabel ma l-ħjiel finali jiżvela t-tweġiba.",
+  "clues": [
+    "Alla tani l-għerf u s-saltna, u ġġudikajt fost in-nies",
+    "Tlabt lil Alla għal saltna li ma tappartjeni lil ħadd warajja",
+    "Armata ta’ jinn, irġiel, u għasafar ġiet imqajma għalija",
+    "Smajt kreatura żgħira f'wied twissi lin-nies tagħha dwar l-armata tiegħi li ġejja",
+    "Tbissemt għal dak li smajt u tlabt biex inkun grat għall-barkiet ta’ Alla u biex nagħmel għemejjel tajbin.",
+    "Wara mewti, il-ġinn komplew xogħolhom sakemm kreatura tad-dinja kielet il-bastun tiegħi u waqajt, għalhekk kienu jafu bil-mewt tiegħi biss dakinhar."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "Il-Profeta Dawud",
+        "Profeta Yusuf",
+        "Il-Profeta Musa",
+        "il-Profeta Sulaiman",
+        "Il-Profeta Harun"
+      ],
+      "answer": "il-Profeta Sulaiman"
+    },
+    "trial": {
+      "label": "Prova/Avveniment",
+      "options": [
+        "Ta għerf u saltna u talab għal saltna li ma bħalha qatt wara",
+        "Mitfugħ f’bir minn aħwa u iktar tard meħlus mill-ħabs fl-Eġittu",
+        "Bena arka u sejjaħ lin-nies abbord qabel dilluvju kbir",
+        "Inbela’ minn ħuta kbira wara li telaq bir-rabja",
+        "Fetħet il-baħar għal nies li qed jaħarbu minn tirann"
+      ],
+      "answer": "Ta għerf u saltna u talab għal saltna li ma bħalha qatt wara"
+    },
+    "location": {
+      "label": "Element Ewlieni",
+      "options": [
+        "Siġra taqbad fuq in-naħa ta’ wied sagru",
+        "Għar fejn dawk li kienu rieqda kienu jibqgħu għal snin sħaħ",
+        "Bir fl-Eġittu fejn instab kowt",
+        "Armata ta’ jinn, irġiel, u għasafar miġbura għalija",
+        "Arka kbira mibnija 'l bogħod mill-baħar"
+      ],
+      "answer": "Armata ta’ jinn, irġiel, u għasafar miġbura għalija"
+    },
+    "outcome": {
+      "label": "Riżultat",
+      "options": [
+        "Ittieħedt għand Alla wara li ngħatajt l-Evanġelju",
+        "Ġejt salvat minn nar li sar frisk u paċifiku",
+        "Ingħatajt iben imsemmi fil-Ktieb wara aħbar ferrieħa",
+        "Il-ġinn baqa’ jaħdem wara mewti sakemm kreatura kielet il-bastun tiegħi u waqajt",
+        "Ġejt mgħolli għal post għoli u ngħatajt saltna fl-Eġittu"
+      ],
+      "answer": "Il-ġinn baqa’ jaħdem wara mewti sakemm kreatura kielet il-bastun tiegħi u waqajt"
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

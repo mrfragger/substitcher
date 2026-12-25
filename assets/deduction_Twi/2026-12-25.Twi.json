@@ -1,0 +1,61 @@
+{
+  "title": "Sodifo a Ɔtee Bon no Kasa",
+  "intro": "Worebɛhyia onipa bi a ɔfiri Kur’aan mu a n’asɛm no ka ahennie kɛseɛ bi, ɛnne ketewa bi a ɛwɔ bonhwa bi mu, ne nsɛnkyerɛnneɛ a ɛda adi pefee wɔ owuo akyi nkutoo. Di nsɛnkyerɛnneɛ a ɛfiri nsɛnkyerɛnneɛ a ɛtrɛ kɔsi nsɛm pɔtee a ɛkɔ akyiri no akyi, na bɔ mmɔden sɛ wobɛbɔ Allah akoa yi din ansa na nsɛnkyerɛnneɛ a ɛtwa toɔ no ada mmuaeɛ no adi.",
+  "clues": [
+    "Allah maa me nyansa ne ahennie, na mebuu atɛn wɔ nnipa mu",
+    "Mesrɛɛ Allah sɛ ɔmma no ahennie a ɛrenyɛ obiara dea wɔ m’akyi",
+    "Wɔhyehyɛɛ jinn, mmarima, ne nnomaa dɔm maa me",
+    "Metee sɛ abɔde ketewaa bi a ɔwɔ bon bi mu rebɔ ne nkurɔfo kɔkɔ wɔ m’asraafo a wɔrebɛn no ho",
+    "Meserewee wɔ nea metee no ho na mebɔɔ ​​mpae sɛ mɛda ase wɔ Allah nhyira ho na mayɛ nnwuma a ɛtenenee",
+    "Me wu akyi no, jinn no toaa wɔn adwuma so kosii sɛ asase so abɔde bi dii me poma na mehwee ase, enti saa bere no nkutoo na na wonim me wu"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Meyɛ Henanom?",
+      "options": [
+        "Ɔkɔmhyɛni Dawud",
+        "Ɔkɔmhyɛni Yusuf",
+        "Ɔkɔmhyɛni Musa",
+        "Ɔkɔmhyɛni Sulaiman",
+        "Odiyifo Harun"
+      ],
+      "answer": "Ɔkɔmhyɛni Sulaiman"
+    },
+    "trial": {
+      "label": "Sɔhwɛ/Asɛm a esii",
+      "options": [
+        "Ɔmaa nyansa ne ahenni na ɔsrɛɛ ahenni a ɛnte sɛ nea edi hɔ biara",
+        "Anuanom tow no guu abura mu na akyiri yi woyii no fii afiase wɔ Egypt",
+        "Ɔyɛɛ adaka na ɔfrɛɛ nkurɔfo ma wɔkɔɔ mu ansa na nsuyiri kɛse bi reba",
+        "Ɔpataa kɛse bi menee no bere a ɔde abufuw fii hɔ no",
+        "Ɔpaapaee po no mu maa nkurɔfo bi a wɔreguan otirimɔdenfo bi"
+      ],
+      "answer": "Ɔmaa nyansa ne ahenni na ɔsrɛɛ ahenni a ɛnte sɛ nea edi hɔ biara"
+    },
+    "location": {
+      "label": "Ade Titiriw",
+      "options": [
+        "Kwae bi a ɛredɛw wɔ bon kronkron bi fã",
+        "Ɔbodan a wɔn a wɔada no traa hɔ mfe pii",
+        "Abura bi a ɛwɔ Misraim a wohuu atade bi wɔ hɔ",
+        "Jinn, mmarima, ne nnomaa asraafo dɔm bi boaboaa wɔn ho ano maa me",
+        "Adaka kɛse bi a wosii wɔ akyirikyiri fi po no ho"
+      ],
+      "answer": "Jinn, mmarima, ne nnomaa asraafo dɔm bi boaboaa wɔn ho ano maa me"
+    },
+    "outcome": {
+      "label": "Nsunsuansoɔ",
+      "options": [
+        "Wɔde me kɔɔ soro kɔɔ Allah nkyɛn wɔ Asɛmpa no a wɔde maa me akyi",
+        "Wogyee me fii ogya a wɔmaa ɛyɛɛ nwini na asomdwoe wom mu",
+        "Wɔmaa me ɔbabarima a wɔabobɔ ne din wɔ Nwoma no mu wɔ anigyesɛm bi akyi",
+        "Jinn no kɔɔ so yɛɛ adwuma wɔ me wu akyi kosii sɛ abɔde bi dii me poma na mehwee ase",
+        "Wɔmaa me sorɔnsorɔmmea na wɔmaa me ahennie wɔ Misraim"
+      ],
+      "answer": "Jinn no kɔɔ so yɛɛ adwuma wɔ me wu akyi kosii sɛ abɔde bi dii me poma na mehwee ase"
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

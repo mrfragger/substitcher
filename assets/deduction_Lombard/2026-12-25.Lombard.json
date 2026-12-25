@@ -1,0 +1,61 @@
+{
+  "title": "El Suvran che g’ha ascultà parlà la vall",
+  "intro": "Te l’è drèe a incuntrar una figüra del Coran che la sò storia la se uniss a un regn vast, a una vus piscinin en una vall e a un segn che l’è diventà ciar sultant dopu la mort. Segui i indizi di indizi püsee grand ai detai püsee specifich e pruva a ciamar chestu servitur de Allah prima che l’indizi final rivela la rispòsta.",
+  "clues": [
+    "Sun stà dà savieza e un regn de Allah, e g’ho giudicà intra i gent",
+    "Ho domandà a Allah un regn che l’era minga de nissun dopu de mi",
+    "Un esercit de jinn, òmm e ucèi l’è stà organizà per mi",
+    "Ho sentì una creatura piscinina en una vall avvertir la sò gent del me esercit che se avvicinava",
+    "G’ho surrì a chel che g’ho sentì e g’ho pregà per vèss grat per i benediziun de Allah e per fär di aziun giüst",
+    "Dopu la mia mort, i jinn g’han continuà a lavurà fin quand una creatüra de la terra g’ha magnà el mè bastun e mi sun borlà giò, inscì che savevan sultant de la mè mort alura"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sun mi?",
+      "options": [
+        "El prufeta Dawud",
+        "Profeta Yusuf",
+        "Profeta Musa",
+        "Profeta Sulaiman",
+        "Profeta Arun"
+      ],
+      "answer": "Profeta Sulaiman"
+    },
+    "trial": {
+      "label": "Prova/Event",
+      "options": [
+        "Concedü saviezza e un regn e dumandà un regn diferent de qual-sa-vöör dopu",
+        "Butà in d’un pozz di fradèi e dopu liberà de la prigiun en Egitt",
+        "Costruì un’arca e ciamà la gent a bord prima de un grand diluvio",
+        "L’è stà inglutì de un grand pess dopu vèss partì cun rabbia",
+        "Dividü el mar per un popul che scapava de un tiranno"
+      ],
+      "answer": "Concedü saviezza e un regn e dumandà un regn diferent de qual-sa-vöör dopu"
+    },
+    "location": {
+      "label": "Element chiave",
+      "options": [
+        "Un busc in früsa sü una vall sacra",
+        "Una caverna indué i durmient sun stà per tanti an",
+        "Un pozz en Egitt indué l’è stà truvà un mantell",
+        "Un esercit de jinn, òmm e ucèi s’è urganizà per mi",
+        "Una granda arca costruida luntan del mar"
+      ],
+      "answer": "Un esercit de jinn, òmm e ucèi s’è urganizà per mi"
+    },
+    "outcome": {
+      "label": "Resultad",
+      "options": [
+        "Sun stà purtà a Allah dopu che m’è stà dà el Vangel",
+        "Sun stà salvà de un fœuch che l’è stà rendü frècc e tranquil",
+        "G’ho ricevü un fiœu che g’ha ciamà in del Liber dopu una bona notizia",
+        "El jinn l’ha segutad a lavorar dopu la mia mort fin quand una creatura l’ha magnad el me bastun e mi son borlad giò",
+        "Sun stà levà sü en un sit volt e g’han dà un regn en Egitt"
+      ],
+      "answer": "El jinn l’ha segutad a lavorar dopu la mia mort fin quand una creatura l’ha magnad el me bastun e mi son borlad giò"
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

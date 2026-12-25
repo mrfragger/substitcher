@@ -1,0 +1,61 @@
+{
+  "title": "Princeps Qui Vallem Loquentem Audivit",
+  "intro": "Mox personam ex Corano convenies, cuius fabula regnum vastum, vocem parvam in valle, et signum solum post mortem clarum factum coniungit. Indicia sequere, a latissimis indiciis ad subtilissima, et conare nominare hunc servum Dei antequam ultimum indicium responsionem revelet.",
+  "clues": [
+    "Sapientia et regnum ab Allah mihi data sunt, et inter homines iudicavi.",
+    "Deum rogavi regnum quod nulli post me pertineret.",
+    "Exercitus jinn, virorum, et avium mihi paratus est",
+    "Audivi parvam bestiam in valle populum suum de exercitu meo appropinquante monentem.",
+    "Subrisi his quae audivi et precatus sum ut gratias agerem pro beneficiis Dei et opera recta facerem.",
+    "Post mortem meam, jinn opus suum continuarunt, donec creatura terrae baculum meum devoravit et ego cecidi, itaque de morte mea tum demum sciverunt."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Propheta Dawud",
+        "Propheta Iosue",
+        "Propheta Musa",
+        "Propheta Sulaiman",
+        "Propheta Harun"
+      ],
+      "answer": "Propheta Sulaiman"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "Sapientiam et regnum concessi et regnum nulli posthac dissimile petivi",
+        "A fratribus in puteum proiectus et postea e carcere Aegypti liberatus",
+        "Arcam aedificavit et homines in navem vocavit ante magnum diluvium",
+        "A magno pisce devoratus est postquam iratus discesserat",
+        "Mare disruperunt populo tyrannum fugienti"
+      ],
+      "answer": "Sapientiam et regnum concessi et regnum nulli posthac dissimile petivi"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Rubus ardens in latere vallis sacrae",
+        "Spelunca ubi dormientes annos manebant",
+        "Puteus in Aegypto ubi vestis inventa est",
+        "Exercitus jinn, virorum, et avium mihi paratus",
+        "Arca magna longe a mari constructa"
+      ],
+      "answer": "Exercitus jinn, virorum, et avium mihi paratus"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "Ad Allah assumptus sum postquam Evangelium mihi datum est.",
+        "Servatus sum ab igne qui frigidus et pacificus factus est",
+        "Datus sum mihi filius nominatus in Libro post nuntium laetum",
+        "Jinn post mortem meam laborare perseveravit, donec bestia baculum meum devoravit et cecidi.",
+        "Ad locum excelsum evectus sum et regnum in Aegypto datum est mihi"
+      ],
+      "answer": "Jinn post mortem meam laborare perseveravit, donec bestia baculum meum devoravit et cecidi."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

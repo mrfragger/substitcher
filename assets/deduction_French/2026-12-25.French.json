@@ -1,0 +1,61 @@
+{
+  "title": "Le souverain qui entendit la vallée parler",
+  "intro": "Vous êtes sur le point de rencontrer un personnage du Coran dont l'histoire mêle un vaste royaume, une voix ténue dans une vallée et un signe qui ne s'est révélé qu'après sa mort. Suivez les indices, des plus généraux aux plus précis, et tentez de nommer ce serviteur d'Allah avant que l'indice final ne vous dévoile la réponse.",
+  "clues": [
+    "Allah m'a donné la sagesse et un royaume, et j'ai exercé la justice entre les hommes.",
+    "J'ai demandé à Allah un royaume qui n'appartiendrait à personne après moi.",
+    "Une armée de djinns, d'hommes et d'oiseaux fut rassemblée pour moi",
+    "J'ai entendu une petite créature dans une vallée avertir son peuple de l'approche de mon armée",
+    "J'ai souri en entendant cela et j'ai prié pour être reconnaissant des bienfaits d'Allah et pour accomplir de bonnes actions.",
+    "Après ma mort, les djinns poursuivirent leur œuvre jusqu'à ce qu'une créature de la terre dévore mon bâton et que je tombe ; ils ne surent donc ma mort qu'à ce moment-là."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Prophète Dawud",
+        "Prophète Yusuf",
+        "Le prophète Moïse",
+        "Prophète Sulaiman",
+        "Le prophète Harun"
+      ],
+      "answer": "Prophète Sulaiman"
+    },
+    "trial": {
+      "label": "Essai/Événement",
+      "options": [
+        "On lui accorda la sagesse et un royaume, et il demanda un royaume sans pareil.",
+        "Jeté dans un puits par ses frères, puis libéré de prison en Égypte.",
+        "Ils construisirent une arche et appelèrent des gens à bord avant un grand déluge.",
+        "A été avalé par un grand poisson après être parti en colère",
+        "Ils ont fendu la mer pour un peuple fuyant un tyran"
+      ],
+      "answer": "On lui accorda la sagesse et un royaume, et il demanda un royaume sans pareil."
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "Un buisson ardent au bord d'une vallée sacrée",
+        "Une grotte où des dormeurs sont restés pendant des années",
+        "Un puits en Égypte où un manteau a été découvert",
+        "Une armée de djinns, d'hommes et d'oiseaux rassemblée pour moi",
+        "Une grande arche construite loin de la mer"
+      ],
+      "answer": "Une armée de djinns, d'hommes et d'oiseaux rassemblée pour moi"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "Après avoir reçu l'Évangile, j'ai été élevé vers Allah.",
+        "J'ai été sauvé d'un incendie qui a été maîtrisé et rendu paisible.",
+        "J'ai reçu un fils nommé dans le Livre après une heureuse nouvelle",
+        "Le djinn continua d'œuvrer après ma mort jusqu'à ce qu'une créature dévore mon bâton et que je tombe.",
+        "J'ai été élevé à un rang élevé et j'ai reçu un royaume en Égypte."
+      ],
+      "answer": "Le djinn continua d'œuvrer après ma mort jusqu'à ce qu'une créature dévore mon bâton et que je tombe."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Wayq’u Rimaqta Uyariq Kamachiq",
+  "intro": "Quranmanta huk siqiwanmi tupanaykipaqña kachkanki, paypa willakuyninqa hukllawakunmi hatun reinowan, huk wayqupi huk uchuy kunkawan, wañuruptinña sutilla rikuriq señalwan. Qatipay pistakunata aswan hatun pistakunamanta aswan específico detallekama, hinaspa kallpanchakuy kay Allahpa sirviententa sutichayta manaraq qipa pista kutichiyta qawachichkaptin.",
+  "clues": [
+    "Allahmi yachayta, reinotapas qowarqan, runakuna ukhupitaqmi juzgarqani",
+    "Allahmanta mañakurqani huk reinota, chay reinoqa manan piqpapas kanqachu ñoqamanta qhepaman",
+    "Huk ejercito jinn, runakuna, pisqukuna ima huñusqa karqan ñoqapaq",
+    "Uyarirqanim huk wayqupi huk uchuy kawsaq runan ejercitoymanta asuykamuwasqanmanta willakuchkaqta",
+    "Uyarisqaywanmi asirikurqani hinaspam mañakurqani Allahpa saminchasqanmanta agradecekunaypaq hinaspa chanin ruwaykunata ruwanaypaq",
+    "Wañusqay qhepamanmi jinnikunaqa llank’asqankuta hinalla ruwarqanku, kay pachapi huk kawsaq k’aspiyta mikhunankama, ñoqataq urmaykurqani, chaymi chaypachalla wañusqayta yacharqanku"
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Pitaq kani?",
+      "options": [
+        "Profeta Dawud sutiyuq runa",
+        "Profeta Yusuf sutiyuq runa",
+        "Profeta Musa",
+        "Profeta Sulaiman sutiyuq runa",
+        "Profeta Harun sutiyuq runa"
+      ],
+      "answer": "Profeta Sulaiman sutiyuq runa"
+    },
+    "trial": {
+      "label": "Prueba/Evento nisqa",
+      "options": [
+        "Yachaytawan huk reinota qorqan hinaspan mañakurqan huk reinota mana hinachu qhepaman",
+        "Iñiqmasinchikkunam pukyuman wischuykurqa, chaymantañataqmi Egipto nacionpi carcelmanta kacharisqa karqaku",
+        "Buqueta ruwaspa runakunata waqyachirqan manaraq hatun unu hunt’ashaqtin",
+        "Phiñasqa ripusqan qhepamanmi hatun challwaq millp’usqa karqan",
+        "Lamar qochata t’aqarqan huk tiranomanta ayqekuq llaqtapaq"
+      ],
+      "answer": "Yachaytawan huk reinota qorqan hinaspan mañakurqan huk reinota mana hinachu qhepaman"
+    },
+    "location": {
+      "label": "Elemento Clave nisqa",
+      "options": [
+        "Sagrado wayq’o ladopi ruphashaq sach’a",
+        "Puñuqkuna watakuna qhipakusqanku machay",
+        "Egipto suyupi huk p’uyñu, chaypin huk punchuta tarirqanku",
+        "Huk ejercito jinn, runakuna, pisqukuna ima huñunakurqanku",
+        "Lamar qochamanta karupi ruwasqa hatun buque"
+      ],
+      "answer": "Huk ejercito jinn, runakuna, pisqukuna ima huñunakurqanku"
+    },
+    "outcome": {
+      "label": "Tukusqa",
+      "options": [
+        "Evangeliota qowasqanku qhepamanmi Allahman apawarqanku",
+        "Qhispichisqa karqani ninamanta, chay ninaqa q’uñichisqa, thak kananpaq ima",
+        "Kusikuy willakuymanta Libropi sutichasqa churitam quwarqaku",
+        "Chay jinniqa wañusqay qhepamanmi llank’ashallarqan huk kawsaq k’aspiyta mikhunankama, ñoqataq urmaykurqani",
+        "Alto lugarmanmi hoqarisqa kani, Egipto suyupitaq reinota qowarqanku"
+      ],
+      "answer": "Chay jinniqa wañusqay qhepamanmi llank’ashallarqan huk kawsaq k’aspiyta mikhunankama, ñoqataq urmaykurqani"
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

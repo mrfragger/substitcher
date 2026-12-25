@@ -1,0 +1,61 @@
+{
+  "title": "Bulcha Gammoojjii Dubbatu Dhageesse",
+  "intro": "Nama Qur’aana keessaa seenaan isaa mootummaa bal’aa, sagalee xiqqaa gammoojjii keessa jiruu fi mallattoo du’a booda qofa ifa ta’e tokkotti makamu tokko waliin wal arguuf jirta. Yaadannoowwan bal’aa irraa kaasee hanga bal’ina adda ta’etti hordofaa, ragaan dhumaa deebii isaa osoo hin mul’isin dura maqaa gabricha Rabbii kana moggaasuuf yaali.",
+  "clues": [
+    "Rabbiin ogummaa fi mootummaan naaf kenne, namoota jidduuttis murteesse",
+    "Mootummaa na boodaa kan eenyuuyyuu hin taane Rabbiin kadhadhe",
+    "Waraanni jinnii, dhiirotaa fi simbirroo naaf qindaa’e",
+    "Uumamni xiqqaan gammoojjii tokko keessa jiru tokko waa’ee waraana koo isa dhiyaachaa jiru ummata isaa yeroo akeekkachiisu dhaga’e",
+    "Waan dhagaheen kolfee qananii Rabbiitiif galata akka qabaadhuu fi hojii qajeelaa akkan hojjadhu kadhadhe",
+    "Erga ani du'ee booda jinni hanga uumamni dachii tokko ulee koo nyaatee ani kufutti hojii isaanii itti fufan, kanaaf du'a koo yeroo sana qofa beekan"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ani Eenyu?",
+      "options": [
+        "Nabi Daawud",
+        "Nabi Yuusuf",
+        "Nabi Muusaa",
+        "Nabi Suleeymaan",
+        "Nabi Haaruun"
+      ],
+      "answer": "Nabi Suleeymaan"
+    },
+    "trial": {
+      "label": "Yaali/Taatee",
+      "options": [
+        "Ogummaa fi mootummaa kenneef mootummaa booda kamiyyuu irraa adda ta'e gaafate",
+        "Obbolaan boolla bishaanii keessatti darbatamee booda mana hidhaa Gibxii keessaa bilisa ba'e",
+        "Doonii ijaaree lolaa guddaa dura namoota doonii sana irra waame",
+        "Aariidhaan erga bahee booda qurxummii guddaa tokkoon liqimfame",
+        "Ummata gabroomfataa baqatuuf galaana addaan baase"
+      ],
+      "answer": "Ogummaa fi mootummaa kenneef mootummaa booda kamiyyuu irraa adda ta'e gaafate"
+    },
+    "location": {
+      "label": "Qaama Ijoo",
+      "options": [
+        "Bosona gubaa jiru gama gammoojjii qulqulluu",
+        "Holqa namoonni rafan waggootaaf itti hafan",
+        "Boolla bishaanii Gibxii keessatti kootiin itti argame",
+        "Waraanni jinnii, dhiiraa fi simbirroo naaf marshalled",
+        "Taabotni guddaan galaana irraa fagaatee ijaarame"
+      ],
+      "answer": "Waraanni jinnii, dhiiraa fi simbirroo naaf marshalled"
+    },
+    "outcome": {
+      "label": "Bu'aa",
+      "options": [
+        "Wangeelli erga naaf kennamee booda gara Rabbii ol fudhatame",
+        "Ibidda qabbanaa'ee fi nagaa ta'e irraa baraarame",
+        "Oduu gammachiisaa booda ilma Kitaaba keessatti moggaafame naaf kenname",
+        "Jinniin du'a koo booda hanga uumamni tokko ulee koo nyaatee kufutti hojii itti fufe",
+        "Iddoo ol kaafamee biyya Gibxiitti mootummaan naaf kenname"
+      ],
+      "answer": "Jinniin du'a koo booda hanga uumamni tokko ulee koo nyaatee kufutti hojii itti fufe"
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

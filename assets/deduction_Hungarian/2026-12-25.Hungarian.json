@@ -1,0 +1,61 @@
+{
+  "title": "Az uralkodó, aki hallotta a völgyet beszélni",
+  "intro": "Egy Korán-alakzattal fogsz találkozni, akinek a története egy hatalmas királysághoz, egy völgyben hallható apró hanghoz és egy olyan jelhez kapcsolódik, amely csak a halál után válik világossá. Kövesd a nyomokat a legátfogóbb utalásoktól a legrészletesebbekig, és próbáld meg megnevezni Allah szolgáját, mielőtt az utolsó nyom felfedi a választ.",
+  "clues": [
+    "Allah bölcsességet és királyságot adott nekem, és ítélkezhettem az emberek között",
+    "Kértem Allahtól egy olyan királyságot, amely utánam senkié nem lesz.",
+    "Dzsinnek, emberek és madarak serege seregét állították fel nekem",
+    "Hallottam, hogy egy apró lény figyelmezteti a népét a közeledő seregemre",
+    "Mosolyogtam a hallottakon, és imádkoztam, hogy hálás legyek Allah áldásáért, és jó cselekedeteket tegyek.",
+    "Halálom után a dzsinnek folytatták munkájukat, amíg egy földi lény meg nem ette a botomat, és el nem estem, így csak akkor tudtak meg a halálomról."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Dawud próféta",
+        "Juszuf próféta",
+        "Mózes próféta",
+        "Szulejmán próféta",
+        "Harun próféta"
+      ],
+      "answer": "Szulejmán próféta"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Bölcsességet és királyságot adott, és olyan királyságot kért, amilyet még soha nem látott",
+        "Testvérei kútba vetették, majd később kiszabadult az egyiptomi börtönből",
+        "Épített egy bárkát és behívta a fedélzetre az embereket egy nagy özönvíz előtt",
+        "Egy nagy hal nyelte le, miután dühösen távozott",
+        "kettéválasztotta a tengert egy zsarnok elől menekülő népnek"
+      ],
+      "answer": "Bölcsességet és királyságot adott, és olyan királyságot kért, amilyet még soha nem látott"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "Egy égő csipkebokor egy szent völgy oldalán",
+        "Egy barlang, ahol az alvók évekig maradtak",
+        "Egy kút Egyiptomban, ahol egy kabátot találtak",
+        "Dzsinnek, emberek és madarak serege gyűlt össze előttem",
+        "Egy nagy bárka, messze a tengertől építve"
+      ],
+      "answer": "Dzsinnek, emberek és madarak serege gyűlt össze előttem"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Miután megkaptam az Evangéliumot, Allahhoz vittek fel.",
+        "Megmentettek egy tűztől, amelyet hűvössé és békéssé tettek",
+        "Fiam született, akit egy örömhír után neveztek el a Könyvben",
+        "A dzsinn halálom után is tovább dolgozott, mígnem egy teremtmény megette a botomat, és elestem.",
+        "Magas helyre emeltek, és királyságot kaptam Egyiptomban"
+      ],
+      "answer": "A dzsinn halálom után is tovább dolgozott, mígnem egy teremtmény megette a botomat, és elestem."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

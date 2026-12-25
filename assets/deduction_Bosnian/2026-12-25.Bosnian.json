@@ -1,0 +1,61 @@
+{
+  "title": "Vladar koji je čuo kako dolina govori",
+  "intro": "Upoznaćete lik iz Kur'ana čija priča povezuje ogromno kraljevstvo, tihi glas u dolini i znak koji je postao jasan tek nakon smrti. Pratite tragove od najopštijih nagovještaja do najspecifičnijih detalja i pokušajte imenovati ovog Allahovog slugu prije nego što posljednji trag otkrije odgovor.",
+  "clues": [
+    "Allah mi je dao mudrost i kraljevstvo, i sudio sam među ljudima.",
+    "Tražio sam od Allaha kraljevstvo koje neće pripadati nikome poslije mene.",
+    "Vojska džina, ljudi i ptica je bila okupljena za mene.",
+    "Čuo sam malo stvorenje u dolini kako upozorava svoje ljude na moju nadolazeću vojsku.",
+    "Nasmiješio sam se onome što sam čuo i molio se da budem zahvalan Allahu na blagoslovima i da činim dobra djela.",
+    "Nakon moje smrti, džini su nastavili svoj rad sve dok neko stvorenje sa zemlje nije pojelo moj štap i ja nisam pao, tako da su tek tada saznali za moju smrt."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko sam ja?",
+      "options": [
+        "Poslanik Davud",
+        "Poslanik Jusuf",
+        "Poslanik Musa",
+        "Poslanik Sulejman",
+        "Prorok Harun"
+      ],
+      "answer": "Poslanik Sulejman"
+    },
+    "trial": {
+      "label": "Proba/Događaj",
+      "options": [
+        "Dobio mudrost i kraljevstvo i zatražio kraljevstvo kakvo nije bilo poslije.",
+        "Braća su ga bacila u bunar, a kasnije ga oslobodila iz zatvora u Egiptu.",
+        "Sagradio je arku i pozvao ljude na brod prije velike poplave",
+        "Progutala ga je velika riba nakon što je u ljutnji otišao",
+        "Razdvojio je more za narod koji je bježao od tiranina"
+      ],
+      "answer": "Dobio mudrost i kraljevstvo i zatražio kraljevstvo kakvo nije bilo poslije."
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Gorući grm na svetoj strani doline",
+        "Pećina u kojoj su spavači ostajali godinama",
+        "Bunar u Egiptu u kojem je pronađen kaput",
+        "Vojska džina, ljudi i ptica okupljena za mene",
+        "Velika arka izgrađena daleko od mora"
+      ],
+      "answer": "Vojska džina, ljudi i ptica okupljena za mene"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Uznesen sam Allahu nakon što mi je dat Evanđelje.",
+        "Spašen sam od vatre koja je učinjena hladnom i mirnom",
+        "Dobio sam sina imenovanog u Knjizi nakon radosne vijesti",
+        "Džini su nastavili raditi nakon moje smrti sve dok neko stvorenje nije pojelo moj štap i ja nisam pao.",
+        "Uzdignut sam na visok položaj i dobio sam kraljevstvo u Egiptu"
+      ],
+      "answer": "Džini su nastavili raditi nakon moje smrti sve dok neko stvorenje nije pojelo moj štap i ja nisam pao."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

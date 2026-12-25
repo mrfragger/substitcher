@@ -1,0 +1,61 @@
+{
+  "title": "Hallitsija, joka kuuli laakson puhuvan",
+  "intro": "Olet kohtaamassa Koraanin hahmon, jonka tarina yhdistää valtavan valtakunnan, pienen äänen laaksossa ja merkin, joka selviää vasta kuoleman jälkeen. Seuraa vihjeitä laajimmista vihjeistä tarkimpiin yksityiskohtiin ja yritä nimetä tämä Allahin palvelija ennen kuin viimeinen vihje paljastaa vastauksen.",
+  "clues": [
+    "Sain Allahilta viisautta ja valtakunnan, ja minä tuomitsin ihmisten keskuudessa",
+    "Pyysin Allahilta valtakuntaa, joka ei kuuluisi kenellekään minun jälkeeni",
+    "Jinnin, miesten ja lintujen armeija koottiin minua varten",
+    "Kuulin pienen olennon laaksossa varoittavan asukkaitaan lähestyvästä armeijastani",
+    "Hymyilin kuulemalleni ja rukoilin olevani kiitollinen Allahin siunauksista ja tekeväni vanhurskaita tekoja.",
+    "Kuolemani jälkeen džinnit jatkoivat työtään, kunnes eräs maan olento söi sauvani ja minä kaaduin, joten he tiesivät kuolemastani vasta silloin."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Profeetta Daavid",
+        "Profeetta Yusuf",
+        "Profeetta Musa",
+        "Profeetta Sulaiman",
+        "Profeetta Harun"
+      ],
+      "answer": "Profeetta Sulaiman"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Suotiin viisautta ja valtakunta ja pyydettiin valtakuntaa, jollaista ei ole sen jälkeen nähty",
+        "Veljet heittivät hänet kaivoon ja myöhemmin vapautettiin Egyptin vankilasta",
+        "Rakensi arkin ja kutsui ihmiset kyytiin ennen suurta vedenpaisumusta",
+        "Suuri kala nielaisi hänet lähdettyään vihaisena",
+        "Jakoi meren tyrannia pakeneville ihmisille"
+      ],
+      "answer": "Suotiin viisautta ja valtakunta ja pyydettiin valtakuntaa, jollaista ei ole sen jälkeen nähty"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Palava pensas pyhän laakson reunalla",
+        "Luola, jossa nukkujat pysyivät vuosia",
+        "Kaivo Egyptissä, josta löydettiin takki",
+        "Jinnin, miesten ja lintujen armeija minua varten",
+        "Suuri arkki, joka rakennettiin kauas merestä"
+      ],
+      "answer": "Jinnin, miesten ja lintujen armeija minua varten"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Minut otettiin Allahin luokse sen jälkeen, kun minulle annettiin evankeliumi",
+        "Minut pelastettiin tulesta, joka tehtiin viileäksi ja rauhalliseksi",
+        "Minulle annettiin poika, jonka nimi on kirjassa ilosanoman mukaan",
+        "Džinni jatkoi työskentelyä kuolemani jälkeen, kunnes eräs olento söi sauvani ja kaaduin.",
+        "Minut korotettiin korkeaan asemaan ja annettiin valtakunta Egyptissä"
+      ],
+      "answer": "Džinni jatkoi työskentelyä kuolemani jälkeen, kunnes eräs olento söi sauvani ja kaaduin."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

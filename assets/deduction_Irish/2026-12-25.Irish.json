@@ -1,0 +1,61 @@
+{
+  "title": "An Rialóir a Chuala an Gleann ag Labhairt",
+  "intro": "Tá tú ar tí bualadh le figiúr ón gCorán a bhfuil a scéal ceangailte le ríocht ollmhór, guth beag bídeach i ngleann, agus comhartha nár tháinig chun solais ach tar éis an bháis. Lean na leideanna ó na leideanna is leithne go dtí na sonraí is sainiúla, agus déan iarracht ainm a thabhairt ar an seirbhíseach seo de chuid Allah sula nochtann an leid dheireanach an freagra.",
+  "clues": [
+    "Tugadh eagna agus ríocht dom ó Allah, agus thug mé breithiúnas i measc daoine",
+    "D'iarr mé ar Allah ríocht nach mbeadh ag aon duine i mo dhiaidh",
+    "Bailíodh arm jinn, fear agus éan domsa",
+    "Chuala mé créatúr beag i ngleann ag tabhairt rabhaidh dá mhuintir faoi mo arm atá ag druidim",
+    "Miongháire a rinne mé nuair a chuala mé agus ghuigh mé go mbeadh mé buíoch as beannachtaí Allah agus go ndéanfainn gníomhartha fíréanta.",
+    "Tar éis mo bháis, lean na jinn lena gcuid oibre go dtí gur ith créatúr den talamh mo bhata agus gur thit mé, agus mar sin ní raibh a fhios acu faoi mo bhás ach ansin."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Fáidh Dawud",
+        "Fáidh Iósaf",
+        "an Fáidh Músa",
+        "Fáidh Sulaiman",
+        "Fáidh Harun"
+      ],
+      "answer": "Fáidh Sulaiman"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Bronnadh eagna agus ríocht air agus d'iarr ríocht nach raibh a leithéid le fáil ina diaidh sin.",
+        "Caitheadh ​​isteach i dtobar é ag deartháireacha agus scaoileadh saor é ón bpríosún san Éigipt ina dhiaidh sin",
+        "Thóg sé áirc agus ghlaoigh sé daoine ar bord roimh thuile mhór",
+        "Slogadh é ag iasc mór tar éis dó imeacht i bhfeirg",
+        "Scoilt an fharraige do phobal a bhí ag teitheadh ​​ó tíoránach"
+      ],
+      "answer": "Bronnadh eagna agus ríocht air agus d'iarr ríocht nach raibh a leithéid le fáil ina diaidh sin."
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "Tor dóite ar thaobh gleann naofa",
+        "Uaimh inar fhan codladóirí le blianta",
+        "Tobar san Éigipt inar aimsíodh cóta",
+        "Arm jinn, fear agus éan bailithe ar mo shon",
+        "Áirc mhór tógtha i bhfad ón bhfarraige"
+      ],
+      "answer": "Arm jinn, fear agus éan bailithe ar mo shon"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Tógadh suas chuig Allah mé tar éis an Soiscéal a thabhairt dom",
+        "Sábháladh mé ó thine a rinneadh fionnuar agus síochánta",
+        "Tugadh mac dom a ainmníodh sa Leabhar i ndiaidh dea-scéala",
+        "Lean an jinn ag obair i ndiaidh mo bháis go dtí gur ith créatúr mo bhata agus gur thit mé.",
+        "Ardaíodh mé go hard agus tugadh ríocht dom san Éigipt"
+      ],
+      "answer": "Lean an jinn ag obair i ndiaidh mo bháis go dtí gur ith créatúr mo bhata agus gur thit mé."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

@@ -245,6 +245,7 @@ class _QuranPanelState extends State<QuranPanel> {
   static QuranVerseRef? _lastTafsirRef;
   static int? _lastTafsirIndex;
   static List<Map<String, dynamic>> _tafsirResults = [];
+  static List<QuranVerseRef>? _lookupAllRefs;
   static List<String> _tafsirRefHistory = [];
   static List<String> _verseRefHistory = [];
   static List<String> _tafsirSearchHistory = [];
@@ -1626,6 +1627,38 @@ class _QuranPanelState extends State<QuranPanel> {
     );
   }
 
+  Widget _buildLookupAllChip(List<QuranVerseRef> refs, int index) {
+    return GestureDetector(
+      onTap: () {
+        _lastTafsirIndex = index; // so Clear scrolls back to this topic
+        _lookupAll(refs);
+      },
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+        decoration: BoxDecoration(
+          color: Colors.green.withAlpha(40),
+          borderRadius: BorderRadius.circular(6),
+          border: Border.all(color: Colors.green.withAlpha(160)),
+        ),
+        child: const Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(Icons.manage_search, size: 14, color: Colors.greenAccent),
+            SizedBox(width: 4),
+            Text(
+              'Lookup All',
+              style: TextStyle(
+                color: Colors.greenAccent,
+                fontSize: 12,
+                fontWeight: FontWeight.w600,
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
   /// Finds Allah/Rabb matches in [text] ignoring Arabic diacritics and
   /// letter-shape variants. Returns (start, end) ranges in ORIGINAL [text]
   /// coordinates (end exclusive), sorted by start position.
@@ -2025,17 +2058,9 @@ class _QuranPanelState extends State<QuranPanel> {
     _tafsirRefFocusNode.requestFocus();
   }
 
-  void _lookupTafsir(BuildContext context) {
-    final range = _parseTafsirRef(context, _tafsirRefController.text);
-    if (range == null) return;
-
+  /// Results from every checked source for one range of verses.
+  List<Map<String, dynamic>> _collectTafsir(_TafsirRange range) {
     final results = <Map<String, dynamic>>[];
-
-    String _formatRefLabel(_TafsirRange range) {
-      if (range.from == 0) return '${range.surah}';
-      if (range.to > range.from) return '${range.surah}:${range.from}-${range.to}';
-      return '${range.surah}:${range.from}';
-    }
 
     for (int ayah = range.from; ayah <= range.to; ayah++) {
       if (_tafsirMokhtasar) {
@@ -2206,7 +2231,88 @@ class _QuranPanelState extends State<QuranPanel> {
       }
     }
 
-    final label = _formatRefLabel(range);
+    return results;
+  }
+
+  /// Looks up a whole group of references at once, in the order given.
+  void _lookupAll(List<QuranVerseRef> refs) {
+    final results = <Map<String, dynamic>>[];
+    for (final ref in refs) {
+      final to = ref.isFullSurah
+          ? quranVerseCounts[ref.surah]!
+          : (ref.toAyah ?? ref.fromAyah);
+      results.addAll(
+          _collectTafsir(_TafsirRange(ref.surah, ref.fromAyah, to)));
+    }
+    if (results.isEmpty) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+            content: Text('Check at least one tafsir or translation'),
+            duration: Duration(seconds: 2)),
+      );
+    }
+    setState(() {
+      _lookupAllRefs = refs;
+      _lastTafsirRef = null;
+      _tafsirSearchMode = false;
+      _tafsirResults = results;
+    });
+    _tafsirRefController.clear();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (_tafsirBrowseItemScrollController.isAttached) {
+        _tafsirBrowseItemScrollController.jumpTo(index: 0);
+      }
+    });
+  }
+
+  /// Re-runs whichever lookup is showing, e.g. after a language change.
+  void _refreshLookup(BuildContext context) {
+    if (_tafsirRefController.text.isNotEmpty) {
+      _lookupTafsir(context);
+    } else if (_lookupAllRefs != null && _tafsirResults.isNotEmpty) {
+      _lookupAll(_lookupAllRefs!);
+    }
+  }
+
+  void _lookupTafsir(BuildContext context) {
+    // Semicolons separate references: 1:1-7; 2:1-3; 112
+    // A comma adds more verses from the same surah: 2:1-5, 255
+    final parts = <String>[];
+    for (final group in _tafsirRefController.text.split(';')) {
+      String? surah; // set once the group names a surah:ayah
+      for (final raw in group.split(',')) {
+        var part = raw
+            .replaceAll(RegExp(r'[(){}\[\]]'), '')
+            .replaceAllMapped(RegExp(r'\s*([:-])\s*'), (m) => m[1]!)
+            .trim();
+        if (part.isEmpty) continue;
+        if (part.contains(':')) {
+          surah = part.split(':').first;
+        } else if (surah != null) {
+          part = '$surah:$part';
+        }
+        parts.add(part);
+      }
+    }
+
+    final ranges = <_TafsirRange>[];
+    for (final part in parts) {
+      final range = _parseTafsirRef(context, part);
+      if (range == null) return; // the snackbar names the bad entry
+      ranges.add(range);
+    }
+    if (ranges.isEmpty) return;
+
+    final results = [for (final range in ranges) ..._collectTafsir(range)];
+    _lookupAllRefs = null;
+
+    String formatRefLabel(_TafsirRange range) {
+      if (range.from == 0) return '${range.surah}';
+      if (range.to > range.from) return '${range.surah}:${range.from}-${range.to}';
+      return '${range.surah}:${range.from}';
+    }
+
+    final label = ranges.map(formatRefLabel).join('; ');
     setState(() {
       _tafsirResults = results;
       _tafsirRefHistory.remove(label);
@@ -4119,6 +4225,8 @@ class _QuranPanelState extends State<QuranPanel> {
                                         children: [
                                           if (widget.isQuranLoaded && widget.onPlayAllRequested != null && entry.refs.length > 1)
                                             _buildPlayAllChips(entry.refs, index),
+                                          if (!widget.isQuranLoaded && entry.refs.length > 1)
+                                            _buildLookupAllChip(entry.refs, index),
                                           ...entry.refs.map((ref) {
                                           final isActive = _isActiveRef(ref) ||
                                               (!widget.isQuranLoaded &&
@@ -4241,15 +4349,19 @@ class _QuranPanelState extends State<QuranPanel> {
     );
   }
 
+  /// Source and reference on the first line, then the text.
+  String _formatForCopy(Map<String, dynamic> r) {
+    final ayah = r['ayah'] as int;
+    final ref = ayah == 0 ? '${r['surah']}:intro' : '${r['surah']}:$ayah';
+    // Some sources store line breaks as a literal backslash + n
+    final text = (r['text'] as String).replaceAll(r'\n', '\n');
+    return '${r['source']} $ref\n$text';
+  }
+
   /// Copies every result in [results] (not just the visible cards),
   /// each with its source and reference, in on-screen order.
   Future<void> _copyAllTafsir(List<Map<String, dynamic>> results) async {
-    final allText = results.map((r) {
-      final ayah = r['ayah'] as int;
-      final ref = ayah == 0 ? '${r['surah']}:intro' : '${r['surah']}:$ayah';
-      final text = (r['text'] as String).replaceAll(r'\n', '\n');
-      return '${r['source']} $ref\n$text';
-    }).join('\n\n');
+    final allText = results.map(_formatForCopy).join('\n\n');
 
     await Clipboard.setData(ClipboardData(text: allText));
     if (!mounted) return;
@@ -4309,6 +4421,7 @@ class _QuranPanelState extends State<QuranPanel> {
                               onTap: () {
                                 setState(() {
                                   _tafsirResults = [];
+                                  _lookupAllRefs = null;
                                   _tafsirSearchResults = [];
                                   _tafsirSearchController.clear();
                                 });
@@ -4442,14 +4555,14 @@ class _QuranPanelState extends State<QuranPanel> {
                           _buildRefHistoryButton(),
                           const SizedBox(width: 4),
                           SizedBox(
-                            width: 144,
+                            width: 240,
                             height: 32,
                             child: TextField(
                               controller: _tafsirRefController,
                               focusNode: _tafsirRefFocusNode,
                               style: const TextStyle(color: Colors.white, fontSize: 13),
                               decoration: InputDecoration(
-                                hintText: '2:255/2:2-4',
+                                hintText: '2:1-5, 255; 112; 114',
                                 hintStyle: TextStyle(color: Colors.white24, fontSize: 13),
                                 filled: true,
                                 fillColor: Colors.black26,
@@ -4504,9 +4617,7 @@ class _QuranPanelState extends State<QuranPanel> {
                       onChanged: (lang) {
                         if (lang != null) {
                           setState(() => _mokhtasarLanguage = lang);
-                          if (_tafsirRefController.text.isNotEmpty) {
-                            _lookupTafsir(context);
-                          }
+                          _refreshLookup(context);
                         }
                       },
                     ),
@@ -4556,7 +4667,7 @@ class _QuranPanelState extends State<QuranPanel> {
                             onChanged: (lang) {
                               if (lang != null) {
                                 setState(() => _variousLanguage = lang);
-                                if (_tafsirRefController.text.isNotEmpty) _lookupTafsir(context);
+                                _refreshLookup(context);
                               }
                             },
                           )
@@ -4869,8 +4980,7 @@ class _QuranPanelState extends State<QuranPanel> {
                     padding: EdgeInsets.zero,
                     constraints: const BoxConstraints(),
                     tooltip: 'Copy text',
-                    onPressed: () => Clipboard.setData(
-                        ClipboardData(text: text.replaceAll(r'\n', '\n'))),
+                    onPressed: () => Clipboard.setData(ClipboardData(text: _formatForCopy(r))),
                   ),
                 ],
               ),

@@ -8246,6 +8246,16 @@ class _PlayerScreenState extends State<PlayerScreen>
           return KeyEventResult.ignored;
         }
 
+        // Any other focused text field (e.g. the tafsir reference box) keeps
+        // its keys, so ; and , are typed instead of triggering shortcuts.
+        // Esc still works as before.
+        final inTextField = FocusManager.instance.primaryFocus?.context
+                ?.findAncestorStateOfType<EditableTextState>() !=
+            null;
+        if (inTextField && event.logicalKey != LogicalKeyboardKey.escape) {
+          return KeyEventResult.ignored;
+        }
+
         final shiftPressed = HardwareKeyboard.instance.isShiftPressed;
         final ctrlPressed  = HardwareKeyboard.instance.isControlPressed;
         final metaPressed  = HardwareKeyboard.instance.isMetaPressed;

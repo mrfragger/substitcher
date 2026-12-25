@@ -1,0 +1,61 @@
+{
+  "title": "Te Rangatira i Whakarongo ki te Kōrero a te Raorao",
+  "intro": "Kei te tata koe te tūtaki ki tētahi tangata o te Quran e hono ana tana kōrero ki tētahi rangatiratanga nui, ki tētahi reo iti i roto i tētahi awaawa, me tētahi tohu i mārama noa i muri i te matenga. Whāia ngā tohu mai i ngā tohu whānui ki ngā taipitopito tino taipitopito, ka ngana ki te whakaingoa i tēnei pononga a Allah i mua i te whakakitenga mai o te tohu whakamutunga i te whakautu.",
+  "clues": [
+    "I homai e Allah ki ahau te whakaaro nui me te rangatiratanga, ā, i whakarite ahau i roto i te iwi",
+    "I inoi ahau ki a Allah mō tētahi rangatiratanga e kore e riro i tētahi atu i muri i ahau",
+    "I whakaritea mai he ope taua o ngā jinn, ngā tāngata, me ngā manu mōku",
+    "I rongo ahau i tētahi mea iti i roto i tētahi awaawa e whakatūpato ana i tōna iwi mō taku ope taua e whakatata mai ana.",
+    "I menemene ahau i taku i rongo ai, ā, i inoi ahau kia whakawhetai ki ngā manaakitanga a Allah, kia mahi hoki i ngā mahi tika.",
+    "I muri i tōku matenga, ka haere tonu ngā jinn ki tā rātou mahi tae noa ki te wā i kainga ai taku tokotoko e tetahi mea o te whenua, ā, ka hinga ahau, nō reira ko tōku matenga anake tā rātou i mōhio ai."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Poropiti a Rawiri",
+        "Poropiti a Yusuf",
+        "Poropiti a Mohi",
+        "Poropiti a Sulaimana",
+        "Poropiti Haruna"
+      ],
+      "answer": "Poropiti a Sulaimana"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "I homai he whakaaro nui me te kingitanga, ā, i tonoa he kingitanga kāore i rite ki tētahi i muri mai",
+        "I makaia ki roto i te poka e ngā tuakana, ā, i muri mai ka tukuna i te whare herehere i Ihipa",
+        "I hanga e ia he āka, ā, i karanga i te iwi ki runga i mua i te waipuke nui",
+        "I horomia e te ika nui i muri i tana wehenga atu me te riri",
+        "I wehea te moana mō te iwi e rere ana i te kaitukino"
+      ],
+      "answer": "I homai he whakaaro nui me te kingitanga, ā, i tonoa he kingitanga kāore i rite ki tētahi i muri mai"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "He rakau e mura ana i te taha o te awaawa tapu",
+        "He ana i noho ai ngā moe mō ngā tau",
+        "He puna i Ihipa i kitea ai he koti",
+        "I huihui mai tētahi ope taua o ngā jinn, o ngā tāngata, me ngā manu mōku",
+        "He āka nui i hangaia i tawhiti atu i te moana"
+      ],
+      "answer": "I huihui mai tētahi ope taua o ngā jinn, o ngā tāngata, me ngā manu mōku"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I tangohia ahau ki a Allah i muri i te homaitanga o te Rongopai ki ahau",
+        "I whakaorangia ahau i te ahi i whakamatao, i rangimārie hoki",
+        "I homai ki ahau he tama i roto i te Pukapuka i muri i te rongopai harikoa",
+        "I mahi tonu ngā jinn i muri i tōku matenga tae noa ki te kainga e tetahi mea hanga taku tokotoko, ā, ka hinga ahau.",
+        "I whakaarahia ahau ki te tūranga teitei, ā, i homai he kingitanga ki Ihipa"
+      ],
+      "answer": "I mahi tonu ngā jinn i muri i tōku matenga tae noa ki te kainga e tetahi mea hanga taku tokotoko, ā, ka hinga ahau."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

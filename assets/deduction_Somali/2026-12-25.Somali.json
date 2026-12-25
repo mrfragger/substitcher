@@ -1,0 +1,61 @@
+{
+  "title": "Taliyihii Maqlay Dooxada oo Hadlayay",
+  "intro": "Waxaad la kulmi doontaa qof Qur'aan ah oo sheekadiisu ku biirto boqortooyo ballaaran, cod yar oo dooxo ku jira, iyo calaamad caddaatay dhimashada ka dib. Raac tilmaamaha laga bilaabo tilmaamaha ugu ballaaran ilaa faahfaahinta ugu gaarka ah, oo isku day inaad magacawdo addoonkan Alle ka hor inta uusan tilmaanta kama dambaysta ahi soo bixin jawaabta.",
+  "clues": [
+    "Waxaa Alle i siiyay xigmad iyo boqortooyo, waxaana dadka dhexdooda ku xukumayay",
+    "Waxaan Alle ka baryay boqortooyo aan cidna iga dambayn lahayn",
+    "Ciidan jinni, dad iyo shimbiro ah ayaa la ii soo diray",
+    "Waxaan maqlay xayawaan yar oo dooxo ku sugan oo dadkeeda uga digaya ciidankayga soo socda",
+    "Waxaan dhoolla caddeeyay wixii aan maqlay, waxaana ku duceystay inaan u mahadceliyo nimcooyinka Alle iyo inaan sameeyo camal wanaagsan.",
+    "Geeridayda ka dib, jinnigu waxay sii wadeen shaqadooda ilaa xayawaan dhulka ka mid ah uu cunay ushaydii, aniguna waan dhacay, markaas ayay geeridayda ogaayeen oo keliya."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Nabi Daa'uud",
+        "Nabi Yuusuf",
+        "Nabi Muuse",
+        "Nabi Sulaymaan",
+        "Nabi Haaruun"
+      ],
+      "answer": "Nabi Sulaymaan"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "Waxaa la siiyay xigmad iyo boqortooyo, wuxuuna codsaday boqortooyo aan ka duwanayn mid kasta oo ka dambeeya",
+        "Walaalo ayaa ceel ku tuuray ka dibna laga sii daayay xabsi ku yaal Masar",
+        "Doon buu dhisay oo dadkii ayuu u yeeray ka hor daad weyn oo dhacay",
+        "Kalluun weyn ayaa liqay ka dib markii uu caro darteed uga baxay",
+        "Badda ayay u qaybisay dad ka cararaya kaligii-taliye"
+      ],
+      "answer": "Waxaa la siiyay xigmad iyo boqortooyo, wuxuuna codsaday boqortooyo aan ka duwanayn mid kasta oo ka dambeeya"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Geed gubanaya oo ku yaal dhinaca dooxada barakeysan",
+        "God ay dadka hurda ku jireen sannado badan",
+        "Ceel ku yaal Masar oo laga helay jaakad",
+        "Ciidan jinni, dad, iyo shimbiro ah ayaa ii soo ururay",
+        "Markab weyn oo laga dhisay meel ka fog badda"
+      ],
+      "answer": "Ciidan jinni, dad, iyo shimbiro ah ayaa ii soo ururay"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Waxaa la ii qaaday xagga Alle ka dib markii Injiil la i siiyay",
+        "Waxaa la iga badbaadiyay dab qabow oo nabad ah",
+        "Waxaa la i siiyay wiil lagu magacaabay Kitaabka ka dib markii aan u bishaareeyay",
+        "Jinnigii ayaa shaqada sii waday ka dib geerideyda ilaa uu xayawaan cunay ushii aan haystay, aniguna waan dhacay",
+        "Waxaa la ii qaaday meel sare waxaana la i siiyay boqortooyo Masar"
+      ],
+      "answer": "Jinnigii ayaa shaqada sii waday ka dib geerideyda ilaa uu xayawaan cunay ushii aan haystay, aniguna waan dhacay"
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

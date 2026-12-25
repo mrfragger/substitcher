@@ -1,0 +1,61 @@
+{
+  "title": "Vadinin Sesini Duyan Hükümdar",
+  "intro": "Kur'an'dan bir figürle tanışmak üzeresiniz; onun öyküsü, engin bir krallığı, bir vadideki cılız bir sesi ve ancak ölümden sonra netleşen bir işareti bir araya getiriyor. En genel ipuçlarından en ince ayrıntılara kadar ipuçlarını takip edin ve son ipucu cevabı ortaya çıkarmadan önce bu Allah'ın kulunun adını bulmaya çalışın.",
+  "clues": [
+    "Allah bana bilgelik ve bir krallık verdi ve insanlar arasında hüküm verdim.",
+    "Allah'tan, benden sonra kimseye ait olmayacak bir krallık istedim.",
+    "Benim için cinlerden, insanlardan ve kuşlardan oluşan bir ordu toplandı.",
+    "Vadide küçük bir yaratığın, yaklaşan ordum hakkında halkını uyardığını duydum.",
+    "Duyduklarıma gülümsedim ve Allah'ın nimetlerine şükretmek ve salih ameller işlemek için dua ettim.",
+    "Ölümümden sonra cinler çalışmalarına devam ettiler, ta ki bir yer yaratığı asamı yiyip yere düşene kadar; dolayısıyla ölümümü ancak o zaman öğrendiler."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Peygamber Davud",
+        "Peygamber Yusuf",
+        "Peygamber Musa",
+        "Peygamber Süleyman",
+        "Peygamber Harun"
+      ],
+      "answer": "Peygamber Süleyman"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "Bilgelik ve bir krallık bahşedildi ve daha önce hiç görülmemiş bir krallık istedi.",
+        "Kardeşleri tarafından bir kuyuya atılan ve daha sonra Mısır'da hapisten kurtarılan kişi.",
+        "Bir gemi inşa edip, büyük bir tufandan önce insanları gemiye çağırdı.",
+        "Öfkeyle ayrıldıktan sonra büyük bir balık tarafından yutuldu.",
+        "Bir tiranın efendisinden kaçan bir halk için denizi ikiye ayırdı."
+      ],
+      "answer": "Bilgelik ve bir krallık bahşedildi ve daha önce hiç görülmemiş bir krallık istedi."
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Kutsal bir vadinin yamacında yanan bir çalı.",
+        "Uyuyanların yıllarca kaldığı bir mağara.",
+        "Mısır'da bir kuyuda bir palto bulundu.",
+        "Cinlerden, insanlardan ve kuşlardan oluşan bir ordu benim için toplandı.",
+        "Denizden çok uzakta inşa edilmiş büyük bir gemi"
+      ],
+      "answer": "Cinlerden, insanlardan ve kuşlardan oluşan bir ordu benim için toplandı."
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "İncil'i aldıktan sonra Allah'ın huzuruna yükseltildim.",
+        "Soğutulup sakinleştirilen bir yangından kurtuldum.",
+        "Bana müjdeli bir haberin ardından Kitapta adı geçen bir oğul verildi.",
+        "Cinler ölümümden sonra da çalışmaya devam ettiler, ta ki bir yaratık asamı yiyip ben yere düşene kadar.",
+        "Yüksek bir mevkiye getirildim ve Mısır'da bir krallık verildi bana."
+      ],
+      "answer": "Cinler ölümümden sonra da çalışmaya devam ettiler, ta ki bir yaratık asamı yiyip ben yere düşene kadar."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

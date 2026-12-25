@@ -1,0 +1,61 @@
+{
+  "title": "Vadinin Danışığını Eşidən Hökmdar",
+  "intro": "Quranda hekayəsi geniş bir səltənəti, vadidəki kiçik bir səsi və yalnız ölümdən sonra aydınlaşan bir işarəni birləşdirən bir fiqurla qarşılaşacaqsınız. Ən geniş işarələrdən ən konkret detallara qədər ipuçlarını izləyin və son ipucu cavabı ortaya qoymazdan əvvəl Allahın bu qulunun adını çəkməyə çalışın.",
+  "clues": [
+    "Mənə Allah tərəfindən hikmət və səltənət verildi və mən insanlar arasında hökm verdim.",
+    "Allahdan məndən sonra heç kimə məxsus olmayan bir səltənət istədim",
+    "Mənim üçün cinlərdən, insanlardan və quşlardan ibarət bir ordu toplandı.",
+    "Vadidə kiçik bir məxluqun yaxınlaşan ordum barədə xalqını xəbərdar etdiyini eşitdim",
+    "Eşitdiklərimə gülümsədim və Allahın nemətlərinə şükür etmək və saleh əməllər etmək üçün dua etdim.",
+    "Ölümümdən sonra cinlər işlərini davam etdirdilər, ta ki yer üzündəki bir məxluq əsamı yedi və mən yıxıldım, ona görə də onlar mənim ölümümü yalnız o zaman bildilər."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Davud peyğəmbər",
+        "Yusif peyğəmbər",
+        "Musa peyğəmbər",
+        "Süleyman peyğəmbər",
+        "Harun peyğəmbər"
+      ],
+      "answer": "Süleyman peyğəmbər"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Hikmət və bir səltənət verdi və heç bir səltənətdən fərqli bir səltənət istədi",
+        "Qardaşlar tərəfindən quyuya atılıb və daha sonra Misirdə həbsdən azad edilib",
+        "Böyük bir daşqından əvvəl bir gəmi düzəldib insanları gəmiyə çağırdı",
+        "Qəzəblə ayrıldıqdan sonra böyük bir balıq tərəfindən uduldu",
+        "Bir zalımdan qaçan bir xalq üçün dənizi iki yerə böldü"
+      ],
+      "answer": "Hikmət və bir səltənət verdi və heç bir səltənətdən fərqli bir səltənət istədi"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Müqəddəs bir vadinin tərəfində yanan bir kol",
+        "İllərlə yatanların qaldığı mağara",
+        "Misirdə bir palto tapılan bir quyu",
+        "Cinlərdən, insanlardan və quşlardan ibarət bir ordu mənim üçün düzülmüşdü.",
+        "Dənizdən uzaqda tikilmiş böyük bir gəmi"
+      ],
+      "answer": "Cinlərdən, insanlardan və quşlardan ibarət bir ordu mənim üçün düzülmüşdü."
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "İncil verildikdən sonra Allaha tərəf qaldırıldım",
+        "Mən sərin və dinc bir şəkildə yaradılan bir oddan xilas oldum",
+        "Mənə Kitabda bir müjdə ilə adı verilmiş bir oğul verildi.",
+        "Cinlər ölümümdən sonra da işləməyə davam etdilər, ta ki bir məxluq əsamı yedi və mən yıxıldım",
+        "Məni yüksək bir yerə qaldırdılar və Misirdə bir padşahlıq verdilər."
+      ],
+      "answer": "Cinlər ölümümdən sonra da işləməyə davam etdilər, ta ki bir məxluq əsamı yedi və mən yıxıldım"
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Valdnieks, kurš dzirdēja ieleju runājam",
+  "intro": "Jūs tūlīt satiksiet Korāna tēlu, kura stāsts savienojas ar plašu valstību, klusu balsi ielejā un zīmi, kas kļuva skaidra tikai pēc nāves. Sekojiet norādēm, sākot no visplašākajiem mājieniem līdz pat visprecīzākajām detaļām, un mēģiniet nosaukt šo Allāha kalpu, pirms pēdējā norāde atklāj atbildi.",
+  "clues": [
+    "Allāhs man deva gudrību un valstību, un es tiesāju cilvēkus",
+    "Es lūdzu Allāham valstību, kas nepiederētu nevienam pēc manis",
+    "Man tika sapulcēta džinu, vīru un putnu armija",
+    "Es dzirdēju, kā maza radība ielejā brīdina savus iedzīvotājus par manu tuvojošos armiju",
+    "Es pasmaidīju par dzirdēto un lūdzu pateicību par Allāha svētībām un labu darbu veikšanu.",
+    "Pēc manas nāves džini turpināja savu darbu, līdz kāda zemes radība apēda manu zizli un es nokritu, tāpēc viņi uzzināja par manu nāvi tikai tad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Pravietis Davuds",
+        "Pravietis Jusufs",
+        "Pravietis Musa",
+        "Pravietis Sulaimans",
+        "Pravietis Haruns"
+      ],
+      "answer": "Pravietis Sulaimans"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Piešķīra gudrību un valstību un lūdza valstību, kāda nav bijusi pēc tam",
+        "Brāļi viņu iemet akā un vēlāk atbrīvo no cietuma Ēģiptē",
+        "Pirms lieliem plūdiem uzbūvēja šķirstu un aicināja cilvēkus tajā uzkāpt",
+        "Pēc aiziešanas dusmās norīja liela zivs",
+        "Pāršķīra jūru tautai, kas bēga no tirāna"
+      ],
+      "answer": "Piešķīra gudrību un valstību un lūdza valstību, kāda nav bijusi pēc tam"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Degošs krūms svētās ielejas malā",
+        "Ala, kurā gadiem ilgi uzturējās gulētāji",
+        "Aka Ēģiptē, kur tika atrasts mētelis",
+        "Džinu, vīru un putnu armija man sagatavojās",
+        "Liels šķirsts, kas celts tālu no jūras"
+      ],
+      "answer": "Džinu, vīru un putnu armija man sagatavojās"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Pēc tam, kad man tika dots Evaņģēlijs, tiku aizvests pie Allāha.",
+        "Mani izglāba no ugunsgrēka, kas tika padarīts vēss un mierīgs",
+        "Man tika dots dēls, kura vārds Grāmatā minēts pēc priecīgas vēsts",
+        "Džinns turpināja strādāt arī pēc manas nāves, līdz kāda radība apēda manu zizli un es nokritu.",
+        "Mani paaugstināja augstā amatā un man tika dota valstība Ēģiptē"
+      ],
+      "answer": "Džinns turpināja strādāt arī pēc manas nāves, līdz kāda radība apēda manu zizli un es nokritu."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

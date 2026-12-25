@@ -1,0 +1,61 @@
+{
+  "title": "Mmusi yo o Utlwileng Mokgatšha o Bua",
+  "intro": "O tloga o kopana le setshwantsho se se tswang mo Quran se kgang ya sone e kopanang le bogosi jo bogolo, lentswe le lennye mo gare ga megorogoro, le letshwao le le neng la bonala sentle fela morago ga loso. Latela dintlha go tswa mo dintlheng tse di anameng thata go ya kwa dintlheng tse di rileng thata, mme o leke go naya motlhanka yono wa ga Allah leina pele ga dintlha tsa bofelo di senola karabo.",
+  "clues": [
+    "Ke ne ka newa botlhale le bogosi ke Allah, mme ke ne ka atlhola mo gare ga batho .",
+    "Ke kopile Allah bogosi jo bo neng bo se kitla bo nna jwa ope morago ga me",
+    "Go ne ga rulaganyediwa mophato wa dijini, banna le dinonyane",
+    "Ke ne ka utlwa setshedi se sennye mo mokgatšheng se tlhagisa batho ba sone ka mophato wa me o o neng o atamela",
+    "Ke ne ka nyenya fa ke utlwa se ke neng ke se utlwa mme ka rapela gore ke lebogele masego a ga Allah le go dira ditiro tse di siameng .",
+    "Morago ga loso lwa me, di-jinn di ne tsa tswelela ka tiro ya tsone go fitlha sebopiwa sa lefatshe se ja thobane ya me mme ka wa, ka jalo ba ne ba itse fela ka loso lwa me ka nako eo ."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Moporofeti Dawud",
+        "Moporofeti Yusuf",
+        "Moporofeti Musa",
+        "Moporofeti Sulaiman",
+        "Moporofeti Harun"
+      ],
+      "answer": "Moporofeti Sulaiman"
+    },
+    "trial": {
+      "label": "Teko/Tiragalo",
+      "options": [
+        "O ne a newa botlhale le bogosi mme a kopa bogosi jo bo sa tshwaneng le bope morago ga",
+        "O ne a latlhelwa mo sedibeng ke bakaulengwe mme moragonyana a gololwa mo kgolegelong kwa Egepeto .",
+        "O ne a aga araka mme a bitsa batho gore ba tsene mo go yone pele ga morwalela o mogolo",
+        "O meditswe ke tlhapi e kgolo morago ga go tsamaya ka bogale",
+        "A kgaogantse lewatle gore batho ba tshabe mogateledi"
+      ],
+      "answer": "O ne a newa botlhale le bogosi mme a kopa bogosi jo bo sa tshwaneng le bope morago ga"
+    },
+    "location": {
+      "label": "Elemente ya Botlhokwa",
+      "options": [
+        "Setlhatshana se se tukang mo letlhakoreng la mokgatšha o o boitshepo",
+        "Logaga lo batho ba ba robetseng ba neng ba nna mo go lone dingwaga di le dintsi",
+        "Sediba kwa Egepeto kwa go fitlhetsweng kobo teng",
+        "Mophato wa dijini, banna le dinonyane di ne di ntlhometse",
+        "Areka e kgolo e e agilweng kgakala le lewatle"
+      ],
+      "answer": "Mophato wa dijini, banna le dinonyane di ne di ntlhometse"
+    },
+    "outcome": {
+      "label": "Botso",
+      "options": [
+        "Ke ne ka isiwa kwa go Allah morago ga go newa Efangele",
+        "Ke pholositswe mo molelong o o neng o dirilwe tsidifalo le kagiso",
+        "Ke ne ka newa morwa yo o bidiwang mo Bukeng morago ga dikgang tse di itumedisang",
+        "Jin e ne ya nna ya dira morago ga loso lwa me go fitlha sebopiwa sengwe se ja thobane ya me mme ka wa",
+        "Ke ne ka tlhatlosediwa kwa lefelong le le kwa godimo mme ka newa bogosi kwa Egepeto ."
+      ],
+      "answer": "Jin e ne ya nna ya dira morago ga loso lwa me go fitlha sebopiwa sengwe se ja thobane ya me mme ka wa"
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

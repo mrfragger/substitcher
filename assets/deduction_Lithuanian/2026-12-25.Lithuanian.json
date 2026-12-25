@@ -1,0 +1,61 @@
+{
+  "title": "Valdovas, kuris girdėjo slėnį kalbant",
+  "intro": "Netrukus sutiksite Korano veikėją, kurios istorija siejasi su didžiule karalyste, mažu balsu slėnyje ir ženklu, kuris išaiškėjo tik po mirties. Sekite užuominas nuo pačių plačiausių iki konkrečių detalių ir pabandykite įvardyti šį Alacho tarną, kol paskutinė užuomina atskleis atsakymą.",
+  "clues": [
+    "Man Alachas suteikė išmintį ir karalystę, ir aš teisiau tarp žmonių",
+    "Aš prašiau Alacho karalystės, kuri po manęs niekam nepriklausytų",
+    "Man buvo surinkta džinų, vyrų ir paukščių armija",
+    "Girdėjau, kaip mažas padaras slėnyje perspėjo savo žmones apie artėjančią mano armiją",
+    "Nusišypsojau išgirdęs tai ir meldžiausi, kad būčiau dėkingas už Alacho palaiminimus ir daryčiau teisingus darbus.",
+    "Po mano mirties džinai tęsė savo darbą, kol žemės padaras suėdė mano lazdą ir aš nukritau, todėl jie sužinojo apie mano mirtį tik tada."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Pranašas Dawudas",
+        "Pranašas Jusufas",
+        "Pranašas Musa",
+        "Pranašas Sulaimanas",
+        "Pranašas Harunas"
+      ],
+      "answer": "Pranašas Sulaimanas"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Suteikta išmintis ir karalystė, ir prašė karalystės, kokios nebuvo po jos",
+        "Brolių įmestas į šulinį, o vėliau paleistas iš kalėjimo Egipte",
+        "Pastatė arką ir sukvietė žmones į ją prieš didelį tvaną",
+        "Įniršęs išėjo, jį prarijo didelė žuvis",
+        "Perskyrė jūrą žmonėms, bėgantiems nuo tirono"
+      ],
+      "answer": "Suteikta išmintis ir karalystė, ir prašė karalystės, kokios nebuvo po jos"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Degantis krūmas šventojo slėnio pakraštyje",
+        "Ola, kurioje metų metus praleido miegaliai",
+        "Šulinys Egipte, kuriame buvo rastas paltas",
+        "Džinų, vyrų ir paukščių armija man pasiruošė",
+        "Didelė arka, pastatyta toli nuo jūros"
+      ],
+      "answer": "Džinų, vyrų ir paukščių armija man pasiruošė"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Buvau paimtas pas Alachą po to, kai man buvo perduota Evangelija",
+        "Buvau išgelbėtas nuo ugnies, kuri tapo vėsi ir rami",
+        "Man buvo duotas sūnus, vardu Knygoje, po džiugios naujienos",
+        "Džinas dirbo toliau po mano mirties, kol kažkokia būtybė suėdė mano lazdą ir aš nukritau.",
+        "Buvau išaukštintas ir man buvo suteikta karalystė Egipte"
+      ],
+      "answer": "Džinas dirbo toliau po mano mirties, kol kažkokia būtybė suėdė mano lazdą ir aš nukritau."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

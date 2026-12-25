@@ -1,0 +1,61 @@
+{
+  "title": "Vládce, který slyšel mluvit údolí",
+  "intro": "Chystáte se setkat s postavou z Koránu, jejíž příběh spojuje obrovské království, slabý hlas v údolí a znamení, které se stalo zřejmým až po smrti. Sledujte nápovědy od nejobecnějších náznaků až po nejkonkrétnější detaily a pokuste se pojmenovat tohoto Alláhova služebníka dříve, než vám odpověď odhalí poslední nápověda.",
+  "clues": [
+    "Byla mi dána moudrost a království od Alláha a soudil jsem mezi lidmi",
+    "Prosil jsem Alláha o království, které by po mně nepatřilo nikomu jinému.",
+    "Byla pro mě seskupena armáda džinů, mužů a ptáků",
+    "Slyšel jsem malého tvora v údolí, jak varuje své obyvatele před mou blížící se armádou.",
+    "Usmál jsem se nad tím, co jsem slyšel, a modlil jsem se, abych byl vděčný za Alláhova požehnání a konal spravedlivé skutky.",
+    "Po mé smrti džinové pokračovali ve své práci, dokud mi nějaký tvor ze země nesnědl hůl a já neupadl, takže se o mé smrti dozvěděli až tehdy."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Prorok Dawud",
+        "Prorok Jusuf",
+        "Prorok Músa",
+        "Prorok Sulajmán",
+        "Prorok Harun"
+      ],
+      "answer": "Prorok Sulajmán"
+    },
+    "trial": {
+      "label": "Zkušební verze/událost",
+      "options": [
+        "Byla mu dána moudrost a království a žádal o království, jaké se žádnému po něm nepodobalo.",
+        "Bratři ho hodili do studny a později ho v Egyptě propustili z vězení.",
+        "Postavil archu a povolal na ni lidi před velkou potopou",
+        "Byl spolknut velkou rybou poté, co v hněvu odešel",
+        "Rozdělili moře pro lid prchající před tyranem"
+      ],
+      "answer": "Byla mu dána moudrost a království a žádal o království, jaké se žádnému po něm nepodobalo."
+    },
+    "location": {
+      "label": "Klíčový prvek",
+      "options": [
+        "Hořící keř na posvátné straně údolí",
+        "Jeskyně, kde spáči zůstávali po celá léta",
+        "Studna v Egyptě, kde byl nalezen kabát",
+        "Armáda džinů, mužů a ptáků se pro mě seřadila",
+        "Velká archa postavená daleko od moře"
+      ],
+      "answer": "Armáda džinů, mužů a ptáků se pro mě seřadila"
+    },
+    "outcome": {
+      "label": "Výsledek",
+      "options": [
+        "Byl jsem vznesen k Alláhovi poté, co mi bylo dáno evangelium",
+        "Byl jsem zachráněn před ohněm, který byl ochladen a uklidněn",
+        "Dostal jsem syna pojmenovaného v Knize po radostné zvěsti",
+        "Džini pokračovali v práci i po mé smrti, dokud mi nějaký tvor nesežral hůl a já nespadl.",
+        "Byl jsem povýšen na vysoké místo a dostal jsem království v Egyptě"
+      ],
+      "answer": "Džini pokračovali v práci i po mé smrti, dokud mi nějaký tvor nesežral hůl a já nespadl."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

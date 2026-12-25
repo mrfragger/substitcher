@@ -1,0 +1,61 @@
+{
+  "title": "Alákòóso Tó Gbọ́ Ọ̀rọ̀ Àfonífojì",
+  "intro": "O fẹ́rẹ̀ pàdé ẹni kan láti inú Al-Quran tí ìtàn rẹ̀ dara pọ̀ mọ́ ìjọba ńlá kan, ohùn kékeré kan ní àfonífojì kan, àti àmì kan tí ó hàn gbangba lẹ́yìn ikú. Tẹ̀lé àwọn àmì láti inú àwọn àmì tó gbòòrò sí àwọn kúlẹ̀kúlẹ̀ pàtó, kí o sì gbìyànjú láti dárúkọ ìránṣẹ́ Allah yìí kí àmì ìkẹyìn tó fi ìdáhùn hàn.",
+  "clues": [
+    "Allah fún mi ní ọgbọ́n àti ìjọba, mo sì ṣe ìdájọ́ láàrín àwọn ènìyàn,",
+    "Mo tọrọ ìjọba kan lọ́wọ́ Allah tí kì yóò jẹ́ ti ẹnikẹ́ni lẹ́yìn mi",
+    "Wọ́n kó àwọn ọmọ ogun jinni, ènìyàn àti ẹyẹ jọ fún mi.",
+    "Mo gbọ́ tí ẹ̀dá kékeré kan ní àfonífojì kan ń kìlọ̀ fún àwọn ènìyàn rẹ̀ nípa ẹgbẹ́ ọmọ ogun mi tí ń bọ̀.",
+    "Mo rẹ́rìn músẹ́ sí ohun tí mo gbọ́, mo sì gbàdúrà láti dúpẹ́ lọ́wọ́ Ọlọ́run fún àwọn ìbùkún rẹ̀ àti láti ṣe àwọn iṣẹ́ rere.",
+    "Lẹ́yìn ikú mi, àwọn jinni tẹ̀síwájú iṣẹ́ wọn títí tí ẹ̀dá kan láti ilẹ̀ fi jẹ ọ̀pá mi, mo sì ṣubú, nítorí náà wọ́n kàn mọ̀ nípa ikú mi nígbà náà."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Wòlíì Dáfídì",
+        "Wòlíì Yúsọ́ọ̀fù",
+        "Wòlíì Mósà",
+        "Wòlíì Sùlámínì",
+        "Wòlíì Hárún"
+      ],
+      "answer": "Wòlíì Sùlámínì"
+    },
+    "trial": {
+      "label": "Ìdánwò/Ìṣẹ̀lẹ̀",
+      "options": [
+        "Fúnni ní ọgbọ́n àti ìjọba, ó sì béèrè fún ìjọba tí kò yàtọ̀ sí èyíkéyìí lẹ́yìn rẹ̀.",
+        "Àwọn ará jù ú sínú kànga, wọ́n sì dá a sílẹ̀ lẹ́yìn náà kúrò ní ọgbà ẹ̀wọ̀n ní Íjíbítì",
+        "Kọ́ ọkọ̀ ojú omi kan, ó sì pe àwọn ènìyàn sínú ọkọ̀ kí ìkún omi tó dé.",
+        "Ẹja ńlá kan gbé e mì lẹ́yìn tí ó fi ìbínú jáde lọ",
+        "Ó pín òkun sí méjì fún àwọn ènìyàn kan tí wọ́n sá fún apànìyàn kan"
+      ],
+      "answer": "Fúnni ní ọgbọ́n àti ìjọba, ó sì béèrè fún ìjọba tí kò yàtọ̀ sí èyíkéyìí lẹ́yìn rẹ̀."
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Igbó kan tí ń jó ní ẹ̀gbẹ́ àfonífojì mímọ́ kan",
+        "Ihò kan níbi tí àwọn ènìyàn ti dúró fún ọ̀pọ̀ ọdún",
+        "Kànga kan ní Íjíbítì níbi tí wọ́n ti rí aṣọ ìbora kan",
+        "Ẹgbẹ́ ọmọ ogun jinni, ènìyàn àti ẹyẹ kórajọ fún mi",
+        "Ọkọ̀ ńlá kan tí a kọ́ jìnnà sí òkun"
+      ],
+      "answer": "Ẹgbẹ́ ọmọ ogun jinni, ènìyàn àti ẹyẹ kórajọ fún mi"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "Wọ́n gbé mi lọ sí ọ̀dọ̀ Allah lẹ́yìn tí wọ́n fún mi ní ìhìnrere",
+        "Wọ́n gbà mí lọ́wọ́ iná tí wọ́n sọ di tútù àti àlàáfíà",
+        "Wọ́n fún mi ní ọmọkùnrin kan tí orúkọ rẹ̀ wà nínú ìwé lẹ́yìn ìròyìn ayọ̀ kan",
+        "Àwọn jinni ń ṣiṣẹ́ lẹ́yìn ikú mi títí tí ẹ̀dá kan fi jẹ ọ̀pá mi, mo sì ṣubú lulẹ̀",
+        "Wọ́n gbé mi sókè sí ibi gíga, wọ́n sì fún mi ní ìjọba ní Íjíbítì"
+      ],
+      "answer": "Àwọn jinni ń ṣiṣẹ́ lẹ́yìn ikú mi títí tí ẹ̀dá kan fi jẹ ọ̀pá mi, mo sì ṣubú lulẹ̀"
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

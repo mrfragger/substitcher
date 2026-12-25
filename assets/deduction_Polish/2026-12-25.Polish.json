@@ -1,0 +1,61 @@
+{
+  "title": "Władca, który usłyszał głos doliny",
+  "intro": "Wkrótce spotkasz postać z Koranu, której historia łączy rozległe królestwo, cichy głos w dolinie i znak, który stał się jasny dopiero po śmierci. Podążaj za wskazówkami, od najbardziej ogólnych aluzji do najbardziej szczegółowych, i spróbuj nazwać tego sługę Allaha, zanim ostatnia wskazówka ujawni odpowiedź.",
+  "clues": [
+    "Bóg dał mi mądrość i królestwo, a ja sądziłem wśród ludzi",
+    "Prosiłem Allaha o królestwo, które nie będzie należało do nikogo po mnie",
+    "Zebrano dla mnie armię dżinów, ludzi i ptaków",
+    "Słyszałem, jak małe stworzenie w dolinie ostrzegało swoich mieszkańców przed moją zbliżającą się armią",
+    "Uśmiechnąłem się na to, co usłyszałem i pomodliłem się, aby okazać wdzięczność za błogosławieństwa Allaha i czynić dobre uczynki",
+    "Po mojej śmierci dżinny kontynuowały swoją pracę, aż do momentu, gdy stworzenie ziemskie zjadło moją laskę i upadłem, więc dopiero wtedy dowiedzieli się o mojej śmierci"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Prorok Dawud",
+        "Prorok Yusuf",
+        "Prorok Musa",
+        "Prorok Sulaiman",
+        "Prorok Harun"
+      ],
+      "answer": "Prorok Sulaiman"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Obdarzono go mądrością i królestwem, a następnie poproszono o królestwo, jakiego nie było nigdy wcześniej",
+        "Wrzucony do studni przez braci, a później uwolniony z więzienia w Egipcie",
+        "Zbudował arkę i wezwał ludzi na pokład przed wielkim potopem",
+        "Zostałem połknięty przez wielką rybę po tym, jak odszedłem w gniewie",
+        "Rozstąpiło się morze dla ludzi uciekających przed tyranem"
+      ],
+      "answer": "Obdarzono go mądrością i królestwem, a następnie poproszono o królestwo, jakiego nie było nigdy wcześniej"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Płonący krzew na zboczu świętej doliny",
+        "Jaskinia, w której przez lata przebywali śpiący",
+        "Studnia w Egipcie, w której znaleziono płaszcz",
+        "Armia dżinów, ludzi i ptaków zgromadziła się dla mnie",
+        "Wielka arka zbudowana daleko od morza"
+      ],
+      "answer": "Armia dżinów, ludzi i ptaków zgromadziła się dla mnie"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Zostałem zabrany do Allaha po otrzymaniu Ewangelii",
+        "Zostałem uratowany z pożaru, który stał się chłodny i spokojny",
+        "Dano mi syna, którego imię widnieje w Księdze, po radosnej nowinie",
+        "Dżinny pracowały dalej po mojej śmierci, aż do momentu, gdy stworzenie zjadło moją laskę i upadłem",
+        "Zostałem wyniesiony na wysokie stanowisko i otrzymałem królestwo w Egipcie"
+      ],
+      "answer": "Dżinny pracowały dalej po mojej śmierci, aż do momentu, gdy stworzenie zjadło moją laskę i upadłem"
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

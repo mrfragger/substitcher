@@ -1,0 +1,61 @@
+{
+  "title": "Conducătorul care a auzit valea vorbind",
+  "intro": "Ești pe cale să întâlnești o figură din Coran a cărei poveste se referă la un regat vast, o voce mică într-o vale și un semn care devine clar abia după moarte. Urmărește indiciile, de la cele mai generale până la cele mai specifice detalii, și încearcă să-l numești pe acest slujitor al lui Allah înainte ca ultimul indiciu să dezvăluie răspunsul.",
+  "clues": [
+    "Mi s-a dat înțelepciune și o împărăție de la Allah și am judecat printre oameni",
+    "L-am rugat pe Allah pentru o împărăție care să nu aparțină nimănui după mine",
+    "O armată de djini, oameni și păsări a fost adunată pentru mine",
+    "Am auzit o mică creatură într-o vale care își avertizează locuitorii despre apropierea armatei mele.",
+    "Am zâmbit la ceea ce am auzit și m-am rugat să fiu recunoscător pentru binecuvântările lui Allah și să fac fapte bune.",
+    "După moartea mea, djinnii și-au continuat munca până când o creatură a pământului mi-a mâncat toiagul și am căzut, așa că au știut de moartea mea doar atunci."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cine sunt eu?",
+      "options": [
+        "Profetul Dawud",
+        "Profetul Yusuf",
+        "Profetul Musa",
+        "Profetul Sulaiman",
+        "Profetul Harun"
+      ],
+      "answer": "Profetul Sulaiman"
+    },
+    "trial": {
+      "label": "Proces/Eveniment",
+      "options": [
+        "I s-a acordat înțelepciune și o împărăție și a cerut o împărăție cum nu s-a mai văzut de atunci.",
+        "Aruncat într-o fântână de frați și mai târziu eliberat din închisoarea din Egipt",
+        "A construit o arcă și a chemat oamenii la bord înainte de un mare potop",
+        "A fost înghițit de un pește mare după ce a plecat furios",
+        "A despărțit marea pentru un popor care fugea de un tiran"
+      ],
+      "answer": "I s-a acordat înțelepciune și o împărăție și a cerut o împărăție cum nu s-a mai văzut de atunci."
+    },
+    "location": {
+      "label": "Element cheie",
+      "options": [
+        "Un rug aprins pe coasta unei văi sacre",
+        "O peșteră unde oamenii dormeau ani de zile",
+        "O fântână din Egipt unde a fost găsită o haină",
+        "O armată de djini, oameni și păsări adunată pentru mine",
+        "O arcă mare construită departe de mare"
+      ],
+      "answer": "O armată de djini, oameni și păsări adunată pentru mine"
+    },
+    "outcome": {
+      "label": "Rezultat",
+      "options": [
+        "Am fost înălțat la Allah după ce mi s-a dat Evanghelia",
+        "Am fost salvat de un foc care a fost răcoros și liniștit",
+        "Mi s-a dat un fiu numit în Carte după o veste bună",
+        "Djinnul a continuat să lucreze după moartea mea până când o creatură mi-a mâncat toiagul și am căzut.",
+        "Am fost ridicat la o poziție înaltă și mi s-a dat un regat în Egipt"
+      ],
+      "answer": "Djinnul a continuat să lucreze după moartea mea până când o creatură mi-a mâncat toiagul și am căzut."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

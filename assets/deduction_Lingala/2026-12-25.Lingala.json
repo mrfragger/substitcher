@@ -1,0 +1,61 @@
+{
+  "title": "Mokonzi Oyo Ayokaki Lobwaku Koloba",
+  "intro": "Ozali pene ya kokutana na moto moko oyo euti na Coran oyo lisolo na ye esangisaka bokonzi moko monene, mongongo moke na lobwaku moko, mpe elembo oyo emonanaki polele kaka nsima ya liwa. Landa ba indices kobanda na ba conseils ya large tii na détail ya spécifique, pe meka ko kombo ya mosali oyo ya Allah avant indice ya suka ebimisa eyano.",
+  "clues": [
+    "Napesamaki mayele mpe bokonzi na Nzambe (Allah), mpe nasambisaki kati na bato",
+    "Nasengaki Allah bokonzi oyo ekozala ya moto moko te sima na ngai",
+    "Limpinga moko ya ba jinn, bato mpe bandɛkɛ ebongisamaki mpo na ngai",
+    "Nayokaki mwa ekelamu moko na lobwaku moko ezali kokebisa bato na yango mpo na limpinga na ngai oyo ezalaki kobɛlɛma",
+    "Nasekaki na oyo nayokaki mpe nabondelaki mpo na kozala na botondi mpo na mapamboli ya Allah mpe kosala misala ya bosembo",
+    "Nsima ya liwa na ngai, ba jinn bakobaki mosala na bango kino ekelamu moko ya mabele elyaki lingenda na ngai mpe nakweyaki, yango wana bayebaki liwa na ngai kaka na ntango wana"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nazali Nani?",
+      "options": [
+        "Mosakoli Dawud",
+        "Mosakoli Yusuf",
+        "Mosakoli Musa",
+        "Mosakoli Sulaiman",
+        "Mosakoli Harun"
+      ],
+      "answer": "Mosakoli Sulaiman"
+    },
+    "trial": {
+      "label": "Momekano/Evenement",
+      "options": [
+        "Apesaki mayele mpe bokonzi mpe asengaki bokonzi oyo ekeseni na mosusu nyonso nsima",
+        "Bandeko babwakaki ye na libulu mpe na nsima balongolaki ye na bolɔkɔ na Ezipito",
+        "Atongaki masuwa mpe abengaki bato na kati ya masuwa liboso ya mpela monene",
+        "Amelamaki na mbisi moko monene nsima ya kolongwa na nkanda",
+        "Akabwanaki mbu mpo na bato oyo bazali kokima mokonzi moko ya mabe"
+      ],
+      "answer": "Apesaki mayele mpe bokonzi mpe asengaki bokonzi oyo ekeseni na mosusu nyonso nsima"
+    },
+    "location": {
+      "label": "Elemento ya ntina",
+      "options": [
+        "Zamba oyo ezali kozika na ngámbo ya lobwaku moko mosantu",
+        "Libulu oyo bato oyo balalaka balalaki bambula mingi",
+        "Libulu moko na Ezipito epai bakutaki kazaka",
+        "Limpinga moko ya ba jinn, bato mpe bandɛkɛ babongisaki mpo na ngai",
+        "Masuwa moko monene oyo etongamaki mosika na mbu"
+      ],
+      "answer": "Limpinga moko ya ba jinn, bato mpe bandɛkɛ babongisaki mpo na ngai"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Bamemaki ngai likolo epai ya Allah sima ya kopesa ngai Nsango Malamu",
+        "Nabikisamaki na mɔ́tɔ oyo ekómaki malili mpe kimya",
+        "Bapesaki ngai mwana mobali moko oyo nkombo na ye na Buku nsima ya nsango ya esengo",
+        "Jinn akobaki kosala sima ya liwa na ngai kino ekelamu moko elyaki lingenda na ngai mpe nakweyaki",
+        "Natombolaki na esika oyo etombwaná mpe bapesaki ngai bokonzi na Ezipito"
+      ],
+      "answer": "Jinn akobaki kosala sima ya liwa na ngai kino ekelamu moko elyaki lingenda na ngai mpe nakweyaki"
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

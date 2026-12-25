@@ -1,0 +1,61 @@
+{
+  "title": "O gobernante que escoitou falar o val",
+  "intro": "Estás a piques de coñecer unha figura do Corán cuxa historia une un vasto reino, unha pequena voz nun val e un sinal que só se fai evidente despois da morte. Segue as pistas, dende as máis amplas ata os detalles máis específicos, e tenta nomear este servo de Alá antes de que a pista final revele a resposta.",
+  "clues": [
+    "Alá deume sabedoría e un reino, e xulguei entre a xente",
+    "Pedínlle a Alá un reino que non pertencería a ninguén despois de min",
+    "Reuniron para min un exército de xenios, homes e paxaros",
+    "Escoitei unha pequena criatura nun val avisar á súa xente sobre a chegada do meu exército",
+    "Sorrín ao que escoitei e rezei para estar agradecido polas bendicións de Alá e para facer boas accións.",
+    "Despois da miña morte, os xenios continuaron o seu traballo ata que unha criatura da terra comeu o meu bastón e caín, polo que só souberon da miña morte entón."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quen son eu?",
+      "options": [
+        "Profeta Dawud",
+        "Profeta Yusuf",
+        "Profeta Moisés",
+        "Profeta Sulaimán",
+        "Profeta Harún"
+      ],
+      "answer": "Profeta Sulaimán"
+    },
+    "trial": {
+      "label": "Proba/Evento",
+      "options": [
+        "Concedéronlle sabedoría e un reino e pediu un reino como ningún outro despois",
+        "Arroxado nun pozo polos seus irmáns e máis tarde liberado da prisión en Exipto",
+        "Construíu unha arca e chamou á xente a bordo antes dun gran diluvio",
+        "Foi tragado por un gran peixe despois de marchar enfadado",
+        "Abriu o mar por un pobo que fuxía dun tirano"
+      ],
+      "answer": "Concedéronlle sabedoría e un reino e pediu un reino como ningún outro despois"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "Unha sarza ardente na ladeira dun val sagrado",
+        "Unha cova onde os durmientes permanecían durante anos",
+        "Un pozo en Exipto onde se atopou un abrigo",
+        "Un exército de xenios, homes e paxaros reunido para min",
+        "Unha gran arca construída lonxe do mar"
+      ],
+      "answer": "Un exército de xenios, homes e paxaros reunido para min"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Fun levado ata Alá despois de recibir o Evanxeo",
+        "Salváronme dun lume que se fixo fresco e pacífico",
+        "Déronme un fillo que leva o nome no Libro despois dunha boa nova",
+        "Os djinn seguiron traballando despois da miña morte ata que unha criatura comeu o meu bastón e caín.",
+        "Fun elevado a un lugar elevado e déronme un reino en Exipto"
+      ],
+      "answer": "Os djinn seguiron traballando despois da miña morte ata que unha criatura comeu o meu bastón e caín."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

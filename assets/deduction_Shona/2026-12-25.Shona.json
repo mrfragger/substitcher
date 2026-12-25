@@ -1,0 +1,61 @@
+{
+  "title": "Mutongi Akanzwa Mupata Uchitaura",
+  "intro": "Wava kuda kusangana nemunhu anobva muKorani ane nyaya inobatanidza umambo hukuru, inzwi diki mumupata, uye chiratidzo chakazongojeka mushure mekufa. Tevedzera zviratidzo kubva pazviratidzo zvakakura kusvika kune zvakadzama, uye edza kutumidza mushumiri uyu waAllah usati waratidza mhinduro yacho.",
+  "clues": [
+    "Ndakapihwa huchenjeri neumambo naAllah, uye ndakatonga pakati pevanhu",
+    "Ndakakumbira Allah humambo hwaisazova hwemunhu mushure mangu",
+    "Hondo yemajini, vanhu, neshiri yakaunganidzwa nokuda kwangu",
+    "Ndakanzwa chisikwa chidiki chiri mumupata chichinyevera vanhu vacho nezveuto rangu riri kuuya",
+    "Ndakanyemwerera zvandakanzwa ndikanyengetera kuti nditende makomborero aAllah uye kuti ndiite mabasa akarurama",
+    "Mushure mekufa kwangu, majini akaramba achiita basa rawo kusvika chisikwa chepasi chadya tsvimbo yangu uye ini ndikadonha, saka ivo chete ndivo vakaziva nezverufu rwangu ipapo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Muporofita Dhawud",
+        "Muprofita Yusuf",
+        "Muprofita Musa",
+        "Muprofita Sulaiman",
+        "Muprofita Harun"
+      ],
+      "answer": "Muprofita Sulaiman"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Akapihwa uchenjeri neumambo uye akakumbira umambo hwakasiyana nehumwe hwakatevera",
+        "Akakandwa mutsime nehama ndokuzosunungurwa mujeri muEgypt",
+        "Akavaka areka ndokushevedza vanhu kuti vapinde mafashamo makuru asati aitika",
+        "Akamedzwa nehove huru mushure mekubva akatsamwa",
+        "Akaparadzanisa gungwa kuti vanhu vatize mudzvinyiriri"
+      ],
+      "answer": "Akapihwa uchenjeri neumambo uye akakumbira umambo hwakasiyana nehumwe hwakatevera"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Gwenzi rinopfuta riri parutivi rwemupata mutsvene",
+        "Bako raigara vanhu vakarara kwemakore",
+        "Tsime muIjipiti kwakawanikwa bhachi",
+        "Hondo yemajini, vanhu, neshiri dzakaungana kuti dzindibatsire",
+        "Areka huru yakavakwa kure negungwa"
+      ],
+      "answer": "Hondo yemajini, vanhu, neshiri dzakaungana kuti dzindibatsire"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Ndakakwidzwa kuna Allah mushure mekupiwa Evhangeri",
+        "Ndakaponeswa kubva mumoto wakaitwa kuti utonhore uye uve nerunyararo",
+        "Ndakapiwa mwanakomana akanyorwa mubhuku mushure memashoko akanaka",
+        "Jini rakaramba richishanda mushure mekufa kwangu kusvika chisikwa chadya tsvimbo yangu ndikadonha",
+        "Ndakarerwa panzvimbo yakakwirira ndikapihwa umambo muIjipiti"
+      ],
+      "answer": "Jini rakaramba richishanda mushure mekufa kwangu kusvika chisikwa chadya tsvimbo yangu ndikadonha"
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

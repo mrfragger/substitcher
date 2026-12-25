@@ -1,0 +1,61 @@
+{
+  "title": "El gobernante que escuchó hablar al valle",
+  "intro": "Estás a punto de conocer a un personaje del Corán cuya historia entrelaza un vasto reino, una voz tenue en un valle y una señal que solo se reveló tras su muerte. Sigue las pistas, desde las más generales hasta las más específicas, e intenta adivinar el nombre de este siervo de Alá antes de que la última pista te dé la respuesta.",
+  "clues": [
+    "Alá me concedió sabiduría y un reino, y juzgué entre la gente.",
+    "Le pedí a Alá un reino que no perteneciera a nadie después de mí.",
+    "Un ejército de genios, hombres y pájaros fue reunido para mí.",
+    "Escuché a una pequeña criatura en un valle advertir a su gente sobre mi ejército que se acerca.",
+    "Sonreí al oír lo que escuché y oré para estar agradecido por las bendiciones de Alá y para hacer buenas obras.",
+    "Después de mi muerte, los genios continuaron su trabajo hasta que una criatura de la tierra se comió mi bastón y caí, así que solo supieron de mi muerte entonces."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "Profeta Dawud",
+        "Profeta Yusuf",
+        "El profeta Musa",
+        "Profeta Sulaimán",
+        "Profeta Harún"
+      ],
+      "answer": "Profeta Sulaimán"
+    },
+    "trial": {
+      "label": "Prueba/Evento",
+      "options": [
+        "Se le concedió sabiduría y un reino, y pidió un reino diferente a cualquier otro.",
+        "Fue arrojado a un pozo por sus hermanos y posteriormente liberado de prisión en Egipto.",
+        "Construyeron un arca y llamaron a gente a bordo antes de un gran diluvio.",
+        "Fue engullido por un gran pez tras marcharse enfadado.",
+        "El mar se abrió para un pueblo que huía de un tirano."
+      ],
+      "answer": "Se le concedió sabiduría y un reino, y pidió un reino diferente a cualquier otro."
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "Una zarza ardiente en la ladera de un valle sagrado",
+        "Una cueva donde los durmientes permanecieron durante años.",
+        "Un pozo en Egipto donde se encontró un abrigo.",
+        "Un ejército de genios, hombres y pájaros se reunió para mí.",
+        "Una gran arca construida lejos del mar."
+      ],
+      "answer": "Un ejército de genios, hombres y pájaros se reunió para mí."
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Fui llevado ante Alá después de recibir el Evangelio.",
+        "Me salvé de un incendio que se volvió tranquilo y pacífico.",
+        "Me fue dado un hijo cuyo nombre está en el Libro después de una buena noticia.",
+        "El genio siguió trabajando después de mi muerte hasta que una criatura se comió mi bastón y caí.",
+        "Fui elevado a un puesto elevado y se me otorgó un reino en Egipto."
+      ],
+      "answer": "El genio siguió trabajando después de mi muerte hasta que una criatura se comió mi bastón y caí."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

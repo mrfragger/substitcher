@@ -650,8 +650,8 @@ class SidePanel extends StatelessWidget {
                       context, 'Quran', PanelMode.quran, quranEntries.length),
                   _buildTabButton(
                       context, 'List', PanelMode.quranList, 4832),
-                  _buildTabButton(context, '⌘Quiz', PanelMode.quiz, 245),
-                  _buildTabButton(context, '⌘Related', PanelMode.related, 245),
+                  _buildTabButton(context, '⌘Quiz', PanelMode.quiz, 246),
+                  _buildTabButton(context, '⌘Related', PanelMode.related, 246),
                   _buildTabButton(context, 'Alif', PanelMode.alif, alifAlphabet.length),
                   _buildTabButton(
                       context, 'LUTs', PanelMode.luts, 508),

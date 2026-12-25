@@ -1,0 +1,61 @@
+{
+  "title": "Serwerê ku axaftina Geliyê bihîst",
+  "intro": "Tu dê rastî kesayetekî ji Quranê werî ku çîroka wî padîşahiyeke mezin, dengekî biçûk di geliyekî de û nîşanekê ku tenê piştî mirinê eşkere bûye, bi hev ve girêdide. Ji nîşanên herî berfireh bigire heta hûrguliyên herî taybetî, nîşanan bişopînin û hewl bidin ku navê vî evdê Xwedê bidin berî ku nîşana dawî bersivê eşkere bike.",
+  "clues": [
+    "Xwedê hikmet û padîşahî daye min û min di nav mirovan de dadwerî kiriye",
+    "Min ji Xwedê mîrekî xwest ku piştî min nebe ya tu kesî",
+    "Artêşek ji cin, mirov û çûkan ji bo min hatiye amadekirin",
+    "Min bihîst ku afirîdekî biçûk li geliyekî xelkê xwe ji nêzîkbûna artêşa min hişyar dikir",
+    "Min bi tiştên ku min bihîst keniya û dua kir ku ji bo nîmetên Xwedê şikir bikim û kirinên qenc bikim.",
+    "Piştî mirina min, cinan karê xwe berdewam kirin heta ku afirîdekî ji erdê gopalê min xwar û ez ketim, ji ber vê yekê wan tenê wê demê ji mirina min agahdar bûn."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Pêxember Dawud",
+        "Pêxember Yûsif",
+        "Pêxember Mûsa",
+        "Pêxember Suleyman",
+        "Pêxember Harûn"
+      ],
+      "answer": "Pêxember Suleyman"
+    },
+    "trial": {
+      "label": "Ceribandin/Bûyer",
+      "options": [
+        "şehrezayî û padîşahî da û padîşahiyek xwest ku wekî wê piştî wî tunebû",
+        "Birayan ew avêtin bîrekê û paşê ji zindana Misirê azad kirin",
+        "Berî lehiyê keştîyek çêkir û mirov gazî kir ku li ser wê bin",
+        "Piştî ku bi hêrs çû, ji aliyê masiyek mezin ve hat daqurtandin",
+        "Ji bo gelek kesên ku ji zordarekî direvin derya vekir"
+      ],
+      "answer": "şehrezayî û padîşahî da û padîşahiyek xwest ku wekî wê piştî wî tunebû"
+    },
+    "location": {
+      "label": "Hêmana Sereke",
+      "options": [
+        "Dareke dişewite li kêleka geliyekî pîroz",
+        "Şikeftek ku razayî bi salan lê man",
+        "Bîreke li Misrê ku kincek lê hat dîtin",
+        "Artêşek ji cin, mirov û çûkan ji bo min amade bûye",
+        "Keştiyeke mezin dûrî deryayê hatiye çêkirin"
+      ],
+      "answer": "Artêşek ji cin, mirov û çûkan ji bo min amade bûye"
+    },
+    "outcome": {
+      "label": "Netîce",
+      "options": [
+        "Piştî ku Încîl ji min re hat dayîn, ez hatim birin ba Xwedê",
+        "Ez ji agirê ku hatibû çêkirin sar û aram rizgar bûm",
+        "Kurek ji min re hat dayîn ku piştî mizgîniyekê di Kitêbê de navê wî hatiye danîn",
+        "Cin piştî mirina min jî berdewam kirin bi xebatê heta ku afirîdekî gopalê min xwar û ez ketim.",
+        "Ez li cihekî bilind hatim bilindkirin û li Misrê padîşahiyek hatim dayîn"
+      ],
+      "answer": "Cin piştî mirina min jî berdewam kirin bi xebatê heta ku afirîdekî gopalê min xwar û ez ketim."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

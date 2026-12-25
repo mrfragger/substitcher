@@ -1,0 +1,61 @@
+{
+  "title": "Härskaren som hörde dalen tala",
+  "intro": "Du ska snart möta en figur från Koranen vars historia knyter an till ett stort kungarike, en liten röst i en dal och ett tecken som först blev tydligt efter döden. Följ ledtrådarna från de bredaste antydningarna till de mest specifika detaljerna och försök att namnge denna Allahs tjänare innan den sista ledtråden avslöjar svaret.",
+  "clues": [
+    "Jag fick visdom och ett rike av Allah, och jag dömde bland människor",
+    "Jag bad Allah om ett kungarike som inte skulle tillhöra någon efter mig",
+    "En armé av djinner, män och fåglar samlades för mig",
+    "Jag hörde en liten varelse i en dal varna sitt folk om min annalkande armé",
+    "Jag log åt vad jag hörde och bad om att vara tacksam för Allahs välsignelser och att göra rättfärdiga gärningar.",
+    "Efter min död fortsatte djinnerna sitt arbete tills en jordisk varelse åt min stav och jag föll, så de fick inte veta om min död förrän då."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Profeten Dawud",
+        "Profeten Yusuf",
+        "Profeten Musa",
+        "Profeten Sulaiman",
+        "Profeten Harun"
+      ],
+      "answer": "Profeten Sulaiman"
+    },
+    "trial": {
+      "label": "Test/Evenemang",
+      "options": [
+        "Givet visdom och ett rike och bad om ett rike olikt allt annat efteråt",
+        "Kastad i en brunn av bröder och senare frigiven från fängelset i Egypten",
+        "Byggde en ark och kallade folk ombord före en stor översvämning",
+        "Blev uppslukad av en stor fisk efter att ha lämnat i ilska",
+        "Delade havet för ett folk som flydde från tyrannen"
+      ],
+      "answer": "Givet visdom och ett rike och bad om ett rike olikt allt annat efteråt"
+    },
+    "location": {
+      "label": "Nyckelelement",
+      "options": [
+        "En brinnande buske på en helig dalsida",
+        "En grotta där sliprar stannade kvar i åratal",
+        "En brunn i Egypten där en rock hittades",
+        "En armé av djinner, män och fåglar samlades för mig",
+        "En stor ark byggd långt från havet"
+      ],
+      "answer": "En armé av djinner, män och fåglar samlades för mig"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Jag togs upp till Allah efter att ha fått evangeliet",
+        "Jag räddades från en eld som gjordes sval och fridfull",
+        "Jag fick en son som namnges i Boken efter ett glatt budskap",
+        "Djinnen fortsatte arbeta efter min död tills en varelse åt min stav och jag föll",
+        "Jag blev upphöjd till en hög plats och fick ett kungarike i Egypten"
+      ],
+      "answer": "Djinnen fortsatte arbeta efter min död tills en varelse åt min stav och jag föll"
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

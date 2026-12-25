@@ -1,0 +1,61 @@
+{
+  "title": "O governante que ouviu o vale falar",
+  "intro": "Você está prestes a conhecer uma figura do Alcorão cuja história se entrelaça com um vasto reino, uma voz suave em um vale e um sinal que só se tornou claro após a morte. Siga as pistas, desde as mais gerais até os detalhes mais específicos, e tente descobrir o nome deste servo de Alá antes que a pista final revele a resposta.",
+  "clues": [
+    "Alá me concedeu sabedoria e um reino, e eu julguei entre as pessoas.",
+    "Pedi a Alá um reino que não pertencesse a ninguém depois de mim.",
+    "Um exército de gênios, homens e pássaros foi reunido para mim.",
+    "Ouvi uma pequena criatura em um vale alertar seu povo sobre a aproximação do meu exército.",
+    "Sorri ao ouvir isso e orei para ser grato pelas bênçãos de Alá e para praticar boas ações.",
+    "Após minha morte, os gênios continuaram seu trabalho até que uma criatura da terra comeu meu cajado e eu caí; então, eles só souberam da minha morte nesse momento."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "Profeta Dawud",
+        "Profeta Yusuf",
+        "Profeta Moisés",
+        "Profeta Sulaiman",
+        "Profeta Harun"
+      ],
+      "answer": "Profeta Sulaiman"
+    },
+    "trial": {
+      "label": "Teste/Evento",
+      "options": [
+        "Concedida sabedoria e um reino, e depois pediu um reino diferente de qualquer outro.",
+        "Atirado em um poço pelos irmãos e posteriormente libertado da prisão no Egito.",
+        "Construíram uma arca e chamaram pessoas a bordo antes de um grande dilúvio.",
+        "Foi engolido por um grande peixe depois de sair furioso.",
+        "Abriu o mar para um povo que fugia de um tirano."
+      ],
+      "answer": "Concedida sabedoria e um reino, e depois pediu um reino diferente de qualquer outro."
+    },
+    "location": {
+      "label": "Elemento chave",
+      "options": [
+        "Uma sarça ardente na encosta de um vale sagrado",
+        "Uma caverna onde pessoas adormecidas permaneceram por anos.",
+        "Um poço no Egito onde um casaco foi encontrado.",
+        "Um exército de gênios, homens e pássaros se reuniu para mim.",
+        "Uma grande arca construída longe do mar"
+      ],
+      "answer": "Um exército de gênios, homens e pássaros se reuniu para mim."
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Fui levado até Alá depois de receber o Evangelho.",
+        "Fui salvo de um incêndio que foi controlado e tornou o local tranquilo.",
+        "Recebi um filho cujo nome consta no Livro, em homenagem a uma boa notícia.",
+        "O gênio continuou trabalhando após minha morte até que uma criatura comeu meu cajado e eu caí.",
+        "Fui elevado a uma posição elevada e recebi um reino no Egito."
+      ],
+      "answer": "O gênio continuou trabalhando após minha morte até que uma criatura comeu meu cajado e eu caí."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Jülgäniň gepleşini eşiden hökümdar",
+  "intro": "Siz Kurandaky bir şahsyýet bilen duşuşmaga taýarlanýarsyňyz, onuň hekaýasy ägirt uly patyşalygy, jülgedäki kiçijik bir sesi we ölümden soň aýdyňlaşan alamaty birleşdirýär. Iň giň alamatlardan iň anyk jikme-jikliklere çenli alamatlary yzarlaň we soňky alamat jogaby açmazdan öň, Allanyň bu gulunyň adyny tutmaga synanyşyň.",
+  "clues": [
+    "Maňa Alla tarapyndan hikmet we patyşalyk berildi we men adamlaryň arasynda höküm çykardym",
+    "Men Alladan menden soň hiç kime degişli bolmajak bir patyşalyk soradym",
+    "Meniň üçin jynlardan, adamlardan we guşlardan ybarat goşun ýygnaldy",
+    "Men jülgede kiçijik bir jandaryň öz halkyny meniň golaýlaşyp gelýän goşunym barada duýduryş berýändigini eşitdim",
+    "Eşidenlerime ýylgyrdym we Allanyň beren nygmatlaryna şükür etmek we salyh işleri etmek üçin doga etdim.",
+    "Men ölenden soň, jynlar öz işlerini dowam etdirdiler, tä ýer ýüzündäki bir jandar meniň taýagymy iýip, men ýykylýança, şonuň üçin olar meniň ölümim barada diňe şonda bildiler."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kim?",
+      "options": [
+        "Dawut pygamber",
+        "Ýusup pygamber",
+        "Musa pygamber",
+        "Süleýman pygamber",
+        "Harun pygamber"
+      ],
+      "answer": "Süleýman pygamber"
+    },
+    "trial": {
+      "label": "Synag/Waka",
+      "options": [
+        "akyldarlyk we patyşalyk berdi we hiç haçan bolmadyk patyşalygy sorady",
+        "Müsürde doganlar tarapyndan guýa taşlanyp, soňra türmeden boşadyldy",
+        "Beýik silden öň gämi gurup, adamlary gäminiň içine çagyrdy",
+        "Gahar bilen gideninden soň uly balyk tarapyndan ýuwutyldy",
+        "Zalymdan gaçýan halk üçin deňzi iki böldi"
+      ],
+      "answer": "akyldarlyk we patyşalyk berdi we hiç haçan bolmadyk patyşalygy sorady"
+    },
+    "location": {
+      "label": "Esasy element",
+      "options": [
+        "Mukaddes jülge tarapynda ýanýan gyrymsy agaç",
+        "Uklap ýatanlaryň ýyllarboýy galan gowak",
+        "Müsürde palto tapylan guýy",
+        "Jynlardan, adamlardan we guşlardan ybarat goşun meniň üçin düzüldi",
+        "Deňizden uzakda gurlan uly gämi"
+      ],
+      "answer": "Jynlardan, adamlardan we guşlardan ybarat goşun meniň üçin düzüldi"
+    },
+    "outcome": {
+      "label": "Netije",
+      "options": [
+        "Hoş Habar berlenden soň, men Allanyň huzuryna göterildim",
+        "Men sowuk we parahat edilen ýangyndan halas boldum",
+        "Maňa Kitapda hoş habaryň esasynda ady goýlan ogul berildi",
+        "Jynlar meniň ölümimden soň hem işläp durdy, tä bir jandar meniň taýagymy iýýänçä we men ýykylýança.",
+        "Meni ýokary derejä çykardylar we Müsürde patyşalyk berdiler"
+      ],
+      "answer": "Jynlar meniň ölümimden soň hem işläp durdy, tä bir jandar meniň taýagymy iýýänçä we men ýykylýança."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

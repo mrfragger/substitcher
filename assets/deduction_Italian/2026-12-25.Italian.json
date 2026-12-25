@@ -1,0 +1,61 @@
+{
+  "title": "Il sovrano che udì parlare la valle",
+  "intro": "Stai per incontrare una figura del Corano la cui storia intreccia un vasto regno, una voce flebile in una valle e un segno che si è rivelato chiaro solo dopo la morte. Segui gli indizi, dai suggerimenti più generali ai dettagli più specifici, e prova a indovinare il nome di questo servo di Allah prima che l'ultimo indizio riveli la risposta.",
+  "clues": [
+    "Allah mi ha dato saggezza e un regno, e ho giudicato tra gli uomini",
+    "Ho chiesto ad Allah un regno che non appartenesse a nessuno dopo di me",
+    "Un esercito di jinn, uomini e uccelli fu radunato per me",
+    "Ho sentito una piccola creatura in una valle avvertire la sua gente dell'avvicinarsi del mio esercito",
+    "Ho sorriso a ciò che ho sentito e ho pregato di essere grato per le benedizioni di Allah e di compiere opere giuste.",
+    "Dopo la mia morte, i jinn continuarono la loro opera finché una creatura della terra non mangiò il mio bastone e io caddi, quindi seppero della mia morte solo allora"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "Profeta Dawud",
+        "Il profeta Yusuf",
+        "Profeta Mosè",
+        "Profeta Salomone",
+        "Profeta Harun"
+      ],
+      "answer": "Profeta Salomone"
+    },
+    "trial": {
+      "label": "Prova/Evento",
+      "options": [
+        "Gli fu concessa saggezza e un regno e chiese un regno diverso da qualsiasi altro",
+        "Gettato in un pozzo dai fratelli e successivamente liberato dalla prigione in Egitto",
+        "Costruirono un'arca e chiamarono le persone a bordo prima di un grande diluvio.",
+        "Fu inghiottito da un grosso pesce dopo essere partito arrabbiato",
+        "Ha diviso il mare per un popolo in fuga da un tiranno"
+      ],
+      "answer": "Gli fu concessa saggezza e un regno e chiese un regno diverso da qualsiasi altro"
+    },
+    "location": {
+      "label": "Elemento chiave",
+      "options": [
+        "Un roveto ardente sul fianco di una valle sacra",
+        "Una grotta dove i dormienti sono rimasti per anni",
+        "Un pozzo in Egitto dove è stato ritrovato un cappotto",
+        "Un esercito di jinn, uomini e uccelli si è radunato per me",
+        "Una grande arca costruita lontano dal mare"
+      ],
+      "answer": "Un esercito di jinn, uomini e uccelli si è radunato per me"
+    },
+    "outcome": {
+      "label": "Risultato",
+      "options": [
+        "Sono stato portato in cielo da Allah dopo aver ricevuto il Vangelo",
+        "Sono stato salvato da un incendio che si è raffreddato ed è diventato pacifico.",
+        "Mi è stato dato un figlio chiamato nel Libro dopo una lieta novella",
+        "I jinn continuarono a lavorare dopo la mia morte finché una creatura non mangiò il mio bastone e io caddi",
+        "Fui elevato a una posizione elevata e mi fu dato un regno in Egitto"
+      ],
+      "answer": "I jinn continuarono a lavorare dopo la mia morte finché una creatura non mangiò il mio bastone e io caddi"
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

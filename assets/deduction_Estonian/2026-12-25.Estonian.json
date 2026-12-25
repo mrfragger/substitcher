@@ -1,0 +1,61 @@
+{
+  "title": "Valitseja, kes kuulis orgu rääkimas",
+  "intro": "Sa oled kohtumas Koraani tegelasega, kelle lugu ühendab tohutu kuningriigi, väikese hääle orus ja märgi, mis sai selgeks alles pärast surma. Jälgi vihjeid kõige laiematest vihjetest kuni kõige spetsiifilisemate detailideni ja proovi nimetada see Allahi teener enne, kui viimane vihje vastuse paljastab.",
+  "clues": [
+    "Allah andis mulle tarkuse ja kuningriigi ning ma mõistsin inimeste seas kohut",
+    "Ma palusin Allahilt kuningriiki, mis ei kuuluks enam kellelegi pärast mind",
+    "Džinnide, meeste ja lindude armee komplekteeriti minu jaoks",
+    "Kuulsin orus väikest olendit oma rahvast minu läheneva armee eest hoiatamas",
+    "Naeratasin kuuldu peale ja palvetasin, et olla tänulik Allahi õnnistuste eest ja teha õiglasi tegusid.",
+    "Pärast minu surma jätkasid džinnid oma tööd, kuni üks maapealne olend sõi mu kepi ära ja ma kukkusin, nii et nad said mu surmast teada alles siis."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Prohvet Dawud",
+        "Prohvet Yusuf",
+        "Prohvet Musa",
+        "Prohvet Sulaiman",
+        "Prohvet Harun"
+      ],
+      "answer": "Prohvet Sulaiman"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Anti tarkust ja kuningriiki ning paluti kuningriiki, mille sarnast polnud ühelgi teisel pärast seda",
+        "Vennad viskasid ta kaevu ja hiljem vabastasid ta Egiptuse vanglast",
+        "Ehitas laeva ja kutsus inimesed enne suurt veeuputust pardale",
+        "Pärast vihast lahkumist neelas alla suur kala",
+        "Lõikas mere türanni eest põgenevate inimeste jaoks"
+      ],
+      "answer": "Anti tarkust ja kuningriiki ning paluti kuningriiki, mille sarnast polnud ühelgi teisel pärast seda"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Põlev põõsas püha oru nõlval",
+        "Koobas, kus magajad aastaid viibisid",
+        "Egiptuse kaev, kust leiti mantel",
+        "Džinnide, meeste ja lindude armee komplekteerus minu jaoks",
+        "Suur laev, mis ehitati merest kaugele"
+      ],
+      "answer": "Džinnide, meeste ja lindude armee komplekteerus minu jaoks"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Pärast evangeeliumi saamist viidi mind Allahi juurde",
+        "Mind päästeti tulekahjust, mis muudeti jahedaks ja rahulikuks",
+        "Mulle anti poeg, kelle nimi on raamatus rõõmsa sõnumi järgi",
+        "Džinn töötas ka pärast mu surma, kuni üks olend sõi mu kepi ära ja ma kukkusin.",
+        "Mind ülendati kõrgele ja mulle anti kuningriik Egiptuses"
+      ],
+      "answer": "Džinn töötas ka pärast mu surma, kuni üks olend sõi mu kepi ära ja ma kukkusin."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}

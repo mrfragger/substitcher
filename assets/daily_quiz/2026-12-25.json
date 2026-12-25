@@ -1,0 +1,786 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "حَيَوَانَاتٌ مَذْكُورَةٌ فِي الْقُرْآنِ",
+        "nameEn": "Animals and creatures mentioned in the Qur'an",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "بَعِيرٍ",
+            "en": "(of) a camel",
+            "ref": "12:72",
+            "verse": "قَالُوا۟ نَفْقِدُ صُوَاعَ ٱلْمَلِكِ وَلِمَن جَآءَ بِهِۦ حِمْلُ بَعِيرٍۢ وَأَنَا۠ بِهِۦ زَعِيمٌۭ",
+            "verseEn": "They said, \"We are missing the measure of the king. And for he who produces it is [the reward of] a camel's load, and I am responsible for it.\""
+          },
+          {
+            "ar": "الْأَنْعَامِ",
+            "en": "(of) the cattle",
+            "ref": "4:119",
+            "verse": "وَلَأُضِلَّنَّهُمْ وَلَأُمَنِّيَنَّهُمْ وَلَـَٔامُرَنَّهُمْ فَلَيُبَتِّكُنَّ ءَاذَانَ ٱلْأَنْعَـٰمِ وَلَـَٔامُرَنَّهُمْ فَلَيُغَيِّرُنَّ خَلْقَ ٱللَّهِ ۚ وَمَن يَتَّخِذِ ٱلشَّيْطَـٰنَ وَلِيًّۭا مِّن دُونِ ٱللَّهِ فَقَدْ خَسِرَ خُسْرَانًۭا مُّبِينًۭا",
+            "verseEn": "And I will mislead them, and I will arouse in them [sinful] desires, and I will command them so they will slit the ears of cattle, and I will command them so they will change the creation of Allāh.\" And whoever takes Satan as an ally instead of Allāh has certainly sustained a clear loss."
+          },
+          {
+            "ar": "الْحُوتُ",
+            "en": "the fish",
+            "ref": "37:142",
+            "verse": "فَٱلْتَقَمَهُ ٱلْحُوتُ وَهُوَ مُلِيمٌۭ",
+            "verseEn": "Then the fish swallowed him, while he was blameworthy."
+          },
+          {
+            "ar": "دَابَّةً",
+            "en": "a creature",
+            "ref": "27:82",
+            "verse": "۞ وَإِذَا وَقَعَ ٱلْقَوْلُ عَلَيْهِمْ أَخْرَجْنَا لَهُمْ دَآبَّةًۭ مِّنَ ٱلْأَرْضِ تُكَلِّمُهُمْ أَنَّ ٱلنَّاسَ كَانُوا۟ بِـَٔايَـٰتِنَا لَا يُوقِنُونَ",
+            "verseEn": "And when the word [i.e., decree] befalls them, We will bring forth for them a creature from the earth speaking to them, [saying] that the people were, of Our verses, not certain [in faith]."
+          }
+        ]
+      },
+      {
+        "name": "الْقَرَابَةُ",
+        "nameEn": "Family relations mentioned in the Qur'an",
+        "color": "green",
+        "items": [
+          {
+            "ar": "أَهْلِي",
+            "en": "my family",
+            "ref": "20:29",
+            "verse": "وَٱجْعَل لِّى وَزِيرًۭا مِّنْ أَهْلِى",
+            "verseEn": "And appoint for me a minister [i.e., assistant] from my family -"
+          },
+          {
+            "ar": "أَخٍ",
+            "en": "a brother",
+            "ref": "12:77",
+            "verse": "۞ قَالُوٓا۟ إِن يَسْرِقْ فَقَدْ سَرَقَ أَخٌۭ لَّهُۥ مِن قَبْلُ ۚ فَأَسَرَّهَا يُوسُفُ فِى نَفْسِهِۦ وَلَمْ يُبْدِهَا لَهُمْ ۚ قَالَ أَنتُمْ شَرٌّۭ مَّكَانًۭا ۖ وَٱللَّهُ أَعْلَمُ بِمَا تَصِفُونَ",
+            "verseEn": "They said, \"If he steals - a brother of his has stolen before.\" But Joseph kept it within himself and did not reveal it to them. He said, \"You are worse in position, and Allāh is most knowing of what you describe.\""
+          },
+          {
+            "ar": "أَزْوَاجًا",
+            "en": "wives",
+            "ref": "13:38",
+            "verse": "وَلَقَدْ أَرْسَلْنَا رُسُلًۭا مِّن قَبْلِكَ وَجَعَلْنَا لَهُمْ أَزْوَٰجًۭا وَذُرِّيَّةًۭ ۚ وَمَا كَانَ لِرَسُولٍ أَن يَأْتِىَ بِـَٔايَةٍ إِلَّا بِإِذْنِ ٱللَّهِ ۗ لِكُلِّ أَجَلٍۢ كِتَابٌۭ",
+            "verseEn": "And We have already sent messengers before you and assigned to them wives and descendants. And it was not for a messenger to come with a sign except by permission of Allāh. For every term is a decree."
+          },
+          {
+            "ar": "وَلَدٌ",
+            "en": "a son",
+            "ref": "43:81",
+            "verse": "قُلْ إِن كَانَ لِلرَّحْمَـٰنِ وَلَدٌۭ فَأَنَا۠ أَوَّلُ ٱلْعَـٰبِدِينَ",
+            "verseEn": "Say, [O Muḥammad], \"If the Most Merciful had a son, then I would be the first of [his] worshippers.\""
+          }
+        ]
+      },
+      {
+        "name": "فِرَقُ الصَّالِحِينَ",
+        "nameEn": "Groups of the righteous promised Paradise",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "الْمُتَّقِينَ",
+            "en": "the righteous",
+            "ref": "2:241",
+            "verse": "وَلِلْمُطَلَّقَـٰتِ مَتَـٰعٌۢ بِٱلْمَعْرُوفِ ۖ حَقًّا عَلَى ٱلْمُتَّقِينَ",
+            "verseEn": "And for divorced women is a provision according to what is acceptable - a duty upon the righteous."
+          },
+          {
+            "ar": "الْمُحْسِنِينَ",
+            "en": "the good-doers",
+            "ref": "9:91",
+            "verse": "لَّيْسَ عَلَى ٱلضُّعَفَآءِ وَلَا عَلَى ٱلْمَرْضَىٰ وَلَا عَلَى ٱلَّذِينَ لَا يَجِدُونَ مَا يُنفِقُونَ حَرَجٌ إِذَا نَصَحُوا۟ لِلَّهِ وَرَسُولِهِۦ ۚ مَا عَلَى ٱلْمُحْسِنِينَ مِن سَبِيلٍۢ ۚ وَٱللَّهُ غَفُورٌۭ رَّحِيمٌۭ",
+            "verseEn": "There is not upon the weak or upon the ill or upon those who do not find anything to spend any discomfort [i.e., guilt] when they are sincere to Allāh and His Messenger. There is not upon the doers of good any cause [for blame]. And Allāh is Forgiving and Merciful."
+          },
+          {
+            "ar": "الْمُجَاهِدِينَ",
+            "en": "the ones who strive",
+            "ref": "4:95",
+            "verse": "لَّا يَسْتَوِى ٱلْقَـٰعِدُونَ مِنَ ٱلْمُؤْمِنِينَ غَيْرُ أُو۟لِى ٱلضَّرَرِ وَٱلْمُجَـٰهِدُونَ فِى سَبِيلِ ٱللَّهِ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ ۚ فَضَّلَ ٱللَّهُ ٱلْمُجَـٰهِدِينَ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ عَلَى ٱلْقَـٰعِدِينَ دَرَجَةًۭ ۚ وَكُلًّۭا وَعَدَ ٱللَّهُ ٱلْحُسْنَىٰ ۚ وَفَضَّلَ ٱللَّهُ ٱلْمُجَـٰهِدِينَ عَلَى ٱلْقَـٰعِدِينَ أَجْرًا عَظِيمًۭا",
+            "verseEn": "Not equal are those believers remaining [at home] - other than the disabled - and the mujāhideen, [who strive and fight] in the cause of Allāh with their wealth and their lives. Allāh has preferred the mujāhideen through their wealth and their lives over those who remain [behind], by degrees. And to all [i.e., both] Allāh has promised the best [reward]. But Allāh has preferred the mujāhideen over those who remain [behind] with a great reward -"
+          },
+          {
+            "ar": "الْمُقَرَّبُونَ",
+            "en": "those brought near",
+            "ref": "83:21",
+            "verse": "يَشْهَدُهُ ٱلْمُقَرَّبُونَ",
+            "verseEn": "Which is witnessed by those brought near [to Allāh]."
+          }
+        ]
+      },
+      {
+        "name": "أَشْيَاءُ تَغْطِي أَوْ تُظِلُّ",
+        "nameEn": "Things that cover or provide shade",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "قَمِيصَهُ",
+            "en": "his shirt",
+            "ref": "12:25",
+            "verse": "وَٱسْتَبَقَا ٱلْبَابَ وَقَدَّتْ قَمِيصَهُۥ مِن دُبُرٍۢ وَأَلْفَيَا سَيِّدَهَا لَدَا ٱلْبَابِ ۚ قَالَتْ مَا جَزَآءُ مَنْ أَرَادَ بِأَهْلِكَ سُوٓءًا إِلَّآ أَن يُسْجَنَ أَوْ عَذَابٌ أَلِيمٌۭ",
+            "verseEn": "And they both raced to the door, and she tore his shirt from the back, and they found her husband at the door. She said, \"What is the recompense of one who intended evil for your wife but that he be imprisoned or a painful punishment?\""
+          },
+          {
+            "ar": "سَقْفًا",
+            "en": "a roof",
+            "ref": "21:32",
+            "verse": "وَجَعَلْنَا ٱلسَّمَآءَ سَقْفًۭا مَّحْفُوظًۭا ۖ وَهُمْ عَنْ ءَايَـٰتِهَا مُعْرِضُونَ",
+            "verseEn": "And We made the sky a protected ceiling, but they, from its signs, are turning away."
+          },
+          {
+            "ar": "غَوَاشٍ",
+            "en": "coverings",
+            "ref": "7:41",
+            "verse": "لَهُم مِّن جَهَنَّمَ مِهَادٌۭ وَمِن فَوْقِهِمْ غَوَاشٍۢ ۚ وَكَذَٰلِكَ نَجْزِى ٱلظَّـٰلِمِينَ",
+            "verseEn": "They will have from Hell a bed and over them coverings [of fire]. And thus do We recompense the wrongdoers."
+          },
+          {
+            "ar": "ظِلٍّ",
+            "en": "shade",
+            "ref": "28:24",
+            "verse": "فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰٓ إِلَى ٱلظِّلِّ فَقَالَ رَبِّ إِنِّى لِمَآ أَنزَلْتَ إِلَىَّ مِنْ خَيْرٍۢ فَقِيرٌۭ",
+            "verseEn": "So he watered [their flocks] for them; then he went back to the shade and said, \"My Lord, indeed I am, for whatever good You would send down to me, in need.\""
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "حجارة",
+    "display": "حِجَارَة",
+    "hint": "Stones of baked clay rained down upon a people",
+    "verseRef": "15:74",
+    "arabicVerse": "فَجَعَلْنَا عَـٰلِيَهَا سَافِلَهَا وَأَمْطَرْنَا عَلَيْهِمْ حِجَارَةًۭ مِّن سِجِّيلٍ",
+    "verse": "15:74 - And We made the highest part [of the city] its lowest and rained upon them stones of hard clay."
+  },
+  "scramble": {
+    "verseRef": "4:9",
+    "reference": "Surah An-Nisa (4:9)",
+    "segments": [
+      "words 1-3",
+      "words 4-6",
+      "words 7-9",
+      "words 10-12",
+      "words 13-14",
+      "word 15"
+    ],
+    "translations": [
+      "And let fear  those who if",
+      "they left from behind",
+      "offspring weak (and) they would have feared",
+      "about them So let them fear",
+      "Allah and let them speak",
+      "words appropriate"
+    ],
+    "hint": "This verse urges those who would fear for weak offspring left behind them to fear Allah and to speak an upright, right word.",
+    "arabic": "وَلْيَخْشَ ٱلَّذِينَ لَوْ تَرَكُوا۟ مِنْ خَلْفِهِمْ ذُرِّيَّةًۭ ضِعَـٰفًا خَافُوا۟ عَلَيْهِمْ فَلْيَتَّقُوا۟ ٱللَّهَ وَلْيَقُولُوا۟ قَوْلًۭا سَدِيدًا",
+    "words": [
+      "وَلْيَخْشَ ٱلَّذِينَ لَوْ",
+      "تَرَكُوا۟ مِنْ خَلْفِهِمْ",
+      "ذُرِّيَّةًۭ ضِعَـٰفًا خَافُوا۟",
+      "عَلَيْهِمْ فَلْيَتَّقُوا۟",
+      "ٱللَّهَ وَلْيَقُولُوا۟",
+      "قَوْلًۭا سَدِيدًا"
+    ],
+    "verseEn": "And let those [executors and guardians] fear [injustice] as if they [themselves] had left weak offspring behind and feared for them. So let them fear Allāh and speak words of appropriate justice."
+  },
+  "roothive": {
+    "center": "ل",
+    "outer": [
+      "و",
+      "م",
+      "ه",
+      "ي",
+      "ت",
+      "ك"
+    ],
+    "root": {
+      "letters": "وكل",
+      "display": "و ك ل",
+      "translit": "w-k-l",
+      "meaning": "The core idea is entrusting something to a reliable person and relying on them to handle it. From this come words for trusting, a guardian in charge, and someone who has been given responsibility.",
+      "occurrences": 70,
+      "lemmaCount": 4
+    },
+    "words": [
+      {
+        "w": "كلم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "كَلَّمَ",
+            "gloss": "speak",
+            "type": "verb",
+            "root": "كلم",
+            "count": 20,
+            "ref": "2:253",
+            "pos": 9,
+            "alt": [
+              "spoke",
+              "could be made to speak"
+            ],
+            "form": 2
+          },
+          {
+            "lemma": "كَلِم",
+            "gloss": "words",
+            "type": "noun",
+            "root": "كلم",
+            "count": 4,
+            "ref": "4:46",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "كهل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "كَهْل",
+            "gloss": "maturity",
+            "type": "noun",
+            "root": "كهل",
+            "count": 2,
+            "ref": "3:46",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "كيل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "كَيْل",
+            "gloss": "measure",
+            "type": "noun",
+            "root": "كيل",
+            "count": 10,
+            "ref": "12:60",
+            "pos": 6,
+            "alt": [
+              "measurement"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "لهو",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "لَهْو",
+            "gloss": "amusement",
+            "type": "noun",
+            "root": "لهو",
+            "count": 10,
+            "ref": "7:51",
+            "pos": 4,
+            "alt": [
+              "pastime",
+              "idle tales"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ليل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "لَيْل",
+            "gloss": "night",
+            "type": "noun",
+            "root": "ليل",
+            "count": 84,
+            "ref": "10:24",
+            "pos": 30,
+            "alt": [
+              "nights"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ملك",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَلَك",
+            "gloss": "angel",
+            "type": "noun",
+            "root": "ملك",
+            "count": 88,
+            "ref": "6:8",
+            "pos": 5,
+            "alt": [
+              "angels"
+            ]
+          },
+          {
+            "lemma": "مُلْك",
+            "gloss": "dominion",
+            "type": "noun",
+            "root": "ملك",
+            "count": 48,
+            "ref": "2:102",
+            "pos": 6,
+            "alt": [
+              "kingdom"
+            ]
+          },
+          {
+            "lemma": "مَلِك",
+            "gloss": "king",
+            "type": "noun",
+            "root": "ملك",
+            "count": 15,
+            "ref": "2:246",
+            "pos": 17,
+            "alt": [
+              "kings"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مله",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مِلَّة",
+            "gloss": "religion",
+            "type": "noun",
+            "root": "ملل",
+            "count": 15,
+            "ref": "2:130",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "مهل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مُهْل",
+            "gloss": "like molten brass",
+            "type": "noun",
+            "root": "مهل",
+            "count": 3,
+            "ref": "18:29",
+            "pos": 22,
+            "alt": [
+              "like the murky oil",
+              "like molten copper"
+            ]
+          },
+          {
+            "lemma": "مَهِّلِ",
+            "gloss": "allow them respite",
+            "type": "verb",
+            "root": "مهل",
+            "count": 2,
+            "ref": "73:11",
+            "pos": 5,
+            "alt": [
+              "give respite"
+            ],
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "ميل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَيْل",
+            "gloss": "deviation",
+            "type": "noun",
+            "root": "ميل",
+            "count": 2,
+            "ref": "4:27",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "هلك",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "هَلَكَ",
+            "gloss": "died",
+            "type": "verb",
+            "root": "هلك",
+            "count": 5,
+            "ref": "4:176",
+            "pos": 9,
+            "alt": [
+              "destroyed",
+              "is gone"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "هلم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "هَلُمّ",
+            "gloss": "bring forward",
+            "type": "noun",
+            "root": "هلم",
+            "count": 2,
+            "ref": "6:150",
+            "pos": 2,
+            "alt": [
+              "come"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "وكل",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "وُكِّلَ",
+            "gloss": "has been put in charge",
+            "type": "verb",
+            "root": "وكل",
+            "count": 2,
+            "ref": "32:11",
+            "pos": 6,
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "ولي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "وَلِيّ",
+            "gloss": "protector",
+            "type": "noun",
+            "root": "ولي",
+            "count": 86,
+            "ref": "2:107",
+            "pos": 15,
+            "alt": [
+              "allies",
+              "protectors"
+            ]
+          },
+          {
+            "lemma": "وَلَّى",
+            "gloss": "make friends",
+            "type": "verb",
+            "root": "ولي",
+            "count": 30,
+            "ref": "6:129",
+            "pos": 2,
+            "alt": [
+              "turned back",
+              "turned"
+            ],
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "توكل",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "تَوَكَّلْ",
+            "gloss": "puts trust",
+            "type": "verb",
+            "root": "وكل",
+            "count": 40,
+            "ref": "8:49",
+            "pos": 12,
+            "alt": [
+              "put our trust",
+              "put trust"
+            ],
+            "form": 5
+          }
+        ]
+      },
+      {
+        "w": "تولي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "تَوَلَّى",
+            "gloss": "turns away",
+            "type": "verb",
+            "root": "ولي",
+            "count": 78,
+            "ref": "2:205",
+            "pos": 2,
+            "alt": [
+              "turned",
+              "takes as an ally"
+            ],
+            "form": 5
+          }
+        ]
+      },
+      {
+        "w": "كلمه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "كَلِمَة",
+            "gloss": "word",
+            "type": "noun",
+            "root": "كلم",
+            "count": 42,
+            "ref": "2:37",
+            "pos": 5,
+            "alt": [
+              "words",
+              "word of your lord"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "لولو",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "لُؤْلُؤ",
+            "gloss": "pearls",
+            "type": "noun",
+            "root": "لؤلؤ",
+            "count": 6,
+            "ref": "52:24",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "ليله",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "لَيْلَة",
+            "gloss": "night",
+            "type": "noun",
+            "root": "ليل",
+            "count": 8,
+            "ref": "2:51",
+            "pos": 5,
+            "alt": [
+              "nights"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ملكت",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَلَكَتْ",
+            "gloss": "possess",
+            "type": "verb",
+            "root": "ملك",
+            "count": 44,
+            "ref": "4:3",
+            "pos": 23,
+            "alt": [
+              "have power",
+              "rightfully possess"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "ملوم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَلُوم",
+            "gloss": "blameworthy",
+            "type": "passive participle",
+            "root": "لوم",
+            "count": 5,
+            "ref": "17:29",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "مليت",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُلِئَتْ",
+            "gloss": "filled",
+            "type": "verb",
+            "root": "ملأ",
+            "count": 6,
+            "ref": "72:8",
+            "pos": 5,
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "مليم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُلِيم",
+            "gloss": "blameworthy",
+            "type": "active participle",
+            "root": "لوم",
+            "count": 2,
+            "ref": "37:142",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "مهلك",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُهْلِك",
+            "gloss": "one to destroy",
+            "type": "active participle",
+            "root": "هلك",
+            "count": 5,
+            "ref": "6:131",
+            "pos": 6,
+            "alt": [
+              "one who destroys",
+              "going to destroy"
+            ]
+          },
+          {
+            "lemma": "مَهْلِك",
+            "gloss": "destruction",
+            "type": "noun",
+            "root": "هلك",
+            "count": 2,
+            "ref": "27:49",
+            "pos": 11
+          }
+        ]
+      },
+      {
+        "w": "مولي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَوْلَى",
+            "gloss": "relation",
+            "type": "noun",
+            "root": "ولي",
+            "count": 18,
+            "ref": "44:41",
+            "pos": 4,
+            "alt": [
+              "protector"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "وكيل",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "وَكِيل",
+            "gloss": "disposer of affairs",
+            "type": "noun",
+            "root": "وكل",
+            "count": 24,
+            "ref": "4:81",
+            "pos": 24,
+            "alt": [
+              "guardian",
+              "trustee"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "متوكل",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "مُتَوَكِّل",
+            "gloss": "ones who put trust",
+            "type": "active participle",
+            "root": "وكل",
+            "count": 4,
+            "ref": "3:159",
+            "pos": 30,
+            "alt": [
+              "trust"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ملكوت",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مَلَكُوت",
+            "gloss": "dominion",
+            "type": "noun",
+            "root": "ملك",
+            "count": 4,
+            "ref": "6:75",
+            "pos": 4,
+            "alt": [
+              "kingdom",
+              "is dominion"
+            ]
+          }
+        ]
+      }
+    ],
+    "otherFamily": [],
+    "maxScore": 51,
+    "featuredRoot": "وكل"
+  }
+}

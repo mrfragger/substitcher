@@ -1,0 +1,61 @@
+{
+  "title": "Ilay Mpitondra Izay Nandre ny Lohasahan'i Lohasaha Niteny",
+  "intro": "Hihaona amin'ny olona iray avy ao amin'ny CORAN ianao izay manana tantara mifandray amin'ny fanjakana midadasika, feo kely ao an-dohasaha, ary famantarana izay tsy nazava raha tsy taorian'ny fahafatesana. Araho ireo fanoroana manomboka amin'ny fanoroana mivelatra indrindra ka hatramin'ny antsipiriany manokana indrindra, ary andramo tononina ny anaran'io mpanompon'i Allah io alohan'ny hampisehoan'ny fanoroana farany ny valiny.",
+  "clues": [
+    "Nomen'Andriamanitra fahendrena sy fanjakana aho, ary nitsara teo amin'ny olona aho",
+    "Nangataka tamin'Andriamanitra aho mba hahazo fanjakana izay tsy ho an'iza na iza aorian'ny tenako intsony.",
+    "Nisy tafika jiny, olombelona ary vorona voangona ho ahy",
+    "Nandre zavaboary kely iray tao an-dohasaha aho nampitandrina ny olony momba ny tafiko manatona.",
+    "Nitsiky aho tamin'izay reko ary nivavaka mba ho feno fankasitrahana noho ny fitahian'i Allah sy hanao asa soa.",
+    "Taorian'ny nahafatesako dia nanohy ny asany ireo jiny mandra-pihinan'ny zavaboary avy amin'ny tany ny tehiko ka nianjera aho, ka tamin'izay vao fantatr'izy ireo ny fahafatesako."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Mpaminany Davida",
+        "Mpaminany Yusuf",
+        "Mpaminany Musa",
+        "Mpaminany Solaimana",
+        "Mpaminany Harona"
+      ],
+      "answer": "Mpaminany Solaimana"
+    },
+    "trial": {
+      "label": "Fitsapana/Hetsika",
+      "options": [
+        "Nomena fahendrena sy fanjakana ary nangataka fanjakana tsy manan-tsahala taorian'izay",
+        "Natsipin'ireo rahalahy tao anaty lavadrano ary avy eo dia nafahana avy tao am-ponja tany Ejipta",
+        "Nanangana sambo fiara ary niantso ny olona hiditra tao alohan'ny safodrano lehibe",
+        "Natelin'ny trondro goavambe iray rehefa avy nandeha tamim-pahatezerana",
+        "Nanasaraka ny ranomasina ho an'ny vahoaka nandositra mpitondra jadona"
+      ],
+      "answer": "Nomena fahendrena sy fanjakana ary nangataka fanjakana tsy manan-tsahala taorian'izay"
+    },
+    "location": {
+      "label": "Singa fototra",
+      "options": [
+        "Kirihitra mirehitra eo amin'ny ilan'ny lohasaha masina",
+        "Lava-bato izay nipetrahan'ny olona natory nandritra ny taona maro",
+        "Lavadrano iray tany Ejipta izay nahitana akanjo lava",
+        "Tafiky ny jiny, ny olombelona ary ny vorona no nivory ho ahy",
+        "Sambo lehibe iray naorina lavitra ny ranomasina"
+      ],
+      "answer": "Tafiky ny jiny, ny olombelona ary ny vorona no nivory ho ahy"
+    },
+    "outcome": {
+      "label": "vokatra",
+      "options": [
+        "Nentina tany amin'i Allah aho rehefa avy nomena ny Filazantsara",
+        "Voavonjy tamin'ny afo izay natao mangatsiaka sy milamina aho",
+        "Nomena zanaka lahy voatonona anarana ao amin'ny Boky aho taorian'ny vaovao mahafaly",
+        "Nanohy niasa ny jiny taorian'ny nahafatesako mandra-pihinan'ny zavaboary iray ny tehiko ka nianjera aho.",
+        "Nobeazina ho amin'ny toerana avo aho ary nomena fanjakana tany Ejipta"
+      ],
+      "answer": "Nanohy niasa ny jiny taorian'ny nahafatesako mandra-pihinan'ny zavaboary iray ny tehiko ka nianjera aho."
+    }
+  },
+  "verseRef": "6:84",
+  "arabic": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "verse": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good. (6:84)"
+}
