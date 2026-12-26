@@ -1,5 +1,6 @@
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:path/path.dart' as path;
 
 import '../services/ffmpeg_service.dart';
@@ -9,7 +10,12 @@ enum CaptureAction { start, selectArea }
 
 /// Edits [s] in place. Returns null if closed.
 Future<CaptureAction?> showCaptureSettingsDialog(
-    BuildContext context, CaptureSettings s) {
+  BuildContext context,
+  CaptureSettings s, {
+  required int Function(int surah) ayahCount,
+}) {
+  // Changing it rebuilds the text field with the pasted text.
+  var pasted = 0;
   return showDialog<CaptureAction>(
     context: context,
     builder: (ctx) => StatefulBuilder(
@@ -45,9 +51,13 @@ Future<CaptureAction?> showCaptureSettingsDialog(
         }
 
         final juz = {for (var i = 1; i <= 30; i++) i: '$i'};
+        final list =
+            s.byVerses ? VerseList.parse(s.verses, ayahCount) : null;
+        final canStart =
+            list == null || (list.error == null && list.ranges.isNotEmpty);
         final wholeWindow = s.area == const Rect.fromLTWH(0, 0, 1, 1);
         return AlertDialog(
-          title: const Text('Capture Juz videos', style: TextStyle(fontSize: 16)),
+          title: const Text('Capture videos', style: TextStyle(fontSize: 16)),
           content: SizedBox(
             width: 520,
             child: SingleChildScrollView(
@@ -55,15 +65,71 @@ Future<CaptureAction?> showCaptureSettingsDialog(
                 mainAxisSize: MainAxisSize.min,
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
+                  SegmentedButton<bool>(
+                    segments: const [
+                      ButtonSegment(value: false, label: Text('Juz')),
+                      ButtonSegment(value: true, label: Text('Verses')),
+                    ],
+                    selected: {s.byVerses},
+                    onSelectionChanged: (v) =>
+                        setState(() => s.byVerses = v.first),
+                  ),
+                  const SizedBox(height: 12),
+                  if (s.byVerses) ...[
+                    TextFormField(
+                      key: ValueKey(pasted),
+                      initialValue: s.verses,
+                      minLines: 2,
+                      maxLines: 5,
+                      style: const TextStyle(fontSize: 13),
+                      decoration: const InputDecoration(
+                        border: OutlineInputBorder(),
+                        hintText: '1:1-7; 2:1-5, 255; 2:284-3:9; 112-114',
+                      ),
+                      onChanged: (v) => setState(() => s.verses = v),
+                    ),
+                    Row(children: [
+                      Expanded(
+                        child: Text(
+                          list!.error ??
+                              (list.ranges.isEmpty
+                                  ? 'Type verses, or press Copy next to a topic’s All button and paste here.'
+                                  : 'One video: ${list.ranges.length} range${list.ranges.length == 1 ? '' : 's'}, '
+                                      '${list.verseCount} verse${list.verseCount == 1 ? '' : 's'}'),
+                          style: TextStyle(
+                              fontSize: 12,
+                              color: list.error == null
+                                  ? Colors.white54
+                                  : Colors.orangeAccent),
+                        ),
+                      ),
+                      TextButton(
+                        onPressed: () async {
+                          final data =
+                              await Clipboard.getData(Clipboard.kTextPlain);
+                          final text = data?.text?.trim() ?? '';
+                          if (text.isEmpty || !ctx.mounted) return;
+                          setState(() {
+                            s.verses = text;
+                            pasted++;
+                          });
+                        },
+                        child: const Text('Paste'),
+                      ),
+                    ]),
+                    const SizedBox(height: 8),
+                  ],
                   Wrap(spacing: 24, runSpacing: 12, children: [
-                    pick<int>('From Juz', s.fromJuz, juz, (v) {
-                      s.fromJuz = v;
-                      if (s.toJuz < v) s.toJuz = v;
-                    }),
-                    pick<int>('To Juz', s.toJuz, juz, (v) {
-                      s.toJuz = v;
-                      if (s.fromJuz > v) s.fromJuz = v;
-                    }),
+                    if (!s.byVerses) ...[
+                      pick<int>('From Juz', s.fromJuz, juz, (v) {
+                        s.fromJuz = v;
+                        if (s.toJuz < v) s.toJuz = v;
+                      }),
+                      pick<int>('To Juz', s.toJuz, juz, (v) {
+                        s.toJuz = v;
+                        if (s.fromJuz > v) s.fromJuz = v;
+                      }),
+                    ],
                     pick<int>('Frame rate', s.fps,
                         const {30: '30 fps', 60: '60 fps'}, (v) => s.fps = v),
                     pick<bool>(
@@ -106,8 +172,9 @@ Future<CaptureAction?> showCaptureSettingsDialog(
                       child: const Text('Change'),
                     ),
                   ]),
-                  check('Skip Juz already captured', s.skipExisting,
-                      (v) => s.skipExisting = v),
+                  if (!s.byVerses)
+                    check('Skip Juz already captured', s.skipExisting,
+                        (v) => s.skipExisting = v),
                   const Divider(),
                   check('Encode all after capturing (Homebrew ffmpeg)',
                       s.encode, (v) => s.encode = v),
@@ -165,7 +232,9 @@ Future<CaptureAction?> showCaptureSettingsDialog(
                 child: const Text('Close')),
             FilledButton(
               autofocus: true,
-              onPressed: () => Navigator.pop(ctx, CaptureAction.start),
+              onPressed: canStart
+                  ? () => Navigator.pop(ctx, CaptureAction.start)
+                  : null,
               child: const Text('Start capture'),
             ),
           ],

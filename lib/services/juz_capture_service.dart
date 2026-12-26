@@ -7,10 +7,120 @@ import 'package:flutter/services.dart';
 import 'package:path/path.dart' as path;
 import 'package:shared_preferences/shared_preferences.dart';
 
+/// One run of ayahs inside a single surah.
+typedef VerseRange = ({int surah, int from, int to});
+
+/// A typed or pasted verse list such as "1:1-7; 2:1-5, 255; 112  # Manzil".
+class VerseList {
+  VerseList._(this.ranges, this.title, this.error);
+
+  final List<VerseRange> ranges;
+
+  /// The text after the first "#", used to name the video.
+  final String title;
+
+  /// Why the list cannot be captured, or null if it can.
+  final String? error;
+
+  int get verseCount => ranges.fold(0, (n, r) => n + r.to - r.from + 1);
+
+  /// Separators: semicolon or new line. A comma adds more verses from the
+  /// same surah. Accepted forms: 112, 78-114, 2:255, 2:1-5, 2:284-3:9.
+  static VerseList parse(String text, int Function(int surah) ayahCount) {
+    final ranges = <VerseRange>[];
+    var title = '';
+    VerseList fail(String why) => VerseList._(const [], title, why);
+
+    final form = RegExp(r'^(\d+)(?::(\d+))?(?:-(\d+)(?::(\d+))?)?$');
+    for (var line in text.split('\n')) {
+      final hash = line.indexOf('#');
+      if (hash >= 0) {
+        if (title.isEmpty) title = line.substring(hash + 1).trim();
+        line = line.substring(0, hash);
+      }
+      for (final group in line.split(';')) {
+        int? context; // set once the group names a surah:ayah
+        for (final raw in group.split(',')) {
+          var part = raw
+              .replaceAll(RegExp(r'[(){}\[\]]'), '')
+              .replaceAll(RegExp('[–—]'), '-')
+              .replaceAllMapped(RegExp(r'\s*([:-])\s*'), (m) => m[1]!)
+              .trim();
+          if (part.isEmpty) continue;
+          if (context != null && !part.split('-').first.contains(':')) {
+            part = '$context:$part';
+          }
+          final m = form.firstMatch(part);
+          if (m == null) return fail('Cannot read “${raw.trim()}”');
+          final a = int.tryParse(m[1]!) ?? 0;
+          final b = int.tryParse(m[2] ?? '');
+          final c = int.tryParse(m[3] ?? '');
+          final d = int.tryParse(m[4] ?? '');
+
+          final int surah1 = a;
+          int surah2 = a;
+          int? from = b;
+          int? to = b;
+          if (d != null) {
+            surah2 = c!; // 2:284-3:9
+            from = b ?? 1;
+            to = d;
+          } else if (c != null && b != null) {
+            to = c; // 2:1-5, or the short form 2:255-7
+            final start = m[2]!, end = m[3]!;
+            if (c < b && end.length < start.length) {
+              to = int.parse(
+                  start.substring(0, start.length - end.length) + end);
+            }
+          } else if (c != null) {
+            surah2 = c; // 78-114
+          }
+
+          if (surah1 < 1 || surah2 > 114 || surah2 < surah1) {
+            return fail('“${raw.trim()}” has a wrong surah number');
+          }
+          for (var s = surah1; s <= surah2; s++) {
+            final count = ayahCount(s);
+            final first = s == surah1 ? from ?? 1 : 1;
+            final last = s == surah2 ? to ?? count : count;
+            if (first < 1 || last > count || last < first) {
+              return fail('“${raw.trim()}”: surah $s has ayahs 1 to $count');
+            }
+            ranges.add((surah: s, from: first, to: last));
+          }
+          if (b != null) context = surah2;
+        }
+      }
+    }
+    return VerseList._(ranges, title, null);
+  }
+
+  /// A name that is safe to save the video under.
+  String get fileName {
+    var name = title
+        .replaceAll(RegExp(r'[/\\:*?"<>|\x00-\x1F]'), '-')
+        .replaceFirst(RegExp(r'^[.\s]+'), '');
+    name = String.fromCharCodes(name.runes.take(60)).trim();
+    if (name.isNotEmpty || ranges.isEmpty) return name;
+
+    String label(VerseRange r) => r.to > r.from
+        ? '${r.surah}.${r.from}-${r.to}'
+        : '${r.surah}.${r.from}';
+    return ranges.length == 1
+        ? 'Verses ${label(ranges.first)}'
+        : 'Verses ${label(ranges.first)} to ${label(ranges.last)} '
+            '(${ranges.length} ranges)';
+  }
+}
+
 /// Everything chosen in the Capture dialog, remembered between launches.
 class CaptureSettings {
   int fromJuz = 1;
   int toJuz = 30;
+
+  /// Capture the list in [verses] as one video instead of whole Juz.
+  bool byVerses = false;
+  String verses = '';
   String folder = path.join(
       Platform.environment['HOME'] ?? '.', 'Movies', 'SubStitcher Capture');
 
@@ -38,6 +148,8 @@ class CaptureSettings {
       final j = jsonDecode(raw) as Map<String, dynamic>;
       s.fromJuz = j['fromJuz'] ?? s.fromJuz;
       s.toJuz = j['toJuz'] ?? s.toJuz;
+      s.byVerses = j['byVerses'] ?? s.byVerses;
+      s.verses = j['verses'] ?? s.verses;
       s.folder = j['folder'] ?? s.folder;
       final a = (j['area'] as List?)?.map((v) => (v as num).toDouble()).toList();
       if (a != null) s.area = Rect.fromLTWH(a[0], a[1], a[2], a[3]);
@@ -64,6 +176,8 @@ class CaptureSettings {
       jsonEncode({
         'fromJuz': fromJuz,
         'toJuz': toJuz,
+        'byVerses': byVerses,
+        'verses': verses,
         'folder': folder,
         'area': [area.left, area.top, area.width, area.height],
         'fps': fps,

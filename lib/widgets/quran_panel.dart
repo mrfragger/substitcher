@@ -1521,7 +1521,26 @@ class _QuranPanelState extends State<QuranPanel> {
     });
   }
 
-  Widget _buildPlayAllChips(List<QuranVerseRef> refs, int index) {
+  /// Copies the refs as text that the Capture dialog and Browse both read.
+  void _copyRefs(List<QuranVerseRef> refs, String topic) {
+    final list = refs.map((r) {
+      if (r.isFullSurah) return '${r.surah}';
+      final to = r.toAyah ?? r.fromAyah;
+      return to > r.fromAyah
+          ? '${r.surah}:${r.fromAyah}-$to'
+          : '${r.surah}:${r.fromAyah}';
+    }).join('; ');
+    final title = topic.replaceAll(RegExp(r'[{}]'), '').trim();
+    Clipboard.setData(ClipboardData(text: '$list  # $title'));
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        content: Text('Copied ${refs.length} refs of "$title"'),
+        duration: const Duration(seconds: 2),
+      ),
+    );
+  }
+
+  Widget _buildPlayAllChips(List<QuranVerseRef> refs, int index, String topic) {
     final playableRefs = refs.map((r) {
       if (r.isFullSurah) {
         return QuranVerseRef(
@@ -1590,6 +1609,36 @@ class _QuranPanelState extends State<QuranPanel> {
                   ),
                 ),
               ],
+            ),
+          ),
+        ),
+        const SizedBox(width: 6),
+        Tooltip(
+          message: 'Copy these verses (paste into Capture)',
+          child: GestureDetector(
+            onTap: () => _copyRefs(refs, topic),
+            child: Container(
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+              decoration: BoxDecoration(
+                color: Colors.blueGrey.withAlpha(60),
+                borderRadius: BorderRadius.circular(6),
+                border: Border.all(color: Colors.blueGrey),
+              ),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: const [
+                  Icon(Icons.copy, size: 13, color: Colors.white70),
+                  SizedBox(width: 4),
+                  Text(
+                    'Copy',
+                    style: TextStyle(
+                      color: Colors.white70,
+                      fontSize: 12,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
+                ],
+              ),
             ),
           ),
         ),
@@ -2278,7 +2327,9 @@ class _QuranPanelState extends State<QuranPanel> {
     // Semicolons separate references: 1:1-7; 2:1-3; 112
     // A comma adds more verses from the same surah: 2:1-5, 255
     final parts = <String>[];
-    for (final group in _tafsirRefController.text.split(';')) {
+    // Text after "#" is the topic name that Copy adds.
+    for (final group
+        in _tafsirRefController.text.split('#').first.split(';')) {
       String? surah; // set once the group names a surah:ayah
       for (final raw in group.split(',')) {
         var part = raw
@@ -4224,7 +4275,7 @@ class _QuranPanelState extends State<QuranPanel> {
                                         runSpacing: 6,
                                         children: [
                                           if (widget.isQuranLoaded && widget.onPlayAllRequested != null && entry.refs.length > 1)
-                                            _buildPlayAllChips(entry.refs, index),
+                                            _buildPlayAllChips(entry.refs, index, entry.topic),
                                           if (!widget.isQuranLoaded && entry.refs.length > 1)
                                             _buildLookupAllChip(entry.refs, index),
                                           ...entry.refs.map((ref) {

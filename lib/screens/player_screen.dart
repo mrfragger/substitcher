@@ -461,6 +461,9 @@ class _PlayerScreenState extends State<PlayerScreen>
 
   // Capture: Juz videos, recorded one after another.
   bool _capturingJuz = false;
+
+  /// True while a capture seeks to a verse that does not follow the last one.
+  bool _captureJumping = false;
   bool _captureCancelled = false;
   /// Completes when the last ayah of the Juz being recorded has played.
   Completer<void>? _captureDone;
@@ -1024,6 +1027,12 @@ class _PlayerScreenState extends State<PlayerScreen>
 
       // Small settle time so the decoder drops any leftover buffer.
       await Future.delayed(const Duration(milliseconds: 300));
+      if (_captureJumping) {
+        // Show the new verse's subtitle before its audio starts.
+        _captureJumping = false;
+        _updateCurrentSubtitle();
+        await WidgetsBinding.instance.endOfFrame;
+      }
       if (startPlaying) await player.play();
     } finally {
       _suppressPauseSideEffects = false;
@@ -1193,6 +1202,12 @@ class _PlayerScreenState extends State<PlayerScreen>
     if (_quranQueue != null && _quranQueue!.isNotEmpty) {
       final next = _quranQueue!.removeAt(0);
       _navigatingFromQueue = true;
+      // While capturing a jump, hold the finished verse on screen so the one
+      // that follows it in the file is neither shown nor heard.
+      if (_capturingJuz && !_continuesGaplessly(next)) {
+        _captureJumping = true;
+        player.pause();
+      }
       _navigateToQuranVerse(next, _quranQueueFilteredIndex); // pauses itself if it must seek
     } else {
       player.pause();
@@ -1309,6 +1324,22 @@ class _PlayerScreenState extends State<PlayerScreen>
     if (state == AppLifecycleState.resumed) {
       _adhanClockService.checkNow();
     }
+  }
+
+  /// Whether [next] starts in this file exactly where the current verse ends.
+  bool _continuesGaplessly(QuranVerseRef next) {
+    final book = _currentAudiobook;
+    if (book == null || _currentChapterIndex >= book.chapters.length) {
+      return false;
+    }
+    if (_quranFileForSurah(next.surah, book.path) != book.path) return false;
+    final index = book.chapters
+        .indexWhere((c) => c.title.startsWith(next.chapterIdStart));
+    if (index == -1) return false;
+    final gap = (book.chapters[index].startTime -
+            book.chapters[_currentChapterIndex].endTime)
+        .abs();
+    return gap < const Duration(milliseconds: 300);
   }
 
   void _updateWakelock() {
@@ -1620,6 +1651,8 @@ class _PlayerScreenState extends State<PlayerScreen>
   }
 
   void _checkChapterBoundary(Duration position) {
+    // Positions reported mid-seek belong to the verse being left.
+    if (_captureJumping) return;
     if (_currentAudiobook == null || _currentAudiobook!.chapters.isEmpty)
       return;
     if (_currentChapterIndex >= _currentAudiobook!.chapters.length) return;
@@ -5146,6 +5179,7 @@ class _PlayerScreenState extends State<PlayerScreen>
   void _updateCurrentSubtitle() {
     // Keeps the next ayah from flashing into the end of a captured Juz.
     if (_capturingJuz && (_captureDone?.isCompleted ?? false)) return;
+    if (_captureJumping) return;
     if (_subtitles.isEmpty) {
       if (_currentSubtitleText.isNotEmpty) {
         setState(() {
@@ -11461,7 +11495,11 @@ class _PlayerScreenState extends State<PlayerScreen>
     final settings = await CaptureSettings.load();
     while (true) {
       if (!mounted) return;
-      final action = await showCaptureSettingsDialog(context, settings);
+      final action = await showCaptureSettingsDialog(
+        context,
+        settings,
+        ayahCount: (surah) => quranVerseCounts[surah]!,
+      );
       await settings.save();
       if (!mounted) return;
       if (action == null) {
@@ -11508,14 +11546,54 @@ class _PlayerScreenState extends State<PlayerScreen>
         return;
       }
     }
+    // One entry per video.
+    final jobs = <({String label, String name, List<QuranVerseRef> refs})>[];
+    QuranVerseRef verseRef(int surah, int from, int to) => QuranVerseRef(
+          surah: surah,
+          fromAyah: from,
+          toAyah: to,
+          isFullSurah: false,
+        );
+    if (settings.byVerses) {
+      final list = VerseList.parse(
+          settings.verses, (surah) => quranVerseCounts[surah]!);
+      if (list.error != null || list.ranges.isEmpty) {
+        await _showCaptureMessage(list.error ?? 'No verses to capture.');
+        return;
+      }
+      // An earlier video is never replaced.
+      var name = list.fileName;
+      for (var n = 2;; n++) {
+        final file = path.join(outputDir, '$name.mp4');
+        if (!await File(file).exists() &&
+            !await File(BatchEncoder.outputFor(file)).exists()) break;
+        name = '${list.fileName} $n';
+      }
+      jobs.add((
+        label: name,
+        name: name,
+        refs: [for (final r in list.ranges) verseRef(r.surah, r.from, r.to)],
+      ));
+    } else {
+      for (var juz = settings.fromJuz; juz <= settings.toJuz; juz++) {
+        jobs.add((
+          label: 'Juz $juz',
+          name: 'Juz ${juz.toString().padLeft(2, '0')}',
+          refs: [
+            for (final s in juzSegments[juz - 1])
+              verseRef(s.surah, s.from, s.to)
+          ],
+        ));
+      }
+    }
+
     final missing = <String>{};
-    for (var juz = settings.fromJuz; juz <= settings.toJuz; juz++) {
-      for (final segment in juzSegments[juz - 1]) {
-        final file = _quranFileForSurah(segment.surah, bookPath);
+    for (final job in jobs) {
+      for (final ref in job.refs) {
+        final file = _quranFileForSurah(ref.surah, bookPath);
         if (file == null || !await File(file).exists()) {
-          missing.add(file == null
-              ? 'Surah ${segment.surah}'
-              : path.basename(file));
+          missing.add(
+              file == null ? 'Surah ${ref.surah}' : path.basename(file));
         }
       }
     }
@@ -11560,23 +11638,26 @@ class _PlayerScreenState extends State<PlayerScreen>
     var captured = 0;
     String? problem;
     try {
-      for (var juz = settings.fromJuz; juz <= settings.toJuz; juz++) {
+      for (final job in jobs) {
         if (_captureCancelled || !mounted) break;
-        final name = 'Juz ${juz.toString().padLeft(2, '0')}';
-        final file = path.join(outputDir, '$name.mp4');
+        final file = path.join(outputDir, '${job.name}.mp4');
         final hasOriginal = await File(file).exists();
         final hasCompressed =
             await File(BatchEncoder.outputFor(file)).exists();
-        if (settings.skipExisting && (hasOriginal || hasCompressed)) {
+        if (!settings.byVerses &&
+            settings.skipExisting &&
+            (hasOriginal || hasCompressed)) {
           if (hasOriginal && !hasCompressed) toEncode.add(file);
           continue;
         }
-        final first = juzSegments[juz - 1].first;
-        final last = juzSegments[juz - 1].last;
-        window?.title = 'Capturing Juz $juz '
-            '(${first.surah}:${first.from} to ${last.surah}:${last.to}) '
-            '(up to Juz ${settings.toJuz}) — Esc stops';
-        await _captureOneJuz(juz, file, settings);
+        final first = job.refs.first;
+        final last = job.refs.last;
+        final upTo =
+            settings.byVerses ? '' : '(up to Juz ${settings.toJuz}) ';
+        window?.title = 'Capturing ${job.label} '
+            '(${first.surah}:${first.fromAyah} to ${last.surah}:${last.toAyah}) '
+            '$upTo— Esc stops';
+        await _captureOneJuz(job.refs, job.label, file, settings);
         toEncode.add(file);
         captured++;
       }
@@ -11585,6 +11666,7 @@ class _PlayerScreenState extends State<PlayerScreen>
     } finally {
       NativeCapture.onFailure(null);
       _captureDone = null;
+      _captureJumping = false;
       await player.pause();
       _quranQueue = null;
       _pendingStopRef = null;
@@ -11615,24 +11697,17 @@ class _PlayerScreenState extends State<PlayerScreen>
     await _showCaptureMessage([
       if (_captureCancelled) 'Capture stopped.',
       if (problem != null) 'Capture stopped by a problem: $problem',
-      'Captured $captured Juz. Saved in $outputDir',
+      settings.byVerses
+          ? 'Captured $captured video${captured == 1 ? '' : 's'}. Saved in $outputDir'
+          : 'Captured $captured Juz. Saved in $outputDir',
       ...results,
     ].join('\n'));
   }
 
-  Future<void> _captureOneJuz(
-      int juz, String file, CaptureSettings settings) async {
-    final refs = [
-      for (final s in juzSegments[juz - 1])
-        QuranVerseRef(
-          surah: s.surah,
-          fromAyah: s.from,
-          toAyah: s.to,
-          isFullSurah: false,
-        ),
-    ];
-
-    // Cue the first ayah, paused, with the rest of the Juz queued behind it.
+  /// Records [refs], in order, into [file].
+  Future<void> _captureOneJuz(List<QuranVerseRef> refs, String label,
+      String file, CaptureSettings settings) async {
+    // Cue the first ayah, paused, with the rest of the list queued behind it.
     await player.pause();
     _captureDone = null;
     _lastRangeEndAt = null;
@@ -11640,6 +11715,7 @@ class _PlayerScreenState extends State<PlayerScreen>
     _quranQueue = refs.sublist(1);
     _quranQueueFilteredIndex = 0;
     _navigatingFromQueue = true;
+    _captureJumping = true;
     await _navigateToQuranVerse(refs.first, 0, startPlaying: false);
     final chapters = _currentAudiobook?.chapters ?? [];
     if (_pendingStopRef == null ||
@@ -11647,10 +11723,10 @@ class _PlayerScreenState extends State<PlayerScreen>
         !chapters[_currentChapterIndex]
             .title
             .startsWith(refs.first.chapterIdStart)) {
-      throw Exception('Could not cue the start of Juz $juz');
+      throw Exception('Could not cue the start of $label');
     }
     if (_subtitles.isEmpty) {
-      throw Exception('No subtitles are loaded for Juz $juz');
+      throw Exception('No subtitles are loaded for $label');
     }
     if (_captureCancelled || !mounted) throw Exception('Cancelled');
     ScaffoldMessenger.of(context).clearSnackBars();
@@ -11683,7 +11759,7 @@ class _PlayerScreenState extends State<PlayerScreen>
         lastPosition = _currentPosition;
         if (stuck >= 45) {
           done.completeError(
-              Exception('Playback stopped for 45 seconds during Juz $juz'));
+              Exception('Playback stopped for 45 seconds during $label'));
         }
       });
       await done.future;
