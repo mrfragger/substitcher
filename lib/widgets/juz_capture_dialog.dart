@@ -108,8 +108,6 @@ Future<CaptureAction?> showCaptureSettingsDialog(
                   ]),
                   check('Skip Juz already captured', s.skipExisting,
                       (v) => s.skipExisting = v),
-                  check('Hide the volume pop-up while recording', s.hideVolume,
-                      (v) => s.hideVolume = v),
                   const Divider(),
                   check('Encode all after capturing (Homebrew ffmpeg)',
                       s.encode, (v) => s.encode = v),

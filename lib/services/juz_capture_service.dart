@@ -19,7 +19,6 @@ class CaptureSettings {
   int fps = 30;
   bool captureHevc = false;
   bool skipExisting = true;
-  bool hideVolume = false;
 
   bool encode = true;
   String resolution = '1080p'; // original | 1080p | 720p
@@ -45,7 +44,6 @@ class CaptureSettings {
       s.fps = j['fps'] ?? s.fps;
       s.captureHevc = j['captureHevc'] ?? s.captureHevc;
       s.skipExisting = j['skipExisting'] ?? s.skipExisting;
-      s.hideVolume = j['hideVolume'] ?? s.hideVolume;
       s.encode = j['encode'] ?? s.encode;
       s.resolution = j['resolution'] ?? s.resolution;
       s.videoCodec = j['videoCodec'] ?? s.videoCodec;
@@ -71,7 +69,6 @@ class CaptureSettings {
         'fps': fps,
         'captureHevc': captureHevc,
         'skipExisting': skipExisting,
-        'hideVolume': hideVolume,
         'encode': encode,
         'resolution': resolution,
         'videoCodec': videoCodec,
@@ -100,10 +97,6 @@ class NativeCapture {
   static Future<bool> permission() async =>
       await _channel.invokeMethod<bool>('permission') ?? false;
 
-  /// Needed to hide the volume pop-up. Prompts when not yet allowed.
-  static Future<bool> accessibility() async =>
-      await _channel.invokeMethod<bool>('accessibility') ?? false;
-
   static Future<void> start(String output, CaptureSettings s) =>
       _channel.invokeMethod('start', {
         'output': output,
@@ -113,7 +106,6 @@ class NativeCapture {
         'h': s.area.height,
         'fps': s.fps,
         'hevc': s.captureHevc,
-        'hideVolume': s.hideVolume,
       });
 
   static Future<void> stop() => _channel.invokeMethod('stop');

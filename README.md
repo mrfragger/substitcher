@@ -429,7 +429,7 @@ SubStitcher can record Quran Juz videos on its own, one file per Juz, and then c
 - **Screen & System Audio Recording** permission (quit and reopen SubStitcher after allowing it)
 - A **Quran Verse by Verse** audiobook loaded, with its subtitles. The same reciter's audiobooks for every surah in the chosen Juz must be in the same folder.
 - For compression only: Homebrew ffmpeg (`brew install ffmpeg`). The bundled ffmpeg is not used because it lacks x264 and x265 as it's LGPL licensed.
-- For hiding the volume pop-up only: **Accessibility** permission
+- adjust brightness pop-up and volume pop-up won't be recorded.  Even if you set the volume all the down it'll still record the same volume.
 
 1. Set up the window, fonts and subtitle placement the way you want the videos to look.
 2. Open the **Quran** tab and press **Capture**, next to **Record** in the Juz section.

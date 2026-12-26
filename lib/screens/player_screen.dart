@@ -11529,11 +11529,6 @@ class _PlayerScreenState extends State<PlayerScreen>
             'Allow SubStitcher under System Settings → Privacy & Security → Screen & System Audio Recording, then quit and reopen it.');
         return;
       }
-      if (settings.hideVolume && !await NativeCapture.accessibility()) {
-        await _showCaptureMessage(
-            'To hide the volume pop-up, allow SubStitcher under System Settings → Privacy & Security → Accessibility, then press Capture again. Or untick the option.');
-        return;
-      }
       await Directory(outputDir).create(recursive: true);
     } catch (e) {
       await _showCaptureMessage('Capture could not start: $e');
