@@ -128,6 +128,7 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
     _loadSavedRoot();
     _loadLastQuranColumns();
     _loadLastRange001Csv();
+    _loadCooldown();
   }
 
   @override
@@ -293,6 +294,20 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
         ? QuranPipelineService.ranges[i + 1]
         : null;
     return (last, next);
+  }
+
+  Future<void> _loadCooldown() async {
+    final prefs = await SharedPreferences.getInstance();
+    final secs = prefs.getInt('quranCooldownSeconds');
+    if (secs != null && mounted) _chainPauseController.text = '$secs';
+  }
+
+  /// Saves the cool-down as it is typed. An empty field keeps the last value.
+  Future<void> _saveCooldown(String value) async {
+    final secs = int.tryParse(value.trim());
+    if (secs == null) return;
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setInt('quranCooldownSeconds', secs.clamp(0, 3600));
   }
 
   Future<void> _loadLastRange001Csv() async {
@@ -1000,7 +1015,6 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
 
     _titleController.clear();
     _authorController.clear();
-    _chainPauseController.text = '90';
 
     setState(() {
       // File selection / output
@@ -2869,6 +2883,7 @@ class _AnkiConverterScreenState extends State<AnkiConverterScreen>
                           height: 56,
                           child: TextField(
                             controller: _chainPauseController,
+                            onChanged: _saveCooldown,
                             enabled: !_chainRunning && _autoChain,
                             keyboardType: TextInputType.number,
                             inputFormatters: [FilteringTextInputFormatter.digitsOnly],
