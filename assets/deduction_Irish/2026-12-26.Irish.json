@@ -1,0 +1,61 @@
+{
+  "title": "An Tairiscint Glactha agus an Bheatha Tógtha",
+  "intro": "Samhlaigh teaghlach ina gcuirtear dhá ofráil i láthair, nach nglactar ach le ceann amháin, agus ina gcloistear rabhadh faoi chuntasacht sula dtarlaíonn éagóir thromchúiseach. Seasann an figiúr seo i lár scéil faoi éad, faoi shrianadh, agus faoi shaol a caitheadh ​​go héagórach, mar a insítear sa Chorán.",
+  "clues": [
+    "Ba de chlann Ádhaimh mé agus thug mé ofráil d'Allah.",
+    "Ghlac Allah le mo ofráil, ach níor glacadh le ofráil mo dhearthár.",
+    "Thug mé rabhadh do mo dheartháir nó deirfiúr nach nglacann Allah ach ó na fíréin.",
+    "Dúirt mé, fiú dá síneadh mo dheartháir nó deirfiúr lámh i mo threo chun mé a mharú, nach sínfinn mo lámh chun marú ar ais.",
+    "Maraíodh mé go héagórach, agus d’iompair mo dheartháir/deirfiúr mo pheaca agus a pheaca féin.",
+    "Tar éis mo bháis, d'fhoghlaim mo dheartháir nó deirfiúr ó Allah a sheol fiach dubh ag scríobadh na talún conas mo chuid iarsmaí a adhlacadh, agus bhí sé i measc chompánaigh na Tine."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Fáidh Íosa",
+        "Qabil (Cain)",
+        "Habil (Ábal)",
+        "Fáidh Nuh",
+        "Fáidh Ádhamh"
+      ],
+      "answer": "Habil (Ábal)"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "A bheith maraithe ag siblín tar éis glacadh le tairiscint",
+        "Á chaitheamh isteach i dtobar",
+        "Áirc adhmaid á tógáil",
+        "Ag scaradh farraige le foireann",
+        "Á shlogadh ag iasc mór"
+      ],
+      "answer": "A bheith maraithe ag siblín tar éis glacadh le tairiscint"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "Áirc adhmaid",
+        "Íocaíocht a nglacann Allah léi",
+        "Iasc iontach",
+        "Tobar san Éigipt",
+        "Tor dóite"
+      ],
+      "answer": "Íocaíocht a nglacann Allah léi"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Shlog iasc é agus tháinig sé chun solais ina dhiaidh sin.",
+        "Maraíodh go héagórach é, agus an marfóir ag iompar an dá pheaca agus ag teacht chun bheith i measc chompánaigh na Tine",
+        "Ardaíodh go háit ard é",
+        "Caitheadh ​​isteach i dtobar é agus ina dhiaidh sin ardaíodh go dtí an Éigipt é.",
+        "Mhair tuile mhór in áirc"
+      ],
+      "answer": "Maraíodh go héagórach é, agus an marfóir ag iompar an dá pheaca agus ag teacht chun bheith i measc chompánaigh na Tine"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

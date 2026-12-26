@@ -3,7 +3,7 @@
 set -e
 
 APP_NAME="substitcher"
-APP_VERSION="26.12.25"
+APP_VERSION="26.12.26"
 BUILD_DIR="build/linux/x64/release/bundle"
 APPDIR="AppDir"
 APP_ID="io.github.mrfragger.substitcher"

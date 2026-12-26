@@ -1,0 +1,61 @@
+{
+  "title": "A oferta aceita e a vida tirada.",
+  "intro": "Imagine uma casa onde duas oferendas são apresentadas, apenas uma é aceita, e um alerta sobre responsabilidade ressoa antes que uma grave injustiça se desenrole. Essa figura está no centro de uma história sobre inveja, contenção e uma vida tirada injustamente, conforme narrado no Alcorão.",
+  "clues": [
+    "Eu pertencia aos filhos de Adão e trouxe uma oferenda a Alá.",
+    "Minha oferenda foi aceita por Alá, enquanto a oferenda do meu irmão não foi aceita.",
+    "Avisei meu irmão que Alá só aceita bênçãos dos justos.",
+    "Eu disse que mesmo que meu irmão ou irmã estendesse a mão para me matar, eu não estenderia a minha mão para matar em troca.",
+    "Fui morto injustamente, e meu irmão carregou meu pecado e o seu próprio.",
+    "Após minha morte, meu irmão aprendeu com Alá, enviando um corvo que arranhava a terra, como enterrar meus restos mortais, e tornou-se um dos companheiros do Fogo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "Profeta Isa",
+        "Qabil (Caim)",
+        "Habil (Abel)",
+        "Profeta Noé",
+        "Profeta Adão"
+      ],
+      "answer": "Habil (Abel)"
+    },
+    "trial": {
+      "label": "Teste/Evento",
+      "options": [
+        "Ser assassinado por um irmão após uma oferenda ter sido aceita.",
+        "Ser jogado em um poço",
+        "Construindo uma arca de madeira",
+        "Abrir um mar com um bastão",
+        "Ser engolido por um peixe enorme"
+      ],
+      "answer": "Ser assassinado por um irmão após uma oferenda ter sido aceita."
+    },
+    "location": {
+      "label": "Elemento chave",
+      "options": [
+        "Uma arca de madeira",
+        "Uma oferenda aceita por Alá",
+        "Um ótimo peixe",
+        "Um poço no Egito",
+        "Uma sarça ardente"
+      ],
+      "answer": "Uma oferenda aceita por Alá"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Foi engolido por um peixe e depois emergiu.",
+        "Morto injustamente, enquanto o assassino carregou ambos os pecados e se tornou um dos companheiros do Fogo.",
+        "Foi elevado a um lugar alto",
+        "Foi atirado num poço e mais tarde alçado a uma posição de autoridade no Egito.",
+        "Sobreviveu a um grande dilúvio em uma arca."
+      ],
+      "answer": "Morto injustamente, enquanto o assassino carregou ambos os pecados e se tornou um dos companheiros do Fogo."
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

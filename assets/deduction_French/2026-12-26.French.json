@@ -1,0 +1,61 @@
+{
+  "title": "L'offrande acceptée et la vie prise",
+  "intro": "Imaginez un foyer où deux offrandes sont présentées, une seule est acceptée, et où un avertissement sur la responsabilité résonne avant qu'une grave injustice ne se produise. Ce personnage est au cœur d'une histoire d'envie, de retenue et de vie injustement fauchée, telle que racontée dans le Coran.",
+  "clues": [
+    "J'appartenais à la descendance d'Adam et j'ai apporté une offrande à Allah.",
+    "Mon offrande a été acceptée par Allah, tandis que celle de mon frère/ma sœur ne l'a pas été.",
+    "J'ai averti mon frère/ma sœur qu'Allah n'accepte que les justes.",
+    "J'ai dit que même si mon frère ou ma sœur tendait la main vers moi pour me tuer, je ne tendrais pas la main pour me tuer en retour.",
+    "J'ai été tué injustement, et mon frère a porté mon péché et le sien.",
+    "Après ma mort, mon frère ou ma sœur apprit d'Allah, par l'intermédiaire d'un corbeau qui grattait la terre, comment enterrer ma dépouille, et il ou elle rejoignit les compagnons du Feu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Le prophète Isaïe",
+        "Qabil (Caïn)",
+        "Habil (Abel)",
+        "Prophète Noé",
+        "Le prophète Adam"
+      ],
+      "answer": "Habil (Abel)"
+    },
+    "trial": {
+      "label": "Essai/Événement",
+      "options": [
+        "Être assassiné par un frère ou une sœur après qu'une offrande ait été acceptée",
+        "Être jeté dans un puits",
+        "Construire une arche en bois",
+        "Séparer la mer avec un bâton",
+        "Être avalé par un grand poisson"
+      ],
+      "answer": "Être assassiné par un frère ou une sœur après qu'une offrande ait été acceptée"
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "Une arche en bois",
+        "Une offrande acceptée par Allah",
+        "Un poisson magnifique",
+        "Un puits en Égypte",
+        "Un buisson ardent"
+      ],
+      "answer": "Une offrande acceptée par Allah"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "A été avalé par un poisson et a ensuite émergé.",
+        "Tué injustement, tandis que le meurtrier portait les deux péchés et devenait parmi les compagnons du Feu",
+        "A été élevé à un rang élevé",
+        "Il fut jeté dans un puits et accéda plus tard à des fonctions d'autorité en Égypte.",
+        "A survécu à un grand déluge dans une arche"
+      ],
+      "answer": "Tué injustement, tandis que le meurtrier portait les deux péchés et devenait parmi les compagnons du Feu"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

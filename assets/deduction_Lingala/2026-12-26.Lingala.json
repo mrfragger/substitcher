@@ -1,0 +1,61 @@
+{
+  "title": "Likabo oyo endimami mpe bomoi oyo ezwami",
+  "intro": "Kanisa ndako moko epai wapi makabo mibale epesami, bobele moko nde endimami, mpe likebisi moko na ntina ya bopesi biyano ezongeli liboso ete kozanga bosembo moko ya monene esalema. Motango oyo etelemi na katikati ya lisolo moko oyo elobeli zuwa, komipekisa, mpe bomoi oyo ezwami na bosembo te, ndenge elobami na Coran.",
+  "clues": [
+    "Nazalaki ya bana ya Adam mpe namemaki likabo epai ya Allah.",
+    "Libonza na ngai endimami na Allah, nzokande likabo ya ndeko na ngai endimami te.",
+    "Nakebisaki ndeko na ngai ete Allah andimaka kaka epai ya bayengebene.",
+    "Nalobaki ete ata soki ndeko na ngai azali kosembola lobɔkɔ epai na ngai mpo na koboma ngai, nakosembola lobɔkɔ na ngai te mpo na koboma ngai.",
+    "Babomaki ngai na kozanga bosembo, mpe ndeko na ngai amemaki lisumu na ngai mpe lisumu na ye moko.",
+    "Nsima ya liwa na ngai, ndeko na ngai ayekolaki epai ya Allah kotinda korb kokatakata mabele ndenge ya kokunda bitika na ngai, mpe akomaki kati na baninga ya Mɔtɔ."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nazali Nani?",
+      "options": [
+        "Mosakoli Yis",
+        "Kabil (Kaina) .",
+        "Habil (Abele) .",
+        "Mosakoli Nuh",
+        "Mosakoli Adama"
+      ],
+      "answer": "Habil (Abele) ."
+    },
+    "trial": {
+      "label": "Momekano/Evenement",
+      "options": [
+        "Kobomama na ndeko na ye nsima ya kondima likabo",
+        "Kobwakama na libulu ya mai",
+        "Kotonga masuwa ya mabaya",
+        "Kokabola mbu na lingenda",
+        "Komelama na mbisi monene"
+      ],
+      "answer": "Kobomama na ndeko na ye nsima ya kondima likabo"
+    },
+    "location": {
+      "label": "Elemento ya ntina",
+      "options": [
+        "Masuwa moko ya mabaya",
+        "Libonza oyo Allah andimi",
+        "Mbisi moko monene",
+        "Libulu moko na Ezipito",
+        "Nzete moko oyo ezali kozika"
+      ],
+      "answer": "Libonza oyo Allah andimi"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Emelamaki na mbisi mpe na nsima ebimaki",
+        "Abomamaki na bosembo te, nzokande mobomi amemaki masumu nyonso mibale mpe akomaki kati na baninga ya Mɔtɔ",
+        "Atombolamaki na esika moko ya likoló",
+        "Babwakaki ye na libulu mpe na nsima atombolamaki na bokonzi na Ezipito",
+        "Abikaki na mpela monene na kati ya masuwa"
+      ],
+      "answer": "Abomamaki na bosembo te, nzokande mobomi amemaki masumu nyonso mibale mpe akomaki kati na baninga ya Mɔtɔ"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

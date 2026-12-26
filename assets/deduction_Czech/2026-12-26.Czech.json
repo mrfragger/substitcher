@@ -1,0 +1,61 @@
+{
+  "title": "Přijatá oběť a odňatý život",
+  "intro": "Představte si domácnost, kde jsou předloženy dvě obětiny, přijata je pouze jedna a varování před zodpovědností se ozývá předtím, než se odhalí závažná nespravedlnost. Tato postava stojí uprostřed příběhu o závisti, zdrženlivosti a nespravedlivě odebraném životě, jak je vyprávěno v Koránu.",
+  "clues": [
+    "Patřil jsem k dětem Adamovým a přinesl jsem oběť Alláhovi.",
+    "Moje oběť byla Alláhem přijata, zatímco oběť mého bratra přijata nebyla.",
+    "Varoval jsem svého bratra/sestru, že Alláh přijímá jen od bohabojných.",
+    "Řekl jsem, že i kdyby ke mně můj sourozenec natáhl ruku, aby mě zabil, já bych na oplátku ruku nenatáhl.",
+    "Byl jsem nespravedlivě zabit a můj bratr nesl můj i svůj vlastní hřích.",
+    "Po mé smrti se můj bratr naučil od Alláha, který poslal havrana škrábajícího zemi, jak pohřbít mé ostatky, a stal se jedním z společníků ohně."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Prorok Ísa",
+        "Qabil (Kain)",
+        "Habil (Ábel)",
+        "Prorok Nuh",
+        "Prorok Adam"
+      ],
+      "answer": "Habil (Ábel)"
+    },
+    "trial": {
+      "label": "Zkušební verze/událost",
+      "options": [
+        "Být zavražděn sourozencem poté, co byla přijata obětina",
+        "Být vhozen do studny",
+        "Stavba dřevěné archy",
+        "Rozdělení moře holí",
+        "Být spolknut velkou rybou"
+      ],
+      "answer": "Být zavražděn sourozencem poté, co byla přijata obětina"
+    },
+    "location": {
+      "label": "Klíčový prvek",
+      "options": [
+        "Dřevěná archa",
+        "Oběť přijatá Alláhem",
+        "Skvělá ryba",
+        "Studna v Egyptě",
+        "Hořící keř"
+      ],
+      "answer": "Oběť přijatá Alláhem"
+    },
+    "outcome": {
+      "label": "Výsledek",
+      "options": [
+        "Byl spolknut rybou a později se vynořil",
+        "Nespravedlivě zabit, zatímco vrah nesl oba hříchy a stal se jedním z obyvatel ohně",
+        "Byl povýšen na vysoké místo",
+        "Byl vhozen do studny a později povýšen k moci v Egyptě",
+        "Přežil velkou potopu v arše"
+      ],
+      "answer": "Nespravedlivě zabit, zatímco vrah nesl oba hříchy a stal se jedním z obyvatel ohně"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

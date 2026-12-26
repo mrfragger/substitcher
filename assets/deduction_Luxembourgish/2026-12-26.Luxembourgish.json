@@ -1,0 +1,61 @@
+{
+  "title": "D'Offer ugeholl an d'Liewen geholl",
+  "intro": "Stellt Iech e Stot vir, wou zwou Offeren ugebuede ginn, nëmmen eng ugeholl gëtt, an eng Warnung iwwer Rechenschaftspflicht widderhallt, ier eng eescht Ongerechtegkeet sech ofspillt. Dës Figur steet am Zentrum vun enger Geschicht iwwer Näid, Zréckhaltung an e Liewen, dat ongerecht geholl gouf, wéi et am Koran erzielt gëtt.",
+  "clues": [
+    "Ech gehéiert zu de Kanner vum Adam an ech hunn Allah en Offer bruecht.",
+    "Mäi Offer gouf vun Allah ugeholl, während d'Offer vu mengem Geschwëster net ugeholl gouf.",
+    "Ech hunn mäi Geschwëster gewarnt, datt Allah nëmme vun de Gerechten akzeptéiert.",
+    "Ech hunn gesot, datt och wann mäi Geschwëster eng Hand no mir ausstreckt fir mech ëmzebréngen, ech meng Hand net zréck ausstreckt fir mech ëmzebréngen.",
+    "Ech gouf ongerecht ëmbruecht, a mäi Brudder huet meng Sënn a seng eege Sënn gedroen.",
+    "Nom mengem Doud huet mäi Geschwëster vun Allah geléiert, andeems hien e Kueb geschéckt huet, deen d'Äerd kraazt, wéi ee meng Iwwerreschter begruewe soll, an ass ee vun de Begleeder vum Feier ginn."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "Prophet Isa",
+        "Qabil (Kain)",
+        "Habil (Abel)",
+        "Prophet Nuh",
+        "Prophet Adam"
+      ],
+      "answer": "Habil (Abel)"
+    },
+    "trial": {
+      "label": "Prozess/Evenement",
+      "options": [
+        "Vun engem Geschwëster ermuert ginn, nodeems en Offer ugeholl gouf",
+        "An e Brunn gehäit ginn",
+        "Eng Holzark bauen",
+        "E Mier mat engem Staf trennen",
+        "Vun engem grousse Fësch verschléckt ginn"
+      ],
+      "answer": "Vun engem Geschwëster ermuert ginn, nodeems en Offer ugeholl gouf"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "Eng hëlze Ark",
+        "Eng Offer, déi vun Allah akzeptéiert gëtt",
+        "E super Fësch",
+        "E Brunn an Ägypten",
+        "E brennende Busch"
+      ],
+      "answer": "Eng Offer, déi vun Allah akzeptéiert gëtt"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Gouf vun engem Fësch verschléckt a spéider erauskomm",
+        "Ongerecht ëmbruecht, während de Mäerder béid Sënne gedroen huet a zu de Begleeder vum Feier gouf",
+        "Gouf op eng héich Plaz erhuewen",
+        "Gouf an e Brunn gehäit a spéider an Ägypten zu Autoritéit ernannt",
+        "Iwwerlieft eng grouss Iwwerschwemmung an enger Ark"
+      ],
+      "answer": "Ongerecht ëmbruecht, während de Mäerder béid Sënne gedroen huet a zu de Begleeder vum Feier gouf"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

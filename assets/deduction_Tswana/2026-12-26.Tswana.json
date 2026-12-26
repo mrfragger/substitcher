@@ -1,0 +1,61 @@
+{
+  "title": "Tshupelo e e Amogetsweng le Botshelo jo bo Tsewang",
+  "intro": "Akanya fela ka lelapa le go ntshiwang ditshupelo tse pedi mo go lone, go amogelwa e le nngwe fela, mme tlhagiso e e kaga go ikarabela e boelediwa pele ga go diragala tshiamololo e e masisi. Setshwantsho seno se eme mo gare ga kgang e e buang ka lefufa, go ikgapa le botshelo jo bo tserweng ka tsela e e sa siamang, jaaka bo boletswe mo Quran.",
+  "clues": [
+    "Ke ne ke le wa bana ba ga Adame mme ke ne ka tlisa tshupelo go Allah.",
+    "Tshupelo ya me e ne ya amogelwa ke Allah, fa tshupelo ya ngwana wa kwa gae e ne e sa amogelwe.",
+    "Ke tlhagisitse ngwanake gore Allah o amogela fela mo go ba ba siameng.",
+    "Ke ne ka re le fa ngwanake a ka ntshetsa letsogo gore a mpolaye, le nna ga ke kitla ke ntshetsa letsogo go mpolaya.",
+    "Ke ne ka bolawa ka tsela e e sa siamang, mme ngwana wa kwa gae o ne a rwala boleo jwa me le jwa gagwe.",
+    "Morago ga loso lwa me, ngwana wa kwa gae o ne a ithuta mo go Allah a romela legakabe le le ngapa lefatshe gore ke tla fitlha jang masalela a me, mme a nna mongwe wa balekane ba Molelo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Moporofeti Isa",
+        "Kabile (Kaine)",
+        "Habile (Abele)",
+        "Moporofeti Nuh",
+        "Moporofeti Adame"
+      ],
+      "answer": "Habile (Abele)"
+    },
+    "trial": {
+      "label": "Teko/Tiragalo",
+      "options": [
+        "Go bolawa ke ngwana wa kwa gae morago ga gore tshupelo e amogelwe",
+        "Go latlhelwa mo sedibeng",
+        "Go aga araka ya logong",
+        "Go kgaoganya lewatle le lere",
+        "Go mediwa ke tlhapi e kgolo"
+      ],
+      "answer": "Go bolawa ke ngwana wa kwa gae morago ga gore tshupelo e amogelwe"
+    },
+    "location": {
+      "label": "Elemente ya Botlhokwa",
+      "options": [
+        "Areka ya logong",
+        "Tshupelo e e amogelwang ke Allah",
+        "Tlhapi e kgolo",
+        "Sediba kwa Egepeto",
+        "Setlhatshana se se tukang"
+      ],
+      "answer": "Tshupelo e e amogelwang ke Allah"
+    },
+    "outcome": {
+      "label": "Botso",
+      "options": [
+        "E ne ya mediwa ke tlhapi mme moragonyana ya tlhagelela",
+        "A bolawa ka tshiamololo, fa mmolai a ne a rwele maleo ka bobedi mme a nna mongwe wa balekane ba Molelo .",
+        "O tlhatloseditswe kwa lefelong le le kwa godimo",
+        "O ne a latlhelwa mo sedibeng mme moragonyana a tlhatlosiwa gore a nne le taolo kwa Egepeto .",
+        "O falotse morwalela o mogolo mo arakeng"
+      ],
+      "answer": "A bolawa ka tshiamololo, fa mmolai a ne a rwele maleo ka bobedi mme a nna mongwe wa balekane ba Molelo ."
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

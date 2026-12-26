@@ -1,0 +1,61 @@
+{
+  "title": "Oferta e Pranuar dhe Jeta e Marrë",
+  "intro": "Imagjinoni një familje ku ofrohen dy oferta, pranohet vetëm një dhe një paralajmërim për përgjegjësinë jehon përpara se të shpaloset një padrejtësi e rëndë. Kjo figurë qëndron në qendër të një historie rreth zilisë, përmbajtjes dhe një jete të marrë padrejtësisht, siç tregohet në Kuran.",
+  "clues": [
+    "Unë isha nga bijtë e Ademit dhe i solla një ofertë Allahut.",
+    "Oferta ime u pranua nga Allahu, ndërsa oferta e vëllait tim nuk u pranua.",
+    "E paralajmërova vëllanë tim se Allahu pranon vetëm nga të mirët.",
+    "Thashë që edhe nëse vëllai/motra ime do të shtrinte dorën drejt meje për të më vrarë, unë nuk do ta shtrija dorën time për të vrarë në këmbim.",
+    "Unë u vrava padrejtësisht, dhe vëllai im mbajti mëkatin tim dhe mëkatin e tij.",
+    "Pas vdekjes sime, vëllai im mësoi nga Allahu që dërgoi një korb që gërvishtte tokën se si t’i varroste mbetjet e mia dhe u bë ndër banorët e Zjarrit."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kush jam unë?",
+      "options": [
+        "Profeti Isa",
+        "Qabil (Kain)",
+        "Habil (Abel)",
+        "Profeti Nuh",
+        "Profeti Adam"
+      ],
+      "answer": "Habil (Abel)"
+    },
+    "trial": {
+      "label": "Provë/Ngjarje",
+      "options": [
+        "Të vrasësh nga një vëlla/motër pasi një ofertë u pranua",
+        "Duke u hedhur në një pus",
+        "Ndërtimi i një arke prej druri",
+        "Duke ndarë një det me një shkop",
+        "Të gëlltitur nga një peshk i madh"
+      ],
+      "answer": "Të vrasësh nga një vëlla/motër pasi një ofertë u pranua"
+    },
+    "location": {
+      "label": "Elementi kyç",
+      "options": [
+        "Një arkë prej druri",
+        "Një ofertë e pranuar nga Allahu",
+        "Një peshk i madh",
+        "Një pus në Egjipt",
+        "Një kaçubë që digjet"
+      ],
+      "answer": "Një ofertë e pranuar nga Allahu"
+    },
+    "outcome": {
+      "label": "Rezultati",
+      "options": [
+        "U gëlltit nga një peshk dhe më vonë doli në sipërfaqe",
+        "Vrau padrejtësisht, ndërsa vrasësi i mbajti të dy mëkatet dhe u bë ndër banorët e Zjarrit.",
+        "U ngrit në një vend të lartë",
+        "U hodh në një pus dhe më vonë u ngrit në pushtet në Egjipt.",
+        "Mbijetoi një përmbytje të madhe në një arkë"
+      ],
+      "answer": "Vrau padrejtësisht, ndërsa vrasësi i mbajti të dy mëkatet dhe u bë ndër banorët e Zjarrit."
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

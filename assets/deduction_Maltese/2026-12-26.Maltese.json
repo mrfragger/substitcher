@@ -1,0 +1,61 @@
+{
+  "title": "L-Offerta Aċċettata u l-Ħajja Meħuda",
+  "intro": "Immaġina dar fejn jiġu ppreżentati żewġ offerti, waħda biss tiġi aċċettata, u twissija dwar ir-responsabbiltà tidwi qabel ma tiżvolġi inġustizzja gravi. Din il-figura tinsab fiċ-ċentru ta’ storja dwar l-għira, ir-rażan, u ħajja meħuda inġustament, kif irrakkontat fil-Koran.",
+  "clues": [
+    "Jiena kont fost ulied Adam u ġibt offerta lil Alla.",
+    "L-offerta tiegħi ġiet aċċettata minn Alla, filwaqt li l-offerta ta' ħija ma ġietx aċċettata.",
+    "Twissijt lil ħija li Alla jaċċetta biss mingħand it-tajbin.",
+    "Għedt li anke kieku ħija medd idu lejja biex joqtolni, jien ma mmeddx idi biex noqtolni lura.",
+    "Ġejt maqtul inġustament, u ħija ġarr dnub tiegħi u dnub tiegħu stess.",
+    "Wara mewti, ħija tgħallem mingħand Alla li bagħat ċawlun iqarmeċ l-art kif jidfen il-fdalijiet tiegħi, u sar fost il-kumpanji tan-Nar."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "Profeta Isa",
+        "Qabil (Kajin)",
+        "Ħabil (Abel)",
+        "Profeta Nuh",
+        "Il-Profeta Adam"
+      ],
+      "answer": "Ħabil (Abel)"
+    },
+    "trial": {
+      "label": "Prova/Avveniment",
+      "options": [
+        "Li tinqatel minn ħu wara li ġiet aċċettata offerta",
+        "Li tintrema f’bir",
+        "Il-bini ta’ arka tal-injam",
+        "Tifred baħar b'bastun",
+        "Nibla’ minn ħuta kbira"
+      ],
+      "answer": "Li tinqatel minn ħu wara li ġiet aċċettata offerta"
+    },
+    "location": {
+      "label": "Element Ewlieni",
+      "options": [
+        "Arka tal-injam",
+        "Offerta aċċettata minn Alla",
+        "Ħuta kbira",
+        "Bir fl-Eġittu",
+        "Siġra taqbad"
+      ],
+      "answer": "Offerta aċċettata minn Alla"
+    },
+    "outcome": {
+      "label": "Riżultat",
+      "options": [
+        "Inbela’ minn ħuta u aktar tard ħareġ",
+        "Maqtul inġustament, waqt li l-qattiel ġarr iż-żewġ dnubiet u sar fost il-kumpanji tan-Nar",
+        "Tgħolla għal post għoli",
+        "Intefa’ f’bir u iktar tard tgħolli għall-awtorità fl-Eġittu",
+        "Baqa’ ħaj minn dilluvju kbir f’arka"
+      ],
+      "answer": "Maqtul inġustament, waqt li l-qattiel ġarr iż-żewġ dnubiet u sar fost il-kumpanji tan-Nar"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

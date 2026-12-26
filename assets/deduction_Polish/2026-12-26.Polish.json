@@ -1,0 +1,61 @@
+{
+  "title": "Przyjęta oferta i odebrane życie",
+  "intro": "Wyobraź sobie dom, w którym składane są dwie ofiary, przyjmowana jest tylko jedna, a przed popełnieniem poważnej niesprawiedliwości rozbrzmiewa ostrzeżenie o odpowiedzialności. Ta postać jest centralną postacią w historii o zazdrości, powściągliwości i niesprawiedliwie odebranym życiu, opisanej w Koranie.",
+  "clues": [
+    "Należałem do potomków Adama i złożyłem ofiarę Allahowi.",
+    "Moja ofiara została przyjęta przez Allaha, natomiast ofiara mojego rodzeństwa nie została przyjęta.",
+    "Ostrzegałem mojego rodzeństwa, że ​​Bóg przyjmuje tylko dary od ludzi prawych.",
+    "Powiedziałem, że nawet jeśli mój brat lub siostra wyciągnie w moją stronę rękę, żeby mnie zabić, ja nie wyciągnę ręki, żeby zabić go w zamian.",
+    "Zostałem niesprawiedliwie zabity, a mój brat poniósł karę za mój grzech i za swój grzech.",
+    "Po mojej śmierci mój brat dowiedział się od Allaha, który wysłał kruka, aby drapał ziemię, jak pochować moje szczątki, i został jednym z towarzyszy Ognia."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Prorok Isa",
+        "Kabil (Kain)",
+        "Habil (Abel)",
+        "Prorok Noh",
+        "Prorok Adam"
+      ],
+      "answer": "Habil (Abel)"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Zostanie zamordowanym przez rodzeństwo po przyjęciu ofiary",
+        "Wrzucenie do studni",
+        "Budowa drewnianej arki",
+        "Rozdzielenie morza za pomocą laski",
+        "Być połkniętym przez wielką rybę"
+      ],
+      "answer": "Zostanie zamordowanym przez rodzeństwo po przyjęciu ofiary"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Drewniana arka",
+        "Ofiara przyjęta przez Allaha",
+        "Świetna ryba",
+        "Studnia w Egipcie",
+        "Płonący krzew"
+      ],
+      "answer": "Ofiara przyjęta przez Allaha"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Został połknięty przez rybę i później wypłynął",
+        "Zabity niesprawiedliwie, podczas gdy zabójca poniósł obydwa grzechy i stał się jednym z towarzyszy Ognia",
+        "Został wyniesiony na wysokie miejsce",
+        "Został wrzucony do studni, a później wyniesiony na stanowisko kierownicze w Egipcie",
+        "Przeżył wielką powódź w arce"
+      ],
+      "answer": "Zabity niesprawiedliwie, podczas gdy zabójca poniósł obydwa grzechy i stał się jednym z towarzyszy Ognia"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

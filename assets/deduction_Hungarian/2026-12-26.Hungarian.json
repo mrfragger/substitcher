@@ -1,0 +1,61 @@
+{
+  "title": "Az elfogadott felajánlás és az elvett élet",
+  "intro": "Képzeljünk el egy háztartást, ahol két áldozatot mutatnak be, csak az egyiket fogadják el, és a súlyos igazságtalanság kibontakozása előtt visszhangzik a felelősségre vonhatóságra való figyelmeztetés. Ez a figura áll egy irigységről, önmérsékletről és egy igazságtalanul elvett életről szóló történet középpontjában, ahogyan azt a Korán elmeséli.",
+  "clues": [
+    "Ádám gyermekeihez tartoztam, és áldozatot mutattam be Allahnak.",
+    "Az én felajánlásomat Allah elfogadta, míg a testvérem felajánlását nem.",
+    "Figyelmeztettem a testvéremet, hogy Allah csak az igazaktól fogad el.",
+    "Azt mondtam, hogy még ha a testvérem kinyújtaná is a kezét, hogy megöljön, én akkor sem fogok viszonozni egy ölést.",
+    "Igazságtalanul öltek meg, és a testvérem viselte az én bűnömet és a saját bűnét is.",
+    "Halálom után a testvérem Allahtól, aki egy hollót küldött a föld kaparására, megtanulta, hogyan temesse el a maradványaimat, és a Tűz társai lettek."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Isa próféta",
+        "Qabil (Káin)",
+        "Habil (Ábel)",
+        "Nuh próféta",
+        "Ádám próféta"
+      ],
+      "answer": "Habil (Ábel)"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Testvére meggyilkolta, miután elfogadta az áldozatot",
+        "Kútba dobva",
+        "Fából készült bárka építése",
+        "Tengert kettéválasztva egy személyzettel",
+        "Egy nagy hal lenyelte"
+      ],
+      "answer": "Testvére meggyilkolta, miután elfogadta az áldozatot"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "Egy fából készült bárka",
+        "Allah által elfogadott felajánlás",
+        "Egy nagyszerű hal",
+        "Egy kút Egyiptomban",
+        "Egy égő csipkebokor"
+      ],
+      "answer": "Allah által elfogadott felajánlás"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Egy hal lenyelte, majd később előbukkant",
+        "Igazságtalanul ölték meg, miközben a gyilkos mindkét bűnt viselte, és a Tűz társai közé került",
+        "Magas helyre emelték",
+        "Kútba dobták, majd később Egyiptomban hatalomra emelték",
+        "Túlélt egy nagy özönvizet egy bárkában"
+      ],
+      "answer": "Igazságtalanul ölték meg, miközben a gyilkos mindkét bűnt viselte, és a Tűz társai közé került"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

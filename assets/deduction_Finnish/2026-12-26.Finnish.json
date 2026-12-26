@@ -1,0 +1,61 @@
+{
+  "title": "Uhri hyväksytty ja henki otettu",
+  "intro": "Kuvittele taloutta, jossa uhrataan kaksi ihmistä, joista vain toinen hyväksytään, ja varoitus vastuusta kaikuu ennen vakavan epäoikeudenmukaisuuden paljastumista. Tämä hahmo on keskellä tarinaa kateudesta, pidättyvyydestä ja epäoikeudenmukaisesti riistetystä elämästä, kuten Koraanissa kerrotaan.",
+  "clues": [
+    "Kuuluin Aadamin lapsiin ja toin uhrin Allahille.",
+    "Allah hyväksyi uhrini, kun taas sisareni uhria ei hyväksytty.",
+    "Varoitin sisarustani, että Allah hyväksyy vain vanhurskailta.",
+    "Sanoin, että vaikka sisarukseni ojentaisi kätensä minua kohti tappaakseen minut, en ojentaisi kättäni tappaakseni takaisin.",
+    "Minut tapettiin epäoikeudenmukaisesti, ja veljeni kantoi sekä minun että omat syntinsä.",
+    "Kuolemani jälkeen sisareni oppi Allahilta, joka lähetti maata raapivan korpin, kuinka haudata jäännökseni, ja hänestä tuli Tulen seuralainen."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Profeetta Isa",
+        "Qabil (Kain)",
+        "Habil (Abel)",
+        "Profeetta Nooa",
+        "Profeetta Aadam"
+      ],
+      "answer": "Habil (Abel)"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Sisaruksen murha uhrin vastaanottamisen jälkeen",
+        "Heitetään kaivoon",
+        "Puisen arkin rakentaminen",
+        "Meren jakaminen sauvalla",
+        "Suuren kalan nielaisemaksi joutuminen"
+      ],
+      "answer": "Sisaruksen murha uhrin vastaanottamisen jälkeen"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Puinen arkki",
+        "Allahin hyväksymä uhri",
+        "Mahtava kala",
+        "Kaivo Egyptissä",
+        "Palava pensas"
+      ],
+      "answer": "Allahin hyväksymä uhri"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Kala nielaisi hänet ja myöhemmin hän nousi ulos",
+        "Tapettiin epäoikeudenmukaisesti, kun taas tappaja kantoi molemmat synnit ja joutui Tulen seuralaisten joukkoon",
+        "Nostettiin korkealle paikalle",
+        "Heitettiin kaivoon ja myöhemmin nostettiin valtaan Egyptissä",
+        "Selviytynyt suuresta tulvasta arkissa"
+      ],
+      "answer": "Tapettiin epäoikeudenmukaisesti, kun taas tappaja kantoi molemmat synnit ja joutui Tulen seuralaisten joukkoon"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

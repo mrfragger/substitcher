@@ -1,0 +1,61 @@
+{
+  "title": "Das Opfer wurde angenommen und das Leben genommen",
+  "intro": "Stellen Sie sich einen Haushalt vor, in dem zwei Opfergaben dargebracht, aber nur eine angenommen wird, und in dem eine Warnung vor Verantwortungsübernahme erklingt, bevor sich ein schweres Unrecht ereignet. Diese Figur steht im Zentrum einer Geschichte über Neid, Selbstbeherrschung und ein ungerechtfertigt genommenes Leben, wie sie im Koran erzählt wird.",
+  "clues": [
+    "Ich gehörte zu den Kindern Adams und brachte Allah ein Opfer dar.",
+    "Mein Opfer wurde von Allah angenommen, das Opfer meines Geschwisters hingegen nicht.",
+    "Ich habe mein Geschwisterkind gewarnt, dass Allah nur von den Rechtschaffenen annimmt.",
+    "Ich sagte, selbst wenn mein Geschwisterkind die Hand nach mir ausstrecken würde, um mich zu töten, würde ich meine Hand nicht im Gegenzug ausstrecken, um zu töten.",
+    "Ich wurde zu Unrecht getötet, und mein Bruder trug meine Sünde und seine eigene Sünde.",
+    "Nach meinem Tod erfuhr mein Geschwisterkind von Allah, indem es einen Raben sandte, der die Erde aufkratzte, wie man meine sterblichen Überreste bestattet, und wurde zu den Gefährten des Feuers gezählt."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Prophet Isa",
+        "Qabil (Kain)",
+        "Habil (Abel)",
+        "Prophet Nuh",
+        "Prophet Adam"
+      ],
+      "answer": "Habil (Abel)"
+    },
+    "trial": {
+      "label": "Prozess/Veranstaltung",
+      "options": [
+        "Ermordet werden von einem Geschwisterkind, nachdem ein Opfer angenommen wurde",
+        "In einen Brunnen geworfen werden",
+        "Bau einer Holzarche",
+        "Das Meer mit einem Stab teilen",
+        "Von einem großen Fisch verschluckt werden"
+      ],
+      "answer": "Ermordet werden von einem Geschwisterkind, nachdem ein Opfer angenommen wurde"
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Eine hölzerne Arche",
+        "Ein von Allah angenommenes Opfer.",
+        "Ein toller Fisch",
+        "Ein Brunnen in Ägypten",
+        "Ein brennender Busch"
+      ],
+      "answer": "Ein von Allah angenommenes Opfer."
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Wurde von einem Fisch verschluckt und tauchte später wieder auf",
+        "Ungerecht getötet, während der Mörder beide Sünden trug und zu den Gefährten des Feuers gehörte.",
+        "Wurde auf einen hohen Platz erhoben",
+        "Wurde in einen Brunnen geworfen und später in Ägypten zu einer Autoritätsperson erhoben.",
+        "Überlebte eine große Flut in einer Arche"
+      ],
+      "answer": "Ungerecht getötet, während der Mörder beide Sünden trug und zu den Gefährten des Feuers gehörte."
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

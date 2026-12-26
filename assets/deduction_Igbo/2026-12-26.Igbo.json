@@ -1,0 +1,61 @@
+{
+  "title": "A nakwere onyinye ahụ na ndụ e were",
+  "intro": "Chee echiche banyere ezinụlọ ebe a na-enye onyinye abụọ, naanị otu ka a na-anabata, ịdọ aka ná ntị gbasara ibu ọrụ na-ada ụda tupu ajọ ikpe na-ezighị ezi apụta. Ọnụ ọgụgụ a dị n'etiti akụkọ gbasara anyaụfụ, njide onwe onye, ​​na ndụ e gburu n'ụzọ na-ezighị ezi, dịka e kwuru na Quran.",
+  "clues": [
+    "Abụ m nke ụmụ Adam, m wee weta onyinye nye Allah.",
+    "Allah nabatara onyinye m, ebe a nabataghị onyinye nwanne m nwoke.",
+    "Adọọla m nwanne m nwoke aka na Allah na-anabata naanị n'aka ndị ezi omume.",
+    "Ekwuru m na ọ bụrụgodị na nwanne m nwoke agbatị aka ya n'ebe m nọ ka o gbuo m, agaghị m agbatị aka m iji gbuo mmadụ.",
+    "E gburu m n'ụzọ na-ezighị ezi, nwanne m nwoke bukwara mmehie m na mmehie nke ya.",
+    "Mgbe m nwụsịrị, nwanne m nwoke mụtara n'aka Allah ka o zipụ ugoloọma ka ọ na-akọcha ala otu esi eli ozu m, wee sonye n'ime ndị enyi nke ọkụ."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ònye ka m bụ?",
+      "options": [
+        "Onye Amụma Aịza",
+        "Qabil (Ken)",
+        "Habil (Ebel)",
+        "Onye Amụma Nua",
+        "Onye Amụma Adam"
+      ],
+      "answer": "Habil (Ebel)"
+    },
+    "trial": {
+      "label": "Nnwale/Ihe Omume",
+      "options": [
+        "Nwanne gburu ya mgbe a nakwere onyinye ya",
+        "Ịtụba n'ime olulu mmiri",
+        "Ịrụ ụgbọ osisi",
+        "Ikewapụ oké osimiri na mkpara",
+        "Ịbụ onye azụ̀ dị egwu loro"
+      ],
+      "answer": "Nwanne gburu ya mgbe a nakwere onyinye ya"
+    },
+    "location": {
+      "label": "Isi Ihe",
+      "options": [
+        "Igbe osisi",
+        "Onyinye nke Allah nabatara",
+        "Azụ dị mma",
+        "Olulu mmiri dị n'Ijipt",
+        "Osisi na-ere ọkụ"
+      ],
+      "answer": "Onyinye nke Allah nabatara"
+    },
+    "outcome": {
+      "label": "Nsonaazụ",
+      "options": [
+        "Azụ loro ya, o wee pụta n'ọdịnihu",
+        "E gburu ya n'ụzọ na-ezighị ezi, ebe onye ogbu mmadụ ahụ buru mmehie abụọ ahụ wee ghọọ onye so na ndị enyi nke ọkụ ahụ.",
+        "E buliri ya n'ebe dị elu",
+        "A tụbara ya n'ime olulu mmiri ma mechaa bulie ya elu n'ọchịchị n'Ijipt",
+        "Ọ lanarịrị nnukwu idei mmiri n'ụgbọ mmiri"
+      ],
+      "answer": "E gburu ya n'ụzọ na-ezighị ezi, ebe onye ogbu mmadụ ahụ buru mmehie abụọ ahụ wee ghọọ onye so na ndị enyi nke ọkụ ahụ."
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

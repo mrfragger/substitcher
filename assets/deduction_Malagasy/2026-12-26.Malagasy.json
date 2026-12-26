@@ -1,0 +1,61 @@
+{
+  "title": "Ny fanatitra nekena sy ny aina nalaina",
+  "intro": "Alaivo sary an-tsaina ny tokantrano iray izay misy fanatitra roa atolotra, iray ihany no ekena, ary misy fampitandremana momba ny andraikitra maneno alohan'ny hisehoan'ny tsy rariny lehibe. Io olona io no eo afovoan'ny tantara momba ny fialonana, ny fifehezana ary ny aina nalaina tsy ara-drariny, araka ny voalaza ao amin'ny CORAN.",
+  "clues": [
+    "Anisan'ny taranak'i Adama aho ary nitondra fanatitra ho an'i Allah.",
+    "Neken'i Allah ny fanatitro, fa ny fanatitry ny iray tampo amiko kosa tsy nekeny.",
+    "Nampitandrina ny rahalahiko aho fa Andriamanitra ihany no mandray avy amin'ny olo-marina.",
+    "Nilaza aho fa na dia maninjitra ny tanako hamono ahy aza ny iray tampo amiko, dia tsy haninjitra ny tanako hamono aho.",
+    "Novonoina tsy ara-drariny aho, ary ny rahalahiko no nitondra ny fahotako sy ny fahotany.",
+    "Taorian'ny nahafatesan'ny rahalahiko dia nianatra tamin'i Allah ny fomba fandevenana ny vatako tamin'ny alalan'ny fandefasana goaika iray tamin'ny tany, ary lasa anisan'ny naman'ny afobe izy."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Mpaminany Isa",
+        "Kaabil (Kaina)",
+        "Habil (Abela)",
+        "Mpaminany Noa",
+        "Mpaminany Adama"
+      ],
+      "answer": "Habil (Abela)"
+    },
+    "trial": {
+      "label": "Fitsapana/Hetsika",
+      "options": [
+        "Novonoin'ny iray tampo aminy rehefa avy nekena ny fanatitra",
+        "Natsipy tao anaty lavadrano",
+        "Fanamboarana sambo fiara hazo",
+        "Manasaraka ranomasina amin'ny tehina",
+        "Voatelina trondro lehibe"
+      ],
+      "answer": "Novonoin'ny iray tampo aminy rehefa avy nekena ny fanatitra"
+    },
+    "location": {
+      "label": "Singa fototra",
+      "options": [
+        "Vata hazo",
+        "Fanatitra eken'i Allah",
+        "Trondro lehibe",
+        "Lavadrano iray any Ejipta",
+        "Kirihitra mirehitra"
+      ],
+      "answer": "Fanatitra eken'i Allah"
+    },
+    "outcome": {
+      "label": "vokatra",
+      "options": [
+        "Natelin'ny trondro ary avy eo dia nivoaka",
+        "Novonoina tsy ara-drariny, raha ilay mpamono olona kosa nitondra ireo fahotana roa ireo ary lasa anisan'ny naman'ny afobe",
+        "Nasandratra ho amin'ny toerana avo",
+        "Natsipy tao anaty lavadrano ary taty aoriana dia nasandratra ho manam-pahefana tany Ejipta",
+        "Tafavoaka velona tamin'ny tondra-drano lehibe tao anaty sambofiara"
+      ],
+      "answer": "Novonoina tsy ara-drariny, raha ilay mpamono olona kosa nitondra ireo fahotana roa ireo ary lasa anisan'ny naman'ny afobe"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

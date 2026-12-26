@@ -1,0 +1,61 @@
+{
+  "title": "Təklif qəbul edildi və Həyat alındı",
+  "intro": "İki qurban təqdim edildiyi, yalnız birinin qəbul edildiyi və ciddi bir ədalətsizlik baş verməzdən əvvəl məsuliyyət barədə xəbərdarlıq səsləndiyi bir ev təsəvvür edin. Quranda deyildiyi kimi, bu rəqəm paxıllıq, təmkin və haqsız yerə qətlə yetirilən bir həyat haqqında bir hekayənin mərkəzində dayanır.",
+  "clues": [
+    "Mən Adəm övladlarından idim və Allaha qurban gətirdim.",
+    "Mənim qurbanlığım Allah tərəfindən qəbul edildi, qardaşımın qurbanlığı isə qəbul edilmədi.",
+    "Mən qardaşıma xəbərdarlıq etdim ki, Allah yalnız salehlərdən qəbul edir.",
+    "Dedim ki, hətta qardaşım məni öldürmək üçün mənə əl qaldırsa belə, mən də qarşılığında öldürmək üçün əl qaldırmayacağam.",
+    "Mən haqsız yerə öldürüldüm, qardaşım isə mənim və öz günahını öz üzərinə götürdü.",
+    "Ölümümdən sonra qardaşım Allahdan yer üzünü qazan bir qarğa göndərərək cəsədimi necə basdırmağı öyrəndi və cəhənnəm əhlindən oldu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "İsa peyğəmbər",
+        "Qabil (Qabil)",
+        "Habil (Habil)",
+        "Nuh peyğəmbər",
+        "Adəm peyğəmbər"
+      ],
+      "answer": "Habil (Habil)"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Təklif qəbul edildikdən sonra qardaşı tərəfindən öldürülmək",
+        "Quyuya atılmaq",
+        "Taxta bir gəmi tikmək",
+        "Əsa ilə dənizi ayırmaq",
+        "Böyük bir balığın udması"
+      ],
+      "answer": "Təklif qəbul edildikdən sonra qardaşı tərəfindən öldürülmək"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Taxta sandıq",
+        "Allah tərəfindən qəbul edilən bir qurban",
+        "Əla bir balıq",
+        "Misirdə bir quyu",
+        "Yanan bir kol"
+      ],
+      "answer": "Allah tərəfindən qəbul edilən bir qurban"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Balıq tərəfindən uduldu və daha sonra ortaya çıxdı",
+        "Haqsız yerə öldürüldü, qatil isə hər iki günahı öz üzərinə götürdü və cəhənnəm əhlindən oldu.",
+        "Yüksək bir yerə qaldırıldı",
+        "Quyuya atıldı və daha sonra Misirdə hakimiyyətə gətirildi",
+        "Bir gəmidə böyük bir daşqından sağ çıxdı"
+      ],
+      "answer": "Haqsız yerə öldürüldü, qatil isə hər iki günahı öz üzərinə götürdü və cəhənnəm əhlindən oldu."
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

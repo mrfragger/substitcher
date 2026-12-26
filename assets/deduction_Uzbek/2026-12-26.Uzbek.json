@@ -1,0 +1,61 @@
+{
+  "title": "Qurbonlik qabul qilindi va hayot olindi",
+  "intro": "Ikkita qurbonlik taqdim etiladigan, faqat bittasi qabul qilinadigan va jiddiy adolatsizlik yuz berishidan oldin javobgarlik haqida ogohlantirish aks-sado beradigan xonadonni tasavvur qiling. Bu raqam Qur'onda aytilganidek, hasad, tiyish va nohaq olingan hayot haqidagi hikoyaning markazida turadi.",
+  "clues": [
+    "Men Odam farzandlaridan edim va Allohga qurbonlik keltirdim.",
+    "Mening qurbonligim Alloh tomonidan qabul qilindi, akamning qurbonligi esa qabul qilinmadi.",
+    "Men akamni Alloh faqat solihlardangina qabul qilishi haqida ogohlantirdim.",
+    "Men hatto akam meni o'ldirish uchun qo'lini cho'zsa ham, men bunga javoban o'ldirish uchun qo'limni cho'zmasligimni aytdim.",
+    "Men nohaq o'ldirildim, akam esa mening ham, o'zining ham gunohini o'z zimmasiga oldi.",
+    "O'limimdan keyin akam Allohning yerni qashib yuborgan qarg'adan mening jasadimni qanday ko'mishni o'rgandi va do'zax ahlidan bo'ldi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Payg'ambar Iso",
+        "Qobil (Qobil)",
+        "Hobil (Abel)",
+        "Nuh payg'ambar",
+        "Payg'ambar Odam"
+      ],
+      "answer": "Hobil (Abel)"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Qurbonlik qabul qilingandan keyin aka-uka tomonidan o'ldirildi",
+        "Quduqqa tashlanmoqda",
+        "Yog'och kema qurish",
+        "Dengizni tayoq bilan ajratish",
+        "Katta baliq tomonidan yutib yuborilmoqda"
+      ],
+      "answer": "Qurbonlik qabul qilingandan keyin aka-uka tomonidan o'ldirildi"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Yog'ochdan yasalgan kema",
+        "Alloh tomonidan qabul qilingan qurbonlik",
+        "Ajoyib baliq",
+        "Misrdagi quduq",
+        "Yonayotgan buta"
+      ],
+      "answer": "Alloh tomonidan qabul qilingan qurbonlik"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Baliq tomonidan yutib yuborilgan va keyinroq paydo bo'lgan",
+        "Nohaq o'ldirildi, qotil esa ikkala gunohni ham o'z zimmasiga oldi va do'zax ahlidan bo'ldi.",
+        "Yuqori joyga ko'tarildi",
+        "Quduqqa tashlangan va keyinchalik Misrda hokimiyat tepasiga ko'tarilgan",
+        "Kemada katta suv toshqinidan omon qoldi"
+      ],
+      "answer": "Nohaq o'ldirildi, qotil esa ikkala gunohni ham o'z zimmasiga oldi va do'zax ahlidan bo'ldi."
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

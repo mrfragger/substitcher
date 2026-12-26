@@ -1,0 +1,61 @@
+{
+  "title": "Pêşkêş hat qebûlkirin û jiyan hat standin",
+  "intro": "Xeyal bikin ku malbatek tê de du qurban tên pêşkêşkirin, tenê yek tê qebûlkirin, û berî ku neheqiyek mezin derkeve holê, hişyariyek li ser hesabpirsînê tê. Ev fîgur di navenda çîrokeke li ser çavnebariyê, sînordarkirinê û jiyaneke ku bi neheqî tê girtin de radiweste, wekî ku di Quranê de hatiye vegotin.",
+  "clues": [
+    "Ez ji zarokên Adem bûm û min ji Xwedê re qurban anî.",
+    "Xwedê qurbana min qebûl kir, lê qurbana birayê min nehat qebûlkirin.",
+    "Min birayê xwe hişyar kir ku Xwedê tenê ji qencîkaran qebûl dike.",
+    "Min got ku her çend birayê min destê xwe dirêjî min bike da ku min bikuje jî, ez ê destê xwe dirêj nekim ku min bikujim.",
+    "Ez bi neheqî hatim kuştin, û birayê min gunehê min û gunehê xwe hilgirt ser xwe.",
+    "Piştî mirina min, birayê min ji şandina qijikek ku erdê dixurîne ji aliyê Xwedê ve fêr bû ka meriv çawa termê min vedişêre, û bû yek ji ehlê agir."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Pêxember Îsa",
+        "Qabîl (Qabîl)",
+        "Habîl (Habîl)",
+        "Pêxember Nûh",
+        "Pêxember Adem"
+      ],
+      "answer": "Habîl (Habîl)"
+    },
+    "trial": {
+      "label": "Ceribandin/Bûyer",
+      "options": [
+        "Piştî qebûlkirina pêşkêşekê ji aliyê xwişk û birayekî ve hat kuştin",
+        "Avêtina nav bîrekê",
+        "Avakirina keştiyek darîn",
+        "Deryayekê bi gopalê veqetîne",
+        "Ji aliyê masiyek mezin ve tê daqurtandin"
+      ],
+      "answer": "Piştî qebûlkirina pêşkêşekê ji aliyê xwişk û birayekî ve hat kuştin"
+    },
+    "location": {
+      "label": "Hêmana Sereke",
+      "options": [
+        "Keştiyek darîn",
+        "qurbaneke ku Xwedê qebûl kiriye",
+        "Masîyekî mezin",
+        "Kulîlkek li Misrê",
+        "Dareke dişewite"
+      ],
+      "answer": "qurbaneke ku Xwedê qebûl kiriye"
+    },
+    "outcome": {
+      "label": "Netîce",
+      "options": [
+        "Ji aliyê masiyek ve hat daqurtandin û paşê derket holê",
+        "Bi neheqî kuştin, lê kujer herdu guneh hilgirt ser xwe û bû yek ji hevalên agir.",
+        "Li cihekî bilind hatiye bilindkirin",
+        "Ew hat avêtin bîrekê û paşê li Misirê bû desthilatdar",
+        "Di keştiyekê de ji lehiyê mezin rizgar bû"
+      ],
+      "answer": "Bi neheqî kuştin, lê kujer herdu guneh hilgirt ser xwe û bû yek ji hevalên agir."
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

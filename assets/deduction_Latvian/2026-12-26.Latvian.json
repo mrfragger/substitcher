@@ -1,0 +1,61 @@
+{
+  "title": "Pieņemtais upuris un atņemtā dzīvība",
+  "intro": "Iedomājieties mājsaimniecību, kurā tiek nesti divi ziedojumi, tiek pieņemts tikai viens, un pirms nopietnas netaisnības atklāšanās atskan brīdinājums par atbildību. Šī figūra ir Korānā aprakstīta stāsta par skaudību, atturību un netaisnīgi atņemtu dzīvību centrā.",
+  "clues": [
+    "Es piederēju Ādama bērniem un nesu upuri Allāham.",
+    "Manu upuri Allāhs pieņēma, savukārt mana brāļa/māsas upuris netika pieņemts.",
+    "Es brīdināju savu brāli/māsu, ka Allāhs pieņem tikai taisnīgos.",
+    "Es teicu, ka pat ja mans brālis vai māsa izstieptu roku pret mani, lai mani nogalinātu, es savu roku nesistu, lai nogalinātu pretī.",
+    "Mani nogalināja netaisnīgi, un mans brālis nesa gan manu, gan savu grēku.",
+    "Pēc manas nāves mans brālis/māsa no Allāha, kurš sūtīja kraukli, kas skrāpēja zemi, iemācījās apglabāt manas mirstīgās atliekas, un kļuva par Uguns pavadoņiem."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Pravietis Isa",
+        "Kabils (Kains)",
+        "Habils (Ābels)",
+        "Pravietis Nuhs",
+        "Pravietis Ādams"
+      ],
+      "answer": "Habils (Ābels)"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Tiekot nogalinātam no brāļa vai māsas puses pēc tam, kad ziedojums tika pieņemts",
+        "Tiekot iemests akā",
+        "Koka šķirsta būvēšana",
+        "Jūras šķiršana ar nūju",
+        "Tikt norītai lielai zivij"
+      ],
+      "answer": "Tiekot nogalinātam no brāļa vai māsas puses pēc tam, kad ziedojums tika pieņemts"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Koka šķirsts",
+        "Upuris, ko pieņēmis Allāhs",
+        "Lieliska zivs",
+        "Aka Ēģiptē",
+        "Degošs krūms"
+      ],
+      "answer": "Upuris, ko pieņēmis Allāhs"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Zivs viņu norīja, un vēlāk viņš iznira",
+        "Nogalināts netaisnīgi, kamēr slepkava nesa abus grēkus un kļuva par Uguns biedru",
+        "Tika pacelts augstā vietā",
+        "Tika iemests akā un vēlāk paaugstināts amatā Ēģiptē",
+        "Izdzīvoja lielus plūdus šķirstā"
+      ],
+      "answer": "Nogalināts netaisnīgi, kamēr slepkava nesa abus grēkus un kļuva par Uguns biedru"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

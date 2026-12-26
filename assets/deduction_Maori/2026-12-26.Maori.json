@@ -1,0 +1,61 @@
+{
+  "title": "Te Whakaaetia o te Tuku me te Tangohia o te Ora",
+  "intro": "Whakaarohia tētahi whare e rua ngā whakahere e tukuna ana, kotahi anake e manakohia ana, ā, ka rangona te whakatūpato mō te kawenga i mua i te putanga mai o tētahi hē nui. Ko tēnei tangata kei waenganui i tētahi kōrero mō te hae, te pehi, me te oranga i tangohia hētia, e ai ki te kōrero i roto i te Quran.",
+  "clues": [
+    "Nō ngā tamariki ahau a Ātama, ā, i kawea e ahau he whakahere ki a Allah.",
+    "I manakohia e Allah taku whakahere, ko te whakahere ia a tōku tuakana, teina rānei, kāore i manakohia.",
+    "I whakatūpato ahau i tōku tuakana, teina, ko ngā mea a te hunga tika anake e manakohia ana e Allah.",
+    "I mea atu ahau ahakoa ka totoro mai te ringa o tōku tuakana/teina ki ahau hei patu i ahau, e kore ahau e totoro atu tōku ringa ki te patu hei utu.",
+    "I whakamatea hētia ahau, ā, i pikau e tōku tuakana, teina, ōku hara me ōna ake hara.",
+    "I muri i tōku matenga, ka ako tōku teina, teina rānei, i a Allah e tuku mai ana i tētahi rāweni ki te keri i te whenua me pēhea te tanu i ōku tinana, ā, ka noho ko ia tētahi o ngā hoa o te Ahi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Poropiti a Ihaia",
+        "Qabil (Kaina)",
+        "Hāpiri (Āpera)",
+        "Poropiti a Noa",
+        "Poropiti Arama"
+      ],
+      "answer": "Hāpiri (Āpera)"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te kohurutanga e te tuakana/teina i muri i te tangohanga o tētahi whakahere",
+        "Te maka ki roto i te puna",
+        "Te hanga i tētahi āka rakau",
+        "Te wehe i te moana ki te tokotoko",
+        "Te horomia e te ika nui"
+      ],
+      "answer": "Te kohurutanga e te tuakana/teina i muri i te tangohanga o tētahi whakahere"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "He āaka rakau",
+        "He whakahere i manakohia e Allah",
+        "He ika nui",
+        "He puna wai i Ihipa",
+        "He rakau e mura ana"
+      ],
+      "answer": "He whakahere i manakohia e Allah"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I horomia e te ika, ā, i muri mai ka puta mai",
+        "I kohurutia i te hē, i te mea ko te kaikōhuru i waha i ngā hara e rua, ā, i uru atu ia ki roto i ngā hoa o te Ahi",
+        "I whakaarahia ki te wāhi teitei",
+        "I makaia ki roto i te puna, ā, i muri mai ka whakanuia hei rangatira i Ihipa",
+        "I ora i te waipuke nui i roto i te āka"
+      ],
+      "answer": "I kohurutia i te hē, i te mea ko te kaikōhuru i waha i ngā hara e rua, ā, i uru atu ia ki roto i ngā hoa o te Ahi"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Dalabka la aqbalay iyo nolosha la qaatay",
+  "intro": "Bal qiyaas qoys ay laba qurbaan la bixiyo, mid keliya la aqbalo, digniin ku saabsan isla xisaabtanna ay soo baxayso ka hor inta aan caddaalad darro weyn dhicin. Sawirkani wuxuu udub dhexaad u yahay sheeko ku saabsan xaasidnimo, is-xakamayn, iyo nolol si aan caddaalad ahayn loo qaaday, sida ku xusan Qur'aanka.",
+  "clues": [
+    "Waxaan ka mid ahaa carruurtii Aadam, waxaana Alle u keenay allabaryo.",
+    "Ilaahay ayaa aqbalay hadiyadaydii, halka hadiyadii walaalkay aan la aqbalin.",
+    "Waxaan walaalkay uga digay in Alle uu ka aqbalo oo keliya kuwa xaqa ah.",
+    "Waxaan iri xitaa haddii walaalkay uu gacan ii soo fidiyo si uu ii dilo, gacantaydana uma fidin doono si aan u dilo.",
+    "Si aan xaq ahayn ayaa la ii dilay, walaalkayna wuxuu qaaday dembigayga iyo dembigiisa.",
+    "Kadib geerideyda, walaalkay wuxuu Alle ka bartay inuu tuke dhulka ku xoqo sida loo aaso meydkaygii, wuxuuna ka mid noqday asxaabta Naarta."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Nebi Ciise",
+        "Qabiil (Qaa'in)",
+        "Haabiil (Haabiil)",
+        "Nabi Nuux",
+        "Nabi Aadam"
+      ],
+      "answer": "Haabiil (Haabiil)"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "In walaalkeed la dilo ka dib markii la aqbalay qurbaan la bixiyay",
+        "Ceel lagu tuurayo",
+        "Samaynta sanduuq alwaax ah",
+        "Kala qaybsanaanta badda iyadoo la adeegsanayo ul",
+        "Kalluun weyn oo liqaya"
+      ],
+      "answer": "In walaalkeed la dilo ka dib markii la aqbalay qurbaan la bixiyay"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Sanduuq alwaax ah",
+        "Quraan uu Alle aqbalay",
+        "Kalluun weyn",
+        "Ceel ku yaal Masar",
+        "Geed gubanaya"
+      ],
+      "answer": "Quraan uu Alle aqbalay"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Kalluun ayaa liqay ka dibna wuu soo baxay",
+        "Si aan xaq ahayn ayaa loo dilay, halka gacan ku dhiigluhu uu qaaday labada dembiba, wuxuuna ka mid noqday asxaabta Naarta",
+        "Waxaa loo qaaday meel sare",
+        "Waxaa lagu tuuray ceel ka dibna waxaa loo dallacsiiyay maamulka Masar",
+        "Wuxuu ka badbaaday daad weyn oo doon ku jiray"
+      ],
+      "answer": "Si aan xaq ahayn ayaa loo dilay, halka gacan ku dhiigluhu uu qaaday labada dembiba, wuxuuna ka mid noqday asxaabta Naarta"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

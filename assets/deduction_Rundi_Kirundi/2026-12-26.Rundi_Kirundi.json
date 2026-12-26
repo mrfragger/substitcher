@@ -1,0 +1,61 @@
+{
+  "title": "Ishikanwa ryemewe n’ubuzima bwatwawe .",
+  "intro": "Tekereza urugo aho amashikanwa abiri ashikirizwa, rimwe gusa rikaba ryemerwa, maze imburi yerekeye ukuntu umuntu azobazwa ivyo akora igasubiramwo imbere y’uko haba akarenganyo gakomeye. Uwo mubare uhagaze hagati y’inkuru yerekeye ishari, ukwifata, n’ubuzima bufatwa ataco buvuze, nk’uko bivugwa muri Korowani.",
+  "clues": [
+    "Nari uwo mu bana ba Adamu kandi nazanye ishikanwa kuri Allah.",
+    "Ishikanwa ryanje ryaremewe na Allah, mu gihe ishikanwa rya muvukanyi wanje ritaremewe.",
+    "Nagabishije umuvukanyi wanje ko Allah yemera gusa abagororotsi.",
+    "Navuze ko naho umuvukanyi wanje yorambura ukuboko ngo ampe, nanje ntazorambura ukuboko kugira ngo nanje nice.",
+    "Narishwe ataco mfise, mwenewacu na we yikoreye icaha canje n’icaha ciwe bwite.",
+    "Inyuma y’urupfu rwanje, umuvukanyi wanje yarize kuri Allah arungika igikona gikaraba isi ingene cohamba ibisigarira vyanje, aca aba mu bagenzi b’Umuriro."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Jewe ndi nde?",
+      "options": [
+        "Umuhanuzi Yesaya",
+        "Kabili (Kayini)",
+        "Habili (Abeli)",
+        "Umuhanuzi Nuh",
+        "Umuhanuzi Adamu"
+      ],
+      "answer": "Habili (Abeli)"
+    },
+    "trial": {
+      "label": "Igerageza/Ivyabaye",
+      "options": [
+        "Kwicwa n’umuvukanyi inyuma y’aho ishikanwa ryemewe .",
+        "Kujugunywa mw’iriba .",
+        "Kubaka ubwato bw'ibiti",
+        "Gutandukanya ikiyaga n'inkoni",
+        "Kumirwa n'ifi nini ."
+      ],
+      "answer": "Kwicwa n’umuvukanyi inyuma y’aho ishikanwa ryemewe ."
+    },
+    "location": {
+      "label": "Ikintu nyamukuru",
+      "options": [
+        "Ubwato bw'ibiti",
+        "Ishikanwa ryemewe na Allah",
+        "Ifi nini",
+        "Iriba ryo mu Misiri",
+        "Igisaka kigurumana"
+      ],
+      "answer": "Ishikanwa ryemewe na Allah"
+    },
+    "outcome": {
+      "label": "Ingaruka",
+      "options": [
+        "Yamizwe n'ifi hanyuma arasohoka",
+        "Yishwe ataco akora, mu gihe umwicanyi yari yikoreye ivyaha vyose bibiri, aca aba mu bagenzi b’Umuriro .",
+        "Yaduzwe mu kibanza co hejuru .",
+        "Yarajugunywe mw’iriba, mu nyuma araduzwa kugira ngo abe ubukuru mu Misiri .",
+        "Yarokotse umwuzure munini mu bwato ."
+      ],
+      "answer": "Yishwe ataco akora, mu gihe umwicanyi yari yikoreye ivyaha vyose bibiri, aca aba mu bagenzi b’Umuriro ."
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

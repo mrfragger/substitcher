@@ -1,0 +1,61 @@
+{
+  "title": "Ẹbọ tí a gbà àti ẹ̀mí tí a gbà",
+  "intro": "Fojú inú wo ilé kan níbi tí wọ́n ti ń fi ẹ̀bùn méjì rúbọ, tí ọ̀kan ṣoṣo ni wọ́n gbà, tí ìkìlọ̀ nípa ìjíhìn sì ń dún kí àìṣòdodo tó ṣẹlẹ̀. Àwòrán yìí dúró ní àárín ìtàn kan nípa ìlara, ìdènà, àti ìgbésí ayé tí wọ́n pa láìtọ́, gẹ́gẹ́ bí a ti sọ nínú Al-Quran.",
+  "clues": [
+    "Mo jẹ́ ọmọ Adam, mo sì mú ẹbọ wá fún Allah.",
+    "Allah gba ẹbọ mi, nígbà tí a kò gba ẹbọ àbúrò mi.",
+    "Mo kìlọ̀ fún ẹ̀gbọ́n mi pé Allāhu gbà láti ọ̀dọ̀ àwọn olódodo nìkan.",
+    "Mo sọ pé bí ẹ̀gbọ́n mi bá tilẹ̀ na ọwọ́ sí mi láti pa mí, mi ò ní na ọwọ́ mi láti pa mí ní pàtápàtá.",
+    "Wọ́n pa mí láìtọ́, àbúrò mi sì ru ẹ̀ṣẹ̀ mi àti ẹ̀ṣẹ̀ tirẹ̀.",
+    "Lẹ́yìn ikú mi, àbúrò mi ọkùnrin kọ́ ẹ̀kọ́ láti ọ̀dọ̀ Allah láti rán ẹyẹ ìwò kan láti máa fi ilẹ̀ pamọ́ bí a ṣe ń sin òkú mi, ó sì di ọ̀kan lára ​​àwọn alábàákẹ́gbẹ́ Iná."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Wòlíì Ísà",
+        "Qabil (Kaini)",
+        "Hábẹ́lì (Ábẹ́lì)",
+        "Wòlíì Nóà",
+        "Wòlíì Ádámù"
+      ],
+      "answer": "Hábẹ́lì (Ábẹ́lì)"
+    },
+    "trial": {
+      "label": "Ìdánwò/Ìṣẹ̀lẹ̀",
+      "options": [
+        "Ọmọ ìyá kan pa ẹni tí wọ́n fi ṣe ìrúbọ lẹ́yìn tí wọ́n gba ẹ̀bùn kan",
+        "Jíjẹ́ tí wọ́n jù sínú kànga kan",
+        "Kíkọ́ ọkọ̀ akẹ́rù onígi",
+        "Pínpín òkun pẹ̀lú ọ̀pá kan",
+        "Jíjẹ́ tí ẹja ńlá gbé mì"
+      ],
+      "answer": "Ọmọ ìyá kan pa ẹni tí wọ́n fi ṣe ìrúbọ lẹ́yìn tí wọ́n gba ẹ̀bùn kan"
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Àpótí onígi",
+        "Ẹbọ tí Allah gbà",
+        "Ẹja nla kan",
+        "Kànga kan ní Íjíbítì",
+        "Igbó kan tó ń jó"
+      ],
+      "answer": "Ẹbọ tí Allah gbà"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "Ẹja gbé e mì, ó sì yọ jáde lẹ́yìn náà",
+        "A pa a láìtọ́, nígbà tí apànìyàn náà ru ẹ̀ṣẹ̀ méjèèjì, ó sì di ọ̀kan lára ​​àwọn ẹgbẹ́ Iná",
+        "A gbé e sókè sí ibi gíga kan",
+        "Wọ́n jù ú sínú kànga kan, lẹ́yìn náà wọ́n gbé e ga sí ipò aláṣẹ ní Íjíbítì",
+        "Ó la ìkún omi ńlá kan já nínú ọkọ̀ ojú omi"
+      ],
+      "answer": "A pa a láìtọ́, nígbà tí apànìyàn náà ru ẹ̀ṣẹ̀ méjèèjì, ó sì di ọ̀kan lára ​​àwọn ẹgbẹ́ Iná"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

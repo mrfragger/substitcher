@@ -1,0 +1,61 @@
+{
+  "title": "Oblatio Accepta et Vita Ablata",
+  "intro": "Finge domum ubi duae oblationes offeruntur, una tantum accipitur, et monitio de ratione reddenda resonat antequam gravis iniustitia eveniat. Haec figura in centro fabulae de invidia, moderatione, et vita iniuste ablatā stat, ut in Corano narratur.",
+  "clues": [
+    "Ex filiis Adami fui et donum Deo obtuli.",
+    "Oblatio mea ab Allah accepta est, oblatio autem fratris mei non accepta est.",
+    "Fratrem meum monui Allah solum a iustis accipere.",
+    "Dixi, etiamsi frater meus manum ad me extenderet ut me interficeret, me vicissim manum meam non extendere ut me interficerem.",
+    "Iniuste occisus sum, et frater meus peccatum meum et suum portavit.",
+    "Post mortem meam, frater meus ab Allah, corvo terram scalpente misso, didicit quomodo reliquias meas sepeliret, et inter socios Ignis factus est."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Propheta Isaias",
+        "Qabil (Cain)",
+        "Habil (Abel)",
+        "Propheta Nuh",
+        "Propheta Adamus"
+      ],
+      "answer": "Habil (Abel)"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "A fratre necatus postquam oblatio accepta est",
+        "In puteum proiectus",
+        "Arcam ligneam aedificans",
+        "Mare baculo dividens",
+        "Ab magno pisce deglutitus"
+      ],
+      "answer": "A fratre necatus postquam oblatio accepta est"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Arca lignea",
+        "Oblatio ab Deo accepta",
+        "Piscis magnus",
+        "Puteus in Aegypto",
+        "Rubus ardens"
+      ],
+      "answer": "Oblatio ab Deo accepta"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "A pisce deglutitus et postea emersit",
+        "Iniuste occisus, dum homicida et peccata portavit et inter Ignis socios factus est",
+        "Ad locum altum evectus est",
+        "In puteum proiectus et postea ad auctoritatem in Aegypto evectus est",
+        "Magnum diluvium in arca supervixit"
+      ],
+      "answer": "Iniuste occisus, dum homicida et peccata portavit et inter Ignis socios factus est"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

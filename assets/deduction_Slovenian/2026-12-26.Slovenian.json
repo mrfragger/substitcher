@@ -1,0 +1,61 @@
+{
+  "title": "Sprejeta daritev in vzeto življenje",
+  "intro": "Predstavljajte si gospodinjstvo, kjer sta darovani dve daritvi, sprejeta je le ena, in kjer odmeva opozorilo o odgovornosti, preden se razkrije huda krivica. Ta lik stoji v središču zgodbe o zavisti, zadržanosti in nepravično odvzetem življenju, kot je opisano v Koranu.",
+  "clues": [
+    "Pripadal sem Adamovim otrokom in prinesel sem daritev Alahu.",
+    "Mojo daritev je Allah sprejel, medtem ko daritve mojega brata ali sestre ni sprejel.",
+    "Opozoril sem svojega brata ali sestro, da Allah sprejema samo od pravičnih.",
+    "Rekel sem, da četudi bi moj brat ali sestra iztegnil roko proti meni, da bi me ubil, jaz ne bi iztegnil roke, da bi me ubil v zameno.",
+    "Nepravično sem bil ubit in moj brat je nosil moj in svoj greh.",
+    "Po moji smrti se je moj brat od Alaha, ki je poslal krokarja, ki je praskal po zemlji, naučil, kako pokopati moje posmrtne ostanke, in postal eden od spremljevalcev Ognja."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Prerok Isa",
+        "Kabil (Kain)",
+        "Habil (Abel)",
+        "Prerok Nuh",
+        "Prerok Adam"
+      ],
+      "answer": "Habil (Abel)"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "Biti umorjen s strani sorojenca po tem, ko je bila daritev sprejeta",
+        "Biti vržen v vodnjak",
+        "Gradnja lesene barke",
+        "Ločitev morja s palico",
+        "Biti pogoltnjen s strani velike ribe"
+      ],
+      "answer": "Biti umorjen s strani sorojenca po tem, ko je bila daritev sprejeta"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Lesena skrinja",
+        "Daritev, ki jo je sprejel Alah",
+        "Odlična riba",
+        "Vodnjak v Egiptu",
+        "Goreči grm"
+      ],
+      "answer": "Daritev, ki jo je sprejel Alah"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Požrla ga je riba in kasneje se je pojavil",
+        "Nepravično ubit, medtem ko je morilec nosil oba greha in postal eden od spremljevalcev ognja.",
+        "Bil je dvignjen na visok položaj",
+        "Vržen je bil v vodnjak in kasneje povzdignjen na oblast v Egiptu",
+        "Preživel veliko poplavo v barki"
+      ],
+      "answer": "Nepravično ubit, medtem ko je morilec nosil oba greha in postal eden od spremljevalcev ognja."
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

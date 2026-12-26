@@ -1,0 +1,61 @@
+{
+  "title": "Yr Offrwm a Dderbyniwyd a'r Bywyd a Gymerwyd",
+  "intro": "Dychmygwch aelwyd lle cyflwynir dau offrwm, dim ond un sy'n cael ei dderbyn, a rhybudd am atebolrwydd yn atseinio cyn i anghyfiawnder difrifol ddatblygu. Mae'r ffigur hwn yn sefyll yng nghanol stori am genfigen, cymedroli, a bywyd a gymerwyd yn anghyfiawn, fel y'i hadroddir yn y Quran.",
+  "clues": [
+    "Roeddwn i'n perthyn i blant Adda ac fe ddygais offrwm i Allah.",
+    "Derbyniwyd fy offrwm gan Allah, tra na dderbyniwyd offrwm fy brawd neu chwaer.",
+    "Rhybuddiais fy brawd neu chwaer mai dim ond gan y cyfiawn y mae Allah yn ei dderbyn.",
+    "Dywedais, hyd yn oed pe bai fy brawd neu chwaer yn estyn llaw ataf i'm lladd, na fyddwn i'n estyn fy llaw i ladd yn ôl.",
+    "Cefais fy lladdu’n anghyfiawn, a dioddefodd fy brawd/chwaer fy mhechod i a’i bechod ei hun.",
+    "Ar ôl fy marwolaeth, dysgodd fy brawd neu chwaer gan Allah a anfonodd gigfran yn crafu'r ddaear sut i gladdu fy ngweddillion, a daeth yn un o gymdeithion y Tân."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Pwy ydw i?",
+      "options": [
+        "Proffwyd Isa",
+        "Qabil (Cain)",
+        "Habil (Abel)",
+        "Proffwyd Nuh",
+        "Proffwyd Adam"
+      ],
+      "answer": "Habil (Abel)"
+    },
+    "trial": {
+      "label": "Treial/Digwyddiad",
+      "options": [
+        "Cael eich llofruddio gan frawd neu chwaer ar ôl i offrwm gael ei dderbyn",
+        "Cael eich taflu i mewn i ffynnon",
+        "Adeiladu arch bren",
+        "Gwahanu môr gyda staff",
+        "Cael eich llyncu gan bysgodyn mawr"
+      ],
+      "answer": "Cael eich llofruddio gan frawd neu chwaer ar ôl i offrwm gael ei dderbyn"
+    },
+    "location": {
+      "label": "Elfen Allweddol",
+      "options": [
+        "Arch bren",
+        "Offrwm a dderbynnir gan Allah",
+        "Pysgodyn gwych",
+        "Ffynnon yn yr Aifft",
+        "Llwyn yn llosgi"
+      ],
+      "answer": "Offrwm a dderbynnir gan Allah"
+    },
+    "outcome": {
+      "label": "Canlyniad",
+      "options": [
+        "Cafodd ei lyncu gan bysgodyn ac ymddangosodd yn ddiweddarach",
+        "Wedi'i ladd yn anghyfiawn, tra bod y lladdwr yn dwyn y ddau bechod ac yn dod ymhlith cymdeithion y Tân",
+        "Cafodd ei godi i le uchel",
+        "Cafodd ei daflu i ffynnon ac yn ddiweddarach cafodd ei ddyrchafu i awdurdod yn yr Aifft",
+        "Goroesodd lifogydd mawr mewn arch"
+      ],
+      "answer": "Wedi'i ladd yn anghyfiawn, tra bod y lladdwr yn dwyn y ddau bechod ac yn dod ymhlith cymdeithion y Tân"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

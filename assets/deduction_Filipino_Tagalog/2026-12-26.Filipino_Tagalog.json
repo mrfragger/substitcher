@@ -1,0 +1,61 @@
+{
+  "title": "Ang Tinanggap na Alay at ang Buhay na Kinuha",
+  "intro": "Gunigunihin ang isang sambahayan kung saan dalawang handog ang iniaalay, isa lamang ang tinatanggap, at isang babala tungkol sa pananagutan ang umalingawngaw bago maganap ang isang matinding kawalan ng katarungan. Ang pigurang ito ang nasa sentro ng isang kuwento tungkol sa inggit, pagtitimpi, at isang buhay na kinuha nang hindi makatarungan, gaya ng isinalaysay sa Quran.",
+  "clues": [
+    "Ako ay kabilang sa mga anak ni Adan at nagdala ako ng handog kay Allah.",
+    "Tinanggap ng Allah ang aking handog, samantalang ang handog ng aking kapatid ay hindi tinanggap.",
+    "Binalaan ko ang kapatid ko na ang Allah ay tumatanggap lamang mula sa mga matutuwid.",
+    "Sinabi ko na kahit iunat pa ng kapatid ko ang kamay ko para patayin ako, hindi ko rin naman iyon gagantihin.",
+    "Ako'y pinatay nang hindi makatarungan, at ang aking kapatid ang nagdala ng aking kasalanan at ng kaniyang sariling kasalanan.",
+    "Pagkamatay ko, natutunan ng aking kapatid kay Allah ang pagpapadala ng isang uwak sa lupa kung paano ilibing ang aking mga labi, at napabilang siya sa mga kasama ng Apoy."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Sino Ako?",
+      "options": [
+        "Propeta Isa",
+        "Qabil (Cain)",
+        "Habil (Abel)",
+        "Propeta Noah",
+        "Propeta Adan"
+      ],
+      "answer": "Habil (Abel)"
+    },
+    "trial": {
+      "label": "Pagsubok/Kaganapan",
+      "options": [
+        "Pinatay ng kapatid matapos tanggapin ang isang handog",
+        "Inihagis sa balon",
+        "Paggawa ng arka na gawa sa kahoy",
+        "Paghahati ng dagat gamit ang isang tungkod",
+        "Nilunok ng isang malaking isda"
+      ],
+      "answer": "Pinatay ng kapatid matapos tanggapin ang isang handog"
+    },
+    "location": {
+      "label": "Pangunahing Elemento",
+      "options": [
+        "Isang kaban na gawa sa kahoy",
+        "Isang handog na tinanggap ng Allah",
+        "Isang mahusay na isda",
+        "Isang balon sa Ehipto",
+        "Isang nasusunog na palumpong"
+      ],
+      "answer": "Isang handog na tinanggap ng Allah"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Nilunok ng isda at kalaunan ay lumitaw",
+        "Pinatay nang hindi makatarungan, habang ang mamamatay-tao ay may dala ng parehong kasalanan at napabilang sa mga kasama ng Apoy",
+        "Itinaas sa mataas na lugar",
+        "Itinapon sa isang balon at kalaunan ay itinaas sa awtoridad sa Ehipto",
+        "Nakaligtas sa isang malaking baha sa loob ng isang arka"
+      ],
+      "answer": "Pinatay nang hindi makatarungan, habang ang mamamatay-tao ay may dala ng parehong kasalanan at napabilang sa mga kasama ng Apoy"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

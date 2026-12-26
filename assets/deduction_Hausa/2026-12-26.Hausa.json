@@ -1,0 +1,61 @@
+{
+  "title": "An Karɓar Tayin da Rayuwar da Aka Ɗauka",
+  "intro": "Ka yi tunanin gida inda ake gabatar da sadakoki guda biyu, ɗaya kawai ake karɓa, kuma gargaɗi game da alhaki ya yi ta maimaitawa kafin a sami mummunan rashin adalci. Wannan adadi yana tsakiyar labarin da ya shafi hassada, kamewa, da kuma rayuwa da aka yi ba bisa ƙa'ida ba, kamar yadda aka faɗa a cikin Alƙur'ani.",
+  "clues": [
+    "Ni na cikin 'ya'yan Adamu ne kuma na kawo hadaya ga Allah.",
+    "Allah ya karɓi tayina, yayin da ba a karɓi tayin ɗan'uwana ba.",
+    "Na yi wa ɗan'uwana gargaɗi cewa Allah yana karɓa ne kawai daga masu adalci.",
+    "Na ce ko da ɗan'uwana ya miƙa hannu gare ni don ya kashe ni, ba zan miƙa hannuna don ya kashe ni ba.",
+    "An kashe ni ba bisa ƙa'ida ba, kuma ɗan'uwana ya ɗauki zunubina da zunubinsa.",
+    "Bayan rasuwara, ɗan'uwana ya koya daga Allah yana aiko hankaka yana tono ƙasa yadda zai binne gawawwakina, kuma ya zama cikin abokan Wuta."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wanene Ni?",
+      "options": [
+        "Annabi Isa",
+        "Qabil (Ka'in)",
+        "Habila (Habila)",
+        "Annabi Nuhu",
+        "Annabi Adamu"
+      ],
+      "answer": "Habila (Habila)"
+    },
+    "trial": {
+      "label": "Gwaji/Taron",
+      "options": [
+        "An kashe shi ta hannun wani ɗan'uwa bayan an karɓi tayin wani",
+        "Ana jefa shi cikin rijiya",
+        "Gina jirgin ruwa na katako",
+        "Raba teku da sanda",
+        "Babban kifi ya haɗiye shi"
+      ],
+      "answer": "An kashe shi ta hannun wani ɗan'uwa bayan an karɓi tayin wani"
+    },
+    "location": {
+      "label": "Babban Sinadari",
+      "options": [
+        "Akwatin katako",
+        "Baiko da Allah ya karɓa",
+        "Babban kifi",
+        "Rijiya a Masar",
+        "Daji mai ƙonewa"
+      ],
+      "answer": "Baiko da Allah ya karɓa"
+    },
+    "outcome": {
+      "label": "Sakamako",
+      "options": [
+        "Kifi ya haɗiye shi sannan daga baya ya fito",
+        "An kashe shi ba bisa ƙa'ida ba, yayin da mai kisan ya ɗauki zunubai biyu kuma ya kasance cikin abokan wuta",
+        "An ɗaga shi zuwa wani wuri mai girma",
+        "An jefa shi cikin rijiya sannan daga baya aka ɗaga shi zuwa ga mulki a Masar",
+        "Ya tsira daga ambaliyar ruwa mai yawa a cikin jirgi"
+      ],
+      "answer": "An kashe shi ba bisa ƙa'ida ba, yayin da mai kisan ya ɗauki zunubai biyu kuma ya kasance cikin abokan wuta"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

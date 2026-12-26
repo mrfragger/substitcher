@@ -1,0 +1,61 @@
+{
+  "title": "Chipo Chinogamuchirwa uye Hupenyu Hwakatorwa",
+  "intro": "Fungidzira mhuri ine zvipo zviviri zvinopihwa, chimwe chete ndicho chinogamuchirwa, uye yambiro pamusoro pekuzvidavirira inonzwika kusaruramisira kukuru kusati kwaitika. Mufananidzo uyu uri pakati penyaya yegodo, kuzvidzora, uye hupenyu hwakatorwa zvisina kururama, sezvinotaurwa muKorani.",
+  "clues": [
+    "Ndaiva wevana vaAdam uye ndakauya nechipo kuna Allah.",
+    "Chipo changu chakagamuchirwa naAllah, asi chipo chemukoma wangu hachina kugamuchirwa.",
+    "Ndakanyevera munin'ina wangu kuti Allah ndiye anogamuchira chete kubva kune vakarurama.",
+    "Ndakati kunyangwe kana mukoma wangu akanditambanudzira ruoko kuti andiuraye, ini handingatambanudzi ruoko rwangu kuti ndiuraye.",
+    "Ndakaurayiwa zvisina kururama, uye mukoma wangu akatakura chivi changu nechake.",
+    "Mushure mekufa kwangu, mukoma wangu akadzidza kubva kuna Allah achituma gunguo richikwenya ivhu kuti rivige sei zvitunha zvangu, uye akava mumwe wevanhu vanoenda kumoto."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Muprofita Isa",
+        "Qabil (Kaini)",
+        "Habhiri (Abheri)",
+        "Muprofita Nuh",
+        "Muprofita Adhamu"
+      ],
+      "answer": "Habhiri (Abheri)"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Kupondwa nemunin'ina mushure mekunge chipo chagamuchirwa",
+        "Kukandwa mutsime",
+        "Kuvaka areka yematanda",
+        "Kuparadzanisa gungwa netsvimbo",
+        "Kumedzwa nehove huru"
+      ],
+      "answer": "Kupondwa nemunin'ina mushure mekunge chipo chagamuchirwa"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Areka yematanda",
+        "Chipo chinogamuchirwa naAllah",
+        "Hove yakanaka kwazvo",
+        "Tsime muIjipita",
+        "Gwenzi rinopfuta"
+      ],
+      "answer": "Chipo chinogamuchirwa naAllah"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Akamedzwa nehove ndokuzobuda",
+        "Akaurayiwa zvisina kururama, nepo muurayi akatakura zvivi zvose uye akava pakati pevaya vanopinda muMoto",
+        "Akakwidziridzwa panzvimbo yakakwirira",
+        "Akakandwa mutsime uye gare gare akakwidziridzwa kuva mukuru muEgypt",
+        "Akapona mafashamo makuru ari muareka"
+      ],
+      "answer": "Akaurayiwa zvisina kururama, nepo muurayi akatakura zvivi zvose uye akava pakati pevaya vanopinda muMoto"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

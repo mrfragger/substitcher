@@ -1,0 +1,61 @@
+{
+  "title": "Sunulan Adak ve Alınan Hayat",
+  "intro": "İki sunu sunulan bir evde sadece birinin kabul edildiğini ve büyük bir haksızlığın yaşanmasından önce hesap verebilirlik konusunda bir uyarının yankılandığını hayal edin. Bu figür, Kur'an'da anlatıldığı gibi, kıskançlık, özdenetim ve haksız yere alınan bir hayat hakkındaki hikâyenin merkezinde yer alıyor.",
+  "clues": [
+    "Ben Âdem oğullarındandım ve Allah'a bir kurban sundum.",
+    "Benim kurbanım Allah tarafından kabul edildi, kardeşimin kurbanı ise kabul edilmedi.",
+    "Kardeşimi Allah'ın sadece salihlerden kabul ettiği konusunda uyardım.",
+    "Kardeşim beni öldürmek için elini uzatsa bile, ben karşılık olarak elimi uzatıp öldürmeyeceğimi söyledim.",
+    "Ben haksız yere öldürüldüm ve kardeşim benim günahımı ve kendi günahını taşıdı.",
+    "Ölümümden sonra kardeşim, Allah'ın toprağı eşeleyen bir karga göndermesiyle cenazemi nasıl gömeceğini öğrendi ve cehennemin yoldaşlarından oldu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Peygamber İsa",
+        "Kabil (Kain)",
+        "Habil (Abel)",
+        "Peygamber Nuh",
+        "Peygamber Adem"
+      ],
+      "answer": "Habil (Abel)"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "Sunulan adak kabul edildikten sonra kardeş tarafından öldürülmek",
+        "kuyuya atılmak",
+        "Ahşap bir gemi inşa etmek",
+        "Bir asa ile denizi ikiye ayırmak",
+        "Büyük bir balık tarafından yutulmak"
+      ],
+      "answer": "Sunulan adak kabul edildikten sonra kardeş tarafından öldürülmek"
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Ahşap bir gemi",
+        "Allah tarafından kabul edilen bir sunu",
+        "Harika bir balık",
+        "Mısır'da bir kuyu",
+        "Yanan bir çalı"
+      ],
+      "answer": "Allah tarafından kabul edilen bir sunu"
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Bir balık tarafından yutuldu ve daha sonra su yüzüne çıktı.",
+        "Haksız yere öldürüldü, katil ise her iki günahı da taşıyarak Ateşin yoldaşları arasına katıldı.",
+        "Yüksek bir mevkiye yükseltildi",
+        "Bir kuyuya atıldı ve daha sonra Mısır'da yetkili bir konuma yükseltildi.",
+        "Bir gemide büyük bir selden sağ kurtuldu."
+      ],
+      "answer": "Haksız yere öldürüldü, katil ise her iki günahı da taşıyarak Ateşin yoldaşları arasına katıldı."
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

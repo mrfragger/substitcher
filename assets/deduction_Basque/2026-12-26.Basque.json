@@ -1,0 +1,61 @@
+{
+  "title": "Onartutako Eskaintza eta Hartutako Bizitza",
+  "intro": "Imajinatu bi eskaintza aurkezten diren etxe bat, bat bakarrik onartzen dena, eta erantzukizunari buruzko abisu bat entzuten dena bidegabekeria larri bat gertatu aurretik. Figura hau inbidiari, neurritasunari eta bidegabeki kendutako bizitza bati buruzko istorio baten erdigunean dago, Koranean kontatzen den bezala.",
+  "clues": [
+    "Adamen seme-alaben artekoa nintzen eta eskaintza bat ekarri nion Alahi.",
+    "Nire eskaintza onartu zuen Ala-k, nire anai-arrebaren eskaintza, berriz, ez zuen onartu.",
+    "Nire anai-arreba ohartarazi nion Alak zintzoengandik bakarrik onartzen duela.",
+    "Esan nuen nire anai-arrebak hiltzeko eskua luzatuko balu ere, nik ez nuela eskua luzatuko hiltzeko erantzunez.",
+    "Bidegabeki hil ninduten, eta nire anai-arrebak nire bekatua eta berea jasan zituen.",
+    "Nire heriotzaren ondoren, nire anai-arrebak Ala-rengandik ikasi zuen nola lurperatu nire gorpuzkiak, lurra urratuz bele bat bidaliz, eta Suaren lagunetako bat bihurtu zen."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Isa profeta",
+        "Qabil (Kain)",
+        "Habil (Abel)",
+        "Nuh profeta",
+        "Adam profeta"
+      ],
+      "answer": "Habil (Abel)"
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Eskaintza bat onartu ondoren anai-arreba batek hiltzea",
+        "Putzu batera botata izatea.",
+        "Egurrezko arka bat eraikitzea",
+        "Itsaso bat makila batekin zatitzen",
+        "Arrain handi batek irentsi izana"
+      ],
+      "answer": "Eskaintza bat onartu ondoren anai-arreba batek hiltzea"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Egurrezko kutxa bat.",
+        "Ala-k onartutako eskaintza bat",
+        "Arrain bikaina.",
+        "Egiptoko putzu bat",
+        "Sasi erretzen ari den bat"
+      ],
+      "answer": "Ala-k onartutako eskaintza bat"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Arrain batek irentsi eta geroago azaleratu zen",
+        "Bidegabeki hil zuten, hiltzaileak bi bekatuak eraman zituen eta Suaren lagunen artean bihurtu zen bitartean",
+        "Leku altu batera igo zen",
+        "Putzu batera bota zuten eta geroago Egipton agintepean izendatu zuten",
+        "Uholde handi batetik bizirik iraun zuen arka batean"
+      ],
+      "answer": "Bidegabeki hil zuten, hiltzaileak bi bekatuak eraman zituen eta Suaren lagunen artean bihurtu zen bitartean"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

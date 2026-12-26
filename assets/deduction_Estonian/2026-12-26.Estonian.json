@@ -1,0 +1,61 @@
+{
+  "title": "Vastuvõetud ohver ja võetud elu",
+  "intro": "Kujutage ette majapidamist, kus tuuakse kaks ohvriandi, millest võetakse vastu ainult üks, ja enne ränga ebaõigluse puhkemist kajab hoiatus vastutuse eest. See tegelane seisab kesksel kohal loos kadedusest, vaoshoitusest ja ebaõiglaselt võetud elust, nagu Koraanis jutustatakse.",
+  "clues": [
+    "Ma kuulusin Aadama laste hulka ja tõin Allahile ohvri.",
+    "Minu ohvriann võeti Allahi poolt vastu, samas kui mu õe või venna ohvrianni ei võetud vastu.",
+    "Hoiatasin oma õde-venda, et Allah võtab vastu ainult õigemeelseid.",
+    "Ma ütlesin, et isegi kui mu õde-vend sirutaks käe minu poole, et mind tappa, ei sirutaks ma oma kätt vastutasuks.",
+    "Mind tapeti ebaõiglaselt ja mu õde-vend kandis nii minu kui ka oma pattu.",
+    "Pärast minu surma õppis mu õde-vend Allahilt, kes saatis maad kraapima ronga, kuidas mu säilmeid matta, ja temast sai Tule kaaslaste hulgas."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Prohvet Isa",
+        "Qabil (Kain)",
+        "Habil (Abel)",
+        "Prohvet Noa",
+        "Prohvet Aadam"
+      ],
+      "answer": "Habil (Abel)"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Õe või venna poolt mõrvatud pärast ohvri vastuvõtmist",
+        "Kaevu viskamine",
+        "Puust laeva ehitamine",
+        "Mere lahutamine personaliga",
+        "Suure kala poolt alla neelatud"
+      ],
+      "answer": "Õe või venna poolt mõrvatud pärast ohvri vastuvõtmist"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Puidust laev",
+        "Allahi poolt vastuvõetud ohverdus",
+        "Suurepärane kala",
+        "Kaev Egiptuses",
+        "Põlev põõsas"
+      ],
+      "answer": "Allahi poolt vastuvõetud ohverdus"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Kala neelas ta alla ja hiljem ilmus välja",
+        "Tapeti ebaõiglaselt, samal ajal kui tapja kandis mõlemad patud ja sai tule kaaslasteks",
+        "Tõsteti kõrgele kohale",
+        "Visati kaevu ja hiljem ülendati Egiptuses võimule",
+        "Elas üle suure veeuputuse laevas"
+      ],
+      "answer": "Tapeti ebaõiglaselt, samal ajal kui tapja kandis mõlemad patud ja sai tule kaaslasteks"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

@@ -1,0 +1,664 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "أَفْعَالُ الْإِيمَانِ وَالتَّكْذِيبِ",
+        "nameEn": "Verbs of believing and denying",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "يُؤْمِنُونَ",
+            "en": "they believe",
+            "ref": "4:38",
+            "verse": "وَٱلَّذِينَ يُنفِقُونَ أَمْوَٰلَهُمْ رِئَآءَ ٱلنَّاسِ وَلَا يُؤْمِنُونَ بِٱللَّهِ وَلَا بِٱلْيَوْمِ ٱلْـَٔاخِرِ ۗ وَمَن يَكُنِ ٱلشَّيْطَـٰنُ لَهُۥ قَرِينًۭا فَسَآءَ قَرِينًۭا",
+            "verseEn": "And [also] those who spend of their wealth to be seen by the people and believe not in Allāh nor in the Last Day. And he to whom Satan is a companion - then evil is he as a companion."
+          },
+          {
+            "ar": "كَفَرُوا",
+            "en": "disbelieve[d]",
+            "ref": "2:212",
+            "verse": "زُيِّنَ لِلَّذِينَ كَفَرُوا۟ ٱلْحَيَوٰةُ ٱلدُّنْيَا وَيَسْخَرُونَ مِنَ ٱلَّذِينَ ءَامَنُوا۟ ۘ وَٱلَّذِينَ ٱتَّقَوْا۟ فَوْقَهُمْ يَوْمَ ٱلْقِيَـٰمَةِ ۗ وَٱللَّهُ يَرْزُقُ مَن يَشَآءُ بِغَيْرِ حِسَابٍۢ",
+            "verseEn": "Beautified for those who disbelieve is the life of this world, and they ridicule those who believe. But those who fear Allāh are above them on the Day of Resurrection. And Allāh gives provision to whom He wills without account."
+          },
+          {
+            "ar": "تُكَذِّبُونَ",
+            "en": "deny them",
+            "ref": "23:105",
+            "verse": "أَلَمْ تَكُنْ ءَايَـٰتِى تُتْلَىٰ عَلَيْكُمْ فَكُنتُم بِهَا تُكَذِّبُونَ",
+            "verseEn": "[It will be said], \"Were not My verses recited to you and you used to deny them?\""
+          },
+          {
+            "ar": "يُصَدِّقُونَ",
+            "en": "they confirm",
+            "ref": "70:27",
+            "verse": "وَٱلَّذِينَ هُم مِّنْ عَذَابِ رَبِّهِم مُّشْفِقُونَ",
+            "verseEn": "And those who are fearful of the punishment of their Lord -"
+          }
+        ]
+      },
+      {
+        "name": "أَفْعَالُ الْخَوْفِ وَالْفَزَعِ",
+        "nameEn": "Verbs meaning to fear or be alarmed",
+        "color": "green",
+        "items": [
+          {
+            "ar": "خِفْتُمْ",
+            "en": "you fear",
+            "ref": "4:101",
+            "verse": "وَإِذَا ضَرَبْتُمْ فِى ٱلْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَن تَقْصُرُوا۟ مِنَ ٱلصَّلَوٰةِ إِنْ خِفْتُمْ أَن يَفْتِنَكُمُ ٱلَّذِينَ كَفَرُوٓا۟ ۚ إِنَّ ٱلْكَـٰفِرِينَ كَانُوا۟ لَكُمْ عَدُوًّۭا مُّبِينًۭا",
+            "verseEn": "And when you travel throughout the land, there is no blame upon you for shortening the prayer, [especially] if you fear that those who disbelieve may disrupt [or attack] you. Indeed, the disbelievers are ever to you a clear enemy."
+          },
+          {
+            "ar": "تَخْشَوْهُمْ",
+            "en": "fear them",
+            "ref": "2:150",
+            "verse": "وَمِنْ حَيْثُ خَرَجْتَ فَوَلِّ وَجْهَكَ شَطْرَ ٱلْمَسْجِدِ ٱلْحَرَامِ ۚ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا۟ وُجُوهَكُمْ شَطْرَهُۥ لِئَلَّا يَكُونَ لِلنَّاسِ عَلَيْكُمْ حُجَّةٌ إِلَّا ٱلَّذِينَ ظَلَمُوا۟ مِنْهُمْ فَلَا تَخْشَوْهُمْ وَٱخْشَوْنِى وَلِأُتِمَّ نِعْمَتِى عَلَيْكُمْ وَلَعَلَّكُمْ تَهْتَدُونَ",
+            "verseEn": "And from wherever you go out [for prayer], turn your face toward al-Masjid al-Ḥarām. And wherever you [believers] may be, turn your faces toward it in order that the people will not have any argument against you, except for those of them who commit wrong; so fear them not but fear Me. And [it is] so I may complete My favor upon you and that you may be guided,"
+          },
+          {
+            "ar": "يَحْذَرُ",
+            "en": "Fear",
+            "ref": "9:64",
+            "verse": "يَحْذَرُ ٱلْمُنَـٰفِقُونَ أَن تُنَزَّلَ عَلَيْهِمْ سُورَةٌۭ تُنَبِّئُهُم بِمَا فِى قُلُوبِهِمْ ۚ قُلِ ٱسْتَهْزِءُوٓا۟ إِنَّ ٱللَّهَ مُخْرِجٌۭ مَّا تَحْذَرُونَ",
+            "verseEn": "The hypocrites are apprehensive lest a sūrah be revealed about them, informing them of what is in their hearts. Say, \"Mock [as you wish]; indeed, Allāh will expose that which you fear.\""
+          },
+          {
+            "ar": "فَفَزِعَ",
+            "en": "and will be terrified",
+            "ref": "27:87",
+            "verse": "وَيَوْمَ يُنفَخُ فِى ٱلصُّورِ فَفَزِعَ مَن فِى ٱلسَّمَـٰوَٰتِ وَمَن فِى ٱلْأَرْضِ إِلَّا مَن شَآءَ ٱللَّهُ ۚ وَكُلٌّ أَتَوْهُ دَٰخِرِينَ",
+            "verseEn": "And [warn of] the Day the Horn will be blown, and whoever is in the heavens and whoever is on the earth will be terrified except whom Allāh wills. And all will come to Him humbled."
+          }
+        ]
+      },
+      {
+        "name": "أَسْمَاءُ اللَّهِ الدَّالَّةُ عَلَى الْمَغْفِرَةِ وَالرَّحْمَةِ",
+        "nameEn": "Divine names denoting forgiveness and mercy",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "غَفُورٌ",
+            "en": "(is) Oft-Forgiving",
+            "ref": "3:129",
+            "verse": "وَلِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۚ يَغْفِرُ لِمَن يَشَآءُ وَيُعَذِّبُ مَن يَشَآءُ ۚ وَٱللَّهُ غَفُورٌۭ رَّحِيمٌۭ",
+            "verseEn": "And to Allāh belongs whatever is in the heavens and whatever is on the earth. He forgives whom He wills and punishes whom He wills. And Allāh is Forgiving and Merciful."
+          },
+          {
+            "ar": "عَفُوًّا",
+            "en": "Oft-Pardoning",
+            "ref": "4:99",
+            "verse": "فَأُو۟لَـٰٓئِكَ عَسَى ٱللَّهُ أَن يَعْفُوَ عَنْهُمْ ۚ وَكَانَ ٱللَّهُ عَفُوًّا غَفُورًۭا",
+            "verseEn": "For those it is expected that Allāh will pardon them, and Allāh is ever Pardoning and Forgiving."
+          },
+          {
+            "ar": "التَّوَّابُ",
+            "en": "(is) the Acceptor of repentance",
+            "ref": "9:118",
+            "verse": "وَعَلَى ٱلثَّلَـٰثَةِ ٱلَّذِينَ خُلِّفُوا۟ حَتَّىٰٓ إِذَا ضَاقَتْ عَلَيْهِمُ ٱلْأَرْضُ بِمَا رَحُبَتْ وَضَاقَتْ عَلَيْهِمْ أَنفُسُهُمْ وَظَنُّوٓا۟ أَن لَّا مَلْجَأَ مِنَ ٱللَّهِ إِلَّآ إِلَيْهِ ثُمَّ تَابَ عَلَيْهِمْ لِيَتُوبُوٓا۟ ۚ إِنَّ ٱللَّهَ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+            "verseEn": "And [He also forgave] the three who were left alone [i.e., boycotted, regretting their error] to the point that the earth closed in on them in spite of its vastness and their souls confined [i.e., anguished] them and they were certain that there is no refuge from Allāh except in Him. Then He turned to them so they could repent. Indeed, Allāh is the Accepting of Repentance, the Merciful."
+          },
+          {
+            "ar": "الرَّحِيمُ",
+            "en": "the Most Merciful",
+            "ref": "10:107",
+            "verse": "وَإِن يَمْسَسْكَ ٱللَّهُ بِضُرٍّۢ فَلَا كَاشِفَ لَهُۥٓ إِلَّا هُوَ ۖ وَإِن يُرِدْكَ بِخَيْرٍۢ فَلَا رَآدَّ لِفَضْلِهِۦ ۚ يُصِيبُ بِهِۦ مَن يَشَآءُ مِنْ عِبَادِهِۦ ۚ وَهُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+            "verseEn": "And if Allāh should touch you with adversity, there is no remover of it except Him; and if He intends for you good, then there is no repeller of His bounty. He causes it to reach whom He wills of His servants. And He is the Forgiving, the Merciful."
+          }
+        ]
+      },
+      {
+        "name": "كَلِمَاتٌ هِيَ أَيْضًا أَسْمَاءُ سُوَرٍ",
+        "nameEn": "Words that are also names of surahs",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "الْوَاقِعَةُ",
+            "en": "the Occurrence",
+            "ref": "69:15",
+            "verse": "فَيَوْمَئِذٍۢ وَقَعَتِ ٱلْوَاقِعَةُ",
+            "verseEn": "Then on that Day, the Occurrence [i.e., Resurrection] will occur,"
+          },
+          {
+            "ar": "الْقَمَرَ",
+            "en": "and the moon",
+            "ref": "21:33",
+            "verse": "وَهُوَ ٱلَّذِى خَلَقَ ٱلَّيْلَ وَٱلنَّهَارَ وَٱلشَّمْسَ وَٱلْقَمَرَ ۖ كُلٌّۭ فِى فَلَكٍۢ يَسْبَحُونَ",
+            "verseEn": "And it is He who created the night and the day and the sun and the moon; all [heavenly bodies] in an orbit are swimming."
+          },
+          {
+            "ar": "الْجِنِّ",
+            "en": "(of) [the] jinn",
+            "ref": "6:130",
+            "verse": "يَـٰمَعْشَرَ ٱلْجِنِّ وَٱلْإِنسِ أَلَمْ يَأْتِكُمْ رُسُلٌۭ مِّنكُمْ يَقُصُّونَ عَلَيْكُمْ ءَايَـٰتِى وَيُنذِرُونَكُمْ لِقَآءَ يَوْمِكُمْ هَـٰذَا ۚ قَالُوا۟ شَهِدْنَا عَلَىٰٓ أَنفُسِنَا ۖ وَغَرَّتْهُمُ ٱلْحَيَوٰةُ ٱلدُّنْيَا وَشَهِدُوا۟ عَلَىٰٓ أَنفُسِهِمْ أَنَّهُمْ كَانُوا۟ كَـٰفِرِينَ",
+            "verseEn": "\"O company of jinn and mankind, did there not come to you messengers from among you, relating to you My verses and warning you of the meeting of this Day of yours?\" They will say, \"We bear witness against ourselves\"; and the worldly life had deluded them, and they will bear witness against themselves that they were disbelievers."
+          },
+          {
+            "ar": "الْأَنْعَامِ",
+            "en": "(of) cattle",
+            "ref": "22:28",
+            "verse": "لِّيَشْهَدُوا۟ مَنَـٰفِعَ لَهُمْ وَيَذْكُرُوا۟ ٱسْمَ ٱللَّهِ فِىٓ أَيَّامٍۢ مَّعْلُومَـٰتٍ عَلَىٰ مَا رَزَقَهُم مِّنۢ بَهِيمَةِ ٱلْأَنْعَـٰمِ ۖ فَكُلُوا۟ مِنْهَا وَأَطْعِمُوا۟ ٱلْبَآئِسَ ٱلْفَقِيرَ",
+            "verseEn": "That they may witness [i.e., attend] benefits for themselves and mention the name of Allāh on known [i.e., specific] days over what He has provided for them of [sacrificial] animals. So eat of them and feed the miserable and poor."
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "زيتون",
+    "display": "زَيْتُونِ",
+    "hint": "A blessed fruit mentioned alongside figs in an oath",
+    "verseRef": "95:1",
+    "arabicVerse": "وَٱلتِّينِ وَٱلزَّيْتُونِ",
+    "verse": "95:1 - By the fig and the olive"
+  },
+  "scramble": {
+    "verseRef": "8:9",
+    "reference": "Surah Al-Anfal (8:9)",
+    "segments": [
+      "words 1-2",
+      "words 3-5",
+      "words 6-8",
+      "words 9-11"
+    ],
+    "translations": [
+      "When you were seeking help (of) your Lord",
+      "and He answered [to] you Indeed, I am",
+      "going to reinforce you with a thousand of",
+      "the Angels one after another"
+    ],
+    "hint": "Allah answers the believers' plea for help and promises to reinforce them with a thousand angels following one another in succession.",
+    "arabic": "إِذْ تَسْتَغِيثُونَ رَبَّكُمْ فَٱسْتَجَابَ لَكُمْ أَنِّى مُمِدُّكُم بِأَلْفٍۢ مِّنَ ٱلْمَلَـٰٓئِكَةِ مُرْدِفِينَ",
+    "words": [
+      "إِذْ تَسْتَغِيثُونَ رَبَّكُمْ",
+      "فَٱسْتَجَابَ لَكُمْ أَنِّى",
+      "مُمِدُّكُم بِأَلْفٍۢ مِّنَ",
+      "ٱلْمَلَـٰٓئِكَةِ مُرْدِفِينَ"
+    ],
+    "verseEn": "[Remember] when you were asking help of your Lord, and He answered you, \"Indeed, I will reinforce you with a thousand from the angels, following one another.\""
+  },
+  "roothive": {
+    "center": "ح",
+    "outer": [
+      "ج",
+      "ا",
+      "و",
+      "ر",
+      "م",
+      "ه"
+    ],
+    "root": {
+      "letters": "حجر",
+      "display": "ح ج ر",
+      "translit": "ḥ-j-r",
+      "meaning": "The core idea is a hard barrier that keeps things apart. Stones are that solid block, while forbidden things and private protected spaces are what the barrier sets apart.",
+      "occurrences": 21,
+      "lemmaCount": 6
+    },
+    "words": [
+      {
+        "w": "حاج",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "حاجَّ",
+            "gloss": "argued",
+            "type": "verb",
+            "root": "حجج",
+            "count": 12,
+            "ref": "2:258",
+            "pos": 5,
+            "form": 3
+          }
+        ]
+      },
+      {
+        "w": "حجر",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "حِجْر",
+            "gloss": "partition",
+            "type": "adjective",
+            "root": "حجر",
+            "count": 5,
+            "ref": "6:138",
+            "pos": 5,
+            "alt": [
+              "forbidden",
+              "understand"
+            ]
+          },
+          {
+            "lemma": "حَجَر",
+            "gloss": "stone",
+            "type": "noun",
+            "root": "حجر",
+            "count": 2,
+            "ref": "2:60",
+            "pos": 8
+          }
+        ]
+      },
+      {
+        "w": "حجه",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "حُجَّة",
+            "gloss": "any argument",
+            "type": "noun",
+            "root": "حجج",
+            "count": 7,
+            "ref": "2:150",
+            "pos": 19,
+            "alt": [
+              "argument"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "حرج",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "حَرَج",
+            "gloss": "any blame",
+            "type": "noun",
+            "root": "حرج",
+            "count": 15,
+            "ref": "4:65",
+            "pos": 15,
+            "alt": [
+              "any discomfort",
+              "difficulty"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "حرم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "حَرَّمَ",
+            "gloss": "allah has made unlawful",
+            "type": "verb",
+            "root": "حرم",
+            "count": 39,
+            "ref": "2:173",
+            "pos": 2,
+            "alt": [
+              "forbidden",
+              "has forbidden"
+            ],
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "حما",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "حَمَإ",
+            "gloss": "black mud",
+            "type": "noun",
+            "root": "حمأ",
+            "count": 3,
+            "ref": "15:26",
+            "pos": 7
+          }
+        ]
+      },
+      {
+        "w": "حور",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "حُور",
+            "gloss": "fair ones",
+            "type": "noun",
+            "root": "حور",
+            "count": 4,
+            "ref": "55:72",
+            "pos": 1
+          }
+        ]
+      },
+      {
+        "w": "رحم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "رَحِمَ",
+            "gloss": "has mercy",
+            "type": "verb",
+            "root": "رحم",
+            "count": 28,
+            "ref": "11:43",
+            "pos": 17,
+            "alt": [
+              "lord has bestowed mercy",
+              "bestows mercy"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "روح",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "رُوح",
+            "gloss": "holy spirit",
+            "type": "noun",
+            "root": "روح",
+            "count": 21,
+            "ref": "16:102",
+            "pos": 3,
+            "alt": [
+              "inspiration"
+            ]
+          },
+          {
+            "lemma": "رَوْح",
+            "gloss": "mercy of allah",
+            "type": "noun",
+            "root": "روح",
+            "count": 3,
+            "ref": "12:87",
+            "pos": 10
+          }
+        ]
+      },
+      {
+        "w": "محو",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَحَوْ",
+            "gloss": "eliminated",
+            "type": "verb",
+            "root": "محو",
+            "count": 3,
+            "ref": "13:39",
+            "pos": 1,
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "مرح",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَرَح",
+            "gloss": "insolence",
+            "type": "noun",
+            "root": "مرح",
+            "count": 2,
+            "ref": "17:37",
+            "pos": 5,
+            "alt": [
+              "exultantly"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ارحم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَرْحَم",
+            "gloss": "most merciful",
+            "type": "noun",
+            "root": "رحم",
+            "count": 4,
+            "ref": "7:151",
+            "pos": 10
+          }
+        ]
+      },
+      {
+        "w": "حاجه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "حاجَة",
+            "gloss": "need",
+            "type": "noun",
+            "root": "حوج",
+            "count": 3,
+            "ref": "12:68",
+            "pos": 16,
+            "alt": [
+              "any want"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "حجره",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "حُجُرَة",
+            "gloss": "private chambers",
+            "type": "noun",
+            "root": "حجر",
+            "count": 1,
+            "ref": "49:4",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "حجور",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "حُجُور",
+            "gloss": "guardianship",
+            "type": "noun",
+            "root": "حجر",
+            "count": 1,
+            "ref": "4:23",
+            "pos": 23
+          }
+        ]
+      },
+      {
+        "w": "حرام",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "حَرام",
+            "gloss": "ihram",
+            "type": "adjective",
+            "root": "حرم",
+            "count": 33,
+            "ref": "5:1",
+            "pos": 18,
+            "alt": [
+              "sanctuary",
+              "sacred"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "حرمه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "حُرُمَة",
+            "gloss": "sacred rites",
+            "type": "noun",
+            "root": "حرم",
+            "count": 2,
+            "ref": "22:30",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "حمار",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "حِمار",
+            "gloss": "donkeys",
+            "type": "noun",
+            "root": "حمر",
+            "count": 5,
+            "ref": "74:50",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "راحم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "راحِم",
+            "gloss": "show mercy",
+            "type": "active participle",
+            "root": "رحم",
+            "count": 6,
+            "ref": "7:151",
+            "pos": 11,
+            "alt": [
+              "merciful"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "رحمه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "رَحْمَة",
+            "gloss": "mercy from",
+            "type": "noun",
+            "root": "رحم",
+            "count": 114,
+            "ref": "2:218",
+            "pos": 12,
+            "alt": [
+              "mercy",
+              "mercy of allah"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "محرم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مُحَرَّم",
+            "gloss": "forbidden",
+            "type": "passive participle",
+            "root": "حرم",
+            "count": 4,
+            "ref": "2:85",
+            "pos": 20
+          }
+        ]
+      },
+      {
+        "w": "ارحام",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَرْحام",
+            "gloss": "wombs",
+            "type": "noun",
+            "root": "رحم",
+            "count": 12,
+            "ref": "6:143",
+            "pos": 17
+          }
+        ]
+      },
+      {
+        "w": "حجاره",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "حِجارَة",
+            "gloss": "stones",
+            "type": "noun",
+            "root": "حجر",
+            "count": 10,
+            "ref": "8:32",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "محجور",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "مَحْجُور",
+            "gloss": "forbidden",
+            "type": "passive participle",
+            "root": "حجر",
+            "count": 2,
+            "ref": "25:22",
+            "pos": 10
+          }
+        ]
+      },
+      {
+        "w": "محروم",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مَحْرُوم",
+            "gloss": "deprived",
+            "type": "passive participle",
+            "root": "حرم",
+            "count": 4,
+            "ref": "56:67",
+            "pos": 3
+          }
+        ]
+      }
+    ],
+    "otherFamily": [],
+    "maxScore": 53,
+    "featuredRoot": "حجر"
+  }
+}

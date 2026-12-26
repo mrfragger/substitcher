@@ -1,0 +1,61 @@
+{
+  "title": "Priimta auka ir atimta gyvybė",
+  "intro": "Įsivaizduokite namų ūkį, kuriame atnašaujamos dvi aukos, priimama tik viena, o prieš įvykstant didelei neteisybei, aidi įspėjimas apie atsakomybę. Ši figūra yra Korane pasakojamos istorijos apie pavydą, suvaržymą ir neteisingai atimtą gyvybę centre.",
+  "clues": [
+    "Aš priklausiau Adomo vaikams ir atnešiau auką Alachui.",
+    "Mano auką Alachas priėmė, o mano brolio ir sesers aukos – ne.",
+    "Įspėjau savo brolį ir seserį, kad Alachas priima tik teisiuosius.",
+    "Pasakiau, kad net jei mano brolis ir sesuo ištiestų ranką norėdamas mane nužudyti, aš netiesčiau rankos nužudyti atsakydamas.",
+    "Buvau nužudytas neteisingai, o mano brolis ir sesuo prisiėmė mano ir savo nuodėmes.",
+    "Po mano mirties mano brolis ir sesuo iš Alacho, siųsto žemę draskančio varno, išmoko, kaip palaidoti mano palaikus, ir tapo vienu iš Ugnies palydovų."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Pranašas Isa",
+        "Qabil (Kainas)",
+        "Habil (Abelis)",
+        "Pranašas Nuh",
+        "Pranašas Adomas"
+      ],
+      "answer": "Habil (Abelis)"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Būti nužudytam brolio ar sesers po to, kai buvo priimta auka",
+        "Įmetimas į šulinį",
+        "Medinės arkos statyba",
+        "Jūros perskyrimas su personalu",
+        "Praryti didelės žuvies"
+      ],
+      "answer": "Būti nužudytam brolio ar sesers po to, kai buvo priimta auka"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Medinė arka",
+        "Alacho priimta auka",
+        "Puiki žuvis",
+        "Šulinys Egipte",
+        "Degantis krūmas"
+      ],
+      "answer": "Alacho priimta auka"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Jį prarijo žuvis, o vėliau jis išniro",
+        "Nužudytas neteisingai, o žudikas prisiėmė abi nuodėmes ir tapo Ugnies palydovu",
+        "Buvo iškeltas į aukštą vietą",
+        "Buvo įmestas į šulinį ir vėliau iškeltas į valdžią Egipte",
+        "Išgyveno didelį tvaną arkoje"
+      ],
+      "answer": "Nužudytas neteisingai, o žudikas prisiėmė abi nuodėmes ir tapo Ugnies palydovu"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

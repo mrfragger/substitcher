@@ -1,0 +1,61 @@
+{
+  "title": "Kabul edilen sadaka we alnan jan",
+  "intro": "Iki sadaka berilýän, diňe biri kabul edilýän we uly adalatsyzlyk ýüze çykmazdan öň jogapkärçilik barada duýduryş ýaňlanýan bir öýi göz öňüne getiriň. Bu şekil, Kuranda aýdylyşy ýaly, göriplik, çäksizlik we adalatsyz alnan jan baradaky hekaýanyň merkezinde durýar.",
+  "clues": [
+    "Men Adam atanyň ogullaryndandym we Allatagala gurbanlyk getirdim.",
+    "Meniň gurbanlygym Allah tarapyndan kabul edildi, doganymyň gurbanlygy bolsa kabul edilmedi.",
+    "Men doganyma Allanyň diňe salyhlardan kabul edýändigini duýdurdym.",
+    "Men hatda doganym meni öldürmek üçin maňa elini uzatsa-da, men hem öldürmek üçin elini uzatmajagymy aýtdym.",
+    "Men nähak öldürildim, doganym bolsa meniň we öz günäsini öz üstüne aldy.",
+    "Men ölenden soň, doganym Allanyň ýere dyrmaýan garga ibermeginden meniň jesedimi nädip gömmelidigini öwrendi we dowzahyň ýaşaýjylarynyň arasynda boldy."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kim?",
+      "options": [
+        "Isa pygamber",
+        "Kabil (Kabil)",
+        "Habil (Abel)",
+        "Nuh pygamber",
+        "Adam pygamber"
+      ],
+      "answer": "Habil (Abel)"
+    },
+    "trial": {
+      "label": "Synag/Waka",
+      "options": [
+        "Sadaka kabul edilenden soň, dogany tarapyndan öldürilmek",
+        "Guýa taşlanmak",
+        "Agaçdan gämi gurmak",
+        "Deňzi taýak bilen bölmek",
+        "Uly balyk tarapyndan ýuwutulýar"
+      ],
+      "answer": "Sadaka kabul edilenden soň, dogany tarapyndan öldürilmek"
+    },
+    "location": {
+      "label": "Esasy element",
+      "options": [
+        "Agaçdan ýasalan sandyk",
+        "Allanyň kabul eden sadakasyny",
+        "Ajaýyp balyk",
+        "Müsürde bir guýu",
+        "Ýanýan gyrymsy agaç"
+      ],
+      "answer": "Allanyň kabul eden sadakasyny"
+    },
+    "outcome": {
+      "label": "Netije",
+      "options": [
+        "Balyk tarapyndan ýuwudyldy we soňra peýda boldy",
+        "Zalymlyk bilen öldürildi, ganhor bolsa iki günäni hem öz üstüne aldy we dowzahyň ýaşaýjylaryndan boldy",
+        "Beýik ýere göterildi",
+        "Guýa taşlandy we soňra Müsürde häkimiýete bellendi",
+        "Gämide uly sil suwundan aman galdy"
+      ],
+      "answer": "Zalymlyk bilen öldürildi, ganhor bolsa iki günäni hem öz üstüne aldy we dowzahyň ýaşaýjylaryndan boldy"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

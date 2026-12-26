@@ -1,0 +1,61 @@
+{
+  "title": "Afɔrebɔ a Wogye Tom ne Nkwa a Wogye",
+  "intro": "Fa no sɛ ofie bi a wɔde afɔrebɔ abien ma, biako pɛ na wogye tom, na akontaabu ho kɔkɔbɔ bi gye ansa na ntɛnkyea kɛse bi aba. Saa onipa yi gyina asɛm bi a ɛfa ahoɔyaw, ahosodi, ne asetra a wɔafa wɔ ɔkwan a ɛnteɛ so ho mfinimfini, sɛnea wɔaka wɔ Kur’aan mu no.",
+  "clues": [
+    "Na meyɛ Adam mma no dea na mede afɔrebɔdeɛ brɛɛ Allah.",
+    "M'ayɛyɛdeɛ no, Allah gye toom, ɛberɛ a wɔannye me nua afɔrebɔdeɛ no antom.",
+    "Mebɔɔ me nua kɔkɔ sɛ Allah gye firi ateneneefoɔ nko ara hɔ.",
+    "Mekaa sɛ, sɛ me nua no teɛ ne nsa kyerɛ me sɛ obekum me mpo a, merenteɛ me nsa ankum me de atua ka.",
+    "Wokum me wɔ ɔkwan a ɛnteɛ so, na me nua nso soaa me bɔne ne n’ankasa bɔne.",
+    "Me wuo akyi no, me nua no suaa firii Allah so asomaa akraman bi a ɔretwitwa asaase no sɛdeɛ wɔsie me nkaeɛ no, na ɔbɛyɛɛ Egya no ahokafoɔ no ho."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Meyɛ Henanom?",
+      "options": [
+        "Odiyifo Yes",
+        "Qabil (Kain) .",
+        "Habil (Habil) .",
+        "Ɔkɔmhyɛni Nuh",
+        "Odiyifo Adam"
+      ],
+      "answer": "Habil (Habil) ."
+    },
+    "trial": {
+      "label": "Sɔhwɛ/Asɛm a esii",
+      "options": [
+        "Onua bi kum no bere a wɔagye afɔrebɔ bi akyi",
+        "Wɔtow wɔn gu abura mu",
+        "Nnua adaka a wɔreyɛ",
+        "Po bi a wɔde poma bɛkyɛ mu",
+        "Mpataa kɛse bi a ɔbɛmene no"
+      ],
+      "answer": "Onua bi kum no bere a wɔagye afɔrebɔ bi akyi"
+    },
+    "location": {
+      "label": "Ade Titiriw",
+      "options": [
+        "Nnua adaka",
+        "Afɔrebɔdeɛ a Allah gye tom",
+        "Mpataa kɛse bi",
+        "Abura bi a ɛwɔ Misraim",
+        "Kwae a ɛrehyew"
+      ],
+      "answer": "Afɔrebɔdeɛ a Allah gye tom"
+    },
+    "outcome": {
+      "label": "Nsunsuansoɔ",
+      "options": [
+        "Ɔpataa bi menee no na akyiri yi epuei",
+        "Wɔkumm no wɔ ɔkwan a ɛnteɛ so, berɛ a owudifoɔ no soaa bɔne mmienu no nyinaa na ɔbɛyɛɛ Egya no ahokafoɔ no ho",
+        "Wɔmaa no so kɔɔ beae a ɛkorɔn",
+        "Wɔtow no guu abura bi mu na akyiri yi wɔmaa no so tumidi wɔ Misraim",
+        "Onyaa ne ti didii mu wɔ nsuyiri kɛse bi mu wɔ adaka mu"
+      ],
+      "answer": "Wɔkumm no wɔ ɔkwan a ɛnteɛ so, berɛ a owudifoɔ no soaa bɔne mmienu no nyinaa na ɔbɛyɛɛ Egya no ahokafoɔ no ho"
+    }
+  },
+  "verseRef": "5:31",
+  "arabic": "فَبَعَثَ ٱللَّهُ غُرَابًۭا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "verse": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful. (5:31)"
+}

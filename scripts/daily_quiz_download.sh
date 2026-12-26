@@ -11,30 +11,89 @@ NEW_VERSION="$1"   # optional: e.g. ./daily_quiz_download.sh 26.09.22
 mkdir -p "$DATA_DIR"
 mkdir -p "$DEDUCTION_DIR"
 
+WORK_DIR=$(mktemp -d)
+trap 'rm -rf "$WORK_DIR"' EXIT
+
+# fetch URL OUTFILE
+# Returns 0 only on HTTP 200. Otherwise prints what went wrong and returns 1.
+fetch() {
+    local url="$1" out="$2" code rc=0
+    local err="$WORK_DIR/curl_err" headers="$WORK_DIR/headers"
+    rm -f "$out" "$err" "$headers"
+
+    code=$(curl -sS -L --connect-timeout 15 --max-time 60 \
+        -D "$headers" -o "$out" -w '%{http_code}' "$url" 2>"$err") || rc=$?
+
+    if [[ "$rc" -eq 0 && "$code" == "200" ]]; then
+        return 0
+    fi
+
+    echo "  ERROR fetching: $url"
+    echo "  curl exit code: $rc, HTTP status: ${code:-none}"
+    if [[ -s "$err" ]]; then
+        echo "  curl says: $(cat "$err")"
+    fi
+    if [[ -s "$out" ]]; then
+        echo "  Server response: $(head -c 300 "$out")"
+    fi
+
+    case "$rc" in
+        0)     ;;
+        6)     echo "  Hint: could not resolve the host name (DNS or no network)." ;;
+        7)     echo "  Hint: could not connect (network, firewall or proxy)." ;;
+        23)    echo "  Hint: could not write the file (permissions or disk space)." ;;
+        28)    echo "  Hint: timed out." ;;
+        35|60) echo "  Hint: TLS/certificate problem (check system clock, proxy, CA certs)." ;;
+        *)     echo "  Hint: see 'EXIT CODES' in 'man curl'." ;;
+    esac
+    case "$code" in
+        404) echo "  Hint: not found at this address. Check the branch name, or wait ~5 min (raw.githubusercontent.com caches responses)." ;;
+        403) echo "  Hint: forbidden, often the GitHub API rate limit (60 requests/hour without a token)." ;;
+        429) echo "  Hint: too many requests. Wait a while and retry." ;;
+        5??) echo "  Hint: GitHub server error. Retry later." ;;
+    esac
+    if grep -qi '^x-ratelimit-remaining: 0' "$headers" 2>/dev/null; then
+        echo "  Hint: GitHub API rate limit is used up."
+    fi
+    return 1
+}
+
 echo "Fetching remote file list..."
-REMOTE_FILES=$(curl -s "$GITHUB_API" | jq -r '.[] | select(.name | endswith(".json")) | .name')
-LOCAL_FILES=$(ls -1 "$DATA_DIR"/*.json 2>/dev/null | xargs -n1 basename || echo "")
+LIST="$WORK_DIR/list.json"
+if ! fetch "$GITHUB_API" "$LIST"; then
+    echo "Could not get the file list, aborting."
+    exit 1
+fi
+if ! REMOTE_FILES=$(jq -r '.[] | select(.name | endswith(".json")) | .name' "$LIST"); then
+    echo "Unexpected file list response: $(head -c 300 "$LIST")"
+    exit 1
+fi
 
 DOWNLOADED=0
+FAILED=0
 for FILE in $REMOTE_FILES; do
     if [[ ! -f "$DATA_DIR/$FILE" ]]; then
         echo "Downloading: $FILE"
-        if curl -s -f -o "$DATA_DIR/$FILE" "$RAW_BASE/$FILE"; then
-            if jq empty "$DATA_DIR/$FILE" 2>/dev/null; then
-                echo "Downloaded: $FILE"
-                DOWNLOADED=$((DOWNLOADED + 1))
-            else
-                echo "Invalid JSON: $FILE, removing"
-                rm "$DATA_DIR/$FILE"
-            fi
-        else
+        TMP="$WORK_DIR/$FILE"
+        if ! fetch "$RAW_BASE/$FILE" "$TMP"; then
             echo "Failed to download: $FILE"
+            FAILED=$((FAILED + 1))
+        elif ! JQ_ERR=$(jq empty "$TMP" 2>&1); then
+            echo "Invalid JSON: $FILE, not saved"
+            echo "  jq says: $JQ_ERR"
+            FAILED=$((FAILED + 1))
+        elif ! mv "$TMP" "$DATA_DIR/$FILE"; then
+            echo "Could not save: $DATA_DIR/$FILE"
+            FAILED=$((FAILED + 1))
+        else
+            echo "Downloaded: $FILE"
+            DOWNLOADED=$((DOWNLOADED + 1))
         fi
     fi
 done
 
 TOTAL=$(ls -1 "$DATA_DIR"/*.json 2>/dev/null | wc -l | tr -d ' ')
-echo "Done! Downloaded $DOWNLOADED new files."
+echo "Done! Downloaded $DOWNLOADED new files, $FAILED failed."
 echo "Total JSON files in $DATA_DIR: $TOTAL"
 
 if [[ "$DOWNLOADED" -gt 0 ]]; then
