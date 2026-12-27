@@ -186,6 +186,7 @@ jobs:
             base-devel
             mingw-w64-ucrt-x86_64-toolchain
             mingw-w64-ucrt-x86_64-nasm
+            mingw-w64-ucrt-x86_64-pkgconf
 
       - name: Build libopus
         shell: msys2 {0}
@@ -210,6 +211,9 @@ jobs:
           cd ffmpeg-9.1
 
           export PKG_CONFIG_PATH=/d/a/substitcher/substitcher/opus-install/lib/pkgconfig:$PKG_CONFIG_PATH
+          which pkg-config || true
+          pkg-config --modversion opus || true
+          pkg-config --static --cflags --libs opus || true
 
           ./configure \
             --prefix=/d/a/substitcher/substitcher/ffmpeg-install \
@@ -233,7 +237,7 @@ jobs:
             --enable-filter=volume,highpass,lowpass,aformat,aresample,atempo,silenceremove,afftdn,dynaudnorm \
             --extra-cflags="-I/d/a/substitcher/substitcher/opus-install/include" \
             --extra-ldflags="-L/d/a/substitcher/substitcher/opus-install/lib -static" \
-            --pkg-config-flags="--static"
+            --pkg-config-flags="--static" || { tail -n 60 ffbuild/config.log; exit 1; }
 
           make -j$(nproc)
           make install
