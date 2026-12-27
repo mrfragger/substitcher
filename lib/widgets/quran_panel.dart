@@ -544,7 +544,7 @@ class _QuranPanelState extends State<QuranPanel> {
                   border: Border.all(color: Colors.teal.withAlpha(160)),
                 ),
                 child: const Text(
-                  'Record',
+                  'Track',
                   style: TextStyle(
                     color: Colors.tealAccent,
                     fontSize: 12,
@@ -3040,7 +3040,7 @@ class _QuranPanelState extends State<QuranPanel> {
                     padding: const EdgeInsets.fromLTRB(16, 12, 8, 8),
                     child: Row(
                       children: [
-                        const Text('Quran Recitations Juz Record',
+                        const Text('Quran Recitations Juz Track',
                             style: TextStyle(
                                 color: Colors.white,
                                 fontSize: 15,
