@@ -632,7 +632,7 @@ class _QuranPanelState extends State<QuranPanel> {
   }
 
   // search: (^.*)(\.mp3)   replace: '$1',
-  // Master list of available recitations (300 as of 20261226).
+  // Master list of available recitations (272 as of 20261222).
   static const List<String> _reciters = [
     '[sahih english] Ibrahim Walk',
     'Abdul Hamid Ghraio',
@@ -729,19 +729,14 @@ class _QuranPanelState extends State<QuranPanel> {
     'Alijon Qari',
     'Alzain Mohammed Ahmed',
     'Ammar Louay Al-Mulla Ali',
-    'Amr Mahmoud Ahmed Gado',
     'Anas Al-Emadi',
     'Anas Al-Miman',
-    'Anwar Omar Al-Hosawi',
     'Arif Abdullah Al-Ashi',
-    'Ashraf Abdo Darwish',
     'Asim Abdul Aleem',
-    'Atef Muftah Abdel-Gawad',
     'Ayman Ayad',
     'Ayman Suwayd',
     'Aziz Alili',
     'Badr al Turki',
-    'Badr Al-Ali',
     'Bandar Baleela',
     'Basil Al-Rawi',
     'Bilal Ataki',
@@ -757,15 +752,12 @@ class _QuranPanelState extends State<QuranPanel> {
     'Hady Toure',
     'Haitham al Dukhain',
     'Hamad Sinan',
-    'Hamada Ali Mohammed Al-Shatiri',
     'Hamdi Saad',
     'Hamza El-Far',
     'Hani Abdullah',
     'Hani Al-Rifai',
-    'Harun Abdulaziz',
     'Hashim Abu Dalal',
     'Hassan Al-Daghriri',
-    'Hassan bin Ali Kansara',
     'Hassan Mohammed Saleh',
     'Hatem Fareed Al-Waer',
     'Hatlan bin Ali Al-Hatlan',
@@ -778,7 +770,6 @@ class _QuranPanelState extends State<QuranPanel> {
     'Ibrahim Saqr Al-Zaeem',
     'Idrees Abkar',
     'Imad Zuhair Hafez',
-    'Islam Othman',
     'Islam Sobhi',
     'Ismail Adli Skaik',
     'Ismail Lunt',
@@ -793,7 +784,6 @@ class _QuranPanelState extends State<QuranPanel> {
     'Khalefa Al-Tunaiji',
     'Khalid Abdulkafi',
     'Khalid al Mohana',
-    'Khalid Al-Hamoudi',
     'Khalid Al-Jaleel',
     'Khalid Al-Qahtani',
     'Khalid Al-Ziyadi',
@@ -814,10 +804,7 @@ class _QuranPanelState extends State<QuranPanel> {
     'Mahmoud Hussein Mansour',
     'Mahmoud Khalil Al-Husary [mujawwad]',
     'Mahmoud Khalil Al-Husary',
-    'Mahmoud Mohammed Abdul-Wahab',
-    'Mahmoud Mohammed Al-Khasht',
     'Mahmoud Nabil Khalla',
-    'Mahmoud Omar Sukkar',
     'Mahmoud Shaaban Al-Jaam',
     'Majed Al-Zamil',
     'Malallah Abdulrahman Al-Jaber',
@@ -828,41 +815,31 @@ class _QuranPanelState extends State<QuranPanel> {
     'Mohammed Abdul-Raouf Al-Sohagi',
     'Mohammed Abdulalim Shoshan',
     'Mohammed Abdulkareem',
-    'Mohammed Ahmed Badr',
-    'Mohammed Al-Afghani',
     'Mohammed Al-Barrak',
     'Mohammed Al-Bukheet',
     'Mohammed Al-Faqih',
     'Mohammed Al-Ghazali',
     'Mohammed Al-Luhaidan',
     'Mohammed Al-Subail',
-    'Mohammed Al-Wardani',
     'Mohammed Al-Zubaidi',
-    'Mohammed Ali Al-Mulla',
     'Mohammed Arif Al-Asali',
     'Mohammed Awad Al-Harbawi',
     'Mohammed Burhaji',
-    'Mohammed Hosni Omar',
     'Mohammed Jibreel',
     'Mohammed Nizar Marish',
-    'Mohammed Omar Al-Janaini',
     'Mohammed Othman Haj Ali',
     'Mohammed Othman Khan',
     'Mohammed Rashad Al-Sharif',
     'Mohammed Saleh Alim Shah',
-    'Mohammed Samer Al-Nass',
     'Mohammed Shafee',
     'Mohammed Siddiq Al-Minshawi',
     'Mohammed Sulaiman Patel',
     'Mohammed Taha Hindawi',
-    'Mohammed Yahya Tahir',
     'Mousa Bilal',
     'Muftah Al-Sultani',
     'Muhammad Ayyub',
     'Mukhtar Al-Haj',
     'Musab Al-Obaid Mubarak',
-    'Mustafa Abdullah Khalil',
-    'Mustafa Al-Azawi',
     'Mustafa Al-Lahoni',
     'Mustafa Ismail',
     'Mustafa Omar Amer',
@@ -877,19 +854,14 @@ class _QuranPanelState extends State<QuranPanel> {
     'Nathier Al-Malki',
     'Nour Al-Din Obaid Khan',
     'Obaida Muafaq',
-    'Omar Al-Atifi',
     'Omar Al-Darweez',
-    'Omar Anwar Al-Nabrawi',
     'Omar Mohammed Al-Naim',
     'Omar Saeed Aman',
-    'Omar Taha Al-Minyawi',
     'Osama Abdul-Raouf Radwan',
     'Osama As-Safi',
     'Osama Muhammad Abu Zaid',
-    'Othman Kan',
     'Peshawa Qadir Al-Kurdi',
     'Raad Al-Kurdi',
-    'Rabie Othman Hassan',
     'Rajab Zaky',
     'Rami Al-Deais',
     'Rashid Ahmed Al-Arkani',
@@ -1463,7 +1435,7 @@ class _QuranPanelState extends State<QuranPanel> {
       context: context,
       position: position,
       color: const Color(0xFF2A2A2A),
-      constraints: const BoxConstraints(minWidth: 110, maxWidth: 170),
+      constraints: const BoxConstraints(minWidth: 110, maxWidth: 840),
       items: [
         for (final ref in _tafsirRefHistory)
           PopupMenuItem<String>(
@@ -1530,7 +1502,7 @@ class _QuranPanelState extends State<QuranPanel> {
       context: context,
       position: position,
       color: const Color(0xFF2A2A2A),
-      constraints: const BoxConstraints(minWidth: 110, maxWidth: 170),
+      constraints: const BoxConstraints(minWidth: 110, maxWidth: 400),
       items: [
         for (final term in _tafsirSearchHistory)
           PopupMenuItem<String>(
@@ -1562,8 +1534,27 @@ class _QuranPanelState extends State<QuranPanel> {
     Clipboard.setData(ClipboardData(text: '$list  # $title'));
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
-        content: Text('Copied ${refs.length} refs of "$title"'),
+        content: Text(
+            'Copied ${refs.length} ref${refs.length == 1 ? '' : 's'} of "$title"'),
         duration: const Duration(seconds: 2),
+      ),
+    );
+  }
+
+  Widget _buildCopyChip(List<QuranVerseRef> refs, String topic) {
+    return Tooltip(
+      message: 'Copy verse references',
+      child: GestureDetector(
+        onTap: () => _copyRefs(refs, topic),
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 7),
+          decoration: BoxDecoration(
+            color: Colors.blueGrey.withAlpha(60),
+            borderRadius: BorderRadius.circular(6),
+            border: Border.all(color: Colors.blueGrey),
+          ),
+          child: const Icon(Icons.copy, size: 14, color: Colors.white70),
+        ),
       ),
     );
   }
@@ -1641,35 +1632,7 @@ class _QuranPanelState extends State<QuranPanel> {
           ),
         ),
         const SizedBox(width: 6),
-        Tooltip(
-          message: 'Copy these verses (paste into Capture)',
-          child: GestureDetector(
-            onTap: () => _copyRefs(refs, topic),
-            child: Container(
-              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
-              decoration: BoxDecoration(
-                color: Colors.blueGrey.withAlpha(60),
-                borderRadius: BorderRadius.circular(6),
-                border: Border.all(color: Colors.blueGrey),
-              ),
-              child: Row(
-                mainAxisSize: MainAxisSize.min,
-                children: const [
-                  Icon(Icons.copy, size: 13, color: Colors.white70),
-                  SizedBox(width: 4),
-                  Text(
-                    'Copy',
-                    style: TextStyle(
-                      color: Colors.white70,
-                      fontSize: 12,
-                      fontWeight: FontWeight.w600,
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          ),
-        ),
+        _buildCopyChip(refs, topic),
         if (showResume) ...[
           const SizedBox(width: 6),
           GestureDetector(
@@ -4303,7 +4266,10 @@ class _QuranPanelState extends State<QuranPanel> {
                                         runSpacing: 6,
                                         children: [
                                           if (widget.isQuranLoaded && widget.onPlayAllRequested != null && entry.refs.length > 1)
-                                            _buildPlayAllChips(entry.refs, index, entry.topic),
+                                            _buildPlayAllChips(entry.refs, index, entry.topic)
+                                          // Without All, Copy stands on its own.
+                                          else if (entry.refs.isNotEmpty)
+                                            _buildCopyChip(entry.refs, entry.topic),
                                           if (!widget.isQuranLoaded && entry.refs.length > 1)
                                             _buildLookupAllChip(entry.refs, index),
                                           ...entry.refs.map((ref) {
@@ -4605,7 +4571,7 @@ class _QuranPanelState extends State<QuranPanel> {
                             focusNode: _tafsirSearchFocusNode,
                             style: const TextStyle(color: Colors.white, fontSize: 12),
                             decoration: InputDecoration(
-                              hintText: 'Search tafsir "exact text',
+                              hintText: 'Search tafsir "exact text"',
                               hintStyle: const TextStyle(
                                   color: Colors.white24, fontSize: 12),
                               prefixIcon: InkWell(
