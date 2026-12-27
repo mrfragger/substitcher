@@ -465,6 +465,13 @@ class _PlayerScreenState extends State<PlayerScreen>
   /// True while a capture seeks to a verse that does not follow the last one.
   bool _captureJumping = false;
   bool _captureCancelled = false;
+
+  /// Set by the first Esc of a Juz capture: finish this Juz, then stop.
+  bool _captureStopAfterJuz = false;
+
+  /// Window title while capturing Juz, without the Esc hint. Null for a verse
+  /// list, which is a single video.
+  String? _captureTitle;
   /// Completes when the last ayah of the Juz being recorded has played.
   Completer<void>? _captureDone;
 
@@ -8244,7 +8251,7 @@ class _PlayerScreenState extends State<PlayerScreen>
         if (_capturingJuz) {
           if (event is KeyDownEvent &&
               event.logicalKey == LogicalKeyboardKey.escape) {
-            _cancelJuzCapture();
+            _onCaptureEscape();
           } else if (event is KeyDownEvent &&
               event.logicalKey == LogicalKeyboardKey.keyM &&
               !HardwareKeyboard.instance.isShiftPressed) {
@@ -11625,6 +11632,8 @@ class _PlayerScreenState extends State<PlayerScreen>
     setState(() {
       _capturingJuz = true;
       _captureCancelled = false;
+      _captureStopAfterJuz = false;
+      _captureTitle = null;
       _shuffleEnabled = false;
       _pauseMode = PauseMode.disabled;
       _sleepDuration = null;
@@ -11636,6 +11645,7 @@ class _PlayerScreenState extends State<PlayerScreen>
 
     final toEncode = <String>[];
     var captured = 0;
+    String? stoppedAfter;
     String? problem;
     try {
       for (final job in jobs) {
@@ -11654,12 +11664,22 @@ class _PlayerScreenState extends State<PlayerScreen>
         final last = job.refs.last;
         final upTo =
             settings.byVerses ? '' : '(up to Juz ${settings.toJuz}) ';
-        window?.title = 'Capturing ${job.label} '
+        final title = 'Capturing ${job.label} '
             '(${first.surah}:${first.fromAyah} to ${last.surah}:${last.toAyah}) '
-            '$upTo— Esc stops';
+            '$upTo';
+        if (settings.byVerses) {
+          window?.title = '$title— Esc stops';
+        } else {
+          _captureTitle = title;
+          _showCaptureTitle();
+        }
         await _captureOneJuz(job.refs, job.label, file, settings);
         toEncode.add(file);
         captured++;
+        if (_captureStopAfterJuz) {
+          if (job != jobs.last) stoppedAfter = job.label;
+          break;
+        }
       }
     } catch (e) {
       if (!_captureCancelled) problem = '$e';
@@ -11695,7 +11715,10 @@ class _PlayerScreenState extends State<PlayerScreen>
       );
     }
     await _showCaptureMessage([
-      if (_captureCancelled) 'Capture stopped.',
+      if (_captureCancelled)
+        'Capture stopped.'
+      else if (stoppedAfter != null)
+        'Capture stopped after $stoppedAfter.',
       if (problem != null) 'Capture stopped by a problem: $problem',
       settings.byVerses
           ? 'Captured $captured video${captured == 1 ? '' : 's'}. Saved in $outputDir'
@@ -11776,6 +11799,24 @@ class _PlayerScreenState extends State<PlayerScreen>
     } finally {
       watchdog?.cancel();
     }
+  }
+
+  /// The first Esc of a Juz capture stops after the current Juz, the second
+  /// stops at once. A verse list stops at once.
+  void _onCaptureEscape() {
+    if (_captureTitle == null || _captureStopAfterJuz) {
+      _cancelJuzCapture();
+      return;
+    }
+    _captureStopAfterJuz = true;
+    _showCaptureTitle();
+  }
+
+  void _showCaptureTitle() {
+    // The request to stop goes first, where a long title is not cut off.
+    _nativeWindow?.title = _captureStopAfterJuz
+        ? 'Stopping after this Juz (Esc stops now) — $_captureTitle'
+        : '$_captureTitle— Esc stops after this Juz, twice stops now';
   }
 
   void _cancelJuzCapture() {

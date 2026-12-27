@@ -218,9 +218,10 @@ Future<CaptureAction?> showCaptureSettingsDialog(
                         s.deleteOriginal, (v) => s.deleteOriginal = v),
                   ],
                   const SizedBox(height: 8),
-                  const Text(
-                    'Press Esc to stop capturing. The window stays on top, and the progress shows in its title bar.',
-                    style: TextStyle(fontSize: 12, color: Colors.white54),
+                  Text(
+                    '${s.byVerses ? 'Press Esc to stop capturing.' : 'Press Esc once to stop after the current Juz, or twice to stop at once.'} '
+                    'The window stays on top, and the progress shows in its title bar.',
+                    style: const TextStyle(fontSize: 12, color: Colors.white54),
                   ),
                 ],
               ),

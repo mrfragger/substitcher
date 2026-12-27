@@ -1,6 +1,7 @@
 import 'dart:math' as math;
 import 'dart:convert';
 import '../models/history_item.dart';
+import '../services/juz_capture_service.dart' show VerseList;
 import 'package:flutter/services.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/gestures.dart';
@@ -1901,6 +1902,20 @@ class _QuranPanelState extends State<QuranPanel> {
 
       QuranVerseRef range;
 
+      // A list of ranges is played through, then repeated as a whole.
+      if (_isRefList(normalized)) {
+        final refs = _parseRefList(context, raw);
+        if (refs == null) return;
+        _recordRefListHistory(refs);
+        if (refs.length == 1) {
+          widget.onRepeatRangeRequested?.call(refs.first, _rangeRepeatCount);
+        } else {
+          widget.onPlayAllRequested?.call(
+              [for (var i = 0; i < _rangeRepeatCount; i++) ...refs], 0);
+        }
+        return;
+      }
+
       final surahOnly = RegExp(r'^(\d+)$').firstMatch(normalized);
       if (surahOnly != null) {
         final s = int.parse(surahOnly.group(1)!);
@@ -1957,14 +1972,31 @@ class _QuranPanelState extends State<QuranPanel> {
           final clipboardData = await Clipboard.getData(Clipboard.kTextPlain);
           text = clipboardData?.text?.trim() ?? '';
         }
-        if (text.isEmpty) return;
+        if (text.isEmpty || !context.mounted) return;
 
+        final original = text;
         text = text.replaceAll(RegExp(r'[(){}\[\]]'), '');
         final normalized = text
             .replaceAll(RegExp(r'\s*:\s*'), ':')
             .replaceAll(RegExp(r'\s*-\s*'), '-');
 
         QuranVerseRef ref;
+
+        // Anything beyond one surah or one range is read the way Capture
+        // reads it: "2:1-5; 3:7", "2:255, 257", "2:284-3:9", "112-114".
+        if (_isRefList(normalized)) {
+          final refs = _parseRefList(context, original);
+          if (refs == null) return;
+          _recordRefListHistory(refs);
+          _refInputController.clear();
+          if (refs.length == 1) {
+            widget.onVerseSelected(refs.first, 0);
+          } else {
+            widget.onPlayAllRequested?.call(refs, 0);
+          }
+          _refInputFocusNode.requestFocus();
+          return;
+        }
 
         final surahOnly = RegExp(r'^(\d+)$').firstMatch(normalized);
         if (surahOnly != null) {
@@ -2048,8 +2080,64 @@ class _QuranPanelState extends State<QuranPanel> {
       return '${ref.surah}:${ref.fromAyah}';
     }
 
-    void _recordVerseHistory(QuranVerseRef ref) {
-      final label = _formatVerseRefLabel(ref);
+    /// True unless [normalized] is a single surah, ayah or range.
+    bool _isRefList(String normalized) =>
+        !RegExp(r'^\d+(:\d+(-\d+)?)?$').hasMatch(normalized);
+
+    /// Reads a list of ranges, or shows why it cannot and returns null.
+    List<QuranVerseRef>? _parseRefList(BuildContext context, String text) {
+      final list = VerseList.parse(text, (surah) => quranVerseCounts[surah]);
+      if (list.error != null || list.ranges.isEmpty) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+              content: Text(list.error ?? 'Could not parse: "$text"'),
+              duration: const Duration(seconds: 3)),
+        );
+        return null;
+      }
+      return [
+        for (final r in list.ranges)
+          QuranVerseRef(
+              surah: r.surah,
+              fromAyah: r.from,
+              toAyah: r.to,
+              isFullSurah: false),
+      ];
+    }
+
+    /// A one-line field drops line breaks, which would run "2:1-5" and "3:7"
+    /// together, so a pasted multi-line list is joined with semicolons first.
+    Future<void> _pasteRefs() async {
+      final data = await Clipboard.getData(Clipboard.kTextPlain);
+      var text = data?.text ?? '';
+      if (!mounted || text.isEmpty) return;
+      final lines = text.trim().split(RegExp(r'[\r\n]+'));
+      if (lines.length > 1) {
+        // Titles are dropped: "#" would hide the lines joined after it.
+        text = lines
+            .map((line) => line.split('#').first.trim())
+            .where((line) => line.isNotEmpty)
+            .join('; ');
+      }
+      final value = _refInputController.value;
+      final selection = value.selection.isValid
+          ? value.selection
+          : TextSelection.collapsed(offset: value.text.length);
+      _refInputController.value = TextEditingValue(
+        text: value.text.replaceRange(selection.start, selection.end, text),
+        selection:
+            TextSelection.collapsed(offset: selection.start + text.length),
+      );
+    }
+
+    void _recordVerseHistory(QuranVerseRef ref) =>
+        _addVerseHistory(_formatVerseRefLabel(ref));
+
+    /// The whole list is one history entry, so it can be played again.
+    void _recordRefListHistory(List<QuranVerseRef> refs) =>
+        _addVerseHistory(refs.map(_formatVerseRefLabel).join('; '));
+
+    void _addVerseHistory(String label) {
       setState(() {
         _verseRefHistory.remove(label);
         _verseRefHistory.insert(0, label);
@@ -2773,13 +2861,16 @@ class _QuranPanelState extends State<QuranPanel> {
       context: context,
       position: position,
       color: const Color(0xFF2A2A2A),
-      constraints: const BoxConstraints(minWidth: 100, maxWidth: 150),
+      constraints: const BoxConstraints(minWidth: 100, maxWidth: 400),
       items: [
         for (final ref in _verseRefHistory)
           PopupMenuItem<String>(
             value: ref,
             height: 32,
-            child: Text(ref, style: const TextStyle(color: Colors.white, fontSize: 13)),
+            child: Text(ref,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: const TextStyle(color: Colors.white, fontSize: 13)),
           ),
       ],
     ).then((selected) {
@@ -3691,38 +3782,45 @@ class _QuranPanelState extends State<QuranPanel> {
                                SizedBox(
                                  width: 220,
                                  height: 32,
-                                 child: TextField(
-                                   controller: _refInputController,
-                                   focusNode: _refInputFocusNode,
-                                   autofocus: true,
-                                   style: const TextStyle(color: Colors.white, fontSize: 12),
-                                   decoration: InputDecoration(
-                                     hintText: '4:12 / 38:36-40',
-                                     hintStyle: const TextStyle(color: Colors.white24, fontSize: 12),
-                                     filled: true,
-                                     fillColor: Colors.black26,
-                                     border: OutlineInputBorder(
-                                       borderRadius: BorderRadius.circular(4),
-                                       borderSide: BorderSide(color: Colors.deepPurple.withAlpha(160)),
+                                 child: Actions(
+                                   actions: <Type, Action<Intent>>{
+                                     PasteTextIntent: CallbackAction<PasteTextIntent>(
+                                       onInvoke: (_) => _pasteRefs(),
                                      ),
-                                     enabledBorder: OutlineInputBorder(
-                                       borderRadius: BorderRadius.circular(4),
-                                       borderSide: BorderSide(color: Colors.deepPurple.withAlpha(100)),
+                                   },
+                                   child: TextField(
+                                     controller: _refInputController,
+                                     focusNode: _refInputFocusNode,
+                                     autofocus: true,
+                                     style: const TextStyle(color: Colors.white, fontSize: 12),
+                                     decoration: InputDecoration(
+                                       hintText: '4:12 / 2:1-5; 3:7',
+                                       hintStyle: const TextStyle(color: Colors.white24, fontSize: 12),
+                                       filled: true,
+                                       fillColor: Colors.black26,
+                                       border: OutlineInputBorder(
+                                         borderRadius: BorderRadius.circular(4),
+                                         borderSide: BorderSide(color: Colors.deepPurple.withAlpha(160)),
+                                       ),
+                                       enabledBorder: OutlineInputBorder(
+                                         borderRadius: BorderRadius.circular(4),
+                                         borderSide: BorderSide(color: Colors.deepPurple.withAlpha(100)),
+                                       ),
+                                       focusedBorder: OutlineInputBorder(
+                                         borderRadius: BorderRadius.circular(4),
+                                         borderSide: const BorderSide(color: Colors.deepPurple),
+                                       ),
+                                       contentPadding:
+                                           const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                                       suffixIcon: IconButton(
+                                         icon: const Icon(Icons.search, color: Colors.deepPurple, size: 16),
+                                         padding: EdgeInsets.zero,
+                                         constraints: const BoxConstraints(),
+                                         onPressed: () => _playRefFromInput(context),
+                                       ),
                                      ),
-                                     focusedBorder: OutlineInputBorder(
-                                       borderRadius: BorderRadius.circular(4),
-                                       borderSide: const BorderSide(color: Colors.deepPurple),
-                                     ),
-                                     contentPadding:
-                                         const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                                     suffixIcon: IconButton(
-                                       icon: const Icon(Icons.search, color: Colors.deepPurple, size: 16),
-                                       padding: EdgeInsets.zero,
-                                       constraints: const BoxConstraints(),
-                                       onPressed: () => _playRefFromInput(context),
-                                     ),
+                                     onSubmitted: (_) => _playRefFromInput(context),
                                    ),
-                                   onSubmitted: (_) => _playRefFromInput(context),
                                  ),
                                ),
                                const SizedBox(width: 8),
