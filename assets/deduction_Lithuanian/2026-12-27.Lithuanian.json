@@ -1,0 +1,61 @@
+{
+  "title": "Pasiuntinys tarp dangaus ir žemės",
+  "intro": "Netrukus sutiksite figūrą, kuri juda tarp nematomo ir žmonių pasaulio, nešdama žodžius, keičiančius tautas. Ši siela niekada nevalgo, niekada nemiega ir niekada nepavargsta nuo misijos, patikėtos iš viršaus. Sekite užuominas nuo tolimiausių dangų iki artimiausios žmogaus širdies ir sužinokite, kas kalba pirmuoju asmeniu.",
+  "clues": [
+    "Nesu žmogus ir nesu tarp džinų, tačiau esu Alacho tarnas, sukurtas iš šviesos,",
+    "Aš stoviu tarp angelų paklusnume, niekada nelaužydamas to, kas man įsakyta",
+    "Aš nusileidžiu su apreiškimu, Alacho leidimu, kam Alachas panorės",
+    "Buvau paminėtas kartu su kitu angelu kaip tikinčiųjų sąjungininkas",
+    "Aš sustiprinau paskutiniojo pasiuntinio širdį jam atsiųstu apreiškimu",
+    "Aš nuleidau Šventąją Dvasią į paskutinio pasiuntinio širdį, kad jis galėtų būti tarp perspėtojų"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Džibrelis (Gabrielius)",
+        "Mikail (Michael)",
+        "Malik, Ugnies angelas",
+        "Marutas",
+        "Harutas"
+      ],
+      "answer": "Džibrelis (Gabrielius)"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Mokydamas Babilono žmones magijos",
+        "Apreiškimo atnešimas pasiuntiniams",
+        "Ugnies apsauga",
+        "Jūros perskyrimas perplaukimui",
+        "Įmestas į didelę ugnį"
+      ],
+      "answer": "Apreiškimo atnešimas pasiuntiniams"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Arka",
+        "Personalas",
+        "Šventoji Dvasia (Ruh al-Qudus)",
+        "Svarstyklės",
+        "Tabletės"
+      ],
+      "answer": "Šventoji Dvasia (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Akmuo perskilo ir ištryško vanduo",
+        "Paukštis buvo pasiųstas su tolima žinia",
+        "Ugnis buvo vėsi ir rami",
+        "Apreiškimas pasiekė pasiuntinio širdį",
+        "Jūra buvo padalinta į dvi dalis"
+      ],
+      "answer": "Apreiškimas pasiekė pasiuntinio širdį"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

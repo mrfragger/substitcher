@@ -1,0 +1,61 @@
+{
+  "title": "Zeruaren eta Lurraren arteko Mezularia",
+  "intro": "Mundu ikusezinaren eta jendearen munduaren artean mugitzen den pertsonaia batekin topo egitear zaude, nazioak aldatzen dituzten hitzak eramanez. Arima honek ez du inoiz jaten, ez du inoiz lo egiten, eta ez da inoiz goitik agindutako misio batez nekatzen. Jarraitu pistak zeru urrunenetik gizakiaren bihotz hurbilenera, eta aurkitu nork hitz egiten duen lehen pertsonan.",
+  "clues": [
+    "Ez naiz gizakia eta ez naiz jinn-en artean, baina Alaren zerbitzaria naiz, argitik sortua.",
+    "Aingeruen artean nago obedientzian, agindutakoa inoiz ez desobedituz",
+    "Allahren baimenarekin errebelazioarekin jaisten naiz, Allahk nahi duenari.",
+    "Beste aingeru batekin batera aipatu ninduten sinestunen aliatu gisa",
+    "Azken mezulariaren bihotza indartu nuen bidalitako errebelazioarekin",
+    "Espiritu Santua azken mezulariaren bihotzera jaitsi nuen, abisatzaileen artean egon zedin"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Jibreel (Gabriel)",
+        "Mikail (Mikel)",
+        "Malik, Suaren aingerua",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Jibreel (Gabriel)"
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Babiloniako jendeari magia irakasten",
+        "Mezulariengana errebelazioa ekartzea",
+        "Sua Zaintzen",
+        "Itsasoa zeharkatzeko zatitzen",
+        "Su handi batera botata egotea"
+      ],
+      "answer": "Mezulariengana errebelazioa ekartzea"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Arka",
+        "Langileak",
+        "Espiritu Santua (Ruh al-Qudus)",
+        "Eskalak",
+        "Tabletak"
+      ],
+      "answer": "Espiritu Santua (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Harri bat zatitu zen eta ura isuri zen",
+        "Txori bat bidali zuten urrutiko berriekin",
+        "Sua fresko eta baketsu egin zen",
+        "Errebelazioak mezulariaren bihotzera iritsi zen",
+        "Itsasoa bitan zatitu zen"
+      ],
+      "answer": "Errebelazioak mezulariaren bihotzera iritsi zen"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

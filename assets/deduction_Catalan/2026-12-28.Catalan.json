@@ -1,0 +1,61 @@
+{
+  "title": "El rètol amb un dia conegut de beguda",
+  "intro": "Esteu a punt de conèixer una figura enviada com a senyal clar per a un poble que esculpia cases en pedra. A aquest individu se li va donar un lloc especial en la seva vida quotidiana, se li va donar un avís perquè el deixés intacte, i un sol acte de dany va posar en marxa una conseqüència ràpida i poderosa. Escolteu atentament la veu que parla en primera persona i traceu els signes des de la primera pista vaga fins al detall que no pertany a ningú més.",
+  "clues": [
+    "Vaig ser enviat com un senyal clar per a un poble que va esculpir cases a les muntanyes.",
+    "Em van deixar moure'm entre ells, i els van advertir que no em toquessin amb mal.",
+    "La meva beguda i la seva es van compartir per torns, cada beguda un dia conegut.",
+    "Van trucar al seu company, i aquest company em va agafar i em va fer un par de tendons als genolls.",
+    "Després que em fessin mal, una crisi epilèptica va afectar el meu poble, i van ser advertits abans que arribés.",
+    "La crisi que els va patir va ser descrita com la d'una persona poderosa i potent, després que ja s'hagués donat l'advertència sobre la meva beguda."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui sóc jo?",
+      "options": [
+        "La puput de Solaiman",
+        "El gos de la gent de la cova",
+        "La camella de Salih",
+        "El peix que es va empassar Yunus",
+        "El moltó rescatat per Ibrahim"
+      ],
+      "answer": "La camella de Salih"
+    },
+    "trial": {
+      "label": "Prova/Esdeveniment",
+      "options": [
+        "Ser llançat a un pou",
+        "Dormir en una cova durant anys",
+        "Ser paralitzat per la gent",
+        "Ser engolit per un gran peix",
+        "Ser llançat al foc"
+      ],
+      "answer": "Ser paralitzat per la gent"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Una beguda d'aigua coneguda per un dia",
+        "Un pou a Egipte",
+        "Un pou ardent",
+        "El ventre d'un peix",
+        "Una cova"
+      ],
+      "answer": "Una beguda d'aigua coneguda per un dia"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "La seva gent va ser engolida per la terra",
+        "El seu poble va ser capturat com per un poderós",
+        "La seva gent es va convertir en micos",
+        "El seu poble va ser salvat en una arca",
+        "La seva gent es va ofegar en una inundació"
+      ],
+      "answer": "El seu poble va ser capturat com per un poderós"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

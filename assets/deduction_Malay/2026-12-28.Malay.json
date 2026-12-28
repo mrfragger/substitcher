@@ -1,0 +1,61 @@
+{
+  "title": "Tanda dengan Hari Minuman yang Diketahui",
+  "intro": "Anda bakal bertemu dengan seorang tokoh yang dihantar sebagai tanda yang jelas kepada orang yang mengukir rumah di atas batu. Individu ini diberi tempat istimewa dalam kehidupan seharian mereka, amaran diberikan untuk tidak disentuh, dan satu tindakan bahaya telah mencetuskan akibat yang pantas dan kuat. Dengarkan dengan teliti suara yang bercakap dalam orang pertama, dan jejaki tanda-tanda daripada petunjuk samar pertama hinggalah kepada perincian yang bukan milik orang lain.",
+  "clues": [
+    "Aku diutus sebagai mukjizat yang jelas bagi kaum yang memahat rumah dari gunung-ganang.",
+    "Aku dibiarkan bergerak di antara mereka, dan mereka diperingatkan supaya tidak menyentuhku dengan bahaya.",
+    "Minuman saya dan minuman mereka dikongsi secara bergilir-gilir, setiap minuman pada hari yang diketahui.",
+    "Mereka memanggil rakan mereka, dan rakan itu mengambil dan mencekik aku.",
+    "Setelah aku dicederakan, satu serangan datang menimpa kaumku, dan mereka telah diberi amaran sebelum ia datang.",
+    "Sawan yang menimpa mereka digambarkan sebagai sawan yang kuat dan mujarab, setelah amaran tentang minuman saya telah diberikan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Siapakah Saya?",
+      "options": [
+        "Hud-hud Sulaiman",
+        "Anjing Penduduk Gua",
+        "Unta Betina Salih",
+        "Ikan yang menelan Yunus",
+        "Domba jantan ditebus untuk Ibrahim"
+      ],
+      "answer": "Unta Betina Salih"
+    },
+    "trial": {
+      "label": "Percubaan/Acara",
+      "options": [
+        "Dicampak ke dalam perigi",
+        "Tidur di dalam gua selama bertahun-tahun",
+        "Ditindas oleh rakyat",
+        "Ditelan oleh ikan besar",
+        "Dicampakkan ke dalam api"
+      ],
+      "answer": "Ditindas oleh rakyat"
+    },
+    "location": {
+      "label": "Elemen Utama",
+      "options": [
+        "Minuman air yang diketahui untuk sehari",
+        "Sebuah perigi di Mesir",
+        "Lubang yang terbakar",
+        "Perut ikan",
+        "Sebuah gua"
+      ],
+      "answer": "Minuman air yang diketahui untuk sehari"
+    },
+    "outcome": {
+      "label": "Hasilnya",
+      "options": [
+        "Rakyatnya ditelan bumi",
+        "Rakyatnya ditawan seperti oleh seorang yang perkasa",
+        "Rakyatnya telah diubah menjadi monyet",
+        "Umatnya diselamatkan di dalam bahtera",
+        "Rakyatnya lemas dalam banjir"
+      ],
+      "answer": "Rakyatnya ditawan seperti oleh seorang yang perkasa"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

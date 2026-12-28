@@ -1,0 +1,61 @@
+{
+  "title": "Biển báo ghi ngày uống rượu đã định",
+  "intro": "Bạn sắp gặp một nhân vật được gửi đến như một dấu hiệu rõ ràng cho một dân tộc đã khắc nhà cửa vào đá. Cá nhân này được ban cho một vị trí đặc biệt trong cuộc sống hàng ngày của họ, một lời cảnh báo đã được đưa ra là hãy để họ yên ổn, và một hành động gây hại duy nhất sẽ dẫn đến một hậu quả nhanh chóng và mạnh mẽ. Hãy lắng nghe cẩn thận giọng nói ở ngôi thứ nhất, và lần theo các dấu hiệu từ manh mối mơ hồ đầu tiên đến chi tiết không thuộc về ai khác.",
+  "clues": [
+    "Tôi được phái đến như một dấu hiệu rõ ràng cho một dân tộc đã đục nhà trong núi.",
+    "Tôi được tự do đi lại giữa họ, và họ được cảnh báo không được động chạm đến tôi.",
+    "Tôi và họ lần lượt cùng uống đồ uống của nhau, mỗi người uống vào một ngày đã định trước.",
+    "Họ gọi người bạn của mình đến, và người bạn đó đã bắt và làm tê liệt chân tôi.",
+    "Sau khi tôi bị tổn hại, một cơn động kinh ập đến với dân tộc tôi, và họ đã được cảnh báo trước khi điều đó xảy ra.",
+    "Cơn co giật ập đến với họ được mô tả như một cơn co giật mạnh mẽ, dữ dội, sau khi lời cảnh báo về thức uống của tôi đã được đưa ra."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tôi là ai?",
+      "options": [
+        "Chim mỏ quặp của Sulaiman",
+        "Con chó của người dân hang động",
+        "Con lạc đà cái của Salih",
+        "Con cá nuốt chửng Yunus",
+        "Con cừu đực được chuộc lại cho Ibrahim"
+      ],
+      "answer": "Con lạc đà cái của Salih"
+    },
+    "trial": {
+      "label": "Thử nghiệm/Sự kiện",
+      "options": [
+        "Bị ném xuống giếng",
+        "Ngủ trong hang động nhiều năm",
+        "Bị kìm hãm bởi chính người dân",
+        "Bị một con cá lớn nuốt chửng",
+        "Bị ném vào lửa"
+      ],
+      "answer": "Bị kìm hãm bởi chính người dân"
+    },
+    "location": {
+      "label": "Yếu tố chính",
+      "options": [
+        "Lượng nước uống thông thường trong ngày.",
+        "Một giếng nước ở Ai Cập",
+        "Một hố đang cháy",
+        "Bụng cá",
+        "Một hang động"
+      ],
+      "answer": "Lượng nước uống thông thường trong ngày."
+    },
+    "outcome": {
+      "label": "Kết quả",
+      "options": [
+        "Người dân nơi đó đã bị đất nuốt chửng.",
+        "Người dân nơi đó đã bị một thế lực hùng mạnh bắt giữ.",
+        "Người dân nơi đó đã bị biến thành khỉ.",
+        "Người dân nơi đó đã được cứu sống trên một con tàu.",
+        "Người dân nơi đó đã chết đuối trong trận lũ lụt."
+      ],
+      "answer": "Người dân nơi đó đã bị một thế lực hùng mạnh bắt giữ."
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

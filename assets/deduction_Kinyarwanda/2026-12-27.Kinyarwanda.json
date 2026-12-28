@@ -1,0 +1,61 @@
+{
+  "title": "Intumwa hagati y'Ijuru n'Isi",
+  "intro": "Ugiye guhura n'umuntu ugenda hagati y'isi itagaragara n'isi y'abantu, yitwaje amagambo ahindura amahanga. Uyu muntu ntabwo arya, ntabwo asinzira, kandi ntabwo arambirwa ubutumwa yahawe buturutse hejuru. Kurikiza ibimenyetso biva mu ijuru rya kure cyane ukagera ku mutima w'umuntu wegereye cyane, hanyuma uvumbure uvugira mu muntu wa mbere.",
+  "clues": [
+    "Sindi umuntu kandi sindi mu bajini, nyamara ndi umugaragu wa Allah waremwe mu rumuri",
+    "Ndi mu bamarayika nyumvira, ntabwo nigera nsuzugura ibyo ntegetswe",
+    "Ndamanuka mfite ihishurirwa ku bw'uburenganzira bwa Allah ku wo Imana ishaka",
+    "Navuzwe hamwe n'undi mumarayika nk'umufatanyabikorwa w'abizera",
+    "Nakomeje umutima w'intumwa ya nyuma n'ihishurirwa ryayohererejwe",
+    "Namanuriye Umwuka Wera ku mutima w'intumwa ya nyuma, kugira ngo abe mu baburira"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndi nde?",
+      "options": [
+        "Jibreel (Gabriel)",
+        "Mikail (Mikayeli)",
+        "Maliki, marayika w'umuriro",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Jibreel (Gabriel)"
+    },
+    "trial": {
+      "label": "Igeragezwa/Ikibazo",
+      "options": [
+        "Kwigisha ubumaji abaturage b'i Babuloni",
+        "Kugeza ihishurirwa ku ntumwa",
+        "Kurinda umuriro",
+        "Gutandukanya inyanja kugira ngo habeho kwambuka",
+        "Gutabwa mu muriro ukomeye"
+      ],
+      "answer": "Kugeza ihishurirwa ku ntumwa"
+    },
+    "location": {
+      "label": "Ikintu cy'ingenzi",
+      "options": [
+        "Isanduku",
+        "Abakozi",
+        "Umwuka Wera (Ruh al-Qudus)",
+        "Ibipimo",
+        "Ibinini"
+      ],
+      "answer": "Umwuka Wera (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Ibisubizo",
+      "options": [
+        "Ibuye ryacitsemo kabiri amazi aravubuka",
+        "Inyoni yoherejwe izanye amakuru ya kure",
+        "Umuriro wakozwe ukonje kandi utuje",
+        "Ihishurwa ryageze ku mutima w'intumwa",
+        "Inyanja yagabanijwemo kabiri"
+      ],
+      "answer": "Ihishurwa ryageze ku mutima w'intumwa"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

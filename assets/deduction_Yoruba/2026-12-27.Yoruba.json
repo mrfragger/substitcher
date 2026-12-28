@@ -1,0 +1,61 @@
+{
+  "title": "Ojiṣẹ naa laarin Ọrun ati Aye",
+  "intro": "O fẹ́rẹ̀ pàdé ẹni kan tí ó ń rìn láàárín ayé tí a kò rí àti ayé àwọn ènìyàn, tí ó ń gbé ọ̀rọ̀ tí ó ń yí àwọn orílẹ̀-èdè padà. Ẹ̀mí yìí kì í jẹun, kì í sùn, kì í sì í rẹ̀wẹ̀sì iṣẹ́ tí a fi lé e lọ́wọ́ láti òkè. Tẹ̀lé àwọn àmì láti ọ̀run tí ó jìnnà jùlọ sí ọkàn ènìyàn tí ó sún mọ́ ọn jùlọ, kí o sì ṣàwárí ẹni tí ó ń sọ̀rọ̀ ní ẹni àkọ́kọ́.",
+  "clues": [
+    "Èmi kì í ṣe ènìyàn, èmi kì í sì í ṣe ọ̀kan lára ​​àwọn Jínnì, síbẹ̀ ìránṣẹ́ Allāhu ni mí tí a dá láti inú ìmọ́lẹ̀.",
+    "Mo dúró láàrín àwọn áńgẹ́lì ní ìgbọ́ràn, mi ò rú òfin tí wọ́n pa fún mi rárá",
+    "Mo sọ̀kalẹ̀ pẹ̀lú ìṣípayá pẹ̀lú àṣẹ Allāhu sí ẹni tí Allāhu bá fẹ́.",
+    "Wọ́n dárúkọ mi pẹ̀lú áńgẹ́lì mìíràn gẹ́gẹ́ bí olùrànlọ́wọ́ fún àwọn onígbàgbọ́",
+    "Mo fún ọkàn ìránṣẹ́ ìkẹyìn lágbára pẹ̀lú ìfihàn tí a rán sí i lórí rẹ̀",
+    "Mo mú Ẹ̀mí Mímọ́ sọ̀kalẹ̀ sí ọkàn ìránṣẹ́ ìkẹyìn, kí ó lè wà lára ​​àwọn olùkìlọ̀"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Jibreel (Gabriel)",
+        "Mikail (Michael)",
+        "Malik, angẹli Iná",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Jibreel (Gabriel)"
+    },
+    "trial": {
+      "label": "Ìdánwò/Ìṣẹ̀lẹ̀",
+      "options": [
+        "Kíkọ́ àwọn ènìyàn Bábílónì nípa iṣẹ́ ìyanu",
+        "Mú ìfihàn sọ̀kalẹ̀ wá fún àwọn ońṣẹ́",
+        "Ṣíṣọ́ Iná",
+        "Pín òkun níyà fún ìkọjá",
+        "Jíjẹ́ tí a jù sínú iná ńlá"
+      ],
+      "answer": "Mú ìfihàn sọ̀kalẹ̀ wá fún àwọn ońṣẹ́"
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Àpótí náà",
+        "Òṣìṣẹ́ náà",
+        "Ẹ̀mí Mímọ́ (Ruh al-Qudus)",
+        "Àwọn Ìwọ̀n",
+        "Àwọn Tábìlẹ́ẹ̀tì"
+      ],
+      "answer": "Ẹ̀mí Mímọ́ (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "Òkúta kan ya, omi sì tú jáde",
+        "Wọ́n rán ẹyẹ kan tí ó ń gbé ìròyìn jíjìnnà wá",
+        "Wọ́n sọ iná náà di tútù àti àlàáfíà",
+        "Ìfihàn dé ọkàn ìránṣẹ́ náà",
+        "Òkun pín sí méjì"
+      ],
+      "answer": "Ìfihàn dé ọkàn ìránṣẹ́ náà"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

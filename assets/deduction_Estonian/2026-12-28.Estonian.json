@@ -1,0 +1,61 @@
+{
+  "title": "Märk teadaoleva joogipäevaga",
+  "intro": "Sa oled kohtumas tegelasega, kes saadeti selge märgina rahvale, kes raiusid maju kivisse. Sellele inimesele anti igapäevaelus eriline koht, anti hoiatus teda puutumata jätta ja üksainus kahjutegu vallandas kiire ja võimsa tagajärje. Kuula tähelepanelikult häält, mis räägib esimeses isikus, ja jälgi märke esimesest ebamäärasest vihjest detailini, mis ei kuulu kellelegi teisele.",
+  "clues": [
+    "Mind saadeti selge märgina rahvale, kes ehitas mägedesse maju.",
+    "Mind jäeti nende sekka liikuma ja neid hoiatati, et nad mind mitte puudutaksid.",
+    "Minu ja nende jooki jagati kordamööda, iga jook teadaoleval päeval.",
+    "Nad kutsusid oma kaaslase ja see kaaslane võttis mu kinni ja tegi mu kintsud kinni.",
+    "Pärast seda, kui mulle viga tehti, tabas mu rahvast haigushoog ja neid hoiatati enne selle saabumist.",
+    "Neid tabanud krampi kirjeldati kui võimsa ja tugeva hooguna, mis saabus pärast seda, kui hoiatus minu joogi kohta oli juba antud."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Sulaimani vaenlane",
+        "Kooparahva koer",
+        "Salihi emane kaamel",
+        "Kala, mis Yunuse alla neelas",
+        "Ibrahimi eest lunastati Ram"
+      ],
+      "answer": "Salihi emane kaamel"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Kaevu viskamine",
+        "Aastaid koopas magamine",
+        "Inimeste poolt takerdumine",
+        "Suure kala poolt alla neelatud",
+        "Tulle heidetud"
+      ],
+      "answer": "Inimeste poolt takerdumine"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Teadaoleva päeva jook veest",
+        "Kaev Egiptuses",
+        "Põlev auk",
+        "Kala kõht",
+        "Koobas"
+      ],
+      "answer": "Teadaoleva päeva jook veest"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Selle rahvas neelas maa alla",
+        "Selle rahvast haaras otsekui vägev võimas",
+        "Selle rahvas muudeti ahvideks",
+        "Selle rahvas päästeti laevas",
+        "Selle elanikud uppusid üleujutuses"
+      ],
+      "answer": "Selle rahvast haaras otsekui vägev võimas"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

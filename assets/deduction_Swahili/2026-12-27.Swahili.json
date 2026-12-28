@@ -1,0 +1,61 @@
+{
+  "title": "Mjumbe kati ya Mbingu na Dunia",
+  "intro": "Unakaribia kukutana na mtu anayetembea kati ya ulimwengu usioonekana na ulimwengu wa watu, akiwa amebeba maneno yanayobadilisha mataifa. Nafsi hii haili kamwe, hailali kamwe, na haichoki kamwe na utume uliokabidhiwa kutoka juu. Fuata vidokezo kutoka mbingu za mbali zaidi hadi moyo wa karibu zaidi wa mwanadamu, na ugundue ni nani anayezungumza katika nafsi ya kwanza.",
+  "clues": [
+    "Mimi si mwanadamu na si miongoni mwa majini, lakini mimi ni mtumishi wa Mwenyezi Mungu niliyeumbwa kutokana na nuru.",
+    "Ninasimama miongoni mwa malaika kwa utii, sijawahi kuasi nilichoamriwa",
+    "Ninashuka kwa ufunuo kwa idhini ya Mwenyezi Mungu kwa yule ambaye Mwenyezi Mungu anataka",
+    "Nilitajwa pamoja na malaika mwingine kama mshirika wa waumini",
+    "Niliimarisha moyo wa mjumbe wa mwisho kwa ufunuo uliotumwa juu yake",
+    "Nilimshusha Roho Mtakatifu moyoni mwa mjumbe wa mwisho, ili awe miongoni mwa waonyaji"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Jibreeli (Gabrieli)",
+        "Mikail (Mikaeli)",
+        "Malik, malaika wa Moto",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Jibreeli (Gabrieli)"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Kufundisha uchawi kwa watu wa Babeli",
+        "Kuleta ufunuo kwa wajumbe",
+        "Kulinda Moto",
+        "Kugawanya bahari kwa ajili ya kuvuka",
+        "Kutupwa kwenye moto mkubwa"
+      ],
+      "answer": "Kuleta ufunuo kwa wajumbe"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Sanduku",
+        "Wafanyakazi",
+        "Roho Mtakatifu (Ruh al-Qudus)",
+        "Mizani",
+        "Vidonge"
+      ],
+      "answer": "Roho Mtakatifu (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Jiwe lilipasuka na maji yakatoka",
+        "Ndege alitumwa akiwa na habari za mbali",
+        "Moto ulifanywa kuwa wa utulivu na wa baridi",
+        "Ufunuo ulifikia moyo wa mjumbe",
+        "Bahari iligawanywa vipande viwili"
+      ],
+      "answer": "Ufunuo ulifikia moyo wa mjumbe"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

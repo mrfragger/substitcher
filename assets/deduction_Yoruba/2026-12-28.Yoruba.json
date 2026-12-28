@@ -1,0 +1,61 @@
+{
+  "title": "Àmì náà pẹ̀lú ọjọ́ mímu tí a mọ̀",
+  "intro": "O fẹ́rẹ̀ pàdé ẹni tí a rán gẹ́gẹ́ bí àmì tí ó ṣe kedere sí àwọn ènìyàn tí wọ́n gbẹ́ ilé sí òkúta. Wọ́n fún ẹni yìí ní ipò pàtàkì nínú ìgbésí ayé wọn ojoojúmọ́, wọ́n kìlọ̀ pé kí wọ́n má ṣe fọwọ́ kan wọ́n, àti pé ìpalára kan ṣoṣo ló fa àbájáde kíákíá àti alágbára. Tẹ́tí sí ohùn tí ó ń sọ̀rọ̀ ní ọ̀nà ẹni àkọ́kọ́, kí o sì tọ́pasẹ̀ àwọn àmì náà láti àmì àkọ́kọ́ tí kò ṣe kedere sí àwọn kúlẹ̀kúlẹ̀ tí kò jẹ́ ti ẹlòmíràn.",
+  "clues": [
+    "Wọ́n rán mi gẹ́gẹ́ bí àmì tó ṣe kedere sí àwọn ènìyàn tí wọ́n gbẹ́ ilé láti orí òkè.",
+    "Wọ́n fi mí sílẹ̀ láti máa rìn láàárín wọn, wọ́n sì kìlọ̀ fún wọn pé kí wọ́n má ṣe fi ọwọ́ kan mí pẹ̀lú ibi.",
+    "A máa ń pín ohun mímu mi àti ohun mímu wọn ní ọ̀kọ̀ọ̀kan, a sì máa ń pín ohun mímu kọ̀ọ̀kan ní ọjọ́ kan tí a mọ̀.",
+    "Wọ́n pe ẹni tí wọ́n jọ ń ṣiṣẹ́, ẹni tí wọ́n jọ ṣiṣẹ́ náà sì gbá mi, ó sì gún mi ní ọgbẹ́.",
+    "Lẹ́yìn tí mo farapa, ìkọlù kan dé bá àwọn ènìyàn mi, wọ́n sì kìlọ̀ fún wọn kí ó tó dé.",
+    "Wọ́n ṣàpèjúwe ìgbóná ara tó dé bá wọn gẹ́gẹ́ bí ìgbà tí wọ́n gba ọ̀kan tó lágbára, lẹ́yìn tí wọ́n ti kìlọ̀ nípa ohun mímu mi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Àgbàlagbà Sulaiman",
+        "Ajá Àwọn Ènìyàn Ihò Àpáta",
+        "Ìràkúnmí Salih",
+        "Ẹja tó gbé Yunus mì",
+        "Àgbò náà ni a rà padà fún Ibrahim"
+      ],
+      "answer": "Ìràkúnmí Salih"
+    },
+    "trial": {
+      "label": "Ìdánwò/Ìṣẹ̀lẹ̀",
+      "options": [
+        "Jíjẹ́ tí wọ́n jù sínú kànga kan",
+        "Sísùn nínú ihò kan fún ọ̀pọ̀ ọdún",
+        "Tí àwọn ènìyàn bá gbá wọn mú",
+        "Jíjẹ́ tí ẹja ńlá gbé mì",
+        "Jíjẹ́ tí a jù sínú iná"
+      ],
+      "answer": "Tí àwọn ènìyàn bá gbá wọn mú"
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Ohun mímu ọjọ́ kan tí a mọ̀ láti inú omi",
+        "Kànga kan ní Íjíbítì",
+        "Kòtò tí ń jóná",
+        "Ikùn ẹja",
+        "Ihò àpáta kan"
+      ],
+      "answer": "Ohun mímu ọjọ́ kan tí a mọ̀ láti inú omi"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "Ilẹ̀ gbé àwọn ènìyàn inú rẹ̀ mì",
+        "Àwọn ènìyàn rẹ̀ ni a gbà gẹ́gẹ́ bí ẹni tí alágbára ńlá kan gbà",
+        "Àwọn ènìyàn rẹ̀ ni wọ́n sọ di ọ̀bọ",
+        "Àwọn ènìyàn inú rẹ̀ ni a gbà là nínú ọkọ̀ ojú omi kan",
+        "Àwọn ènìyàn inú rẹ̀ ni ìkún omi rì sínú omi"
+      ],
+      "answer": "Àwọn ènìyàn rẹ̀ ni a gbà gẹ́gẹ́ bí ẹni tí alágbára ńlá kan gbà"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

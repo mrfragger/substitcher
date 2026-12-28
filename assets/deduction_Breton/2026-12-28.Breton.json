@@ -1,0 +1,61 @@
+{
+  "title": "Ar sin gant un devezh evaj anavezet",
+  "intro": "Emaoc'h o vont da gejañ gant ur skeudenn kaset evel ur sin splann d'ur bobl he deus kizellet tiez e mein. Roet e oa bet d'an den-se ul lec'h ispisial en e vuhez pemdeziek, roet e oa bet ur c'hemenn da lezel anezhañ hep bezañ touchet, hag un ober droug hepken a lakae da dalvezout un heuliad buan ha galloudus. Selaouit aketus ar vouezh a gomz er c'hentañ gour, ha heuliit ar sinoù adalek ar c'hentañ titour amsklaer betek ar munudoù n'int ket da zen all.",
+  "clues": [
+    "Kaset on bet evel ur sin sklaer d'ur bobl a gizelle tiez diwar ar menezioù.",
+    "Lezet on bet da fiñval en o zouez, ha gourc'hemennet e oant da chom hep touch ouzhin gant droug.",
+    "Rannet e veze ma evaj hag o evaj a bep eil, pep evaj d'un deiz anavezet.",
+    "Galvet o deus o c'henseurt, hag ar c'henseurt-se en deus kemeret ha troc'het ac'hanon.",
+    "Goude ma oa bet graet droug din, e teuas un taol-arnod war va fobl, hag e oant bet kelaouet a-raok ma teufe.",
+    "An taol-arnod a c'hoarvezas warno a oa bet deskrivet evel taol-arnod unan galloudus ha galloudus, goude ma oa bet roet dija ar c'hemenn diwar-benn ma evaj."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Piv on-me ?",
+      "options": [
+        "Hoopoe Sulaiman",
+        "Ki tud ar C'hev",
+        "Kañvalez Salih",
+        "Ar pesk en deus lonket Yunus",
+        "Ar Ram a zo bet dasprenet evit Ibrahim"
+      ],
+      "answer": "Kañvalez Salih"
+    },
+    "trial": {
+      "label": "Prouenn/Darvoud",
+      "options": [
+        "Bezañ taolet en ur puñs",
+        "Kousket en ur c'hev e-pad bloavezhioù",
+        "Bezañ harzet gant an dud",
+        "Bezañ lonket gant ur pesk bras",
+        "Bezañ taolet en tan"
+      ],
+      "answer": "Bezañ harzet gant an dud"
+    },
+    "location": {
+      "label": "Elfenn bennañ",
+      "options": [
+        "Un devezh anavezet eus an dour",
+        "Ur puñs en Egipt",
+        "Ur poull o teviñ",
+        "Kof ur pesk",
+        "Ur c'hev"
+      ],
+      "answer": "Un devezh anavezet eus an dour"
+    },
+    "outcome": {
+      "label": "Disoc'h",
+      "options": [
+        "Lonket e voe he fobl gant an douar",
+        "Tapet e voe he fobl evel gant unan galloudus-meurbet",
+        "Troet e voe e dud e marmouzed",
+        "E dud a voe saveteet en un arc'h",
+        "Beuzet e voe he fobl en un dour-beuz"
+      ],
+      "answer": "Tapet e voe he fobl evel gant unan galloudus-meurbet"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

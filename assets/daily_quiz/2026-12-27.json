@@ -1,0 +1,661 @@
+{
+  "harf": {
+    "word": "لعب",
+    "display": "لَعِبٌ",
+    "hint": "Play and amusement, described as the nature of worldly life",
+    "verseRef": "47:36",
+    "arabicVerse": "إِنَّمَا ٱلْحَيَوٰةُ ٱلدُّنْيَا لَعِبٌۭ وَلَهْوٌۭ ۚ وَإِن تُؤْمِنُوا۟ وَتَتَّقُوا۟ يُؤْتِكُمْ أُجُورَكُمْ وَلَا يَسْـَٔلْكُمْ أَمْوَٰلَكُمْ",
+    "verse": "47:36 - [This] worldly life is only amusement and diversion. And if you believe and fear Allāh, He will give you your rewards and not ask you for your properties."
+  },
+  "scramble": {
+    "verseRef": "22:24",
+    "reference": "Surah Al-Hajj (22:24)",
+    "segments": [
+      "words 1-2",
+      "words 3-5",
+      "words 6-7",
+      "words 8-9"
+    ],
+    "translations": [
+      "And they were guided to the good",
+      "of the speech",
+      "and they were guided to",
+      "(the) path (of) the Praiseworthy"
+    ],
+    "hint": "This verse says the believers are guided to good, pure speech and guided to the path of the Praiseworthy, Allah.",
+    "arabic": "وَهُدُوٓا۟ إِلَى ٱلطَّيِّبِ مِنَ ٱلْقَوْلِ وَهُدُوٓا۟ إِلَىٰ صِرَٰطِ ٱلْحَمِيدِ",
+    "words": [
+      "وَهُدُوٓا۟ إِلَى ٱلطَّيِّبِ",
+      "مِنَ ٱلْقَوْلِ",
+      "وَهُدُوٓا۟ إِلَىٰ",
+      "صِرَٰطِ ٱلْحَمِيدِ"
+    ],
+    "verseEn": "And they had been guided [in worldly life] to good speech, and they were guided to the path of the Praiseworthy."
+  },
+  "roothive": {
+    "center": "ل",
+    "outer": [
+      "م",
+      "ه",
+      "ت",
+      "خ",
+      "ا",
+      "ق"
+    ],
+    "root": {
+      "letters": "خلق",
+      "display": "خ ل ق",
+      "translit": "kh-l-q",
+      "meaning": "The root points to making something new by shaping it to a measure. That is why its words speak of creating and the creator, of being formed and of formed character, and also of an allotted share and of making up a false story.",
+      "occurrences": 261,
+      "lemmaCount": 8
+    },
+    "words": [
+      {
+        "w": "اقل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَقَلّ",
+            "gloss": "lesser",
+            "type": "noun",
+            "root": "قلل",
+            "count": 2,
+            "ref": "18:39",
+            "pos": 16
+          }
+        ]
+      },
+      {
+        "w": "اله",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "إِلٰه",
+            "gloss": "god",
+            "type": "noun",
+            "root": "أله",
+            "count": 147,
+            "ref": "2:133",
+            "pos": 23,
+            "alt": [
+              "gods",
+              "one god"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "امل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَمَل",
+            "gloss": "hope",
+            "type": "noun",
+            "root": "أمل",
+            "count": 2,
+            "ref": "18:46",
+            "pos": 13
+          }
+        ]
+      },
+      {
+        "w": "اهل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَهْل",
+            "gloss": "people",
+            "type": "noun",
+            "root": "أهل",
+            "count": 127,
+            "ref": "2:105",
+            "pos": 6,
+            "alt": [
+              "people of the book",
+              "worthy"
+            ]
+          },
+          {
+            "lemma": "أُهِلَّ",
+            "gloss": "has been dedicated",
+            "type": "verb",
+            "root": "هلل",
+            "count": 4,
+            "ref": "2:173",
+            "pos": 9,
+            "alt": [
+              "dedicated"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "خال",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "خال",
+            "gloss": "maternal uncles",
+            "type": "noun",
+            "root": "خول",
+            "count": 2,
+            "ref": "24:61",
+            "pos": 40
+          }
+        ]
+      },
+      {
+        "w": "خلا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "خَلا",
+            "gloss": "passed away",
+            "type": "verb",
+            "root": "خلو",
+            "count": 25,
+            "ref": "2:76",
+            "pos": 8,
+            "alt": [
+              "has passed away",
+              "had passed"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "خلق",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "خَلَقَ",
+            "gloss": "create",
+            "type": "verb",
+            "root": "خلق",
+            "count": 184,
+            "ref": "2:29",
+            "pos": 3,
+            "alt": [
+              "created",
+              "creates"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "خَلْق",
+            "gloss": "creation",
+            "type": "noun",
+            "root": "خلق",
+            "count": 52,
+            "ref": "2:164",
+            "pos": 3
+          },
+          {
+            "lemma": "خُلُق",
+            "gloss": "custom",
+            "type": "noun",
+            "root": "خلق",
+            "count": 2,
+            "ref": "26:137",
+            "pos": 4,
+            "alt": [
+              "moral character"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "قال",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "قالَ",
+            "gloss": "said",
+            "type": "verb",
+            "root": "قول",
+            "count": 1618,
+            "ref": "2:8",
+            "pos": 4,
+            "alt": [
+              "say",
+              "says"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "قتل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "قَتَلَ",
+            "gloss": "kills",
+            "type": "verb",
+            "root": "قتل",
+            "count": 83,
+            "ref": "2:154",
+            "pos": 4,
+            "alt": [
+              "killed",
+              "are slain"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "قَتْل",
+            "gloss": "kill",
+            "type": "verbal noun",
+            "root": "قتل",
+            "count": 10,
+            "ref": "5:30",
+            "pos": 4,
+            "alt": [
+              "killing"
+            ]
+          },
+          {
+            "lemma": "قُتِّلُ",
+            "gloss": "be killed",
+            "type": "verb",
+            "root": "قتل",
+            "count": 4,
+            "ref": "5:33",
+            "pos": 12,
+            "alt": [
+              "kill",
+              "were killing"
+            ],
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "قلم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "قَلَم",
+            "gloss": "pens",
+            "type": "noun",
+            "root": "قلم",
+            "count": 4,
+            "ref": "31:27",
+            "pos": 7
+          }
+        ]
+      },
+      {
+        "w": "مال",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مال",
+            "gloss": "wealth",
+            "type": "noun",
+            "root": "مول",
+            "count": 86,
+            "ref": "2:188",
+            "pos": 13,
+            "alt": [
+              "any wealth",
+              "wealth of allah"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ملا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مَلَأ",
+            "gloss": "chiefs",
+            "type": "noun",
+            "root": "ملأ",
+            "count": 30,
+            "ref": "11:38",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "مله",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مِلَّة",
+            "gloss": "religion",
+            "type": "noun",
+            "root": "ملل",
+            "count": 15,
+            "ref": "2:130",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "مهل",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "مُهْل",
+            "gloss": "like molten brass",
+            "type": "noun",
+            "root": "مهل",
+            "count": 3,
+            "ref": "18:29",
+            "pos": 22,
+            "alt": [
+              "like the murky oil",
+              "like molten copper"
+            ]
+          },
+          {
+            "lemma": "مَهِّلِ",
+            "gloss": "allow them respite",
+            "type": "verb",
+            "root": "مهل",
+            "count": 2,
+            "ref": "73:11",
+            "pos": 5,
+            "alt": [
+              "give respite"
+            ],
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "هلم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "هَلُمّ",
+            "gloss": "bring forward",
+            "type": "noun",
+            "root": "هلم",
+            "count": 2,
+            "ref": "6:150",
+            "pos": 2,
+            "alt": [
+              "come"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "الله",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "اللَّه",
+            "gloss": "besides allah",
+            "type": "proper noun",
+            "root": "أله",
+            "count": 2699,
+            "ref": "1:1",
+            "pos": 2,
+            "alt": [
+              "allah",
+              "allah lets go astray"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "خالق",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "خالِق",
+            "gloss": "creator",
+            "type": "active participle",
+            "root": "خلق",
+            "count": 12,
+            "ref": "6:102",
+            "pos": 8,
+            "alt": [
+              "create",
+              "going to create"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "خاله",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "خالَة",
+            "gloss": "maternal aunts",
+            "type": "noun",
+            "root": "خول",
+            "count": 3,
+            "ref": "4:23",
+            "pos": 7,
+            "alt": [
+              "mother's sisters"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "خلاق",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "خَلاق",
+            "gloss": "share",
+            "type": "noun",
+            "root": "خلق",
+            "count": 6,
+            "ref": "2:102",
+            "pos": 66,
+            "alt": [
+              "any share"
+            ]
+          },
+          {
+            "lemma": "خَلّاق",
+            "gloss": "creator",
+            "type": "noun",
+            "root": "خلق",
+            "count": 2,
+            "ref": "15:86",
+            "pos": 4,
+            "alt": [
+              "supreme creator"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "خلال",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "خِلال",
+            "gloss": "any friendship",
+            "type": "noun",
+            "root": "خلل",
+            "count": 8,
+            "ref": "14:31",
+            "pos": 21,
+            "alt": [
+              "inner most part"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "قاتل",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "قاتَلَ",
+            "gloss": "may fight",
+            "type": "verb",
+            "root": "قتل",
+            "count": 54,
+            "ref": "2:246",
+            "pos": 18,
+            "alt": [
+              "fight",
+              "fighting"
+            ],
+            "form": 3
+          }
+        ]
+      },
+      {
+        "w": "قتال",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "قِتال",
+            "gloss": "fighting",
+            "type": "noun",
+            "root": "قتل",
+            "count": 13,
+            "ref": "2:217",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "اقتتل",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "اقْتَتَلَ",
+            "gloss": "fought each other",
+            "type": "verb",
+            "root": "قتل",
+            "count": 4,
+            "ref": "2:253",
+            "pos": 26,
+            "form": 8
+          }
+        ]
+      },
+      {
+        "w": "اللهم",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "اللَّهُمَّ",
+            "gloss": "o allah",
+            "type": "proper noun",
+            "root": "أله",
+            "count": 5,
+            "ref": "3:26",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "املاق",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "إِمْلاق",
+            "gloss": "poverty",
+            "type": "verbal noun",
+            "root": "ملق",
+            "count": 2,
+            "ref": "6:151",
+            "pos": 18
+          }
+        ]
+      },
+      {
+        "w": "مختال",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مُخْتال",
+            "gloss": "proud",
+            "type": "noun",
+            "root": "خيل",
+            "count": 3,
+            "ref": "4:36",
+            "pos": 31,
+            "alt": [
+              "self-conceited",
+              "self-deluded"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مخلقه",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "مُخَلَّقَة",
+            "gloss": "unformed",
+            "type": "passive participle",
+            "root": "خلق",
+            "count": 2,
+            "ref": "22:5",
+            "pos": 22,
+            "alt": [
+              "formed"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اختلاق",
+        "family": true,
+        "points": 6,
+        "senses": [
+          {
+            "lemma": "اخْتِلاق",
+            "gloss": "fabrication",
+            "type": "verbal noun",
+            "root": "خلق",
+            "count": 1,
+            "ref": "38:7",
+            "pos": 10
+          }
+        ]
+      }
+    ],
+    "otherFamily": [],
+    "maxScore": 58,
+    "featuredRoot": "خلق"
+  }
+}

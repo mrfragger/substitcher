@@ -1,0 +1,61 @@
+{
+  "title": "The Sign with a Known Day of Drink",
+  "intro": "You are about to meet a figure sent as a clear sign to a people who carved homes in stone. This individual was given a special place in their daily life, a warning was given to leave them untouched, and a single act of harm set in motion a swift and powerful consequence. Listen carefully to the voice that speaks in the first person, and trace the signs from the first vague clue to the detail that belongs to no one else.",
+  "clues": [
+    "I was sent as a clear sign to a people who carved houses out of the mountains.",
+    "I was left to move among them, and they were warned not to touch me with harm.",
+    "My drink and their drink were shared in turn, each drink on a known day.",
+    "They called their companion, and that companion took and hamstrung me.",
+    "After I was harmed, a seizure came upon my people, and they were warned before it came.",
+    "The seizure that came upon them was described as the seizure of a mighty, potent one, after the warning about my drink had already been given."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Who Am I?",
+      "options": [
+        "The Hoopoe of Sulaiman",
+        "The Dog of the People of the Cave",
+        "The She-Camel of Salih",
+        "The Fish that swallowed Yunus",
+        "The Ram ransomed for Ibrahim"
+      ],
+      "answer": "The She-Camel of Salih"
+    },
+    "trial": {
+      "label": "Trial/Event",
+      "options": [
+        "Being thrown into a well",
+        "Sleeping in a cave for years",
+        "Being hamstrung by the people",
+        "Being swallowed by a great fish",
+        "Being cast into a fire"
+      ],
+      "answer": "Being hamstrung by the people"
+    },
+    "location": {
+      "label": "Key Element",
+      "options": [
+        "A known day's drink from the water",
+        "A well in Egypt",
+        "A burning pit",
+        "The belly of a fish",
+        "A cave"
+      ],
+      "answer": "A known day's drink from the water"
+    },
+    "outcome": {
+      "label": "Outcome",
+      "options": [
+        "Its people were swallowed by the earth",
+        "Its people were seized as by a mighty potent one",
+        "Its people were turned into monkeys",
+        "Its people were saved in an ark",
+        "Its people were drowned in a flood"
+      ],
+      "answer": "Its people were seized as by a mighty potent one"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

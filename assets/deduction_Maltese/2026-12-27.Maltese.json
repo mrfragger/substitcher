@@ -1,0 +1,61 @@
+{
+  "title": "Il-Messaġġier bejn is-Sema u l-Art",
+  "intro": "Se tiltaqa' ma' figura li tiċċaqlaq bejn id-dinja inviżibbli u d-dinja tan-nies, iġġorr kliem li jbiddel in-nazzjonijiet. Din ir-ruħ qatt ma tiekol, qatt ma torqod, u qatt ma tegħja minn missjoni fdata lilha minn fuq. Segwi l-ħjiel mill-aktar smewwiet imbiegħda sal-eqreb qalb umana, u skopri min jitkellem fl-ewwel persuna.",
+  "clues": [
+    "M’iniex bniedem u m’iniex fost il-ġinn, iżda jien qaddej ta’ Alla maħluq mid-dawl.",
+    "Jiena ninsab fost l-anġli fl-ubbidjenza, qatt ma nobdi dak li ġejt ordnat",
+    "Ninżel bir-rivelazzjoni bil-permess ta’ Alla lil min Alla jrid.",
+    "Jien ġejt imsemmi flimkien ma’ anġlu ieħor bħala alleat tal-fidili",
+    "Saħħaħt qalb l-aħħar messaġġier bir-rivelazzjoni li ntbagħtet fuqu",
+    "Jiena niżżilt l-Ispirtu s-Santu fuq qalb l-aħħar messaġġier, sabiex ikun fost dawk li jwissu"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "Jibreel (Gabriel)",
+        "Mikail (Michael)",
+        "Malik, l-anġlu tan-Nar",
+        "Marut",
+        "Ħarut"
+      ],
+      "answer": "Jibreel (Gabriel)"
+    },
+    "trial": {
+      "label": "Prova/Avveniment",
+      "options": [
+        "Ngħallmu l-maġija lin-nies ta’ Babilonja",
+        "Inwasslu r-rivelazzjoni lill-messaġġiera",
+        "Ngħassu n-Nar",
+        "Niftaħ il-baħar għal qsim",
+        "Mitfugħ f’nar kbir"
+      ],
+      "answer": "Inwasslu r-rivelazzjoni lill-messaġġiera"
+    },
+    "location": {
+      "label": "Element Ewlieni",
+      "options": [
+        "L-Arka",
+        "L-Istaff",
+        "L-Ispirtu s-Santu (Ruh al-Qudus)",
+        "L-Iskali",
+        "Il-Pilloli"
+      ],
+      "answer": "L-Ispirtu s-Santu (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Riżultat",
+      "options": [
+        "Ġebla nqasmet u ħareġ ilma b’daqqa",
+        "Intbagħat għasfur b’aħbar imbiegħda",
+        "In-nar sar frisk u paċifiku",
+        "Ir-rivelazzjoni laħqet qalb il-messaġġier",
+        "Il-baħar inqasam fi tnejn"
+      ],
+      "answer": "Ir-rivelazzjoni laħqet qalb il-messaġġier"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Mutumwa pakati peDenga neNyika",
+  "intro": "Wava kuda kusangana nemunhu anofamba pakati penyika isingaonekwe nenyika yevanhu, akatakura mashoko anoshandura marudzi. Mweya uyu haumbodyi, haumborari, uye haumboneti nebasa rawakapihwa kubva kumusoro. Tevedzera zviratidzo kubva kumatenga ari kure kusvika kumoyo wemunhu uri pedyo, uye tsvaga kuti ndiani anotaura ari mumunhu wekutanga.",
+  "clues": [
+    "Handisi munhu uye handisi mumwe wemajini, asi ndiri muranda waAllah akasikwa kubva muchiedza",
+    "Ndinomira pakati pevatumwa ndichiteerera, ndisingamboteereri zvandinorayirwa",
+    "Ndinoburuka nemvumo yaAllah kune waanoda Allah",
+    "Ndakataurwa pamwe chete neimwe ngirozi semubatsiri wevatendi",
+    "Ndakasimbisa moyo wemutumwa wekupedzisira nechizaruro chakatumirwa paari",
+    "Ndakaburutsa Mweya Mutsvene pamoyo wemutumwa wekupedzisira, kuti ave pakati pevanonyevera"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Jibreeri (Gabriel)",
+        "Mikail (Michael)",
+        "Malik, ngirozi yeMoto",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Jibreeri (Gabriel)"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Kudzidzisa mashiripiti kuvanhu veBhabhironi",
+        "Kuunza zvakazarurwa kuvatumwa",
+        "Kuchengetedza Moto",
+        "Kuparadzanisa gungwa kuti vayambuke",
+        "Kukandwa mumoto mukuru"
+      ],
+      "answer": "Kuunza zvakazarurwa kuvatumwa"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Areka",
+        "Vashandi",
+        "Mweya Mutsvene (Ruh al-Qudus)",
+        "Zviyero",
+        "Mapiritsi"
+      ],
+      "answer": "Mweya Mutsvene (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Dombo rakatsemuka uye mvura yakayerera",
+        "Shiri yakatumirwa iine nhau dziri kure",
+        "Moto wakaitwa kuti utonhore uye uve nerunyararo",
+        "Zvakazarurwa zvakasvika pamoyo wemutumwa",
+        "Gungwa rakakamurwa kuita mapandi maviri"
+      ],
+      "answer": "Zvakazarurwa zvakasvika pamoyo wemutumwa"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

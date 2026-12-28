@@ -1,0 +1,61 @@
+{
+  "title": "Posłaniec między niebem a ziemią",
+  "intro": "Już niedługo spotkasz postać, która porusza się między światem niewidzialnym a światem ludzi, niosąc słowa, które zmieniają narody. Ta dusza nigdy nie je, nigdy nie śpi i nigdy nie męczy się misją powierzoną jej z góry. Podążaj za wskazówkami z najdalszych niebios do najbliższego ludzkiego serca i odkryj, kto mówi w pierwszej osobie.",
+  "clues": [
+    "Nie jestem człowiekiem i nie należę do dżinów, ale jestem sługą Allaha stworzonym ze światła",
+    "Stoję wśród aniołów w posłuszeństwie, nigdy nie łamiąc tego, co mi nakazano",
+    "Zstępuję z objawieniem za pozwoleniem Allaha, komu Allah zechce",
+    "Wspomniano o mnie obok innego anioła jako o sojuszniku wierzących",
+    "Wzmocniłem serce ostatniego posłańca objawieniem, które na niego zesłałem",
+    "Zesłałem Ducha Świętego na serce ostatniego posłańca, aby mógł znaleźć się wśród ostrzegających"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Dżibriel (Gabriel)",
+        "Mikail (Michael)",
+        "Malik, anioł ognia",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Dżibriel (Gabriel)"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Nauczanie magii mieszkańców Babilonu",
+        "Przekazanie objawienia posłańcom",
+        "Strzeżenie ognia",
+        "Rozstąpienie się morza w celu przeprawy",
+        "Wrzucenie w wielki ogień"
+      ],
+      "answer": "Przekazanie objawienia posłańcom"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Arka",
+        "Personel",
+        "Duch Święty (Ruh al-Qudus)",
+        "Waga",
+        "Tabletki"
+      ],
+      "answer": "Duch Święty (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Kamień pękł i wytrysnęła woda",
+        "Wysłano ptaka niosącego odległe wieści",
+        "Ogień stał się chłodny i spokojny",
+        "Objawienie dotarło do serca posłańca",
+        "Morze rozdzieliło się na dwie części"
+      ],
+      "answer": "Objawienie dotarło do serca posłańca"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

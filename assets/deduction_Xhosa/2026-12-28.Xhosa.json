@@ -1,0 +1,61 @@
+{
+  "title": "Isibonakaliso Ngosuku Oluziwayo Lwesiselo",
+  "intro": "Uza kudibana nomntu othunyelwe njengomqondiso ocacileyo kubantu abaqopha izindlu ngamatye. Lo mntu wanikwa indawo ekhethekileyo kubomi bakhe bemihla ngemihla, kwanikwa isilumkiso sokuba angachukunyiswa, kwaye isenzo esinye sokwenzakalisa saqalisa umphumo okhawulezileyo nonamandla. Mamela ngononophelo ilizwi elithetha kumntu wokuqala, kwaye ulandelele imiqondiso ukusuka kwingcaciso yokuqala engacacanga ukuya kwinkcukacha engeyoyabanye abantu.",
+  "clues": [
+    "Ndathunywa njengomqondiso ocacileyo kubantu ababekrola izindlu ezintabeni.",
+    "Ndashiywa ukuba ndihambe phakathi kwabo, baza balunyukiswa ukuba bangandichukumisi ngendlela engalunganga.",
+    "Isiselo sam nesiselo sabo sabelwana ngokutshintshana, isiselo ngasinye ngosuku olwaziwayo.",
+    "Babiza umhlobo wabo, waza loo mhlobo wandibamba wandikrwitsha.",
+    "Emva kokuba ndenzakele, abantu bakuthi bahlaselwa kukuxhuzula, baza balumkiswa ngaphambi kokuba kufike.",
+    "Ukuxhuzula okwabafikelayo kwachazwa njengokuxhuzula komntu onamandla, emva kokuba isilumkiso malunga nokusela kwam sele sinikiwe."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "IHoopoe kaSulaiman",
+        "Inja Yabantu Bomqolomba",
+        "Inkamela yeNkosazana kaSalih",
+        "Intlanzi eyaginya uYunus",
+        "IRam yahlawulela u-Ibrahim"
+      ],
+      "answer": "Inkamela yeNkosazana kaSalih"
+    },
+    "trial": {
+      "label": "Uvavanyo/Isiganeko",
+      "options": [
+        "Ukuphoswa emthonjeni",
+        "Ukulala emqolombeni iminyaka emininzi",
+        "Ukuxhaphazwa ngabantu",
+        "Ukuginywa yintlanzi enkulu",
+        "Ukuphoswa emlilweni"
+      ],
+      "answer": "Ukuxhaphazwa ngabantu"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "Isiselo esiqhelekileyo emanzini ngosuku",
+        "Iqula eJiphutha",
+        "Umngxuma otshayo",
+        "Isisu sentlanzi",
+        "Umqolomba"
+      ],
+      "answer": "Isiselo esiqhelekileyo emanzini ngosuku"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "Abantu bayo baginywa ngumhlaba",
+        "Abantu bayo babanjwa ngokungathi ngumntu onamandla amakhulu",
+        "Abantu bayo bajikwa baba ziinkawu",
+        "Abantu bayo basindiswa emkhombeni",
+        "Abantu bayo batshona kwisikhukula"
+      ],
+      "answer": "Abantu bayo babanjwa ngokungathi ngumntu onamandla amakhulu"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

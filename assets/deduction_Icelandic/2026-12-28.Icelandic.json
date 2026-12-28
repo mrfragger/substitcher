@@ -1,0 +1,61 @@
+{
+  "title": "Skiltið með þekktum drykkjardegi",
+  "intro": "Þú ert að fara að hitta persónu sem send var sem skýrt merki til fólks sem höggvið hús í stein. Þessum einstaklingi var gefinn sérstakur staður í daglegu lífi þeirra, viðvörun var gefin um að láta þau ósnert og eitt skaðverk setti af stað skjótar og öflugar afleiðingar. Hlustaðu vandlega á röddina sem talar í fyrstu persónu og rektu merkin frá fyrstu óljósu vísbendingunni til smáatriðanna sem tilheyra engum öðrum.",
+  "clues": [
+    "Ég var sendur sem skýrt tákn til fólks sem höggvaði hús úr fjöllunum.",
+    "Ég var látinn ganga á meðal þeirra og þeim var varað við að snerta mig með meiði.",
+    "Drykkurinn minn og þeirra drykkur voru deilt til skiptis, hver drykkur á ákveðnum degi.",
+    "Þeir kölluðu á félaga sinn, og sá félagi tók mig og skar af mér hásinar.",
+    "Eftir að ég varð fyrir meiðslum greip fólk mitt hernám og það var varað við áður en það kom.",
+    "Hernámið sem þau áttu sér stað var lýst sem haldi öflugs og öflugs, eftir að viðvörunin um drykk minn hafði þegar verið gefin."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hver er ég?",
+      "options": [
+        "Höfuðþjófurinn frá Sulaiman",
+        "Hundur fólksins í hellinum",
+        "Úlfaldinn frá Salih",
+        "Fiskurinn sem gleypti Yunus",
+        "Hrúturinn keyptur laus fyrir Ibrahim"
+      ],
+      "answer": "Úlfaldinn frá Salih"
+    },
+    "trial": {
+      "label": "Tilraun/Viðburður",
+      "options": [
+        "Að vera kastað í brunn",
+        "Að sofa í helli í mörg ár",
+        "Að vera hamlaður af fólkinu",
+        "Að vera gleyptur af stórum fiski",
+        "Að vera kastað í eld"
+      ],
+      "answer": "Að vera hamlaður af fólkinu"
+    },
+    "location": {
+      "label": "Lykilatriði",
+      "options": [
+        "Þekktur dagsdrykkur úr vatninu",
+        "Brunnur í Egyptalandi",
+        "Brennandi gryfja",
+        "Magi fisks",
+        "Hellir"
+      ],
+      "answer": "Þekktur dagsdrykkur úr vatninu"
+    },
+    "outcome": {
+      "label": "Niðurstaða",
+      "options": [
+        "Fólkið var gleypt af jörðinni",
+        "Fólkið var gripið eins og af voldugum máttugum manni",
+        "Fólkið þar var breytt í apa",
+        "Fólkið var bjargað í örk",
+        "Íbúar þess drukknuðu í flóði"
+      ],
+      "answer": "Fólkið var gripið eins og af voldugum máttugum manni"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

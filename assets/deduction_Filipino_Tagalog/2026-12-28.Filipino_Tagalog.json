@@ -1,0 +1,61 @@
+{
+  "title": "Ang Karatula na may Kilalang Araw ng Pag-inom",
+  "intro": "Malapit mo nang makilala ang isang pigura na ipinadala bilang isang malinaw na tanda sa mga taong umukit ng mga bahay sa bato. Ang indibidwal na ito ay binigyan ng isang espesyal na lugar sa kanilang pang-araw-araw na buhay, isang babala ang ibinigay upang hindi sila maapektuhan, at isang kilos ng pinsala ang nagdulot ng mabilis at makapangyarihang bunga. Makinig nang mabuti sa tinig na nagsasalita sa unang panauhan, at sundan ang mga palatandaan mula sa unang malabong pahiwatig hanggang sa detalyeng hindi pagmamay-ari ng iba.",
+  "clues": [
+    "Ako ay isinugo bilang isang malinaw na tanda sa mga taong umukit ng mga bahay mula sa mga bundok.",
+    "Ako ang iniwang gumalaw kasama nila, at binalaan sila na huwag akong saktan.",
+    "Ang inumin ko at ang inumin nila ay salitan naming pinagsaluhan, bawat inumin ay sa isang takdang araw.",
+    "Tinawag nila ang kanilang kasama, at kinuha at pinigilan ako ng kasama na iyon.",
+    "Matapos akong saktan, isang seizure ang dumating sa aking mga kababayan, at sila ay binalaan bago pa man ito dumating.",
+    "Ang seizure na dumating sa kanila ay inilarawan bilang seizure ng isang napakalakas at matindi, matapos maibigay na ang babala tungkol sa aking inumin."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Sino Ako?",
+      "options": [
+        "Ang Hoopoe ni Sulaiman",
+        "Ang Aso ng mga Tao sa Kweba",
+        "Ang Babaeng Kamelyo ni Salih",
+        "Ang Isda na Lumamon kay Yunus",
+        "Ang Tupa ay tinubos para kay Ibrahim"
+      ],
+      "answer": "Ang Babaeng Kamelyo ni Salih"
+    },
+    "trial": {
+      "label": "Pagsubok/Kaganapan",
+      "options": [
+        "Inihagis sa balon",
+        "Natutulog sa isang kuweba nang maraming taon",
+        "Pinipigilan ng mga tao",
+        "Nilunok ng isang malaking isda",
+        "Pagtatapon sa apoy"
+      ],
+      "answer": "Pinipigilan ng mga tao"
+    },
+    "location": {
+      "label": "Pangunahing Elemento",
+      "options": [
+        "Isang kilalang inumin mula sa tubig sa isang araw",
+        "Isang balon sa Ehipto",
+        "Isang nasusunog na hukay",
+        "Ang tiyan ng isda",
+        "Isang kuweba"
+      ],
+      "answer": "Isang kilalang inumin mula sa tubig sa isang araw"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Nilamon ng lupa ang mga tao nito",
+        "Ang mga tao nito ay dinakip na parang isang makapangyarihang tao",
+        "Ang mga tao nito ay ginawang mga unggoy",
+        "Ang mga tao nito ay naligtas sa isang arka",
+        "Nalunod ang mga tao nito sa baha"
+      ],
+      "answer": "Ang mga tao nito ay dinakip na parang isang makapangyarihang tao"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

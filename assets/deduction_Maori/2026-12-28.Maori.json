@@ -1,0 +1,61 @@
+{
+  "title": "Te Tohu me te Rā Inu e Mōhiotia ana",
+  "intro": "Kei te tata koe te tūtaki ki tētahi tangata i tukuna hei tohu mārama ki tētahi iwi nāna i whakairo ngā whare ki te kōhatu. I whakawhiwhia tēnei tangata ki tētahi tūranga motuhake i roto i tōna oranga o ia rā, i tukuna he whakatūpato kia kaua e pāngia, ā, nā tētahi mahi kino kotahi i tīmata ai he hua tere me te kaha. Whakarongo pai ki te reo e kōrero ana i te tangata tuatahi, ā, whaia ngā tohu mai i te tohu tuatahi korekore ki ngā taipitopito kāore i te tangata kē atu.",
+  "clues": [
+    "I tonoa mai ahau hei tohu mārama ki te iwi nāna i whakairo whare i roto i ngā maunga.",
+    "I waihotia ahau kia haere i waenganui i a rātou, ā, i whakatūpatohia rātou kia kaua e pā kino mai ki ahau.",
+    "I tohaina taku inu me tā rāua inu i ia tangata, i ia tangata i tētahi rā kua mōhiotia.",
+    "Ka karanga rātou ki tā rātou hoa, ā, ka hopukia ahau e taua hoa, ka whakamomori.",
+    "I muri i taku whara, ka pā mai te mate haurangi ki tōku iwi, ā, i whakatūpatohia rātou i mua i tōna taenga mai.",
+    "Ko te hopukanga i pā mai ki a rātou i whakaahuatia hei hopukanga o tētahi hopukanga kaha rawa, whai muri i te hoatutanga o te whakatūpato mō taku inu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Te Hupī o Sulaimana",
+        "Te Kurī a te Iwi o te Ana",
+        "Te Kāmera Wahine o Salih",
+        "Te Ika i horomia a Yunus",
+        "I utua te Rame mō Ibrahim"
+      ],
+      "answer": "Te Kāmera Wahine o Salih"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te maka ki roto i te puna",
+        "Moe ana i roto i te ana mō ngā tau",
+        "Te whakamomorihia e te iwi",
+        "Te horomia e te ika nui",
+        "Te maka ki roto i te ahi"
+      ],
+      "answer": "Te whakamomorihia e te iwi"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "He inu wai e mōhiotia ana mō te rā",
+        "He puna wai i Ihipa",
+        "He poka e mura ana",
+        "Te puku o te ika",
+        "He ana"
+      ],
+      "answer": "He inu wai e mōhiotia ana mō te rā"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I horomia ōna tāngata e te whenua",
+        "I hopukia tōna iwi me te mea he tangata kaha rawa",
+        "I hurihia ōna iwi hei makimaki",
+        "I whakaorangia tōna iwi i roto i te āka",
+        "I toremi tōna iwi i te waipuke"
+      ],
+      "answer": "I hopukia tōna iwi me te mea he tangata kaha rawa"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Chiratidzo Nezuva Rinozivikanwa Rechinwiwa",
+  "intro": "Wava kuda kusangana nemunhu akatumwa sechiratidzo chakajeka kuvanhu vakaveza dzimba nematombo. Munhu uyu akapihwa nzvimbo yakakosha muhupenyu hwavo hwezuva nezuva, yambiro yakapihwa kuti varege kubatwa, uye chiito chimwe chete chekukuvadza chakakonzera mhedzisiro inokurumidza uye ine simba. Teerera zvakanaka inzwi rinotaura mumunhu wekutanga, uye tevera zviratidzo kubva pachiratidzo chekutanga chisina kujeka kusvika kune chimwe chinhu chisina mumwe munhu.",
+  "clues": [
+    "Ndakatumwa sechiratidzo chakajeka kuvanhu vakaveza dzimba kubva mumakomo.",
+    "Ndakasiyiwa kuti ndifambe pakati pavo, uye vakanyeverwa kuti vasandibate nekundikuvadza.",
+    "Chinwiwa changu nechinwiwa chavo zvaigovaniswa panguva imwe chete, chinwiwa chimwe nechimwe pazuva rinozivikanwa.",
+    "Vakadana mumwe wavo, uye mumwe wavo akandibata ndokundiruma makumbo.",
+    "Mushure mekunge ndakuvadzwa, vanhu vangu vakabatwa nepfari, uye vakanyeverwa isati yasvika.",
+    "Kubatwa nehope kwakavawira kwakatsanangurwa sekubatwa kwemunhu ane simba, ane simba, mushure mekunge yambiro pamusoro pekunwa kwangu yatopihwa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Huku yaSulaiman",
+        "Imbwa Yevanhu Vemubako",
+        "Ngamera Hadzi yaSalih",
+        "Hove yakamedza Yunus",
+        "Gondohwe rakadzikinurwa nokuda kwaIbrahim"
+      ],
+      "answer": "Ngamera Hadzi yaSalih"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Kukandwa mutsime",
+        "Kurara mubako kwemakore",
+        "Kushungurudzwa nevanhu",
+        "Kumedzwa nehove huru",
+        "Kukandwa mumoto"
+      ],
+      "answer": "Kushungurudzwa nevanhu"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Chinwiwa chinozivikanwa chezuva nezuva kubva mumvura",
+        "Tsime muIjipita",
+        "Gomba rinopfuta",
+        "Dumbu rehove",
+        "Bako"
+      ],
+      "answer": "Chinwiwa chinozivikanwa chezuva nezuva kubva mumvura"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Vanhu vayo vakamedzwa nenyika",
+        "Vanhu vayo vakatorwa sevanhu vane simba guru",
+        "Vanhu vayo vakaitwa tsoko",
+        "Vanhu vayo vakaponeswa muareka",
+        "Vanhu vayo vakanyura mumafashamo"
+      ],
+      "answer": "Vanhu vayo vakatorwa sevanhu vane simba guru"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

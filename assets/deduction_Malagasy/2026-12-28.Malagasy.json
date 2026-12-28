@@ -1,0 +1,61 @@
+{
+  "title": "Ny famantarana misy andro fisotroana fantatra",
+  "intro": "Hihaona amin'ny olona iray nalefa ho famantarana mazava ho an'ny vahoaka izay nanamboatra trano tamin'ny vato ianao. Nomena toerana manokana teo amin'ny fiainany andavanandro io olona io, nomena fampitandremana mba tsy ho voakasika, ary fihetsika ratsy iray monja no niteraka vokany haingana sy mahery vaika. Henoy tsara ny feo izay miteny amin'ny maha-izy azy, ary araho ny famantarana manomboka amin'ny fanoroana voalohany tsy mazava ka hatramin'ny antsipiriany izay tsy an'olon-kafa.",
+  "clues": [
+    "Nirahina ho famantarana mazava ho an'ny vahoaka izay nanamboatra trano avy amin'ny tendrombohitra aho.",
+    "Navela nifindrafindra teo anivon'izy ireo aho, ary nampitandremana izy ireo mba tsy hikasika ahy ka hanisy ratsy ahy.",
+    "Nifandimby nizara ny zava-pisotroko sy ny zava-pisotron'izy ireo, samy tamin'ny andro iray voafaritra.",
+    "Niantso ny namany izy ireo, ary naka ahy io namany io ka nanapaka ny hozatro.",
+    "Rehefa avy naratra aho dia nisy androbe namely ny fireneko, ary efa nampitandremana izy ireo talohan'ny nahatongavany.",
+    "Ny androbe izay nanjo azy ireo dia nolazaina ho androbe mahery vaika, rehefa avy nomena ny fampitandremana momba ny zava-pisotro nosotroiko."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Ny Hoopoe an'i Sulaiman",
+        "Ny Alikan'ny Olona ao amin'ny Lava-bato",
+        "Ny Ramevavavy avy any Salih",
+        "Ny trondro izay nitelina an'i Yunus",
+        "Navotana ho an'i Ibrahim ny Ondrilahy"
+      ],
+      "answer": "Ny Ramevavavy avy any Salih"
+    },
+    "trial": {
+      "label": "Fitsapana/Hetsika",
+      "options": [
+        "Natsipy tao anaty lavadrano",
+        "Natory tao anaty lava-bato nandritra ny taona maro",
+        "Voafehin'ny olona",
+        "Voatelina trondro lehibe",
+        "Atsipy ao anaty afo"
+      ],
+      "answer": "Voafehin'ny olona"
+    },
+    "location": {
+      "label": "Singa fototra",
+      "options": [
+        "Fisotroana rano fantatra isan'andro",
+        "Lavadrano iray any Ejipta",
+        "Lavaka mirehitra",
+        "Ny kibon'ny trondro",
+        "Lava-bato"
+      ],
+      "answer": "Fisotroana rano fantatra isan'andro"
+    },
+    "outcome": {
+      "label": "vokatra",
+      "options": [
+        "Natelina tamin'ny tany ny mponina tao aminy",
+        "Nosamborin'ny olona mahery vaika ny vahoakany",
+        "Novaina ho rajako ny vahoakany",
+        "Voavonjy tao anaty sambo fiara ny olony",
+        "Natsipy an-drano ny mponina tao"
+      ],
+      "answer": "Nosamborin'ny olona mahery vaika ny vahoakany"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

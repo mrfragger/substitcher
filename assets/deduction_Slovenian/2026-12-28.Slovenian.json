@@ -1,0 +1,61 @@
+{
+  "title": "Znak z znanim dnevom pitja",
+  "intro": "Kmalu boste srečali osebnost, poslano kot jasno znamenje ljudstvu, ki je klesalo domove v kamen. Temu posamezniku je bilo v vsakdanjem življenju dodeljeno posebno mesto, bilo mu je dano opozorilo, naj ga pusti nedotaknjenega, in eno samo dejanje škode je sprožilo hitro in močno posledico. Pozorno prisluhnite glasu, ki govori v prvi osebi, in sledite znakom od prvega nejasnega namiga do podrobnosti, ki ne pripada nikomur drugemu.",
+  "clues": [
+    "Poslan sem bil kot jasno znamenje ljudstvu, ki je izklesalo hiše v gorah.",
+    "Prepuščen sem bil gibanju med njimi, oni pa so bili opozorjeni, naj se me ne dotikajo.",
+    "Mojo in njuno pijačo sta si delila po vrsti, vsako pijačo na določen dan.",
+    "Poklicali so svojega spremljevalca in ta spremljevalec me je zgrabil in ohromil.",
+    "Potem ko sem bil poškodovan, je moje ljudstvo zadel napad in bili so opozorjeni, preden se je zgodil.",
+    "Napad, ki jih je doletel, je bil opisan kot zaseg močne, potentne pijače, potem ko so bili že opozorjeni glede moje pijače."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Sulejmanov ud",
+        "Pes ljudi iz jame",
+        "Salihova kamela",
+        "Riba, ki je pogoltnila Yunusa",
+        "Oven je odkupil Ibrahima"
+      ],
+      "answer": "Salihova kamela"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "Biti vržen v vodnjak",
+        "Spanje v jami več let",
+        "Biti oviran s strani ljudi",
+        "Biti pogoltnjen s strani velike ribe",
+        "Biti vržen v ogenj"
+      ],
+      "answer": "Biti oviran s strani ljudi"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Znana dnevna pijača iz vode",
+        "Vodnjak v Egiptu",
+        "Goreča jama",
+        "Trebuh ribe",
+        "Jama"
+      ],
+      "answer": "Znana dnevna pijača iz vode"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Njene ljudi je pogoltnila zemlja",
+        "Njegovo ljudstvo je bilo zajeto kot s strani mogočnega, mogočnega",
+        "Njeni ljudje so bili spremenjeni v opice",
+        "Njeni ljudje so bili rešeni v barki",
+        "Njeni ljudje so se utopili v poplavi"
+      ],
+      "answer": "Njegovo ljudstvo je bilo zajeto kot s strani mogočnega, mogočnega"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

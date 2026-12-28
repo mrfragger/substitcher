@@ -1,0 +1,61 @@
+{
+  "title": "El cartel con un día conocido para beber",
+  "intro": "Estás a punto de conocer a una figura enviada como una clara señal a un pueblo que esculpía hogares en piedra. A este individuo se le otorgó un lugar especial en su vida cotidiana, se le advirtió que no lo tocara, y un solo acto de daño desencadenó una consecuencia rápida y poderosa. Escucha atentamente la voz que habla en primera persona y sigue las señales desde la primera pista vaga hasta el detalle que solo él conoce.",
+  "clues": [
+    "Fui enviado como una señal clara a un pueblo que esculpía casas en las montañas.",
+    "Me dejaron moverme entre ellos, y les advirtieron que no me hicieran daño.",
+    "Mi bebida y la suya se compartieron por turnos, cada bebida en un día determinado.",
+    "Llamaron a su compañero, y ese compañero me agarró y me tendió una cuerda para mutilarme.",
+    "Después de que fui perjudicado, mi pueblo sufrió una calamidad, y fueron advertidos antes de que ocurriera.",
+    "El ataque que sufrieron fue descrito como el ataque de un ser poderoso y fuerte, después de que ya se les hubiera advertido sobre mi bebida."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "La abubilla de Sulaimán",
+        "El perro de la gente de la cueva",
+        "La camella de Salih",
+        "El pez que se tragó a Yunus",
+        "El carnero fue rescatado por Ibrahim."
+      ],
+      "answer": "La camella de Salih"
+    },
+    "trial": {
+      "label": "Prueba/Evento",
+      "options": [
+        "Ser arrojado a un pozo",
+        "Dormir en una cueva durante años",
+        "Ser obstaculizado por la gente",
+        "Ser tragado por un gran pez",
+        "Ser arrojado al fuego"
+      ],
+      "answer": "Ser obstaculizado por la gente"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "Una cantidad conocida de agua para beber durante un día",
+        "Un pozo en Egipto",
+        "Un pozo de fuego",
+        "El vientre de un pez",
+        "Una cueva"
+      ],
+      "answer": "Una cantidad conocida de agua para beber durante un día"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Su gente fue engullida por la tierra.",
+        "Su gente fue apresada como por un poderoso.",
+        "Su gente se convirtió en monos.",
+        "Su gente fue salvada en un arca.",
+        "Sus habitantes murieron ahogados en una inundación."
+      ],
+      "answer": "Su gente fue apresada como por un poderoso."
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

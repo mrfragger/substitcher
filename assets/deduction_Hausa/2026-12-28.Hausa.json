@@ -1,0 +1,61 @@
+{
+  "title": "Alamar da Ranar Sha da Aka Sani",
+  "intro": "Za ka haɗu da wani mutum da aka aika a matsayin alama bayyananna ga mutanen da suka sassaka gidaje a kan dutse. An ba wannan mutumin matsayi na musamman a rayuwarsu ta yau da kullun, an ba da gargaɗin a bar su ba tare da an taɓa su ba, kuma wani mummunan aiki guda ɗaya ya haifar da sakamako mai sauri da ƙarfi. Saurari muryar da ke magana da mutum na farko a hankali, kuma ka bi diddigin alamun daga alamar farko mara tabbas zuwa cikakkun bayanai waɗanda ba na kowa ba ne.",
+  "clues": [
+    "An aiko ni a matsayin wata alama bayyananna ga mutanen da suka sassaka gidaje daga tsaunuka.",
+    "An bar ni ina tafiya a tsakaninsu, kuma an yi musu gargaɗi kada su taɓa ni da cutarwa.",
+    "An raba abin sha na da abin shan su bi da bi, kowanne abin sha a ranar da aka sani.",
+    "Suka kira abokin tarayyarsu, sai abokin tarayyar ya kama ni ya sare ni.",
+    "Bayan na ji rauni, sai aka yi wa mutanena faɗa, aka yi musu gargaɗi kafin ya zo.",
+    "An bayyana kamawar da ta same su a matsayin kama wani mai ƙarfi, bayan an riga an bayar da gargaɗi game da abin shana."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wanene Ni?",
+      "options": [
+        "Ɗan Akuya na Sulaiman",
+        "Karen Mutanen Kogo",
+        "Raƙumar Salih",
+        "Kifin da ya haɗiye Yunus",
+        "An fanshi Ragon don Ibrahim"
+      ],
+      "answer": "Raƙumar Salih"
+    },
+    "trial": {
+      "label": "Gwaji/Taron",
+      "options": [
+        "Ana jefa shi cikin rijiya",
+        "Barci a cikin kogo tsawon shekaru",
+        "Ana danne mutane",
+        "Babban kifi ya haɗiye shi",
+        "Ana jefa shi cikin wuta"
+      ],
+      "answer": "Ana danne mutane"
+    },
+    "location": {
+      "label": "Babban Sinadari",
+      "options": [
+        "Abin sha da aka sani na rana daga ruwa",
+        "Rijiya a Masar",
+        "Ramin da ke ƙonewa",
+        "Cikin kifi",
+        "Kogo"
+      ],
+      "answer": "Abin sha da aka sani na rana daga ruwa"
+    },
+    "outcome": {
+      "label": "Sakamako",
+      "options": [
+        "Ƙasa ta haɗiye mutanenta",
+        "An kama mutanenta kamar wani babban mai iko",
+        "An mayar da mutanenta birai",
+        "An ceci mutanenta a cikin jirgi",
+        "An nutsar da mutanenta cikin ambaliyar ruwa"
+      ],
+      "answer": "An kama mutanenta kamar wani babban mai iko"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

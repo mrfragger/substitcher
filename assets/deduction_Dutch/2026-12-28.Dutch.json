@@ -1,0 +1,61 @@
+{
+  "title": "Het bord met een bekende drinkdag",
+  "intro": "Je staat op het punt een figuur te ontmoeten die als een duidelijk teken is gestuurd naar een volk dat huizen in steen uithakte. Deze persoon kreeg een speciale plaats in hun dagelijks leven, een waarschuwing om hem of haar met rust te laten, en één enkele daad van kwaadwilligheid zette een snel en krachtig gevolg in gang. Luister aandachtig naar de stem die in de eerste persoon spreekt en volg de aanwijzingen van de eerste vage hint tot het detail dat van niemand anders is.",
+  "clues": [
+    "Ik werd als een duidelijk teken gezonden naar een volk dat huizen uit de bergen hakte.",
+    "Ik werd aan mijn lot overgelaten en ze werden gewaarschuwd mij geen kwaad te doen.",
+    "Mijn drankje en hun drankje werden om de beurt gedeeld, elk op een vooraf vastgestelde dag.",
+    "Ze riepen hun metgezel, en die metgezel greep me vast en verwondde mijn been.",
+    "Nadat ik gewond was geraakt, brak er een epidemie uit onder mijn volk, en ze waren van tevoren gewaarschuwd.",
+    "De aanval die hen overviel, werd omschreven als een aanval van een machtige, krachtige aanval, nadat de waarschuwing over mijn drankje al was gegeven."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wie ben ik?",
+      "options": [
+        "De hop van Sulaiman",
+        "De hond van de grotbewoners",
+        "De kameelin van Salih",
+        "De vis die Yunus opslokte",
+        "De ram die voor Ibrahim werd vrijgekocht."
+      ],
+      "answer": "De kameelin van Salih"
+    },
+    "trial": {
+      "label": "Proef/Evenement",
+      "options": [
+        "In een put gegooid worden",
+        "Jarenlang in een grot slapen",
+        "Beperkt worden door de mensen",
+        "Opgeslokt worden door een grote vis",
+        "In een vuur geworpen worden"
+      ],
+      "answer": "Beperkt worden door de mensen"
+    },
+    "location": {
+      "label": "Sleutelelement",
+      "options": [
+        "Een bekende dagelijkse hoeveelheid drinkwater.",
+        "Een waterput in Egypte",
+        "Een brandende put",
+        "De buik van een vis",
+        "Een grot"
+      ],
+      "answer": "Een bekende dagelijkse hoeveelheid drinkwater."
+    },
+    "outcome": {
+      "label": "Resultaat",
+      "options": [
+        "Hun inwoners werden door de aarde verzwolgen.",
+        "De bevolking werd gegrepen alsof door een machtige en krachtige kracht.",
+        "De inwoners werden in apen veranderd.",
+        "De inwoners werden gered in een ark.",
+        "De inwoners verdronken tijdens een overstroming."
+      ],
+      "answer": "De bevolking werd gegrepen alsof door een machtige en krachtige kracht."
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

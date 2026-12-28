@@ -1,0 +1,61 @@
+{
+  "title": "Ženklas su žinoma gėrimų diena",
+  "intro": "Netrukus sutiksite asmenį, pasiųstą kaip aiškų ženklą žmonėms, kurie raižė namus akmenyje. Šiam asmeniui buvo skirta ypatinga vieta jų kasdieniame gyvenime, buvo įspėta jo neliečiama, o vienas žalos aktas sukėlė greitas ir galingas pasekmes. Atidžiai klausykite balso, kalbančio pirmuoju asmeniu, ir atsekite ženklus nuo pirmos neaiškios užuominos iki detalės, kuri nepriklauso niekam kitam.",
+  "clues": [
+    "Buvau pasiųstas kaip aiškus ženklas žmonėms, kurie kalnuose iškalė namus.",
+    "Man buvo leista judėti tarp jų, o jie buvo įspėti manęs neliesti.",
+    "Mano ir jų gėrimus dalijomės paeiliui, kiekvienas gėrimas žinomą dieną.",
+    "Jie pašaukė savo kompanioną, ir tas kompanionas mane pagriebė ir sužalojo.",
+    "Po to, kai man buvo padaryta žala, mano žmones ištiko priepuolis, ir jie buvo įspėti prieš jam ateinant.",
+    "Juos užklupęs priepuolis buvo apibūdintas kaip galingo, stipraus priepuolio, ištiktas po to, kai jau buvo duotas įspėjimas dėl mano gėrimo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Suleimano kukutis",
+        "Olos žmonių šuo",
+        "Saliha kupranugarė",
+        "Žuvis, kuri prarijo Juną",
+        "Avinas išpirktas už Ibrahimą"
+      ],
+      "answer": "Saliha kupranugarė"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Įmetimas į šulinį",
+        "Miegoti oloje metų metus",
+        "Būti varžomam žmonių",
+        "Praryti didelės žuvies",
+        "Įmetimas į ugnį"
+      ],
+      "answer": "Būti varžomam žmonių"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Žinomos dienos gėrimas iš vandens",
+        "Šulinys Egipte",
+        "Deganti duobė",
+        "Žuvies pilvas",
+        "Ola"
+      ],
+      "answer": "Žinomos dienos gėrimas iš vandens"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Jos žmones prarijo žemė",
+        "Jos žmones užvaldė tarsi galingas galingas",
+        "Jos žmonės buvo paversti beždžionėmis",
+        "Jos žmonės buvo išgelbėti arkoje",
+        "Jos žmonės nuskendo potvynyje"
+      ],
+      "answer": "Jos žmones užvaldė tarsi galingas galingas"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

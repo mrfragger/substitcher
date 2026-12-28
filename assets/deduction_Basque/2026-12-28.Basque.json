@@ -1,0 +1,61 @@
+{
+  "title": "Edateko Egun Ezaguna Duen Seinalea",
+  "intro": "Harrizko etxeak zizelkatzen zituen herri bati seinale argi gisa bidalitako figura batekin topo egitear zaude. Pertsona honi leku berezi bat eman zioten eguneroko bizitzan, ukitu gabe uzteko abisua eman zioten, eta kalte bakar batek ondorio azkar eta indartsu bat jarri zuen martxan. Entzun arretaz lehen pertsonan hitz egiten duen ahotsa, eta jarraitu seinaleak lehenengo arrasto lausotik inori ez dagokion xehetasunera.",
+  "clues": [
+    "Mendietatik etxeak zizelkatu zituen herri batentzako seinale argi gisa bidali ninduten.",
+    "Haien artean mugitzen utzi ninduten, eta abisua eman zieten ez nindutela kalterik egin.",
+    "Nire edaria eta haien edaria txandaka partekatu ziren, edari bakoitza egun jakin batean.",
+    "Lagunari deitu zioten, eta lagun hark hartu eta izterreko lotailua moztu zidan.",
+    "Kalte egin ondoren, krisi bat etorri zitzaion nire herriari, eta etorri aurretik abisatu zituzten.",
+    "Nire edariaren inguruko abisua eman ondoren, etorri zitzaien krisia oso indartsu eta indartsu baten krisia bezala deskribatu zuten."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Sulaimanen Upupa",
+        "Kobazuloko Jendearen Txakurra",
+        "Salih-en gamelu emea",
+        "Yunus irentsi zuen arraina",
+        "Ibrahimentzat erreskatea eskatutako aharia"
+      ],
+      "answer": "Salih-en gamelu emea"
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Putzu batera botata izatea.",
+        "Urteetan kobazulo batean lo egiten",
+        "Jendeak oztopatua izatea",
+        "Arrain handi batek irentsi izana",
+        "Sutara botata egotea."
+      ],
+      "answer": "Jendeak oztopatua izatea"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Egun ezagun bateko ur-edaria",
+        "Egiptoko putzu bat",
+        "Erretzen ari den zulo bat",
+        "Arrain baten sabela.",
+        "Kobazulo bat"
+      ],
+      "answer": "Egun ezagun bateko ur-edaria"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Lurrak irentsi zuen bere jendea",
+        "Bere jendea botere handiko batek bezala harrapatu zuen",
+        "Bertako jendea tximino bihurtu zuten",
+        "Bere jendea arka batean salbatu zen",
+        "Bertako jendea uholde batean ito zen"
+      ],
+      "answer": "Bere jendea botere handiko batek bezala harrapatu zuen"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

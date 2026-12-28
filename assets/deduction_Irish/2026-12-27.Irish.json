@@ -1,0 +1,61 @@
+{
+  "title": "An Teachtaire idir Neamh agus Talamh",
+  "intro": "Tá tú ar tí bualadh le figiúr a ghluaiseann idir an domhan dofheicthe agus domhan na ndaoine, ag iompar focal a athraíonn náisiúin. Ní itheann an t-anam seo riamh, ní chodlaíonn sé riamh, agus ní thuirsíonn sé riamh misean a chuirtear ar iontaoibh duit ó thuas. Lean na leideanna ó na flaithis is faide i gcéin go dtí an croí daonna is gaire, agus faigh amach cé a labhraíonn sa chéad phearsa.",
+  "clues": [
+    "Ní duine mé agus ní i measc na jinn mé, ach is seirbhíseach Allah mé cruthaithe as solas.",
+    "Seasaim i measc na n-aingeal in umhlaíocht, gan easumhlaíocht a dhéanamh riamh ar a bhfuil ordaithe dom",
+    "Tagaim anuas le foilsiú le cead ó Allah cibé duine is mian le Allah.",
+    "Luadh mé in éineacht le haingeal eile mar chomhghuaillí leis na creidmhigh",
+    "Neartaigh mé croí an teachtaire dheireanaigh leis an nochtadh a seoladh anuas air.",
+    "Thug mé an Spiorad Naomh anuas ar chroí an teachtaire dheireanaigh, ionas go mbeadh sé i measc na rabhaidh."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Jibreel (Gabriel)",
+        "Mícheál (Mícheál)",
+        "Malik, aingeal na Tine",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Jibreel (Gabriel)"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Ag múineadh draíochta do mhuintir Bhabilóin",
+        "Ag tabhairt nochta anuas chuig na teachtairí",
+        "Ag Cosaint na Tine",
+        "Ag scaradh na farraige le haghaidh trasnú",
+        "Á chaitheamh i dtine mhór"
+      ],
+      "answer": "Ag tabhairt nochta anuas chuig na teachtairí"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "An Áirc",
+        "An Fhoireann",
+        "An Spiorad Naomh (Ruh al-Qudus)",
+        "Na Scálaí",
+        "Na Táibléid"
+      ],
+      "answer": "An Spiorad Naomh (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Scoilteadh cloch agus steall uisce amach.",
+        "Seoladh éan le nuacht i bhfad i gcéin",
+        "Rinneadh an tine fionnuar agus síochánta",
+        "Shroich an nochtadh croí an teachtaire",
+        "Roinneadh an fharraige ina dhá leath"
+      ],
+      "answer": "Shroich an nochtadh croí an teachtaire"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

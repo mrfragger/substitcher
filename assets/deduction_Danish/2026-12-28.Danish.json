@@ -1,0 +1,61 @@
+{
+  "title": "Skiltet med en kendt drikkedag",
+  "intro": "Du er ved at møde en skikkelse, der blev sendt som et klart tegn til et folk, der huggede huse i sten. Denne person fik en særlig plads i deres dagligdag, der blev givet en advarsel om at lade dem være uberørte, og en enkelt skadelig handling satte en hurtig og kraftfuld konsekvens i gang. Lyt omhyggeligt til stemmen, der taler i første person, og spor tegnene fra den første vage ledetråd til den detalje, der ikke tilhører nogen andre.",
+  "clues": [
+    "Jeg blev sendt som et klart tegn til et folk, der huggede huse ud af bjergene.",
+    "Jeg blev efterladt til at bevæge mig iblandt dem, og de blev advaret mod at røre mig med skade.",
+    "Min og deres drink blev delt efter tur, hver drink på en kendt dag.",
+    "De kaldte på deres ledsager, og ledsageren tog fat i mig og skar en hase på mig.",
+    "Efter jeg var blevet skadet, ramte et angreb mit folk, og de blev advaret, før det kom.",
+    "Beslaglæggelsen, der ramte dem, blev beskrevet som beslaglæggelsen af ​​en mægtig, potent en, efter at advarslen om min drink allerede var blevet givet."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Sulaimans Hærfugl",
+        "Hulefolkets hund",
+        "Salihs hunkamel",
+        "Fisken der slugte Yunus",
+        "Vædderen blev løskøbt for Ibrahim"
+      ],
+      "answer": "Salihs hunkamel"
+    },
+    "trial": {
+      "label": "Prøve/begivenhed",
+      "options": [
+        "At blive kastet i en brønd",
+        "Sover i hule i årevis",
+        "At blive hæmmet af folket",
+        "At blive slugt af en stor fisk",
+        "At blive kastet i en ild"
+      ],
+      "answer": "At blive hæmmet af folket"
+    },
+    "location": {
+      "label": "Nøgleelement",
+      "options": [
+        "En kendt dags drink fra vandet",
+        "En brønd i Egypten",
+        "En brændende grube",
+        "Maven på en fisk",
+        "En hule"
+      ],
+      "answer": "En kendt dags drink fra vandet"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Dens folk blev opslugt af jorden",
+        "Dens folk blev grebet som af en mægtig,",
+        "Dens folk blev forvandlet til aber",
+        "Dens folk blev frelst i en ark",
+        "Dens befolkning druknede i en oversvømmelse"
+      ],
+      "answer": "Dens folk blev grebet som af en mægtig,"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

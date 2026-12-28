@@ -1,0 +1,61 @@
+{
+  "title": "Üzerinde içki içildiği bilinen bir gün yazan tabela",
+  "intro": "Taş oyma evler inşa eden bir halka açık bir işaret olarak gönderilen bir figürle tanışmak üzeresiniz. Bu bireye günlük yaşamlarında özel bir yer verilmiş, onlara dokunulmaması konusunda uyarıda bulunulmuştu ve tek bir zarar eylemi hızlı ve güçlü bir sonucu tetiklemişti. Birinci şahıs ağzından konuşan sese dikkatlice kulak verin ve ilk belirsiz ipucundan, başka hiç kimseye ait olmayan ayrıntıya kadar işaretleri takip edin.",
+  "clues": [
+    "Dağların içine evler oyan bir halka açık bir işaret olarak gönderildim.",
+    "Onların arasında serbestçe dolaşmama izin verildi ve bana zarar verecek şekilde dokunmamaları konusunda uyarıldılar.",
+    "Benim içeceğim ve onların içeceği sırayla, her birinin içeceğinin belli bir günde paylaşıldı.",
+    "Yanlarındaki arkadaşı çağırdılar ve o arkadaş beni alıp sakatladı.",
+    "Bana zarar verildikten sonra, halkım bir nöbet geçirdi ve nöbet gelmeden önce uyarıldılar.",
+    "Onlara gelen nöbet, içkimle ilgili uyarı yapıldıktan sonra bile, güçlü ve etkili bir nöbet olarak tanımlandı."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Süleyman'ın Hüthüt Kuşu",
+        "Mağara Halkının Köpeği",
+        "Salih'in Dişi Devesi",
+        "Yunus'u Yutan Balık",
+        "İbrahim için fidye olarak verilen koç"
+      ],
+      "answer": "Salih'in Dişi Devesi"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "kuyuya atılmak",
+        "Yıllarca bir mağarada uyumak",
+        "İnsanlar tarafından engellenmek",
+        "Büyük bir balık tarafından yutulmak",
+        "ateşe atılmak"
+      ],
+      "answer": "İnsanlar tarafından engellenmek"
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Bilinen bir günlük su tüketimi",
+        "Mısır'da bir kuyu",
+        "Yanan bir çukur",
+        "Balığın karnı",
+        "Bir mağara"
+      ],
+      "answer": "Bilinen bir günlük su tüketimi"
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Halkı yerin dibine girdi.",
+        "Halkı, çok güçlü ve kudretli bir varlık tarafından ele geçirilmiş gibiydi.",
+        "Halkı maymuna dönüştürüldü.",
+        "Halkı bir gemiyle kurtarıldı.",
+        "Halkı selde boğuldu."
+      ],
+      "answer": "Halkı, çok güçlü ve kudretli bir varlık tarafından ele geçirilmiş gibiydi."
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

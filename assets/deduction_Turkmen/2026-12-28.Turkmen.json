@@ -1,0 +1,61 @@
+{
+  "title": "Içgi içmegiň belli güni bilen alamat",
+  "intro": "Siz daşdan öý oýýan adamlara aýdyň alamat hökmünde iberilen bir şahsyýet bilen duşuşmaga taýýarlanýarsyňyz. Bu şahsyýete gündelik durmuşynda aýratyn orun berildi, olara degilmezlik barada duýduryş berildi we ýekeje zyýan çalt we güýçli netijä getirdi. Birinji şahsda gürleýän sese üns beriň we alamatlary ilkinji düşnüksiz alamatdan başga hiç kime degişli bolmadyk jikme-jiklige çenli yzarlaň.",
+  "clues": [
+    "Men daglardan öý oýan kowum üçin aýdyň alamat hökmünde iberildim.",
+    "Men olaryň arasynda gezmeli boldum we olara maňa zyýan ýetirmezlik barada duýduryş berildi.",
+    "Meniň we olaryň içgisi belli bir günde, her içgi nobatma-nobat paýlaşyldy.",
+    "Olar ýoldaşyny çagyrdylar, şol ýoldaş meni alyp, aýagymyň aýaklaryny kesdi.",
+    "Maňa zyýan ýetenden soň, halkymyň başyna tutgaý geldi we ol gelmezinden öň olara duýduryş berildi.",
+    "Içgim barada duýduryş eýýäm berlenden soň, olara dörän tutma güýçli, güýçli tutma hökmünde häsiýetlendirildi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kim?",
+      "options": [
+        "Süleýmanyň Hupupy",
+        "Gowak Adamlarynyň Iti",
+        "Salihiň düýesi",
+        "Ýunusy ýuwdan balyk",
+        "Goç Ybraýym üçin töleg aldy"
+      ],
+      "answer": "Salihiň düýesi"
+    },
+    "trial": {
+      "label": "Synag/Waka",
+      "options": [
+        "Guýa taşlanmak",
+        "Ýyllarboýy gowakda ýatyp",
+        "Adamlar tarapyndan basylyp ýatyrylmak",
+        "Uly balyk tarapyndan ýuwutulýar",
+        "Oda taşlanmak"
+      ],
+      "answer": "Adamlar tarapyndan basylyp ýatyrylmak"
+    },
+    "location": {
+      "label": "Esasy element",
+      "options": [
+        "Suwdan belli bir günlük içgi",
+        "Müsürde bir guýu",
+        "Ýanýan çukur",
+        "Balygyň garny",
+        "Bir gowak"
+      ],
+      "answer": "Suwdan belli bir günlük içgi"
+    },
+    "outcome": {
+      "label": "Netije",
+      "options": [
+        "Onuň halky ýer tarapyndan ýuwutyldy",
+        "Onuň halky güýçli bir güýçlüniň eline düşen ýaly boldy",
+        "Onuň halky maýmynlara öwrüldi",
+        "Onuň halky gämide halas boldy",
+        "Onuň halky silde gark boldy"
+      ],
+      "answer": "Onuň halky güýçli bir güýçlüniň eline düşen ýaly boldy"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

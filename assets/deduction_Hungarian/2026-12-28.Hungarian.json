@@ -1,0 +1,61 @@
+{
+  "title": "A tábla egy ismert italnappal",
+  "intro": "Egy olyan alakkal fogsz találkozni, akit egyértelmű jelként küldtek egy kőbe vésett népnek. Ez az egyén különleges helyet kapott a mindennapi életükben, figyelmeztetést kapott, hogy ne érintse meg, és egyetlen ártó cselekedet gyors és erőteljes következményt indított el. Figyelj jól az első személyben beszélő hangra, és kövesd nyomon a jeleket az első homályos nyomtól a senki másra nem tartozó részletig.",
+  "clues": [
+    "Egyértelmű jelként küldtek engem egy olyan néphez, amely házakat faragott a hegyekből.",
+    "Hagyták, hogy közöttük mozogjak, és figyelmeztették őket, hogy ne érjenek hozzám bántani.",
+    "Az én italomat és az ő italukat felváltva itták meg, mindegyik italt egy ismert napon.",
+    "Odahívták a társukat, az pedig megragadott és megbénított.",
+    "Miután engem megsebesítettek, roham tört ki népemen, és figyelmeztették őket, mielőtt bekövetkezett volna.",
+    "A rájuk tört rohamot egy hatalmas, erős rohamként írták le, miután már figyelmeztettek az italommal kapcsolatban."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Szulejmán búbos bankája",
+        "A barlanglakók kutyája",
+        "Salih teve",
+        "A hal, amelyik lenyelte Yunust",
+        "A Kos váltságdíjat kapott Ibrahimért"
+      ],
+      "answer": "Salih teve"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Kútba dobva",
+        "Évekig aludtam egy barlangban",
+        "Az emberek által megbénítva",
+        "Egy nagy hal lenyelte",
+        "Tűzbe vetve"
+      ],
+      "answer": "Az emberek által megbénítva"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "Egy ismert napi ital a vízből",
+        "Egy kút Egyiptomban",
+        "Egy égő gödör",
+        "Egy hal hasa",
+        "Egy barlang"
+      ],
+      "answer": "Egy ismert napi ital a vízből"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Népét elnyelte a föld",
+        "Úgy ragadta el népét, mintha egy hatalmas, hatalmas lény ragadta volna el",
+        "Az emberek majmokká változtak",
+        "Népét egy bárkában üdvösítették meg",
+        "Lakói árvízbe fulladtak"
+      ],
+      "answer": "Úgy ragadta el népét, mintha egy hatalmas, hatalmas lény ragadta volna el"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Ikimenyetso gifise umusi uzwi wo kunywa",
+  "intro": "Ugiye guhura n’igishushanyo coherejwe nk’ikimenyetso gitomoye ku bantu babaje amazu mu mabuye. Uwo muntu yarahawe ikibanza kidasanzwe mu buzima bwabo bwa misi yose, aragabishwa ngo ntabakoreko, kandi igikorwa kimwe co kubagirira nabi caratumye haba ingaruka zihuta kandi zikomeye. Umviriza witonze ijwi rivuga mu muntu wa mbere, maze ukurikirane ibimenyetso kuva ku kimenyetso ca mbere kitamenyekana gushika ku ndondoro idasanzwe idasanzwe.",
+  "clues": [
+    "Narungitswe nk’ikimenyetso gitomoye ku bantu babaje amazu mu misozi.",
+    "Nasigaye nkimukira muri bo, na bo baragabishijwe ngo ntibankoreko ikintu kibi.",
+    "Inzoga yanje n’iyo banywa barayisangira mu gihe c’urugendo, inzoga imwe imwe ku musi uzwi.",
+    "Baca bahamagara uwo bari kumwe, uwo bari kumwe arafata, ankubita umutwe.",
+    "Maze gukorerwa nabi, igitero caraje ku bantu banje, baragabishwa imbere y’uko kiza.",
+    "Ico gitero cabashikiye cadondowe nk’igitero c’umuntu akomeye kandi afise ububasha, inyuma y’aho imburi yerekeye ivyo nanywa imaze gutangwa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Jewe ndi nde?",
+      "options": [
+        "Igikoko ca Sulaimani",
+        "Imbwa y'abantu bo mu mwobo",
+        "Ingamiya y'i Sali",
+        "Ifi yamize Yunusi .",
+        "Impfizi y'intama yacunguye Iburahimu"
+      ],
+      "answer": "Ingamiya y'i Sali"
+    },
+    "trial": {
+      "label": "Igerageza/Ivyabaye",
+      "options": [
+        "Kujugunywa mw’iriba .",
+        "Kuryama mu mwobo imyaka myinshi",
+        "Kubazwa n'abantu .",
+        "Kumirwa n'ifi nini .",
+        "Kujugunywa mu muriro"
+      ],
+      "answer": "Kubazwa n'abantu ."
+    },
+    "location": {
+      "label": "Ikintu nyamukuru",
+      "options": [
+        "Inzoga y'umunsi izwi ivuye mu mazi",
+        "Iriba ryo mu Misiri",
+        "Icobo kigurumana",
+        "Inda y'ifi .",
+        "Umwobo"
+      ],
+      "answer": "Inzoga y'umunsi izwi ivuye mu mazi"
+    },
+    "outcome": {
+      "label": "Ingaruka",
+      "options": [
+        "Abantu baho baramizwe n'isi .",
+        "Abantu baho bafashwe nk’aho bafashwe n’umuntu w’inkomezi w’inkomezi .",
+        "Abantu baho barahindutse inkyende .",
+        "Abantu baho barakijijwe mu bwato .",
+        "Abantu baho bararohamye n'umwuzure ."
+      ],
+      "answer": "Abantu baho bafashwe nk’aho bafashwe n’umuntu w’inkomezi w’inkomezi ."
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

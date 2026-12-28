@@ -1,0 +1,61 @@
+{
+  "title": "Məlum İçki Günü ilə Bürc",
+  "intro": "Daşdan evlər yonan bir xalqa açıq bir işarə olaraq göndərilən bir fiqurla qarşılaşacaqsınız. Bu şəxsə gündəlik həyatlarında xüsusi bir yer verilmiş, onlara toxunulmaması barədə xəbərdarlıq edilmiş və tək bir zərər hərəkəti sürətli və güclü bir nəticəyə səbəb olmuşdur. Birinci şəxsdən danışan səsə diqqətlə qulaq asın və əlamətləri ilk qeyri-müəyyən ipucudan başqa heç kimə aid olmayan detala qədər izləyin.",
+  "clues": [
+    "Mən dağlardan evlər yonub düzəldən bir qövmə açıq-aydın bir möcüzə olaraq göndərildim.",
+    "Mən onların arasında gəzməli oldum və onlara mənə zərər verməmələri barədə xəbərdarlıq edildi.",
+    "Mənim və onların içkisi növbə ilə bölüşdürüldü, hər içki məlum bir gündə içildi.",
+    "Onlar yoldaşlarını çağırdılar və o yoldaş məni tutub ayaq budumu kəsdi.",
+    "Mənə zərər dəydikdən sonra xalqımın üzərinə qıcolma tutdu və onlar gəlməzdən əvvəl xəbərdar edildilər.",
+    "İçkimin içilməsi ilə bağlı xəbərdarlıq artıq verildikdən sonra, onlara gələn tutma, güclü və güclü bir tutma kimi təsvir edildi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Süleymanın Hündürbün",
+        "Mağara Əhlinin İti",
+        "Salehin dişi dəvəsi",
+        "Yunisi udan balıq",
+        "Qoç İbrahim üçün fidyə verdi"
+      ],
+      "answer": "Salehin dişi dəvəsi"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Quyuya atılmaq",
+        "İllərdir mağarada yatmaq",
+        "İnsanlar tərəfindən sıxışdırılmaq",
+        "Böyük bir balığın udması",
+        "Oda atılmaq"
+      ],
+      "answer": "İnsanlar tərəfindən sıxışdırılmaq"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Sudan məlum bir günlük içki",
+        "Misirdə bir quyu",
+        "Yanan bir çuxur",
+        "Balığın qarnı",
+        "Mağara"
+      ],
+      "answer": "Sudan məlum bir günlük içki"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Onun xalqı yer üzünə uduldu,",
+        "Onun xalqı qüdrətli bir qüvvə tərəfindən ələ keçirildi",
+        "Onun xalqı meymuna çevrildi",
+        "Onun xalqı bir gəmidə xilas oldu",
+        "Onun əhalisi daşqında boğuldu"
+      ],
+      "answer": "Onun xalqı qüdrətli bir qüvvə tərəfindən ələ keçirildi"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

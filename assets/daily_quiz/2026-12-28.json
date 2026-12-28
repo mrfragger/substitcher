@@ -1,0 +1,697 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "أَفْعَالُ الخَلْقِ وَالصُّنْعِ",
+        "nameEn": "Verbs meaning to create or make",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "خَلَقَ",
+            "en": "He created",
+            "ref": "16:3",
+            "verse": "خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ بِٱلْحَقِّ ۚ تَعَـٰلَىٰ عَمَّا يُشْرِكُونَ",
+            "verseEn": "He created the heavens and earth in truth. High is He above what they associate with Him."
+          },
+          {
+            "ar": "فَطَرَهُنَّ",
+            "en": "created them",
+            "ref": "21:56",
+            "verse": "قَالَ بَل رَّبُّكُمْ رَبُّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ٱلَّذِى فَطَرَهُنَّ وَأَنَا۠ عَلَىٰ ذَٰلِكُم مِّنَ ٱلشَّـٰهِدِينَ",
+            "verseEn": "He said, \"[No], rather, your Lord is the Lord of the heavens and the earth who created them, and I, to that, am of those who testify."
+          },
+          {
+            "ar": "أَنشَأْنَاهُنَّ",
+            "en": "[We] have produced them",
+            "ref": "56:35",
+            "verse": "إِنَّآ أَنشَأْنَـٰهُنَّ إِنشَآءًۭ",
+            "verseEn": "Indeed, We have produced them [i.e., the women of Paradise] in a [new] creation"
+          },
+          {
+            "ar": "جَعَلَ",
+            "en": "made",
+            "ref": "50:26",
+            "verse": "ٱلَّذِى جَعَلَ مَعَ ٱللَّهِ إِلَـٰهًا ءَاخَرَ فَأَلْقِيَاهُ فِى ٱلْعَذَابِ ٱلشَّدِيدِ",
+            "verseEn": "Who made [as equal] with Allāh another deity; then throw him into the severe punishment.\""
+          }
+        ]
+      },
+      {
+        "name": "كَلِمَاتُ الْإِرْسَالِ",
+        "nameEn": "Words meaning to send or send forth",
+        "color": "green",
+        "items": [
+          {
+            "ar": "أَرْسَلْنَا",
+            "en": "We sent",
+            "ref": "36:14",
+            "verse": "إِذْ أَرْسَلْنَآ إِلَيْهِمُ ٱثْنَيْنِ فَكَذَّبُوهُمَا فَعَزَّزْنَا بِثَالِثٍۢ فَقَالُوٓا۟ إِنَّآ إِلَيْكُم مُّرْسَلُونَ",
+            "verseEn": "When We sent to them two but they denied them, so We strengthened [them] with a third, and they said, \"Indeed, we are messengers to you.\""
+          },
+          {
+            "ar": "أَنْزَلْنَاهُ",
+            "en": "We sent it down",
+            "ref": "43:3",
+            "verse": "إِنَّا جَعَلْنَـٰهُ قُرْءَٰنًا عَرَبِيًّۭا لَّعَلَّكُمْ تَعْقِلُونَ",
+            "verseEn": "Indeed, We have made it an Arabic Qur’ān that you might understand."
+          },
+          {
+            "ar": "فَأَوْحَىٰ",
+            "en": "So he revealed",
+            "ref": "53:10",
+            "verse": "فَأَوْحَىٰٓ إِلَىٰ عَبْدِهِۦ مَآ أَوْحَىٰ",
+            "verseEn": "And he revealed to His Servant what he revealed [i.e., conveyed]."
+          },
+          {
+            "ar": "مَبْعُوثُونَ",
+            "en": "surely be resurrected",
+            "ref": "23:82",
+            "verse": "قَالُوٓا۟ أَءِذَا مِتْنَا وَكُنَّا تُرَابًۭا وَعِظَـٰمًا أَءِنَّا لَمَبْعُوثُونَ",
+            "verseEn": "They said, \"When we have died and become dust and bones, are we indeed to be resurrected?"
+          }
+        ]
+      },
+      {
+        "name": "أَلْفَاظُ الْحِفْظِ وَالنَّصْرِ وَالْوَلَايَةِ وَالْوَكَالَةِ",
+        "nameEn": "Words for a protector, helper, guardian, or trustee",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "أَوْلِيَاءَ",
+            "en": "(as) allies",
+            "ref": "4:144",
+            "verse": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَتَّخِذُوا۟ ٱلْكَـٰفِرِينَ أَوْلِيَآءَ مِن دُونِ ٱلْمُؤْمِنِينَ ۚ أَتُرِيدُونَ أَن تَجْعَلُوا۟ لِلَّهِ عَلَيْكُمْ سُلْطَـٰنًۭا مُّبِينًا",
+            "verseEn": "O you who have believed, do not take the disbelievers as allies instead of the believers. Do you wish to give Allāh against yourselves a clear case?"
+          },
+          {
+            "ar": "نَصِيرٍ",
+            "en": "(is) the Helper",
+            "ref": "8:40",
+            "verse": "وَإِن تَوَلَّوْا۟ فَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ مَوْلَىٰكُمْ ۚ نِعْمَ ٱلْمَوْلَىٰ وَنِعْمَ ٱلنَّصِيرُ",
+            "verseEn": "But if they turn away - then know that Allāh is your protector. Excellent is the protector, and excellent is the helper."
+          },
+          {
+            "ar": "حَافِظًا",
+            "en": "Guardian",
+            "ref": "12:64",
+            "verse": "قَالَ هَلْ ءَامَنُكُمْ عَلَيْهِ إِلَّا كَمَآ أَمِنتُكُمْ عَلَىٰٓ أَخِيهِ مِن قَبْلُ ۖ فَٱللَّهُ خَيْرٌ حَـٰفِظًۭا ۖ وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+            "verseEn": "He said, \"Should I entrust you with him except [under coercion] as I entrusted you with his brother before? But Allāh is the best guardian, and He is the most merciful of the merciful.\""
+          },
+          {
+            "ar": "الْوَكِيلُ",
+            "en": "a Guardian",
+            "ref": "11:12",
+            "verse": "فَلَعَلَّكَ تَارِكٌۢ بَعْضَ مَا يُوحَىٰٓ إِلَيْكَ وَضَآئِقٌۢ بِهِۦ صَدْرُكَ أَن يَقُولُوا۟ لَوْلَآ أُنزِلَ عَلَيْهِ كَنزٌ أَوْ جَآءَ مَعَهُۥ مَلَكٌ ۚ إِنَّمَآ أَنتَ نَذِيرٌۭ ۚ وَٱللَّهُ عَلَىٰ كُلِّ شَىْءٍۢ وَكِيلٌ",
+            "verseEn": "Then would you possibly leave [out] some of what is revealed to you, or is your breast constrained by it because they say, \"Why has there not been sent down to him a treasure or come with him an angel?\" But you are only a warner. And Allāh is Disposer of all things."
+          }
+        ]
+      },
+      {
+        "name": "أَفْعَالُ الإِعْرَاضِ وَالرُّجُوعِ",
+        "nameEn": "Verbs meaning to turn away, turn back, or return",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "فَأَعْرَضَ",
+            "en": "but turns away",
+            "ref": "18:57",
+            "verse": "وَمَنْ أَظْلَمُ مِمَّن ذُكِّرَ بِـَٔايَـٰتِ رَبِّهِۦ فَأَعْرَضَ عَنْهَا وَنَسِىَ مَا قَدَّمَتْ يَدَاهُ ۚ إِنَّا جَعَلْنَا عَلَىٰ قُلُوبِهِمْ أَكِنَّةً أَن يَفْقَهُوهُ وَفِىٓ ءَاذَانِهِمْ وَقْرًۭا ۖ وَإِن تَدْعُهُمْ إِلَى ٱلْهُدَىٰ فَلَن يَهْتَدُوٓا۟ إِذًا أَبَدًۭا",
+            "verseEn": "And who is more unjust than one who is reminded of the verses of his Lord but turns away from them and forgets what his hands have put forth? Indeed, We have placed over their hearts coverings, lest they understand it, and in their ears deafness. And if you invite them to guidance - they will never be guided, then - ever."
+          },
+          {
+            "ar": "أَدْبَرَ",
+            "en": "he turned back",
+            "ref": "74:23",
+            "verse": "ثُمَّ أَدْبَرَ وَٱسْتَكْبَرَ",
+            "verseEn": "Then he turned back and was arrogant"
+          },
+          {
+            "ar": "فَتَنقَلِبُوا",
+            "en": "then you will turn back",
+            "ref": "3:149",
+            "verse": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِن تُطِيعُوا۟ ٱلَّذِينَ كَفَرُوا۟ يَرُدُّوكُمْ عَلَىٰٓ أَعْقَـٰبِكُمْ فَتَنقَلِبُوا۟ خَـٰسِرِينَ",
+            "verseEn": "O you who have believed, if you obey those who disbelieve, they will turn you back on your heels, and you will [then] become losers."
+          },
+          {
+            "ar": "يَرْجِعُونَ",
+            "en": "they return",
+            "ref": "27:28",
+            "verse": "ٱذْهَب بِّكِتَـٰبِى هَـٰذَا فَأَلْقِهْ إِلَيْهِمْ ثُمَّ تَوَلَّ عَنْهُمْ فَٱنظُرْ مَاذَا يَرْجِعُونَ",
+            "verseEn": "Take this letter of mine and deliver it to them. Then leave them and see what [answer] they will return.\""
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "عقود",
+    "display": "عُقُود",
+    "hint": "Sacred covenants and binding agreements that believers are commanded to fulfil at the very start of this chapter",
+    "verseRef": "5:1",
+    "arabicVerse": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَوْفُوا۟ بِٱلْعُقُودِ ۚ أُحِلَّتْ لَكُم بَهِيمَةُ ٱلْأَنْعَـٰمِ إِلَّا مَا يُتْلَىٰ عَلَيْكُمْ غَيْرَ مُحِلِّى ٱلصَّيْدِ وَأَنتُمْ حُرُمٌ ۗ إِنَّ ٱللَّهَ يَحْكُمُ مَا يُرِيدُ",
+    "verse": "5:1 - O you who have believed, fulfill [all] contracts. Lawful for you are the animals of grazing livestock except for that which is recited to you [in this Qur’ān] - hunting not being permitted while you are in the state of iḥrām. Indeed, Allāh ordains what He intends."
+  },
+  "scramble": {
+    "verseRef": "40:51",
+    "reference": "Surah Ghafir (40:51)",
+    "segments": [
+      "words 1-3",
+      "words 4-5",
+      "words 6-8",
+      "words 9-11"
+    ],
+    "translations": [
+      "Indeed We We will surely help Our Messengers",
+      "and those who believe in",
+      "the life (of) the world and (on the) Day",
+      "(when) will stand the witnesses"
+    ],
+    "hint": "This verse promises that Allah will support His messengers and those who believe, both in the life of this world and on the Day when the witnesses stand.",
+    "arabic": "إِنَّا لَنَنصُرُ رُسُلَنَا وَٱلَّذِينَ ءَامَنُوا۟ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا وَيَوْمَ يَقُومُ ٱلْأَشْهَـٰدُ",
+    "words": [
+      "إِنَّا لَنَنصُرُ رُسُلَنَا",
+      "وَٱلَّذِينَ ءَامَنُوا۟ فِى",
+      "ٱلْحَيَوٰةِ ٱلدُّنْيَا وَيَوْمَ",
+      "يَقُومُ ٱلْأَشْهَـٰدُ"
+    ],
+    "verseEn": "Indeed, We will support Our messengers and those who believe during the life of this world and on the Day when the witnesses will stand -"
+  },
+  "roothive": {
+    "center": "س",
+    "outer": [
+      "ا",
+      "ب",
+      "ت",
+      "ه",
+      "ي",
+      "ق"
+    ],
+    "root": {
+      "letters": "سبق",
+      "display": "س ب ق",
+      "translit": "s-b-q",
+      "meaning": "The core idea is moving ahead of others in a contest or race. From this come words for being first and for trying to outrun others and for being left behind.",
+      "occurrences": 37,
+      "lemmaCount": 7
+    },
+    "words": [
+      {
+        "w": "اسس",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَسَّسَ",
+            "gloss": "founded",
+            "type": "verb",
+            "root": "أسس",
+            "count": 3,
+            "ref": "9:108",
+            "pos": 6,
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "باس",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بَأْس",
+            "gloss": "might",
+            "type": "noun",
+            "root": "بأس",
+            "count": 25,
+            "ref": "4:84",
+            "pos": 15,
+            "alt": [
+              "punishment",
+              "violence"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بيس",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بِئْسَ",
+            "gloss": "wretched",
+            "type": "verb",
+            "root": "بأس",
+            "count": 40,
+            "ref": "11:99",
+            "pos": 7,
+            "alt": [
+              "wretched is"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "ساق",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "ساق",
+            "gloss": "shin",
+            "type": "noun",
+            "root": "سوق",
+            "count": 4,
+            "ref": "68:42",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "سبا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سَبَإ",
+            "gloss": "saba",
+            "type": "proper noun",
+            "root": "سبأ",
+            "count": 2,
+            "ref": "27:22",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "سبب",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سَبَب",
+            "gloss": "course",
+            "type": "noun",
+            "root": "سبب",
+            "count": 9,
+            "ref": "18:84",
+            "pos": 10,
+            "alt": [
+              "means",
+              "ways"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "سبت",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سَبْت",
+            "gloss": "sabbath",
+            "type": "noun",
+            "root": "سبت",
+            "count": 6,
+            "ref": "2:65",
+            "pos": 7
+          }
+        ]
+      },
+      {
+        "w": "سبق",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "سَبَقَ",
+            "gloss": "preceded",
+            "type": "verb",
+            "root": "سبق",
+            "count": 20,
+            "ref": "8:68",
+            "pos": 5,
+            "alt": [
+              "has preceded",
+              "advance"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "سَبْق",
+            "gloss": "race",
+            "type": "verbal noun",
+            "root": "سبق",
+            "count": 1,
+            "ref": "79:4",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "سته",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سِتَّة",
+            "gloss": "six",
+            "type": "noun",
+            "root": "ستت",
+            "count": 7,
+            "ref": "7:54",
+            "pos": 9
+          }
+        ]
+      },
+      {
+        "w": "سقي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سَقَى",
+            "gloss": "cannot water",
+            "type": "verb",
+            "root": "سقي",
+            "count": 12,
+            "ref": "2:71",
+            "pos": 11,
+            "alt": [
+              "water",
+              "watered"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "سيق",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سِيقَ",
+            "gloss": "drive",
+            "type": "verb",
+            "root": "سوق",
+            "count": 7,
+            "ref": "32:27",
+            "pos": 4,
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "سيي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "سَيِّئ",
+            "gloss": "evil",
+            "type": "adjective",
+            "root": "سوأ",
+            "count": 4,
+            "ref": "9:102",
+            "pos": 8
+          }
+        ]
+      },
+      {
+        "w": "قبس",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "قَبَس",
+            "gloss": "burning",
+            "type": "noun",
+            "root": "قبس",
+            "count": 2,
+            "ref": "27:7",
+            "pos": 14
+          }
+        ]
+      },
+      {
+        "w": "قست",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "قَسَتْ",
+            "gloss": "hardened",
+            "type": "verb",
+            "root": "قسو",
+            "count": 3,
+            "ref": "2:74",
+            "pos": 2,
+            "alt": [
+              "became hardened"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "اسقي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَسْقَيْ",
+            "gloss": "gave it to you to drink",
+            "type": "verb",
+            "root": "سقي",
+            "count": 8,
+            "ref": "15:22",
+            "pos": 8,
+            "alt": [
+              "be given to drink",
+              "give you to drink"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "سابق",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "سابِق",
+            "gloss": "foremost",
+            "type": "active participle",
+            "root": "سبق",
+            "count": 7,
+            "ref": "23:61",
+            "pos": 7,
+            "alt": [
+              "outstrip"
+            ]
+          },
+          {
+            "lemma": "سابِقُ",
+            "gloss": "race",
+            "type": "verb",
+            "root": "سبق",
+            "count": 1,
+            "ref": "57:21",
+            "pos": 1,
+            "form": 3
+          }
+        ]
+      },
+      {
+        "w": "ساهي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "ساهي",
+            "gloss": "heedlessness",
+            "type": "active participle",
+            "root": "سهو",
+            "count": 2,
+            "ref": "51:11",
+            "pos": 5,
+            "alt": [
+              "neglectful"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "سبات",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "سُبات",
+            "gloss": "rest",
+            "type": "noun",
+            "root": "سبت",
+            "count": 2,
+            "ref": "25:47",
+            "pos": 8
+          }
+        ]
+      },
+      {
+        "w": "سييه",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "سَيِّئَة",
+            "gloss": "misfortune",
+            "type": "noun",
+            "root": "سوأ",
+            "count": 58,
+            "ref": "2:81",
+            "pos": 4,
+            "alt": [
+              "evil",
+              "evils"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "استبق",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "اسْتَبَقَ",
+            "gloss": "racing each other",
+            "type": "verb",
+            "root": "سبق",
+            "count": 5,
+            "ref": "12:17",
+            "pos": 5,
+            "form": 8
+          }
+        ]
+      },
+      {
+        "w": "سابقه",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "سابِقَة",
+            "gloss": "race each other",
+            "type": "active participle",
+            "root": "سبق",
+            "count": 1,
+            "ref": "79:4",
+            "pos": 1
+          }
+        ]
+      },
+      {
+        "w": "سقايه",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "سِقايَة",
+            "gloss": "providing of water",
+            "type": "noun",
+            "root": "سقي",
+            "count": 2,
+            "ref": "9:19",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "قاسيه",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "قاسِيَة",
+            "gloss": "hard",
+            "type": "active participle",
+            "root": "قسو",
+            "count": 3,
+            "ref": "5:13",
+            "pos": 7
+          }
+        ]
+      },
+      {
+        "w": "يابسه",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "يابِسَة",
+            "gloss": "dry",
+            "type": "adjective",
+            "root": "يبس",
+            "count": 2,
+            "ref": "12:43",
+            "pos": 15
+          }
+        ]
+      },
+      {
+        "w": "استسقي",
+        "family": false,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "اسْتَسْقَى",
+            "gloss": "asked water",
+            "type": "verb",
+            "root": "سقي",
+            "count": 2,
+            "ref": "2:60",
+            "pos": 2,
+            "form": 10
+          }
+        ]
+      },
+      {
+        "w": "استياس",
+        "family": false,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "اسْتَيْأَسَ",
+            "gloss": "gave up hope",
+            "type": "verb",
+            "root": "يأس",
+            "count": 2,
+            "ref": "12:110",
+            "pos": 3,
+            "form": 10
+          }
+        ]
+      }
+    ],
+    "otherFamily": [
+      {
+        "lemma": "مَسْبُوق",
+        "gloss": "outrun",
+        "type": "passive participle",
+        "root": "سبق",
+        "count": 2,
+        "ref": "56:60",
+        "pos": 7,
+        "alt": [
+          "to be outrun"
+        ]
+      }
+    ],
+    "maxScore": 55,
+    "featuredRoot": "سبق"
+  }
+}

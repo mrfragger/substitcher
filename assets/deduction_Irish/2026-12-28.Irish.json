@@ -1,0 +1,61 @@
+{
+  "title": "An Comhartha le Lá Deochanna Ar Aitheanta",
+  "intro": "Tá tú ar tí bualadh le figiúr a seoladh mar chomhartha soiléir chuig pobal a shnoigh tithe i gcloch. Tugadh áit speisialta don duine seo ina saol laethúil, tugadh rabhadh dóibh gan teagmháil a dhéanamh leo, agus chuir gníomh aonair díobhála iarmhairt thapa agus chumhachtach i ngníomh. Éist go cúramach leis an nguth a labhraíonn sa chéad phearsa, agus rianaigh na comharthaí ón gcéad leid doiléir go dtí an mionsonra nach mbaineann le duine ar bith eile.",
+  "clues": [
+    "Cuireadh mé mar chomhartha soiléir chuig pobal a shnoigh tithe as na sléibhte.",
+    "Fágadh mé le bogadh ina measc, agus tugadh rabhadh dóibh gan dochar a dhéanamh dom.",
+    "Roinneadh mo dheoch féin agus a ndeoch féin ina seal, gach deoch ar lá aitheanta.",
+    "Ghlaoigh siad ar a gcompánach, agus rug an compánach sin orm agus ghearr sé bacainní orm.",
+    "Tar éis dom a bheith gortaithe, tháinig gabhadh ar mo mhuintir, agus tugadh rabhadh dóibh sular tháinig sé.",
+    "Rinneadh cur síos ar an urghabháil a tháinig orthu mar urghabháil ceann cumhachtach, tar éis an rabhadh faoi mo dheoch a bheith tugtha cheana féin."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Hoopoe Sulaiman",
+        "Madra Mhuintir na hUaimhe",
+        "Camall Bainise Salih",
+        "An t-iasc a shlog Yunus",
+        "Fuascail an Reithe ar son Ibrahim"
+      ],
+      "answer": "Camall Bainise Salih"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Á chaitheamh isteach i dtobar",
+        "Ag codladh i bpluais le blianta",
+        "Á gcur faoi chois ag na daoine",
+        "Á shlogadh ag iasc mór",
+        "Á chaitheamh isteach sa tine"
+      ],
+      "answer": "Á gcur faoi chois ag na daoine"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "Deoch lae aitheanta as an uisce",
+        "Tobar san Éigipt",
+        "Poll dóite",
+        "Bolg éisc",
+        "Uaimh"
+      ],
+      "answer": "Deoch lae aitheanta as an uisce"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Slogadh a mhuintir ag an talamh",
+        "Gabhadh a mhuintir mar a bheadh ​​ceann mór cumhachtach ag gabháil dó.",
+        "Rinneadh moncaithe dá mhuintir",
+        "Sábháladh a mhuintir in áirc",
+        "Bádh a muintir i dtuilte"
+      ],
+      "answer": "Gabhadh a mhuintir mar a bheadh ​​ceann mór cumhachtach ag gabháil dó."
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Zīme ar zināmu dzeršanas dienu",
+  "intro": "Jūs tūlīt satiksiet figūru, kas kā skaidra zīme tika sūtīta tautai, kura greba mājas akmenī. Šim indivīdam tika piešķirta īpaša vieta viņu ikdienas dzīvē, tika izteikts brīdinājums viņu neaiztikt, un viens ļauns akts izraisīja ātras un spēcīgas sekas. Uzmanīgi ieklausieties balsī, kas runā pirmajā personā, un izsekojiet zīmēm no pirmās neskaidrās norādes līdz detaļai, kas nepieder nevienam citam.",
+  "clues": [
+    "Es tiku sūtīts kā skaidra zīme tautai, kas kalnos cirta mājas.",
+    "Mani atstāja pārvietoties starp viņiem, un viņi tika brīdināti mani neaiztikt.",
+    "Mans dzēriens un viņu dzēriens tika dalīti pēc kārtas, katrs dzēriens zināmā dienā.",
+    "Viņi pasauca savu biedru, un šis biedrs mani satvēra un sastiepa kājas celī.",
+    "Pēc tam, kad man tika nodarīts pāri, manus ļaudis piemeklēja lēkme, un viņi tika brīdināti, pirms tā iestājās.",
+    "Lēkme, kas viņus piemeklēja, tika raksturota kā varena, spēcīga lēkme pēc tam, kad jau bija izteikts brīdinājums par manu dzērienu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Sulaimana zīdainis",
+        "Alas ļaužu suns",
+        "Salihas kamielis",
+        "Zivs, kas norijusi Junusu",
+        "Auns izpirkts par Ibrahimu"
+      ],
+      "answer": "Salihas kamielis"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Tiekot iemests akā",
+        "Gulēšana alā gadiem ilgi",
+        "Būt ierobežotam cilvēku dēļ",
+        "Tikt norītai lielai zivij",
+        "Iemešana ugunī"
+      ],
+      "answer": "Būt ierobežotam cilvēku dēļ"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Zināmā dienas dzēriens no ūdens",
+        "Aka Ēģiptē",
+        "Degoša bedre",
+        "Zivs vēders",
+        "Ala"
+      ],
+      "answer": "Zināmā dienas dzēriens no ūdens"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Tās iedzīvotājus aprija zeme",
+        "Tās iedzīvotājus sagrāba it kā varens un varens",
+        "Tās iedzīvotāji tika pārvērsti par pērtiķiem",
+        "Tās iedzīvotāji tika izglābti šķirstā",
+        "Tās iedzīvotāji noslīka plūdos"
+      ],
+      "answer": "Tās iedzīvotājus sagrāba it kā varens un varens"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

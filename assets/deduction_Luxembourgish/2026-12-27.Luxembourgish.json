@@ -1,0 +1,61 @@
+{
+  "title": "De Messenger tëscht Himmel an Äerd",
+  "intro": "Dir wäert eng Figur begéinen, déi sech tëscht der onsichtbarer Welt an der Welt vun de Mënschen beweegt a Wierder dréit, déi Natiounen änneren. Dës Séil ësst ni, schléift ni a gëtt ni midd vun enger Missioun, déi vun uewen uvertraut gouf. Follegt den Hiweiser vum wäitste Himmel bis zum nooste mënschlechen Häerz a fannt eraus, wien an der éischter Persoun schwätzt.",
+  "clues": [
+    "Ech sinn kee Mënsch an ech gehéieren net zu den Djinn, awer ech sinn en Dénger vun Allah, deen aus dem Liicht geschaf gouf",
+    "Ech stinn ënnert den Engelen am Gehorsam, an ech widderspriechen ni dat, wat mir gebueden ass",
+    "Ech kommen erof mat Offenbarung mat der Erlaabnes vun Allah, deem Allah et wëll.",
+    "Ech gouf zesumme mat engem aneren Engel als Alliéierten vun de Gleewegen ernimmt",
+    "Ech hunn d'Häerz vum leschte Messenger mat der Offenbarung gestäerkt, déi op hie geschéckt gouf.",
+    "Ech hunn den Hellege Geescht op d'Häerz vum leschte Messenger erofbruecht, fir datt hie bei de Warnere gehéiere kéint."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "Jibreel (Gabriel)",
+        "Mikail (Michael)",
+        "Malik, den Engel vum Feier",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Jibreel (Gabriel)"
+    },
+    "trial": {
+      "label": "Prozess/Evenement",
+      "options": [
+        "D'Leit vu Babylon Magie léieren",
+        "Offenbarung un d'Bote bréngen",
+        "D'Feier schützen",
+        "D'Mier fir eng Iwwerrees opdeelen",
+        "An e grousst Feier gehäit ginn"
+      ],
+      "answer": "Offenbarung un d'Bote bréngen"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "D'Ark",
+        "D'Personal",
+        "Den Hellege Geescht (Ruh al-Qudus)",
+        "D'Skalen",
+        "D'Tabletten"
+      ],
+      "answer": "Den Hellege Geescht (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "E Steen ass gespléckt an et ass Waasser erausgesprëtzt",
+        "E Vugel gouf mat wäitem Neiegkeeten geschéckt",
+        "D'Feier gouf kill a friddlech gemaach",
+        "D'Offenbarung huet d'Häerz vum Messenger erreecht",
+        "D'Mier gouf an zwee gedeelt"
+      ],
+      "answer": "D'Offenbarung huet d'Häerz vum Messenger erreecht"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

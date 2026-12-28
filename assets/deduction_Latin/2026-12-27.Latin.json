@@ -1,0 +1,61 @@
+{
+  "title": "Nuntius inter Caelum et Terram",
+  "intro": "Mox personam tibi occurrere vis quae inter mundum invisibilem et mundum hominum vagatur, verba portans quae gentes mutant. Haec anima numquam edit, numquam dormit, numquamque missione desuper commissa defatigatur. Indicia sequere ab ultimis caelis ad proximum cor humanum, et inveni quis prima persona loquatur.",
+  "clues": [
+    "Non sum homo neque inter jinn sum, tamen servus Dei sum, ex luce creatus.",
+    "Inter angelos in oboedientia sto, numquam inoboediens quae mihi praecepta sunt.",
+    "Descendo cum revelatione, permissione Dei, cui Deus vult.",
+    "Una cum alio angelo tamquam socius fidelium commemoratus sum.",
+    "Cor nuntii ultimi confirmavi revelatione super eum missa.",
+    "Spiritum Sanctum super cor nuntii ultimi deduxi, ut inter monentes esset."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Jibreel (Gabriel)",
+        "Mikail (Michael)",
+        "Malik, angelus Ignis",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Jibreel (Gabriel)"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "Doctrina magica Babylonis populo",
+        "Revelationem ad nuntios deferens",
+        "Custodiens Ignem",
+        "Mare divisum ad transitum",
+        "In magnum ignem coniectus"
+      ],
+      "answer": "Revelationem ad nuntios deferens"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Arca",
+        "Officium",
+        "Spiritus Sanctus (Ruh al-Qudus)",
+        "Librae",
+        "Tabulae"
+      ],
+      "answer": "Spiritus Sanctus (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "Lapis fissus est et aqua profluxit",
+        "Avis missa est nuntios longinquos ferens",
+        "Ignis frigidus et pacificus factus est",
+        "Revelatio cor nuntii tetigit",
+        "Mare in duas partes divisum est"
+      ],
+      "answer": "Revelatio cor nuntii tetigit"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

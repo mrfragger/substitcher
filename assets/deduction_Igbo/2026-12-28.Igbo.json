@@ -1,0 +1,61 @@
+{
+  "title": "Ihe ịrịba ama ahụ nwere ụbọchị mmanya a ma ama",
+  "intro": "Ị na-achọ izute onye e zigara dị ka ihe ịrịba ama doro anya nye ndị kpụrụ ụlọ n'elu nkume. E nyere onye a ebe pụrụ iche ná ndụ ha kwa ụbọchị, a dọrọ ya aka ná ntị ka ọ ghara imetụ ha aka, otu ihe ọjọọ mekwara ka ihe si na ya pụta ngwa ngwa ma dị ike. Gee ntị nke ọma n'olu na-ekwu okwu n'onwe ya, ma chọpụta ihe ịrịba ama ndị ahụ site na ihe ngosi mbụ na-edoghị anya ruo na nkọwa nke na-abụghị nke onye ọzọ.",
+  "clues": [
+    "E zigara m dịka ihe ịrịba ama doro anya nye ndị na-akpụ ụlọ n'ugwu.",
+    "A hapụrụ m ka m na-agagharị n'etiti ha, a dọrọkwa ha aka ná ntị ka ha ghara imetụ m aka n'ihe ọjọọ.",
+    "A na-ekerịta ihe ọṅụṅụ m na ihe ọṅụṅụ ha n'otu n'otu, otu ụbọchị a maara.",
+    "Ha kpọrọ onye ha na ya so, onye ahụ kpọọrọ m ma bee m ọkpụkpụ.",
+    "Mgbe m merụrụ ahụ, ndị m na-enwe nsogbu mberede, a dọrọ ha aka ná ntị tupu ha abịa.",
+    "A kọwara njide ahụ bịara ha dị ka njide nke otu onye dị ike, mgbe e nyesịrị ịdọ aka ná ntị gbasara mmanya m."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ònye ka m bụ?",
+      "options": [
+        "Onye Na-akpa Azụ nke Sulaiman",
+        "Nkịta nke Ndị Nọ n'Ọgba",
+        "Nwa-Camel nke Salih",
+        "Azụ̀ ahụ loro Yunus",
+        "A gbapụtara Ram ahụ maka Ibrahim"
+      ],
+      "answer": "Nwa-Camel nke Salih"
+    },
+    "trial": {
+      "label": "Nnwale/Ihe Omume",
+      "options": [
+        "Ịtụba n'ime olulu mmiri",
+        "Na-ehi ụra n'ọgba ruo ọtụtụ afọ",
+        "Ịbụ onye ndị mmadụ na-akụ aka",
+        "Ịbụ onye azụ̀ dị egwu loro",
+        "Ịtụba n'ime ọkụ"
+      ],
+      "answer": "Ịbụ onye ndị mmadụ na-akụ aka"
+    },
+    "location": {
+      "label": "Isi Ihe",
+      "options": [
+        "Ihe ọṅụṅụ a maara n'ụbọchị site na mmiri",
+        "Olulu mmiri dị n'Ijipt",
+        "Olulu na-ere ọkụ",
+        "Afọ azụ",
+        "Ọgba"
+      ],
+      "answer": "Ihe ọṅụṅụ a maara n'ụbọchị site na mmiri"
+    },
+    "outcome": {
+      "label": "Nsonaazụ",
+      "options": [
+        "Ala loda ndị ya",
+        "E jidere ndị ya dị ka onye dị ike nke ukwuu",
+        "Ndị ya ghọrọ enwe",
+        "A zọpụtara ndị ya n'ime ụgbọ",
+        "Ndị bi na ya jupụtara n'iju mmiri"
+      ],
+      "answer": "E jidere ndị ya dị ka onye dị ike nke ukwuu"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

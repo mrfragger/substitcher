@@ -1,0 +1,61 @@
+{
+  "title": "Ishara na Siku Inayojulikana ya Kinywaji",
+  "intro": "Unakaribia kukutana na mtu aliyetumwa kama ishara iliyo wazi kwa watu waliochonga nyumba kwa mawe. Mtu huyu alipewa nafasi maalum katika maisha yao ya kila siku, onyo lilitolewa ili zisiguswe, na tendo moja la madhara likasababisha matokeo ya haraka na yenye nguvu. Sikiliza kwa makini sauti inayozungumza katika nafsi ya kwanza, na ufuatilie ishara hizo kutoka kwa kidokezo cha kwanza kisichoeleweka hadi maelezo ambayo si ya mtu mwingine yeyote.",
+  "clues": [
+    "Nilitumwa kama ishara iliyo wazi kwa watu waliochonga nyumba kutoka milimani.",
+    "Niliachwa nitembee kati yao, nao walionywa wasiniguse kwa madhara.",
+    "Kinywaji changu na kinywaji chao vilishirikiwa kwa zamu, kila kinywaji katika siku inayojulikana.",
+    "Walimwita mwenzao, na mwenzao huyo akanikamata na kunikata mshipa.",
+    "Baada ya mimi kuumia, kifafa kiliwapata watu wangu, nao walionywa kabla hakijafika.",
+    "Kifafa kilichowapata kilielezewa kama kifafa cha mtu mwenye nguvu, mwenye nguvu, baada ya onyo kuhusu kinywaji changu kuwa tayari limetolewa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Hudihudi wa Sulaiman",
+        "Mbwa wa Watu wa Pangoni",
+        "Ngamia Jike wa Salih",
+        "Samaki Aliyemmeza Yunus",
+        "Kondoo dume alilipwa fidia kwa ajili ya Ibrahim"
+      ],
+      "answer": "Ngamia Jike wa Salih"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Kutupwa kwenye kisima",
+        "Kulala pangoni kwa miaka mingi",
+        "Kuteswa na watu",
+        "Kumezwa na samaki mkubwa",
+        "Kutupwa motoni"
+      ],
+      "answer": "Kuteswa na watu"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Kinywaji kinachojulikana cha siku moja kutoka kwa maji",
+        "Kisima huko Misri",
+        "Shimo linalowaka moto",
+        "Tumbo la samaki",
+        "Pango"
+      ],
+      "answer": "Kinywaji kinachojulikana cha siku moja kutoka kwa maji"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Watu wake walimezwa na ardhi",
+        "Watu wake walitekwa kama na mtu mwenye nguvu nyingi",
+        "Watu wake waligeuzwa kuwa nyani",
+        "Watu wake waliokolewa ndani ya safina",
+        "Watu wake walizama katika mafuriko"
+      ],
+      "answer": "Watu wake walitekwa kama na mtu mwenye nguvu nyingi"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

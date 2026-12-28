@@ -1,0 +1,61 @@
+{
+  "title": "Maande wonnde e ñalawma anndaaɗo njaram",
+  "intro": "Aɗa jogori hawrude e limre neldaande ngam maande laaɓtunde e leñol gonngol e kaaƴe cuuɗi. Oo neɗɗo rokkaama nokku keeriiɗo e nder nguurndam maɓɓe ñalnde kala, jeertinaango rokkaama ngam woppude ɗum en, golle bonɗe goote mbaɗti waɗde batte jaawɗe e doole. Heɗto no moƴƴi daande haaloowo e neɗɗo gadano oo, rewindaade maandeeji ɗii gila e ƴoƴre adannde nde laaɓaani haa e ƴoƴre nde hay gooto jeyaaka.",
+  "clues": [
+    "Mi neldaama maande laaɓnde e leñol ƴettungol cuuɗi e nder koye.",
+    "Mi heddii miɗo diwa hakkunde maɓɓe, ɓe njeertinaama hoto ɓe memo mi e bonannde.",
+    "Yarngo am e njarngo maɓɓe ina ndenndi, kala njaram e ñalawma anndaaɗo.",
+    "Ɓe noddi sehil maɓɓe, oon sehil ƴetti, ɓuuɓni mi.",
+    "Caggal nde bonnaa-mi, seppo ari e leñol am, ɓe njeertinaama hade mum arde.",
+    "Jaɓɓugol ngol ari e maɓɓe ngol siforaama ko jaŋngugol doole, baawɗe, caggal nde jeertinaango ko fayti e njaram am rokkaama."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hol ko ngonmi?",
+      "options": [
+        "Hoopoe Sileymaani",
+        "Kuɗol Yimɓe Ngaska",
+        "Gelooɗi debbo Salih",
+        "Liɗɗi ɗi njuumri Yunus",
+        "Ram oo yoɓi Ibraahiima"
+      ],
+      "answer": "Gelooɗi debbo Salih"
+    },
+    "trial": {
+      "label": "Ñaawoore/Kewu",
+      "options": [
+        "Wurteede e nder ɓunndu",
+        "Ɗaanaade e nder ngaska duuɓi",
+        "Wontude hamstrung e yimɓe",
+        "Ko liɗɗi mawɗi ɓuuɓnata ɗum",
+        "Wereede e nder yiite"
+      ],
+      "answer": "Wontude hamstrung e yimɓe"
+    },
+    "location": {
+      "label": "Elemen keyɗo",
+      "options": [
+        "Ñalawma anndaaɗo yarde e ndiyam",
+        "Ɓunndu to Misra",
+        "Ɓooygol ɓuuɓngol",
+        "Reedu liɗɗi",
+        "Ngaska"
+      ],
+      "answer": "Ñalawma anndaaɗo yarde e ndiyam"
+    },
+    "outcome": {
+      "label": "Keeɓal",
+      "options": [
+        "Yimɓe mayri leydi moɗi ɗum en",
+        "Yimɓe mayre nanngaama no neɗɗo baawɗo doole nii",
+        "Yimɓe mayri mbaɗti ko ɓowɗi",
+        "Yimɓe mayre ndañaama e nder laana",
+        "Yimɓe mayri njippiima e ilam"
+      ],
+      "answer": "Yimɓe mayre nanngaama no neɗɗo baawɗo doole nii"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

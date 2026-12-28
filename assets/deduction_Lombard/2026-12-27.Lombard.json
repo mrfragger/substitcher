@@ -1,0 +1,61 @@
+{
+  "title": "El Messagger intra el Ciel e la Terra",
+  "intro": "Te l’è drèe a incuntrar una figüra che se mœuf intra el mund invisibil e el mund di gent, purtand parolles che cambian i naziun. Chesta anima la mangia mai, la durm mai e la se stanca mai de una missiun fidada de sora. Segui i indizi del ciel püsee lontan al cœur del òmm püsee visin e descuvri chi parla en prima persuna.",
+  "clues": [
+    "Son minga uman e son minga intra i jinn, eppur sun un servitur de Allah creà de la lüs",
+    "Mi sto intra i angel in ubbidienza, senza ubbidir mai a quel che m’è cumandà",
+    "Discendi cun la rivelaziun cunt el permess de Allah a chi Allah vœur",
+    "Sun stà menziunà insema a un olter angel cuma alleà di credent",
+    "Ho rafurzad el cœr de l'ultim messagger con la rivelazion mandada sora de luu",
+    "Ho purtà giò el Spìrit Sant sul cœur del ültim messagg, perché lü l’era intra i avvertidur"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sun mi?",
+      "options": [
+        "Jibrel (Gabriel)",
+        "Micail (Micael)",
+        "Malik, l'angel del Fœg",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Jibrel (Gabriel)"
+    },
+    "trial": {
+      "label": "Prova/Event",
+      "options": [
+        "Insegnar la magia al popul de Babilonia",
+        "Portar giò la rivelaziun ai messagg",
+        "Guardia del fœg",
+        "Separar el mar per un incrocio",
+        "Vesser butad ind un grand fœg"
+      ],
+      "answer": "Portar giò la rivelaziun ai messagg"
+    },
+    "location": {
+      "label": "Element chiave",
+      "options": [
+        "L'Arca",
+        "El personal",
+        "El Spìrit Sant (Ruh al-Qudus)",
+        "I Scäl",
+        "I Tavulett"
+      ],
+      "answer": "El Spìrit Sant (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Resultad",
+      "options": [
+        "Una preda l’è stada fenduda e l’aqua l’è vegnuda fœura",
+        "Un usèll l’è stà mandà cunt una notizia luntan",
+        "El fœg l’era rendud frècc e tranquill",
+        "La Rivelazion l’è rivada ind el cœr del messajer",
+        "El mar l’era dividü in dü"
+      ],
+      "answer": "La Rivelazion l’è rivada ind el cœr del messajer"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

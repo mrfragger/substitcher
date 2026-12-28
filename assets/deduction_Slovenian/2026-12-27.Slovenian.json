@@ -1,0 +1,61 @@
+{
+  "title": "Glasnik med nebom in zemljo",
+  "intro": "Spoznali boste postavo, ki se giblje med nevidnim svetom in svetom ljudi ter nosi besede, ki spreminjajo narode. Ta duša nikoli ne je, nikoli ne spi in se nikoli ne utrudi od poslanstva, ki ji je zaupano od zgoraj. Sledite namigom od najbolj oddaljenih nebes do najbližjega človeškega srca in odkrijte, kdo govori v prvi osebi.",
+  "clues": [
+    "Nisem človek in nisem med džini, vendar sem služabnik Alaha, ustvarjen iz svetlobe.",
+    "Stojim med angeli v poslušnosti in nikoli ne kršim tega, kar mi je zapovedano.",
+    "Z razodetjem se spuščam z dovoljenjem Allaha, komur Allah hoče.",
+    "Omenjen sem bil skupaj z drugim angelom kot zaveznik vernikov",
+    "Srce zadnjega poslanca sem okrepil z razodetjem, ki mu je bilo poslano",
+    "Svetega Duha sem spustil na srce zadnjega glasnika, da bi bil med svaritelji."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Džibril (Gabriel)",
+        "Mikail (Michael)",
+        "Malik, angel ognja",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Džibril (Gabriel)"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "Poučevanje magije med prebivalci Babilona",
+        "Prinašanje razodetja poslancem",
+        "Varovanje ognja",
+        "Razdelitev morja za prečkanje",
+        "Biti vržen v velik ogenj"
+      ],
+      "answer": "Prinašanje razodetja poslancem"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Skrinja",
+        "Osebje",
+        "Sveti Duh (Ruh al-Qudus)",
+        "Tehtnice",
+        "Tablete"
+      ],
+      "answer": "Sveti Duh (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Kamen se je razcepil in iz njega je pritekla voda",
+        "Ptica je bila poslana in je prinesla oddaljene novice",
+        "Ogenj se je ohladil in pomiril",
+        "Razodetje je doseglo srce poslanca",
+        "Morje se je razdelilo na dva dela"
+      ],
+      "answer": "Razodetje je doseglo srce poslanca"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

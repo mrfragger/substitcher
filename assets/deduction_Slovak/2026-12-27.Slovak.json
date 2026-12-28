@@ -1,0 +1,61 @@
+{
+  "title": "Posol medzi nebom a zemou",
+  "intro": "Chystáte sa stretnúť postavu, ktorá sa pohybuje medzi neviditeľným svetom a svetom ľudí a nesie slová, ktoré menia národy. Táto duša nikdy neje, nikdy nespí a nikdy sa neunaví misiou zverenou zhora. Sledujte stopy z najvzdialenejších nebies až po najbližšie ľudské srdce a objavte, kto hovorí v prvej osobe.",
+  "clues": [
+    "Nie som človek a nepatrím medzi džinov, a predsa som služobníkom Alaha, stvoreným zo svetla.",
+    "Stojím medzi anjelmi v poslušnosti a nikdy neposlúcham to, čo mi je prikázané.",
+    "Zostupujem so zjavením s dovolením Alaha, komu Alah chce",
+    "Bol som spomenutý spolu s iným anjelom ako spojenec veriacich",
+    "Posilnil som srdce posledného posla zjavením, ktoré mu bolo zoslané",
+    "Zostúpil som Ducha Svätého na srdce posledného posla, aby mohol byť medzi varovateľmi"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Džibríl (Gabriel)",
+        "Mikail (Michael)",
+        "Malik, anjel ohňa",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Džibríl (Gabriel)"
+    },
+    "trial": {
+      "label": "Skúšobná verzia/udalosť",
+      "options": [
+        "Učenie mágie obyvateľom Babylonu",
+        "Prinášanie zjavenia poslom",
+        "Stráženie ohňa",
+        "Rozdeľovanie mora pre plavbu",
+        "Byť uvrhnutý do veľkého ohňa"
+      ],
+      "answer": "Prinášanie zjavenia poslom"
+    },
+    "location": {
+      "label": "Kľúčový prvok",
+      "options": [
+        "Archa",
+        "Zamestnanci",
+        "Duch Svätý (Ruh al-Kudus)",
+        "Váhy",
+        "Tablety"
+      ],
+      "answer": "Duch Svätý (Ruh al-Kudus)"
+    },
+    "outcome": {
+      "label": "Výsledok",
+      "options": [
+        "Kameň sa rozštiepil a vytryskla voda",
+        "Vták bol vyslaný so vzdialenými správami",
+        "Oheň sa ochladil a upokojil",
+        "Zjavenie dosiahlo srdce posla",
+        "More sa rozdelilo na dve časti"
+      ],
+      "answer": "Zjavenie dosiahlo srdce posla"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

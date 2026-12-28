@@ -1,0 +1,61 @@
+{
+  "title": "Qaran kee baaxok fanal yan farmoyta.",
+  "intro": "Atu ambulle wayta baad kee ummattah baad fanat tangayye, agattiinaani milaagtah tan qangor quukah yan numut garaytam faxxa. Ta rooci qigdu makma, qigdu maxiina, kee dagaak amaanat le farmok qigdu mataqabla. Kattat afkanitte kaxxam xer qaraanak xayi sehdayti sorkoco baxi fan, kee gey naharsi numul yaabam miyya kinnim.",
+  "clues": [
+    "Anu num hinniyooy jinnik hinniyo, uxih Yallih naqabuh ifut gine.",
+    "Anu malaykookah fanat ammirtimiyyal soola, qigdu yoh amriseemih oggol mali.",
+    "Anu Yalli faxe numuh Yallih idinil wahyuy ooba .",
+    "Anu gersi malaykat xaqut galab kak xageh suge muuminiinih kataysa",
+    "Anu ellecabo farmoytih sorkocô baxa amol oobe wayuy maqarroseh",
+    "Anu roociini rooci ellecabo farmoyti sorkocô baxat oobe, usug takkaawisah fanat gacam duudah"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Anu miyyaay?",
+      "options": [
+        "Jibriil (jibriil)",
+        "Mikaaqel (Mikaaqel)",
+        "Maalik, Gir malaykoota",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Jibriil (jibriil)"
+    },
+    "trial": {
+      "label": "Gibbatu/Tekkooka",
+      "options": [
+        "Baabiloon ummatta baab barsaanam",
+        "Farmoytiiti fan oobisaanama.",
+        "Gira dacrisaanama",
+        "Baddi tabaatabih baxsimaanama",
+        "kaxxa girah addat qidaanam"
+      ],
+      "answer": "Farmoytiiti fan oobisaanama."
+    },
+    "location": {
+      "label": "Lafa le liyyitte",
+      "options": [
+        "Doonik",
+        "Taama abeynit",
+        "Qiidih yan rooci (ruhul quduus)",
+        "qeedaalisso",
+        "Kaniina"
+      ],
+      "answer": "Qiidih yan rooci (ruhul quduus)"
+    },
+    "outcome": {
+      "label": "Xalu",
+      "options": [
+        "Xaa kurruumak lee caxittah",
+        "Kimbiro xer xaagu quukak ruubeenih yenen",
+        "Gira xamcinim kee salaamah bicsen",
+        "farmoyti sorkocô baxa gufte.",
+        "Baddi namma aracal kurruuma"
+      ],
+      "answer": "farmoyti sorkocô baxa gufte."
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

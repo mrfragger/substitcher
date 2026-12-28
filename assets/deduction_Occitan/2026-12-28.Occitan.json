@@ -1,0 +1,61 @@
+{
+  "title": "Lo signe amb un jorn conegut de beure",
+  "intro": "Sètz a mand de rescontrar una figura mandada coma signe clar a un pòble que talhèt d'ostals en pèira. Aquel individú recebèt una plaça especiala dins sa vida quotidiana, un avertiment foguèt donat per los daissar intactes, e un sol acte de mal metèt en movement una consequéncia rapida e poderosa. Escotatz plan la votz que parla en primièra persona, e traçatz los signes dempuèi lo primièr indici vague fins al detalh qu'aperten pas a degun mai.",
+  "clues": [
+    "Foguèri mandat coma un signe clar a un pòble que talhèt d'ostals de las montanhas.",
+    "Me daissèri me desplaçar entre eles, e foguèron avertits de me tocar pas de mal.",
+    "Ma bevenda e lor bevenda èran partejadas a lor torn, cada bevenda un jorn conegut.",
+    "Cridèron lor companh, e aquel companh prenguèt e me copèt.",
+    "Après que foguèri nafrat, una convulsion venguèt sus mon pòble, e foguèron avertits abans que venguèsse.",
+    "La convulsion que lor arribèt foguèt descricha coma la convulsion d'una poderosa, potent, après que l'avertiment a prepaus de ma bevenda foguèsse ja estat donat."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui soi ieu?",
+      "options": [
+        "Lo Hoopoe de Sulaiman",
+        "Lo Can de las Gènts de la Cauna",
+        "La camèla de Salih",
+        "Lo Peis qu'engoliguèt Yunus",
+        "Lo Ram rescatèt per Ibrahim"
+      ],
+      "answer": "La camèla de Salih"
+    },
+    "trial": {
+      "label": "Ensag/Eveniment",
+      "options": [
+        "Èsser getat dins un potz",
+        "Dormir dins una cauna dempuèi d'annadas",
+        "Èsser escrachat pel pòble",
+        "Èsser engolit per un grand peis",
+        "Èsser getat dins un fuòc"
+      ],
+      "answer": "Èsser escrachat pel pòble"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Un jorn conegut beure de l'aiga",
+        "Un potz en Egipte",
+        "Una fossa ardenta",
+        "Lo ventre d'un peis",
+        "Una cauna"
+      ],
+      "answer": "Un jorn conegut beure de l'aiga"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Son pòble foguèt engolit per la tèrra",
+        "Son pòble foguèt sasi coma per un potent poderós",
+        "Sa gent foguèt convertida en monins",
+        "Sa gent foguèt salvada dins una arca",
+        "Sa gent foguèt afogada dins una inondacion"
+      ],
+      "answer": "Son pòble foguèt sasi coma per un potent poderós"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Sõnumitooja taeva ja maa vahel",
+  "intro": "Sa kohtud kohe tegelasega, kes liigub nähtamatu maailma ja inimeste maailma vahel, kandes sõnu, mis muudavad rahvaid. See hing ei söö, ei maga ega väsi talle ülalt usaldatud missioonist. Jälgi vihjeid kõige kaugematest taevastest kuni kõige lähedasema inimsüdameni ja avasta, kes räägib esimeses isikus.",
+  "clues": [
+    "Ma ei ole inimene ega džinnide hulgas, ometi olen ma valgusest loodud Allahi teener.",
+    "Ma seisan inglite seas kuulekuses, ei astu kunagi vastu sellele, mida mulle kästakse",
+    "Ma laskun ilmutusega Allahi loal, kellele Allah soovib",
+    "Mind mainiti koos teise ingliga usklike liitlasena",
+    "Ma tugevdasin viimase sõnumitooja südant sellele saadetud ilmutusega",
+    "Ma tõin Püha Vaimu viimase sõnumitooja südamesse, et ta võiks olla hoiatajate seas"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Džibreel (Gabriel)",
+        "Mikail (Michael)",
+        "Malik, tuleingel",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Džibreel (Gabriel)"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Maagia õpetamine Babüloni rahvale",
+        "Ilmutuse toomine sõnumitoojateni",
+        "Tule valvamine",
+        "Mere lõhestamine ülesõiduks",
+        "Suurde tulle heidetud"
+      ],
+      "answer": "Ilmutuse toomine sõnumitoojateni"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Laegas",
+        "Personal",
+        "Püha Vaim (Ruh al-Qudus)",
+        "Kaalud",
+        "Tabletid"
+      ],
+      "answer": "Püha Vaim (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Kivi lõhenes ja vesi purskas välja",
+        "Lind saadeti kaugete uudistega",
+        "Tuli tehti jahedaks ja rahulikuks",
+        "Ilmutus jõudis sõnumitooja südamesse",
+        "Meri jagunes pooleks"
+      ],
+      "answer": "Ilmutus jõudis sõnumitooja südamesse"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

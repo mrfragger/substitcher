@@ -1,0 +1,61 @@
+{
+  "title": "Le Messager entre le Ciel et la Terre",
+  "intro": "Vous êtes sur le point de rencontrer un être qui voyage entre le monde invisible et le monde des hommes, porteur de paroles qui transforment les nations. Cette âme ne mange ni ne dort jamais, et ne se lasse jamais de la mission qui lui a été confiée par les cieux. Suivez les indices qui vous mènent des cieux les plus lointains jusqu'au cœur humain le plus proche, et découvrez qui parle à la première personne.",
+  "clues": [
+    "Je ne suis ni humain ni djinn, pourtant je suis un serviteur d'Allah, créé de lumière.",
+    "Je me tiens parmi les anges, en obéissance, sans jamais désobéir à ce qui m'est commandé.",
+    "Je descends avec une révélation par la permission d'Allah à qui Allah veut.",
+    "J'ai été mentionné aux côtés d'un autre ange comme allié des croyants.",
+    "J'ai fortifié le cœur du dernier messager par la révélation qui lui a été faite.",
+    "J'ai fait descendre le Saint-Esprit sur le cœur du dernier messager, afin qu'il soit parmi les avertisseurs."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Jibreel (Gabriel)",
+        "Mikail (Michael)",
+        "Malik, l'ange du Feu",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Jibreel (Gabriel)"
+    },
+    "trial": {
+      "label": "Essai/Événement",
+      "options": [
+        "Enseigner la magie au peuple de Babylone",
+        "Transmettre la révélation aux messagers",
+        "Garder le feu",
+        "Séparer la mer pour une traversée",
+        "jeté dans un grand feu"
+      ],
+      "answer": "Transmettre la révélation aux messagers"
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "L'Arche",
+        "Le personnel",
+        "Le Saint-Esprit (Ruh al-Qudus)",
+        "La balance",
+        "Les tablettes"
+      ],
+      "answer": "Le Saint-Esprit (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "Une pierre se fendit et l'eau jaillit.",
+        "Un oiseau fut envoyé porteur de nouvelles lointaines.",
+        "Le feu fut éteint et apaisé.",
+        "La révélation atteignit le cœur du messager",
+        "La mer se sépara en deux"
+      ],
+      "answer": "La révélation atteignit le cœur du messager"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

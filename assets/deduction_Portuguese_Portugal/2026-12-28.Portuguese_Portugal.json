@@ -1,0 +1,61 @@
+{
+  "title": "O letreiro com um dia conhecido de bebida",
+  "intro": "Você está prestes a encontrar uma figura enviada como um sinal claro para um povo que esculpia suas casas na pedra. A esse indivíduo foi concedido um lugar especial em seu cotidiano, um aviso para que não fosse tocado, e um único ato de maldade desencadeou uma consequência rápida e poderosa. Ouça atentamente a voz que fala em primeira pessoa e siga os sinais, desde a primeira pista vaga até o detalhe que não pertence a mais ninguém.",
+  "clues": [
+    "Fui enviado como um sinal claro para um povo que esculpia suas casas nas montanhas.",
+    "Fui deixado livre para circular entre eles, e eles foram avisados ​​para não me tocarem com mal algum.",
+    "Minha bebida e a deles foram compartilhadas alternadamente, cada bebida em um dia específico.",
+    "Eles chamaram o companheiro deles, e esse companheiro me pegou e me aleijou.",
+    "Após eu ter sido prejudicado, uma convulsão se abateu sobre meu povo, e eles foram avisados ​​antes que acontecesse.",
+    "A convulsão que se abateu sobre eles foi descrita como a convulsão de uma criatura poderosa e forte, depois de já ter sido dado o aviso sobre a minha bebida."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "A poupa de Sulaiman",
+        "O Cão do Povo da Caverna",
+        "A camela de Salih",
+        "O peixe que engoliu Yunus",
+        "O carneiro foi resgatado por Abraão."
+      ],
+      "answer": "A camela de Salih"
+    },
+    "trial": {
+      "label": "Teste/Evento",
+      "options": [
+        "Ser jogado em um poço",
+        "Dormindo em uma caverna por anos",
+        "Ser prejudicado pelo povo",
+        "Ser engolido por um peixe enorme",
+        "Ser lançado ao fogo"
+      ],
+      "answer": "Ser prejudicado pelo povo"
+    },
+    "location": {
+      "label": "Elemento chave",
+      "options": [
+        "Um consumo diário conhecido de água.",
+        "Um poço no Egito",
+        "Uma vala em chamas",
+        "A barriga de um peixe",
+        "Uma caverna"
+      ],
+      "answer": "Um consumo diário conhecido de água."
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Seu povo foi engolido pela terra.",
+        "Seu povo foi tomado como por um ser poderoso.",
+        "Seu povo foi transformado em macacos.",
+        "Seu povo foi salvo em uma arca.",
+        "Seu povo foi afogado em uma enchente."
+      ],
+      "answer": "Seu povo foi tomado como por um ser poderoso."
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

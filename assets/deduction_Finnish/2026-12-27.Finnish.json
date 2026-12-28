@@ -1,0 +1,61 @@
+{
+  "title": "Sanansaattaja taivaan ja maan välillä",
+  "intro": "Olet pian tapaamassa hahmon, joka liikkuu näkymättömän maailman ja ihmisten maailman välillä kantaen sanoja, jotka muuttavat kansoja. Tämä sielu ei koskaan syö, ei koskaan nuku eikä koskaan väsy ylhäältä uskottuun tehtävään. Seuraa vihjeitä kaukaisimmista taivaista lähimpään ihmissydämeen ja selvitä, kuka puhuu ensimmäisessä persoonassa.",
+  "clues": [
+    "En ole ihminen enkä džinnien joukossa, mutta olen Allahin palvelija, joka on luotu valosta.",
+    "Seison enkelien joukossa kuuliaisuudessa, enkä koskaan riko käskyjä.",
+    "Laskeudun ilmestyksen mukana Allahin luvalla kenelle Allah haluaa",
+    "Minut mainittiin toisen enkelin rinnalla uskovien liittolaisena",
+    "Vahvistin viimeisen sanansaattajan sydäntä sille lähetetyllä ilmestyksellä",
+    "Toin Pyhän Hengen viimeisen sanansaattajan sydämeen, jotta hän olisi varoittajien joukossa"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Jibreel (Gabriel)",
+        "Mikail (Michael)",
+        "Malik, Tulen enkeli",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Jibreel (Gabriel)"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Opettamalla Babylonian kansalle magian",
+        "Ilmestyksen tuominen sanansaattajille",
+        "Tulen vartiointi",
+        "Meren halkaiseminen ylitystä varten",
+        "Heitetään suureen tuleen"
+      ],
+      "answer": "Ilmestyksen tuominen sanansaattajille"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Arkki",
+        "Henkilökunta",
+        "Pyhä Henki (Ruh al-Qudus)",
+        "Vaa'at",
+        "Tabletit"
+      ],
+      "answer": "Pyhä Henki (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Kivi halkesi ja vesi virtasi ulos",
+        "Lintu lähetettiin tuomaan kaukaisia ​​uutisia",
+        "Tuli tehtiin viileäksi ja rauhalliseksi",
+        "Ilmestys tavoitti sanansaattajan sydämen",
+        "Meri jakautui kahtia"
+      ],
+      "answer": "Ilmestys tavoitti sanansaattajan sydämen"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

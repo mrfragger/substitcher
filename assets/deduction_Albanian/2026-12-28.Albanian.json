@@ -1,0 +1,61 @@
+{
+  "title": "Shenja me një ditë të njohur pijeje",
+  "intro": "Do të takoni një figurë të dërguar si një shenjë e qartë për një popull që gdhendte shtëpi në gur. Këtij individi iu dha një vend i veçantë në jetën e tyre të përditshme, iu dha një paralajmërim për t'i lënë të paprekur dhe një akt i vetëm dëmi vuri në lëvizje një pasojë të shpejtë dhe të fuqishme. Dëgjoni me kujdes zërin që flet në vetën e parë dhe gjurmoni shenjat nga e dhëna e parë e paqartë deri te detaji që nuk i përket askujt tjetër.",
+  "clues": [
+    "Unë u dërgova si një shenjë e qartë për një popull që gdhendte shtëpi nga malet.",
+    "Më lanë të lëvizja midis tyre dhe ata u paralajmëruan të mos më preknin me ndonjë të keqe.",
+    "Pija ime dhe pija e tyre ndaheshin me radhë, secila pije në një ditë të caktuar.",
+    "Ata e thirrën shokun e tyre dhe ai shok më mori dhe më preu në kofshë.",
+    "Pasi u lëndova, popullin tim e goditi një krizë dhe ata u paralajmëruan para se të vinte.",
+    "Kapja që u ra mbi ta u përshkrua si kapja e një të forti, pasi paralajmërimi për pijen time ishte dhënë tashmë."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kush jam unë?",
+      "options": [
+        "Pupëza e Sulejmanit",
+        "Qeni i Njerëzve të Shpellës",
+        "Deveja e Salihut",
+        "Peshku që gëlltiti Junusin",
+        "Dashi i shpenguar për Ibrahimin"
+      ],
+      "answer": "Deveja e Salihut"
+    },
+    "trial": {
+      "label": "Provë/Ngjarje",
+      "options": [
+        "Duke u hedhur në një pus",
+        "Duke fjetur në një shpellë për vite me radhë",
+        "Të qenit i penguar nga njerëzit",
+        "Të gëlltitur nga një peshk i madh",
+        "Duke u hedhur në zjarr"
+      ],
+      "answer": "Të qenit i penguar nga njerëzit"
+    },
+    "location": {
+      "label": "Elementi kyç",
+      "options": [
+        "Një pije e njohur ditore nga uji",
+        "Një pus në Egjipt",
+        "Një gropë djegëse",
+        "Barku i një peshku",
+        "Një shpellë"
+      ],
+      "answer": "Një pije e njohur ditore nga uji"
+    },
+    "outcome": {
+      "label": "Rezultati",
+      "options": [
+        "Njerëzit e saj u gëlltitën nga toka",
+        "Njerëzit e saj u kapën si nga një njeri i fuqishëm",
+        "Njerëzit e saj u shndërruan në majmunë",
+        "Njerëzit e saj u shpëtuan në një arkë",
+        "Njerëzit e saj u mbytën në një përmbytje"
+      ],
+      "answer": "Njerëzit e saj u kapën si nga një njeri i fuqishëm"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

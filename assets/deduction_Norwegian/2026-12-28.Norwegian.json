@@ -1,0 +1,61 @@
+{
+  "title": "Skiltet med en kjent drikkedag",
+  "intro": "Du skal snart møte en skikkelse sendt som et klart tegn til et folk som hugget hjem i stein. Denne personen fikk en spesiell plass i hverdagen deres, en advarsel ble gitt om å la dem være uberørte, og en enkelt skadehandling satte i gang en rask og kraftig konsekvens. Lytt nøye til stemmen som snakker i første person, og spor tegnene fra den første vage ledetråden til detaljen som ikke tilhører noen andre.",
+  "clues": [
+    "Jeg ble sendt som et klart tegn til et folk som hugget hus ut av fjellene.",
+    "Jeg ble overlatt til å bevege meg blant dem, og de ble advart mot å røre meg med skade.",
+    "Min drink og deres drink ble delt etter tur, hver drink på en kjent dag.",
+    "De kalte på sin ledsager, og ledsageren tok tak i meg og satte hamstringen i meg.",
+    "Etter at jeg ble skadet, kom et angrep over mitt folk, og de ble advart før det kom.",
+    "Beslaget som rammet dem ble beskrevet som beslaget av et mektig, potent et, etter at advarselen om drinken min allerede var gitt."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Sulaimans hærfugl",
+        "Hunden til folket i hulen",
+        "Hunkamelen fra Salih",
+        "Fisken som svelget Yunus",
+        "Ramen ble løskjøpt for Ibrahim"
+      ],
+      "answer": "Hunkamelen fra Salih"
+    },
+    "trial": {
+      "label": "Prøve/arrangement",
+      "options": [
+        "Å bli kastet i en brønn",
+        "Sover i hule i årevis",
+        "Å bli hemmet av folket",
+        "Å bli slukt av en stor fisk",
+        "Å bli kastet i en ild"
+      ],
+      "answer": "Å bli hemmet av folket"
+    },
+    "location": {
+      "label": "Nøkkelelement",
+      "options": [
+        "En kjent dags drikke fra vannet",
+        "En brønn i Egypt",
+        "En brennende grop",
+        "Magen til en fisk",
+        "En hule"
+      ],
+      "answer": "En kjent dags drikke fra vannet"
+    },
+    "outcome": {
+      "label": "Utfall",
+      "options": [
+        "Folket ble slukt av jorden",
+        "Folket ble grepet som av en mektig en",
+        "Folket ble forvandlet til aper",
+        "Folket ble frelst i en ark",
+        "Folket druknet i en flom"
+      ],
+      "answer": "Folket ble grepet som av en mektig en"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

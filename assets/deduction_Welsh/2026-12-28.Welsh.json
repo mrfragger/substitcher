@@ -1,0 +1,61 @@
+{
+  "title": "Yr Arwydd gyda Diwrnod Hysbys o Yfed",
+  "intro": "Rydych chi ar fin cwrdd â ffigur a anfonwyd fel arwydd clir at bobl a gerfiodd gartrefi mewn carreg. Rhoddwyd lle arbennig i'r unigolyn hwn yn eu bywyd beunyddiol, rhoddwyd rhybudd i'w gadael heb eu cyffwrdd, ac fe gychwynnodd un weithred o niwed ganlyniad cyflym a phwerus. Gwrandewch yn ofalus ar y llais sy'n siarad yn y person cyntaf, ac olrheiniwch yr arwyddion o'r cliw amwys cyntaf i'r manylion nad ydynt yn perthyn i neb arall.",
+  "clues": [
+    "Cefais fy anfon fel arwydd clir at bobl a gerfiodd dai allan o'r mynyddoedd.",
+    "Cefais fy ngadael i symud yn eu plith, a chawsant eu rhybuddio i beidio â'm cyffwrdd â niwed.",
+    "Rhannwyd fy niod i a'u diod nhw yn eu tro, pob diod ar ddiwrnod hysbys.",
+    "Fe alwon nhw ar eu cydymaith, a chymerodd y cydymaith hwnnw fy nghariad a'm torri i lawr.",
+    "Ar ôl i mi gael fy niweidio, daeth trawiad ar fy mhobl, a chawsant eu rhybuddio cyn iddo ddod.",
+    "Disgrifiwyd yr atafaelu a ddaeth arnynt fel atafaelu un nerthol, grymus, ar ôl i'r rhybudd am fy niod gael ei roi eisoes."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Pwy ydw i?",
+      "options": [
+        "Hoopoe Sulaiman",
+        "Ci Pobl yr Ogof",
+        "Camel Benywaidd Salih",
+        "Y Pysgodyn a lyncodd Yunus",
+        "Yr Hwrdd a brynwyd dros Ibrahim"
+      ],
+      "answer": "Camel Benywaidd Salih"
+    },
+    "trial": {
+      "label": "Treial/Digwyddiad",
+      "options": [
+        "Cael eich taflu i mewn i ffynnon",
+        "Cysgu mewn ogof am flynyddoedd",
+        "Cael eich rhwystro gan y bobl",
+        "Cael eich llyncu gan bysgodyn mawr",
+        "Cael eich bwrw i dân"
+      ],
+      "answer": "Cael eich rhwystro gan y bobl"
+    },
+    "location": {
+      "label": "Elfen Allweddol",
+      "options": [
+        "Diod diwrnod hysbys o'r dŵr",
+        "Ffynnon yn yr Aifft",
+        "Pwll llosgi",
+        "Bol pysgodyn",
+        "Ogof"
+      ],
+      "answer": "Diod diwrnod hysbys o'r dŵr"
+    },
+    "outcome": {
+      "label": "Canlyniad",
+      "options": [
+        "Llyncwyd ei phobl gan y ddaear",
+        "Cipiwyd ei phobl fel pe baent gan un nerthol bwerus",
+        "Cafodd ei phobl eu troi'n fwncïod",
+        "Achubwyd ei phobl mewn arch",
+        "Boddwyd ei phobl mewn llifogydd"
+      ],
+      "answer": "Cipiwyd ei phobl fel pe baent gan un nerthol bwerus"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

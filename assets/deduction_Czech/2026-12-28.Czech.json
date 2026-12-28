@@ -1,0 +1,61 @@
+{
+  "title": "Cedule se známým dnem pití",
+  "intro": "Chystáte se setkat s postavou seslanou jako jasné znamení lidu, který vytesával domy do kamene. Této osobě bylo v jejich každodenním životě dáno zvláštní místo, bylo jí dáno varování, aby se jí nedotkla, a jediný čin ublížení spustil rychlý a silný následek. Pozorně naslouchejte hlasu, který mluví v první osobě, a sledujte znamení od první vágní stopy až k detailu, který nepatří nikomu jinému.",
+  "clues": [
+    "Byl jsem poslán jako jasné znamení lidu, který si vytesal domy v horách.",
+    "Mohl jsem se mezi nimi pohybovat a oni byli varováni, aby se mě nedotýkali.",
+    "Můj drink a jejich drink jsme si dělili postupně, každý drink v předem známý den.",
+    "Zavolali svého společníka a ten mě chytil a podřízl mi šlachy.",
+    "Poté, co mi bylo ublíženo, postihl můj lid záchvat a byli před ním varováni.",
+    "Záchvat, který je postihl, byl popsán jako záchvat mocného a potentního alkoholu, a to poté, co už byli varováni před mým pitím."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Dudek Sulajmána",
+        "Pes lidí z jeskyně",
+        "Velbloudice ze Sáliha",
+        "Ryba, která spolkla Yunuse",
+        "Beran vykoupil Ibrahima"
+      ],
+      "answer": "Velbloudice ze Sáliha"
+    },
+    "trial": {
+      "label": "Zkušební verze/událost",
+      "options": [
+        "Být vhozen do studny",
+        "Spaní v jeskyni po celé roky",
+        "Být ochromen lidmi",
+        "Být spolknut velkou rybou",
+        "Být uvržen do ohně"
+      ],
+      "answer": "Být ochromen lidmi"
+    },
+    "location": {
+      "label": "Klíčový prvek",
+      "options": [
+        "Známý denní nápoj z vody",
+        "Studna v Egyptě",
+        "Hořící jáma",
+        "Břicho ryby",
+        "Jeskyně"
+      ],
+      "answer": "Známý denní nápoj z vody"
+    },
+    "outcome": {
+      "label": "Výsledek",
+      "options": [
+        "Jeho obyvatele pohltila země",
+        "Jeho obyvatele uchvátil jako by ho uchvátil mocný a mocný",
+        "Jeho obyvatelé byli proměněni v opice",
+        "Jeho lidé byli zachráněni v arše",
+        "Jeho obyvatelé se utopili v povodni"
+      ],
+      "answer": "Jeho obyvatele uchvátil jako by ho uchvátil mocný a mocný"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

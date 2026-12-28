@@ -1,0 +1,61 @@
+{
+  "title": "Ikimenyetso kiri kumwe n'umunsi uzwi w'ikinyobwa",
+  "intro": "Ugiye guhura n'umuntu woherejwe nk'ikimenyetso gisobanutse ku bantu bashushanyije amazu mu mabuye. Uyu muntu yahawe umwanya wihariye mu buzima bwe bwa buri munsi, umuburo watanzwe kugira ngo abareke bakorerweho, maze igikorwa kimwe cyo kugirira nabi gitangira ingaruka zihuse kandi zikomeye. Tega amatwi witonze ijwi rivugira mu muntu wa mbere, kandi ukurikirane ibimenyetso uhereye ku kintu cya mbere kidasobanutse neza kugeza ku kintu kitari icy'undi muntu uwo ari we wese.",
+  "clues": [
+    "Natumwe nk'ikimenyetso gisobanutse ku bantu bacukura amazu mu misozi.",
+    "Nasigaye ngenda hagati yabo, kandi baburiwe kutangiriraho ikintu kibi.",
+    "Ikinyobwa cyanjye n'icyo banyoye byasangiwe, buri kinyobwa ku munsi uzwi.",
+    "Bahamagaye mugenzi wabo, maze uwo mugenzi aramufata aramwica.",
+    "Nyuma yo kungirira nabi, icyorezo cyaje ku bantu banjye, maze baburirwa mbere yuko kigera.",
+    "Indwara yabagezeho yasobanuwe ko ari ifatwa ry'umuntu ukomeye kandi ukomeye, nyuma y'uko umuburo w'icyo nnywa wari umaze gutangwa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndi nde?",
+      "options": [
+        "Impuguke ya Sulaiman",
+        "Imbwa y'abantu bo mu buvumo",
+        "Ingamiya y'Ingore ya Salih",
+        "Ifi yamize Yunus",
+        "Imfizi y'intama yacunguwe kubera Ibrahim"
+      ],
+      "answer": "Ingamiya y'Ingore ya Salih"
+    },
+    "trial": {
+      "label": "Igeragezwa/Ikibazo",
+      "options": [
+        "Gutabwa mu iriba",
+        "Kurara mu buvumo imyaka myinshi",
+        "Gucibwa intege n'abantu",
+        "Kumirwa n'ifi nini",
+        "Gutabwa mu muriro"
+      ],
+      "answer": "Gucibwa intege n'abantu"
+    },
+    "location": {
+      "label": "Ikintu cy'ingenzi",
+      "options": [
+        "Ikinyobwa cy'amazi kizwi ku munsi",
+        "Iriba ryo mu Misiri",
+        "Icyobo gishya",
+        "Inda y'ifi",
+        "Ubuvumo"
+      ],
+      "answer": "Ikinyobwa cy'amazi kizwi ku munsi"
+    },
+    "outcome": {
+      "label": "Ibisubizo",
+      "options": [
+        "Abaturage bayo bamizwe n'isi",
+        "Abaturage baho bafashwe nk'aho ari intwari ikomeye",
+        "Abaturage baho bahinduwe inkende",
+        "Abaturage bayo barokowe mu bwato",
+        "Abaturage bayo barohamye mu myuzure"
+      ],
+      "answer": "Abaturage baho bafashwe nk'aho ari intwari ikomeye"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "D'Schëld mat engem bekannten Dag vum Drénken",
+  "intro": "Dir wäert elo eng Figur begéinen, déi als kloert Zeechen un e Vollek geschéckt gouf, dat Haiser a Steen gemeesselt huet. Dës Persoun krut eng speziell Plaz a sengem Alldag, et gouf eng Warnung ginn, si onberéiert ze loossen, an en eenzegen Akt vu Schued huet eng séier a mächteg Konsequenz ausgeléist. Lauschtert gutt op d'Stëmm, déi an der éischter Persoun schwätzt, a verfollegt d'Zeeche vum éischte vage Hiwäis bis zum Detail, deen niemandem anere gehéiert.",
+  "clues": [
+    "Ech gouf als e kloert Zeechen un e Vollek geschéckt, dat Haiser aus de Bierger gehaucht huet.",
+    "Ech gouf tëscht hinne gelooss, an si goufe gewarnt, mech net ze schueden.",
+    "Mäin Gedrénks an hiert Gedrénks goufen ofwiesselnd gedeelt, all Gedrénks un engem bekannten Dag.",
+    "Si hunn hire Begleeder geruff, an dee Begleeder huet mech geholl a mech mat de Schinnen duerchernee bruecht.",
+    "Nodeems ech verletzt gouf, ass meng Leit iwwerfall ginn, an si goufe gewarnt, ier se koum.",
+    "D'Beschlagnahmung, déi si kruten, gouf als d'Beschlagnahmung vun engem mächtegen, staarken beschriwwen, nodeems d'Warnung iwwer mäi Gedrénks scho ginn gi war."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "Den Hoopoe vum Sulaiman",
+        "Den Hond vun de Leit vun der Höhl",
+        "D'Kamelfra vum Salih",
+        "De Fësch, deen de Yunus verschléckt huet",
+        "De Ram gouf fir den Ibrahim geléist"
+      ],
+      "answer": "D'Kamelfra vum Salih"
+    },
+    "trial": {
+      "label": "Prozess/Evenement",
+      "options": [
+        "An e Brunn gehäit ginn",
+        "Joer laang an enger Höhl schlofen",
+        "Vun de Leit behënnert ginn",
+        "Vun engem grousse Fësch verschléckt ginn",
+        "An e Feier gehäit ginn"
+      ],
+      "answer": "Vun de Leit behënnert ginn"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "E bekannten Dag säi Gedrénks aus dem Waasser",
+        "E Brunn an Ägypten",
+        "Eng brennend Gruef",
+        "De Bauch vun engem Fësch",
+        "Eng Höhl"
+      ],
+      "answer": "E bekannten Dag säi Gedrénks aus dem Waasser"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Seng Leit goufe vun der Äerd verschléckt",
+        "Seng Leit goufe wéi vun engem mächtege gefaangen",
+        "Seng Leit goufen an Affen verwandelt",
+        "Seng Leit goufen an enger Ark gerett",
+        "Seng Leit sinn an enger Iwwerschwemmung erdronk"
+      ],
+      "answer": "Seng Leit goufe wéi vun engem mächtege gefaangen"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

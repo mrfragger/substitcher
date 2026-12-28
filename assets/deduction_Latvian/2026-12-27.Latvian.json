@@ -1,0 +1,61 @@
+{
+  "title": "Vēstnesis starp debesīm un zemi",
+  "intro": "Jūs tūlīt satiksiet figūru, kas pārvietojas starp neredzamo pasauli un cilvēku pasauli, nesot vārdus, kas maina tautas. Šī dvēsele nekad neēd, nekad neguļ un nekad nenogurst no misijas, kas tai uzticēta no augšas. Sekojiet norādēm no vistālākajām debesīm līdz tuvākajai cilvēka sirdij un atklājiet, kurš runā pirmajā personā.",
+  "clues": [
+    "Es neesmu cilvēks un neesmu starp džiniem, tomēr esmu Allāha kalps, radīts no gaismas",
+    "Es stāvu starp eņģeļiem paklausībā, nekad nepārkāpjot to, kas man ir pavēlēts",
+    "Es nolaižos ar atklāsmi ar Allāha atļauju, kam Allāhs to vēlas",
+    "Mani pieminēja līdzās citam eņģelim kā ticīgo sabiedroto.",
+    "Es stiprināju pēdējā vēstneša sirdi ar tai sūtīto atklāsmi",
+    "Es nolaidu Svēto Garu uz pēdējā vēstneša sirdi, lai viņš varētu būt starp brīdinātājiem"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Džibrīls (Gabriēls)",
+        "Mikails (Maikls)",
+        "Maliks, Uguns eņģelis",
+        "Maruts",
+        "Haruts"
+      ],
+      "answer": "Džibrīls (Gabriēls)"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Mācot maģiju Babilonas iedzīvotājiem",
+        "Atklāsmes nesšana vēstnešiem",
+        "Uguns sargāšana",
+        "Šķirt jūru šķērsošanai",
+        "Iemešana lielā ugunī"
+      ],
+      "answer": "Atklāsmes nesšana vēstnešiem"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Arka",
+        "Personāls",
+        "Svētais Gars (Ruh al-Qudus)",
+        "Svari",
+        "Tabletes"
+      ],
+      "answer": "Svētais Gars (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Akmens pāršķēlās un ūdens izšļācās",
+        "Putns tika nosūtīts ar tālu ziņu",
+        "Ugunsgrēks tika padarīts vēss un mierīgs",
+        "Atklāsme sasniedza vēstneša sirdi",
+        "Jūra tika sadalīta divās daļās"
+      ],
+      "answer": "Atklāsme sasniedza vēstneša sirdi"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

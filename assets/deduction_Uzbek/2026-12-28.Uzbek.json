@@ -1,0 +1,61 @@
+{
+  "title": "Ma'lum bir ichimlik kuni bilan belgi",
+  "intro": "Siz toshdan uy o'yib yuruvchi xalqqa aniq belgi sifatida yuborilgan shaxs bilan uchrashmoqchisiz. Bu shaxsga kundalik hayotida alohida o'rin berilgan, ularga tegmaslik haqida ogohlantirilgan va bitta zararli harakat tez va kuchli oqibatlarga olib kelgan. Birinchi shaxsda gapiradigan ovozni diqqat bilan tinglang va belgilarni birinchi noaniq ishoradan boshqa hech kimga tegishli bo'lmagan tafsilotgacha kuzatib boring.",
+  "clues": [
+    "Men tog'lardan uylar o'yib yasaydigan qavmga aniq mo''jiza sifatida yuborildim.",
+    "Men ularning orasida yurishim kerak edi va ularga menga zarar yetkazmaslik haqida ogohlantirish berildi.",
+    "Mening va ularning ichimligi navbat bilan bo'lishib olindi, har bir ichimlik ma'lum bir kunda bo'lib olindi.",
+    "Ular sherigini chaqirishdi va o'sha sherigim meni olib, sonimni kesib tashladi.",
+    "Menga zarar yetkazilganidan keyin, xalqimga tutqanoq tutdi va ular kelishidan oldin ogohlantirildi.",
+    "Mening ichimligim haqida ogohlantirish allaqachon berilganidan keyin, ularga kelgan tutqanoq kuchli, kuchli tutqanoq sifatida ta'riflandi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Sulaymonning Hupoei",
+        "G'or ahlining iti",
+        "Solihning urg'ochi tuyasi",
+        "Yunusni yutib yuborgan baliq",
+        "Qo'chqor Ibrohim uchun fidya berdi"
+      ],
+      "answer": "Solihning urg'ochi tuyasi"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Quduqqa tashlanmoqda",
+        "Yillar davomida g'orda uxlash",
+        "Odamlar tomonidan oyoq-qo'llari bilan qisilish",
+        "Katta baliq tomonidan yutib yuborilmoqda",
+        "Olovga tashlanmoqda"
+      ],
+      "answer": "Odamlar tomonidan oyoq-qo'llari bilan qisilish"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Suvdan ma'lum bir kunlik ichimlik",
+        "Misrdagi quduq",
+        "Yonayotgan chuqur",
+        "Baliqning qorni",
+        "G'or"
+      ],
+      "answer": "Suvdan ma'lum bir kunlik ichimlik"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Uning xalqi yer tomonidan yutib yuborildi",
+        "Uning aholisi qudratli zot tomonidan qo'lga olingandek edi",
+        "Uning odamlari maymunlarga aylantirildi",
+        "Uning aholisi kemada qutqarildi",
+        "Uning aholisi suv toshqinida cho'kib ketishdi"
+      ],
+      "answer": "Uning aholisi qudratli zot tomonidan qo'lga olingandek edi"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

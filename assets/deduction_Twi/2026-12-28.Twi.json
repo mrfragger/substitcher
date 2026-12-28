@@ -1,0 +1,61 @@
+{
+  "title": "Nsɛnkyerɛnne a Ɛwɔ Da a Wonim sɛ Wɔnom",
+  "intro": "Worebɛhyia onipa bi a wɔsomaa no sɛ sɛnkyerɛnne a ɛda adi pefee kyerɛɛ nkurɔfo bi a wodii aboɔ adwini afie. Wɔmaa saa onipa yi beae titiriw wɔ wɔn da biara da asetra mu, wɔde kɔkɔbɔ mae sɛ wonnyaw wɔn a wɔmfa wɔn nsa nka wɔn, na adeyɛ biako pɛ a wɔde bɛpira wɔn no de nea efi mu ba ntɛmntɛm na tumi wom sii hɔ. Tie ɛnne a ɛkasa wɔ onipa a odi kan no mu yiye, na hwehwɛ nsɛnkyerɛnne no mu fi nsɛnkyerɛnne a edi kan a emu nna hɔ no so kosi nsɛm a ɛnyɛ obi foforo de no so.",
+  "clues": [
+    "Wɔsomaa me sɛ sɛnkyerɛnne a emu da hɔ kyerɛɛ nkurɔfo bi a wodi adwini fi mmepɔw so.",
+    "Wogyaw me ma mitu kɔɔ wɔn mu, na wɔbɔɔ wɔn kɔkɔ sɛ wɔmmfa wɔn nsa nka me mpira.",
+    "Wɔkyekyɛɛ m’anom ne wɔn anonne no nnidiso nnidiso, na wɔnom biara da bi a wonim.",
+    "Wɔfrɛɛ wɔn hokafo no, na saa ɔhokafo no faa me na ɔde ne nsa bɔɔ me.",
+    "Bere a wopiraa me akyi no, akisikuru bi baa me nkurɔfo so, na wɔbɔɔ wɔn kɔkɔ ansa na ɛreba.",
+    "Wɔkaa akisikuru a ɛbaa wɔn so no ho asɛm sɛ akisikuru a ɛyɛ den na ɛyɛ den, bere a wɔde kɔkɔbɔ a ɛfa m’anomde ho ama dedaw akyi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Meyɛ Henanom?",
+      "options": [
+        "Sulaiman a ɔyɛ Hoopoe no",
+        "Ɔkraman a Ɔyɛ Nnipa a Wɔte Ɔbodan no mu",
+        "Salih-Yoma-bea no",
+        "Mpataa a ɔmenee Yunus no",
+        "Ɔkraman no gyee Ibrahim"
+      ],
+      "answer": "Salih-Yoma-bea no"
+    },
+    "trial": {
+      "label": "Sɔhwɛ/Asɛm a esii",
+      "options": [
+        "Wɔtow wɔn gu abura mu",
+        "Ɔbodan mu a wɔdae mfe pii",
+        "Nnipa no a wɔrebɔ no hamstrung",
+        "Mpataa kɛse bi a ɔbɛmene no",
+        "Wɔtow no gu ogya mu"
+      ],
+      "answer": "Nnipa no a wɔrebɔ no hamstrung"
+    },
+    "location": {
+      "label": "Ade Titiriw",
+      "options": [
+        "Da koro a wɔnom fi nsu no mu a wonim",
+        "Abura bi a ɛwɔ Misraim",
+        "Amoa a ɛrehyew",
+        "Mpataa yafunu",
+        "Ɔbodan bi"
+      ],
+      "answer": "Da koro a wɔnom fi nsu no mu a wonim"
+    },
+    "outcome": {
+      "label": "Nsunsuansoɔ",
+      "options": [
+        "Asase menee emu nkurɔfo",
+        "Wɔkyeree ne nkurɔfo te sɛ nea obi a ɔwɔ tumi kɛse na ɔkyeree wɔn",
+        "Wɔdanee emu nkurɔfo yɛɛ bonsu",
+        "Wogyee emu nkurɔfo nkwa wɔ adaka mu",
+        "Nsuyiri bi memee emu nkurɔfo"
+      ],
+      "answer": "Wɔkyeree ne nkurɔfo te sɛ nea obi a ɔwɔ tumi kɛse na ɔkyeree wɔn"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

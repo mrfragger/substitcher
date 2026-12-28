@@ -1,0 +1,61 @@
+{
+  "title": "O sinal cun día de bebida coñecido",
+  "intro": "Estás a piques de coñecer unha figura enviada como un sinal claro para un pobo que esculpía fogares en pedra. A este individuo déuselle un lugar especial na súa vida cotiá, déuselle unha advertencia para que non o tocase e un só acto de dano puxo en marcha unha consecuencia rápida e poderosa. Escoita atentamente a voz que fala en primeira persoa e segue os sinais desde a primeira pista vaga ata o detalle que non pertence a ninguén máis.",
+  "clues": [
+    "Fun enviado como un sinal claro para un pobo que esculpiu casas nas montañas.",
+    "Deixáronme moverme entre eles, e advertíronlles que non me fixesen dano.",
+    "A miña bebida e a deles compartíanse por quendas, cada bebida nun día coñecido.",
+    "Chamaron ao seu compañeiro, e ese compañeiro colleume e me cortou os xamóns.",
+    "Despois de que me fixeran dano, unha convulsión apoderouse do meu pobo, e foron avisados ​​antes de que chegase.",
+    "O ataque que lles aconteceu foi descrito como o ataque dun ser poderoso e potente, despois de que xa foran dados os avisos sobre a miña bebida."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quen son eu?",
+      "options": [
+        "A ububa de Sulaimán",
+        "O can da xente da cova",
+        "A cameloa de Salih",
+        "O peixe que tragou a Yunus",
+        "O carneiro rescatado por Ibrahim"
+      ],
+      "answer": "A cameloa de Salih"
+    },
+    "trial": {
+      "label": "Proba/Evento",
+      "options": [
+        "Ser lanzado a un pozo",
+        "Durmir nunha cova durante anos",
+        "Ser paralizado pola xente",
+        "Ser tragado por un gran peixe",
+        "Ser lanzado ao lume"
+      ],
+      "answer": "Ser paralizado pola xente"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "Unha bebida coñecida da auga nun día",
+        "Un pozo en Exipto",
+        "Un pozo ardente",
+        "A barriga dun peixe",
+        "Unha cova"
+      ],
+      "answer": "Unha bebida coñecida da auga nun día"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "A súa xente foi tragada pola terra",
+        "O seu pobo foi capturado coma se fose por alguén moi poderoso",
+        "A súa xente converteuse en monos",
+        "O seu pobo salvouse nunha arca",
+        "A súa xente afogouse nunha inundación"
+      ],
+      "answer": "O seu pobo foi capturado coma se fose por alguén moi poderoso"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

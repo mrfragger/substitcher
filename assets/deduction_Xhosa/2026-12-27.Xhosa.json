@@ -1,0 +1,61 @@
+{
+  "title": "Umthunywa phakathi kweZulu noMhlaba",
+  "intro": "Uza kudibana nomntu ohamba phakathi kwehlabathi elingabonakaliyo nehlabathi labantu, ephethe amazwi atshintsha iintlanga. Lo mphefumlo awudli, awulali, kwaye awukhathali ngumsebenzi ophathiswe wona ovela phezulu. Landela izikhokelo ezivela emazulwini akude ukuya entliziyweni yomntu ekufutshane, uze ufumane ukuba ngubani othetha njengomntu wokuqala.",
+  "clues": [
+    "Andingomntu kwaye andingomntu weejinni, kodwa ndingumkhonzi ka-Allah odalwe ngokukhanya",
+    "Ndimi phakathi kweengelosi ngokuthobela, andikaze ndiwuthobele umyalelo wam",
+    "Ndehla ndinesityhilelo ngemvume ka-Allah kulowo u-Allah athanda ukumthobela.",
+    "Ndikhankanyiwe kunye nenye ingelosi njengomlingane wabakholwayo",
+    "Ndomeleze intliziyo yesithunywa sokugqibela ngesityhilelo esithunyelwe phezu kwaso",
+    "Ndihlise uMoya oyiNgcwele entliziyweni yomthunywa wokugqibela, ukuze abe phakathi kwabalumkisi"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "UJibreel (uGabriel)",
+        "UMikail (uMichael)",
+        "UMalik, ingelosi yoMlilo",
+        "IMarut",
+        "UHarut"
+      ],
+      "answer": "UJibreel (uGabriel)"
+    },
+    "trial": {
+      "label": "Uvavanyo/Isiganeko",
+      "options": [
+        "Ukufundisa abantu baseBhabhiloni umlingo",
+        "Ukuzisa isityhilelo kubathunywa",
+        "Ukukhusela Umlilo",
+        "Ukwahlula ulwandle ukuze kunqunyulwe",
+        "Ukuphoswa emlilweni omkhulu"
+      ],
+      "answer": "Ukuzisa isityhilelo kubathunywa"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "Ityeya",
+        "Abasebenzi",
+        "UMoya oyiNgcwele (uRuh al-Qudus)",
+        "Izikali",
+        "Iipilisi"
+      ],
+      "answer": "UMoya oyiNgcwele (uRuh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "Ilitye laqhekeka kwaza kwaphuma amanzi",
+        "Intaka ithunyelwe ithwele iindaba ezikude",
+        "Umlilo wenziwe waphola kwaye waba noxolo",
+        "ISityhilelo safikelela entliziyweni yomthunywa",
+        "Ulwandle lwahlulwahlulwa kubini"
+      ],
+      "answer": "ISityhilelo safikelela entliziyweni yomthunywa"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

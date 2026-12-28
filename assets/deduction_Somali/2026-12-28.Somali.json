@@ -1,0 +1,61 @@
+{
+  "title": "Calaamadda oo leh Maalin Cabitaan oo La Yaqaano",
+  "intro": "Waxaad la kulmi doontaa qof loo diray calaamad cad oo loo diray dad guryo dhagax ku xardhay. Qofkan waxaa la siiyay meel gaar ah nolol maalmeedkiisa, digniin ayaa la siiyay in aan la taaban, fal xun oo keliya ayaa horseeday cawaaqib degdeg ah oo xoog leh. Si taxaddar leh u dhegayso codka ku hadlaya qofka koowaad, oo raad raac calaamadaha laga bilaabo tilmaanta ugu horreysa ee aan caddayn ilaa faahfaahinta aan cid kale lahayn.",
+  "clues": [
+    "Waxaa la ii soo diray calaamad cad oo aan u diray dad guryo ka qoday buuraha.",
+    "Waxaa la ii daayay inaan dhex socdo, waxaana la iga digay inaysan waxyeello ii geysan.",
+    "Cabbitaankeyga iyo cabitaankoodaba waa la wadaagay, cabitaan kastana maalin la yaqaan ayaa la wadaagay.",
+    "Waxay waceen saaxiibkood, saaxiibkiina wuu i qabtay oo i dilay.",
+    "Ka dib markii aan waxyeelloobay, waxaa dadkayga ku dhacay suuxdin, waxaana loo digay ka hor inta uusan imaan.",
+    "Qabsashada ku timid waxaa lagu tilmaamay qabsashada mid xoog badan oo awood leh, ka dib markii digniin ku saabsan cabitaankayga hore loo bixiyay."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Hoopoe-gii Sulaymaan",
+        "Eyga Dadka Godka",
+        "Hashii Saalix",
+        "Kalluunkii liqay Yunus.",
+        "Raggii ayaa loo madaxfurtay Ibraahim"
+      ],
+      "answer": "Hashii Saalix"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "Ceel lagu tuurayo",
+        "Sannado badan ayaan god ku seexanayay",
+        "In dadku ay jilba joogsadaan",
+        "Kalluun weyn oo liqaya",
+        "In dab lagu tuuro"
+      ],
+      "answer": "In dadku ay jilba joogsadaan"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Cabitaan maalin la yaqaan oo laga helay biyaha",
+        "Ceel ku yaal Masar",
+        "God gubanaya",
+        "Caloosha kalluunka",
+        "God"
+      ],
+      "answer": "Cabitaan maalin la yaqaan oo laga helay biyaha"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Dadkeeda waxaa liqay dhulku",
+        "Dadkeeda waxaa qabsaday sidii mid xoog badan oo xoog badan",
+        "Dadkeeda waxaa loo rogay daanyeero",
+        "Dadkeeda waxaa lagu badbaadiyay doon",
+        "Dadkeeda waxaa ku qaraqmay daad"
+      ],
+      "answer": "Dadkeeda waxaa qabsaday sidii mid xoog badan oo xoog badan"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

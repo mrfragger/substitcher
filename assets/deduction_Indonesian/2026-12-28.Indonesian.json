@@ -1,0 +1,61 @@
+{
+  "title": "Papan Tanda dengan Hari Minum yang Sudah Diketahui",
+  "intro": "Anda akan bertemu dengan sosok yang dikirim sebagai pertanda jelas bagi orang-orang yang mengukir rumah di batu. Individu ini diberi tempat khusus dalam kehidupan sehari-hari mereka, peringatan diberikan untuk tidak mengganggunya, dan satu tindakan jahat saja akan memicu konsekuensi yang cepat dan dahsyat. Dengarkan baik-baik suara yang berbicara dalam sudut pandang orang pertama, dan telusuri tanda-tanda dari petunjuk samar pertama hingga detail yang hanya diketahui oleh Anda.",
+  "clues": [
+    "Aku diutus sebagai pertanda yang jelas bagi suatu bangsa yang mengukir rumah-rumah dari pegunungan.",
+    "Aku dibiarkan bergerak di antara mereka, dan mereka diperingatkan untuk tidak menyakitiku.",
+    "Minuman saya dan minuman mereka dibagi secara bergantian, masing-masing minuman pada hari yang telah ditentukan.",
+    "Mereka memanggil teman mereka, dan teman itu menangkap dan mengikat kaki saya.",
+    "Setelah aku terluka, serangan datang menimpa kaumku, dan mereka telah diperingatkan sebelum itu terjadi.",
+    "Serangan yang menimpa mereka digambarkan sebagai serangan yang dahsyat dan kuat, setelah peringatan tentang minuman saya telah diberikan sebelumnya."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Siapakah Saya?",
+      "options": [
+        "Burung Huy Sulaiman",
+        "Anjing dari Penghuni Gua",
+        "Unta Betina Milik Salih",
+        "Ikan yang menelan Yunus",
+        "Domba jantan menebus Ibrahim"
+      ],
+      "answer": "Unta Betina Milik Salih"
+    },
+    "trial": {
+      "label": "Percobaan/Acara",
+      "options": [
+        "Dilempar ke dalam sumur",
+        "Tidur di dalam gua selama bertahun-tahun",
+        "Terhambat oleh orang-orang",
+        "Ditelan oleh ikan besar",
+        "Dilemparkan ke dalam api"
+      ],
+      "answer": "Terhambat oleh orang-orang"
+    },
+    "location": {
+      "label": "Elemen Kunci",
+      "options": [
+        "Jumlah air yang cukup untuk minum selama sehari.",
+        "Sebuah sumur di Mesir",
+        "Lubang yang terbakar",
+        "Perut ikan",
+        "Sebuah gua"
+      ],
+      "answer": "Jumlah air yang cukup untuk minum selama sehari."
+    },
+    "outcome": {
+      "label": "Hasil",
+      "options": [
+        "Penduduknya ditelan oleh bumi.",
+        "Rakyatnya dirasuki seolah-olah oleh kekuatan yang sangat dahsyat.",
+        "Penduduknya diubah menjadi monyet.",
+        "Penduduknya diselamatkan di dalam bahtera.",
+        "Penduduknya tenggelam dalam banjir."
+      ],
+      "answer": "Rakyatnya dirasuki seolah-olah oleh kekuatan yang sangat dahsyat."
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

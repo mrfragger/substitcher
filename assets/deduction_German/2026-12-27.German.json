@@ -1,0 +1,61 @@
+{
+  "title": "Der Bote zwischen Himmel und Erde",
+  "intro": "Du wirst nun einer Gestalt begegnen, die zwischen der unsichtbaren Welt und der Welt der Menschen wandelt und Worte überbringt, die Nationen verändern. Diese Seele isst nie, schläft nie und wird ihrer von oben anvertrauten Mission nie müde. Folge den Spuren vom fernsten Himmel bis ins nächste menschliche Herz und entdecke, wer in der Ich-Form spricht.",
+  "clues": [
+    "Ich bin weder Mensch noch gehöre ich zu den Dschinn, doch ich bin ein Diener Allahs, erschaffen aus Licht.",
+    "Ich stehe unter den Engeln im Gehorsam und widersetze mich niemals dem, was mir geboten wird.",
+    "Ich steige herab mit Offenbarung, mit der Erlaubnis Allahs, wem Allah will.",
+    "Ich wurde zusammen mit einem anderen Engel als Verbündeter der Gläubigen erwähnt.",
+    "Ich stärkte das Herz des letzten Boten mit der ihm herabgesandten Offenbarung.",
+    "Ich habe den Heiligen Geist auf das Herz des letzten Boten herabgesandt, damit er zu den Warnern gehöre."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Jibreel (Gabriel)",
+        "Mikail (Michael)",
+        "Malik, der Engel des Feuers",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Jibreel (Gabriel)"
+    },
+    "trial": {
+      "label": "Prozess/Veranstaltung",
+      "options": [
+        "Den Menschen von Babylon Magie lehren",
+        "Die Offenbarung den Boten überbringen",
+        "Das Feuer bewachen",
+        "Das Meer teilen für eine Überfahrt",
+        "In ein großes Feuer geworfen werden"
+      ],
+      "answer": "Die Offenbarung den Boten überbringen"
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Die Arche",
+        "Die Mitarbeiter",
+        "Der Heilige Geist (Ruh al-Qudus)",
+        "Die Waage",
+        "Die Tabletten"
+      ],
+      "answer": "Der Heilige Geist (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Ein Stein spaltete sich und Wasser sprudelte hervor",
+        "Ein Vogel wurde ausgesandt, um Nachrichten aus der Ferne zu überbringen.",
+        "Das Feuer war abgekühlt und friedlich.",
+        "Die Offenbarung erreichte das Herz des Boten.",
+        "Das Meer teilte sich in zwei"
+      ],
+      "answer": "Die Offenbarung erreichte das Herz des Boten."
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

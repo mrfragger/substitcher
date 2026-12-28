@@ -1,0 +1,61 @@
+{
+  "title": "Znak s poznatim danom pića",
+  "intro": "Uskoro ćete susresti lik poslan kao jasan znak narodu koji je klesao domove u kamenu. Toj je osobi dano posebno mjesto u njihovom svakodnevnom životu, upozoreno je da ih se ostavi netaknutima, a jedan jedini čin štete pokrenuo je brzu i snažnu posljedicu. Pažljivo slušajte glas koji govori u prvom licu i pratite znakove od prvog nejasnog traga do detalja koji ne pripada nikome drugome.",
+  "clues": [
+    "Poslan sam kao jasan znak narodu koji je klesao kuće u planinama.",
+    "Ostavljen sam da se krećem među njima, a oni su upozoreni da me ne diraju naudi.",
+    "Moje i njihovo piće dijelili su se redom, svako piće na poznati dan.",
+    "Pozvali su svog pratitelja, a taj me pratitelj zgrabio i prerezao.",
+    "Nakon što sam bio ozlijeđen, moj narod je pogodio napad, a bili su upozoreni prije nego što je došao.",
+    "Napadaj koji ih je zadesio opisan je kao napadaj moćnog, potentnog pića, nakon što je upozorenje o mom piću već bilo dano."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tko sam ja?",
+      "options": [
+        "Sulejmanov pupavac",
+        "Pas ljudi iz pećine",
+        "Salihova deva",
+        "Riba koja je progutala Yunusa",
+        "Ram je otkupio Ibrahima"
+      ],
+      "answer": "Salihova deva"
+    },
+    "trial": {
+      "label": "Suđenje/Događaj",
+      "options": [
+        "Bacanje u bunar",
+        "Spavanje u pećini godinama",
+        "Biti sputan od strane ljudi",
+        "Biti progutan od strane velike ribe",
+        "Biti bačen u vatru"
+      ],
+      "answer": "Biti sputan od strane ljudi"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Poznati dnevni napitak iz vode",
+        "Bunar u Egiptu",
+        "Goruća jama",
+        "Trbuh ribe",
+        "Špilja"
+      ],
+      "answer": "Poznati dnevni napitak iz vode"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Njegove ljude je progutala zemlja",
+        "Njegove ljude je zauzeo kao da ih je zauzeo neki moćni i moćni",
+        "Njegovi ljudi su pretvoreni u majmune",
+        "Njegovi su ljudi spašeni u arci",
+        "Njegovi su se stanovnici utopili u poplavi"
+      ],
+      "answer": "Njegove ljude je zauzeo kao da ih je zauzeo neki moćni i moćni"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

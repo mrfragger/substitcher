@@ -1,0 +1,61 @@
+{
+  "title": "Le panneau indiquant un jour de fête connu",
+  "intro": "Vous êtes sur le point de rencontrer une figure envoyée comme un signe clair à un peuple qui a bâti ses maisons dans la pierre. Cet individu occupait une place particulière dans leur quotidien ; un avertissement leur a été donné de ne pas le toucher, et le moindre acte malveillant a déclenché des conséquences rapides et terribles. Écoutez attentivement la voix qui parle à la première personne et suivez la trace des signes, du premier indice vague jusqu'au détail qui n'appartient à personne d'autre.",
+  "clues": [
+    "J'ai été envoyé comme un signe évident à un peuple qui creusait des maisons dans les montagnes.",
+    "On m'a laissé me déplacer parmi eux, et on les a avertis de ne pas me toucher de manière malveillante.",
+    "Nous avons partagé notre verre tour à tour, chacun à une date précise.",
+    "Ils appelèrent leur compagnon, et celui-ci me prit et me mutila.",
+    "Après que j'ai été blessé, une crise s'est abattue sur mon peuple, et ils en avaient été avertis auparavant.",
+    "La crise qui les frappa fut décrite comme une crise terrible et violente, après que l'avertissement concernant ma boisson eut déjà été donné."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "La huppe de Sulaiman",
+        "Le chien du peuple de la caverne",
+        "La chamelle de Salih",
+        "Le poisson qui a avalé Yunus",
+        "Le bélier racheté pour Ibrahim"
+      ],
+      "answer": "La chamelle de Salih"
+    },
+    "trial": {
+      "label": "Essai/Événement",
+      "options": [
+        "Être jeté dans un puits",
+        "Dormir dans une grotte pendant des années",
+        "Être entravé par le peuple",
+        "Être avalé par un grand poisson",
+        "Être jeté dans le feu"
+      ],
+      "answer": "Être entravé par le peuple"
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "Une consommation d'eau journalière connue",
+        "Un puits en Égypte",
+        "Un foyer",
+        "Le ventre d'un poisson",
+        "Une grotte"
+      ],
+      "answer": "Une consommation d'eau journalière connue"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "Ses habitants furent engloutis par la terre",
+        "Son peuple fut saisi comme par un être tout-puissant.",
+        "Ses habitants furent transformés en singes.",
+        "Son peuple fut sauvé dans une arche",
+        "Ses habitants ont péri noyés lors d'une inondation."
+      ],
+      "answer": "Son peuple fut saisi comme par un être tout-puissant."
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

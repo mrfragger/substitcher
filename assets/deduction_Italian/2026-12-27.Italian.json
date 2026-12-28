@@ -1,0 +1,61 @@
+{
+  "title": "Il messaggero tra il Cielo e la Terra",
+  "intro": "Stai per incontrare una figura che si muove tra il mondo invisibile e quello degli uomini, portando parole capaci di cambiare le nazioni. Quest'anima non mangia, non dorme e non si stanca mai di una missione affidatale dall'alto. Segui gli indizi dai cieli più lontani fino al cuore umano più vicino e scopri chi parla in prima persona.",
+  "clues": [
+    "Non sono umano e non sono tra i jinn, eppure sono un servo di Allah creato dalla luce",
+    "Io sto tra gli angeli in obbedienza, senza mai disobbedire a ciò che mi è stato comandato",
+    "Discendo con rivelazione con il permesso di Allah a chi Allah vuole",
+    "Sono stato menzionato insieme a un altro angelo come alleato dei credenti",
+    "Ho rafforzato il cuore dell'ultimo messaggero con la rivelazione fatta scendere su di lui",
+    "Ho fatto discendere lo Spirito Santo sul cuore dell'ultimo messaggero, affinché fosse tra gli ammonitori"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "Jibreel (Gabriele)",
+        "Mikail (Michael)",
+        "Malik, l'angelo del fuoco",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Jibreel (Gabriele)"
+    },
+    "trial": {
+      "label": "Prova/Evento",
+      "options": [
+        "Insegnare la magia al popolo di Babilonia",
+        "Portare la rivelazione fino ai messaggeri",
+        "Custodire il fuoco",
+        "Dividere il mare per un attraversamento",
+        "Essere gettato in un grande fuoco"
+      ],
+      "answer": "Portare la rivelazione fino ai messaggeri"
+    },
+    "location": {
+      "label": "Elemento chiave",
+      "options": [
+        "L'Arca",
+        "Lo staff",
+        "Lo Spirito Santo (Ruh al-Qudus)",
+        "La Bilancia",
+        "Le Compresse"
+      ],
+      "answer": "Lo Spirito Santo (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Risultato",
+      "options": [
+        "Una pietra si spaccò e ne sgorgò acqua.",
+        "Un uccello è stato inviato con notizie da lontano",
+        "Il fuoco si è raffreddato ed è diventato tranquillo",
+        "La rivelazione raggiunse il cuore del messaggero",
+        "Il mare si divise in due"
+      ],
+      "answer": "La rivelazione raggiunse il cuore del messaggero"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

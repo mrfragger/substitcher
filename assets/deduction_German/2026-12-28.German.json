@@ -1,0 +1,61 @@
+{
+  "title": "Das Schild mit dem bekannten Trinktag",
+  "intro": "Sie werden nun einer Gestalt begegnen, die einem Volk, das Häuser aus Stein meißelte, als deutliches Zeichen gesandt wurde. Dieser Person wurde ein besonderer Platz in ihrem Alltag eingeräumt, sie wurde gewarnt, sie in Ruhe zu lassen, und eine einzige schädigende Handlung löste eine rasche und gewaltige Konsequenz aus. Lauschen Sie aufmerksam der Ich-Erzählung und verfolgen Sie die Zeichen vom ersten vagen Hinweis bis zum Detail, das nur Ihnen bekannt ist.",
+  "clues": [
+    "Ich wurde als deutliches Zeichen an ein Volk gesandt, das seine Häuser aus den Bergen herausarbeitete.",
+    "Ich durfte mich unter ihnen bewegen, und sie wurden gewarnt, mir nichts anzutun.",
+    "Mein Getränk und ihr Getränk wurden abwechselnd geteilt, jedes Getränk an einem festgelegten Tag.",
+    "Sie riefen ihren Begleiter, und dieser Begleiter nahm mich und fesselte mir die Sehnen.",
+    "Nachdem mir Leid zugefügt worden war, ereilte mein Volk eine Seuche; sie waren aber vorher gewarnt worden.",
+    "Der Anfall, der sie ereilte, wurde als der Anfall eines mächtigen, starken Wesens beschrieben, nachdem bereits vor meinem Getränk gewarnt worden war."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Der Wiedehopf von Sulaiman",
+        "Der Hund der Höhlenmenschen",
+        "Die Kamelstute von Salih",
+        "Der Fisch, der Yunus verschluckte",
+        "Der Widder wurde für Ibrahim freigekauft"
+      ],
+      "answer": "Die Kamelstute von Salih"
+    },
+    "trial": {
+      "label": "Prozess/Veranstaltung",
+      "options": [
+        "In einen Brunnen geworfen werden",
+        "Jahrelang in einer Höhle geschlafen",
+        "Von den Menschen gelähmt werden",
+        "Von einem großen Fisch verschluckt werden",
+        "Ins Feuer geworfen werden"
+      ],
+      "answer": "Von den Menschen gelähmt werden"
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Ein bekannter Tagesbedarf an Wasser",
+        "Ein Brunnen in Ägypten",
+        "Eine brennende Grube",
+        "Der Bauch eines Fisches",
+        "Eine Höhle"
+      ],
+      "answer": "Ein bekannter Tagesbedarf an Wasser"
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Seine Bewohner wurden von der Erde verschlungen",
+        "Seine Bewohner wurden von einem mächtigen und starken Wesen ergriffen",
+        "Seine Bewohner wurden in Affen verwandelt.",
+        "Ihre Bewohner wurden in einer Arche gerettet.",
+        "Seine Bewohner ertranken in einer Flut."
+      ],
+      "answer": "Seine Bewohner wurden von einem mächtigen und starken Wesen ergriffen"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

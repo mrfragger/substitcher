@@ -1,0 +1,61 @@
+{
+  "title": "Glasnik između Neba i Zemlje",
+  "intro": "Uskoro ćete upoznati lik koji se kreće između nevidljivog svijeta i svijeta ljudi, noseći riječi koje mijenjaju nacije. Ova duša nikad ne jede, nikad ne spava i nikad se ne umara od misije povjerene odozgo. Slijedite tragove od najudaljenijih nebesa do najbližeg ljudskog srca i otkrijte tko govori u prvom licu.",
+  "clues": [
+    "Nisam čovjek i nisam među džinima, a ipak sam Allahov rob stvoren od svjetlosti.",
+    "Stojim među anđelima u poslušnosti, nikada ne kršeći ono što mi je naređeno",
+    "Silazim s objavom, s dozvolom Allaha, kome Allah hoće.",
+    "Spomenut sam uz drugog anđela kao saveznik vjernika",
+    "Ojačao sam srce posljednjeg poslanika objavom koja mu je poslana",
+    "Doveo sam Duha Svetoga na srce posljednjeg glasnika, da bi mogao biti među opominiteljima"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tko sam ja?",
+      "options": [
+        "Džibril (Gabriel)",
+        "Mikail (Michael)",
+        "Malik, anđeo Vatre",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Džibril (Gabriel)"
+    },
+    "trial": {
+      "label": "Suđenje/Događaj",
+      "options": [
+        "Podučavanje magije stanovnicima Babilona",
+        "Donošenje objave glasnicima",
+        "Čuvanje vatre",
+        "Razdvajanje mora za prijelaz",
+        "Biti bačen u veliku vatru"
+      ],
+      "answer": "Donošenje objave glasnicima"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Kovčeg",
+        "Osoblje",
+        "Sveti Duh (Ruh al-Qudus)",
+        "Vage",
+        "Tablete"
+      ],
+      "answer": "Sveti Duh (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Kamen se rascijepio i voda je potekla",
+        "Ptica je poslana noseći daleke vijesti",
+        "Vatra je bila hladna i mirna",
+        "Objava je doprla do srca glasnika",
+        "More se razdvojilo na dvoje"
+      ],
+      "answer": "Objava je doprla do srca glasnika"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

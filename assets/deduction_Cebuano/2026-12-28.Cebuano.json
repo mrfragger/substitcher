@@ -1,0 +1,61 @@
+{
+  "title": "Ang Timaan nga adunay Nailhan nga Adlaw sa Pag-inom",
+  "intro": "Hapit na nimo mahimamat ang usa ka tawo nga gipadala isip usa ka klaro nga timaan sa mga tawo nga nagkulit og mga balay sa bato. Kini nga indibidwal gihatagan og espesyal nga lugar sa ilang adlaw-adlaw nga kinabuhi, usa ka pasidaan ang gihatag aron dili sila matandog, ug ang usa ka buhat sa kadaot nagsugod sa usa ka paspas ug kusgan nga sangputanan. Paminaw pag-ayo sa tingog nga nagsulti sa unang persona, ug sunda ang mga timaan gikan sa unang dili klaro nga timaan ngadto sa detalye nga wala nay lain.",
+  "clues": [
+    "Gipadala ako isip usa ka tin-aw nga timaan ngadto sa katawhan nga nagkulit ug mga balay gikan sa mga bukid.",
+    "Gibilin ako nga maglihok taliwala kanila, ug gipasidan-an sila nga dili ako hikapon nga may kadaot.",
+    "Ang akong ilimnon ug ang ilang ilimnon gipaambit nga magpuli-puli, matag ilimnon sa usa ka gitakdang adlaw.",
+    "Gitawag nila ang ilang kauban, ug gikuha ug gipiangan ako sa maong kauban.",
+    "Human ako madaot, usa ka atake sa kasingkasing ang miabot sa akong katawhan, ug sila gipasidan-an na sa wala pa kini moabot.",
+    "Ang pag-atake nga midangat kanila gihulagway nga pag-atake sa usa ka gamhanan ug kusgan nga pag-atake, human nahatag na ang pasidaan bahin sa akong ilimnon."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kinsa Ako?",
+      "options": [
+        "Ang Hoopoe ni Sulaiman",
+        "Ang Iro sa mga Tawo sa Langob",
+        "Ang Kamelyo nga Babaye ni Salih",
+        "Ang Isda nga Milamoy kang Yunus",
+        "Ang Karnero nga gilukat alang kang Ibrahim"
+      ],
+      "answer": "Ang Kamelyo nga Babaye ni Salih"
+    },
+    "trial": {
+      "label": "Pagsulay/Hingpit",
+      "options": [
+        "Gilabay sa atabay",
+        "Natulog sa usa ka langob sulod sa mga katuigan",
+        "Gipiit sa mga tawo",
+        "Gitulon sa usa ka dakong isda",
+        "Gilabay ngadto sa kalayo"
+      ],
+      "answer": "Gipiit sa mga tawo"
+    },
+    "location": {
+      "label": "Pangunang Elemento",
+      "options": [
+        "Usa ka nailhan nga ilimnon gikan sa tubig sa usa ka adlaw",
+        "Usa ka atabay sa Ehipto",
+        "Usa ka nagdilaab nga lungag",
+        "Ang tiyan sa isda",
+        "Usa ka langob"
+      ],
+      "answer": "Usa ka nailhan nga ilimnon gikan sa tubig sa usa ka adlaw"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Ang iyang katawhan gilamoy sa yuta",
+        "Ang iyang katawhan gidakop nga daw usa ka gamhanang tawo",
+        "Ang mga tawo niini nahimo nga mga unggoy",
+        "Ang mga tawo niini naluwas sa usa ka arka",
+        "Ang mga tawo niini nalumos sa baha"
+      ],
+      "answer": "Ang iyang katawhan gidakop nga daw usa ka gamhanang tawo"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

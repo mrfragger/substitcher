@@ -1,0 +1,61 @@
+{
+  "title": "Elembo oyo ezali na Mokolo oyo eyebani mpo na komɛla",
+  "intro": "Ozali pene ya kokutana na elilingi moko oyo batindaki lokola elembo ya polele epai ya bato oyo bazalaki koyema bandako na mabanga. Moto yango apesamaki esika moko ya ntina mingi na bomoi na ye ya mokolo na mokolo, likebisi epesamaki mpo na kotika bango kozanga kosimbama, mpe mosala moko ya mabe ebandaki kosala mbano ya mbangu mpe ya nguya. Yoká malamu mongongo oyo elobaka na moto ya liboso, mpe landá bilembo yango banda na elembo ya liboso oyo ezali polele te tii na makambo mikemike oyo ezali ya moto mosusu te.",
+  "clues": [
+    "Batindaki ngai lokola elembo ya polele epai ya bato oyo bazalaki koyema bandako na bangomba.",
+    "Natikalaki mpo na kotambola na kati na bango, mpe bakebisaki bango ete básimba ngai mabe te.",
+    "Masanga na ngai mpe masanga na bango ekabolamaki na ngala, masanga moko na moko na mokolo eyebani.",
+    "Babengaki moninga na bango, mpe moninga wana azwaki mpe akataki ngai na makolo.",
+    "Nsima ya kosala ngai mabe, bokangami eyaki likolo ya bato na ngai, mpe bakebisamaki liboso ete eya.",
+    "Bokangami oyo eyaki likolo na bango elimbolamaki lokola bokangami ya moko ya nguya, ya nguya, nsima ya likebisi na ntina ya masanga na ngai esilaki kopesama."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nazali Nani?",
+      "options": [
+        "Ba Hoopoe ya Sulaiman",
+        "Mbwa ya Bato ya Libulu",
+        "Kamela-mwasi ya Salih",
+        "Mbisi oyo emelaki Yunus",
+        "Mwa-Mbali asikolaki mpo na Ibrahim"
+      ],
+      "answer": "Kamela-mwasi ya Salih"
+    },
+    "trial": {
+      "label": "Momekano/Evenement",
+      "options": [
+        "Kobwakama na libulu ya mai",
+        "Kolala na kati ya libulu na boumeli ya bambula mingi",
+        "Kozala hamstrung na peuple",
+        "Komelama na mbisi monene",
+        "Kobwakama na mɔtɔ"
+      ],
+      "answer": "Kozala hamstrung na peuple"
+    },
+    "location": {
+      "label": "Elemento ya ntina",
+      "options": [
+        "Masanga ya mokolo eyebani uta na mai",
+        "Libulu moko ya mai na Ezipito",
+        "Libulu oyo ezali kozika",
+        "Libumu ya mbisi",
+        "Libulu moko"
+      ],
+      "answer": "Masanga ya mokolo eyebani uta na mai"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Bato na yango bamelamaki na mabele",
+        "Bato na yango bakangamaki lokola na moto moko ya nguya ya nguya",
+        "Bato na yango bakómaki banyoka",
+        "Bato na yango babikisamaki na masuwa",
+        "Bato na yango bazindaki na mpela"
+      ],
+      "answer": "Bato na yango bakangamaki lokola na moto moko ya nguya ya nguya"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

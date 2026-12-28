@@ -1,0 +1,61 @@
+{
+  "title": "El Mensajero entre el Cielo y la Tierra",
+  "intro": "Estás a punto de conocer a una figura que transita entre el mundo invisible y el mundo de los hombres, portando palabras que transforman naciones. Esta alma nunca come, nunca duerme y nunca se cansa de una misión encomendada desde lo alto. Sigue las pistas desde los cielos más lejanos hasta el corazón humano más cercano y descubre quién habla en primera persona.",
+  "clues": [
+    "No soy humano ni estoy entre los genios, sin embargo soy un siervo de Alá creado de la luz.",
+    "Me encuentro entre los ángeles en obediencia, sin desobedecer jamás lo que se me ordena.",
+    "Desciendo con revelación por el permiso de Alá a quien Alá quiere.",
+    "Fui mencionado junto con otro ángel como aliado de los creyentes.",
+    "Fortalecí el corazón del último mensajero con la revelación enviada sobre él.",
+    "Hice descender al Espíritu Santo sobre el corazón del último mensajero, para que estuviera entre los amonestadores."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "Jibreel (Gabriel)",
+        "Miguel",
+        "Malik, el ángel del Fuego",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Jibreel (Gabriel)"
+    },
+    "trial": {
+      "label": "Prueba/Evento",
+      "options": [
+        "Enseñar magia al pueblo de Babilonia",
+        "Transmitir la revelación a los mensajeros",
+        "Protegiendo el fuego",
+        "Separando el mar para una travesía",
+        "Ser arrojado a un gran fuego"
+      ],
+      "answer": "Transmitir la revelación a los mensajeros"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "El Arca",
+        "El personal",
+        "El Espíritu Santo (Ruh al-Qudus)",
+        "La balanza",
+        "Las tabletas"
+      ],
+      "answer": "El Espíritu Santo (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Una piedra se partió y brotó agua.",
+        "Se envió un pájaro con noticias de lejos",
+        "El fuego se volvió fresco y pacífico.",
+        "La revelación llegó al corazón del mensajero.",
+        "El mar se dividió en dos"
+      ],
+      "answer": "La revelación llegó al corazón del mensajero."
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

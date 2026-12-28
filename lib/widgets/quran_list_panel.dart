@@ -108,6 +108,7 @@ class _QuranListPanelState extends State<QuranListPanel> {
     'es': 'Spanish',
     'sw': 'Swahili',
     'th': 'Thai',
+    'turk': 'Turkish',
     'ur': 'Urdu',
     'vi': 'Vietnamese',
   };

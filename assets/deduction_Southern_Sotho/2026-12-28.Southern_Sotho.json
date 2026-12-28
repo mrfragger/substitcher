@@ -1,0 +1,61 @@
+{
+  "title": "Letšoao le Letsatsi le Tsebahalang la Seno",
+  "intro": "U se u le mothating oa ho kopana le motho ea rometsoeng e le pontšo e hlakileng ho batho ba betlileng matlo ka majoe. Motho enoa o ile a fuoa sebaka se khethehileng bophelong ba hae ba letsatsi le letsatsi, temoso ea ho a tlohela a sa angoe, 'me ketso e le 'ngoe ea kotsi ea qala phello e potlakileng le e matla. Mamela ka hloko lentsoe le buang ka motho oa pele, 'me u latele matšoao ho tloha leseli la pele le sa hlakang ho ea lintlheng tse sa lokelang mang kapa mang.",
+  "clues": [
+    "Ke rometsoe e le pontšo e hlakileng ho batho ba betlang matlo ka lithaba.",
+    "Ke ile ka siuoa hore ke tsamaee har'a bona, 'me ba ile ba lemosoa hore ba se ke ba ntšoara hampe.",
+    "Seno sa ka le seno sa bona li ne li arolelanoa ka ho latellana, seno se seng le se seng ka letsatsi le tsejoang.",
+    "Ba ile ba bitsa motsoalle oa bona, 'me motsoalle eo a ntšoara a nthiba mesifa.",
+    "Ka mora hore ke tsoe kotsi, batho ba heso ba ile ba tšoaroa ke sethoathoa, 'me ba ile ba lemosoa pele se fihla.",
+    "Ho tshwarwa ke sewa ho ileng ha ba wela ho ile ha hlaloswa e le ho tshwarwa ke sewa se matla, se matla, kamora hore temoso mabapi le seno sa ka e se e fanoe."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke mang?",
+      "options": [
+        "Lehuku la Sulaiman",
+        "Ntja ea Batho ba Lehaheng",
+        "Kamele e Tšehali ea Salih",
+        "Tlhapi e ileng ea metsa Yunus",
+        "Ramo e lopolotse Ibrahim"
+      ],
+      "answer": "Kamele e Tšehali ea Salih"
+    },
+    "trial": {
+      "label": "Nyeoe/Ketsahalo",
+      "options": [
+        "Ho lahleloa ka har'a seliba",
+        "Ho robala lehaheng ka lilemo tse ngata",
+        "Ho hlekefetsoa ke batho",
+        "Ho metsoa ke tlhapi e kholo",
+        "Ho lahleloa mollong"
+      ],
+      "answer": "Ho hlekefetsoa ke batho"
+    },
+    "location": {
+      "label": "Karolo ea Bohlokoa",
+      "options": [
+        "Seno se tsebahalang sa letsatsi le letsatsi se tsoang metsing",
+        "Seliba Egepeta",
+        "Sekoti se tukang",
+        "Mpa ea tlhapi",
+        "Lehaha"
+      ],
+      "answer": "Seno se tsebahalang sa letsatsi le letsatsi se tsoang metsing"
+    },
+    "outcome": {
+      "label": "Sephetho",
+      "options": [
+        "Batho ba yona ba ile ba metsoa ke lefatshe",
+        "Batho ba eona ba ile ba tšoaroa joalokaha eka ke ea matla a maholo",
+        "Batho ba yona ba ile ba fetoha ditshwene",
+        "Batho ba yona ba ile ba pholoswa ka arekeng",
+        "Batho ba yona ba ile ba kgangwa ke moroallo"
+      ],
+      "answer": "Batho ba eona ba ile ba tšoaroa joalokaha eka ke ea matla a maholo"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

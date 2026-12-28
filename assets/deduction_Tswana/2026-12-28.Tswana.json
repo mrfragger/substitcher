@@ -1,0 +1,61 @@
+{
+  "title": "Letshwao le le nang le Letsatsi le le Itsiweng la go Nwa",
+  "intro": "O tloga o kopana le setshwantsho se se rometsweng jaaka sesupo se se bonalang sentle mo bathong ba ba neng ba betla matlo mo majeng. Motho yono o ne a newa lefelo le le kgethegileng mo botshelong jwa bone jwa letsatsi le letsatsi, go ne ga newa tlhagiso ya gore ba tlogele ba sa amiwe, mme tiro e le nngwe fela ya go utlwisa botlhoko e ne ya dira gore go nne le ditlamorago tse di bonako le tse di maatla. Reetsa ka kelotlhoko lentswe le le buang ka motho wa ntlha, mme o latedise matshwao go tswa mo leseding la ntlha le le sa tlhamalalang go ya kwa dintlheng tse e seng tsa ope o sele.",
+  "clues": [
+    "Ke ne ka romelwa jaaka sesupo se se bonalang sentle mo bathong ba ba neng ba betla matlo mo dithabeng.",
+    "Ke ne ka tlogelwa ke tsamaya mo gare ga bone, mme ba ne ba tlhagisiwa gore ba se ka ba nkgoma ka kotsi.",
+    "Seno sa me le seno sa bone se ne se abelanwa ka go latelana, seno sengwe le sengwe ka letsatsi le le itsiweng.",
+    "Ba ne ba bitsa molekane wa bone, mme molekane yoo a ntshwara a bo a ntlhoma mothapo.",
+    "Fa ke sena go utlwisiwa botlhoko, go ne ga tla batho ba me go tshwarwa ke seterouku, mme ba ne ba tlhagisiwa pele ga go tla.",
+    "Go tshwarwa ke seterouku go go neng ga ba wela go ne ga tlhalosiwa e le go tshwarwa ke seterouku se se maatla, se se maatla, morago ga gore tlhagiso ka ga seno sa me e setse e neetswe."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Modumo wa ga Sulaiman",
+        "Ntša ya Batho ba Logaga",
+        "Kamela e e namagadi ya ga Salih",
+        "Tlhapi e e meditseng Yunus",
+        "Phelefu e ne ya rekololela Ibrahima"
+      ],
+      "answer": "Kamela e e namagadi ya ga Salih"
+    },
+    "trial": {
+      "label": "Teko/Tiragalo",
+      "options": [
+        "Go latlhelwa mo sedibeng",
+        "Go robala mo logageng dingwaga di le dintsi",
+        "Go kgaolwa ke batho",
+        "Go mediwa ke tlhapi e kgolo",
+        "Go latlhelwa mo molelong"
+      ],
+      "answer": "Go kgaolwa ke batho"
+    },
+    "location": {
+      "label": "Elemente ya Botlhokwa",
+      "options": [
+        "Seno se se itsiweng sa letsatsi go tswa mo metsing",
+        "Sediba kwa Egepeto",
+        "Mosima o o tukang",
+        "Mpa ya tlhapi",
+        "Logaga"
+      ],
+      "answer": "Seno se se itsiweng sa letsatsi go tswa mo metsing"
+    },
+    "outcome": {
+      "label": "Botso",
+      "options": [
+        "Batho ba yone ba ne ba mediwa ke lefatshe .",
+        "Batho ba yone ba ne ba gapiwa jaaka e kete ke yo o nonofileng yo o nonofileng",
+        "Batho ba yone ba ne ba fetolwa ditshwene .",
+        "Batho ba yone ba ne ba bolokwa mo arakeng",
+        "Batho ba yone ba ne ba nwediwa ke morwalela"
+      ],
+      "answer": "Batho ba yone ba ne ba gapiwa jaaka e kete ke yo o nonofileng yo o nonofileng"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

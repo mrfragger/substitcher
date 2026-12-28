@@ -1,0 +1,61 @@
+{
+  "title": "Signum cum Die Potus Noto",
+  "intro": "Mox figuram tibi occurrere oportet, quae quasi signum perspicuum populo qui domos in lapide sculpsit missa est. Huic individuo locus singularis in vita cotidiana datus est, admonitio data est ut intactus maneret, et singularis actus noxae celerem et gravem consequentiam in motum excitavit. Vocem quae in prima persona loquitur diligenter audi, et signa a primo indicio vago ad detail quod nulli alii pertinet persequere.",
+  "clues": [
+    "Missus sum ut signum manifestum populo qui domos e montibus exsculpserat.",
+    "Relictus sum ut inter eos moverer, et moniti sunt ne me nocerent.",
+    "Meus potus et eorum vicissim communicabantur, uterque potus die noto.",
+    "Socium suum vocaverunt, et ille comes me cepit et femoribus meis interfecit.",
+    "Postquam laesus sum, impetus in populum meum invasit, et antequam veniret, moniti sunt.",
+    "Convulsio qui eos invasit descripta est ut impetus validissimi et potentis, postquam iam monita de potu meo data erat."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Upupa Sulaimani",
+        "Canis Populi Speluncae",
+        "Camella Salih",
+        "Piscis qui Yunum devoravit",
+        "Aries pro Ibrahim redemptus"
+      ],
+      "answer": "Camella Salih"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "In puteum proiectus",
+        "Annos in spelunca dormiens",
+        "A populo impeditus",
+        "Ab magno pisce deglutitus",
+        "In ignem coniectus"
+      ],
+      "answer": "A populo impeditus"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Potus diei noti ex aqua",
+        "Puteus in Aegypto",
+        "Fovea ardens",
+        "Venter piscis",
+        "Spelunca"
+      ],
+      "answer": "Potus diei noti ex aqua"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "Populus eius a terra absorptus est",
+        "Populus eius quasi a potentissimo homine captus est",
+        "Populus eius in simias conversa est",
+        "Populus eius in arca servatus est",
+        "Populus eius diluvio submersus est"
+      ],
+      "answer": "Populus eius quasi a potentissimo homine captus est"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

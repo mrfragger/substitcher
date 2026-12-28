@@ -1,0 +1,61 @@
+{
+  "title": "Göylə Yer arasındakı Elçi",
+  "intro": "Görünməyən dünya ilə insanlar dünyası arasında hərəkət edən, millətləri dəyişdirən sözləri daşıyan bir fiqurla qarşılaşacaqsınız. Bu ruh heç vaxt yemir, heç vaxt yatmır və yuxarıdan verilən tapşırığı yerinə yetirməkdən bezmir. Ən uzaq səmalardan ən yaxın insan ürəyinə qədər ipuçlarını izləyin və kimin birinci şəxsdə danışdığını kəşf edin.",
+  "clues": [
+    "Mən nə insanam, nə də cinlərdənəm, amma Allahın nurdan yaradılmış bir quluyam.",
+    "Mən mələklərin arasında itaətkarlıqla dayanıram, mənə əmr edilənlərə heç vaxt asi olmuram.",
+    "Allahın izni ilə, Allahın istədiyi şəxsə vəhy ilə nazil oluram.",
+    "Mən möminlərin müttəfiqi kimi başqa bir mələklə yanaşı xatırlandım.",
+    "Mən sonuncu elçinin qəlbini ona nazil olan vəhy ilə gücləndirdim.",
+    "Mən sonuncu elçinin qəlbinə Müqəddəs Ruhu endirdim ki, o, xəbərdarlıq edənlərdən olsun."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Cəbrail (Cəbrail)",
+        "Mikail (Michael)",
+        "Atəş mələyi Malik",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Cəbrail (Cəbrail)"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Babil xalqına sehr öyrətmək",
+        "Elçilərə vəhy göndərmək",
+        "Yanğını Qorumaq",
+        "Dənizi keçid üçün ayırmaq",
+        "Böyük bir oda atılmaq"
+      ],
+      "answer": "Elçilərə vəhy göndərmək"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Gəmi",
+        "Heyət",
+        "Müqəddəs Ruh (Ruh əl-Qudus)",
+        "Tərəzilər",
+        "Lövhələr"
+      ],
+      "answer": "Müqəddəs Ruh (Ruh əl-Qudus)"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Bir daş yarıldı və su fışqırdı",
+        "Uzaq xəbərlər gətirən bir quş göndərildi",
+        "Atəş sərin və dinc hala gətirildi",
+        "Vəhy elçinin qəlbinə çatdı",
+        "Dəniz iki yerə bölündü"
+      ],
+      "answer": "Vəhy elçinin qəlbinə çatdı"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

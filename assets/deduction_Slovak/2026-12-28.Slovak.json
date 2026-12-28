@@ -1,0 +1,61 @@
+{
+  "title": "Značka so známym dňom pitia",
+  "intro": "Chystáte sa stretnúť postavu, ktorá bola poslaná ako jasné znamenie ľudu, ktorý vytesával domy do kameňa. Tejto osobe bolo v ich každodennom živote dané zvláštne miesto, bolo jej dané varovanie, aby sa jej nedotýkali, a jediný čin ublíženia spustil rýchly a silný následok. Pozorne počúvajte hlas, ktorý hovorí v prvej osobe, a sledujte znamenia od prvej neurčitej indície až po detail, ktorý nepatrí nikomu inému.",
+  "clues": [
+    "Bol som poslaný ako jasné znamenie pre ľudí, ktorí si vytesali domy v horách.",
+    "Mohol som sa medzi nimi pohybovať a oni boli varovaní, aby sa ma nedotýkali a neublížili mi.",
+    "Môj nápoj a ich nápoj sme si delili postupne, každý nápoj v známy deň.",
+    "Zavolali svojho spoločníka a ten spoločník ma chytil a podrezal mi žily.",
+    "Potom, čo mi bolo ublížené, postihla moja rodina záchvat a boli varovaní skôr, ako k nemu došlo.",
+    "Záchvat, ktorý ich postihol, bol opísaný ako záchvat mocného, ​​potentného nápoja po tom, čo už boli varovaní pred mojím nápojom."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Sulajmánov dudok",
+        "Pes ľudí z jaskyne",
+        "Ťava zo Sáliha",
+        "Ryba, ktorá prehltla Yunusa",
+        "Baran vykúpil Ibrahima"
+      ],
+      "answer": "Ťava zo Sáliha"
+    },
+    "trial": {
+      "label": "Skúšobná verzia/udalosť",
+      "options": [
+        "Hodenie do studne",
+        "Roky spania v jaskyni",
+        "Byť obmedzovaný ľuďmi",
+        "Byť prehltnutý veľkou rybou",
+        "Byť hodený do ohňa"
+      ],
+      "answer": "Byť obmedzovaný ľuďmi"
+    },
+    "location": {
+      "label": "Kľúčový prvok",
+      "options": [
+        "Známy denný nápoj z vody",
+        "Studňa v Egypte",
+        "Horiaca jama",
+        "Brucho ryby",
+        "Jaskyňa"
+      ],
+      "answer": "Známy denný nápoj z vody"
+    },
+    "outcome": {
+      "label": "Výsledok",
+      "options": [
+        "Jeho ľudí pohltila zem",
+        "Jeho obyvateľov zmocnil akoby mocný a mocný",
+        "Jeho ľudia boli premenení na opice",
+        "Jeho ľudia boli zachránení v korábe",
+        "Jeho obyvatelia sa utopili v povodni"
+      ],
+      "answer": "Jeho obyvateľov zmocnil akoby mocný a mocný"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

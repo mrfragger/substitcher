@@ -1,0 +1,61 @@
+{
+  "title": "Gök ile Yer Arasındaki Elçi",
+  "intro": "Görünmeyen dünya ile insanların dünyası arasında gidip gelen, ulusları değiştiren sözler taşıyan bir figürle tanışmak üzeresiniz. Bu ruh asla yemez, asla uyumaz ve yukarıdan kendisine emanet edilen bir görevden asla yorulmaz. En uzak göklerden en yakın insan kalbine uzanan ipuçlarını takip edin ve birinci şahıs ağzından konuşanın kim olduğunu keşfedin.",
+  "clues": [
+    "Ben insan değilim ve cinlerden de değilim, fakat nurdan yaratılmış Allah'ın bir kuluyum.",
+    "Melekler arasında itaat içinde duruyorum, bana emredilen hiçbir şeye karşı gelmiyorum.",
+    "Allah'ın izniyle, Allah'ın dilediklerine vahiy ile inerim.",
+    "Benim adım, inananların müttefiki olarak anılan başka bir melekle birlikte geçti.",
+    "Son elçinin kalbini, üzerine gönderilen vahiy ile güçlendirdim.",
+    "Son elçinin kalbine Kutsal Ruh'u indirdim ki, o da uyarıcılar arasında yer alsın."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Cebrail (Gabriel)",
+        "Mikail (Michael)",
+        "Ateşin meleği Malik",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Cebrail (Gabriel)"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "Babil halkına sihir öğretmek",
+        "Vahiy'i elçilere indirmek",
+        "Ateşi Korumak",
+        "Denizin karşıya geçiş için yarılması",
+        "Büyük bir ateşe atılmak"
+      ],
+      "answer": "Vahiy'i elçilere indirmek"
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Nuh'un Gemisi",
+        "Personel",
+        "Kutsal Ruh (Ruh el-Kudus)",
+        "Teraziler",
+        "Tabletler"
+      ],
+      "answer": "Kutsal Ruh (Ruh el-Kudus)"
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Taş yarıldı ve içinden su fışkırdı.",
+        "Uzaklardan haberler getiren bir kuş gönderildi.",
+        "Ateş soğutuldu ve huzur verildi.",
+        "Vahiy, elçinin kalbine ulaştı.",
+        "Deniz ikiye ayrıldı"
+      ],
+      "answer": "Vahiy, elçinin kalbine ulaştı."
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

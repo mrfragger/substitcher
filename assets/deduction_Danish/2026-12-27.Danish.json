@@ -1,0 +1,61 @@
+{
+  "title": "Budbringeren mellem himmel og jord",
+  "intro": "Du er ved at møde en skikkelse, der bevæger sig mellem den usete verden og menneskenes verden, og som bærer ord, der forandrer nationer. Denne sjæl spiser aldrig, sover aldrig og bliver aldrig træt af en mission, der er betroet ovenfra. Følg ledetrådene fra de fjerneste himle til det nærmeste menneskelige hjerte, og opdag, hvem der taler i første person.",
+  "clues": [
+    "Jeg er ikke menneske, og jeg er ikke blandt djinnerne, men jeg er en Allahs tjener skabt af lys",
+    "Jeg står blandt englene i lydighed og er aldrig ulydig mod det, jeg er blevet befalet",
+    "Jeg stiger ned med åbenbaring med tilladelse fra Allah, til hvem Allah vil",
+    "Jeg blev nævnt sammen med en anden engel som en allieret med de troende",
+    "Jeg styrkede den sidste budbringers hjerte med den åbenbaring, der blev sendt ned over det",
+    "Jeg bragte Helligånden ned over den sidste budbringers hjerte, så han kunne være blandt advarslerne"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Jibreel (Gabriel)",
+        "Mikail (Michael)",
+        "Malik, Ildens Engel",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Jibreel (Gabriel)"
+    },
+    "trial": {
+      "label": "Prøve/begivenhed",
+      "options": [
+        "Undervisning af Babylons folk i magi",
+        "At bringe åbenbaring ned til budbringerne",
+        "Bevogtning af ilden",
+        "Dele havet for en overfart",
+        "At blive kastet ind i en stor ild"
+      ],
+      "answer": "At bringe åbenbaring ned til budbringerne"
+    },
+    "location": {
+      "label": "Nøgleelement",
+      "options": [
+        "Arken",
+        "Personalet",
+        "Helligånden (Ruh al-Qudus)",
+        "Vægtene",
+        "Tabletterne"
+      ],
+      "answer": "Helligånden (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "En sten blev revnet, og vand væltede frem",
+        "En fugl blev sendt med fjerne nyheder",
+        "Ilden blev kølig og fredelig",
+        "Åbenbaringen nåede budbringerens hjerte",
+        "Havet delte sig i to"
+      ],
+      "answer": "Åbenbaringen nåede budbringerens hjerte"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Il cartello con un giorno noto in cui si beve",
+  "intro": "Stai per incontrare una figura inviata come un chiaro segno a un popolo che scavava case nella pietra. A quest'individuo è stato riservato un posto speciale nella loro vita quotidiana, è stato dato un avvertimento affinché non lo toccassero, e un singolo atto di danno ha innescato una rapida e potente conseguenza. Ascolta attentamente la voce che parla in prima persona e segui i segni, dal primo vago indizio fino al dettaglio che non appartiene a nessun altro.",
+  "clues": [
+    "Sono stato inviato come segno inequivocabile a un popolo che ha scavato case nelle montagne.",
+    "Mi lasciarono libero di muovermi tra di loro, e furono avvertiti di non farmi del male.",
+    "Il mio drink e il loro venivano condivisi a turno, ciascuno in un giorno prestabilito.",
+    "Hanno chiamato il loro compagno, e quel compagno mi ha preso e mi ha mutilato.",
+    "Dopo che subii un danno, il mio popolo fu colpito da una calamità, ma erano stati avvertiti prima che accadesse.",
+    "La crisi che li colpì fu descritta come una crisi potente e violenta, nonostante l'avvertimento riguardo al mio drink fosse già stato dato."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "L'upupa di Sulaiman",
+        "Il cane del popolo della caverna",
+        "La cammella di Salih",
+        "Il pesce che inghiottì Yunus",
+        "L'ariete fu riscattato per Ibrahim"
+      ],
+      "answer": "La cammella di Salih"
+    },
+    "trial": {
+      "label": "Prova/Evento",
+      "options": [
+        "Essere gettato in un pozzo",
+        "Dormire in una grotta per anni",
+        "Essere ostacolati dalle persone",
+        "Essere inghiottito da un grande pesce",
+        "Essere gettato nel fuoco"
+      ],
+      "answer": "Essere ostacolati dalle persone"
+    },
+    "location": {
+      "label": "Elemento chiave",
+      "options": [
+        "Una bevanda giornaliera nota proveniente dall'acqua",
+        "Un pozzo in Egitto",
+        "Una fossa di combustione",
+        "La pancia di un pesce",
+        "Una grotta"
+      ],
+      "answer": "Una bevanda giornaliera nota proveniente dall'acqua"
+    },
+    "outcome": {
+      "label": "Risultato",
+      "options": [
+        "La sua gente fu inghiottita dalla terra",
+        "Il suo popolo fu preso come da un potente",
+        "I suoi abitanti furono trasformati in scimmie",
+        "Il suo popolo fu salvato in un'arca",
+        "La sua gente annegò in un'alluvione"
+      ],
+      "answer": "Il suo popolo fu preso come da un potente"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

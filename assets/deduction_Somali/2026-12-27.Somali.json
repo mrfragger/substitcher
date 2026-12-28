@@ -1,0 +1,61 @@
+{
+  "title": "Rasuulka u dhexeeya Samada iyo Dhulka",
+  "intro": "Waxaad ku dhowdahay inaad la kulanto qof u kala socda adduunka aan la arki karin iyo adduunka dadka, isagoo sita ereyo beddelaya quruumaha. Naftani weligeed ma cunto, weligeed ma seexato, mana daasho hawlgal kor laga soo diray. Raac tilmaamaha ka imanaya samada ugu fog ilaa qalbiga aadanaha ugu dhow, oo soo hel cidda ku hadlaysa qofka ugu horreeya.",
+  "clues": [
+    "Anigu aadane ma ihi, jinnina kuma jiro, haddana waxaan ahay addoon Alle oo laga abuuray iftiin.",
+    "Waxaan dhex taaganahay malaa'igta anigoo addeecaya, anigoo aan weligay caasiyin waxa lay faray",
+    "Waxaan ku soo degayaa waxyi idanka Alle qofkii Alle doono.",
+    "Waxaa laygu sheegay malaa'ig kale oo la jirta inay xulafo la tahay mu'miniinta",
+    "Waxaan xoojiyay qalbiga rasuulkii ugu dambeeyay anigoo ku xoojiyay waxyigii lagu soo dejiyay",
+    "Waxaan Ruuxa Quduuska ah ku soo dejiyay qalbiga rasuulkii ugu dambeeyay, si uu uga mid noqdo digniinta."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Jibriil (Jibriil)",
+        "Mikail (Michael)",
+        "Malaa'igta Naarta, Malik",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Jibriil (Jibriil)"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "Baridda sixirka dadka Baabuloon",
+        "Keenista waxyiga rasuullada",
+        "Ilaalinta Dabka",
+        "Kala qaybinta badda si loo gudbo",
+        "In lagu tuuro dab weyn"
+      ],
+      "answer": "Keenista waxyiga rasuullada"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Sanduuqa",
+        "Shaqaalaha",
+        "Ruuxa Quduuska ah (Ruh al-Qudus)",
+        "Miisaanka",
+        "Kiniiniyada"
+      ],
+      "answer": "Ruuxa Quduuska ah (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Dhagax ayaa kala qaybsamay, biyona way ka soo daateen",
+        "Shimbir ayaa la diray iyadoo sidda war fog",
+        "Dabka waxaa laga dhigay mid qabow oo nabdoon",
+        "Muujintii waxay gaadhay qalbiga rasuulka",
+        "Badda waxaa loo kala qaybiyay laba"
+      ],
+      "answer": "Muujintii waxay gaadhay qalbiga rasuulka"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

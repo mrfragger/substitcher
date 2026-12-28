@@ -1,0 +1,61 @@
+{
+  "title": "Kyltti, jossa on tunnettu juomapäivä",
+  "intro": "Olet pian kohtaamassa hahmon, joka lähetettiin selkeäksi merkiksi kansalle, joka veisti talojaan kiveen. Tälle henkilölle annettiin erityinen paikka heidän jokapäiväisessä elämässään, häntä varoitettiin jättämään hänet koskemattomaksi, ja yksi ainoa vahingollinen teko käynnisti nopeat ja voimakkaat seuraukset. Kuuntele tarkkaan ääntä, joka puhuu ensimmäisessä persoonassa, ja jäljitä merkkejä ensimmäisestä epämääräisestä vihjeestä yksityiskohtaan, joka ei kuulu kenellekään muulle.",
+  "clues": [
+    "Minut lähetettiin selkeäksi merkiksi kansalle, joka veisti taloja vuoriin.",
+    "Minut jätettiin liikkumaan heidän joukkoonsa, ja heitä kiellettiin koskemasta minuun pahaa tarkoittaen.",
+    "Minun ja heidän juomansa jaettiin vuorotellen, kumpikin juoma tunnettuna päivänä.",
+    "He kutsuivat toveriaan, ja tuo toveri otti minut kiinni ja katkaisi raajani.",
+    "Sen jälkeen kun minua oli vahingoitettu, kansaani kohtasi kohtaus, ja heitä varoitettiin ennen kuin se tuli.",
+    "Heihin iskenyt kohtaus kuvailtiin mahtavan, voimakkaan kohtaukseksi, sen jälkeen kun varoitus juomastani oli jo annettu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Sulaimanin harjalintu",
+        "Luolan kansan koira",
+        "Salihin naaraskameli",
+        "Kala, joka nielaisi Yunuksen",
+        "Ibrahimin puolesta lunnaiksi vaadittu Ram"
+      ],
+      "answer": "Salihin naaraskameli"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Heitetään kaivoon",
+        "Nukkuminen luolassa vuosia",
+        "Ihmisten lannistama",
+        "Suuren kalan nielaisemaksi joutuminen",
+        "Heitetään tuleen"
+      ],
+      "answer": "Ihmisten lannistama"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Tunnettu päivän juoma vedestä",
+        "Kaivo Egyptissä",
+        "Palava kuoppa",
+        "Kalan vatsa",
+        "Luola"
+      ],
+      "answer": "Tunnettu päivän juoma vedestä"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Sen ihmiset nielaisi maa",
+        "Sen kansa otettiin valtaansa kuin mahtavan, voimakkaan",
+        "Sen ihmiset muutettiin apinoiksi",
+        "Sen ihmiset pelastuivat arkissa",
+        "Sen asukkaat hukkuivat tulvaan"
+      ],
+      "answer": "Sen kansa otettiin valtaansa kuin mahtavan, voimakkaan"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

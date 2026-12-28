@@ -1,0 +1,61 @@
+{
+  "title": "Znak z informacją o dniu, w którym pije się alkohol",
+  "intro": "Zaraz spotkasz postać wysłaną jako wyraźny znak dla ludu, który rzeźbił domy w kamieniu. Ta osoba otrzymała szczególne miejsce w ich codziennym życiu, otrzymała ostrzeżenie, by ich nie ruszać, a pojedynczy akt krzywdy zapoczątkował szybkie i dotkliwe konsekwencje. Wsłuchaj się uważnie w głos mówiący w pierwszej osobie i prześledź znaki od pierwszej niejasnej wskazówki do szczegółu, który nie należy do nikogo innego.",
+  "clues": [
+    "Zostałem posłany jako jasny znak do ludu, który budował domy w górach.",
+    "Pozwoliłem im swobodnie poruszać się wśród nich, a ich ostrzeżono, aby nie robili mi krzywdy.",
+    "Mój i ich napój piliśmy na zmianę, każdy w znany dzień.",
+    "Zawołali swego towarzysza, a ten towarzysz złapał mnie i podciął mi ścięgno.",
+    "Po tym jak zostałem ranny, mój lud doznał ataku padaczki, a oni zostali o tym ostrzeżeni, zanim to nastąpiło.",
+    "Atak, który ich dopadł, został opisany jako atak potężny i silny, po tym, jak już otrzymałem ostrzeżenie dotyczące mojego napoju."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Dudek z Sulaiman",
+        "Pies Ludzi Jaskini",
+        "Wielbłądzica Salih",
+        "Ryba, która połknęła Yunusa",
+        "Baran wykupiony za Ibrahima"
+      ],
+      "answer": "Wielbłądzica Salih"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Wrzucenie do studni",
+        "Spanie w jaskini przez lata",
+        "Bycie sparaliżowanym przez ludzi",
+        "Być połkniętym przez wielką rybę",
+        "Wrzucenie do ognia"
+      ],
+      "answer": "Bycie sparaliżowanym przez ludzi"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Znany dzienny napój z wody",
+        "Studnia w Egipcie",
+        "Płonący dół",
+        "Brzuch ryby",
+        "Jaskinia"
+      ],
+      "answer": "Znany dzienny napój z wody"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Jej mieszkańcy zostali pochłonięci przez ziemię",
+        "Jego lud został porwany przez potężnego, potężnego",
+        "Jej mieszkańcy zostali zamienieni w małpy",
+        "Jego ludzie zostali uratowani w arce",
+        "Jego mieszkańcy utonęli w powodzi"
+      ],
+      "answer": "Jego lud został porwany przez potężnego, potężnego"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

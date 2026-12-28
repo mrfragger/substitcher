@@ -1,0 +1,61 @@
+{
+  "title": "Isibonakaliso Ngosuku Oludumile Lwesiphuzo",
+  "intro": "Usuzohlangana nomuntu othunyelwe njengesibonakaliso esicacile kubantu abaqopha izindlu ngamatshe. Lo muntu wanikwa indawo ekhethekile empilweni yakhe yansuku zonke, kwanikezwa isixwayiso sokuba angathinteki, futhi isenzo esisodwa sokulimaza saqala umphumela osheshayo nonamandla. Lalela ngokucophelela izwi elikhuluma kumuntu wokuqala, bese ulandela izimpawu kusukela enkombeni yokuqala engacacile kuya emininingwaneni engekho komunye umuntu.",
+  "clues": [
+    "Ngathunyelwa njengesibonakaliso esicacile kubantu abaqopha izindlu ezintabeni.",
+    "Ngashiywa ukuba ngihambe phakathi kwabo, futhi baxwayiswa ukuba bangangithinti ngokungilimaza.",
+    "Isiphuzo sami nesiphuzo sabo sabelwana ngokulandelana, isiphuzo ngasinye ngosuku olwaziwayo.",
+    "Babiza umngane wabo, futhi lowo mngane wangithatha wanginquma imisipha.",
+    "Ngemva kokulimala kwami, kwafika isithuthwane kubantu bakithi, futhi baxwayiswa ngaphambi kokuba sifike.",
+    "Ukuquleka okwabafikela kwachazwa njengokuquleka komuntu onamandla, onamandla, ngemva kokuba isixwayiso mayelana nokuphuza kwami ​​​​sesivele sinikeziwe."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ngingubani mina?",
+      "options": [
+        "I-Huopoe kaSulaiman",
+        "Inja Yabantu Bomhume",
+        "Ikamela Lensikazi likaSalih",
+        "Inhlanzi eyagwinya uYunus",
+        "IRam yahlenga u-Ibrahim"
+      ],
+      "answer": "Ikamela Lensikazi likaSalih"
+    },
+    "trial": {
+      "label": "Isivivinyo/Umcimbi",
+      "options": [
+        "Ukuphonswa emthonjeni",
+        "Ukulala emhumeni iminyaka eminingi",
+        "Ukuhlushwa abantu",
+        "Ukugwinywa yinhlanzi enkulu",
+        "Ukuphonswa emlilweni"
+      ],
+      "answer": "Ukuhlushwa abantu"
+    },
+    "location": {
+      "label": "Isici Esiyinhloko",
+      "options": [
+        "Isiphuzo sosuku esaziwayo emanzini",
+        "Umthombo eGibhithe",
+        "Umgodi ovuthayo",
+        "Isisu senhlanzi",
+        "Umhume"
+      ],
+      "answer": "Isiphuzo sosuku esaziwayo emanzini"
+    },
+    "outcome": {
+      "label": "Umphumela",
+      "options": [
+        "Abantu bakhona bagwinywa ngumhlaba",
+        "Abantu bakhona babanjwa njengokungathi babanjwe ngumuntu onamandla amakhulu",
+        "Abantu bakhona baphenduka izinkawu",
+        "Abantu bakhona basindiswa emkhunjini",
+        "Abantu bakhona baminza esikhukhuleni"
+      ],
+      "answer": "Abantu bakhona babanjwa njengokungathi babanjwe ngumuntu onamandla amakhulu"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

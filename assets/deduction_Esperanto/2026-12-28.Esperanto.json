@@ -1,0 +1,61 @@
+{
+  "title": "La Signo kun Konata Tago de Trinkaĵo",
+  "intro": "Vi baldaŭ renkontos figuron senditan kiel klaran signon al popolo, kiu ĉizis domojn en ŝtono. Ĉi tiu individuo ricevis specialan lokon en ilia ĉiutaga vivo, averto estis donita por lasi ilin netuŝitaj, kaj ununura ago de damaĝo ekigis rapidan kaj potencan sekvon. Aŭskultu atente la voĉon, kiu parolas en la unua persono, kaj spuru la signojn de la unua neklara indico ĝis la detalo, kiu apartenas al neniu alia.",
+  "clues": [
+    "Mi estis sendita kiel klara signo al popolo, kiu ĉizis domojn el la montoj.",
+    "Mi estis lasita moviĝi inter ili, kaj ili estis avertitaj ne tuŝi min per malbono.",
+    "Mia trinkaĵo kaj ilia trinkaĵo estis dividitaj laŭvice, ĉiu trinkaĵo en konata tago.",
+    "Ili vokis sian kunulon, kaj tiu kunulo prenis kaj poplitajn tendenojn miajn.",
+    "Post kiam mi estis vundita, epilepsio trafis mian popolon, kaj ili estis avertitaj antaŭ ol ĝi venis.",
+    "La konvulsio, kiu trafis ilin, estis priskribita kiel konvulsio de potenca, potenca homo, post kiam la averto pri mia trinkaĵo jam estis donita."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kiu Mi Estas?",
+      "options": [
+        "La Upupo de Sulaiman",
+        "La Hundo de la Homoj de la Kaverno",
+        "La Kamelo de Salih",
+        "La Fiŝo kiu englutis Junuson",
+        "La virŝafo elaĉetita por Ibrahim"
+      ],
+      "answer": "La Kamelo de Salih"
+    },
+    "trial": {
+      "label": "Testo/Okazaĵo",
+      "options": [
+        "Esti ĵetita en puton",
+        "Dormante en kaverno dum jaroj",
+        "Estante malhelpata de la homoj",
+        "Estante englutita de granda fiŝo",
+        "Estante ĵetita en fajron"
+      ],
+      "answer": "Estante malhelpata de la homoj"
+    },
+    "location": {
+      "label": "Ŝlosila Elemento",
+      "options": [
+        "Konata tago da trinkaĵo el la akvo",
+        "Puto en Egiptujo",
+        "Brulanta fosaĵo",
+        "La ventro de fiŝo",
+        "Kaverno"
+      ],
+      "answer": "Konata tago da trinkaĵo el la akvo"
+    },
+    "outcome": {
+      "label": "Rezulto",
+      "options": [
+        "Ĝiaj homoj estis englutitaj de la tero",
+        "Ĝiaj homoj estis kaptitaj kvazaŭ de potenca potenca",
+        "Ĝiaj homoj estis transformitaj en simiojn",
+        "Ĝiaj homoj estis savitaj en arkeo",
+        "Ĝiaj homoj dronis en inundo"
+      ],
+      "answer": "Ĝiaj homoj estis kaptitaj kvazaŭ de potenca potenca"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

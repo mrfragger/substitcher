@@ -1,0 +1,61 @@
+{
+  "title": "Semnul cu o zi cunoscută de băutură",
+  "intro": "Ești pe cale să întâlnești o figură trimisă ca un semn clar pentru un popor care sculpta case în piatră. Acestui individ i s-a acordat un loc special în viața sa de zi cu zi, i s-a dat un avertisment să-l lase neatins, iar un singur act de rău a pus în mișcare o consecință rapidă și puternică. Ascultă cu atenție vocea care vorbește la persoana întâi și urmărește semnele de la primul indiciu vag până la detaliul care nu aparține nimănui altcuiva.",
+  "clues": [
+    "Am fost trimis ca un semn clar pentru un popor care a săpat case în munți.",
+    "Am fost lăsat să mă mișc printre ei, iar ei au fost avertizați să nu mă atingă cu vreun rău.",
+    "Băutura mea și băutura lor au fost împărțite pe rând, fiecare băutură într-o zi cunoscută.",
+    "L-au chemat pe tovarășul lor, iar acel tovarăș m-a luat și m-a legat la tibie.",
+    "După ce am fost rănit, o criză a venit asupra poporului meu și au fost avertizați înainte ca ea să se întâmple.",
+    "Criza care i-a cuprins a fost descrisă ca fiind una puternică, după ce avertismentul despre băutura mea fusese deja dat."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cine sunt eu?",
+      "options": [
+        "Pupăza lui Sulaiman",
+        "Câinele oamenilor din peșteră",
+        "Cămila lui Salih",
+        "Peștele care l-a înghițit pe Yunus",
+        "Berbecul răscumpărat pentru Ibrahim"
+      ],
+      "answer": "Cămila lui Salih"
+    },
+    "trial": {
+      "label": "Proces/Eveniment",
+      "options": [
+        "A fi aruncat într-o fântână",
+        "Dormind într-o peșteră ani de zile",
+        "Fiind paralizat de oameni",
+        "Fiind înghițit de un pește mare",
+        "Fiind aruncat în foc"
+      ],
+      "answer": "Fiind paralizat de oameni"
+    },
+    "location": {
+      "label": "Element cheie",
+      "options": [
+        "O băutură cunoscută din apă pentru o zi",
+        "O fântână în Egipt",
+        "O groapă arzătoare",
+        "Burta unui pește",
+        "O peșteră"
+      ],
+      "answer": "O băutură cunoscută din apă pentru o zi"
+    },
+    "outcome": {
+      "label": "Rezultat",
+      "options": [
+        "Oamenii lui au fost înghițiți de pământ",
+        "Oamenii săi au fost prinși ca de unul puternic",
+        "Oamenii lui au fost transformați în maimuțe",
+        "Oamenii lui au fost mântuiți într-o arcă",
+        "Oamenii săi s-au înecat într-o inundație"
+      ],
+      "answer": "Oamenii săi au fost prinși ca de unul puternic"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

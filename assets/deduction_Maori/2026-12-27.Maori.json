@@ -1,0 +1,61 @@
+{
+  "title": "Te Karere i waenganui i te Rangi me te Whenua",
+  "intro": "Kei te tata koe te tūtaki ki tētahi āhua e neke ana i waenganui i te ao ngaro me te ao o te tangata, e kawe ana i ngā kupu e whakarerekē ana i ngā iwi. Kāore tēnei wairua e kai, kāore e moe, ā, kāore e ngenge ki tētahi misioni i tukua mai i runga. Whāia ngā tohu mai i ngā rangi tawhiti rawa ki te ngākau tata o te tangata, kia kitea ai ko wai e kōrero ana i te tangata tuatahi.",
+  "clues": [
+    "Ehara ahau i te tangata, ehara hoki ahau i roto i te jinn, heoi he pononga ahau nā Allah i hangaia mai i te māramatanga.",
+    "E tū ana ahau i waenganui i ngā anahera me te ngohengohe, e kore rawa e takahi i ngā mea i whakahaua mai ki ahau",
+    "Ka heke iho ahau me te whakakitenga i runga i te whakaaetanga a Allah ki te tangata e pai ai a Allah",
+    "I whakahuatia ahau i te taha o tētahi atu anahera hei hoa mō te hunga whakapono",
+    "I whakakahangia e au te ngākau o te karere whakamutunga ki te whakakitenga i tukuna iho ki runga i a ia",
+    "I kawea mai e ahau te Wairua Tapu ki runga ki te ngākau o te karere whakamutunga, kia noho ai ia i roto i ngā kaiwhakatūpato"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Kapariera (Kapariera)",
+        "Mikaira (Michael)",
+        "Mārika, te anahera o te Ahi",
+        "Māruti",
+        "Harut"
+      ],
+      "answer": "Kapariera (Kapariera)"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te whakaako i te makutu ki te iwi o Papurona",
+        "Te kawe mai i te whakakitenga ki ngā karere",
+        "Te Tiaki i te Ahi",
+        "Te wehe i te moana hei whiti",
+        "Te maka ki roto i te ahi nui"
+      ],
+      "answer": "Te kawe mai i te whakakitenga ki ngā karere"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "Te Āraka",
+        "Ngā Kaimahi",
+        "Te Wairua Tapu (Ruh al-Qudus)",
+        "Ngā Pauna",
+        "Ngā Papa"
+      ],
+      "answer": "Te Wairua Tapu (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I pakaru te kōhatu, ā, ka pupu mai te wai",
+        "I tukuna mai he manu me te kawe mai i ngā rongo tawhiti",
+        "I whakamatao, i rangimārie te ahi",
+        "I tae te whakakitenga ki te ngākau o te karere",
+        "I wehea te moana kia rua"
+      ],
+      "answer": "I tae te whakakitenga ki te ngākau o te karere"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

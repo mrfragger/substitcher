@@ -1,0 +1,61 @@
+{
+  "title": "Is-Sinjal b'Jum Magħruf ta' Xorb",
+  "intro": "Int se tiltaqa' ma' figura mibgħuta bħala sinjal ċar lil nies li naqqxu djar fil-ġebel. Dan l-individwu ngħata post speċjali fil-ħajja ta' kuljum tagħhom, ingħata twissija biex ma jintmessux, u att wieħed ta' ħsara wassal għal konsegwenza rapida u qawwija. Isma' sew il-vuċi li titkellem fl-ewwel persuna, u traċċa s-sinjali mill-ewwel ħjiel vag sad-dettall li ma jappartjeni lil ħadd aktar.",
+  "clues": [
+    "Intbgħatt bħala sinjal ċar lil poplu li ħaffer djar mill-muntanji.",
+    "Tħallejt niċċaqlaq fosthom, u ġew mwissija biex ma jmissnix bil-ħsara.",
+    "Ix-xarba tiegħi u x-xarba tagħhom konna maqsuma min-naħa l-oħra, kull xarba f'jum magħruf.",
+    "Huma sejħu lill-ħabib tagħhom, u dak il-ħabib qabadni u waqqafni mill-hamstrings.",
+    "Wara li ġejt imweġġa’, ġiet attakk ta’ attakk fuq in-nies tiegħi, u ġew imwissija qabel ma ġiet.",
+    "L-attakk li ġie fuqhom ġie deskritt bħala attakk ta’ wieħed qawwi u qawwi, wara li kienet diġà ngħatat it-twissija dwar ix-xorb tiegħi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "Il-Hoopoe ta' Sulaiman",
+        "Il-Kelb tan-Nies tal-Għar",
+        "Il-Ġemela ta’ Salih",
+        "Il-Ħuta li belgħet lil Yunus",
+        "Il-Munt mifhum għal Ibrahim"
+      ],
+      "answer": "Il-Ġemela ta’ Salih"
+    },
+    "trial": {
+      "label": "Prova/Avveniment",
+      "options": [
+        "Li tintrema f’bir",
+        "Irqad f'għar għal snin sħaħ",
+        "Li tkun imfixkel min-nies",
+        "Nibla’ minn ħuta kbira",
+        "Li tintefa’ fin-nar"
+      ],
+      "answer": "Li tkun imfixkel min-nies"
+    },
+    "location": {
+      "label": "Element Ewlieni",
+      "options": [
+        "Xorb magħruf ta' ġurnata mill-ilma",
+        "Bir fl-Eġittu",
+        "Ħofra ta' ħruq",
+        "Iż-żaqq ta' ħuta",
+        "Għar"
+      ],
+      "answer": "Xorb magħruf ta' ġurnata mill-ilma"
+    },
+    "outcome": {
+      "label": "Riżultat",
+      "options": [
+        "In-nies tagħha nbelgħu mill-art",
+        "In-nies tiegħu nħatfu bħal minn wieħed qawwi u qawwi",
+        "In-nies tagħha nbidlu f’xadini",
+        "In-nies tagħha ġew salvati f’arka",
+        "In-nies tagħha għerqu f’għargħar"
+      ],
+      "answer": "In-nies tiegħu nħatfu bħal minn wieħed qawwi u qawwi"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

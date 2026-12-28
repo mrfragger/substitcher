@@ -1,0 +1,61 @@
+{
+  "title": "Osmon va Yer orasidagi elchi",
+  "intro": "Siz ko'rinmas dunyo va odamlar dunyosi o'rtasida harakatlanadigan, millatlarni o'zgartiradigan so'zlarni ko'tarib yuradigan shaxs bilan uchrashmoqchisiz. Bu jon hech qachon ovqat yemaydi, hech qachon uxlamaydi va yuqoridan ishonib topshirilgan vazifadan charchamaydi. Eng uzoq osmondan eng yaqin inson qalbigacha bo'lgan ishoralarga amal qiling va kim birinchi shaxsda gapirayotganini bilib oling.",
+  "clues": [
+    "Men inson emasman va jinlardan ham emasman, lekin men Allohning nurdan yaratilgan bandasiman.",
+    "Men farishtalar orasida itoatkorlik bilan turaman, menga buyurilgan narsaga hech qachon itoatsizlik qilmayman.",
+    "Men Allohning izni bilan vahiy bilan tushaman, Alloh xohlagan kishiga.",
+    "Men mo'minlarning ittifoqchisi sifatida boshqa bir farishta bilan birga tilga olindim",
+    "Men oxirgi elchining qalbini unga yuborilgan vahiy bilan mustahkamladim.",
+    "Men oxirgi xabarchining qalbiga Muqaddas Ruhni tushirdim, toki u ogohlantiruvchilar qatorida bo'lsin."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Jibril (Jabroil)",
+        "Mikail (Maykl)",
+        "Malik, olov farishtasi",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Jibril (Jabroil)"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Bobil xalqiga sehr o'rgatish",
+        "Payg'ambarlarga vahiyni yetkazish",
+        "Olovni qo'riqlash",
+        "Dengizni kesib o'tish uchun ajratish",
+        "Katta olovga tashlanmoqda"
+      ],
+      "answer": "Payg'ambarlarga vahiyni yetkazish"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Kema",
+        "Xodimlar",
+        "Muqaddas Ruh (Ruh al-Qudus)",
+        "Tarozilar",
+        "Planshetlar"
+      ],
+      "answer": "Muqaddas Ruh (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Tosh yorilib, suv otilib chiqdi",
+        "Uzoq xabarlarni olib keluvchi qush yuborildi",
+        "Olov salqin va tinchlantirildi",
+        "Vahiy xabarchining qalbiga yetib bordi",
+        "Dengiz ikkiga bo'lindi"
+      ],
+      "answer": "Vahiy xabarchining qalbiga yetib bordi"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

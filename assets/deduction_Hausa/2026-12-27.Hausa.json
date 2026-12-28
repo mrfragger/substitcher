@@ -1,0 +1,61 @@
+{
+  "title": "Manzon da ke tsakanin Sama da Duniya",
+  "intro": "Za ka haɗu da wani mutum wanda ke tafiya tsakanin duniyar da ba a gani da kuma duniyar mutane, yana ɗauke da kalmomi da ke canza al'ummai. Wannan rai ba ya cin abinci, ba ya barci, kuma ba ya gajiya da aikin da aka ɗora masa daga sama. Bi alamun daga sama mafi nisa zuwa zuciyar ɗan adam mafi kusa, kuma ka gano wanda yake magana da mutum na farko.",
+  "clues": [
+    "Ni ba mutum ba ne kuma ba ni cikin aljanu, duk da haka ni bawan Allah ne da aka halicce shi daga haske",
+    "Ina tsaye a tsakanin mala'iku cikin biyayya, ba na saba wa abin da aka umarce ni ba",
+    "Ina saukowa da wahayi da izinin Allah ga wanda Allah ya so",
+    "An ambaci ni tare da wani mala'ika a matsayin abokin muminai",
+    "Na ƙarfafa zuciyar manzon ƙarshe da wahayin da aka saukar masa",
+    "Na saukar da Ruhu Mai Tsarki a kan zuciyar manzo na ƙarshe, domin ya kasance cikin masu gargaɗi"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wanene Ni?",
+      "options": [
+        "Jibreel (Jibril)",
+        "Mikail (Michael)",
+        "Malik, mala'ikan Wuta",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Jibreel (Jibril)"
+    },
+    "trial": {
+      "label": "Gwaji/Taron",
+      "options": [
+        "Koyar da sihiri ga mutanen Babila",
+        "Saukar da wahayi zuwa ga manzanni",
+        "Kiyaye Wuta",
+        "Raba teku don ketarewa",
+        "Za a jefa shi cikin babbar wuta"
+      ],
+      "answer": "Saukar da wahayi zuwa ga manzanni"
+    },
+    "location": {
+      "label": "Babban Sinadari",
+      "options": [
+        "Akwatin",
+        "Ma'aikatan",
+        "Ruhu Mai Tsarki (Ruh al-Qudus)",
+        "Sikeli",
+        "Allunan"
+      ],
+      "answer": "Ruhu Mai Tsarki (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Sakamako",
+      "options": [
+        "Dutse ya tsage kuma ruwa ya ɓuɓɓugo",
+        "An aiko tsuntsu yana ɗauke da labarai daga nesa",
+        "An sanya wutar ta yi sanyi kuma ta kasance cikin kwanciyar hankali",
+        "Wahayi ya kai zuciyar manzon",
+        "Tekun ya rabu biyu"
+      ],
+      "answer": "Wahayi ya kai zuciyar manzon"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

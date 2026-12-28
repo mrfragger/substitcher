@@ -1,0 +1,61 @@
+{
+  "title": "Skylten med en känd dryckesdag",
+  "intro": "Du kommer snart att möta en gestalt som skickades som ett tydligt tecken till ett folk som högg hus i sten. Denna individ fick en speciell plats i deras dagliga liv, en varning gavs att lämna dem orörda, och en enda skadehandling satte igång en snabb och kraftfull konsekvens. Lyssna noga på rösten som talar i första person och spåra tecknen från den första vaga ledtråden till den detalj som inte tillhör någon annan.",
+  "clues": [
+    "Jag sändes som ett tydligt tecken till ett folk som högg ut hus ur bergen.",
+    "Jag lämnades att röra mig bland dem, och de varnades för att röra mig med skada.",
+    "Min och deras drink delades i tur och ordning, varje drink på en bestämd dag.",
+    "De kallade på sin följeslagare, och den följeslagaren tog och satte stopp för mina fötter.",
+    "Efter att jag blivit skadad drabbades mitt folk av ett anfall, och de varnades innan det kom.",
+    "Beslaget som drabbade dem beskrevs som beslaget av ett mäktigt, potent sådant, efter att varningen om min dryck redan hade givits."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Sulaimans härfågel",
+        "Grottfolkets hund",
+        "Salihs honkamel",
+        "Fisken som svalde Yunus",
+        "Ram friköpt för Ibrahim"
+      ],
+      "answer": "Salihs honkamel"
+    },
+    "trial": {
+      "label": "Test/Evenemang",
+      "options": [
+        "Att kastas i en brunn",
+        "Sov i grotta i åratal",
+        "Att bli hämmad av folket",
+        "Att bli uppslukad av en stor fisk",
+        "Att kastas in i en eld"
+      ],
+      "answer": "Att bli hämmad av folket"
+    },
+    "location": {
+      "label": "Nyckelelement",
+      "options": [
+        "En känd dags drink ur vattnet",
+        "En brunn i Egypten",
+        "En brinnande grop",
+        "Magen på en fisk",
+        "En grotta"
+      ],
+      "answer": "En känd dags drink ur vattnet"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Dess folk slukades av jorden",
+        "Dess folk greps som av en mäktig kraft",
+        "Dess folk förvandlades till apor",
+        "Dess folk räddades i en ark",
+        "Dess folk drunknade i en översvämning"
+      ],
+      "answer": "Dess folk greps som av en mäktig kraft"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

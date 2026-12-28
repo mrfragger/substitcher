@@ -1,0 +1,61 @@
+{
+  "title": "Nîşana bi Roja Vexwarinê ya Naskirî",
+  "intro": "Hûn ê rastî kesayetiyekî werin ku wekî nîşanek zelal ji bo gelek kesan hatiye şandin ku xanî li ser keviran kolandine. Ev kes di jiyana xwe ya rojane de cihekî taybet wergirtiye, hişyariyek hatiye dayîn ku ew dest lê neyên dayîn, û kiryarek zirarê encamek bilez û bihêz daye destpêkirin. Bi baldarî guh bidin dengê ku bi kesê yekem diaxive, û nîşanan ji nîşana yekem a nezelal bigire heya hûrguliya ku ne ya kesekî din e bişopînin.",
+  "clues": [
+    "Ez wek nîşanek eşkere hatim şandin bo miletekî ku ji çiyayan xanî kolandin.",
+    "Ez hiştim ku di nav wan de bigerim, û ji wan re hat gotin ku zirarê nedin min.",
+    "Vexwarina min û vexwarina wan bi dorvegerê dihat parvekirin, her vexwarinek di rojekê de dihat vexwarin.",
+    "Wan gazî hevalê xwe kir, û wî hevalî ez girtim û çokê min birrî.",
+    "Piştî ku ez birîndar bûm, komkujiyek bi ser gelê min de hat, û ew berî ku ew were hatin hişyarkirin.",
+    "Girtina ku bi ser wan de hat, wekî girtina yekî pir bi hêz û bihêz hate wesifandin, piştî ku hişyariya li ser vexwarina min berê hatibû dayîn."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Hoopoyê Silêman",
+        "Kûçikê Xelkê Şikeftê",
+        "Deveya Salih",
+        "Masîyê ku Yunus daqurtand",
+        "Beran ji bo Îbrahîm hat dayîn fidye"
+      ],
+      "answer": "Deveya Salih"
+    },
+    "trial": {
+      "label": "Ceribandin/Bûyer",
+      "options": [
+        "Avêtina nav bîrekê",
+        "Bi salan di şikeftekê de razayî",
+        "Ji aliyê xelkê ve tê felçkirin",
+        "Ji aliyê masiyek mezin ve tê daqurtandin",
+        "Avêtina nav agir"
+      ],
+      "answer": "Ji aliyê xelkê ve tê felçkirin"
+    },
+    "location": {
+      "label": "Hêmana Sereke",
+      "options": [
+        "Vexwarina rojekê ya naskirî ji avê",
+        "Kulîlkek li Misrê",
+        "Çaleke şewitî",
+        "Zikê masîyekî",
+        "Şikeftek"
+      ],
+      "answer": "Vexwarina rojekê ya naskirî ji avê"
+    },
+    "outcome": {
+      "label": "Netîce",
+      "options": [
+        "Gelê wê ji aliyê erdê ve hatin daqurtandin",
+        "Gelê wê wek ji aliyê yekî pir bi hêz ve hat girtin",
+        "Xelkê wê veguherîbûn meymûnan",
+        "Xelkê wê di keştiyekê de xilas bûn",
+        "Xelkê wê di lehiyê de xeniqîn"
+      ],
+      "answer": "Gelê wê wek ji aliyê yekî pir bi hêz ve hat girtin"
+    }
+  },
+  "verseRef": "54:29",
+  "arabic": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+  "verse": "But they called their companion, and he dared and hamstrung [her]. (54:29)"
+}

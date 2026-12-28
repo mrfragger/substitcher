@@ -1,0 +1,61 @@
+{
+  "title": "A hírvivő az ég és a föld között",
+  "intro": "Egy olyan alakkal fogsz találkozni, aki a láthatatlan világ és az emberek világa között mozog, olyan szavakat hordozva, amelyek megváltoztatják a nemzeteket. Ez a lélek soha nem eszik, soha nem alszik, és soha nem fárad bele egy felülről rábízott küldetésbe. Kövesd a nyomokat a legtávolabbi mennyekből a legközelebbi emberi szívig, és fedezd fel, ki beszél első személyben.",
+  "clues": [
+    "Nem vagyok ember és nem vagyok dzsinn, mégis Allah szolgája vagyok, akit fény teremtett,",
+    "Engedelmesen állok az angyalok között, soha nem szegem meg a parancsokat.",
+    "Allah engedélyével kinyilatkoztatással szállok alá, akinek Allah akarja.",
+    "Egy másik angyallal együtt említettek engem, mint a hívők szövetségesét",
+    "Megerősítettem az utolsó hírnök szívét a rá leküldött kinyilatkoztatással",
+    "Lehoztam a Szentlelket az utolsó hírnök szívébe, hogy ő is a figyelmeztetők között lehessen"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Dzsibríl (Gábriel)",
+        "Mikail (Michael)",
+        "Malik, a Tűz angyala",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Dzsibríl (Gábriel)"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Mágiát tanított Babilon népének",
+        "Kinyilatkoztatást hozni a hírnököknek",
+        "A tűz őrzése",
+        "kettéválasztva a tengert az átkeléshez",
+        "Nagy tűzbe vetve"
+      ],
+      "answer": "Kinyilatkoztatást hozni a hírnököknek"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "A bárka",
+        "A személyzet",
+        "A Szentlélek (Ruh al-Qudus)",
+        "A mérlegek",
+        "A tabletták"
+      ],
+      "answer": "A Szentlélek (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Egy kő megrepedt, és víz ömlött ki belőle",
+        "Egy madarat küldtek távoli hírrel",
+        "A tűz hűvös és békés lett",
+        "A kinyilatkoztatás elérte a hírvivő szívét",
+        "A tenger kettévált"
+      ],
+      "answer": "A kinyilatkoztatás elérte a hírvivő szívét"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}

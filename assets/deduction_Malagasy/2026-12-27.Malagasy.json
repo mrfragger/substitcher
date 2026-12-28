@@ -1,0 +1,61 @@
+{
+  "title": "Ny iraka eo anelanelan'ny lanitra sy ny tany",
+  "intro": "Hihaona amin'ny olona iray izay mifindrafindra eo amin'ny tontolo tsy hita maso sy ny tontolon'ny olona ianao, mitondra teny izay manova firenena. Ity fanahy ity dia tsy mihinana mihitsy, tsy matory mihitsy, ary tsy reraka amin'ny iraka nankinina avy any ambony. Araho ireo fanoroana avy any an-danitra lavitra indrindra ka hatrany amin'ny fon'olombelona akaiky indrindra, ary fantaro hoe iza no miteny amin'ny olona voalohany.",
+  "clues": [
+    "Tsy olombelona aho ary tsy isan'ny jiny, nefa mpanompon'Andriamanitra noforonina avy amin'ny hazavana aho",
+    "Mijoro eo anivon'ny anjely amim-pankatoavana aho, tsy mandika izay nandidiana ahy mihitsy",
+    "Midina miaraka amin'ny fanambarana aho noho ny fahazoan-dàlana avy amin'i Allah ho an'izay tian'i Allah",
+    "Voatonona niaraka tamin'ny anjely iray hafa aho ho mpiara-dia amin'ny mpino",
+    "Nohamafisiko ny fon'ilay iraka farany tamin'ny fanambarana nalefa taminy",
+    "Nampidina ny Fanahy Masina tao am-pon'ilay iraka farany Aho, mba ho isan'ireo mpampitandrina izy"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Jibreela (Gabriela)",
+        "Mikail (Michael)",
+        "Malik, ilay anjelin'ny afo",
+        "Marut",
+        "Harut"
+      ],
+      "answer": "Jibreela (Gabriela)"
+    },
+    "trial": {
+      "label": "Fitsapana/Hetsika",
+      "options": [
+        "Mampianatra majika ny vahoakan'i Babylona",
+        "Mitondra fanambarana ho an'ireo iraka",
+        "Miambina ny afo",
+        "Manasaraka ny ranomasina ho amin'ny fiampitana",
+        "Atsipy ao anaty afo lehibe"
+      ],
+      "answer": "Mitondra fanambarana ho an'ireo iraka"
+    },
+    "location": {
+      "label": "Singa fototra",
+      "options": [
+        "Ny Fiara",
+        "Ny mpiasa",
+        "Ny Fanahy Masina (Ruh al-Qudus)",
+        "Ny Mizana",
+        "Ireo Takelaka"
+      ],
+      "answer": "Ny Fanahy Masina (Ruh al-Qudus)"
+    },
+    "outcome": {
+      "label": "vokatra",
+      "options": [
+        "Nizara vato iray ary niboiboika ny rano",
+        "Nisy vorona nalefa nitondra vaovao lavitra",
+        "Natao mangatsiaka sy milamina ny afo",
+        "Tonga tao am-pon'ilay iraka ny fanambarana",
+        "Nizara roa ny ranomasina"
+      ],
+      "answer": "Tonga tao am-pon'ilay iraka ny fanambarana"
+    }
+  },
+  "verseRef": "16:102",
+  "arabic": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "verse": "Say, [O Muḥammad], \"The Pure Spirit [i.e., Gabriel] has brought it down from your Lord in truth to make firm those who believe and as guidance and good tidings to the Muslims.\" (16:102)"
+}
