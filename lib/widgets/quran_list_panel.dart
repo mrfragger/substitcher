@@ -28,7 +28,6 @@ class QuranListPanel extends StatefulWidget {
 
 enum _PosFilter { all, noun, verb, particle, adj, names }
 enum _TierFilter { all, platinum, gold, silver, bronze, common }
-enum _GlossLang { en, ur, ps }
 enum _SortMode { frequency, az }
 
 class _QuranListPanelState extends State<QuranListPanel> {
@@ -37,7 +36,7 @@ class _QuranListPanelState extends State<QuranListPanel> {
   _PosFilter _posFilter = _PosFilter.all;
   _SortMode _sortMode = _SortMode.frequency;
   _TierFilter _tierFilter = _TierFilter.all;
-  _GlossLang _glossLang = _GlossLang.en;
+  String _glossLang = 'en';
 
   final Map<int, int> _rankById = {};
 
@@ -86,10 +85,31 @@ class _QuranListPanelState extends State<QuranListPanel> {
         '3,977 words (1–9 occurrences)',
   };
 
-  static const Map<_GlossLang, String> _langLabels = {
-    _GlossLang.en: 'English',
-    _GlossLang.ur: 'Urdu',
-    _GlossLang.ps: 'Pashto',
+  // Keys match the language codes in vocab.json.
+  static const Map<String, String> _langLabels = {
+    'en': 'English',
+    'am': 'Amharic',
+    'bn': 'Bengali',
+    'zh': 'Chinese (Simplified)',
+    'zh-hant': 'Chinese (Traditional)',
+    'fr': 'French',
+    'de': 'German',
+    'el': 'Greek',
+    'hi': 'Hindi',
+    'hu': 'Hungarian',
+    'it': 'Italian',
+    'ja': 'Japanese',
+    'ko': 'Korean',
+    'ps': 'Pashto',
+    'pl': 'Polish',
+    'pt-br': 'Portuguese (Brazil)',
+    'ru': 'Russian',
+    'so': 'Somali',
+    'es': 'Spanish',
+    'sw': 'Swahili',
+    'th': 'Thai',
+    'ur': 'Urdu',
+    'vi': 'Vietnamese',
   };
 
   @override
@@ -133,8 +153,7 @@ class _QuranListPanelState extends State<QuranListPanel> {
             .firstWhere((e) => e.name == sortName, orElse: () => _SortMode.frequency);
       }
       if (langName != null) {
-        _glossLang = _GlossLang.values
-            .firstWhere((e) => e.name == langName, orElse: () => _GlossLang.en);
+        _glossLang = _langLabels.containsKey(langName) ? langName : 'en';
       }
       _pendingScrollId = lastId;
     });
@@ -213,7 +232,8 @@ class _QuranListPanelState extends State<QuranListPanel> {
     }
   }
 
-  List<QuranLemma> _filtered(List<QuranLemma> lemmas) {
+  List<QuranLemma> _filtered(QuranVocabData data) {
+    final lemmas = data.lemmas;
     final q = widget.searchQuery.trim();
     Iterable<QuranLemma> result =
         lemmas.where(_matchesPosFilter).where(_matchesTierFilter);
@@ -226,6 +246,7 @@ class _QuranListPanelState extends State<QuranListPanel> {
             l.en.toLowerCase().contains(lower) ||
             l.ur.contains(q) ||
             l.ps.contains(q) ||
+            data.glossFor(l, _glossLang).toLowerCase().contains(lower) ||
             (l.root?.contains(q) ?? false);
       });
     }
@@ -335,7 +356,7 @@ class _QuranListPanelState extends State<QuranListPanel> {
         }
 
         final data = snapshot.data!;
-        final filtered = _filtered(data.lemmas);
+        final filtered = _filtered(data);
 
         return Column(
           children: [
@@ -370,6 +391,7 @@ class _QuranListPanelState extends State<QuranListPanel> {
                             return _LemmaGridCard(
                               lemma: lemma,
                               rank: _rankById[lemma.id] ?? (index + 1),
+                              gloss: data.glossFor(lemma, _glossLang),
                               glossLang: _glossLang,
                               onTap: () {
                                 _saveLastClickedId(lemma.id);
@@ -491,47 +513,53 @@ class _QuranListPanelState extends State<QuranListPanel> {
     );
   }
 
-  Widget _langToggle() {
-    return Container(
-      padding: const EdgeInsets.all(3),
-      decoration: BoxDecoration(
-        color: Colors.black26,
-        borderRadius: BorderRadius.circular(20),
-        border: Border.all(color: Colors.white12),
-      ),
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          for (final entry in _langLabels.entries)
-            GestureDetector(
-              onTap: () {
-                setState(() => _glossLang = entry.key);
-                _saveStringPref(_prefLang, entry.key.name);
-              },
-              child: Container(
-                padding:
-                    const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
-                decoration: BoxDecoration(
-                  color: _glossLang == entry.key
-                      ? Colors.amber.withAlpha(40)
-                      : Colors.transparent,
-                  borderRadius: BorderRadius.circular(16),
-                ),
-                child: Text(
-                  entry.value,
-                  style: TextStyle(
-                    color: _glossLang == entry.key
-                        ? Colors.amber
-                        : Colors.white54,
-                    fontSize: 12,
-                    fontWeight: _glossLang == entry.key
-                        ? FontWeight.w600
-                        : FontWeight.normal,
-                  ),
-                ),
+  Widget _langDropdown() {
+    return PopupMenuButton<String>(
+      tooltip: 'Gloss language',
+      initialValue: _glossLang,
+      position: PopupMenuPosition.under,
+      color: const Color(0xFF2A2A2A),
+      constraints: const BoxConstraints(minWidth: 200, maxHeight: 420),
+      onSelected: (code) {
+        setState(() => _glossLang = code);
+        _saveStringPref(_prefLang, code);
+      },
+      itemBuilder: (context) => [
+        for (final entry in _langLabels.entries)
+          PopupMenuItem<String>(
+            value: entry.key,
+            height: 36,
+            child: Text(
+              entry.value,
+              style: TextStyle(
+                color: entry.key == _glossLang ? Colors.amber : Colors.white70,
+                fontSize: 13,
               ),
             ),
-        ],
+          ),
+      ],
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
+        decoration: BoxDecoration(
+          color: Colors.black26,
+          borderRadius: BorderRadius.circular(20),
+          border: Border.all(color: Colors.white24),
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Text(
+              _langLabels[_glossLang]!,
+              style: const TextStyle(
+                color: Colors.amber,
+                fontSize: 13,
+                fontWeight: FontWeight.w600,
+              ),
+            ),
+            const SizedBox(width: 4),
+            const Icon(Icons.arrow_drop_down, color: Colors.amber, size: 18),
+          ],
+        ),
       ),
     );
   }
@@ -591,7 +619,7 @@ class _QuranListPanelState extends State<QuranListPanel> {
                 },
               ),
               const SizedBox(width: 12),
-              _langToggle(),
+              _langDropdown(),
             ],
           ),
         ),
@@ -662,26 +690,33 @@ class _QuranListPanelState extends State<QuranListPanel> {
 class _LemmaGridCard extends StatelessWidget {
   final QuranLemma lemma;
   final int rank;
-  final _GlossLang glossLang;
+  final String gloss;
+  final String glossLang;
   final VoidCallback? onTap;
   final VoidCallback? onRootTap;
 
   const _LemmaGridCard({
     required this.lemma,
     required this.rank,
+    required this.gloss,
     required this.glossLang,
     this.onTap,
     this.onRootTap,
   });
 
-  String get _gloss {
+  bool get _isRtl => glossLang == 'ur' || glossLang == 'ps';
+
+  // Lets Flutter pick the right glyphs, e.g. Japanese vs Chinese characters.
+  Locale get _locale {
     switch (glossLang) {
-      case _GlossLang.en:
-        return lemma.en;
-      case _GlossLang.ur:
-        return lemma.ur;
-      case _GlossLang.ps:
-        return lemma.ps;
+      case 'zh':
+        return const Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hans');
+      case 'zh-hant':
+        return const Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hant');
+      case 'pt-br':
+        return const Locale('pt', 'BR');
+      default:
+        return Locale(glossLang);
     }
   }
 
@@ -800,13 +835,13 @@ class _LemmaGridCard extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 4),
-              if (_gloss.isNotEmpty)
+              if (gloss.isNotEmpty)
                 Directionality(
-                  textDirection: glossLang == _GlossLang.en
-                      ? TextDirection.ltr
-                      : TextDirection.rtl,
+                  textDirection:
+                      _isRtl ? TextDirection.rtl : TextDirection.ltr,
                   child: Text(
-                    _gloss,
+                    gloss,
+                    locale: _locale,
                     maxLines: 2,
                     overflow: TextOverflow.ellipsis,
                     style: const TextStyle(color: Colors.white70, fontSize: 13),
