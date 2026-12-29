@@ -44,6 +44,9 @@ class PlayerControls extends StatelessWidget {
   final Function(BuildContext, String) onEditingMenuSelected;
   final String? surahName;
 
+  /// Marks the timeline, so Capture can record only what is above it.
+  final Key? timelineKey;
+
   final VoidCallback onTogglePlayPause;
   final VoidCallback onPreviousChapter;
   final VoidCallback onNextChapter;
@@ -169,6 +172,7 @@ class PlayerControls extends StatelessWidget {
     this.currentAudioFormat,
     this.surahName,
     this.rangeRepeatLabel,
+    this.timelineKey,
   });
 
   @override
@@ -418,6 +422,7 @@ class PlayerControls extends StatelessWidget {
           ),
         const Spacer(),
         Padding(
+          key: timelineKey,
           padding: const EdgeInsets.fromLTRB(32, 0, 32, 2),
           child: Column(
             children: [

@@ -125,16 +125,12 @@ class CaptureSettings {
       Platform.environment['HOME'] ?? '.', 'Movies', 'SubStitcher Capture');
 
   /// Part of the app window to record, in fractions (0...1) of its size.
+  /// Measured when each recording starts, so it is not saved.
   Rect area = const Rect.fromLTWH(0, 0, 1, 1);
-  int fps = 30;
-  bool captureHevc = false;
   bool skipExisting = true;
 
   bool encode = true;
   String resolution = '1080p'; // original | 1080p | 720p
-  String videoCodec = 'x265'; // x265 | x264
-  int crf = 28;
-  String audioCodec = 'aac'; // aac | opus
   int audioKbps = 32;
   bool deleteOriginal = false;
 
@@ -151,16 +147,9 @@ class CaptureSettings {
       s.byVerses = j['byVerses'] ?? s.byVerses;
       s.verses = j['verses'] ?? s.verses;
       s.folder = j['folder'] ?? s.folder;
-      final a = (j['area'] as List?)?.map((v) => (v as num).toDouble()).toList();
-      if (a != null) s.area = Rect.fromLTWH(a[0], a[1], a[2], a[3]);
-      s.fps = j['fps'] ?? s.fps;
-      s.captureHevc = j['captureHevc'] ?? s.captureHevc;
       s.skipExisting = j['skipExisting'] ?? s.skipExisting;
       s.encode = j['encode'] ?? s.encode;
       s.resolution = j['resolution'] ?? s.resolution;
-      s.videoCodec = j['videoCodec'] ?? s.videoCodec;
-      s.crf = j['crf'] ?? s.crf;
-      s.audioCodec = j['audioCodec'] ?? s.audioCodec;
       s.audioKbps = j['audioKbps'] ?? s.audioKbps;
       s.deleteOriginal = j['deleteOriginal'] ?? s.deleteOriginal;
     } catch (e) {
@@ -179,15 +168,9 @@ class CaptureSettings {
         'byVerses': byVerses,
         'verses': verses,
         'folder': folder,
-        'area': [area.left, area.top, area.width, area.height],
-        'fps': fps,
-        'captureHevc': captureHevc,
         'skipExisting': skipExisting,
         'encode': encode,
         'resolution': resolution,
-        'videoCodec': videoCodec,
-        'crf': crf,
-        'audioCodec': audioCodec,
         'audioKbps': audioKbps,
         'deleteOriginal': deleteOriginal,
       }),
@@ -218,8 +201,8 @@ class NativeCapture {
         'y': s.area.top,
         'w': s.area.width,
         'h': s.area.height,
-        'fps': s.fps,
-        'hevc': s.captureHevc,
+        'fps': 30,
+        'hevc': true,
       });
 
   static Future<void> stop() => _channel.invokeMethod('stop');
@@ -274,14 +257,12 @@ class BatchEncoder {
       '-map', '0:v:0', '-map', '0:a?',
       // Never upscales; -2 keeps the aspect ratio with an even width.
       if (height != null) ...['-vf', "scale=-2:'min($height,ih)':flags=lanczos"],
-      '-c:v', s.videoCodec == 'x265' ? 'libx265' : 'libx264',
+      '-c:v', 'libx265',
       '-preset', 'medium',
-      '-crf', '${s.crf}',
+      '-crf', '23',
       '-pix_fmt', 'yuv420p',
-      if (s.videoCodec == 'x265') ...[
-        '-tag:v', 'hvc1', '-x265-params', 'log-level=error',
-      ],
-      '-c:a', s.audioCodec == 'opus' ? 'libopus' : 'aac',
+      '-tag:v', 'hvc1', '-x265-params', 'log-level=error',
+      '-c:a', 'libopus',
       '-b:a', '${s.audioKbps}k',
       '-movflags', '+faststart',
       '-progress', 'pipe:1', '-nostats',

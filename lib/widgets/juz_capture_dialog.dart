@@ -6,17 +6,15 @@ import 'package:path/path.dart' as path;
 import '../services/ffmpeg_service.dart';
 import '../services/juz_capture_service.dart';
 
-enum CaptureAction { start, selectArea }
-
-/// Edits [s] in place. Returns null if closed.
-Future<CaptureAction?> showCaptureSettingsDialog(
+/// Edits [s] in place. Returns true to start capturing.
+Future<bool> showCaptureSettingsDialog(
   BuildContext context,
   CaptureSettings s, {
   required int Function(int surah) ayahCount,
-}) {
+}) async {
   // Changing it rebuilds the text field with the pasted text.
   var pasted = 0;
-  return showDialog<CaptureAction>(
+  final start = await showDialog<bool>(
     context: context,
     builder: (ctx) => StatefulBuilder(
       builder: (ctx, setState) {
@@ -55,7 +53,6 @@ Future<CaptureAction?> showCaptureSettingsDialog(
             s.byVerses ? VerseList.parse(s.verses, ayahCount) : null;
         final canStart =
             list == null || (list.error == null && list.ranges.isNotEmpty);
-        final wholeWindow = s.area == const Rect.fromLTWH(0, 0, 1, 1);
         return AlertDialog(
           title: const Text('Capture videos', style: TextStyle(fontSize: 16)),
           content: SizedBox(
@@ -119,8 +116,8 @@ Future<CaptureAction?> showCaptureSettingsDialog(
                     ]),
                     const SizedBox(height: 8),
                   ],
-                  Wrap(spacing: 24, runSpacing: 12, children: [
-                    if (!s.byVerses) ...[
+                  if (!s.byVerses) ...[
+                    Wrap(spacing: 24, runSpacing: 12, children: [
                       pick<int>('From Juz', s.fromJuz, juz, (v) {
                         s.fromJuz = v;
                         if (s.toJuz < v) s.toJuz = v;
@@ -129,37 +126,9 @@ Future<CaptureAction?> showCaptureSettingsDialog(
                         s.toJuz = v;
                         if (s.fromJuz > v) s.fromJuz = v;
                       }),
-                    ],
-                    pick<int>('Frame rate', s.fps,
-                        const {30: '30 fps', 60: '60 fps'}, (v) => s.fps = v),
-                    pick<bool>(
-                        'Capture codec',
-                        s.captureHevc,
-                        const {false: 'H.264', true: 'HEVC'},
-                        (v) => s.captureHevc = v),
-                  ]),
-                  const SizedBox(height: 12),
-                  Row(children: [
-                    Expanded(
-                      child: Text(
-                        wholeWindow
-                            ? 'Area: whole window'
-                            : 'Area: ${(s.area.width * 100).round()}% × ${(s.area.height * 100).round()}% of the window',
-                      ),
-                    ),
-                    TextButton(
-                      onPressed: () =>
-                          Navigator.pop(ctx, CaptureAction.selectArea),
-                      child: const Text('Select area'),
-                    ),
-                    TextButton(
-                      onPressed: wholeWindow
-                          ? null
-                          : () => setState(() =>
-                              s.area = const Rect.fromLTWH(0, 0, 1, 1)),
-                      child: const Text('Whole window'),
-                    ),
-                  ]),
+                    ]),
+                    const SizedBox(height: 12),
+                  ],
                   Row(children: [
                     Expanded(
                         child: Text('Save to: ${s.folder}',
@@ -189,27 +158,8 @@ Future<CaptureAction?> showCaptureSettingsDialog(
                             '720p': '720p'
                           },
                           (v) => s.resolution = v),
-                      pick<String>(
-                          'Video',
-                          s.videoCodec,
-                          const {'x265': 'x265', 'x264': 'x264'},
-                          (v) => s.videoCodec = v),
                       pick<int>(
-                          'CRF',
-                          s.crf,
-                          const {
-                            28: '28 (smaller)',
-                            23: '23 (better)',
-                            18: '18 (best)'
-                          },
-                          (v) => s.crf = v),
-                      pick<String>(
-                          'Audio',
-                          s.audioCodec,
-                          const {'aac': 'AAC', 'opus': 'Opus'},
-                          (v) => s.audioCodec = v),
-                      pick<int>(
-                          'Bitrate',
+                          'Audio Bitrate',
                           s.audioKbps,
                           const {16: '16k', 32: '32k', 192: '192k'},
                           (v) => s.audioKbps = v),
@@ -220,7 +170,7 @@ Future<CaptureAction?> showCaptureSettingsDialog(
                   const SizedBox(height: 8),
                   Text(
                     '${s.byVerses ? 'Press Esc to stop capturing.' : 'Press Esc once to stop after the current Juz, or twice to stop at once.'} '
-                    'The window stays on top, and the progress shows in its title bar.',
+                    'The video shows the window above the timeline. The window stays on top, and the progress shows in its title bar.',
                     style: const TextStyle(fontSize: 12, color: Colors.white54),
                   ),
                 ],
@@ -234,7 +184,7 @@ Future<CaptureAction?> showCaptureSettingsDialog(
             FilledButton(
               autofocus: true,
               onPressed: canStart
-                  ? () => Navigator.pop(ctx, CaptureAction.start)
+                  ? () => Navigator.pop(ctx, true)
                   : null,
               child: const Text('Start capture'),
             ),
@@ -243,103 +193,7 @@ Future<CaptureAction?> showCaptureSettingsDialog(
       },
     ),
   );
-}
-
-/// Drag a rectangle over the player. Returns fractions of the window, or null.
-Future<Rect?> showCaptureAreaSelector(BuildContext context) {
-  return showGeneralDialog<Rect>(
-    context: context,
-    barrierColor: Colors.transparent,
-    transitionDuration: Duration.zero,
-    pageBuilder: (ctx, _, __) => const _AreaSelector(),
-  );
-}
-
-class _AreaSelector extends StatefulWidget {
-  const _AreaSelector();
-
-  @override
-  State<_AreaSelector> createState() => _AreaSelectorState();
-}
-
-class _AreaSelectorState extends State<_AreaSelector> {
-  Offset? _from;
-  Offset? _to;
-
-  @override
-  Widget build(BuildContext context) {
-    final size = MediaQuery.sizeOf(context);
-    final rect = _from == null || _to == null
-        ? null
-        : Rect.fromPoints(_from!, _to!).intersect(Offset.zero & size);
-    return MouseRegion(
-      cursor: SystemMouseCursors.precise,
-      child: GestureDetector(
-        behavior: HitTestBehavior.opaque,
-        onTap: () => Navigator.pop(context),
-        onPanStart: (d) => setState(() {
-          _from = d.localPosition;
-          _to = d.localPosition;
-        }),
-        onPanUpdate: (d) => setState(() => _to = d.localPosition),
-        onPanEnd: (_) {
-          final r = rect;
-          if (r == null || r.width < 40 || r.height < 40) {
-            Navigator.pop(context);
-            return;
-          }
-          Navigator.pop(
-            context,
-            Rect.fromLTWH(r.left / size.width, r.top / size.height,
-                r.width / size.width, r.height / size.height),
-          );
-        },
-        child: CustomPaint(
-          size: size,
-          painter: _AreaPainter(rect),
-          child: const Align(
-            alignment: Alignment.topCenter,
-            child: Padding(
-              padding: EdgeInsets.all(16),
-              child: Material(
-                color: Colors.black87,
-                child: Padding(
-                  padding: EdgeInsets.all(8),
-                  child: Text('Drag over the area to record (click to cancel)',
-                      style: TextStyle(color: Colors.white)),
-                ),
-              ),
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-class _AreaPainter extends CustomPainter {
-  _AreaPainter(this.rect);
-
-  final Rect? rect;
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    var shade = Path()..addRect(Offset.zero & size);
-    if (rect != null) {
-      shade = Path.combine(
-          PathOperation.difference, shade, Path()..addRect(rect!));
-      canvas.drawRect(
-          rect!,
-          Paint()
-            ..style = PaintingStyle.stroke
-            ..strokeWidth = 2
-            ..color = Colors.redAccent);
-    }
-    canvas.drawPath(shade, Paint()..color = Colors.black38);
-  }
-
-  @override
-  bool shouldRepaint(_AreaPainter old) => old.rect != rect;
+  return start ?? false;
 }
 
 /// Encodes [files] one at a time, showing progress. Returns the result lines.

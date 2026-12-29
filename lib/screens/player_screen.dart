@@ -363,6 +363,7 @@ class _PlayerScreenState extends State<PlayerScreen>
   Offset? _blurDragStart;
   Offset? _blurDragCurrent;
   final GlobalKey _videoStackKey = GlobalKey();
+  final GlobalKey _timelineKey = GlobalKey();
 
   bool _isLoadingAudioStreams = false;
   DateTime? _lastAudioStreamFetch;
@@ -10331,6 +10332,7 @@ class _PlayerScreenState extends State<PlayerScreen>
       ),
           if (_imagePath == null)
           PlayerControls(
+            timelineKey: _timelineKey,
             hideTitle: true,
             audiobook: _currentAudiobook ??
                 AudiobookMetadata(
@@ -10640,6 +10642,7 @@ class _PlayerScreenState extends State<PlayerScreen>
     }
 
     return PlayerControls(
+      timelineKey: _timelineKey,
       hideTitle: _captionActive || _hideChapterTitle,
       audiobook: _currentAudiobook ??
           AudiobookMetadata(
@@ -11500,24 +11503,30 @@ class _PlayerScreenState extends State<PlayerScreen>
     }
     setState(() => _showPanel = false);
     final settings = await CaptureSettings.load();
-    while (true) {
-      if (!mounted) return;
-      final action = await showCaptureSettingsDialog(
-        context,
-        settings,
-        ayahCount: (surah) => quranVerseCounts[surah]!,
-      );
-      await settings.save();
-      if (!mounted) return;
-      if (action == null) {
-        _focusNode.requestFocus();
-        return;
-      }
-      if (action == CaptureAction.start) break;
-      final area = await showCaptureAreaSelector(context);
-      if (area != null) settings.area = area;
+    if (!mounted) return;
+    final start = await showCaptureSettingsDialog(
+      context,
+      settings,
+      ayahCount: (surah) => quranVerseCounts[surah]!,
+    );
+    await settings.save();
+    if (!mounted) return;
+    if (!start) {
+      _focusNode.requestFocus();
+      return;
     }
     await _runJuzCapture(settings);
+  }
+
+  /// The window from its top down to the timeline, in fractions of its size.
+  /// The whole window when no timeline is shown, as with an open image.
+  Rect _areaAboveTimeline() {
+    const whole = Rect.fromLTWH(0, 0, 1, 1);
+    final box = _timelineKey.currentContext?.findRenderObject();
+    if (box is! RenderBox || !box.hasSize) return whole;
+    final height = box.localToGlobal(Offset.zero).dy /
+        MediaQuery.sizeOf(context).height;
+    return height > 0 && height < 1 ? Rect.fromLTWH(0, 0, 1, height) : whole;
   }
 
   /// The loaded reciter's audiobook that contains [surah].
@@ -11769,6 +11778,7 @@ class _PlayerScreenState extends State<PlayerScreen>
     Timer? watchdog;
     try {
       if (await File(part).exists()) await File(part).delete();
+      settings.area = _areaAboveTimeline();
       await NativeCapture.start(part, settings);
       await Future.delayed(const Duration(milliseconds: 300));
       await player.play();
