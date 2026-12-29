@@ -1,0 +1,61 @@
+{
+  "title": "Ilgā gaidīšana caur bēdām",
+  "intro": "Iedomājieties ģimeni, ko raksturo dziļa mīlestība un pēkšņs zaudējums, kur viens cilvēks pārcieš gadus ilgu atšķirtību, piesardzīgi brīdina mīļotos un atsakās zaudēt cerības uz Allāha sniegto atvieglojumu. Sekojiet bēdu, pacietības un atjaunotas redzes pazīmēm, lai atklātu, kas ir šis Allāha kalps.",
+  "clues": [
+    "Esmu Allāha kalps, kurš saņēma vadību un tika izraudzīts starp taisnīgajiem.",
+    "Man bija daudz bērnu, un viens no viņiem sapnī redzēja vienpadsmit zvaigznes, sauli un mēnesi, kas noliecās viņu priekšā.",
+    "Es brīdināju savus bērnus ieiet caur atsevišķiem vārtiem un uzticēju viņu lietas Allāham.",
+    "Es zaudēju mīļotu bērnu un teicu, ka Allāhs ir labākais aizbildnis un visžēlīgākais no žēlsirdīgajiem.",
+    "Manas acis nobālēja no bēdām par to vienu, kuru man pietrūka, tomēr es teicu saviem bērniem, lai viņi nezaudē cerību uz Allāha atvieglojumu.",
+    "Es novērsos no saviem bērniem, sacīdams: “Ak, bēdas par to, kuru zaudēju!” Un mana redze atgriezās, kad man uz sejas tika uzlikts mana bērna apģērbs."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Pravietis Jakubs (Jēkabs)",
+        "Pravietis Jusufs (Jāzeps)",
+        "Pravietis Išaks (Īzāks)",
+        "Pravietis Haruns (Ārons)",
+        "Pravietis Mūsa (Mozus)"
+      ],
+      "answer": "Pravietis Jakubs (Jēkabs)"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Brāļu un māsu iemetiens akā",
+        "Jūras šķiršana ar personālu",
+        "Liela kuģa būvēšana plūdiem",
+        "Zaudēt mīļoto bērnu un sērot līdz acu balināšanai",
+        "Tikt norītai lielai zivij"
+      ],
+      "answer": "Zaudēt mīļoto bērnu un sērot līdz acu balināšanai"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Apģērbs, kas uzmets pār seju, atjauno redzi",
+        "Kamielis, kas sūtīta kā zīme",
+        "Persona, kas pārvērtās par čūsku",
+        "Degošs krūms svētajā ielejā",
+        "Valis, kas norijis pravieti"
+      ],
+      "answer": "Apģērbs, kas uzmets pār seju, atjauno redzi"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Liela zivs izmeta pravieti krastā",
+        "Redze atgriezās pēc tam, kad apģērbs tika uzlikts uz sejas",
+        "Jūra sadalījās divās daļās",
+        "Plūdi iznīcināja neticīgos",
+        "Tika dota valstība un piešķirta gudrība"
+      ],
+      "answer": "Redze atgriezās pēc tam, kad apģērbs tika uzlikts uz sejas"
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

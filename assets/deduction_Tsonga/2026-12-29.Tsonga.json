@@ -1,0 +1,61 @@
+{
+  "title": "Ku Rindza Nkarhi Wo Leha hi ku tirhisa Khombo",
+  "intro": "Anakanya hi ndyangu lowu funghiweke hi rirhandzu lerikulu ni ku lahlekeriwa hi xitshuketa, laha munhu un’we a tiyiselaka malembe yo tala a ri karhi a hambana, a tsundzuxa varhandziwa va yena hi vukheta, naswona a ala ku heleriwa hi ntshembo hi ku ntshunxiwa eka Allah. Landzelela swikombiso swa gome, ku lehisa mbilu, na ku vona loku vuyeleriweke ku paluxa leswaku nandza loyi wa Allah i mani.",
+  "clues": [
+    "Ndzi nandza wa Allah loyi a amukeleke nkongomiso naswona ndzi hlawuriweke exikarhi ka lava lulameke.",
+    "A ndzi ri na vana vo tala, naswona un’wana wa vona u vone enorhweni tinyeleti ta khume-n’we, dyambu ni n’weti swi va khinsamile.",
+    "Ndzi tsundzuxe vana va mina leswaku va nghena hi tinyangwa leti hambaneke kutani ndzi tshembisa timhaka ta vona eka Allah.",
+    "Ndzi lahlekeriwe hi n’wana la rhandzekaka, naswona ndzi vule leswaku Allah i muhlayisi lonene ni la nga ni tintswalo swinene eka lava nga ni tintswalo.",
+    "Mahlo ya mina ma basa hikwalaho ka gome hikwalaho ka loyi a ndzi n’wi pfumala, hambiswiritano ndzi byele vana va mina leswaku va nga heli matimba hi ku ntshunxeka eka Allah.",
+    "Ndzi fularhele vana va mina ndzi ku, Wena ku vilela hi loyi ndzi lahlekeke, kutani ku vona ka mina ku vuyile loko nguvu ya n'wana wa mina yi lahleriwa emahlweni ka mina."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Xana Ndzi mani?",
+      "options": [
+        "Muprofeta Yaqub (Yakobo) .",
+        "Muprofeta Yusuf (Yosefa) .",
+        "Muprofeta Ishaq (Isaka) .",
+        "Muprofeta Haruni (Aroni) .",
+        "Muprofeta Musa (Muxe) ."
+      ],
+      "answer": "Muprofeta Yaqub (Yakobo) ."
+    },
+    "trial": {
+      "label": "Xikambelo/Xiendlakalo",
+      "options": [
+        "Ku lahleriwa exihlobyeni hi vamakwavo",
+        "Ku avanyisa lwandle hi nhonga",
+        "Ku aka xikepe lexikulu xa ndhambi",
+        "Ku lahlekeriwa hi n’wana la rhandzekaka ni ku rila ku kondza mahlo ma basa",
+        "Ku mitiwa hi nhlampfi leyikulu"
+      ],
+      "answer": "Ku lahlekeriwa hi n’wana la rhandzekaka ni ku rila ku kondza mahlo ma basa"
+    },
+    "location": {
+      "label": "Xiphemu xa Nkoka",
+      "options": [
+        "Xiambalo lexi lahliweke ehenhla ka xikandza lexi vuyiselaka ku vona",
+        "Kamela ya xisati leyi rhumeriweke tanihi xikombiso",
+        "Nhonga leyi hundzukeke nyoka",
+        "Xihlahla lexi pfurhaka enkoveni wo kwetsima",
+        "Whale leyi miteke muprofeta"
+      ],
+      "answer": "Xiambalo lexi lahliweke ehenhla ka xikandza lexi vuyiselaka ku vona"
+    },
+    "outcome": {
+      "label": "Mbuyelo",
+      "options": [
+        "Nhlampfi leyikulu yi lahlele muprofeta loyi eribuweni",
+        "Ku vona ku vuyile endzhaku ka loko nguvu yi lahliwile ehenhla ka xikandza",
+        "Lwandle ri avanile ri va swiphemu swimbirhi",
+        "Ndhambi yi lovise lava nga pfumeriki",
+        "Mfumo wu nyikiwile naswona vutlhari byi nyikiwile"
+      ],
+      "answer": "Ku vona ku vuyile endzhaku ka loko nguvu yi lahliwile ehenhla ka xikandza"
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

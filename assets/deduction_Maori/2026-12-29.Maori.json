@@ -1,0 +1,61 @@
+{
+  "title": "Te Tatari Roa i roto i te Pōuri",
+  "intro": "Whakaarohia he whare e tohuhia ana e te aroha nui me te mate ohorere, e manawanui ana tetahi tangata i te wehenga mō ngā tau maha, e whakatūpato ana i ōna whanaunga me te tūpato, ā, e kore e ngakaukore ki te whakaoranga mai i a Allah. Whāia ngā tohu o te pouri, te manawanui, me te tirohanga hou kia kitea ai ko wai tēnei pononga a Allah.",
+  "clues": [
+    "He pononga ahau nā Allah i whiwhi i te arataki, ā, i whiriwhiria i roto i te hunga tika.",
+    "He tokomaha aku tamariki, ā, i kite tetahi o rātou i roto i te moemoeā tekau mā tahi ngā whetū, te rā, me te marama e piko ana ki a rātou.",
+    "I whakatūpato ahau i aku tamariki kia tomo mā roto i ngā kūaha motuhake, ā, i tukua atu e ahau ā rātou mahi ki a Allah.",
+    "I ngaro taku tamaiti e arohaina ana, ā, i mea ahau ko Allah te kaitiaki pai rawa atu, te tino aroha o te hunga aroha.",
+    "I mā ōku kanohi i te pouri mō te mea i ngaro i ahau, heoi i mea atu ahau ki aku tamariki kia kaua e ngakaukore ki te whakaoranga mai i a Allah.",
+    "Ka tahuri ke atu ahau i aku tamariki me te kī, Aue te pouri mō te mea i ngaro i ahau, ā, ka hoki mai ōku kanohi i te wā i pania ai te kākahu o taku tamaiti ki tōku mata."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Poropiti a Hākupa (Hākopa)",
+        "Poropiti a Hohepa (Yusup)",
+        "Poropiti a Ihaka (Ihaka)",
+        "Poropiti a Haruna (Arona)",
+        "Poropiti a Mohi (Mōhi)"
+      ],
+      "answer": "Poropiti a Hākupa (Hākopa)"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te makanga ki roto i te poka e ngā tuākana/teina",
+        "Te wehe i te moana ki te tokotoko",
+        "Te hanga i tētahi waka nui mō te waipuke",
+        "Te ngaromanga o tētahi tamaiti e arohaina ana, me te pouri tae noa ki te mā o ngā kanohi",
+        "Te horomia e te ika nui"
+      ],
+      "answer": "Te ngaromanga o tētahi tamaiti e arohaina ana, me te pouri tae noa ki te mā o ngā kanohi"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "He kākahu e taupokina ana te mata hei whakaora i te tirohanga",
+        "He kamera uha i tukuna mai hei tohu",
+        "He tokotoko i huri hei nakahi",
+        "He rakau e mura ana i roto i te awaawa tapu",
+        "He tohorā i horomia tētahi poropiti"
+      ],
+      "answer": "He kākahu e taupokina ana te mata hei whakaora i te tirohanga"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I maka te poropiti e te ika nui ki uta",
+        "I hoki mai te tirohanga i muri i te paninga o te kākahu ki te mata",
+        "I wehea te moana kia rua ngā wāhanga",
+        "I whakangaromia te hunga whakaponokore e te waipuke",
+        "I hoatu he kingitanga, i homai hoki te whakaaro nui"
+      ],
+      "answer": "I hoki mai te tirohanga i muri i te paninga o te kākahu ki te mata"
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

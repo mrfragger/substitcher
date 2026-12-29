@@ -1,0 +1,61 @@
+{
+  "title": "Gam-gussa arkaly uzak garaşmak",
+  "intro": "Çuňňur söýgi we duýdansyz ýitgi bilen alamatlanan bir öýi göz öňüne getiriň, bu ýerde bir adam ýyllaryň dowamynda aýralyga çydap, ýakynlaryny seresaplylyk bilen duýdurýar we Allanyň berýän ýeňilliginden umytsyzlanmaýar. Allanyň bu bendesiniň kimdigini bilmek üçin gynanç, sabyrlylyk we gözleriň dikeldilmegi alamatlaryna eýeriň.",
+  "clues": [
+    "Men hidaýat alan we salyhlaryň arasynda saýlanan Allanyň bendesidirin.",
+    "Meniň köp çagam bardy, olaryň biri düýşünde on bir ýyldyzyň, günüň we aýyň olara sežde edýändigini gördi.",
+    "Çagalaryma aýry derwezelerden girmegi duýdurdym we işlerini Alla tabşyrdym.",
+    "Men söýgüli çagamy ýitirdim we Allanyň iň gowy goragçy we merhemetlileriň iň merhemetlisidigini aýtdym.",
+    "Gözlerim ýitirenim üçin gynançdan akardy, ýöne çagalaryma Allanyň lütfünden umytsyz bolmaň diýdim.",
+    "Çagalarymdan ýüz öwürdim we: \"Ýitiren adamym üçin gynanç!\" diýip, çagamyň köýnegi ýüzüme atylanda, gözüm gaýdyp geldi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kim?",
+      "options": [
+        "Ýakup pygamber (Ýakup)",
+        "Ýusup pygamber (Ýusup)",
+        "Yshak pygamber (Ishak)",
+        "Harun pygamber (Harun)",
+        "Musa pygamber (Musa)"
+      ],
+      "answer": "Ýakup pygamber (Ýakup)"
+    },
+    "trial": {
+      "label": "Synag/Waka",
+      "options": [
+        "Doganlar tarapyndan guýa taşlanýar",
+        "Deňzi taýak bilen bölmek",
+        "Suw joşmasy üçin uly gämi gurmak",
+        "Söýgüli çagany ýitirmek we gözler akarýança gynanmak",
+        "Uly balyk tarapyndan ýuwutulýar"
+      ],
+      "answer": "Söýgüli çagany ýitirmek we gözler akarýança gynanmak"
+    },
+    "location": {
+      "label": "Esasy element",
+      "options": [
+        "Ýüze geýilýän eşik görmegi dikeltmäge kömek edýär",
+        "Yşarat hökmünde iberilen dişi düýe",
+        "Ýylana öwrülen taýak",
+        "Mukaddes jülgede ýanýan gyrymsy agaç",
+        "Pygamberi ýuwdan kit"
+      ],
+      "answer": "Ýüze geýilýän eşik görmegi dikeltmäge kömek edýär"
+    },
+    "outcome": {
+      "label": "Netije",
+      "options": [
+        "Uly balyk pygamberi kenara taşlady",
+        "Eşik ýüzüne çalnandan soň, göz gaýdyp geldi",
+        "Deňiz iki bölege bölündi",
+        "Kafirleri sil heläk etdi",
+        "Patyşalyk berildi we akyldarlyk berildi"
+      ],
+      "answer": "Eşik ýüzüne çalnandan soň, göz gaýdyp geldi"
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

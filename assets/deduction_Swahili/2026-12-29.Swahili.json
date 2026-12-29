@@ -1,0 +1,61 @@
+{
+  "title": "Kusubiri kwa Muda Mrefu Kupitia Huzuni",
+  "intro": "Hebu fikiria familia yenye upendo mkubwa na hasara ya ghafla, ambapo mtu mmoja huvumilia miaka mingi ya kutengana, huwaonya wapendwa wake kwa tahadhari, na kukataa kukata tamaa ya kupata nafuu kutoka kwa Mwenyezi Mungu. Fuata ishara za huzuni, uvumilivu, na kuona tena ili kumtambua mtumishi huyu wa Mwenyezi Mungu ni nani.",
+  "clues": [
+    "Mimi ni mtumishi wa Mwenyezi Mungu niliyepokea mwongozo na nilichaguliwa miongoni mwa watu wema.",
+    "Nilikuwa na watoto wengi, na mmoja wao aliona katika ndoto nyota kumi na moja, jua, na mwezi zikiwasujudia.",
+    "Niliwaonya watoto wangu waingie kupitia malango tofauti na nikamkabidhi Mwenyezi Mungu mambo yao.",
+    "Nilimpoteza mtoto mpendwa, na nikasema kwamba Mwenyezi Mungu ndiye mlinzi bora na mwenye huruma zaidi kuliko wote.",
+    "Macho yangu yaligeuka meupe kutokana na huzuni kwa yule niliyemkosa, lakini niliwaambia watoto wangu wasikate tamaa ya kupata nafuu kutoka kwa Mwenyezi Mungu.",
+    "Niligeuka mbali na watoto wangu nikisema, Ee huzuni kwa yule niliyempoteza, na macho yangu yakarudi wakati vazi la mtoto wangu lilipofunikwa usoni mwangu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Nabii Yaqub (Yakobo)",
+        "Nabii Yusufu (Yusufu)",
+        "Nabii Ishaq (Isaka)",
+        "Nabii Harun (Haruni)",
+        "Nabii Musa (Musa)"
+      ],
+      "answer": "Nabii Yaqub (Yakobo)"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Kutupwa kisimani na ndugu",
+        "Kugawanya bahari kwa fimbo",
+        "Kujenga chombo kikubwa kwa ajili ya mafuriko",
+        "Kupoteza mtoto mpendwa na kuomboleza hadi macho yalipoanza kung'aa",
+        "Kumezwa na samaki mkubwa"
+      ],
+      "answer": "Kupoteza mtoto mpendwa na kuomboleza hadi macho yalipoanza kung'aa"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Vazi lililowekwa juu ya uso linalorejesha macho",
+        "Ngamia jike aliyetumwa kama ishara",
+        "Fimbo iliyogeuka kuwa nyoka",
+        "Kichaka kinachowaka moto katika bonde takatifu",
+        "Nyangumi aliyemmeza nabii"
+      ],
+      "answer": "Vazi lililowekwa juu ya uso linalorejesha macho"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Samaki mkubwa alimtupa nabii ufukweni",
+        "Mtazamo ulirudi baada ya vazi hilo kutupwa usoni",
+        "Bahari iligawanyika katika sehemu mbili",
+        "Mafuriko yaliwaangamiza makafiri",
+        "Ufalme ulipewa na hekima ikapewa"
+      ],
+      "answer": "Mtazamo ulirudi baada ya vazi hilo kutupwa usoni"
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

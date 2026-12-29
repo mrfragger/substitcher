@@ -1,0 +1,61 @@
+{
+  "title": "Długie oczekiwanie w smutku",
+  "intro": "Wyobraź sobie dom naznaczony głęboką miłością i nagłą stratą, gdzie jedna osoba znosi lata rozłąki, z ostrożnością ostrzega bliskich i nie traci nadziei na ulgę od Allaha. Podążaj za znakami żalu, cierpliwości i odzyskanego wzroku, aby odkryć, kim jest ten sługa Allaha.",
+  "clues": [
+    "Jestem sługą Allaha, który otrzymał wskazówki i został wybrany spośród sprawiedliwych.",
+    "Miałam wiele dzieci i jedno z nich zobaczyło we śnie jedenaście gwiazd, słońce i księżyc oddające im pokłon.",
+    "Ostrzegłem moje dzieci, aby wchodziły przez oddzielne bramy i powierzyłem swoje sprawy Allahowi.",
+    "Straciłam ukochane dziecko i powiedziałam, że Allah jest najlepszym opiekunem i najbardziej miłosiernym spośród miłosiernych.",
+    "Moje oczy zbielały ze smutku na myśl o tym, kogo przegapiłem, jednak powiedziałem moim dzieciom, aby nie traciły nadziei na ulgę od Allaha.",
+    "Odwróciłam się od moich dzieci, mówiąc: O żalu za tym, które utraciłam, i odzyskałam wzrok, gdy szata mojego dziecka została zarzucona na moją twarz."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Prorok Jakub (Jakub)",
+        "Prorok Jusuf (Józef)",
+        "Prorok Izaak (Izaak)",
+        "Prorok Harun (Aaron)",
+        "Prorok Musa (Mojżesz)"
+      ],
+      "answer": "Prorok Jakub (Jakub)"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Wrzucenie do studni przez rodzeństwo",
+        "Rozdzielenie morza laską",
+        "Budowa dużego statku na wypadek powodzi",
+        "Utrata ukochanego dziecka i żałoba aż do zbielenia oczu",
+        "Być połkniętym przez wielką rybę"
+      ],
+      "answer": "Utrata ukochanego dziecka i żałoba aż do zbielenia oczu"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Szata nałożona na twarz, przywracająca wzrok",
+        "Wielbłądzica wysłana jako znak",
+        "Laska, która stała się wężem",
+        "Płonący krzew w świętej dolinie",
+        "Wieloryb, który połknął proroka"
+      ],
+      "answer": "Szata nałożona na twarz, przywracająca wzrok"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Wielka ryba wyrzuciła proroka na brzeg",
+        "Wzrok powrócił po założeniu szaty na twarz",
+        "Morze podzieliło się na dwie części",
+        "Potop zniszczył niewiernych",
+        "Dano królestwo i dano mądrość"
+      ],
+      "answer": "Wzrok powrócił po założeniu szaty na twarz"
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

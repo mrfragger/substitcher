@@ -1,0 +1,61 @@
+{
+  "title": "Dlouhé čekání skrze smutek",
+  "intro": "Představte si domácnost poznamenanou hlubokou láskou a náhlou ztrátou, kde jeden jedinec snáší roky odloučení, opatrně varuje své blízké a odmítá zoufat z úlevy od Alláha. Sledujte znamení zármutku, trpělivosti a obnoveného zraku, abyste odhalili, kdo je tímto Alláhovým služebníkem.",
+  "clues": [
+    "Jsem služebník Alláha, který byl vedený správným směrem a byl vybrán z bohabojných.",
+    "Měl jsem mnoho dětí a jedno z nich ve snu vidělo jedenáct hvězd, slunce a měsíc, jak se jim klanějí.",
+    "Varoval jsem své děti, aby vstupovaly oddělenými branami, a svěřil jsem jejich záležitosti Alláhovi.",
+    "Ztratil jsem milované dítě a řekl jsem, že Alláh je nejlepším ochráncem a nejmilosrdnějším z milosrdných.",
+    "Zbělely mi oči zármutkem nad tím, koho jsem zmeškal, přesto jsem svým dětem řekl, aby nezoufale očekávaly úlevu od Alláha.",
+    "Odvrátila jsem se od svých dětí a řekla: „Ó, líto mi toho, koho jsem ztratila.“ A můj zrak se vrátil, když mi přes obličej přehodili oděv mého dítěte."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Prorok Jakub (Jakub)",
+        "Prorok Jusuf (Josef)",
+        "Prorok Izák (Išák)",
+        "Prorok Harun (Áron)",
+        "Prorok Músa (Mojžíš)"
+      ],
+      "answer": "Prorok Jakub (Jakub)"
+    },
+    "trial": {
+      "label": "Zkušební verze/událost",
+      "options": [
+        "Být vhozen do studny sourozenci",
+        "Rozdělení moře holí",
+        "Stavba velké lodi pro případ povodně",
+        "Ztráta milovaného dítěte a truchlení, dokud mi oči nezbělaly",
+        "Být spolknut velkou rybou"
+      ],
+      "answer": "Ztráta milovaného dítěte a truchlení, dokud mi oči nezbělaly"
+    },
+    "location": {
+      "label": "Klíčový prvek",
+      "options": [
+        "Oděv přehozený přes obličej vracející zrak",
+        "Velbloudice poslána jako znamení",
+        "Hůl, která se proměnila v hada",
+        "Hořící keř v posvátném údolí",
+        "Velryba, která spolkla proroka"
+      ],
+      "answer": "Oděv přehozený přes obličej vracející zrak"
+    },
+    "outcome": {
+      "label": "Výsledek",
+      "options": [
+        "Velká ryba shodila proroka na břeh",
+        "Zrak se vrátil poté, co byl oděv přehozen přes obličej",
+        "Moře se rozdělilo na dvě části",
+        "Povodeň zničila nevěřící",
+        "Bylo dáno království a byla udělena moudrost"
+      ],
+      "answer": "Zrak se vrátil poté, co byl oděv přehozen přes obličej"
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

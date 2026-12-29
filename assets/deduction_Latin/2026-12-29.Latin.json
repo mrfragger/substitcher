@@ -1,0 +1,61 @@
+{
+  "title": "Longa Exspectatio per Tristitiam",
+  "intro": "Finge domum amore profundo et subito iactura notatam, ubi una persona annos separationis tolerat, caros caute monet, et de auxilio ab Allah desperare recusat. Signa doloris, patientiae, et visionis restitutae sequere ut detegas quis sit hic servus Allah.",
+  "clues": [
+    "Servus Allah sum, qui gubernationem accepi et inter iustos electus sum.",
+    "Multos liberos habui, et unus ex eis in somnio vidit undecim stellas, solem et lunam eis prosternentes.",
+    "Liberos meos monui ut per portas separatas intrarent et res suas Allah commendavi.",
+    "Filium carissimum amisi, et dixi Allah esse optimum custodem et misericordissimum misericordium.",
+    "Oculi mei prae dolore super eum quem desideraveram caliginosi facti sunt, attamen liberis meis dixi ne de solatio ab Allah desperarent.",
+    "Averti me a liberis meis dicens, \"O dolor pro eo quem amisi,\" et rediit visus meus cum vestimentum filii mei super faciem meam impositum est."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Propheta Yaqub (Iacob)",
+        "Propheta Yusuf (Iosephus)",
+        "Propheta Isaac (Isaac)",
+        "Propheta Harun (Aaron)",
+        "Propheta Musa (Moses)"
+      ],
+      "answer": "Propheta Yaqub (Iacob)"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "A fratribus et sororibus in puteum proiectus",
+        "Mare baculo aperiens",
+        "Magnam navem diluvii aedificans",
+        "Amittendo dilectum filium et lugendo donec oculi albescant",
+        "Ab magno pisce deglutitus"
+      ],
+      "answer": "Amisso dilecto filio et lugente donec oculi albescant"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Vestimentum super faciem impositum visum restituens",
+        "Camella in signum missa",
+        "Baculus qui in serpentem factus est",
+        "Rubus ardens in valle sacra",
+        "Balaena quae prophetam devoravit"
+      ],
+      "answer": "Vestimentum super faciem impositum visum restituens"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "Magnus piscis prophetam in litus iecit",
+        "Visus rediit postquam vestimentum super faciem impositum est",
+        "Mare in duas partes divisum est",
+        "Diluvium infideles delevit",
+        "Regnum datum est et sapientia concessa est"
+      ],
+      "answer": "Visus rediit postquam vestimentum super faciem impositum est"
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

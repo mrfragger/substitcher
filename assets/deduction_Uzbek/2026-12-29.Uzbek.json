@@ -1,0 +1,61 @@
+{
+  "title": "Qayg'u orqali uzoq kutish",
+  "intro": "Chuqur sevgi va to'satdan yo'qotish bilan ajralib turadigan oilani tasavvur qiling, unda bir kishi yillar davomida ajralishlarga chidaydi, yaqinlarini ehtiyotkorlik bilan ogohlantiradi va Allohning yordamidan umidsizlikka tushmaydi. Allohning bu bandasi kimligini aniqlash uchun qayg'u, sabr va ko'rish qobiliyatining belgilariga amal qiling.",
+  "clues": [
+    "Men Allohning hidoyat topgan va solihlar orasidan tanlangan bandasiman.",
+    "Mening ko'p farzandlarim bor edi, ulardan biri tushida o'n bitta yulduz, quyosh va oyning ularga sajda qilayotganini ko'rdi.",
+    "Men farzandlarimni alohida eshiklardan kirishga chaqirdim va ularning ishlarini Allohga topshirdim.",
+    "Men sevimli farzandimni yo'qotdim va Alloh eng yaxshi vasiy va rahmlilarning eng rahmlisi ekanligini aytdim.",
+    "Ko'zlarim sog'inganim uchun qayg'udan oqardi, lekin bolalarimga Allohning marhamatidan umidsizlikka tushmaslikni aytdim.",
+    "Men farzandlarimdan yuz o'girdim va: \"Yo'qotganim uchun qayg'u\", dedim. Farzandimning kiyimi yuzimga tashlanganda ko'zlarim yana ko'rindi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Payg'ambar Yaqub (Yoqub)",
+        "Yusuf payg'ambar (Yusuf)",
+        "Payg'ambar Ishoq (Ishoq)",
+        "Payg'ambar Horun (Horun)",
+        "Muso payg'ambar (Muso)"
+      ],
+      "answer": "Payg'ambar Yaqub (Yoqub)"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Aka-ukalar tomonidan quduqqa tashlanmoqda",
+        "Dengizni tayoq bilan ajratish",
+        "Toshqin uchun katta kema qurish",
+        "Sevimli farzandini yo'qotish va ko'zlari oqarguncha qayg'urish",
+        "Katta baliq tomonidan yutib yuborilmoqda"
+      ],
+      "answer": "Sevimli farzandini yo'qotish va ko'zlari oqarguncha qayg'urish"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Yuzga kiyilgan kiyim ko'rish qobiliyatini tiklaydi",
+        "Belgi sifatida yuborilgan urg'ochi tuya",
+        "Ilonga aylangan tayoq",
+        "Muqaddas vodiyda yonayotgan buta",
+        "Payg'ambarni yutib yuborgan kit"
+      ],
+      "answer": "Yuzga kiyilgan kiyim ko'rish qobiliyatini tiklaydi"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Katta baliq payg'ambarni qirg'oqqa uloqtirdi",
+        "Kiyim yuzga tashlanganidan keyin ko'rish qobiliyati qaytdi",
+        "Dengiz ikki qismga bo'lindi",
+        "Kofirlarni suv toshqini vayron qildi",
+        "Shohlik berildi va donolik berildi"
+      ],
+      "answer": "Kiyim yuzga tashlanganidan keyin ko'rish qobiliyati qaytdi"
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

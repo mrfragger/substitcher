@@ -1,0 +1,61 @@
+{
+  "title": "Kumirira Nguva Refu Nekusuwa",
+  "intro": "Fungidzira mhuri ine rudo rwakadzama uye kurasikirwa kamwe kamwe, uko munhu mumwe chete anotsungirira makore ekuparadzana, anonyevera vadikanwi vake nokungwarira, uye anoramba kurasikirwa nerubatsiro kubva kuna Allah. Tevedzera zviratidzo zvekusuruvara, mwoyo murefu, uye kuonazve kuti uone kuti muranda uyu waAllah ndiani.",
+  "clues": [
+    "Ndiri mushumiri waAllah akagamuchira gwara uye ndakasarudzwa pakati pevakarurama.",
+    "Ndakava nevana vakawanda, uye mumwe wavo akaona muhope nyeredzi gumi nerimwe, zuva, nemwedzi zvichivapfugamira.",
+    "Ndakayambira vana vangu kuti vapinde nemasuo akasiyana uye ndakaisa zvinhu zvavo kuna Allah.",
+    "Ndakarasikirwa nemwana wandinoda, uye ndakati Allah ndiye muchengeti akanakisisa uye ane tsitsi kupfuura vose.",
+    "Maziso angu akacheneruka nekuda kwekusuwa kwandakanga ndasuwa, asi ndakaudza vana vangu kuti vasarasikirwa nerubatsiro kubva kuna Allah.",
+    "Ndakafuratira vana vangu ndichiti, “Maiwe, nhamo yandakarasikirwa nayo, uye maziso angu akadzoka pandakapfeka nguo yemwana wangu.”"
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Muporofita Yaqub (Jakobho)",
+        "Muporofita Yusuf (Josefa)",
+        "Muprofita Ishaq (Isaka)",
+        "Muporofita Harun (Aroni)",
+        "Muporofita Musa (Mosesi)"
+      ],
+      "answer": "Muporofita Yaqub (Jakobho)"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Kukandwa mutsime nevanun'una",
+        "Kuparadzanisa gungwa netsvimbo",
+        "Kuvaka chikepe chikuru chemvura",
+        "Kurasikirwa nemwana wandinoda uye kuchema kusvika maziso achena",
+        "Kumedzwa nehove huru"
+      ],
+      "answer": "Kurasikirwa nemwana wandinoda uye kuchema kusvika maziso achena"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Nguo yakakandwa pamusoro pechiso ichidzorera kuona",
+        "Ngamera hadzi yakatumirwa sechiratidzo",
+        "Tsvimbo yakazova nyoka",
+        "Gwenzi rinopfuta mumupata mutsvene",
+        "Hove huru yakamedza muporofita"
+      ],
+      "answer": "Nguo yakakandwa pamusoro pechiso ichidzorera kuona"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Hove huru yakakanda muporofita pamhenderekedzo yegungwa",
+        "Chiso chakadzoka mushure mekunge chipfeko chaiswa pamusoro pechiso",
+        "Gungwa rakakamurwa kuita zvikamu zviviri",
+        "Mafashamo akaparadza vasingatendi",
+        "Umambo hwakapiwa uye uchenjeri hwakapiwa"
+      ],
+      "answer": "Chiso chakadzoka mushure mekunge chipfeko chaiswa pamusoro pechiso"
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Ilgas laukimas per sielvartą",
+  "intro": "Įsivaizduokite šeimą, kurioje vyrauja gili meilė ir staigi netektis, kur vienas asmuo ištveria daugelį metų išsiskyręs, atsargiai įspėja artimuosius ir atsisako prarasti viltį dėl Alacho teikiamo palengvėjimo. Sekite sielvarto, kantrybės ir atkurto regėjimo ženklus, kad atskleistumėte, kas yra šis Alacho tarnas.",
+  "clues": [
+    "Esu Alacho tarnas, gavęs vedimą ir išrinktas iš teisiųjų.",
+    "Turėjau daug vaikų, ir vienas iš jų sapne pamatė vienuolika žvaigždžių, saulę ir mėnulį, besilenkiančius prieš juos.",
+    "Įspėjau savo vaikus įeiti pro atskirus vartus ir patikėjau jų reikalus Alachui.",
+    "Netekau mylimo vaiko ir sakiau, kad Alachas yra geriausias globėjas ir gailestingiausias iš gailestingųjų.",
+    "Mano akys išblyško iš liūdesio dėl to, kurio ilgėjausi, tačiau pasakiau savo vaikams, kad nenusimintų, jog Alachas suteiks palengvėjimą.",
+    "Nusisukau nuo savo vaikų sakydamas: „O, gaila to, kurį praradau“, ir mano regėjimas sugrįžo, kai mano veidą uždengė vaiko drabužis."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Pranašas Jakubas (Jokūbas)",
+        "Pranašas Jusufas (Juozapas)",
+        "Pranašas Ishaqas (Izaokas)",
+        "Pranašas Harunas (Aaronas)",
+        "Pranašas Mozė (Mozė)"
+      ],
+      "answer": "Pranašas Jakubas (Jokūbas)"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Brolių ir seserų įmestas į šulinį",
+        "Jūrą perskiriant personalu",
+        "Didelio laivo statyba potvyniui",
+        "Netekti mylimo vaiko ir gedėti iki pat akių pabalimo",
+        "Praryti didelės žuvies"
+      ],
+      "answer": "Netekti mylimo vaiko ir gedėti iki pat akių pabalimo"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Drabužis, užmestas ant veido, atkuria regėjimą",
+        "Kupranugarė, siųsta kaip ženklas",
+        "Lazdelė, kuri virto gyvate",
+        "Degantis krūmas šventame slėnyje",
+        "Banginis, prarijęs pranašą"
+      ],
+      "answer": "Drabužis, užmestas ant veido, atkuria regėjimą"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Didelė žuvis išmetė pranašą į krantą",
+        "Regėjimas sugrįžo uždėjus drabužį ant veido",
+        "Jūra suskilo į dvi dalis",
+        "Potvynis sunaikino netikinčiuosius",
+        "Buvo duota karalystė ir suteikta išmintis"
+      ],
+      "answer": "Regėjimas sugrįžo uždėjus drabužį ant veido"
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

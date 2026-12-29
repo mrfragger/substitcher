@@ -1,0 +1,61 @@
+{
+  "title": "Dolgo čakanje skozi žalost",
+  "intro": "Predstavljajte si družino, zaznamovano z globoko ljubeznijo in nenadno izgubo, kjer posameznik prenaša leta ločitve, previdno opozarja ljubljene in noče obupati nad olajšanjem od Alaha. Sledite znakom žalosti, potrpežljivosti in povrnjenega vida, da odkrijete, kdo je ta Alahov služabnik.",
+  "clues": [
+    "Sem Alahov služabnik, ki je prejel vodstvo in bil izbran med pravičnimi.",
+    "Imel sem veliko otrok in eden od njih je v sanjah videl enajst zvezd, sonce in luno, ki so se jim poklonili.",
+    "Svoje otroke sem opozoril, naj vstopijo skozi ločena vrata, njihove zadeve pa sem zaupal Alahu.",
+    "Izgubil sem ljubljenega otroka in rekel sem, da je Alah najboljši varuh in najbolj usmiljen od usmiljenih.",
+    "Oči so mi pobelile od žalosti zaradi tistega, ki sem ga pogrešal, vendar sem svojim otrokom rekel, naj ne obupajo nad Alahovim olajšanjem.",
+    "Obrnila sem se stran od svojih otrok in rekla: »O, žalost za tistega, ki sem ga izgubila.« In vid se mi je vrnil, ko so mi čez obraz vrgli obleko mojega otroka."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Prerok Jakub (Jakob)",
+        "Prerok Jusuf (Jožef)",
+        "Prerok Izak (Išak)",
+        "Prerok Harun (Aron)",
+        "Prerok Musa (Mojzes)"
+      ],
+      "answer": "Prerok Jakub (Jakob)"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "Biti vržen v vodnjak s strani bratov in sester",
+        "Ločevanje morja s palico",
+        "Gradnja velikega plovila za poplavo",
+        "Izguba ljubljenega otroka in žalovanje, dokler se oči ne pobelijo",
+        "Biti pogoltnjen s strani velike ribe"
+      ],
+      "answer": "Izguba ljubljenega otroka in žalovanje, dokler se oči ne pobelijo"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Oblačilo, prevlečeno čez obraz, ki vrača vid",
+        "Kamela, poslana kot znamenje",
+        "Palica, ki se je spremenila v kačo",
+        "Goreči grm v sveti dolini",
+        "Kit, ki je pogoltnil preroka"
+      ],
+      "answer": "Oblačilo, prevlečeno čez obraz, ki vrača vid"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Velika riba je vrgla preroka na obalo",
+        "Vid se je vrnil, potem ko so mu oblačilo prekrili obraz.",
+        "Morje se je razdelilo na dva dela",
+        "Poplava je uničila nevernike",
+        "Dano je bilo kraljestvo in podeljena je bila modrost"
+      ],
+      "answer": "Vid se je vrnil, potem ko so mu oblačilo prekrili obraz."
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

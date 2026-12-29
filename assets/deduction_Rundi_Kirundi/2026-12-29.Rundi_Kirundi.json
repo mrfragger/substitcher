@@ -1,0 +1,61 @@
+{
+  "title": "Igihe kirekire co kurindira biciye mu gahinda",
+  "intro": "Ibaze urugo rurangwa n’urukundo rwinshi n’ugutakaza bukwi na bukwi, aho umuntu umwe yihanganira imyaka myinshi y’ugutandukana, akagabisha abakundwa yiwe yitonze, kandi akanga kwihebura kubera imfashanyo ivuye kuri Allah. Kurikiza ibimenyetso vy’akabonge, ukwihangana, n’ugusubira kubona kugira ngo umenye uwo musavyi wa Allah uwo ari we.",
+  "clues": [
+    "Ndi umusavyi wa Allah naronse ubuyobozi, natowe mu bagororotsi.",
+    "Navyaye abana benshi, umwe muri bo abona mu ndoto inyenyeri cumi n’imwe, izuba n’ukwezi bibapfukamira.",
+    "Naragabishije abana banje ngo binjire mu marembo atandukanye, ivyabo ndabishira kuri Allah.",
+    "Natakaje umwana nkunda cane, nca mvuga ko Allah ariwe murinzi mwiza kandi niwe munyambabazi kuruta abandi bose.",
+    "Amaso yanje yarakeye kubera umubabaro kubera uwo nabuze, yamara rero nabwira abana banje ko badakwiye kwihebura kubera uruhoza rwa Allah.",
+    "Narahindukiriye abana banje mvuga nti: Ewe gahinda k’uwo natakaje, nca mbona igihe impuzu y’umwana wanje yashirwa mu maso hanje."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Jewe ndi nde?",
+      "options": [
+        "Umuhanuzi Yaqub (Yakobo)",
+        "Umuhanuzi Yusufu (Yozefu)",
+        "Umuhanuzi Ishaq (Isaka)",
+        "Umuhanuzi Haruni (Aroni)",
+        "Umuhanuzi Musa (Musa)"
+      ],
+      "answer": "Umuhanuzi Yaqub (Yakobo)"
+    },
+    "trial": {
+      "label": "Igerageza/Ivyabaye",
+      "options": [
+        "Gujugunywa mw'iriba n'abavukanyi .",
+        "Gutandukanya ikiyaga n'inkoni",
+        "Kubaka ubwato bunini bw'umwuzure .",
+        "Kubura umwana ukunda no kugira intuntu gushika amaso yera .",
+        "Kumirwa n'ifi nini ."
+      ],
+      "answer": "Kubura umwana ukunda no kugira intuntu gushika amaso yera ."
+    },
+    "location": {
+      "label": "Ikintu nyamukuru",
+      "options": [
+        "Imyambaro yaterewe mu maso igatuma umuntu abona neza .",
+        "Ingamiya y’ingore yoherejwe nk’ikimenyetso",
+        "Inkoni yahindutse inzoka .",
+        "Igisaka kigurumana mu kiyaya ceranda .",
+        "Igikoko citwa baleine camize umuhanuzi"
+      ],
+      "answer": "Imyambaro yaterewe mu maso igatuma umuntu abona neza ."
+    },
+    "outcome": {
+      "label": "Ingaruka",
+      "options": [
+        "Ifi nini yatereye uwo muhanuzi ku nkombe .",
+        "Ukubona kwaragarutse inyuma y'aho iyo mpuzu itewe mu maso .",
+        "Ikiyaga gicamwo ibice bibiri + .",
+        "Umwuzure waratikije abahakanyi .",
+        "Ubwami burahabwa kandi ubwenge burahabwa ."
+      ],
+      "answer": "Ukubona kwaragarutse inyuma y'aho iyo mpuzu itewe mu maso ."
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

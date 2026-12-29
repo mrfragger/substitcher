@@ -1,0 +1,61 @@
+{
+  "title": "Itxaronaldi luzea atsekabearen bidez",
+  "intro": "Imajinatu maitasun sakonak eta bat-bateko galerak markatutako etxe bat, non pertsona batek urteetako banantzea jasaten duen, maiteak kontuz ohartarazten dituen eta Alaren laguntzaren etsipenari uko egiten dion. Jarraitu atsekabearen, pazientziaren eta ikusmen berreskuratuaren seinaleei Alaren zerbitzari hau nor den jakiteko.",
+  "clues": [
+    "Allahren zerbitzari bat naiz, gidaritza jaso zuena eta zintzoen artean aukeratua izan nintzena.",
+    "Seme-alaba asko izan nituen, eta haietako batek amets batean hamaika izar, eguzkia eta ilargia haien aurrean ahuspeztzen ikusi zituen.",
+    "Nire seme-alabei ate bereizietatik sartzeko abisua eman nien eta beren gaiak Allahren esku utzi nituen.",
+    "Maite nuen seme-alaba bat galdu nuen, eta esan nuen Ala dela zaindari onena eta errukitsuen artean errukitsuena.",
+    "Begiak zurbildu zitzaizkidan galdu nuenagatiko atsekabeaz, baina nire seme-alabei esan nien ez etsitzeko Ala-rengandik laguntza jasotzeko.",
+    "Nire seme-alabengandik aldendu nintzen esanez: Ai, galdu dudanagatik atsekabea, eta ikusmena itzuli zitzaidan nire haurraren jantzia aurpegian jarri zidatenean."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Yaqub (Jakob) profeta",
+        "Yusuf (Joseph) profeta",
+        "Isaak (Isaak) profeta",
+        "Harun (Aaron) profeta",
+        "Musa (Moises) profeta"
+      ],
+      "answer": "Yaqub (Jakob) profeta"
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Anai-arrebek putzu batera botata izatea",
+        "Itsasoa makila batekin zatitzen",
+        "Uholde baterako ontzi handi bat eraikitzea",
+        "Maite duzun seme-alaba bat galtzea eta begiak zuritu arte dolua egitea",
+        "Arrain handi batek irentsi izana"
+      ],
+      "answer": "Maite duzun seme-alaba bat galtzea eta begiak zuritu arte dolua egitea"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Aurpegian jarritako jantzia ikusmena berreskuratzen duena",
+        "Gamelu eme bat seinale gisa bidalia",
+        "Suge bihurtu zen makila",
+        "Sasi erretzen ari den haran sakratu batean",
+        "Profeta bat irentsi zuen balea"
+      ],
+      "answer": "Aurpegian jarritako jantzia ikusmena berreskuratzen duena"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Arrain handi batek profeta kostaldera bota zuen",
+        "Ikusmena itzuli zen jantzia aurpegian jarri ondoren",
+        "Itsasoa bi zatitan banatu zen",
+        "Uholde batek suntsitu zituen sinesgabeak",
+        "Erreinua eman zen eta jakinduria eman zen"
+      ],
+      "answer": "Ikusmena itzuli zen jantzia aurpegian jarri ondoren"
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

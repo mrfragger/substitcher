@@ -1,0 +1,61 @@
+{
+  "title": "Eeggannoo Dheeraa Gadda keessa darbu",
+  "intro": "Mee maatii jaalala gadi fagoo fi kasaaraa tasaatiin kan mallatteeffame, namni dhuunfaa tokko waggootaaf addaan ba’uu dandamatee, namoota jaallatu of eeggannoodhaan akeekkachiisu, Rabbiin irraa boqonnaa argachuuf abdii kutachuu dide yaadi. Gabrichi Rabbii kun eenyu akka ta’e ifa gochuuf mallattoo gaddaa, obsa, fi ija deebi’ee mul’atu hordofaa.",
+  "clues": [
+    "Ani gabricha Rabbii qajeelfama argadheen warra qajeelota keessaa filamedha.",
+    "Ijoollee baay’een qaba ture, isaan keessaa tokko abjuudhaan urjii kudha tokko, aduu fi ji’a isaaniif sujuuda godhan arge.",
+    "Ijoolleen koo karra adda addaatiin akka seenan akeekkachiisee dhimma isaanii Rabbiitti imaanaa kenne.",
+    "Mucaa jaallatamaa tokkon dhabe, Rabbiin waardiyyaa hundarra caaltuu fi rahmata rahmata irratti rahmata godhudha jedheen.",
+    "Ijji koo gadda isa na jalaa bade irraa kan ka’e adii ta’e, ta’us ijoollee kiyyaan Rabbiin irraa boqonnaa akka hin mudanne itti hime.",
+    "Yaa isa dhabeef gadda jedheen ijoollee koo irraa garagalee, uffatni mucaa koo fuula kootti yeroo gatamu ija koo deebi'e."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ani Eenyu?",
+      "options": [
+        "Nabi Yaaqub (Yaaqoob) .",
+        "Nabi Yuusuf (Yooseef) .",
+        "Nabi Ishaaq (Isihaaq) .",
+        "Nabi Haaruun (Aaron) .",
+        "Nabi Muusaa (Musee) ."
+      ],
+      "answer": "Nabi Yaaqub (Yaaqoob) ."
+    },
+    "trial": {
+      "label": "Yaali/Taatee",
+      "options": [
+        "Obbolaan boolla bishaanii keessatti darbatamuu",
+        "Ulee waliin galaana addaan baasuu",
+        "Doonii guddaa lolaadhaaf ijaaruu",
+        "Mucaa jaallatamaa dhabuu fi hanga iji adii ta'utti gadda",
+        "Qurxummii guddaa tokkoon liqimfamuu"
+      ],
+      "answer": "Mucaa jaallatamaa dhabuu fi hanga iji adii ta'utti gadda"
+    },
+    "location": {
+      "label": "Qaama Ijoo",
+      "options": [
+        "Uffata fuula irratti darbatamee ija namaa deebisu",
+        "Gaala dubaraa akka mallattootti ergamte",
+        "Ulee bofa ta'e",
+        "Bosona gubaa gammoojjii qulqulluu keessa jiru",
+        "Qurxummii galaanaa raajii liqimse"
+      ],
+      "answer": "Uffata fuula irratti darbatamee ija namaa deebisu"
+    },
+    "outcome": {
+      "label": "Bu'aa",
+      "options": [
+        "Qurxummiin guddaan tokko raajicha qarqara galaanaa tokkotti darbate",
+        "Uffanni sun fuula irratti erga darbatamee booda ijaan deebi'e",
+        "Galaanni bakka lamatti qoodame",
+        "Lolaan kaafiroota balleesse",
+        "Mootummaan kennamee ogummaan kennameef"
+      ],
+      "answer": "Uffanni sun fuula irratti erga darbatamee booda ijaan deebi'e"
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

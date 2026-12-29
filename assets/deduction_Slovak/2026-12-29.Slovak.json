@@ -1,0 +1,61 @@
+{
+  "title": "Dlhé čakanie v smútku",
+  "intro": "Predstavte si domácnosť poznačenú hlbokou láskou a náhlou stratou, kde jeden človek znáša roky odlúčenia, opatrne varuje svojich blízkych a odmieta zúfať z úľavy od Alaha. Sledujte znamenia smútku, trpezlivosti a obnoveného zraku, aby ste odhalili, kto je tento služobník Alaha.",
+  "clues": [
+    "Som služobník Alaha, ktorý dostal vedenie a bol vyvolený spomedzi spravodlivých.",
+    "Mal som veľa detí a jedno z nich videlo vo sne jedenásť hviezd, slnko a mesiac, ako sa im klaňajú.",
+    "Varoval som svoje deti, aby vchádzali cez samostatné brány a zveril som ich záležitosti Alahovi.",
+    "Stratil som milované dieťa a povedal som, že Alah je najlepší ochranca a najmilosrdnejší z milosrdných.",
+    "Oči mi zbeleli od smútku nad tým, koho som zmeškal, no napriek tomu som svojim deťom povedal, aby nezúfali v úľavu od Alaha.",
+    "Odvrátila som sa od svojich detí a povedala: „Ó, žiaľ za tým, ktorého som stratila.“ A zrak sa mi vrátil, keď mi cez tvár prehodili rúcho môjho dieťaťa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Prorok Jakub (Jakub)",
+        "Prorok Júsuf (Jozef)",
+        "Prorok Izák (Išák)",
+        "Prorok Harun (Áron)",
+        "Prorok Músa (Mojžiš)"
+      ],
+      "answer": "Prorok Jakub (Jakub)"
+    },
+    "trial": {
+      "label": "Skúšobná verzia/udalosť",
+      "options": [
+        "Byť hodený do studne súrodencami",
+        "Rozdeľovanie mora palicou",
+        "Stavba veľkej lode pre prípad povodne",
+        "Strata milovaného dieťaťa a smútok až do zbelenia očí",
+        "Byť prehltnutý veľkou rybou"
+      ],
+      "answer": "Strata milovaného dieťaťa a smútok až do zbelenia očí"
+    },
+    "location": {
+      "label": "Kľúčový prvok",
+      "options": [
+        "Odev prehodený cez tvár obnovujúci zrak",
+        "Ťava poslaná ako znamenie",
+        "Palica, ktorá sa premenila na hada",
+        "Horiaci ker v posvätnom údolí",
+        "Veľryba, ktorá prehltla proroka"
+      ],
+      "answer": "Odev prehodený cez tvár obnovujúci zrak"
+    },
+    "outcome": {
+      "label": "Výsledok",
+      "options": [
+        "Veľká ryba vyhodila proroka na breh",
+        "Zrak sa vrátil po tom, čo bol odev prehodený cez tvár",
+        "More sa rozdelilo na dve časti",
+        "Potopa zničila neveriacich",
+        "Bolo dané kráľovstvo a bola udelená múdrosť"
+      ],
+      "answer": "Zrak sa vrátil po tom, čo bol odev prehodený cez tvár"
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Go leta nako e telele ka khutsafalo",
+  "intro": "Akanya fela lelapa le le tshwailweng ka lorato lo lo tseneletseng le go latlhegelwa ka tshoganyetso, le mo go lone motho a le mongwe a itshokelang dingwaga di le dintsi a kgaogane, a tlhagisa baratiwa ba gagwe ka kelotlhoko, le go gana go itlhoboga ka go namolwa ke Allah. Latela matshwao a kutlobotlhoko, bopelotelele, le pono e e buseditsweng go ribolola gore motlhanka yono wa ga Allah ke mang.",
+  "clues": [
+    "Ke motlhanka wa ga Allah yo o amogetseng kaelo mme a tlhophiwa mo gare ga basiami.",
+    "Ke ne ke na le bana ba le bantsi, mme mongwe wa bone o ne a bona mo torong dinaledi di le lesome le bongwe, letsatsi le ngwedi di ba khubamela.",
+    "Ke ne ka tlhagisa bana ba me gore ba tsene ka dikgoro tse di farologaneng mme ka neela Allah dikgang tsa bone.",
+    "Ke latlhegetswe ke ngwana yo o rategang, mme ka re Allah ke motlhokomedi yo o gaisang le yo o kutlwelobotlhoko go gaisa ba ba kutlwelobotlhoko.",
+    "Matlho a me a ne a sweufala ka ntlha ya kutlobotlhoko ka ntlha ya yo ke neng ke mo tlhologelelwa, le fa go ntse jalo ke ne ka bolelela bana ba me gore ba se ka ba itlhoboga ka kgololo e e tswang kwa go Allah.",
+    "Ke ne ka fapoga bana ba me ke re, O kutlobotlhoko ya yo ke mo latlhegetsweng, mme pono ya me ya boa fa seaparo sa ngwanake se ne se latlhelwa mo sefatlhegong sa me."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Moporofeti Yaqub (Jakobe)",
+        "Moporofeti Yusuf (Josefa)",
+        "Moporofeta Ishaq (Isaka)",
+        "Moporofeti Harun (Aarone)",
+        "Moporofeta Musa (Moshe)"
+      ],
+      "answer": "Moporofeti Yaqub (Jakobe)"
+    },
+    "trial": {
+      "label": "Teko/Tiragalo",
+      "options": [
+        "Go latlhelwa mo sedibeng ke bana ba gaetsho",
+        "Go kgaoganya lewatle ka thobane",
+        "Go aga mokoro o mogolo wa morwalela",
+        "Go latlhegelwa ke ngwana yo o mo ratang le go hutsafala go fitlhela matlho a sweufala",
+        "Go mediwa ke tlhapi e kgolo"
+      ],
+      "answer": "Go latlhegelwa ke ngwana yo o mo ratang le go hutsafala go fitlhela matlho a sweufala"
+    },
+    "location": {
+      "label": "Elemente ya Botlhokwa",
+      "options": [
+        "Seaparo se se latlhetsweng mo sefatlhegong se dira gore motho a kgone go bona sentle",
+        "Kamela e namagadi e e rometsweng jaaka sesupo",
+        "Lore lo lo neng lwa fetoga noga",
+        "Setlhatshana se se tukang mo mokgatšheng o o boitshepo",
+        "Leruarua le le meditseng moporofeti"
+      ],
+      "answer": "Seaparo se se latlhetsweng mo sefatlhegong se dira gore motho a kgone go bona sentle"
+    },
+    "outcome": {
+      "label": "Botso",
+      "options": [
+        "Tlhapi e kgolo e ne ya latlhela moporofeti mo lotshitshing lwa lewatle",
+        "Pono e ne ya boela morago ga gore seaparo se latlhelwe mo sefatlhegong",
+        "Lewatle le ne la kgaogana go nna pedi",
+        "Morwalela o ne wa nyeletsa baheitane",
+        "Bogosi bo ne jwa neelwa mme botlhale jwa neelwa"
+      ],
+      "answer": "Pono e ne ya boela morago ga gore seaparo se latlhelwe mo sefatlhegong"
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Kozela Molai na nzela ya Mawa",
+  "intro": "Kanisa ndako oyo ezali na bolingo ya mozindo mpe kobungisa na mbalakaka, epai wapi moto moko ayikeli mpiko na bambula ya kokabwana, akebisi balingami na ye na bokebi, mpe aboyi kozanga elikya mpo na kozwa lisungi uta na Allah. Bolanda bilembo ya mawa, motema molai, mpe bomoni oyo ezongisami mpo na kobimisa nani mosali oyo ya Allah azali.",
+  "clues": [
+    "Nazali mosali ya Allah oyo azwaki bokambi mpe aponami kati na bayengebene.",
+    "Nabotaki bana mingi, mpe moko na bango amonaki na ndoto minzoto zomi na moko, moi, mpe sanza efukama liboso na bango.",
+    "Nakebisaki bana na ngai bakota na baporte ekeseni mpe napesaki makambo na bango na Allah.",
+    "Nabungisi mwana moko ya bolingo, mpe nalobaki ete Allah azali mobateli ya malamu koleka mpe ya mawa koleka bato ya mawa.",
+    "Miso na ngai ekómaki mpɛmbɛ mpo na mawa mpo na oyo nazangaki, nzokande nayebisaki bana na ngai ete bázanga elikya te mpo na kozwa lisungi epai ya Allah.",
+    "Nabalukaki mosika na bana na ngai kolobaka ete, O mawa mpo na oyo nabungisaki, mpe miso na ngai ezongaki ntango elamba ya mwana na ngai ebwakami likolo ya elongi na ngai."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nazali Nani?",
+      "options": [
+        "Mosakoli Yaqub (Jacob) .",
+        "Mosakoli Yusuf (Joseph) .",
+        "Mosakoli Ishaq (Isaka) .",
+        "Mosakoli Harun (Aaron) .",
+        "Mosakoli Musa (Moise) ."
+      ],
+      "answer": "Mosakoli Yaqub (Jacob) ."
+    },
+    "trial": {
+      "label": "Momekano/Evenement",
+      "options": [
+        "Kobwakama na libulu na bandeko",
+        "Kokabola mbu na lingenda",
+        "Kotonga masuwa monene mpo na mpela",
+        "Kobungisa mwana oyo olingaka mingi mpe kozala na mawa tii miso ekómaki mpɛmbɛ",
+        "Komelama na mbisi monene"
+      ],
+      "answer": "Kobungisa mwana oyo olingaka mingi mpe kozala na mawa tii miso ekómaki mpɛmbɛ"
+    },
+    "location": {
+      "label": "Elemento ya ntina",
+      "options": [
+        "Elamba oyo babwaki likoló ya elongi oyo ezongisaka miso",
+        "Kamela moko ya mwasi oyo batindaki lokola elembo",
+        "Likonzí oyo ekómaki nyoka",
+        "Zamba oyo ezali kozika na lobwaku moko mosantu",
+        "Baleine oyo emelaki mosakoli moko"
+      ],
+      "answer": "Elamba oyo babwaki likoló ya elongi oyo ezongisaka miso"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Mbisi moko monene ebwakaki mosakoli na libongo moko",
+        "Komona ezongaki nsima ya kobwaka elamba yango likoló ya elongi",
+        "Mbu ekabwanaki na biteni mibale",
+        "Mpela moko ebebisaki bato oyo bazangi kondima",
+        "Bokonzi moko epesamaki mpe bwanya epesamaki"
+      ],
+      "answer": "Komona ezongaki nsima ya kobwaka elamba yango likoló ya elongi"
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

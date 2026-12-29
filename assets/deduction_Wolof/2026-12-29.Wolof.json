@@ -1,0 +1,61 @@
+{
+  "title": "Xaar bu yàgg ci naqar",
+  "intro": "Xalaatal benn njaboot gu bari mbëggeel gu xóot ak ñàkkaale ci lu gaaw, fu kenn muñ ay at ci tàqaloo, di artu ñi mu bëgg ak xel mu dal, baña bàyyi xel ci ndimbal lu jóge ci Yàlla. Toppal màndarga yiy wane naqar, muñ, ak gis-gis bu bees ngir xam kan mooy jaamu Yàlla bii.",
+  "clues": [
+    "Man jaamub Yàlla laa bu jot findi, tànnee ma ci ñu baax ñi.",
+    "Amoon naa ay doom yu bari, kenn ci ñoom gis ci gént fukk ak benn biddiiw, jant bi ak weer wi di leen sujjoot.",
+    "Maa ngi artu samay doom ñu dugg ci buntu yu wuute, ma dénk seen mbir Yàlla.",
+    "Ma ñàkk doom ju ma bëgg, waxoon naa ne Yallah mooy wattukat bi gën, di ki gën a yërëm ci yërmande ñi.",
+    "Samay bët weex ndax naqar ci ki ma namm, waaye ma wax samay doom ñu baña xàddi ci Yàlla.",
+    "Ma wëlbatiku ci samay doom naan: O naqar ci ki ma ñàkk, samay bët dellu ginaaw bi ñu laxasee yéere sama doom ci sama kanam."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Man Kan laa?",
+      "options": [
+        "Yaqub (Jacob)",
+        "Yuusufa (Yuusufa)",
+        "Yonent Ishaq (Isaac)",
+        "Harun (Aaron)",
+        "Yonent bi Musa (Musaa)"
+      ],
+      "answer": "Yaqub (Jacob)"
+    },
+    "trial": {
+      "label": "Jàngat/Xew-xew",
+      "options": [
+        "Ay mbokk sànni ko ci bën",
+        "Xaajale géej gi ak yatt",
+        "Tabax gaal gu rëy ngir mbënd",
+        "Ñàkk doom ju baax ak naqar ba bët yi weex",
+        "Jën wu mag wann ko"
+      ],
+      "answer": "Ñàkk doom ju baax ak naqar ba bët yi weex"
+    },
+    "location": {
+      "label": "Ëlëm bu am solo",
+      "options": [
+        "Robe buñu laxas ci kanam ngir mu mëna gis",
+        "Gaam bu jigéen ñu yónnee ko muy firnde",
+        "Baton bu mujjee nekk jaan",
+        "àll buy tàkk ci vale bu sell",
+        "Baleine bu wann benn yonent"
+      ],
+      "answer": "Robe buñu laxas ci kanam ngir mu mëna gis"
+    },
+    "outcome": {
+      "label": "Njureef",
+      "options": [
+        "Jën wu rëy sànni yonent bi ci tefes gi",
+        "Gis bi dellu ginaaw biñu sànnee yéere ci kanamam",
+        "Geej gi xàjjalikoo ñaari xaaj",
+        "Mbënd mi yàq na weddikat yi",
+        "ñu jox ko buur, ñu jox ko xel mu ñaw."
+      ],
+      "answer": "Gis bi dellu ginaaw biñu sànnee yéere ci kanamam"
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

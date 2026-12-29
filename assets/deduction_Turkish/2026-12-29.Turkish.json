@@ -1,0 +1,61 @@
+{
+  "title": "Üzüntüyle Geçen Uzun Bekleyiş",
+  "intro": "Derin bir sevgi ve ani bir kayıpla damgalanmış bir aileyi hayal edin; burada bir kişi yıllarca süren ayrılığa katlanır, sevdiklerini ihtiyatla uyarır ve Allah'tan gelecek kurtuluştan ümitsizliğe düşmez. Kederin, sabrın ve yeniden kazanılan görüşün işaretlerini takip ederek bu Allah kulunun kim olduğunu keşfedin.",
+  "clues": [
+    "Ben, hidayete ermiş ve salihler arasında seçilmiş bir Allah kuluyum.",
+    "Birçok çocuğum oldu ve içlerinden biri rüyasında on bir yıldız, güneş ve ayın kendilerine secde ettiğini gördü.",
+    "Çocuklarımı ayrı kapılardan girmeleri konusunda uyardım ve işlerini Allah'a emanet ettim.",
+    "Sevgili evladımı kaybettim ve Allah'ın en iyi koruyucu ve merhametlilerin en merhametlisi olduğunu söyledim.",
+    "Kaybettiğim kişi için duyduğum üzüntüden gözlerim bembeyaz oldu, yine de çocuklarıma Allah'tan gelecek kurtuluştan ümitsizliğe düşmemelerini söyledim.",
+    "Çocuklarımdan yüzümü çevirip, \"Kaybettiğim için ne büyük üzüntü!\" dedim; ancak çocuğumun giysisi yüzüme örtülünce gözlerim açıldı."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Peygamber Yakup",
+        "Peygamber Yusuf (Joseph)",
+        "Peygamber İshak (İshak)",
+        "Peygamber Harun (Harun)",
+        "Peygamber Musa (Musa)"
+      ],
+      "answer": "Peygamber Yakup"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "Kardeşler tarafından kuyuya atılmak",
+        "Denizi bir asa ile ayırmak",
+        "Sel baskınına karşı büyük bir gemi inşa etmek",
+        "Sevgili bir çocuğu kaybetmek ve gözler bembeyaz olana kadar yas tutmak.",
+        "Büyük bir balık tarafından yutulmak"
+      ],
+      "answer": "Sevgili bir çocuğu kaybetmek ve gözler bembeyaz olana kadar yas tutmak."
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Yüzün üzerine yerleştirilen ve görmeyi geri kazandıran bir giysi.",
+        "İşaret olarak gönderilen dişi bir deve",
+        "Yılana dönüşen bir asa",
+        "Kutsal bir vadide yanan bir çalı",
+        "Bir peygamberi yutan balina"
+      ],
+      "answer": "Yüzün üzerine yerleştirilen ve görmeyi geri kazandıran bir giysi."
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Büyük bir balık peygamberi kıyıya sürükledi.",
+        "Yüzüne örtü örtüldükten sonra görme yetisi geri geldi.",
+        "Deniz ikiye ayrıldı.",
+        "Bir sel, kâfirleri yok etti.",
+        "Bir krallık verildi ve bilgelik bahşedildi."
+      ],
+      "answer": "Yüzüne örtü örtüldükten sonra görme yetisi geri geldi."
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

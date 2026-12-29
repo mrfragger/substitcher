@@ -1,0 +1,61 @@
+{
+  "title": "Pikk ootamine läbi kurbuse",
+  "intro": "Kujutage ette perekonda, mida iseloomustab sügav armastus ja ootamatu kaotus, kus üks inimene peab taluma aastaid lahusolekut, hoiatab lähedasi ettevaatlikult ja keeldub lootmast Allahilt tulekule. Jälgige leina, kannatlikkuse ja nägemise taastumise märke, et avastada, kes see Allahi teener on.",
+  "clues": [
+    "Ma olen Allahi teener, kes sai juhatust ja valiti õigemeelsete seast.",
+    "Mul oli palju lapsi ja üks neist nägi unes üksteist tähte, päikest ja kuud nende ees kummardamas.",
+    "Ma hoiatasin oma lapsi, et nad siseneksid eraldi väravate kaudu ja usaldasin nende asjad Allahi hoolde.",
+    "Ma kaotasin armsa lapse ja ütlesin, et Allah on parim kaitsja ja halastajatest halastavaim.",
+    "Mu silmad läksid kurbusest valgeks selle ühe pärast, kellest ma ilma jäin, kuid ma ütlesin oma lastele, et nad ei peaks Allahilt kergendust ootama.",
+    "Ma pöörasin selja oma lastest ja ütlesin: „Oh kahju kaotajast!” Ja mu nägemine tuli tagasi, kui mu lapse rüü mu näole heideti."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Prohvet Yaqub (Jaakob)",
+        "Prohvet Yusuf (Joosep)",
+        "Prohvet Iisak (Iisak)",
+        "Prohvet Harun (Aaron)",
+        "Prohvet Musa (Mooses)"
+      ],
+      "answer": "Prohvet Yaqub (Jaakob)"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Õdede-vendade poolt kaevu viskamine",
+        "Mere lahutamine personaliga",
+        "Suure aluse ehitamine üleujutuseks",
+        "Armastatud lapse kaotamine ja leinamine kuni silmade valgeks tõmbumiseni",
+        "Suure kala poolt alla neelatud"
+      ],
+      "answer": "Armastatud lapse kaotus ja lein kuni silmad valgeks lähevad"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Näole valatud rõivas taastab nägemise",
+        "Märgina saadetud emane kaamel",
+        "Personali, mis muutus maoks",
+        "Põlev põõsas pühas orus",
+        "Vaal, kes neelas prohveti alla"
+      ],
+      "answer": "Näole valatud rõivas taastab nägemise"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Suur kala viskas prohveti kaldale",
+        "Nägemine taastus pärast seda, kui rõivas näole valati",
+        "Meri jagunes kaheks osaks",
+        "Ummistujad hävitas veeuputus",
+        "Kuningriik anti ja tarkus kingiti"
+      ],
+      "answer": "Nägemine taastus pärast seda, kui rõivas näole valati"
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

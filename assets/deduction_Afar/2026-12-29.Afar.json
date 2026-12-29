@@ -1,0 +1,61 @@
+{
+  "title": "Rookah addat xer qammaala",
+  "intro": "Adda xer kacanuu kee amok radah waytih asta elle tan buxah mara cubbus, inki num liggiditteh baxsi coolaysitaah, kicna mara cubbil takkaawisaah, Yallih cato niya yirgiqeh. Yallih taama abeyna kinnim cedoonuh rookaay, sabrii kee mabul qagitak asta kataya.",
+  "clues": [
+    "Anu mirac gee Yallih naqabu kinniyom meqe marak doorimeh suge.",
+    "Anu mango xaylo luk sugeeh, keenik numuk teyni soonol taban kee inki cutuukaay, ayro kee alsa keenih sujuuduh yuble.",
+    "Anu inni xaylo baxsale afoofit akah cultannah diggoseh ken caagid Yallal amaanat haak suge.",
+    "Anu inni kacnoyta baxa weeh, Yalli yayse dacrisaay racmatta marak naba racmatta yaanam exce.",
+    "intiita yok qaddowteh rookak tiyal anu weeh, uxih anu inni xayloh warseh yallih catoh qaago margaqin.",
+    "Anu inni xaylok wadirih gaceeh, O anu weeh yan numuh rooka, inni xayloh sartan foocal yok qide wak yi mabla tuduureh."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Anu miyyaay?",
+      "options": [
+        "farmoyti Yaqub (Yaaqob)",
+        "Nabi Yuusuf (Yusuf)",
+        "Nabi Ishaq (Ishaq)",
+        "Nabiyyi Harun (Aaron)",
+        "Nabi Muusa (Muusa)"
+      ],
+      "answer": "farmoyti Yaqub (Yaaqob)"
+    },
+    "trial": {
+      "label": "Gibbatu/Tekkooka",
+      "options": [
+        "tooboko qeeli addat ken qidaanam",
+        "Baddi adoytit lih baxsaanam",
+        "weeqi qawwalaylah kaxxa merraytu xisaanama.",
+        "Kicintoh tan baxa weem kee intiita qaddowtam fan rooka",
+        "Kaxxa kullumti yanxuqe"
+      ],
+      "answer": "Kicintoh tan baxa weem kee intiita qaddowtam fan rooka"
+    },
+    "location": {
+      "label": "Lafa le liyyitte",
+      "options": [
+        "Foocal qiden sartan mabla gacissa",
+        "is-gaali astah ruube",
+        "Abeesa tekke taama abeynit",
+        "cararta caxa diini goloh addat",
+        "kullumti woo farmoyta yanxuqeh"
+      ],
+      "answer": "Foocal qiden sartan mabla gacissa"
+    },
+    "outcome": {
+      "label": "Xalu",
+      "options": [
+        "kaxxa kullumti nabiyyi baddi qaxal qide",
+        "Sari foocal qideeniik widiril mabla tuduure",
+        "Baddi namma exxah kurruuma",
+        "Weeqi kaafir mara bayseh.",
+        "Amoytiini tomcowweeh, wale tomcowweh"
+      ],
+      "answer": "Sari foocal qideeniik widiril mabla tuduure"
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

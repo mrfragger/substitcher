@@ -1,0 +1,61 @@
+{
+  "title": "Pitkä odotus surun läpi",
+  "intro": "Kuvittele kotitaloutta, jota leimaa syvä rakkaus ja äkillinen menetys, jossa yksi henkilö kestää vuosia erossa olemista, varoittaa rakkaitaan varoen ja kieltäytyy vaipumasta epätoivoon Allahin helpotuksen toivossa. Seuraa surun, kärsivällisyyden ja näön palautumisen merkkejä paljastaaksesi, kuka tämä Allahin palvelija on.",
+  "clues": [
+    "Olen Allahin palvelija, joka sai johdatusta ja minut valittiin vanhurskaiden joukosta.",
+    "Minulla oli monta lasta, ja yksi heistä näki unessa yksitoista tähteä, auringon ja kuun kumartavan heitä.",
+    "Varoitin lapsiani menemään sisään erillisten porttien kautta ja uskoin heidän asiansa Allahin haltuun.",
+    "Menetin rakkaan lapseni ja sanoin, että Allah on paras suojelija ja armollisin armollisimmista.",
+    "Silmäni valkenivat surusta sen yhden takia, jota olin kaivannut, mutta sanoin lapsilleni, etteivät he epäilisi Allahin helpotusta.",
+    "Käännyin pois lasteni luota sanoen: \"Oi suru menettämäni tähden\", ja näköni palasi, kun lapseni vaate heitettiin kasvoilleni."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Profeetta Yaqub (Jaakob)",
+        "Profeetta Yusuf (Joosef)",
+        "Profeetta Ishaq (Iisak)",
+        "Profeetta Harun (Aaron)",
+        "Profeetta Musa (Mooses)"
+      ],
+      "answer": "Profeetta Yaqub (Jaakob)"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Sisarusten heittämä kaivoon",
+        "Meren halkaiseminen sauvalla",
+        "Suuren aluksen rakentaminen tulvaa varten",
+        "Rakkaan lapsen menettäminen ja surra kunnes silmät valkenevat",
+        "Suuren kalan nielaisemaksi joutuminen"
+      ],
+      "answer": "Rakkaan lapsen menettäminen ja surra silmien valkoiseksi muuttumiseen asti"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Kasvojen päälle valettu vaate palauttaa näön",
+        "Merkiksi lähetetty naaraskameli",
+        "Sauva, josta tuli käärme",
+        "Palava pensas pyhässä laaksossa",
+        "Valas, joka nielaisi profeetan"
+      ],
+      "answer": "Kasvojen päälle valettu vaate palauttaa näön"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Suuri kala heitti profeetan rannalle",
+        "Näkö palasi sen jälkeen, kun vaate heitettiin kasvoille",
+        "Meri jakautui kahteen osaan",
+        "Tulva tuhosi uskottomat",
+        "Valtakunta annettiin ja viisaus suojeltiin"
+      ],
+      "answer": "Näkö palasi sen jälkeen, kun vaate heitettiin kasvoille"
+    }
+  },
+  "verseRef": "12:84",
+  "arabic": "وَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ وَٱبْيَضَّتْ عَيْنَاهُ مِنَ ٱلْحُزْنِ فَهُوَ كَظِيمٌۭ",
+  "verse": "And he turned away from them and said, \"Oh, my sorrow over Joseph,\" and his eyes became white from grief, for he was [of that] a suppressor. (12:84)"
+}

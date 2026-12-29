@@ -1,0 +1,552 @@
+{
+  "harf": {
+    "word": "وضع",
+    "display": "وَضَعَ",
+    "hint": "To set down or place in position",
+    "verseRef": "55:10",
+    "arabicVerse": "وَٱلْأَرْضَ وَضَعَهَا لِلْأَنَامِ",
+    "verse": "55:10 - And the earth He laid [out] for the creatures."
+  },
+  "scramble": {
+    "verseRef": "45:36",
+    "reference": "Al-Jathiyah (45:36)",
+    "segments": [
+      "words 1-2",
+      "words 3-4",
+      "words 5-6",
+      "words 7-8"
+    ],
+    "translations": [
+      "Then for Allah (is) all the praise",
+      "(the) Lord (of) the heavens",
+      "and (the) Lord (of) the earth",
+      "(the) lord (of) the worlds"
+    ],
+    "hint": "This verse declares that all praise belongs to Allah, who is the Lord of the heavens, the Lord of the earth, and the Lord of the worlds.",
+    "arabic": "فَلِلَّهِ ٱلْحَمْدُ رَبِّ ٱلسَّمَـٰوَٰتِ وَرَبِّ ٱلْأَرْضِ رَبِّ ٱلْعَـٰلَمِينَ",
+    "words": [
+      "فَلِلَّهِ ٱلْحَمْدُ",
+      "رَبِّ ٱلسَّمَـٰوَٰتِ",
+      "وَرَبِّ ٱلْأَرْضِ",
+      "رَبِّ ٱلْعَـٰلَمِينَ"
+    ],
+    "verseEn": "Then, to Allāh belongs [all] praise - Lord of the heavens and Lord of the earth, Lord of the worlds."
+  },
+  "roothive": {
+    "center": "ن",
+    "outer": [
+      "د",
+      "م",
+      "ء",
+      "ي",
+      "ا",
+      "ت"
+    ],
+    "root": {
+      "letters": "ندي",
+      "display": "ن د ي",
+      "translit": "n-d-y",
+      "meaning": "The core idea is calling out loudly to get attention and bring people together. From this come words for a caller, a call, and a gathering or assembly where people are summoned to listen.",
+      "occurrences": 53,
+      "lemmaCount": 8
+    },
+    "words": [
+      {
+        "w": "امن",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "آمَنَ",
+            "gloss": "believe",
+            "type": "verb",
+            "root": "أمن",
+            "count": 537,
+            "ref": "2:13",
+            "pos": 6,
+            "alt": [
+              "believed",
+              "believes"
+            ],
+            "form": 4
+          },
+          {
+            "lemma": "أَمِنَ",
+            "gloss": "entrusts",
+            "type": "verb",
+            "root": "أمن",
+            "count": 20,
+            "ref": "2:283",
+            "pos": 11,
+            "alt": [
+              "feel secure"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "آمِن",
+            "gloss": "secure",
+            "type": "active participle",
+            "root": "أمن",
+            "count": 16,
+            "ref": "2:126",
+            "pos": 8,
+            "alt": [
+              "safe",
+              "safely"
+            ]
+          },
+          {
+            "lemma": "أَمْن",
+            "gloss": "security",
+            "type": "noun",
+            "root": "أمن",
+            "count": 5,
+            "ref": "24:55",
+            "pos": 26
+          }
+        ]
+      },
+      {
+        "w": "دنا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "دَنا",
+            "gloss": "approached",
+            "type": "verb",
+            "root": "دنو",
+            "count": 2,
+            "ref": "53:8",
+            "pos": 2,
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "دين",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "دِين",
+            "gloss": "religion",
+            "type": "noun",
+            "root": "دين",
+            "count": 92,
+            "ref": "3:83",
+            "pos": 2,
+            "alt": [
+              "law",
+              "religion of allah"
+            ]
+          },
+          {
+            "lemma": "دَيْن",
+            "gloss": "any debt",
+            "type": "noun",
+            "root": "دين",
+            "count": 5,
+            "ref": "4:11",
+            "pos": 55
+          }
+        ]
+      },
+      {
+        "w": "ندي",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "نَدِيّ",
+            "gloss": "assembly",
+            "type": "noun",
+            "root": "ندي",
+            "count": 1,
+            "ref": "19:73",
+            "pos": 16
+          }
+        ]
+      },
+      {
+        "w": "ادني",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَدْنَى",
+            "gloss": "more suitable",
+            "type": "noun",
+            "root": "دنو",
+            "count": 12,
+            "ref": "2:61",
+            "pos": 27,
+            "alt": [
+              "less",
+              "inferior"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "امين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَمِين",
+            "gloss": "trustworthy",
+            "type": "adjective",
+            "root": "أمن",
+            "count": 14,
+            "ref": "7:68",
+            "pos": 7,
+            "alt": [
+              "trusted",
+              "secure"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اناء",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "آناء",
+            "gloss": "hours",
+            "type": "noun",
+            "root": "أني",
+            "count": 3,
+            "ref": "3:113",
+            "pos": 11
+          }
+        ]
+      },
+      {
+        "w": "ايمن",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَيْمَن",
+            "gloss": "right",
+            "type": "adjective",
+            "root": "يمن",
+            "count": 3,
+            "ref": "19:52",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "تناد",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "تَناد",
+            "gloss": "calling",
+            "type": "verbal noun",
+            "root": "ندي",
+            "count": 1,
+            "ref": "40:32",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "دنيا",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "دُنْيا",
+            "gloss": "world",
+            "type": "adjective",
+            "root": "دنو",
+            "count": 115,
+            "ref": "2:85",
+            "pos": 38,
+            "alt": [
+              "nearer",
+              "nearest"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "متين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَتِين",
+            "gloss": "firm",
+            "type": "noun",
+            "root": "متن",
+            "count": 3,
+            "ref": "7:183",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "مدين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَدْيَن",
+            "gloss": "madyan",
+            "type": "proper noun",
+            "root": "مدن",
+            "count": 10,
+            "ref": "7:85",
+            "pos": 2
+          },
+          {
+            "lemma": "مَدِين",
+            "gloss": "to be recompensed",
+            "type": "passive participle",
+            "root": "دين",
+            "count": 2,
+            "ref": "56:86",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "مناد",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مُناد",
+            "gloss": "caller",
+            "type": "active participle",
+            "root": "ندي",
+            "count": 1,
+            "ref": "50:41",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "منام",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَنام",
+            "gloss": "dream",
+            "type": "noun",
+            "root": "نوم",
+            "count": 4,
+            "ref": "8:43",
+            "pos": 5,
+            "alt": [
+              "sleep"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نادم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "نادِم",
+            "gloss": "regretful",
+            "type": "active participle",
+            "root": "ندم",
+            "count": 5,
+            "ref": "5:52",
+            "pos": 28
+          }
+        ]
+      },
+      {
+        "w": "نادي",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "نادِي",
+            "gloss": "meetings",
+            "type": "active participle",
+            "root": "ندي",
+            "count": 2,
+            "ref": "29:29",
+            "pos": 8,
+            "alt": [
+              "associates"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نايم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "نائِم",
+            "gloss": "asleep",
+            "type": "active participle",
+            "root": "نوم",
+            "count": 2,
+            "ref": "7:97",
+            "pos": 9,
+            "alt": [
+              "were asleep"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نداء",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "نِداء",
+            "gloss": "call",
+            "type": "verbal noun",
+            "root": "ندي",
+            "count": 2,
+            "ref": "19:3",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "يمين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "يَمِين",
+            "gloss": "oaths",
+            "type": "noun",
+            "root": "يمن",
+            "count": 65,
+            "ref": "5:108",
+            "pos": 12,
+            "alt": [
+              "right"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "امانت",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَمانَت",
+            "gloss": "trust",
+            "type": "noun",
+            "root": "أمن",
+            "count": 2,
+            "ref": "2:283",
+            "pos": 17
+          }
+        ]
+      },
+      {
+        "w": "امنيت",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أُمْنِيَّت",
+            "gloss": "wishful thinking",
+            "type": "noun",
+            "root": "مني",
+            "count": 6,
+            "ref": "2:78",
+            "pos": 7,
+            "alt": [
+              "desire"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "انداد",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَنداد",
+            "gloss": "rivals",
+            "type": "noun",
+            "root": "ندد",
+            "count": 6,
+            "ref": "2:22",
+            "pos": 21,
+            "alt": [
+              "equals"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ايمان",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "إِيمان",
+            "gloss": "faith",
+            "type": "verbal noun",
+            "root": "أمن",
+            "count": 45,
+            "ref": "3:173",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "مداين",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مَدائِن",
+            "gloss": "cities",
+            "type": "noun",
+            "root": "مدن",
+            "count": 3,
+            "ref": "7:111",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "منادي",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "مُنادِي",
+            "gloss": "caller",
+            "type": "active participle",
+            "root": "ندي",
+            "count": 1,
+            "ref": "3:193",
+            "pos": 4
+          }
+        ]
+      }
+    ],
+    "otherFamily": [],
+    "maxScore": 64,
+    "featuredRoot": "ندي"
+  }
+}
