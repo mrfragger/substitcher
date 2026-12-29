@@ -131,7 +131,6 @@ class CaptureSettings {
 
   bool encode = true;
   String resolution = '1080p'; // original | 1080p | 720p
-  int audioKbps = 32;
   bool deleteOriginal = false;
 
   static const _key = 'juzCaptureSettings';
@@ -150,7 +149,6 @@ class CaptureSettings {
       s.skipExisting = j['skipExisting'] ?? s.skipExisting;
       s.encode = j['encode'] ?? s.encode;
       s.resolution = j['resolution'] ?? s.resolution;
-      s.audioKbps = j['audioKbps'] ?? s.audioKbps;
       s.deleteOriginal = j['deleteOriginal'] ?? s.deleteOriginal;
     } catch (e) {
       print('Capture settings could not be read: $e');
@@ -171,7 +169,6 @@ class CaptureSettings {
         'skipExisting': skipExisting,
         'encode': encode,
         'resolution': resolution,
-        'audioKbps': audioKbps,
         'deleteOriginal': deleteOriginal,
       }),
     );
@@ -263,7 +260,7 @@ class BatchEncoder {
       '-pix_fmt', 'yuv420p',
       '-tag:v', 'hvc1', '-x265-params', 'log-level=error',
       '-c:a', 'libopus',
-      '-b:a', '${s.audioKbps}k',
+      '-b:a', '32k',
       '-movflags', '+faststart',
       '-progress', 'pipe:1', '-nostats',
       '-f', 'mp4', part,

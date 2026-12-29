@@ -158,11 +158,6 @@ Future<bool> showCaptureSettingsDialog(
                             '720p': '720p'
                           },
                           (v) => s.resolution = v),
-                      pick<int>(
-                          'Audio Bitrate',
-                          s.audioKbps,
-                          const {16: '16k', 32: '32k', 192: '192k'},
-                          (v) => s.audioKbps = v),
                     ]),
                     check('Delete originals after a successful encode',
                         s.deleteOriginal, (v) => s.deleteOriginal = v),
