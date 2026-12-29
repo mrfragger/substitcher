@@ -456,6 +456,7 @@ With **Skip Juz already captured** on, you can stop and resume later. A Juz that
 - Stopping discards the unfinished Juz and skips encoding. Completed Juz are kept.
 - If playback stalls for 45 seconds, capture stops with a message.
 - Shift+H hides the top left corner audiobook title (recommended).
+- Encode after each capture need about 20GB free disc space.  If less than 15GB disk space mac os stops capturing automatically.
 
 ### Installation
 <details>

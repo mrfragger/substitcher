@@ -145,7 +145,7 @@ Future<bool> showCaptureSettingsDialog(
                     check('Skip Juz already captured', s.skipExisting,
                         (v) => s.skipExisting = v),
                   const Divider(),
-                  check('Encode all after capturing (Homebrew ffmpeg)',
+                  check('Encode after each capture (Homebrew ffmpeg)',
                       s.encode, (v) => s.encode = v),
                   if (s.encode) ...[
                     Wrap(spacing: 24, runSpacing: 12, children: [
@@ -192,29 +192,33 @@ Future<bool> showCaptureSettingsDialog(
 }
 
 /// Encodes [files] one at a time, showing progress. Returns the result lines.
+/// With [onStopAfter], offers to stop capturing once the encode is done.
 Future<List<String>> showBatchEncodeDialog(
   BuildContext context, {
   required BatchEncoder encoder,
   required CaptureSettings settings,
   required FFmpegService probe,
   required List<String> files,
+  VoidCallback? onStopAfter,
 }) async {
   final lines = await showDialog<List<String>>(
     context: context,
     barrierDismissible: false,
-    builder: (_) => _BatchEncodeDialog(encoder, settings, probe, files),
+    builder: (_) =>
+        _BatchEncodeDialog(encoder, settings, probe, files, onStopAfter),
   );
   return lines ?? const [];
 }
 
 class _BatchEncodeDialog extends StatefulWidget {
   const _BatchEncodeDialog(
-      this.encoder, this.settings, this.probe, this.files);
+      this.encoder, this.settings, this.probe, this.files, this.onStopAfter);
 
   final BatchEncoder encoder;
   final CaptureSettings settings;
   final FFmpegService probe;
   final List<String> files;
+  final VoidCallback? onStopAfter;
 
   @override
   State<_BatchEncodeDialog> createState() => _BatchEncodeDialogState();
@@ -224,6 +228,7 @@ class _BatchEncodeDialogState extends State<_BatchEncodeDialog> {
   final List<String> _lines = [];
   int _index = 0;
   double _fraction = 0;
+  bool _stopping = false;
 
   @override
   void initState() {
@@ -262,7 +267,10 @@ class _BatchEncodeDialogState extends State<_BatchEncodeDialog> {
   @override
   Widget build(BuildContext context) {
     return AlertDialog(
-      title: Text('Encoding ${_index + 1} of ${widget.files.length}',
+      title: Text(
+          widget.files.length > 1
+              ? 'Encoding ${_index + 1} of ${widget.files.length}'
+              : 'Encoding',
           style: const TextStyle(fontSize: 16)),
       content: SizedBox(
         width: 420,
@@ -280,6 +288,18 @@ class _BatchEncodeDialogState extends State<_BatchEncodeDialog> {
         ]),
       ),
       actions: [
+        if (widget.onStopAfter != null)
+          TextButton(
+            onPressed: _stopping
+                ? null
+                : () {
+                    widget.onStopAfter!();
+                    setState(() => _stopping = true);
+                  },
+            child: Text(_stopping
+                ? 'Will stop after this Juz'
+                : 'Stop after this Juz'),
+          ),
         TextButton(
             onPressed: widget.encoder.cancel, child: const Text('Cancel')),
       ],

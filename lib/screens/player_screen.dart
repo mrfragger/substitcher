@@ -11652,10 +11652,33 @@ class _PlayerScreenState extends State<PlayerScreen>
     _updateWakelock();
     _focusNode.requestFocus();
 
-    final toEncode = <String>[];
     var captured = 0;
     String? stoppedAfter;
     String? problem;
+    final results = <String>[];
+
+    final ffmpeg = encoder; // final, so the null check below promotes it
+
+    // Each video is encoded as soon as it is recorded, never while recording,
+    // so that only one large original is on the disk at a time. Returns false
+    // if the encode was cancelled.
+    Future<bool> encodeNow(String file, String label, bool moreToCome) async {
+      if (ffmpeg == null || !mounted) return true;
+      window?.title = 'Encoding $label';
+      results.addAll(await showBatchEncodeDialog(
+        context,
+        encoder: ffmpeg,
+        settings: settings,
+        probe: _ffmpeg,
+        files: [file],
+        onStopAfter: moreToCome && !_captureStopAfterJuz
+            ? () => _captureStopAfterJuz = true
+            : null,
+      ));
+      _focusNode.requestFocus();
+      return !ffmpeg.cancelled;
+    }
+
     try {
       for (final job in jobs) {
         if (_captureCancelled || !mounted) break;
@@ -11666,7 +11689,14 @@ class _PlayerScreenState extends State<PlayerScreen>
         if (!settings.byVerses &&
             settings.skipExisting &&
             (hasOriginal || hasCompressed)) {
-          if (hasOriginal && !hasCompressed) toEncode.add(file);
+          // Recorded earlier but never encoded.
+          if (hasOriginal && !hasCompressed) {
+            if (!await encodeNow(file, job.label, job != jobs.last) ||
+                _captureStopAfterJuz) {
+              if (job != jobs.last) stoppedAfter = job.label;
+              break;
+            }
+          }
           continue;
         }
         final first = job.refs.first;
@@ -11683,9 +11713,10 @@ class _PlayerScreenState extends State<PlayerScreen>
           _showCaptureTitle();
         }
         await _captureOneJuz(job.refs, job.label, file, settings);
-        toEncode.add(file);
         captured++;
-        if (_captureStopAfterJuz) {
+        final encoded =
+            await encodeNow(file, job.label, job != jobs.last);
+        if (!encoded || _captureStopAfterJuz) {
           if (job != jobs.last) stoppedAfter = job.label;
           break;
         }
@@ -11710,19 +11741,6 @@ class _PlayerScreenState extends State<PlayerScreen>
       }
     }
 
-    var results = <String>[];
-    if (mounted &&
-        !_captureCancelled &&
-        encoder != null &&
-        toEncode.isNotEmpty) {
-      results = await showBatchEncodeDialog(
-        context,
-        encoder: encoder,
-        settings: settings,
-        probe: _ffmpeg,
-        files: toEncode,
-      );
-    }
     await _showCaptureMessage([
       if (_captureCancelled)
         'Capture stopped.'
