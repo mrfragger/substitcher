@@ -429,20 +429,13 @@ SubStitcher can record Quran Juz videos on its own, one file per Juz, and then c
 - **Screen & System Audio Recording** permission (quit and reopen SubStitcher after allowing it)
 - A **Quran Verse by Verse** audiobook loaded, with its subtitles. The same reciter's audiobooks for every surah in the chosen Juz must be in the same folder.
 - For compression only: Homebrew ffmpeg (`brew install ffmpeg`). The bundled ffmpeg is not used because it lacks x264 and x265 as it's LGPL licensed.
-- adjust brightness pop-up and volume pop-up won't be recorded.  Even if you set the volume all the down it'll still record the same volume.
+- adjust brightness pop-up and volume pop-up won't be recorded.  Even if you set the volume all the down it'll still record the same volume. - None of the volume adjustments, brightness adjustments, mute button overlays get recorded. Turning screen brightness all the way off or sound all the way off doesn't affect the recording.
 
 1. Set up the window, fonts and subtitle placement the way you want the videos to look.
 2. Open the **Quran** tab and press **Capture**, next to **Record** in the Juz section.
 3. Choose your settings and press **Start capture**.
 
 Each Juz is played from its first ayah to its last while being recorded. When all are done, they are compressed one at a time. The title bar shows progress, for example `Capturing Juz 20 (27:56 to 29:45) (up to Juz 22) — Esc stops`.
-
-recommended Capture and Encoding settings (settings are persistent)
-
-- 30fps hevc (x265), area, skip Juz already captured on, hide volume pop-up on
-- encode after capturing on, resolution 720p
-- video x265, CRF 18, Audio opus, bitrate 32k
-- delete originals on
 
 ```
 SubStitcher Capture/
@@ -458,11 +451,11 @@ With **Skip Juz already captured** on, you can stop and resume later. A Juz that
 - The window stays on top, and the Mac is kept awake.
 - **Don't move, resize or minimise the window.** The recording area is fixed when each Juz starts.
 - Only two keys work: **Esc** stops capturing, and **M** hides or shows the adhan clock.
-- Adhan times don't pause playback during a capture.
+- Adhan times don't pause playback during a capture. Keep adhan times below the timeline.
 - The mouse pointer is not recorded.
 - Stopping discards the unfinished Juz and skips encoding. Completed Juz are kept.
 - If playback stalls for 45 seconds, capture stops with a message.
-- With the volume pop-up hidden, the volume keys still work. Some external monitors have no software volume control, so the normal pop-up still appears there.
+- Shift+H hides the top left corner audiobook title (recommended).
 
 ### Installation
 <details>
