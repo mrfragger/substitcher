@@ -118,6 +118,13 @@ class CaptureSettings {
   int fromJuz = 1;
   int toJuz = 30;
 
+  /// 1, 3, or 30 for the whole Quran in one video.
+  int juzPerVideo = 1;
+
+  /// [fromJuz] and [toJuz] widened to whole videos: 2 to 5 in threes is 1 to 6.
+  int get firstJuz => (fromJuz - 1) ~/ juzPerVideo * juzPerVideo + 1;
+  int get lastJuz => ((toJuz - 1) ~/ juzPerVideo + 1) * juzPerVideo;
+
   /// Capture the list in [verses] as one video instead of whole Juz.
   bool byVerses = false;
   String verses = '';
@@ -131,7 +138,7 @@ class CaptureSettings {
 
   bool encode = true;
   String resolution = '1080p'; // original | 1080p | 720p
-  bool deleteOriginal = false;
+  bool deleteOriginal = true;
 
   static const _key = 'juzCaptureSettings';
 
@@ -143,6 +150,7 @@ class CaptureSettings {
       final j = jsonDecode(raw) as Map<String, dynamic>;
       s.fromJuz = j['fromJuz'] ?? s.fromJuz;
       s.toJuz = j['toJuz'] ?? s.toJuz;
+      s.juzPerVideo = j['juzPerVideo'] ?? s.juzPerVideo;
       s.byVerses = j['byVerses'] ?? s.byVerses;
       s.verses = j['verses'] ?? s.verses;
       s.folder = j['folder'] ?? s.folder;
@@ -163,6 +171,7 @@ class CaptureSettings {
       jsonEncode({
         'fromJuz': fromJuz,
         'toJuz': toJuz,
+        'juzPerVideo': juzPerVideo,
         'byVerses': byVerses,
         'verses': verses,
         'folder': folder,
@@ -256,7 +265,7 @@ class BatchEncoder {
       if (height != null) ...['-vf', "scale=-2:'min($height,ih)':flags=lanczos"],
       '-c:v', 'libx265',
       '-preset', 'medium',
-      '-crf', '23',
+      '-crf', '25',
       '-pix_fmt', 'yuv420p',
       '-tag:v', 'hvc1', '-x265-params', 'log-level=error',
       '-c:a', 'libopus',
@@ -289,7 +298,9 @@ class BatchEncoder {
     final partFile = File(part);
     if (code != 0 || cancelled) {
       if (await partFile.exists()) await partFile.delete();
-      if (cancelled) return 'cancelled';
+      if (cancelled) {
+        return '${path.basename(input)}: encoding cancelled, original kept';
+      }
       throw Exception('ffmpeg failed: ${errors.toString().trim()}');
     }
     final before = await File(input).length();

@@ -48,7 +48,10 @@ Future<bool> showCaptureSettingsDialog(
           );
         }
 
-        final juz = {for (var i = 1; i <= 30; i++) i: '$i'};
+        // Only Juz that start or end a video can be picked.
+        final n = s.juzPerVideo;
+        final fromChoices = {for (var i = 1; i <= 30; i += n) i: '$i'};
+        final toChoices = {for (var i = n; i <= 30; i += n) i: '$i'};
         final list =
             s.byVerses ? VerseList.parse(s.verses, ayahCount) : null;
         final canStart =
@@ -118,15 +121,31 @@ Future<bool> showCaptureSettingsDialog(
                   ],
                   if (!s.byVerses) ...[
                     Wrap(spacing: 24, runSpacing: 12, children: [
-                      pick<int>('From Juz', s.fromJuz, juz, (v) {
-                        s.fromJuz = v;
-                        if (s.toJuz < v) s.toJuz = v;
-                      }),
-                      pick<int>('To Juz', s.toJuz, juz, (v) {
-                        s.toJuz = v;
-                        if (s.fromJuz > v) s.fromJuz = v;
-                      }),
+                      pick<int>(
+                          'Each video',
+                          n,
+                          const {1: '1 Juz', 3: '3 Juz', 30: 'Whole Quran'},
+                          (v) => s.juzPerVideo = v),
+                      if (n < 30) ...[
+                        pick<int>('From Juz', s.firstJuz, fromChoices, (v) {
+                          s.fromJuz = v;
+                          if (s.toJuz < v) s.toJuz = v;
+                        }),
+                        pick<int>('To Juz', s.lastJuz, toChoices, (v) {
+                          s.toJuz = v;
+                          if (s.fromJuz > v) s.fromJuz = v;
+                        }),
+                      ],
                     ]),
+                    if (n == 30)
+                      const Padding(
+                        padding: EdgeInsets.only(top: 8),
+                        child: Text(
+                          'One very long video: keep about 35 GB free.',
+                          style: TextStyle(
+                              fontSize: 12, color: Colors.orangeAccent),
+                        ),
+                      ),
                     const SizedBox(height: 12),
                   ],
                   Row(children: [
@@ -142,7 +161,7 @@ Future<bool> showCaptureSettingsDialog(
                     ),
                   ]),
                   if (!s.byVerses)
-                    check('Skip Juz already captured', s.skipExisting,
+                    check('Skip videos already captured', s.skipExisting,
                         (v) => s.skipExisting = v),
                   const Divider(),
                   check('Encode after each capture (Homebrew ffmpeg)',
@@ -164,7 +183,7 @@ Future<bool> showCaptureSettingsDialog(
                   ],
                   const SizedBox(height: 8),
                   Text(
-                    '${s.byVerses ? 'Press Esc to stop capturing.' : 'Press Esc once to stop after the current Juz, or twice to stop at once.'} '
+                    '${s.byVerses ? 'Press Esc to stop capturing.' : 'Press Esc once to stop after the current video, or twice to stop at once.'} '
                     'The video shows the window above the timeline. The window stays on top, and the progress shows in its title bar.',
                     style: const TextStyle(fontSize: 12, color: Colors.white54),
                   ),
@@ -297,8 +316,8 @@ class _BatchEncodeDialogState extends State<_BatchEncodeDialog> {
                     setState(() => _stopping = true);
                   },
             child: Text(_stopping
-                ? 'Will stop after this Juz'
-                : 'Stop after this Juz'),
+                ? 'Will stop after this video'
+                : 'Stop after this video'),
           ),
         TextButton(
             onPressed: widget.encoder.cancel, child: const Text('Cancel')),

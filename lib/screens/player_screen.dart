@@ -11591,13 +11591,27 @@ class _PlayerScreenState extends State<PlayerScreen>
         refs: [for (final r in list.ranges) verseRef(r.surah, r.from, r.to)],
       ));
     } else {
-      for (var juz = settings.fromJuz; juz <= settings.toJuz; juz++) {
+      final size = settings.juzPerVideo;
+      String two(int juz) => juz.toString().padLeft(2, '0');
+      for (var from = settings.firstJuz;
+          from <= settings.lastJuz;
+          from += size) {
+        final to = from + size - 1;
         jobs.add((
-          label: 'Juz $juz',
-          name: 'Juz ${juz.toString().padLeft(2, '0')}',
+          label: size == 1
+              ? 'Juz $from'
+              : size == 30
+                  ? 'the whole Quran'
+                  : 'Juz $from-$to',
+          name: size == 1
+              ? 'Juz ${two(from)}'
+              : size == 30
+                  ? 'Quran complete'
+                  : 'Juz ${two(from)}-${two(to)}',
           refs: [
-            for (final s in juzSegments[juz - 1])
-              verseRef(s.surah, s.from, s.to)
+            for (var juz = from; juz <= to; juz++)
+              for (final s in juzSegments[juz - 1])
+                verseRef(s.surah, s.from, s.to)
           ],
         ));
       }
@@ -11701,8 +11715,9 @@ class _PlayerScreenState extends State<PlayerScreen>
         }
         final first = job.refs.first;
         final last = job.refs.last;
-        final upTo =
-            settings.byVerses ? '' : '(up to Juz ${settings.toJuz}) ';
+        final upTo = settings.byVerses || job == jobs.last
+            ? ''
+            : '(up to Juz ${settings.lastJuz}) ';
         final title = 'Capturing ${job.label} '
             '(${first.surah}:${first.fromAyah} to ${last.surah}:${last.toAyah}) '
             '$upTo';
@@ -11749,7 +11764,9 @@ class _PlayerScreenState extends State<PlayerScreen>
       if (problem != null) 'Capture stopped by a problem: $problem',
       settings.byVerses
           ? 'Captured $captured video${captured == 1 ? '' : 's'}. Saved in $outputDir'
-          : 'Captured $captured Juz. Saved in $outputDir',
+          : settings.juzPerVideo == 1
+              ? 'Captured $captured Juz. Saved in $outputDir'
+              : 'Captured $captured video${captured == 1 ? '' : 's'}. Saved in $outputDir',
       ...results,
     ].join('\n'));
   }
@@ -11829,7 +11846,7 @@ class _PlayerScreenState extends State<PlayerScreen>
     }
   }
 
-  /// The first Esc of a Juz capture stops after the current Juz, the second
+  /// The first Esc of a Juz capture stops after the current video, the second
   /// stops at once. A verse list stops at once.
   void _onCaptureEscape() {
     if (_captureTitle == null || _captureStopAfterJuz) {
@@ -11843,8 +11860,8 @@ class _PlayerScreenState extends State<PlayerScreen>
   void _showCaptureTitle() {
     // The request to stop goes first, where a long title is not cut off.
     _nativeWindow?.title = _captureStopAfterJuz
-        ? 'Stopping after this Juz (Esc stops now) — $_captureTitle'
-        : '$_captureTitle— Esc stops after this Juz, twice stops now';
+        ? 'Stopping after this video (Esc stops now) — $_captureTitle'
+        : '$_captureTitle— Esc stops after this video, twice stops now';
   }
 
   void _cancelJuzCapture() {
