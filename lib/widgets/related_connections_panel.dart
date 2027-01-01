@@ -549,63 +549,43 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
     final connectionsProgress = _solvedKeys.isNotEmpty;
     final scrambleProgress = _scrambleGameActive && _scrambleSolvedCount > 0;
 
-    // The header and unplaced terms stay pinned; everything else scrolls.
-    return LayoutBuilder(
-      builder: (context, constraints) => Column(
+    return SingleChildScrollView(
+      controller: _contentScrollController,
+      padding: const EdgeInsets.all(16),
+      child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Padding(
-            padding: const EdgeInsets.fromLTRB(16, 16, 16, 12),
-            child: Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                const Expanded(
-                  child: Text('Match each term to its category',
-                      style: TextStyle(color: Colors.white, fontSize: 15, fontWeight: FontWeight.bold)),
+          Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              const Expanded(
+                child: Text('Match each term to its category',
+                    style: TextStyle(color: Colors.white, fontSize: 15, fontWeight: FontWeight.bold)),
+              ),
+              if (connectionsUnsolved || scrambleUnsolved)
+                TextButton.icon(
+                  onPressed: _solveAll,
+                  icon: const Icon(Icons.visibility, size: 16, color: Colors.white54),
+                  label: const Text('Solve', style: TextStyle(color: Colors.white54, fontSize: 12)),
                 ),
-                if (connectionsUnsolved || scrambleUnsolved)
-                  TextButton.icon(
-                    onPressed: _solveAll,
-                    icon: const Icon(Icons.visibility, size: 16, color: Colors.white54),
-                    label: const Text('Solve', style: TextStyle(color: Colors.white54, fontSize: 12)),
-                  ),
-                if (connectionsProgress || scrambleProgress)
-                  TextButton.icon(
-                    onPressed: _resetGame,
-                    icon: const Icon(Icons.refresh, size: 16, color: Colors.white54),
-                    label: const Text('Reset', style: TextStyle(color: Colors.white54, fontSize: 12)),
-                  ),
-              ],
-            ),
+              if (connectionsProgress || scrambleProgress)
+                TextButton.icon(
+                  onPressed: _resetGame,
+                  icon: const Icon(Icons.refresh, size: 16, color: Colors.white54),
+                  label: const Text('Reset', style: TextStyle(color: Colors.white54, fontSize: 12)),
+                ),
+            ],
           ),
-          if (connectionsUnsolved)
-            Padding(
-              padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
-              // Capped so the categories keep room; the pool scrolls if needed.
-              child: ConstrainedBox(
-                constraints: BoxConstraints(maxHeight: constraints.maxHeight * 0.45),
-                child: _buildPool(),
-              ),
+          const SizedBox(height: 12),
+          if (connectionsUnsolved) _buildPool(),
+          for (final c in _categoryOrderFor(_solvedKeys, data.categories.length))
+            _buildCategorySlot(c, data.categories[c]),
+          if (_scramble != null) _buildScrambleCard(_scramble!),
+          if (_rootHive != null) _buildRootHiveCard(_rootHive!),
+          if (_harf != null)
+            ..._harf!.items.asMap().entries.map(
+              (e) => _buildHarfCard(e.value, e.key),
             ),
-          Expanded(
-            child: SingleChildScrollView(
-              controller: _contentScrollController,
-              padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  for (final c in _categoryOrderFor(_solvedKeys, data.categories.length))
-                    _buildCategorySlot(c, data.categories[c]),
-                  if (_scramble != null) _buildScrambleCard(_scramble!),
-                  if (_rootHive != null) _buildRootHiveCard(_rootHive!),
-                  if (_harf != null)
-                    ..._harf!.items.asMap().entries.map(
-                      (e) => _buildHarfCard(e.value, e.key),
-                    ),
-                ],
-              ),
-            ),
-          ),
         ],
       ),
     );
@@ -698,20 +678,18 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
 
   Widget _buildPool() {
     return Container(
-      width: double.infinity,
+      margin: const EdgeInsets.only(bottom: 16),
+      padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
         color: Colors.white.withAlpha(10),
         borderRadius: BorderRadius.circular(8),
         border: Border.all(color: Colors.white24),
       ),
-      child: SingleChildScrollView(
-        padding: const EdgeInsets.all(12),
-        child: Wrap(
-          spacing: 12,
-          runSpacing: 10,
-          crossAxisAlignment: WrapCrossAlignment.start,
-          children: _pool.map((entry) => _buildPoolItem(entry)).toList(),
-        ),
+      child: Wrap(
+        spacing: 12,
+        runSpacing: 10,
+        crossAxisAlignment: WrapCrossAlignment.start,
+        children: _pool.map((entry) => _buildPoolItem(entry)).toList(),
       ),
     );
   }
