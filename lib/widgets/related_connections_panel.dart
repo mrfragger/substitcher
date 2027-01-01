@@ -1,4 +1,5 @@
 import 'dart:math' as math;
+import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart' show RenderAbstractViewport;
 import '../quiz/connections_model.dart';
@@ -1534,14 +1535,19 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
             height: h,
             child: CustomPaint(
               painter: _HexPainter(fill: fill, stroke: stroke),
-              child: Center(
-                child: Text(ch,
-                    style: TextStyle(
-                      fontSize: 30,
-                      height: 1.2,
-                      fontFamily: 'Amiri Quran',
-                      color: textColor,
-                    )),
+              child: FutureBuilder<Offset>(
+                future: _inkCenters.putIfAbsent(ch, () => _measureInkCenter(ch)),
+                builder: (context, snap) {
+                  final inkCenter = snap.data;
+                  if (inkCenter == null) return const SizedBox.shrink();
+                  return Semantics(
+                    label: ch,
+                    child: CustomPaint(
+                      painter: _LetterPainter(
+                          letter: ch, color: textColor, inkCenter: inkCenter),
+                    ),
+                  );
+                },
               ),
             ),
           );
@@ -1595,6 +1601,7 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
                 child: Wrap(
                   crossAxisAlignment: WrapCrossAlignment.center,
                   spacing: 24,
+                  runSpacing: 28,
                   children: [
                     Directionality(
                       textDirection: TextDirection.rtl,
@@ -1624,7 +1631,8 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
                   style: const TextStyle(color: Colors.cyan, fontSize: 13)),
             ],
           ),
-          const SizedBox(height: 6),
+          // Amiri Quran's deep tails paint below the line box, so leave room.
+          const SizedBox(height: 28),
           Text(r.meaning,
               style: const TextStyle(
                   color: Colors.white70, fontSize: 13, height: 1.4)),
@@ -1673,6 +1681,84 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
       ),
     );
   }
+}
+
+// ---------------- Centred hive letters ----------------
+//
+// Arabic letters sit at very different heights around the baseline, so
+// centring the text box leaves tails hanging out of the hexagon. Instead,
+// measure each letter's visible pixels and centre those.
+
+TextPainter _layoutHiveLetter(String letter, Color color) => TextPainter(
+      text: TextSpan(
+        text: letter,
+        style: TextStyle(fontSize: 30, fontFamily: 'Amiri Quran', color: color),
+      ),
+      textDirection: TextDirection.rtl,
+    )..layout();
+
+/// One measurement per letter, reused across days and rebuilds.
+final Map<String, Future<Offset>> _inkCenters = {};
+
+/// Centre of the letter's visible shape, measured from where it is painted.
+Future<Offset> _measureInkCenter(String letter) async {
+  const pad = 60.0; // room for tails that paint outside the text box
+  final text = _layoutHiveLetter(letter, Colors.white);
+  final boxCenter = Offset(text.width / 2, text.height / 2);
+  final width = (text.width + pad * 2).ceil();
+  final height = (text.height + pad * 2).ceil();
+
+  final recorder = ui.PictureRecorder();
+  text.paint(Canvas(recorder), const Offset(pad, pad));
+  text.dispose();
+  final picture = recorder.endRecording();
+
+  try {
+    final image = await picture.toImage(width, height);
+    final bytes = await image.toByteData(format: ui.ImageByteFormat.rawRgba);
+    image.dispose();
+    if (bytes == null) return boxCenter;
+
+    var left = width, top = height, right = -1, bottom = -1;
+    for (int y = 0; y < height; y++) {
+      for (int x = 0; x < width; x++) {
+        if (bytes.getUint8((y * width + x) * 4 + 3) > 32) {
+          left = math.min(left, x);
+          right = math.max(right, x);
+          top = math.min(top, y);
+          bottom = math.max(bottom, y);
+        }
+      }
+    }
+    if (right < 0) return boxCenter;
+    return Offset((left + right + 1) / 2 - pad, (top + bottom + 1) / 2 - pad);
+  } catch (_) {
+    return boxCenter;
+  } finally {
+    picture.dispose();
+  }
+}
+
+class _LetterPainter extends CustomPainter {
+  final String letter;
+  final Color color;
+  final Offset inkCenter;
+  const _LetterPainter({
+    required this.letter,
+    required this.color,
+    required this.inkCenter,
+  });
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final text = _layoutHiveLetter(letter, color);
+    text.paint(canvas, size.center(Offset.zero) - inkCenter);
+    text.dispose();
+  }
+
+  @override
+  bool shouldRepaint(_LetterPainter old) =>
+      old.letter != letter || old.color != color || old.inkCenter != inkCenter;
 }
 
 /// Flat-top hexagon, same shape as the Root Hive game board.
