@@ -1,4 +1,6 @@
+import 'dart:math' as math;
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart' show RenderAbstractViewport;
 import '../quiz/connections_model.dart';
 import '../quiz/daily_quiz_index.dart';
 import '../quiz/harf_model.dart';
@@ -52,12 +54,15 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
 
   final ItemScrollController _entryScrollController = ItemScrollController();
   final ScrollController _contentScrollController = ScrollController();
+  final GlobalKey _verseCardKey = GlobalKey();
 
   String? _activeCategoryName;
   ConnectionItem? _activeItem;
 
   // --- connections game state ---
   Set<String> _solvedKeys = {};
+  /// Saved progress per day, so the left list can order categories to match.
+  final Map<String, Set<String>> _solvedByDate = {};
   List<_PoolEntry> _pool = [];
   Set<String> _wrongFlashKeys = {};
 
@@ -85,6 +90,9 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
 
   Future<void> _init() async {
     final entries = await ConnectionsIndex.availableEntries();
+    for (final e in entries) {
+      _solvedByDate[_fmtDate(e.date)] = await ConnectionsGamePrefs.loadSolved(e.date);
+    }
     if (!mounted) return;
     setState(() {
       _entries = entries;
@@ -230,6 +238,25 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
     return null;
   }
 
+  /// Category shown first: the furthest one with at least one placed term.
+  /// A completed category so keeps the top spot until the next one gets its
+  /// first correct answer.
+  int _topCategoryFor(Set<String> solved, int count) {
+    var top = 0;
+    for (final key in solved) {
+      final c = int.tryParse(key.split(':').first) ?? 0;
+      if (c > top && c < count) top = c;
+    }
+    return top;
+  }
+
+  /// File order, rotated so the top category comes first and the completed
+  /// ones wrap around to the bottom.
+  List<int> _categoryOrderFor(Set<String> solved, int count) {
+    final top = _topCategoryFor(solved, count);
+    return List.generate(count, (i) => (top + i) % count);
+  }
+
   void _guess(_PoolEntry entry) {
     final active = _activeCategoryIndex;
     if (active == null) return;
@@ -240,8 +267,11 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
         _pool = _pool.where((e) => e.key != entry.key).toList();
       });
       if (_selectedDate != null) {
+        _solvedByDate[_fmtDate(_selectedDate!)] = _solvedKeys;
         ConnectionsGamePrefs.saveSolved(_selectedDate!, _solvedKeys);
       }
+      // Open the verse for the term that was just placed.
+      _showVerse(_data!.categories[active], entry.item);
     } else {
       setState(() => _wrongFlashKeys = {..._wrongFlashKeys, entry.key});
       Future.delayed(const Duration(milliseconds: 650), () {
@@ -251,6 +281,48 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
         });
       });
     }
+  }
+
+  /// Makes [item] the active term and brings its verse card into view.
+  void _showVerse(ConnectionCategory cat, ConnectionItem item) {
+    setState(() {
+      _activeCategoryName = cat.name;
+      _activeItem = item;
+    });
+    if (_selectedDate != null) {
+      ConnectionsSelectionPrefs.saveSelection(_selectedDate!, item.ref);
+    }
+    WidgetsBinding.instance.addPostFrameCallback((_) => _scrollToVerseCard());
+  }
+
+  /// For the top category, starts from the top of the list so its title and
+  /// terms show too; otherwise from where the user is. Scrolls further only
+  /// as needed, and a card taller than the view is aligned to its top.
+  void _scrollToVerseCard() {
+    if (!mounted || !_contentScrollController.hasClients) return;
+    final box = _verseCardKey.currentContext?.findRenderObject();
+    if (box == null) return;
+
+    final viewport = RenderAbstractViewport.of(box);
+    final showTop = viewport.getOffsetToReveal(box, 0).offset;
+    final showBottom = viewport.getOffsetToReveal(box, 1).offset;
+    final position = _contentScrollController.position;
+
+    final inTopCategory =
+        _data!.categories[_topCategoryFor(_solvedKeys, _data!.categories.length)]
+            .items
+            .contains(_activeItem);
+    var target = inTopCategory ? position.minScrollExtent : position.pixels;
+    if (target < showBottom) target = math.min(showBottom, showTop);
+    if (target > showTop) target = showTop;
+    target = target.clamp(position.minScrollExtent, position.maxScrollExtent).toDouble();
+    if (target == position.pixels) return;
+
+    _contentScrollController.animateTo(
+      target,
+      duration: const Duration(milliseconds: 300),
+      curve: Curves.easeOut,
+    );
   }
 
   void _guessScramble(int wordIndex) {
@@ -284,6 +356,7 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
       });
       _initGame(_data!, {});
       if (_selectedDate != null) {
+        _solvedByDate[_fmtDate(_selectedDate!)] = {};
         ConnectionsGamePrefs.clearSolved(_selectedDate!);
         ConnectionsSelectionPrefs.saveSelection(_selectedDate!, '');
       }
@@ -310,6 +383,7 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
         _wrongFlashKeys = {};
       });
       if (_selectedDate != null) {
+        _solvedByDate[_fmtDate(_selectedDate!)] = _solvedKeys;
         ConnectionsGamePrefs.saveSolved(_selectedDate!, _solvedKeys);
       }
     }
@@ -409,13 +483,15 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
                   ),
                 ),
                 const SizedBox(height: 4),
-                for (final cat in e.categories) ...[
+                for (final c in _categoryOrderFor(
+                    _solvedByDate[_fmtDate(e.date)] ?? const {},
+                    e.categories.length)) ...[
                   Text(
-                    cat.name,
+                    e.categories[c].name,
                     maxLines: 2,
                     overflow: TextOverflow.ellipsis,
                     style: TextStyle(
-                      color: _colorForName(cat.colorName),
+                      color: _colorForName(e.categories[c].colorName),
                       fontSize: 12,
                       height: 1.15,
                       fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
@@ -473,41 +549,65 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
     final connectionsProgress = _solvedKeys.isNotEmpty;
     final scrambleProgress = _scrambleGameActive && _scrambleSolvedCount > 0;
 
-    return ListView(
-      controller: _contentScrollController,
-      padding: const EdgeInsets.all(16),
-      children: [
-        Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-          children: [
-            const Expanded(
-              child: Text('Match each term to its category',
-                  style: TextStyle(color: Colors.white, fontSize: 15, fontWeight: FontWeight.bold)),
+    // The header and unplaced terms stay pinned; everything else scrolls.
+    return LayoutBuilder(
+      builder: (context, constraints) => Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 16, 16, 12),
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                const Expanded(
+                  child: Text('Match each term to its category',
+                      style: TextStyle(color: Colors.white, fontSize: 15, fontWeight: FontWeight.bold)),
+                ),
+                if (connectionsUnsolved || scrambleUnsolved)
+                  TextButton.icon(
+                    onPressed: _solveAll,
+                    icon: const Icon(Icons.visibility, size: 16, color: Colors.white54),
+                    label: const Text('Solve', style: TextStyle(color: Colors.white54, fontSize: 12)),
+                  ),
+                if (connectionsProgress || scrambleProgress)
+                  TextButton.icon(
+                    onPressed: _resetGame,
+                    icon: const Icon(Icons.refresh, size: 16, color: Colors.white54),
+                    label: const Text('Reset', style: TextStyle(color: Colors.white54, fontSize: 12)),
+                  ),
+              ],
             ),
-            if (connectionsUnsolved || scrambleUnsolved)
-              TextButton.icon(
-                onPressed: _solveAll,
-                icon: const Icon(Icons.visibility, size: 16, color: Colors.white54),
-                label: const Text('Solve', style: TextStyle(color: Colors.white54, fontSize: 12)),
-              ),
-            if (connectionsProgress || scrambleProgress)
-              TextButton.icon(
-                onPressed: _resetGame,
-                icon: const Icon(Icons.refresh, size: 16, color: Colors.white54),
-                label: const Text('Reset', style: TextStyle(color: Colors.white54, fontSize: 12)),
-              ),
-          ],
-        ),
-        const SizedBox(height: 12),
-        ...data.categories.asMap().entries.map((e) => _buildCategorySlot(e.key, e.value)),
-        if (connectionsUnsolved) _buildPool(),
-        if (_scramble != null) _buildScrambleCard(_scramble!),
-        if (_rootHive != null) _buildRootHiveCard(_rootHive!),
-        if (_harf != null)
-          ..._harf!.items.asMap().entries.map(
-            (e) => _buildHarfCard(e.value, e.key),
           ),
-      ],
+          if (connectionsUnsolved)
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+              // Capped so the categories keep room; the pool scrolls if needed.
+              child: ConstrainedBox(
+                constraints: BoxConstraints(maxHeight: constraints.maxHeight * 0.45),
+                child: _buildPool(),
+              ),
+            ),
+          Expanded(
+            child: SingleChildScrollView(
+              controller: _contentScrollController,
+              padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  for (final c in _categoryOrderFor(_solvedKeys, data.categories.length))
+                    _buildCategorySlot(c, data.categories[c]),
+                  if (_scramble != null) _buildScrambleCard(_scramble!),
+                  if (_rootHive != null) _buildRootHiveCard(_rootHive!),
+                  if (_harf != null)
+                    ..._harf!.items.asMap().entries.map(
+                      (e) => _buildHarfCard(e.value, e.key),
+                    ),
+                ],
+              ),
+            ),
+          ),
+        ],
+      ),
     );
   }
 
@@ -571,7 +671,7 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
           const SizedBox(height: 12),
           if (solvedItems.isEmpty)
             Text(
-              'Find the ${cat.items.length} matching terms below',
+              'Find the ${cat.items.length} matching terms above',
               style: TextStyle(color: cat.color.withAlpha(150), fontSize: 12, fontStyle: FontStyle.italic),
             )
           else
@@ -586,7 +686,10 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
             ),
           if (activeItemHere != null) ...[
             const SizedBox(height: 12),
-            _buildVerseCard(activeItemHere, canNavigate),
+            KeyedSubtree(
+              key: _verseCardKey,
+              child: _buildVerseCard(activeItemHere, canNavigate),
+            ),
           ],
         ],
       ),
@@ -595,18 +698,20 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
 
   Widget _buildPool() {
     return Container(
-      margin: const EdgeInsets.only(bottom: 16),
-      padding: const EdgeInsets.all(12),
+      width: double.infinity,
       decoration: BoxDecoration(
         color: Colors.white.withAlpha(10),
         borderRadius: BorderRadius.circular(8),
         border: Border.all(color: Colors.white24),
       ),
-      child: Wrap(
-        spacing: 12,
-        runSpacing: 10,
-        crossAxisAlignment: WrapCrossAlignment.start,
-        children: _pool.map((entry) => _buildPoolItem(entry)).toList(),
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.all(12),
+        child: Wrap(
+          spacing: 12,
+          runSpacing: 10,
+          crossAxisAlignment: WrapCrossAlignment.start,
+          children: _pool.map((entry) => _buildPoolItem(entry)).toList(),
+        ),
       ),
     );
   }
@@ -659,15 +764,7 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
           ),
           const SizedBox(height: 4),
           GestureDetector(
-            onTap: () {
-              setState(() {
-                _activeCategoryName = cat.name;
-                _activeItem = item;
-              });
-              if (_selectedDate != null) {
-                ConnectionsSelectionPrefs.saveSelection(_selectedDate!, item.ref);
-              }
-            },
+            onTap: () => _showVerse(cat, item),
             child: Container(
               padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
               decoration: BoxDecoration(
