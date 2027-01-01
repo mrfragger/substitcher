@@ -40,6 +40,8 @@ class _DeductionQuizPanelState extends State<DeductionQuizPanel> {
   final Map<String, Future<Directory>> _extractions = {};
 
   final Map<String, String> _selections = {};
+  // Solved days, shown in green in the left-hand list.
+  final Set<String> _solvedDates = {};
   bool _showArabic = false;
   int _revealedHints = 0;
 
@@ -243,6 +245,28 @@ class _DeductionQuizPanelState extends State<DeductionQuizPanel> {
     } catch (_) {}
   }
 
+  /// Checks the saved guesses for every day. Only days that have guesses need
+  /// their file read.
+  Future<void> _loadSolvedDates() async {
+    final solved = <String>{};
+    for (final e in _entries) {
+      try {
+        final saved = await QuizSelectionPrefs.loadSelections(e.date);
+        if (saved == null || saved.isEmpty) continue;
+        // Guesses are saved in English, so check against the English answers.
+        final english = await _loadLanguage(e.date, _defaultLanguage);
+        if (english != null &&
+            english.categories.isNotEmpty &&
+            english.categories.every((c) => saved[c.key] == c.answer)) {
+          solved.add(_fmtDate(e.date));
+        }
+      } catch (_) {
+        // Leave this day unmarked.
+      }
+    }
+    if (mounted) setState(() => _solvedDates.addAll(solved));
+  }
+
   Future<void> _init() async {
     await _loadLanguageIndex();
     final entries = await DailyQuizIndex.availableEntries();
@@ -253,6 +277,7 @@ class _DeductionQuizPanelState extends State<DeductionQuizPanel> {
     });
     if (entries.isEmpty) return;
     _loadTitles(_preferredLanguage); // fire and forget; list shows English meanwhile
+    _loadSolvedDates(); // fire and forget; green marks appear when ready
 
     final lastDate = await DailyQuizPrefs.loadLastDate();
     final resumeEntry = lastDate != null
@@ -335,6 +360,7 @@ class _DeductionQuizPanelState extends State<DeductionQuizPanel> {
     setState(() {
       _selections.clear();
       _revealedHints = 0;
+      if (_selectedDate != null) _solvedDates.remove(_fmtDate(_selectedDate!));
     });
     if (_selectedDate != null) {
       QuizSelectionPrefs.clearSelections(_selectedDate!);
@@ -342,7 +368,12 @@ class _DeductionQuizPanelState extends State<DeductionQuizPanel> {
   }
 
   void _selectOption(String categoryKey, String option) {
-    setState(() => _selections[categoryKey] = option);
+    setState(() {
+      _selections[categoryKey] = option;
+      if (_selectedDate != null && _allCorrect) {
+        _solvedDates.add(_fmtDate(_selectedDate!));
+      }
+    });
     if (_selectedDate != null) {
       QuizSelectionPrefs.saveSelections(_selectedDate!, _selectionsForSave());
     }
@@ -413,6 +444,7 @@ class _DeductionQuizPanelState extends State<DeductionQuizPanel> {
         final e = _entries[i];
         final isSelected = _selectedDate != null && _sameDay(e.date, _selectedDate!);
         final title = _titles[_fmtDate(e.date)] ?? e.title;
+        final isSolved = _solvedDates.contains(_fmtDate(e.date));
         // Only flip layout when this row's title really is in the RTL language.
         final rtl = _titles.containsKey(_fmtDate(e.date)) &&
             _isRtlLanguage(_preferredLanguage);
@@ -435,7 +467,9 @@ class _DeductionQuizPanelState extends State<DeductionQuizPanel> {
                   const SizedBox(height: 2),
                   Text(title,
                       style: TextStyle(
-                        color: isSelected ? Colors.white : Colors.white70,
+                        color: isSolved
+                            ? Colors.greenAccent
+                            : (isSelected ? Colors.white : Colors.white70),
                         fontSize: 13,
                         fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
                       )),

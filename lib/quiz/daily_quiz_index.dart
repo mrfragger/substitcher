@@ -134,11 +134,14 @@ class ConnectionsEntryCategory {
 class ConnectionsEntry {
   final DateTime date;
   final int categoryCount;
+  /// Total terms across all categories, used to tell when a day is completed.
+  final int termCount;
   final List<ConnectionsEntryCategory> categories;
   final String? rootDisplay;
   ConnectionsEntry({
     required this.date,
     required this.categoryCount,
+    required this.termCount,
     required this.categories,
     this.rootDisplay,
   });
@@ -171,6 +174,8 @@ class ConnectionsIndex {
           entries.add(ConnectionsEntry(
             date: d,
             categoryCount: cats.length,
+            termCount: cats.whereType<Map>().fold<int>(
+                0, (sum, c) => sum + ((c['items'] as List?)?.length ?? 0)),
             categories: parsedCats,
             rootDisplay: rootDisplay,
           ));

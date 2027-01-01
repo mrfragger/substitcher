@@ -62,7 +62,7 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
 
   // --- connections game state ---
   Set<String> _solvedKeys = {};
-  /// Saved progress per day, so the left list can order categories to match.
+  /// Saved progress per day, so the left list can mark completed days.
   final Map<String, Set<String>> _solvedByDate = {};
   List<_PoolEntry> _pool = [];
   Set<String> _wrongFlashKeys = {};
@@ -467,6 +467,9 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
       itemBuilder: (context, i) {
         final e = _entries[i];
         final isSelected = _selectedDate != null && _sameDay(e.date, _selectedDate!);
+        // A completed day gets a red date and its last (pink) category on top.
+        final solved = _solvedByDate[_fmtDate(e.date)] ?? const <String>{};
+        final isCompleted = e.termCount > 0 && solved.length >= e.termCount;
         return InkWell(
           onTap: () => _selectDate(e.date),
           child: Container(
@@ -478,15 +481,16 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
                 Text(
                   _fmtDate(e.date),
                   style: TextStyle(
-                    color: isSelected ? Colors.white : Colors.white38,
+                    color: isCompleted
+                        ? Colors.redAccent
+                        : (isSelected ? Colors.white : Colors.white38),
                     fontSize: 12,
                     fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
                   ),
                 ),
                 const SizedBox(height: 4),
                 for (final c in _categoryOrderFor(
-                    _solvedByDate[_fmtDate(e.date)] ?? const {},
-                    e.categories.length)) ...[
+                    isCompleted ? solved : const {}, e.categories.length)) ...[
                   Text(
                     e.categories[c].name,
                     maxLines: 2,
@@ -550,45 +554,42 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
     final connectionsProgress = _solvedKeys.isNotEmpty;
     final scrambleProgress = _scrambleGameActive && _scrambleSolvedCount > 0;
 
-    return SingleChildScrollView(
+    return ListView(
       controller: _contentScrollController,
       padding: const EdgeInsets.all(16),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              const Expanded(
-                child: Text('Match each term to its category',
-                    style: TextStyle(color: Colors.white, fontSize: 15, fontWeight: FontWeight.bold)),
-              ),
-              if (connectionsUnsolved || scrambleUnsolved)
-                TextButton.icon(
-                  onPressed: _solveAll,
-                  icon: const Icon(Icons.visibility, size: 16, color: Colors.white54),
-                  label: const Text('Solve', style: TextStyle(color: Colors.white54, fontSize: 12)),
-                ),
-              if (connectionsProgress || scrambleProgress)
-                TextButton.icon(
-                  onPressed: _resetGame,
-                  icon: const Icon(Icons.refresh, size: 16, color: Colors.white54),
-                  label: const Text('Reset', style: TextStyle(color: Colors.white54, fontSize: 12)),
-                ),
-            ],
-          ),
-          const SizedBox(height: 12),
-          if (connectionsUnsolved) _buildPool(),
-          for (final c in _categoryOrderFor(_solvedKeys, data.categories.length))
-            _buildCategorySlot(c, data.categories[c]),
-          if (_scramble != null) _buildScrambleCard(_scramble!),
-          if (_rootHive != null) _buildRootHiveCard(_rootHive!),
-          if (_harf != null)
-            ..._harf!.items.asMap().entries.map(
-              (e) => _buildHarfCard(e.value, e.key),
+      children: [
+        Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            const Expanded(
+              child: Text('Match each term to its category',
+                  style: TextStyle(color: Colors.white, fontSize: 15, fontWeight: FontWeight.bold)),
             ),
-        ],
-      ),
+            if (connectionsUnsolved || scrambleUnsolved)
+              TextButton.icon(
+                onPressed: _solveAll,
+                icon: const Icon(Icons.visibility, size: 16, color: Colors.white54),
+                label: const Text('Solve', style: TextStyle(color: Colors.white54, fontSize: 12)),
+              ),
+            if (connectionsProgress || scrambleProgress)
+              TextButton.icon(
+                onPressed: _resetGame,
+                icon: const Icon(Icons.refresh, size: 16, color: Colors.white54),
+                label: const Text('Reset', style: TextStyle(color: Colors.white54, fontSize: 12)),
+              ),
+          ],
+        ),
+        const SizedBox(height: 12),
+        if (connectionsUnsolved) _buildPool(),
+        for (final c in _categoryOrderFor(_solvedKeys, data.categories.length))
+          _buildCategorySlot(c, data.categories[c]),
+        if (_scramble != null) _buildScrambleCard(_scramble!),
+        if (_rootHive != null) _buildRootHiveCard(_rootHive!),
+        if (_harf != null)
+          ..._harf!.items.asMap().entries.map(
+            (e) => _buildHarfCard(e.value, e.key),
+          ),
+      ],
     );
   }
 
@@ -1148,8 +1149,14 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
             ),
           ],
           const SizedBox(height: 12),
-          Text(harf.verse,
-              style: const TextStyle(color: Colors.white70, fontSize: 16, height: 1.4)),
+          Text.rich(
+            TextSpan(
+              children: AllahHighlighter.spans(
+                harf.verse,
+                const TextStyle(color: Colors.white70, fontSize: 16, height: 1.4),
+              ),
+            ),
+          ),
           const SizedBox(height: 6),
           if (ref != null)
             GestureDetector(
@@ -1185,12 +1192,16 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
     );
   }
 
+  /// The Arabic verse with the same highlighting as the other cards, plus the
+  /// matched word in purple once revealed.
   List<InlineSpan> _buildVerseSpans(String verse, WordMatch? match, Color highlight, {required bool revealed}) {
-    if (match == null || !revealed) {
-      return [TextSpan(text: verse, style: const TextStyle(color: Colors.white))];
-    }
+    const base = TextStyle(color: Colors.white, fontSize: 40, height: 1.7);
+    List<InlineSpan> plain(String text) =>
+        [...AllahHighlighter.spans(text, base, isArabic: true)];
+
+    if (match == null || !revealed) return plain(verse);
     return [
-      TextSpan(text: verse.substring(0, match.wordStart), style: const TextStyle(color: Colors.white)),
+      ...plain(verse.substring(0, match.wordStart)),
       TextSpan(
         text: verse.substring(match.wordStart, match.wordEnd),
         style: TextStyle(
@@ -1198,7 +1209,7 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
           fontWeight: FontWeight.bold,
         ),
       ),
-      TextSpan(text: verse.substring(match.wordEnd), style: const TextStyle(color: Colors.white)),
+      ...plain(verse.substring(match.wordEnd)),
     ];
   }
 
