@@ -1,0 +1,61 @@
+{
+  "title": "Te Kaihautū i Whakakorea mai i te Rangi",
+  "intro": "Kei te whai koe i tētahi kōrero a te Quran mō tētahi ope taua kaha i haere tahi me ngā arewhana, ā, ka tūtaki ki tētahi huringa ohorere mai i runga. I riro te whakapono ki te kaha hei akoranga whakamiharo, ā, ko te mutunga i waiho hei tohu mō te whakaaroaro. Ka taea e koe te hura ko wai tēnei rōpū?",
+  "clues": [
+    "I tīmata mātou hei ope nui, me te haere tahi me ngā arewhana.",
+    "I whakatakoto mātou i tētahi mahere, ā, i meinga e Atua kia hē tā mātou mahere.",
+    "I tonoa mai he kahui manu i runga hei whakaeke i a mātou.",
+    "I pāngia mātou e ngā kōhatu paru i makaia mai e aua manu.",
+    "I muri i te whakaekenga, i mahue iho mātou ano he kakau witi kua kainga.",
+    "I aki mai ngā manu i roto i ngā kahui ki ngā kōhatu o te sijjil, ā, mate rawa atu tō mātou ope nui."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Ngā Hoa o te Āwhata",
+        "Te Iwi o Thamud",
+        "Te Iwi o 'Ad",
+        "Ngā Hoa o te Arewhana",
+        "Te Iwi o Tubba"
+      ],
+      "answer": "Ngā Hoa o te Arewhana"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "I tahuna te ahi i roto i te awaawa mō te hunga whakapono",
+        "He waipuke e whakangaro ana i ngā māra e rua",
+        "He hau nui e whitu ngā pō e mau ana",
+        "He hamama nui e whakangaro ana i te tāone",
+        "He ope taua e hikoi ana me ngā arewhana ki te wāhi tapu"
+      ],
+      "answer": "He ope taua e hikoi ana me ngā arewhana ki te wāhi tapu"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "He pahūtanga nui mai i te rangi",
+        "Te horomia o te whenua i tētahi whare noho",
+        "Ngā manu i roto i ngā kahui e whiu ana i ngā kōhatu o te uku tunua",
+        "He waipuke i tukuna ki runga i te awaawa",
+        "He hau nui i tukua ki te iwi"
+      ],
+      "answer": "Ngā manu i roto i ngā kahui e whiu ana i ngā kōhatu o te uku tunua"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I toremi i raro i ngā wai waipuke",
+        "Horomia e te whenua me te taonga",
+        "I whakangaromia e te hamama nui kotahi",
+        "I hurihia hei pou kōhatu mā te titiro noa",
+        "I mahue pērā i te kakau witi kua kainga"
+      ],
+      "answer": "I mahue pērā i te kakau witi kua kainga"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

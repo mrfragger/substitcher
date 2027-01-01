@@ -1,0 +1,61 @@
+{
+  "title": "Rutsigiro Rwakagadzwa Pamwe Chete Nemutumwa",
+  "intro": "Unosangana nemunhu akagadzwa semutsigiri padivi pemutumwa, akatumwa neshamwari yake kumudzvinyiriri, uye akasiyiwa pakati pevanhu vanotendeukira kumhuru yakagadzirwa nezvishongo. Tevedzera zviratidzo zvekunyevera, kuzvidzora, uye kukwidza nyaya panguva yekushaikwa, uye tsanangura munhu uyu kubva munhoroondo yeKorani.",
+  "clues": [
+    "Ndakatenderwa setsitsi kuhama yangu ndikaitwa muporofita kuti amire padivi pavo.",
+    "Mukoma wangu akakumbira Allah kuti avakudze chipfuva chavo, avarerutsire basa ravo, avasunungure pfundo parurimi rwavo, uye andigadze semushumiri wekuita basa iri.",
+    "Ndakatumwa nemukoma wangu kuna Farao nezviratidzo zvakajeka, ndichikumbira kuti vana veIsraeri vasunungurwe.",
+    "Mukoma wangu paakanga asipo kwenguva yakatarwa, ndakaramba ndiri pakati pevanhu ndikavayambira pavakatora mhuru yacho samwari.",
+    "Mukoma wangu paakadzoka akatsamwa akandibata musoro nendebvu, ndakakumbira kuti vanhu vacho vandikunde uye ndaitya kuti vaizoda kundiuraya.",
+    "Ndakaudza mukoma wangu kuti handina kuteerera murayiro wavo, nekuti ndaitya kupatsanurwa pakati peVana veIsraeri, uye ndini ndaiva mushumiri akagadzwa pamwe chete neakapihwa Bhuku."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Muprofita Yahya",
+        "Muprofita Al-Yasa",
+        "Muprofita Ilyas",
+        "Muprofita Zakariya",
+        "Muprofita Harun"
+      ],
+      "answer": "Muprofita Harun"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Kumira zvakasimba vachiramba kunamata mhuru panguva yekushayikwa kwemukoma",
+        "Kudana vanhu veThamud kuti vanamate Allah chete",
+        "Kukandwa mumoto unopfuta nemudzvinyiriri",
+        "Kumedzwa nehove huru mushure mekubuda muguta",
+        "Kumutsa vakafa nemvumo yaAllah"
+      ],
+      "answer": "Kumira zvakasimba vachiramba kunamata mhuru panguva yekushayikwa kwemukoma"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Gwenzi rinopfuta mumupata mutsvene",
+        "Mhuru yakagadzirwa nezvishongo",
+        "Areka yakatakura mwana mucheche ichiyambuka rwizi",
+        "Ngamera hadzi yakatumirwa sechiratidzo",
+        "Dumbu rehove huru"
+      ],
+      "answer": "Mhuru yakagadzirwa nezvishongo"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Akatungamirira vanhu kubva muIjipiti ndokugamuchira Torah",
+        "Kunyudzwa neuto richitevera vanhu vari kutiza",
+        "Yakazoshandurwa kuva muenzaniso wekunyevera kuzvizvarwa zvinotevera mushure mekuramba vatumwa",
+        "Yakamedzwa nenyika nepfuma yakavigwa",
+        "Akapihwa huprofita uye akagadzwa semushumiri padivi pehama"
+      ],
+      "answer": "Akapihwa huprofita uye akagadzwa semushumiri padivi pehama"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "The Host Undone from the Sky",
+  "intro": "You are tracing a Quranic account of a powerful host that marched with elephants and faced a sudden reversal from above. Confidence in strength gave way to a striking lesson, and the outcome became a sign for reflection. Can you uncover who this group was?",
+  "clues": [
+    "We set out as a mighty company accompanied by elephants.",
+    "We devised a plot, and Allah made our plot go astray.",
+    "Flocks of birds were sent against us from above.",
+    "We were struck by stones of baked clay thrown by those birds.",
+    "After the assault, we were left like eaten straw.",
+    "Birds in flocks pelted us with stones of sijjil until our great host was utterly undone."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Who Am I?",
+      "options": [
+        "The Companions of the Trench",
+        "The People of Thamud",
+        "The People of 'Ad",
+        "The Companions of the Elephant",
+        "The People of Tubba"
+      ],
+      "answer": "The Companions of the Elephant"
+    },
+    "trial": {
+      "label": "Trial/Event",
+      "options": [
+        "Fire kindled in a trench for believers",
+        "A flood destroying two gardens",
+        "A violent wind lasting seven nights",
+        "A mighty shout destroying a city",
+        "An army marching with elephants toward the sanctuary"
+      ],
+      "answer": "An army marching with elephants toward the sanctuary"
+    },
+    "location": {
+      "label": "Key Element",
+      "options": [
+        "A loud blast from the sky",
+        "The earth swallowing a dwelling",
+        "Birds in flocks throwing stones of baked clay",
+        "A flood released upon a valley",
+        "A violent wind sent against a people"
+      ],
+      "answer": "Birds in flocks throwing stones of baked clay"
+    },
+    "outcome": {
+      "label": "Outcome",
+      "options": [
+        "Drowned beneath flood waters",
+        "Swallowed by the earth with a treasure",
+        "Destroyed by a single mighty shout",
+        "Turned to stone pillars by a gaze",
+        "Left like eaten straw"
+      ],
+      "answer": "Left like eaten straw"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

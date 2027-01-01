@@ -1,0 +1,61 @@
+{
+  "title": "Lo Supòrt Nomenat A costat del Messatgièr",
+  "intro": "Rescontratz una figura nomenada coma supòrt al costat d'un messatgièr, mandada amb un companh a un tiran, e daissada demest un pòble que se vira cap a un vedèl fabricat a partir d'ornaments. Seguissètz los signes d'avertiment, de retenguda e d'apèl pendent una abséncia, e identificatz aquela persona a partir del compte alcoranic.",
+  "clues": [
+    "Foguèri donat coma pietat a mon fraire e faguèri un profèta per se pausar a lor costat.",
+    "Mon fraire demandèt a Allah d'espandir lor pitre, de facilitar lor prètzfach, de desliurar lo nòu de lor lenga, e de me nomenar ministre per partejar la mission.",
+    "Foguèri mandat amb mon fraire a Faraon amb de signes clars, demandant la liberacion dels Filhs d'Israèl.",
+    "Del temps que mon fraire èra absent pel temps fixat, demorèri demest lo pòble e los avertissiái quand prenguèron lo vedèl coma un dieu.",
+    "Quand mon fraire tornèt enrabiat e m'agachèt pel cap e la barba, supliquèri que lo pòble m'aguèsse subrepoderat e aviái paur que me tuarián gaireben.",
+    "Diguèri a mon fraire qu'aviái pas desobeït lor instruccion, perque temiái la division entre los Filhs d'Israèl, e èri lo ministre nomenat al costat d'aquel que li foguèt donat lo Libre."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui soi ieu?",
+      "options": [
+        "Profèta Yahya",
+        "Profèta Al-Yasa",
+        "Lo profèta Ilyas",
+        "Profèta Zakariya",
+        "Profèta Harun"
+      ],
+      "answer": "Profèta Harun"
+    },
+    "trial": {
+      "label": "Ensag/Eveniment",
+      "options": [
+        "Demorar ferm contra l'adoracion del vedèl pendent l'abséncia d'un fraire",
+        "Cridant lo pòble de Thamud a adorar Allah sol",
+        "Èsser getat dins un fuòc alucat per un tiran",
+        "Èsser engolit per un grand peis après aver quitat una vila",
+        "Resuscitar los mòrts per la permission d'Allah"
+      ],
+      "answer": "Demorar ferm contra l'adoracion del vedèl pendent l'abséncia d'un fraire"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "L'arbust ardent dins la val sacrada",
+        "Lo vedèl fach d'ornaments",
+        "L'arca que pòrta l'enfant a travèrs lo riu",
+        "La camèla mandada coma signe",
+        "Lo ventre del grand peis"
+      ],
+      "answer": "Lo vedèl fach d'ornaments"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Menèt un pòble fòra d'Egipte e recebèt la Torah",
+        "Afogat amb una armada en perseguissent un pòble en fugida",
+        "Convertit en un exemple d'avertiment per las generacions seguentas après aver refusat los messatgièrs",
+        "Engolit per la tèrra amb de tresaurs enterrats",
+        "Concediguèt la profecia e nomenat ministre al costat d'un fraire"
+      ],
+      "answer": "Concediguèt la profecia e nomenat ministre al costat d'un fraire"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

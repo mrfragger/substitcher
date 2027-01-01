@@ -1,0 +1,61 @@
+{
+  "title": "Hostitel sesazený z nebe",
+  "intro": "Sledujete koránský příběh o mocném vojsku, které pochodovalo se slony a čelilo náhlému obratu shora. Důvěra v sílu ustoupila pozoruhodnému ponaučení a výsledek se stal znamením k zamyšlení. Dokážete odhalit, kdo tato skupina tvořila?",
+  "clues": [
+    "Vydali jsme se jako mocná skupina doprovázená slony.",
+    "Vymysleli jsme úklad, ale Alláh způsobil, že náš úklad selhal.",
+    "Hejna ptáků byla proti nám poslána shora.",
+    "Zasáhly nás kameny z vypálené hlíny, které ti ptáci vrhali.",
+    "Po útoku jsme zůstali jako sežraná sláma.",
+    "Ptáci v hejnech nás házeli kameny sijjil, dokud naše velká armáda nebyla zcela zničena."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Společníci z příkopu",
+        "Lidé z Thamudu",
+        "Lidé z 'Ad",
+        "Společníci slona",
+        "Lidé z Tubby"
+      ],
+      "answer": "Společníci slona"
+    },
+    "trial": {
+      "label": "Zkušební verze/událost",
+      "options": [
+        "Oheň zapálený v zákopu pro věřící",
+        "Povodeň zničila dvě zahrady",
+        "Prudký vítr trvající sedm nocí",
+        "Mohutný výkřik ničí město",
+        "Armáda pochodující se slony směrem ke svatyni"
+      ],
+      "answer": "Armáda pochodující se slony směrem ke svatyni"
+    },
+    "location": {
+      "label": "Klíčový prvek",
+      "options": [
+        "Hlasitý výbuch z nebe",
+        "Země pohlcující obydlí",
+        "Ptáci v hejnech házejí kameny z vypálené hlíny",
+        "Povodeň vypuštěná na údolí",
+        "Prudký vítr seslaný proti lidu"
+      ],
+      "answer": "Ptáci v hejnech házejí kameny z vypálené hlíny"
+    },
+    "outcome": {
+      "label": "Výsledek",
+      "options": [
+        "Utopeni pod povodňovou vodou",
+        "Pohlceni zemí s pokladem",
+        "Zničen jediným mocným výkřikem",
+        "Proměněni v kamenné sloupy pohledem",
+        "Zůstal jako snědená sláma"
+      ],
+      "answer": "Zůstal jako snědená sláma"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

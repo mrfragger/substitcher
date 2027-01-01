@@ -1,0 +1,61 @@
+{
+  "title": "Atbalsts, kas iecelts blakus vēstnesim",
+  "intro": "Jūs sastopaties ar personu, kas iecelta par atbalstu blakus vēstnesim, sūtīta ar biedru pie tirāna un atstāta starp cilvēkiem, kuri pievēršas no rotājumiem veidotam teļam. Sekojiet brīdinājuma, atturības un aicinājuma zīmēm prombūtnes laikā un identificējiet šo personu no Korāna stāstījuma.",
+  "clues": [
+    "Es tiku dāvāts kā žēlastība savam brālim un iecelts par pravieti, kas stāvētu viņiem blakus.",
+    "Mans brālis lūdza Allāhu paplestināt viņu krūtis, atvieglot viņu uzdevumu, atraisīt mezglu uz mēles un iecelt mani par kalpotāju, lai piedalītos misijā.",
+    "Es tiku sūtīts kopā ar savu brāli pie faraona ar skaidrām zīmēm, aicinot atbrīvot Izraēla bērnus.",
+    "Kamēr mana brāļa nebija klāt noteiktajā laikā, es paliku pie ļaudīm un brīdināju viņus, kad viņi teļu uzskatīja par dievu.",
+    "Kad mans brālis atgriezās dusmīgs un satvēra mani aiz galvas un bārdas, es aizbildinājos, ka ļaudis mani ir pārspējuši, un baidījos, ka viņi mani gandrīz nogalinās.",
+    "Es teicu savam brālim, ka neesmu pārkāpis viņu norādījumus, jo baidos no šķelšanās starp Izraēla bērniem, un esmu iecelts mācītājs līdzās tam, kam tika dota Grāmata."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Pravietis Jahja",
+        "Pravietis Al-Jasa",
+        "Pravietis Iļja",
+        "Pravietis Zakarija",
+        "Pravietis Haruns"
+      ],
+      "answer": "Pravietis Haruns"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Stingri iestājoties pret teļa pielūgšanu brāļa prombūtnes laikā",
+        "Aicinot Tamūdas iedzīvotājus pielūgt tikai Allāhu",
+        "Iemešana tirāna iekurtā ugunī",
+        "Pēc aiziešanas no pilsētas tikt norītai lielas zivs",
+        "Mirušo augšāmcelšana ar Allāha atļauju"
+      ],
+      "answer": "Stingri iestājoties pret teļa pielūgšanu brāļa prombūtnes laikā"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Degošais krūms svētajā ielejā",
+        "Teļš, kas izgatavots no rotājumiem",
+        "Šķirsts nes zīdaini pāri upei",
+        "Kamielis sūtīts kā zīme",
+        "Lielās zivs vēders"
+      ],
+      "answer": "Teļš, kas izgatavots no rotājumiem"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Izveda tautu no Ēģiptes un saņēma Toru",
+        "Noslīka kopā ar armiju, kas vajā bēgošus cilvēkus",
+        "Kļuva par brīdinošu piemēru vēlākajām paaudzēm pēc vēstnešu noliegšanas",
+        "Zeme aprijusi ar apraktiem dārgumiem",
+        "Piešķirts pravieša amats un iecelts par kalpotāju līdzās brālim"
+      ],
+      "answer": "Piešķirts pravieša amats un iecelts par kalpotāju līdzās brālim"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

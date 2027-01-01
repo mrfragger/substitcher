@@ -1,0 +1,61 @@
+{
+  "title": "Støtten udpeget ved siden af ​​​​budbringeren",
+  "intro": "Du møder en skikkelse, der er udpeget som støtte ved siden af ​​et budbringer, sendt med en ledsager til en tyran og efterladt blandt et folk, der vender sig mod en kalv lavet af ornamenter. Følg tegnene på advarsel, tilbageholdenhed og appel under et fravær, og identificer denne person fra den koraniske beretning.",
+  "clues": [
+    "Jeg blev skænket som en barmhjertighed til min bror og gjort til profet til at stå ved deres side.",
+    "Min bror bad Allah om at udvide deres brystkasse, lette deres opgave, løsne knuden fra deres tunge og udpege mig som en minister til at dele missionen.",
+    "Jeg blev sendt sammen med min bror til Farao med klare tegn, der opfordrede til Israels børns løsladelse.",
+    "Mens min bror var fraværende i den aftalte tid, blev jeg iblandt folket og advarede dem, da de tog kalven til sig som en gud.",
+    "Da min bror vendte vredt tilbage og greb mig i hovedet og skægget, påstod jeg, at folkene havde overmandet mig, og jeg frygtede, at de næsten ville dræbe mig.",
+    "Jeg fortalte min bror, at jeg ikke havde været ulydig mod deres instruktioner, for jeg frygtede splittelse blandt Israels børn, og at jeg var den præst, der var udpeget ved siden af ​​den, der havde fået Bogen."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Profeten Yahya",
+        "Profeten Al-Yasa",
+        "Profeten Ilyas",
+        "Profeten Zakariyah",
+        "Profeten Harun"
+      ],
+      "answer": "Profeten Harun"
+    },
+    "trial": {
+      "label": "Prøve/begivenhed",
+      "options": [
+        "At stå fast imod kalvedyrkelse under en broders fravær",
+        "Opfordring til Thamuds folk om at tilbede Allah alene",
+        "At blive kastet i en ild antændt af en tyran",
+        "At blive slugt af en stor fisk efter at have forladt en by",
+        "Opvækkelse af de døde med Allahs tilladelse"
+      ],
+      "answer": "At stå fast imod kalvedyrkelse under en broders fravær"
+    },
+    "location": {
+      "label": "Nøgleelement",
+      "options": [
+        "Den brændende busk i den hellige dal",
+        "Kalven lavet af ornamenter",
+        "Arken, der bærer spædbarnet over floden",
+        "Hunkamelen sendt som et tegn",
+        "Maven på den store fisk"
+      ],
+      "answer": "Kalven lavet af ornamenter"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Ledte et folk ud af Egypten og modtog Toraen",
+        "Druknet med en hær, der forfølger et flygtende folk",
+        "Blev et advarende eksempel for senere generationer efter at have afvist budbringere",
+        "Opslugt af jorden med nedgravede skatte",
+        "Tildelt profetskab og udnævnt til præst ved siden af ​​en bror"
+      ],
+      "answer": "Tildelt profetskab og udnævnt til præst ved siden af ​​en bror"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Elçiniň ýanynda bellenen goldaw",
+  "intro": "Siz bir pygamberiň ýanynda goldaw hökmünde bellenen, zalym bir adama ýoldaş bilen iberilen we bezeglerden ýasalan göle şekiline tarap ýüz tutýan halkyň arasynda galdyrylan bir şahsyýete duş gelýärsiňiz. Ýok wagtyňyz duýduryş, çäk we çagyryş alamatlaryna eýeriň we bu adamy Gurhandan tanaň.",
+  "clues": [
+    "Men doganyma rehim hökmünde berildim we olaryň ýanynda durmak üçin pygamber etdim.",
+    "Agam Alladan olaryň göwüslerini giňeltmegini, işlerini ýeňilleşdirmegini, dillerindäki düwüni açmagyny we meni bu missiýany paýlaşmak üçin ruhany edip bellemegini diledi.",
+    "Men doganym bilen bilelikde Firawanyň ýanyna, Ysraýyl ogullaryny goýbermek üçin açyk alamatlar bilen iberildim.",
+    "Agam bellenen wagtda ýok wagty, men halkyň arasynda galdym we olar göläni hudaý edinende, olara duýdurdym.",
+    "Agam gaharlanyp gaýdyp gelip, meniň kellämden we sakgalymdan tutanda, men adamlaryň meni basyp alandygyny ýalbardym we olaryň meni öldürjeklerinden gorkdum.",
+    "Men doganyma olaryň görkezmesine boýun egmändigimi aýtdym, sebäbi Ysraýyl ogullarynyň arasynda bölünişik bolmagyndan gorkýardym we men Kitap berlen adamyň ýanynda bellenen ruhanydym."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kim?",
+      "options": [
+        "Ýahýa pygamber",
+        "Pygamber Al-Ýasa",
+        "Ylýas pygamber",
+        "Pygamber Zakariýa",
+        "Harun pygamber"
+      ],
+      "answer": "Harun pygamber"
+    },
+    "trial": {
+      "label": "Synag/Waka",
+      "options": [
+        "Doganyň ýoklugynda göle seždesine garşy berk durmak",
+        "Semudyň halkyny diňe Allaha ybadat etmäge çagyrmak",
+        "Zalym tarapyndan ýakylan oda taşlanmak",
+        "Şäherden çykandan soň uly balyk tarapyndan ýuwutulmak",
+        "Allanyň rugsady bilen ölüleri direltmek"
+      ],
+      "answer": "Doganyň ýoklugynda göle seždesine garşy berk durmak"
+    },
+    "location": {
+      "label": "Esasy element",
+      "options": [
+        "Mukaddes jülgede ýanýan gyrymsy agaç",
+        "Bezeglerden ýasalan göle",
+        "Çagany derýanyň üstünden alyp barýan gämi",
+        "Yşarat hökmünde iberilen düýe",
+        "Uly balygyň garny"
+      ],
+      "answer": "Bezeglerden ýasalan göle"
+    },
+    "outcome": {
+      "label": "Netije",
+      "options": [
+        "Müsürden bir halky çykardy we Töwraty kabul etdi",
+        "Gaçýan halky yzarlaýan goşun bilen gark boldy",
+        "Habarçylary inkär edenden soň, geljekki nesiller üçin duýduryş mysalyna öwrüldi",
+        "Ýer gömülen hazynalar bilen ýuwudyldy",
+        "Bir doganyň ýanynda pygamberlik berildi we wezir bellenildi"
+      ],
+      "answer": "Bir doganyň ýanynda pygamberlik berildi we wezir bellenildi"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Support biñ tànn ci wetu ndaw si",
+  "intro": "Danga daje ak nit ñuñ fal ngir jàppale ci wetu ndaw, ñu yónnee ko ak àndandoom ci benn jaay doole, ñu bàyyi ko ci askan wu wëlbatiku ci benn nag buñ defaree ay takkaay. Toppal màndarga yiy àrtu, tëye, ak woote ci jamonoy ñàkka am, nga xàmmee nit kooku ci kontu Al Quran.",
+  "clues": [
+    "Dañu may yërmaande sama rak, ñu def ma yonent bu taxaw ci seen wet.",
+    "Sama rak dafa ñaan Yàlla mu yaatal seen xol, yombal seen liggéey, dindi buum gi ci seen làmmiñ, te fal ma nekk ministre ngir bokk ci misioŋ bi.",
+    "Yónnee nañu ma ak sama rakk ci Firawna, ànd ak ay firnde yu leer, di ñaan ñu bàyyi doomi Israyil.",
+    "Bi sama rak nekkul woon ci waxtu wiñ ko jàpp, maa ngi nekkoon ci nit ñi, di leen artu bi ñuy jël nag wi def ko yàlla.",
+    "Bi sama rak dellusi ak mer ba noppi jàpp sama bopp ak sama sikkim, ma ñaanal ma ni nit ñi dañu ma noot, ma ragaloon ni dina ñu ma ray.",
+    "Ma wax sama rak ni, bañ naa déggal seen tegtal, ndax dama ragaloon xaajaloo ci diggante doomi Israyil, te man maa nekkoon ndawul liggéey bi ñu fal ci wetu kiñ jox téere bi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Man Kan laa?",
+      "options": [
+        "Yahya",
+        "Al- Yasa",
+        "Ilyas",
+        "Zakariya",
+        "Harun"
+      ],
+      "answer": "Harun"
+    },
+    "trial": {
+      "label": "Jàngat/Xew-xew",
+      "options": [
+        "Taxaw bu dëgër ci jaamu bu ndaw ci jamono ji rakk nekkul",
+        "Woon waa Thamuud ñu jaamu Yàlla rek",
+        "Ñu sànni leen ci safara bu benn jaay doole taal",
+        "Jën wu mag wann la ginaaw bimu génnee ci benn dëkk",
+        "Dekkal ñi dee ci ndigalu Yalla"
+      ],
+      "answer": "Taxaw bu dëgër ci jaamu bu ndaw ci jamono ji rakk nekkul"
+    },
+    "location": {
+      "label": "Ëlëm bu am solo",
+      "options": [
+        "Bush buy tàkk ci vale bu sell bi",
+        "Naat bi ñu defaree ay takkaay",
+        "Ark bi yóbbu xale bu ndaw bi jàll dex gi",
+        "Gamiel bu jigéen bi yónnee ko muy firnde",
+        "biiru jën wu mag wi"
+      ],
+      "answer": "Naat bi ñu defaree ay takkaay"
+    },
+    "outcome": {
+      "label": "Njureef",
+      "options": [
+        "Yobbu askan wi ci Egypt, jot ci Torah",
+        "Ñu daanu ci ndox mi ak ay soldaar yu topp nit ñu doon daw",
+        "Soppiku nekk misaal buy artu ci jamono yi ci topp ginaaw bi ñu weddi ndaw yi",
+        "Suuf si wann ko ak alal ju suul",
+        "Dañu ma jox liggéeyu yonent, ñu fal ko ministeer ci wetu sama rak"
+      ],
+      "answer": "Dañu ma jox liggéeyu yonent, ñu fal ko ministeer ci wetu sama rak"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

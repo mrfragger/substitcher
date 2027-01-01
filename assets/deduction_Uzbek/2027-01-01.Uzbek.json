@@ -1,0 +1,61 @@
+{
+  "title": "Payg'ambar yonida tayinlangan yordam",
+  "intro": "Siz elchi yonida yordamchi sifatida tayinlangan, zolimga hamroh bilan yuborilgan va bezaklardan yasalgan buzoqqa yuz o'giradigan qavm orasida qoldirilgan bir shaxsga duch kelasiz. Yo'qlikda ogohlantirish, tiyish va murojaat qilish belgilariga amal qiling va bu shaxsni Qur'on oyatlaridan aniqlang.",
+  "clues": [
+    "Men birodarimga rahmat qilib berildim va ularning yonida turish uchun payg'ambar qildim.",
+    "Akam Allohdan ularning ko'kraklarini kengaytirishini, vazifalarini yengillashtirishini, tillaridagi tugunni yechishini va meni bu vazifani bajarish uchun ruhoniy qilib tayinlashini so'radi.",
+    "Men akam bilan birga Fir'avnga aniq mo''jizalar bilan yuborildim va Bani Isroilni ozod qilishlarini so'radim.",
+    "Akam belgilangan vaqtda yo'qligida, men odamlar orasida qoldim va buzoqni xudo qilib olganlarida ularni ogohlantirdim.",
+    "Akam jahl bilan qaytib kelib, boshim va soqolimdan ushlaganida, men odamlar meni mag'lub etganini yolvordim va ular meni o'ldirishlaridan qo'rqdim.",
+    "Men akamga ularning ko'rsatmalariga bo'ysunmaganimni, chunki men Isroil avlodi orasida bo'linishdan qo'rqqanimni va men Kitob berilgan kishi bilan birga tayinlangan vazir ekanligimni aytdim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Yahyo payg'ambar",
+        "Payg'ambar Al-Yasa",
+        "Payg'ambar Ilyos",
+        "Zakariyo payg'ambar",
+        "Horun payg'ambar"
+      ],
+      "answer": "Horun payg'ambar"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Birodar yo'qligida buzoqqa sig'inishga qarshi qat'iy turish",
+        "Samud qavmini yolg'iz Allohga ibodat qilishga chaqirish",
+        "Zolim tomonidan yoqilgan olovga tashlanmoqda",
+        "Shaharni tark etganidan keyin katta baliq tomonidan yutib yuborilmoqda",
+        "Allohning izni bilan o'liklarni tiriltirish"
+      ],
+      "answer": "Birodar yo'qligida buzoqqa sig'inishga qarshi qat'iy turish"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Muqaddas vodiydagi yonayotgan buta",
+        "Bezaklardan yasalgan buzoq",
+        "Chaqaloqni daryodan olib o'tayotgan kema",
+        "Belgi sifatida yuborilgan urg'ochi tuya",
+        "Katta baliqning qorni"
+      ],
+      "answer": "Bezaklardan yasalgan buzoq"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Misrdan bir xalqni olib chiqdi va Tavrotni qabul qildi",
+        "Qochayotgan xalqni ta'qib qilayotgan qo'shin bilan cho'kib ketdi",
+        "Payg'ambarlarni inkor etganidan keyin keyingi avlodlar uchun ogohlantiruvchi misolga aylandi",
+        "Ko'milgan xazinalar bilan yer tomonidan yutib yuborilgan",
+        "Payg'ambarlik berildi va birodarning yonida vazir etib tayinlandi"
+      ],
+      "answer": "Payg'ambarlik berildi va birodarning yonida vazir etib tayinlandi"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

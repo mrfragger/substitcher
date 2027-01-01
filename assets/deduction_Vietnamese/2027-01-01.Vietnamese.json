@@ -1,0 +1,61 @@
+{
+  "title": "Người hỗ trợ được chỉ định bên cạnh người đưa tin",
+  "intro": "Bạn bắt gặp một nhân vật được chỉ định làm người hỗ trợ bên cạnh một sứ giả, được phái đi cùng một người bạn đồng hành đến gặp một bạo chúa, và bị bỏ lại giữa một dân tộc hướng về một con bê được làm từ đồ trang sức. Hãy chú ý đến những dấu hiệu cảnh báo, kiềm chế và kêu gọi trong lúc vắng mặt, và xác định người này từ câu chuyện trong Kinh Qur'an.",
+  "clues": [
+    "Tôi được ban ơn cứu giúp cho anh trai mình và được phong làm tiên tri để đứng bên cạnh họ.",
+    "Anh trai tôi cầu xin Allah mở rộng lồng ngực họ, làm cho nhiệm vụ của họ dễ dàng hơn, gỡ bỏ nút thắt trên lưỡi họ, và bổ nhiệm tôi làm người hầu cận để cùng tham gia vào sứ mệnh đó.",
+    "Tôi được phái cùng anh trai đến gặp Pha-ra-ô với những dấu hiệu rõ ràng, yêu cầu thả tự do cho con cái Y-sơ-ra-ên.",
+    "Trong khi anh trai tôi vắng mặt vào thời điểm đã định, tôi ở lại giữa dân chúng và cảnh báo họ khi họ tôn thờ con bê vàng như một vị thần.",
+    "Khi anh trai tôi trở về trong cơn giận dữ và túm lấy đầu và râu tôi, tôi van xin rằng mọi người đã khống chế tôi và tôi sợ họ sẽ giết chết tôi.",
+    "Tôi nói với anh trai mình rằng tôi không hề bất tuân mệnh lệnh của họ, vì tôi sợ sự chia rẽ giữa con cái Israel, và tôi là người được bổ nhiệm làm bộ trưởng cùng với người được giao cuốn Sách."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tôi là ai?",
+      "options": [
+        "Tiên tri Yahya",
+        "Tiên tri Al-Yasa",
+        "Tiên tri Ilyas",
+        "Tiên tri Zakariya",
+        "Tiên tri Harun"
+      ],
+      "answer": "Tiên tri Harun"
+    },
+    "trial": {
+      "label": "Thử nghiệm/Sự kiện",
+      "options": [
+        "Kiên quyết chống lại việc thờ cúng bò đực trong lúc người anh em vắng mặt.",
+        "Kêu gọi người dân Thamud chỉ thờ phụng Allah mà thôi.",
+        "Bị ném vào lửa do một bạo chúa nhóm lên.",
+        "Bị một con cá khổng lồ nuốt chửng sau khi rời khỏi thành phố.",
+        "Hồi sinh người chết theo sự cho phép của Allah"
+      ],
+      "answer": "Kiên quyết chống lại việc thờ cúng bò đực trong lúc người anh em vắng mặt."
+    },
+    "location": {
+      "label": "Yếu tố chính",
+      "options": [
+        "Bụi cây bốc cháy trong thung lũng thiêng",
+        "Con bê được làm từ đồ trang trí",
+        "Chiếc thuyền chở đứa trẻ sơ sinh băng qua sông.",
+        "Con lạc đà cái được phái đến như một dấu hiệu.",
+        "Bụng của con cá lớn"
+      ],
+      "answer": "Con bê được làm từ đồ trang trí"
+    },
+    "outcome": {
+      "label": "Kết quả",
+      "options": [
+        "Dẫn dắt một dân tộc ra khỏi Ai Cập và nhận được Torah.",
+        "Bị nhấn chìm trong biển lửa khi một đội quân đang truy đuổi một dân tộc đang bỏ chạy.",
+        "Trở thành một bài học cảnh tỉnh cho các thế hệ sau vì đã chối bỏ những người đưa tin.",
+        "Bị lòng đất nuốt chửng cùng với những kho báu chôn giấu.",
+        "Được ban cho sứ mệnh tiên tri và được bổ nhiệm làm bộ trưởng bên cạnh một người anh em."
+      ],
+      "answer": "Được ban cho sứ mệnh tiên tri và được bổ nhiệm làm bộ trưởng bên cạnh một người anh em."
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

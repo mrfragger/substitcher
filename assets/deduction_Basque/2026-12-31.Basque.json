@@ -1,0 +1,61 @@
+{
+  "title": "Zerutik Desegindako Ostatua",
+  "intro": "Elefanteekin batera abiatu eta bat-bateko atzerapauso bati aurre egin behar izan zion ostalaritza boteretsu bati buruzko Koranaren kontakizun bat jarraitzen ari zara. Indarrean konfiantzak ikasgai deigarri bat eman zuen, eta emaitza hausnarketarako seinale bihurtu zen. Jakin al dezakezu nor zen talde hori?",
+  "clues": [
+    "Elefanteek lagunduta konpainia ahaltsu gisa abiatu ginen.",
+    "Azpimarra bat asmatu genuen, eta Allahk gure asmoa okerrera eraman zuen.",
+    "Txori taldeak bidali zituzten goitik gure aurka.",
+    "Txori haiek jaurtitako buztin egosizko harriek jo gintuzten.",
+    "Erasoaren ondoren, lasto jana bezala geratu ginen.",
+    "Txoriak taldeka sijjil harriekin jaurti ziguten, gure gudaroste handia erabat suntsitu zuten arte."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Lubakiaren Lagunak",
+        "Thamudeko jendea",
+        "'Ad-eko jendea",
+        "Elefantearen Lagunak.",
+        "Tubbako jendea"
+      ],
+      "answer": "Elefantearen Lagunak."
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Sua piztu zen lubaki batean sinestunentzat",
+        "Uholde batek bi lorategi suntsitu ditu",
+        "Zazpi gau iraun zuen haize bortitza",
+        "Oihu indartsu batek hiri bat suntsitzen du",
+        "Armada bat elefanteekin santutegirantz doala"
+      ],
+      "answer": "Armada bat elefanteekin santutegirantz doala"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Zerutik eztanda ozen bat",
+        "Lurrak etxebizitza bat irensten du",
+        "Txoriak taldeka buztin egosizko harriak botatzen",
+        "Uholde bat haran batean askatu zen",
+        "Herri baten aurka bidalitako haize bortitza"
+      ],
+      "answer": "Txoriak taldeka buztin egosizko harriak botatzen"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Uholde-uretan itota",
+        "Lurrak irentsi du altxor batekin",
+        "Oihu bakar batek suntsitu zuen",
+        "Begirada batek harrizko zutabe bihurtuak",
+        "Jandako lastoa bezala utzita"
+      ],
+      "answer": "Jandako lastoa bezala utzita"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

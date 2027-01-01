@@ -1,0 +1,61 @@
+{
+  "title": "Mhiko Inotaurwa Munhu Asati Azvarwa",
+  "intro": "Mwana asati aberekwa, vimbiso huru inoitwa netariro yekushandira Mwari nemwoyo wese. Munamato wekudzivirirwa unopihwa, zita rinosarudzwa, uye kuvimba kunoiswa muna Allah pane zvinotevera. Tevedzera zviratidzo zviri kubuda kubva pamhiko kusvika pakuvimbiswa uye tsvaga hunhu huri shure kwenyaya iyi.",
+  "clues": [
+    "Ndakapika kuna Allah nezvezviri mudumbu mangu, zvakatsaurirwa basa rakazvipira.",
+    "Ndakabereka mukadzi, uye Allah ndivo vaiziva zvakanyanya zvandakabereka.",
+    "Ndakatumidza mwana achangoberekwa kuti Maryam.",
+    "Ndakatsvaga hupoteri kuna Allah kune mwana achangoberekwa uye kuvana vake kubva kuna Satani akadzingwa.",
+    "Allah akagamuchira mwana achangoberekwa neruremekedzo uye akaita kuti akure nenzira yakanaka.",
+    "Allah akapa mwana achangoberekwa kuna Zakariya, uyo akawana zvekudya zvemwana achangoberekwa muimba tsvene."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Mariamu, amai vaIsa",
+        "Mudzimai weMuporofita Lut",
+        "Amai vaMusa",
+        "Mudzimai waImran",
+        "Mudzimai waFarao"
+      ],
+      "answer": "Mudzimai waImran"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Kukandwa mumoto wakatonhora uye wakanyarara",
+        "Kupika mwana asati aberekwa kuti aite basa raakazvipira",
+        "Kuyambuka gungwa rakakamurwa kuenda kunzvimbo yakachengeteka",
+        "Kusimudza tsvimbo yakazova nyoka",
+        "Kumedzwa nehove huru"
+      ],
+      "answer": "Kupika mwana asati aberekwa kuti aite basa raakazvipira"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Tsvimbo yakashandurwa kuita nyoka",
+        "Ngamera hadzi yakatumirwa sechiratidzo",
+        "Dengu rakakandwa murwizi",
+        "Mwana ari mudumbu",
+        "Areka yakavakwa panyika yakaoma"
+      ],
+      "answer": "Mwana ari mudumbu"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Kunyudzwa nemudzvinyiriri neuto",
+        "Yakagamuchirwa naAllah nekugamuchirwa kwakanaka",
+        "Vakatungamirirwa mhiri kwegungwa kuenda kunzvimbo yakachengeteka",
+        "Yakaparadzwa nekuputika kukuru",
+        "Yakamedzwa nehove ndokuzokandwa pamhenderekedzo yegungwa"
+      ],
+      "answer": "Yakagamuchirwa naAllah nekugamuchirwa kwakanaka"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

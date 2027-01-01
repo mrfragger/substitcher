@@ -1,0 +1,61 @@
+{
+  "title": "Isäntä irrotettu taivaalta",
+  "intro": "Jäljität Koraanin kertomusta voimakkaasta joukosta, joka marssi norsujen kanssa ja kohtasi äkillisen käänteen ylhäältä. Luottamus voimaan antoi tietä vaikuttavalle opetukselle, ja lopputuloksesta tuli merkki pohdiskelulle. Voitko paljastaa, keitä tämä ryhmä oli?",
+  "clues": [
+    "Lähdimme liikkeelle mahtavana joukkona norsujen saattelemana.",
+    "Me punoimme juonen, mutta Allah vei juonemme pois.",
+    "Lintuparvia lähetettiin meitä vastaan ​​ylhäältä.",
+    "Meihin osuivat nuo linnut heittämät poltetusta savesta tehdyt kivet.",
+    "Hyökkäyksen jälkeen meidät jätettiin jäljelle kuin syöty oljenkorsi.",
+    "Linnut parvina heittelivät meitä sijjil-kivillä, kunnes suuri joukkomme oli täysin tuhoutunut."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Juoksuhaudan seuralaiset",
+        "Thamudin kansa",
+        "'Ad:n ihmiset",
+        "Norsun seuralaiset",
+        "Tubban kansa"
+      ],
+      "answer": "Norsun seuralaiset"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Tuli syttyi uskovien ojassa",
+        "Tulva tuhosi kaksi puutarhaa",
+        "Seitsemän yötä kestävä voimakas tuuli",
+        "Mahtava huuto tuhoaa kaupungin",
+        "Armeija marssii norsujen kanssa kohti pyhäkköä"
+      ],
+      "answer": "Armeija marssii norsujen kanssa kohti pyhäkköä"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Kova räjähdys taivaalta",
+        "Maa nielee asumuksen",
+        "Linnut parvissa heittelevät paistetusta savesta tehtyjä kiviä",
+        "Laaksoon päästetty tulva",
+        "Kansaa vastaan ​​lähetetty raju tuuli"
+      ],
+      "answer": "Linnut parvissa heittelevät paistetusta savesta tehtyjä kiviä"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Hukkui tulvavesien alle",
+        "Maan nielaisema aarre mukanaan",
+        "Yhden mahtavan huudon tuhoamana",
+        "Katseen muuttamana kivipilareihin",
+        "Vasen kuin syöty olki"
+      ],
+      "answer": "Vasen kuin syöty olki"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

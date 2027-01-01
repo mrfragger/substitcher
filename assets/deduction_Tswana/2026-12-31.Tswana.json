@@ -1,0 +1,61 @@
+{
+  "title": "Moamogedi o dirolotswe go tswa kwa Loaping",
+  "intro": "O latedisa pego ya Quran ya moamogedi yo o maatla yo o neng a gwanta le ditlou mme a lebana le go boela morago ka tshoganyetso go tswa kwa godimo. Go ikanya maatla go ne ga dira gore go nne le thuto e e kgatlhang, mme phelelo e ne ya nna letshwao la go akanya. A o ka ribolola gore setlhopha seno e ne e le bomang?",
+  "clues": [
+    "Re ne ra simolola re le setlhopha se se nonofileng se patilwe ke ditlou.",
+    "Re ne ra loga leano, mme Allah a dira gore leano la rona le timetse.",
+    "Metlhape ya dinonyane e ne ya romelwa kwa go rona go tswa kwa godimo.",
+    "Re ne ra itewa ke matlapa a letsopa le le bakilweng a a neng a latlhelwa ke dinonyane tseo.",
+    "Morago ga go tlhaselwa, re ne ra sala re tshwana le lotlhaka lo lo jetsweng.",
+    "Dinonyane ka metlhape di ne tsa re latlhela ka maje a sijjil go fitlha mophato wa rona o mogolo o senngwa gotlhelele."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Batsala ba Mosele",
+        "Batho ba Thamude",
+        "Batho ba 'Ad",
+        "Balekane ba Tlou",
+        "Batho ba Tubba"
+      ],
+      "answer": "Balekane ba Tlou"
+    },
+    "trial": {
+      "label": "Teko/Tiragalo",
+      "options": [
+        "Molelo o gotsitswe mo mosimeng wa badumedi",
+        "Morwalela o senya ditshingwana tse pedi",
+        "Phefo e e bogale e e tsereng masigo a le supa",
+        "Mokgosi o mogolo o o senyang motse",
+        "Mophato o gwanta le ditlou go ya kwa lefelong le le boitshepo"
+      ],
+      "answer": "Mophato o gwanta le ditlou go ya kwa lefelong le le boitshepo"
+    },
+    "location": {
+      "label": "Elemente ya Botlhokwa",
+      "options": [
+        "Go thunya go gogolo go tswa kwa loaping",
+        "Lefatshe le kometsa bonno",
+        "Dinonyane ka metlhape di latlhela matlapa a letsopa le le bakilweng",
+        "Morwalela o o golotsweng mo mokgatšheng",
+        "Phefo e e bogale e e rometsweng kgatlhanong le batho"
+      ],
+      "answer": "Dinonyane ka metlhape di latlhela matlapa a letsopa le le bakilweng"
+    },
+    "outcome": {
+      "label": "Botso",
+      "options": [
+        "O nwetse ka fa tlase ga metsi a morwalela",
+        "A mediwa ke lefatshe ka letlotlo .",
+        "E sentswe ke mokgosi o le mongwe fela o o maatla",
+        "E ne ya fetoga dipilara tsa matlapa ke tebo",
+        "E tlogetswe jaaka lotlhaka lo lo jewang"
+      ],
+      "answer": "E tlogetswe jaaka lotlhaka lo lo jewang"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

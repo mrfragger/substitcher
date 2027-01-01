@@ -1,0 +1,61 @@
+{
+  "title": "Te Tautoko i Whakatūria i te taha o te Karere",
+  "intro": "Ka tūtaki koe ki tētahi āhua i whakatūria hei tautoko i te taha o tētahi karere, i tukuna atu me tētahi hoa ki tētahi kaitukino, ā, i mahue i roto i tētahi iwi e tahuri ana ki tētahi kuao kau i hangaia mai i ngā whakapaipai. Whāia ngā tohu whakatūpato, te aukati, me te karanga i te wā e ngaro ana, ā, tohua tēnei tangata mai i te kōrero a te Quran.",
+  "clues": [
+    "I homai he tohu aroha ki tōku tuakana, ā, i whakatūria he poropiti hei tū ki tō rātou taha.",
+    "I inoi tōku tungāne ki a Allah kia whakawhanui i ō rāua uma, kia whakamama i tā rāua mahi, kia wetekina te pona i tō rāua arero, kia whakatūria hoki ahau hei minita hei tautoko i te kaupapa.",
+    "I tonoa māua ko tōku tuakana ki a Parao me ngā tohu mārama, e karanga ana kia tukuna ngā tamariki a Iharaira.",
+    "I a tōku tuakana e ngaro ana mō te wā i whakaritea, i noho ahau i roto i te iwi, i whakatūpato hoki i a rātou i tā rātou tango i te kuao kau hei atua.",
+    "I te hokinga mai o tōku tuakana me te riri, ka hopu i tōku māhunga me tōku pahau, ka inoi ahau kua kaha rawa te iwi ki ahau, ā, i wehi ahau kei tata rātou ki te patu i ahau.",
+    "I kī atu ahau ki tōku tuakana kāore ahau i takahi i tā rāua tohutohu, i wehi hoki ahau kei wehewehea ngā tamariki a Iharaira, ā, ko ahau te minita i whakatūria tahi me te tangata i homai te Pukapuka."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Poropiti a Yahya",
+        "Poropiti Al-Yasa",
+        "Poropiti a Iria",
+        "Poropiti Hakaraia",
+        "Poropiti Haruna"
+      ],
+      "answer": "Poropiti Haruna"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te tū pakari ki te whakahē i te karakia kuao kau i te wā e ngaro ana te tuakana",
+        "Te karanga i te iwi o Thamud kia karakia ki a Allah anake",
+        "Te maka ki roto i te ahi i tahuna e te kaitukino",
+        "Te horomia e te ika nui i muri i tana wehenga atu i te tāone",
+        "Te whakaara i te hunga mate i runga i te whakaaetanga a Allah"
+      ],
+      "answer": "Te tū pakari ki te whakahē i te karakia kuao kau i te wā e ngaro ana te tuakana"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "Te rakau e mura ana i te awaawa tapu",
+        "Te kuao kau i hangaia mai i ngā whakapaipai",
+        "Ko te āka e kawe ana i te pēpi i tērā taha o te awa",
+        "I tukuna mai te kamera uha hei tohu",
+        "Te puku o te ika nui"
+      ],
+      "answer": "Te kuao kau i hangaia mai i ngā whakapaipai"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I arahina e ia te iwi i Ihipa, ā, i riro mai i a ia te Torah",
+        "I toremi i te taha o te ope taua e whai ana i te iwi e rere ana",
+        "I hurihia hei tauira whakatūpato mō ngā whakatupuranga o muri mai i muri i te whakakahore i ngā karere",
+        "Horomia e te whenua me ngā taonga huna",
+        "I whakawhiwhia ki te poropititanga, ā, i whakatūria hei minita i te taha o tētahi teina"
+      ],
+      "answer": "I whakawhiwhia ki te poropititanga, ā, i whakatūria hei minita i te taha o tētahi teina"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Deeggarsa Ergamaa Cinaa Muudame",
+  "intro": "Ergamaa cinatti nama deeggarsa ta’ee muudamee, hiriyyaa isaa wajjin gara abbaa irree tokkootti ergamee, ummata gara re’ee faaya irraa tolfameetti garagalan gidduutti hafe tokko si mudata. Yeroo hin jirretti mallattoo akeekkachiisaa, of qabuu fi ol’iyyannoo hordofaa, nama kanas herrega Qur’aanaa irraa adda baafadhaa.",
+  "clues": [
+    "Obboleessa kootiif akka araara ta’ee naaf kennamee raajii akka isaan cinaa dhaabbatu godhe.",
+    "Obboleessi koo Rabbiin garaa isaanii akka bal’isu, hojii isaanii akka salphisu, hiddaa arraba isaanii irraa akka hiikee fi ergama sana irraa akkan hirmadhuuf tajaajilaa ta’ee akka na muudu gaafate.",
+    "Obboleessa koo wajjin mallattoo ifa ta’een gara Fara’oonitti ergame, Ilmaan Israa’el akka hiikaman waamicha godheera.",
+    "Obboleessi koo yeroo murtaa’eef osoo hin jirre, ani ummata keessa hafee yeroo isaan re’ee akka waaqatti fudhatan akeekkachiise.",
+    "Obboleessi koo aariidhaan deebi'ee mataa fi qeensa na qabee yeroo natti hidhe, ummanni na mo'ateera jedheen kadhadhe, na ajjeesuutti dhihaata jedheen sodaadhe.",
+    "Ijoollee Israa’el gidduutti wal qoqqoodamuu waanan sodaadhuuf, qajeelfama isaanii akkan hin cabsine obboleessa kootti hime, akkasumas tajaajilaa isa Kitaabni kennameef cinatti muudame ture."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ani Eenyu?",
+      "options": [
+        "Nabi Yahyaa",
+        "Nabi Al-Yaasaa",
+        "Nabi Ilyaas",
+        "Nabi Zakaariyaa",
+        "Nabi Haaruun"
+      ],
+      "answer": "Nabi Haaruun"
+    },
+    "trial": {
+      "label": "Yaali/Taatee",
+      "options": [
+        "Yeroo obboleessi hin jirretti waaqeffannaa re'ee dura dhaabbachuu",
+        "Ummata Thamud Rabbiin qofa akka gabbaraniif waamuun",
+        "Ibidda gabroomfataan qabsiifame keessatti darbatamuu",
+        "Magaalaa tokko keessaa bahee booda qurxummii guddaan liqimfamuu",
+        "Hayyama Rabbiitiin du'aa kaasuu"
+      ],
+      "answer": "Yeroo obboleessi hin jirretti waaqeffannaa re'ee dura dhaabbachuu"
+    },
+    "location": {
+      "label": "Qaama Ijoo",
+      "options": [
+        "Bosona gubaa gammoojjii qulqulluu keessa jiru",
+        "Re'ee faaya irraa hojjetame",
+        "Taabotni daa'ima sana fe'ee laga ce'ee deemu",
+        "Gaala dubaraa akka mallattootti ergite",
+        "Garaa qurxummii guddaa"
+      ],
+      "answer": "Re'ee faaya irraa hojjetame"
+    },
+    "outcome": {
+      "label": "Bu'aa",
+      "options": [
+        "Gibxii keessaa ummata tokko geggeessee Tawraat fudhate",
+        "Waraana ummata baqachaa jiru ari'aa jiru waliin bishaaniin liqimfame",
+        "Ergamtoota erga ganee booda gara fakkeenya akeekkachiisaa dhaloota boodaatti jijjiirame",
+        "Qabeenya awwaalame waliin lafaan liqimfame",
+        "Raajii ta'ee obboleessa cinatti tajaajilaa ta'ee muudame"
+      ],
+      "answer": "Raajii ta'ee obboleessa cinatti tajaajilaa ta'ee muudame"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "A hírvivő mellé kirendelt támogatás",
+  "intro": "Egy olyan alakkal találkozol, akit egy hírnök mellé támasztottnak jelöltek ki, akit egy zsarnokhoz küldtek társával, és egy olyan nép között hagytak, akik egy díszekből faragott borjúhoz fordulnak. Kövesd a figyelmeztető, visszatartó és felszólító jeleket távollétében, és azonosítsd ezt a személyt a Korán beszámolója alapján.",
+  "clues": [
+    "Kegyelemből adatott meg nekem a testvérem, és prófétává tettek, hogy mellettük álljak.",
+    "A bátyám arra kérte Allahot, hogy tágítsa ki a mellkasukat, könnyítse meg a feladatukat, oldja fel a nyelvükön a csomót, és nevezzen ki engem szolgálónak, hogy részt vegyek a küldetésben.",
+    "Testvéremmel együtt elküldtek a fáraóhoz egyértelmű jelekkel, Izrael gyermekeinek szabadon bocsátását követelve.",
+    "Amíg a bátyám távol volt a megbeszélt időben, én a nép között maradtam, és figyelmeztettem őket, amikor a borjút istennek tekintették.",
+    "Amikor a bátyám dühösen visszatért, és megragadta a fejemet és a szakállamat, azzal érveltem, hogy az emberek legyőztek, és féltem, hogy majdnem megölnek.",
+    "Azt mondtam a testvéremnek, hogy nem szegtem meg az utasításaikat, mert félek az Izrael gyermekei közötti megosztottságtól, és én vagyok a miniszter, akit a Könyvet kapó mellé rendeltek."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Jahja próféta",
+        "Al-Jásza próféta",
+        "Ilja próféta",
+        "Zakariya próféta",
+        "Harun próféta"
+      ],
+      "answer": "Harun próféta"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Szilárdan kiállnak a borjúimádat ellen egy testvér távollétében",
+        "Thamud népének felhívása, hogy egyedül Allahot imádják",
+        "Egy zsarnok által gyújtott tűzbe vetve",
+        "Egy nagy hal lenyelte a város elhagyása után",
+        "Halottak feltámasztása Allah engedélyével"
+      ],
+      "answer": "Szilárdan kiállnak a borjúimádat ellen egy testvér távollétében"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "Az égő csipkebokor a szent völgyben",
+        "A díszekből készült borjú",
+        "A bárka átviszi a csecsemőt a folyón",
+        "A jelként küldött nőstény teve",
+        "A nagy hal hasa"
+      ],
+      "answer": "A díszekből készült borjú"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Kivezetett egy népet Egyiptomból és megkapta a Tórát",
+        "Megfulladt, miközben egy menekülő népet üldöző hadsereg üldöz",
+        "Figyelmeztető példaként szolgált a későbbi generációk számára, miután megtagadta a hírvivőket",
+        "Elnyelte a föld az elásott kincsekkel",
+        "Prófétai címet kapott, és egy testvér mellé kinevezték lelkésznek"
+      ],
+      "answer": "Prófétai címet kapott, és egy testvér mellé kinevezték lelkésznek"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Przysięga złożona przed narodzinami",
+  "intro": "Zanim dziecko przyjdzie na świat, składana jest uroczysta obietnica w nadziei na wierną służbę. Odmawiana jest modlitwa o opiekę, wybierane jest imię i powierzane Allahowi to, co nastąpi. Prześledź znaki, które przechodzą od przysięgi do zawierzenia i odkryj tożsamość kryjącą się za tą historią.",
+  "clues": [
+    "Złożyłam ślubowanie Allahowi dotyczące tego, co znajdowało się w moim łonie i co było poświęcone oddanej służbie.",
+    "Urodziłem kobietę, a Allah wiedział najlepiej, co urodziłem.",
+    "Noworodkowi nadałem imię Maryam.",
+    "Szukałem schronienia u Allaha dla nowonarodzonego i dla potomków wygnanego szatana.",
+    "Bóg przyjął noworodka z należytą akceptacją i sprawił, że rozwijał się w dobry sposób.",
+    "Bóg powierzył noworodka Zachariaszowi, który zaopiekował się nim w świętej komnacie."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Maryam, matka Isa",
+        "Żona proroka Luta",
+        "Matka Musy",
+        "Żona Imrana",
+        "Żona Faraona"
+      ],
+      "answer": "Żona Imrana"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Wrzucony do ognia, który stał się chłodny i spokojny",
+        "Przysięgając nienarodzonemu dziecku wierną służbę",
+        "Przekroczenie podzielonego morza w stronę bezpieczeństwa",
+        "Podnosząc laskę, która stała się wężem",
+        "Być połkniętym przez wielką rybę"
+      ],
+      "answer": "Przysięgając nienarodzonemu dziecku wierną służbę"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Laska zamieniona w węża",
+        "Wielbłądzica wysłana jako znak",
+        "Kosz wrzucony do rzeki",
+        "Dziecko w łonie matki",
+        "Arka zbudowana na suchym lądzie"
+      ],
+      "answer": "Dziecko w łonie matki"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Utopiony z tyranem i armią",
+        "Przyjęty przez Allaha z należytym przyjęciem",
+        "Poprowadzony przez morze do bezpieczeństwa",
+        "Zniszczony przez potężny wybuch",
+        "Połknięty przez rybę, a następnie wyrzucony na brzeg"
+      ],
+      "answer": "Przyjęty przez Allaha z należytym przyjęciem"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Ny Mpanohana Voatendry eo Anilan'ny Iraka",
+  "intro": "Mahita olona iray voatendry ho mpanampy eo akaikin'ny iraka ianao, nalefa niaraka tamin'ny namana ho any amin'ny mpitondra jadona iray, ary navela teo anivon'ny vahoaka izay nitodika tany amin'ny zanak'omby vita tamin'ny haingon-trano. Araho ireo famantarana fampitandremana, fifehezana ary antso mandritra ny tsy fisiana, ary fantaro io olona io avy amin'ny fitantaran'ny CORAN.",
+  "clues": [
+    "Nomena famindram-po ho an'ny rahalahiko aho ary nanendry mpaminany iray hijoro eo anilany.",
+    "Nangataka tamin'i Allah ny rahalahiko mba hanitatra ny tratrany, hanamora ny asany, hamaha ny fatotra amin'ny lelany, ary hanendry ahy ho mpitandrina handray anjara amin'ny iraka.",
+    "Nirahina niaraka tamin'ny rahalahiko ho any amin'i Farao aho nitondra famantarana mazava, izay niantso ny famotsorana ny Zanak'Isiraely.",
+    "Raha tsy teo ny rahalahiko nandritra ny fotoana voatondro, dia nijanona teo anivon'ny olona aho ary nampitandrina azy ireo rehefa naka ny ombilahy kely ho andriamanitra izy ireo.",
+    "Rehefa niverina tezitra ny rahalahiko ka nisambotra ahy tamin'ny loha sy ny volombava, dia nitaraina aho fa naharesy ahy ny olona ary natahotra aho sao saika hamono ahy izy ireo.",
+    "Nilaza tamin'ny rahalahiko aho fa tsy nandika ny toromarik'izy ireo, satria natahotra ny fisaratsarahana teo amin'ny Zanak'Isiraely aho, ary izaho no minisitra voatendry hiaraka amin'ilay nomena ny Boky."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Mpaminany Yahya",
+        "Mpaminany Al-Yasa",
+        "Mpaminany Ilyas",
+        "Mpaminany Zakaria",
+        "Mpaminany Harona"
+      ],
+      "answer": "Mpaminany Harona"
+    },
+    "trial": {
+      "label": "Fitsapana/Hetsika",
+      "options": [
+        "Mijoro mafy manohitra ny fivavahana amin'ny zanak'omby mandritra ny tsy maha-eo ny rahalahy iray",
+        "Miantso ny vahoakan'ny Thamoud mba hanompo an'i Allah irery ihany",
+        "Atsipy ao anaty afo narehitry ny mpitondra jadona",
+        "Natelina trondro goavambe iray rehefa avy nandao tanàna iray",
+        "Ny fananganana ny maty araka ny sitrapon'Andriamanitra"
+      ],
+      "answer": "Mijoro mafy manohitra ny fivavahana amin'ny zanak'omby mandritra ny tsy maha-eo ny rahalahy iray"
+    },
+    "location": {
+      "label": "Singa fototra",
+      "options": [
+        "Ilay kirihitra mirehitra ao amin'ny lohasaha masina",
+        "Ny zanak'omby vita amin'ny haingon-trano",
+        "Ny sambo nitondra ny zaza namakivaky ny renirano",
+        "Ny ramevavavy nalefa ho famantarana",
+        "Ny kibon'ilay trondro lehibe"
+      ],
+      "answer": "Ny zanak'omby vita amin'ny haingon-trano"
+    },
+    "outcome": {
+      "label": "vokatra",
+      "options": [
+        "Nitarika vahoaka hivoaka an'i Ejipta ary nandray ny Torah",
+        "Rendrika niaraka tamin'ny tafika nanenjika olona nandositra",
+        "Navadika ho ohatra fampitandremana ho an'ny taranaka taty aoriana rehefa avy nanda ny iraka",
+        "Voatelina tamin'ny harena nalevina ny tany",
+        "Nomena ny maha-mpaminany ary voatendry ho mpanompo eo akaikin'ny rahalahy iray"
+      ],
+      "answer": "Nomena ny maha-mpaminany ary voatendry ho mpanompo eo akaikin'ny rahalahy iray"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

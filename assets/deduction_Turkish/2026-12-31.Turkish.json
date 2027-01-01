@@ -1,0 +1,61 @@
+{
+  "title": "Sunucu Gökyüzünden Düştü",
+  "intro": "Kur'an'da geçen, fillerle ilerleyen güçlü bir ordunun yukarıdan gelen ani bir saldırıyla karşılaştığı bir olayı araştırıyorsunuz. Güce olan güven, çarpıcı bir derse dönüşmüş ve sonuç, üzerinde düşünülmesi gereken bir işaret olmuştur. Bu grubun kim olduğunu ortaya çıkarabilir misiniz?",
+  "clues": [
+    "Filler eşliğinde, büyük bir kafile olarak yola koyulduk.",
+    "Biz bir plan kurduk, Allah ise planımızı bozdu.",
+    "Yukarıdan üzerimize kuş sürüleri gönderildi.",
+    "Kuşların fırlattığı pişmiş kil taşları bize isabet etti.",
+    "Saldırıdan sonra, adeta saman çöpü gibi ortada kaldık.",
+    "Kuş sürüleri üzerimize sijjil taşları yağdırdı ve büyük ordumuz tamamen dağıldı."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Siper Yoldaşları",
+        "Thamud Halkı",
+        "'Ad Halkı",
+        "Filin Yoldaşları",
+        "Tubba Halkı"
+      ],
+      "answer": "Filin Yoldaşları"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "İnananlar için bir siperde yakılan ateş",
+        "Sel, iki bahçeyi yerle bir etti.",
+        "Yedi gece süren şiddetli bir rüzgar",
+        "Şehri yerle bir eden güçlü bir çığlık",
+        "Fillerle birlikte kutsal alana doğru ilerleyen bir ordu."
+      ],
+      "answer": "Fillerle birlikte kutsal alana doğru ilerleyen bir ordu."
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Gökyüzünden gelen şiddetli bir patlama sesi.",
+        "Yeraltının bir evi yutması",
+        "Kuş sürüleri pişmiş kilden taşlar atıyor.",
+        "Bir vadiye salınan sel.",
+        "Bir halka karşı gönderilen şiddetli bir rüzgar."
+      ],
+      "answer": "Kuş sürüleri pişmiş kilden taşlar atıyor."
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Sel sularının altında boğuldu",
+        "Toprak tarafından bir hazineyle birlikte yutuldu",
+        "Tek bir güçlü çığlıkla yok edildi",
+        "Bir bakışla taş sütunlara dönüştürüldüler",
+        "Yenmiş saman gibi kaldı"
+      ],
+      "answer": "Yenmiş saman gibi kaldı"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

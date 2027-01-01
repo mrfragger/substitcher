@@ -1,0 +1,61 @@
+{
+  "title": "Lame a ki defèt soti nan syèl la",
+  "intro": "W ap trase yon istwa koranyen sou yon lame pwisan ki te mache ak elefan epi ki te fè fas ak yon chanjman sibit ki soti anwo. Konfyans nan fòs la te bay plas pou yon leson frapan, epi rezilta a te vin tounen yon siy pou refleksyon. Èske ou ka dekouvri kiyès gwoup sa a te ye?",
+  "clues": [
+    "Nou te pati kòm yon gwo konpayi akonpaye pa elefan.",
+    "Nou te fè yon konplo, epi Allah te fè konplo nou an pèdi chemen.",
+    "Yo te voye bann zwazo soti anwo sou nou.",
+    "Wòch ajil kuit zwazo sa yo te voye jete yo te frape nou.",
+    "Apre atak la, nou te rete tankou pay yo manje.",
+    "Zwazo yo t ap voye wòch sijil sou nou an bann jouktan gwo lame nou an te detwi nèt."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki moun mwen ye?",
+      "options": [
+        "Konpayon Tranche a",
+        "Moun Thamud yo",
+        "Moun 'Ad yo",
+        "Konpayon Elefan yo",
+        "Moun Tubba yo"
+      ],
+      "answer": "Konpayon Elefan yo"
+    },
+    "trial": {
+      "label": "Pwosè/Evènman",
+      "options": [
+        "Dife limen nan yon tranchè pou kwayan yo",
+        "Yon inondasyon detwi de jaden",
+        "Yon van vyolan ki dire sèt nwit",
+        "Yon gwo rèl ap detwi yon vil",
+        "Yon lame k ap mache ak elefan nan direksyon sanktyè a"
+      ],
+      "answer": "Yon lame k ap mache ak elefan nan direksyon sanktyè a"
+    },
+    "location": {
+      "label": "Eleman kle",
+      "options": [
+        "Yon gwo kout van soti nan syèl la",
+        "Tè a vale yon kay",
+        "Zwazo an bann k ap voye wòch fèt ak ajil kwit",
+        "Yon inondasyon lage sou yon vale",
+        "Yon van vyolan voye kont yon pèp"
+      ],
+      "answer": "Zwazo an bann k ap voye wòch fèt ak ajil kwit"
+    },
+    "outcome": {
+      "label": "Rezilta",
+      "options": [
+        "Nwaye anba dlo inondasyon yo",
+        "Latè vale l ak yon trezò",
+        "Detwi pa yon sèl gwo rèl",
+        "Yo tounen poto wòch pa yon gade",
+        "Rete tankou pay manje"
+      ],
+      "answer": "Rete tankou pay manje"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

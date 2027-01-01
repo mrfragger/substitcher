@@ -1,0 +1,61 @@
+{
+  "title": "Zaobljuba, izrečena pred rojstvom",
+  "intro": "Pred rojstvom se da slovesna obljuba v upanju na predano služenje. Izreče se molitev za zaščito, izbere se ime in zaupa se Alahu za to, kar sledi. Sledite razvijajočim se znamenjem od zaobljube do zaupanja in odkrijte identiteto, ki stoji za tem pripovedovanjem.",
+  "clues": [
+    "Zaobljubil sem se Alahu glede tega, kar je bilo v moji maternici, posvečeno za predano služenje.",
+    "Rodila sem samico, in Allah je najbolje vedel, kaj sem rodila.",
+    "Novorojenčku sem dala ime Marjam.",
+    "Iskal sem zatočišče pri Alahu za novorojenčka in za potomce pred izobčencem Satanom.",
+    "Allah je novorojenčka sprejel z lepim sprejemanjem in mu na dober način omogočil rast.",
+    "Allah je novorojenčka zaupal Zakariji, ki je oskrbo z novorojenčkom našel v sveti sobi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Marija, Isaova mati",
+        "Žena preroka Luta",
+        "Musajeva mati",
+        "Imranova žena",
+        "Žena faraona"
+      ],
+      "answer": "Imranova žena"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "Biti vržen v ogenj, ki je postal hladen in miren",
+        "Zaobljuba nerojenemu otroku k predanemu služenju",
+        "Prečkanje razdeljenega morja do varnosti",
+        "Dvig palice, ki se je spremenila v kačo",
+        "Biti pogoltnjen s strani velike ribe"
+      ],
+      "answer": "Zaobljuba nerojenemu otroku k predanemu služenju"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Palica se je spremenila v kačo",
+        "Kamela, poslana kot znamenje",
+        "Košara, vržena v reko",
+        "Otrok v maternici",
+        "Barka, zgrajena na suhem"
+      ],
+      "answer": "Otrok v maternici"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Utopljen s tiraninom in vojsko",
+        "Sprejeto od Allaha z dobrim sprejemom",
+        "Voden čez morje na varno",
+        "Uničeno zaradi močne eksplozije",
+        "Pogoltnila ga je riba in ga nato vrgla na obalo"
+      ],
+      "answer": "Sprejeto od Allaha z dobrim sprejemom"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Podpornik, imenovan poleg poslanca",
+  "intro": "Srečaš postavo, ki je bila postavljena za podporo ob glasniku, poslana s spremljevalcem k tiraninu in puščena med ljudstvom, ki se obrača k teletu, izdelanemu iz okraskov. Med odsotnostjo sledi znakom opozorila, zadržanosti in poziva ter prepoznaj to osebo iz koranskega zapisa.",
+  "clues": [
+    "Kot milost sem bil dan svojemu bratu in postavljen za preroka, da stoji ob njih.",
+    "Moj brat je prosil Alaha, naj jim razširi prsi, olajša nalogo, razreši vozel na jeziku in me imenuje za ministra, ki bo sodeloval pri poslanstvu.",
+    "Z bratom sem bil poslan k faraonu z jasnimi znamenji, da bi izpustil Izraelove otroke.",
+    "Medtem ko je bil moj brat odsoten za določeni čas, sem ostal med ljudstvom in jih svaril, ko so tele sprejeli za boga.",
+    "Ko se je brat jezen vrnil in me zgrabil za glavo in brado, sem se pritoževal, da so me ljudje premagali, in bal sem se, da me bodo skoraj ubili.",
+    "Bratu sem povedal, da nisem ubogal njihovega navodila, saj sem se bal razdora med Izraelovimi otroki in sem bil imenovan za ministra poleg tistega, ki mu je bila dana Knjiga."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Prerok Jahja",
+        "Prerok Al-Jasa",
+        "Prerok Iljas",
+        "Prerok Zakarija",
+        "Prerok Harun"
+      ],
+      "answer": "Prerok Harun"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "Odločno nasprotovanje čaščenju teleta med odsotnostjo brata",
+        "Poziv prebivalcem Semuda, naj častijo samo Alaha",
+        "Biti vržen v ogenj, ki ga je zanetil tiran",
+        "Biti pogoltnjen s strani velike ribe po odhodu iz mesta",
+        "Oživljanje mrtvih z Alahovim dovoljenjem"
+      ],
+      "answer": "Odločno nasprotovanje čaščenju teleta med odsotnostjo brata"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Goreči grm v sveti dolini",
+        "Tele, narejeno iz okraskov",
+        "Barka, ki nosi dojenčka čez reko",
+        "Kamela, poslana kot znamenje",
+        "Trebuh velike ribe"
+      ],
+      "answer": "Tele, narejeno iz okraskov"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Popeljal je ljudstvo iz Egipta in prejel Toro",
+        "Utopil se je z vojsko, ki je zasledovala bežeče ljudi",
+        "Po zanikanju poslancev se je spremenil v svarilni zgled za poznejše generacije",
+        "Požrla ga je zemlja z zakopanimi zakladi",
+        "Podeljeno preroštvo in imenovanje za duhovnika poleg brata"
+      ],
+      "answer": "Podeljeno preroštvo in imenovanje za duhovnika poleg brata"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

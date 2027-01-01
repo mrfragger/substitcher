@@ -1,0 +1,61 @@
+{
+  "title": "Den Host vum Himmel entlooss",
+  "intro": "Dir verfollegt e Koran-Bericht vun enger mächteger Arméi, déi mat Elefanten marschéiert ass a vun uewen op eemol ëmgedréit gouf. D'Vertrauen an d'Kraaft huet fir eng opfälleg Lektioun Plaz gemaach, an d'Resultat gouf zu engem Zeechen fir d'Nodenken. Kënnt Dir erausfannen, wien dës Grupp war?",
+  "clues": [
+    "Mir sinn als eng mächteg Kompanie vun Elefanten op de Wee gaangen.",
+    "Mir hunn e Komplott ausgeduecht, an Allah huet eise Komplott verféieren gelooss.",
+    "Vulleschwërme goufe vun uewen géint eis geschéckt.",
+    "Mir goufe vu Steng aus gebakenem Leem getraff, déi vun deene Vigel geheit goufen.",
+    "Nom Ugrëff ware mir wéi gefriessene Stréi iwwreg.",
+    "Vigel a Schwerm hunn eis mat Steng aus Sijjil beschoss, bis eisen groussen Arméi komplett zerstéiert war."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "D'Begleeder vum Trench",
+        "D'Leit vun Thamud",
+        "D'Leit vun 'Ad",
+        "D'Begleeder vum Elefant",
+        "D'Leit vun Tubba"
+      ],
+      "answer": "D'Begleeder vum Elefant"
+    },
+    "trial": {
+      "label": "Prozess/Evenement",
+      "options": [
+        "Feier an engem Gruef fir Gleeweger entzündet",
+        "Iwwerschwemmung zerstéiert zwee Gäert",
+        "E staarke Wand, deen siwe Nuechte laang gedauert huet",
+        "E mächtege Ruff, deen d'Stad zerstéiert",
+        "Eng Arméi marschéiert mat Elefanten Richtung Hellegtum"
+      ],
+      "answer": "Eng Arméi marschéiert mat Elefanten Richtung Hellegtum"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "E laute Knall vum Himmel",
+        "D'Äerd verschléckt eng Wunneng",
+        "Vigel a Schwerm, déi Steng aus gebakenem Leem werfen",
+        "Eng Iwwerschwemmung, déi op engem Dall gefall ass",
+        "E gewaltege Wand, deen géint e Vollek geschéckt gëtt"
+      ],
+      "answer": "Vigel a Schwerm, déi Steng aus gebakenem Leem werfen"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Ënnert Iwwerschwemmungswaasser erdronk",
+        "Vun der Äerd mat engem Schatz verschléckt",
+        "Zerstéiert duerch een eenzege mächtege Ruff",
+        "Duerch e Bléck op Steensäiler gedréint",
+        "Lénks wéi giess Stréi"
+      ],
+      "answer": "Lénks wéi giess Stréi"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

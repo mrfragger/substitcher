@@ -1,0 +1,61 @@
+{
+  "title": "A Hoste Desfeita dende o Ceo",
+  "intro": "Estás a trazar un relato coránico dunha poderosa hoste que marchou con elefantes e se enfrontou a un cambio repentino dende arriba. A confianza na forza deu paso a unha lección sorprendente, e o resultado converteuse nun sinal para a reflexión. Podes descubrir quen era este grupo?",
+  "clues": [
+    "Partimos como unha poderosa compañía acompañados por elefantes.",
+    "Tramamos un complot, e Alá fixo que o noso plan se desviase.",
+    "Bandadas de paxaros foron enviadas contra nós desde arriba.",
+    "Chamáronnos a atención unhas pedras de arxila cocida lanzadas por aqueles paxaros.",
+    "Despois do asalto, quedamos coma palla comida.",
+    "Os paxaros en bandadas lanzáronnos pedras de sijjil ata que o noso gran exército quedou completamente desfeita."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quen son eu?",
+      "options": [
+        "Os compañeiros da trincheira",
+        "A xente de Thamud",
+        "A xente de 'Ad",
+        "Os compañeiros do elefante",
+        "A xente de Tubba"
+      ],
+      "answer": "Os compañeiros do elefante"
+    },
+    "trial": {
+      "label": "Proba/Evento",
+      "options": [
+        "Lume aceso nunha trincheira para os crentes",
+        "Unha inundación destruíu dous xardíns",
+        "Un vento violento que durou sete noites",
+        "Un berro poderoso destruíndo unha cidade",
+        "Un exército marchando con elefantes cara ao santuario"
+      ],
+      "answer": "Un exército marchando con elefantes cara ao santuario"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "Un forte estoupido do ceo",
+        "A terra tragando unha vivenda",
+        "Bandadas de paxaros lanzando pedras de arxila cocida",
+        "Unha inundación liberada sobre un val",
+        "Un vento violento enviado contra un pobo"
+      ],
+      "answer": "Bandadas de paxaros lanzando pedras de arxila cocida"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Afogados baixo as augas da inundación",
+        "Tragado pola terra cun tesouro",
+        "Destruído por un só e poderoso berro",
+        "Convertidos en piares de pedra por unha mirada",
+        "Deixado coma palla comida"
+      ],
+      "answer": "Deixado coma palla comida"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

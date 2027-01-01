@@ -1,0 +1,61 @@
+{
+  "title": "Dukungan yang Ditunjuk di Samping Sang Utusan",
+  "intro": "Anda menjumpai sosok yang ditunjuk sebagai pendukung di samping seorang utusan, diutus bersama seorang sahabat kepada seorang tiran, dan ditinggalkan di antara kaum yang berpaling kepada patung anak sapi yang terbuat dari perhiasan. Perhatikan tanda-tanda peringatan, pengekangan, dan permohonan selama ketidakhadiran, dan identifikasi orang ini dari kisah Al-Quran.",
+  "clues": [
+    "Aku dianugerahkan sebagai rahmat bagi saudaraku dan dijadikan seorang nabi untuk berdiri di sisi mereka.",
+    "Saudaraku memohon kepada Allah agar melapangkan dada mereka, memudahkan tugas mereka, melepaskan kekusutan dari lidah mereka, dan mengangkatku sebagai menteri untuk turut serta dalam misi tersebut.",
+    "Aku diutus bersama saudaraku menghadap Firaun dengan tanda-tanda yang jelas, menyerukan pembebasan Bani Israel.",
+    "Saat saudaraku tidak ada di tempat yang telah ditentukan, aku tetap berada di antara orang-orang dan memperingatkan mereka ketika mereka menjadikan anak sapi itu sebagai dewa.",
+    "Ketika saudaraku kembali dengan marah dan mencengkeram kepala serta janggutku, aku memohon agar orang-orang itu mengalahkanku dan aku takut mereka hampir membunuhku.",
+    "Aku mengatakan kepada saudaraku bahwa aku tidak melanggar perintah mereka, karena aku khawatir akan terjadi perpecahan di antara Bani Israel, dan aku adalah menteri yang ditunjuk bersama dengan orang yang diberi Kitab itu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Siapakah Saya?",
+      "options": [
+        "Nabi Yahya",
+        "Nabi Al-Yasa",
+        "Nabi Ilyas",
+        "Nabi Zakariya",
+        "Nabi Harun"
+      ],
+      "answer": "Nabi Harun"
+    },
+    "trial": {
+      "label": "Percobaan/Acara",
+      "options": [
+        "Teguh pendirian menentang penyembahan anak lembu saat saudara tidak ada di rumah",
+        "Menyerukan kepada kaum Tsamud untuk menyembah Allah semata.",
+        "Dilemparkan ke dalam api yang dinyalakan oleh seorang tiran",
+        "Ditelan oleh ikan besar setelah meninggalkan kota",
+        "Membangkitkan orang mati dengan izin Allah."
+      ],
+      "answer": "Teguh pendirian menentang penyembahan anak lembu saat saudara tidak ada di rumah"
+    },
+    "location": {
+      "label": "Elemen Kunci",
+      "options": [
+        "Semak yang terbakar di lembah suci",
+        "Anak sapi yang terbuat dari ornamen",
+        "Bahtera yang membawa bayi itu menyeberangi sungai",
+        "Unta betina itu dikirim sebagai pertanda.",
+        "Perut ikan besar"
+      ],
+      "answer": "Anak sapi yang terbuat dari ornamen"
+    },
+    "outcome": {
+      "label": "Hasil",
+      "options": [
+        "Memimpin suatu kaum keluar dari Mesir dan menerima Taurat",
+        "Tenggelam bersama pasukan yang mengejar orang-orang yang melarikan diri",
+        "Menjadi contoh peringatan bagi generasi mendatang setelah menolak para pembawa pesan.",
+        "Tertelan bumi bersama harta karun yang terkubur",
+        "Diberi karunia kenabian dan diangkat menjadi menteri di samping seorang saudara."
+      ],
+      "answer": "Diberi karunia kenabian dan diangkat menjadi menteri di samping seorang saudara."
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

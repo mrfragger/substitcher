@@ -1,0 +1,61 @@
+{
+  "title": "Te oati i kōrerotia i mua i te whānautanga",
+  "intro": "I mua i te taenga mai o te whānautanga, ka oatihia he kupu whakaari tapu hei tumanako mō te mahi pono. Ka inoihia he tiakitanga, ka whiriwhiria he ingoa, ā, ka whakawhirinaki ki a Allah mō ngā mea e whai ake nei. Whaia ngā tohu e puta mai ana mai i te oati ki te tukunga, ka hurahia te tuakiri kei muri i tēnei kōrero.",
+  "clues": [
+    "I oati ahau ki a Allah mō ngā mea i roto i tōku kōpū, i whakatapua mō te mahi tapu.",
+    "I whānau taku wahine, ā, i mōhio a Allah ki taku i whānau ai.",
+    "I tapaina e au te pēpi whānau hou ko Maryam.",
+    "I rapu piringa ahau ki a Allah mō te pēpi hou me ngā uri i a Hātana te tangata i peia.",
+    "I manakohia e te Atua te tamaiti whānau hou me te manaakitanga pai, ā, i whakatupu ake i te tipu i roto i te huarahi pai.",
+    "I tukua e Allah te pēpi hou ki a Hakaraia, ā, i kitea e ia he oranga mōna i roto i te rūma tapu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko wai ahau?",
+      "options": [
+        "Ko Meriama, te whaea o Īha",
+        "Te Wahine a te Poropiti a Ruta",
+        "Te Whaea o Musa",
+        "Te wahine a Imran",
+        "Te Wahine a Parao"
+      ],
+      "answer": "Te wahine a Imran"
+    },
+    "trial": {
+      "label": "Whakamātautau/Takahanga",
+      "options": [
+        "Te maka ki roto i te ahi i whakamatao, i rangimārie hoki",
+        "Te oati i te tamaiti kāore anō kia whānau ki te mahi whakatapua",
+        "Te whiti i te moana wehewehe ki te haumaru",
+        "Te whakaara i tētahi tokotoko i huri hei nakahi",
+        "Te horomia e te ika nui"
+      ],
+      "answer": "Te oati i te tamaiti kāore anō kia whānau ki te mahi whakatapua"
+    },
+    "location": {
+      "label": "Huānga Matua",
+      "options": [
+        "He tokotoko i hurihia hei nakahi",
+        "He kamera uha i tukuna mai hei tohu",
+        "He kete i maka ki te awa",
+        "Te tamaiti i roto i te kōpū",
+        "He āka i hangaia ki runga i te whenua maroke"
+      ],
+      "answer": "Te tamaiti i roto i te kōpū"
+    },
+    "outcome": {
+      "label": "Hua",
+      "options": [
+        "I toremi tahi me te kaitukino me te ope taua",
+        "Kua manakohia e Allah me te manakohia pai",
+        "I arahina puta noa i te moana ki te haumaru",
+        "I whakangaromia e te pahūtanga nui",
+        "Horomia e te ika, kātahi ka maka ki uta"
+      ],
+      "answer": "Kua manakohia e Allah me te manakohia pai"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

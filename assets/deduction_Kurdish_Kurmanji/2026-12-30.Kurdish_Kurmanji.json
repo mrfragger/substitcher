@@ -1,0 +1,61 @@
+{
+  "title": "Sonda Beriya Zayînê Hatiye Gotin",
+  "intro": "Berî jidayikbûnê, sozek cidî bi hêviya xizmeteke dilsoz tê dayîn. Duayek ji bo parastinê tê kirin, navek tê hilbijartin, û ji bo tiştên piştre baweriya xwe bi Xwedê tê anîn. Nîşanên ku vedibin ji sondê bigire heta emanetê bişopînin û nasnameya li pişt vê vegotinê kifş bikin.",
+  "clues": [
+    "Min li ser tiştê ku di zikê min de bû, ku ji bo xizmeta dilsoz hatibû veqetandin, sozek ji Xwedê re da.",
+    "Min jinek anî dinyayê, û Xwedê çêtir dizane min çi anî dinyayê.",
+    "Min navê pitika nû hatibû dinê Meryem danî.",
+    "Min ji bo zarokê nûbûyî û ji bo zarokên ji Şeytanê derbederbûyî pena li Xwedê xwest.",
+    "Xwedê pitik bi awayekî baş qebûl kir û bi awayekî baş mezin kir.",
+    "Xwedê zarokê nûbûyî spartin Zekeriya, ku wî jî di odeya pîroz de ji wî re xwarin dît."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Meryem, dayika Îsa",
+        "Jina Pêxember Lût",
+        "Dayîka Mûsa",
+        "Jina Îmran",
+        "Jina Fîrewn"
+      ],
+      "answer": "Jina Îmran"
+    },
+    "trial": {
+      "label": "Ceribandin/Bûyer",
+      "options": [
+        "Avêtina nav agirê ku sar û aram bû",
+        "Sondxwarina zarokê jidayikbûyî ji bo xizmeteke dilsoz",
+        "Derbaskirina deryayeke dabeşkirî ber bi ewlehiyê ve",
+        "Bilindkirina çoqek ku bû mar",
+        "Ji aliyê masiyek mezin ve tê daqurtandin"
+      ],
+      "answer": "Sondxwarina zarokê jidayikbûyî ji bo xizmeteke dilsoz"
+    },
+    "location": {
+      "label": "Hêmana Sereke",
+      "options": [
+        "Darek veguherî mar",
+        "Deveyekî wek nîşanek hatiye şandin",
+        "Sepetek avêt nav çem",
+        "Zarokê di zikê dayikê de",
+        "Keştiyek li ser erdê hişk hatiye avakirin"
+      ],
+      "answer": "Zarokê di zikê dayikê de"
+    },
+    "outcome": {
+      "label": "Netîce",
+      "options": [
+        "Bi zordar û artêşekê re xeniqî",
+        "Ji aliyê Xwedê ve bi teqdîreke xweş hatiye qebûlkirin",
+        "Li seranserê deryayê ber bi ewlehiyê ve hat birin",
+        "Bi bombebaranek mezin wêran bûye",
+        "Ji aliyê masiyek ve hat daqurtandin û dû re hat avêtin peravê"
+      ],
+      "answer": "Ji aliyê Xwedê ve bi teqdîreke xweş hatiye qebûlkirin"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

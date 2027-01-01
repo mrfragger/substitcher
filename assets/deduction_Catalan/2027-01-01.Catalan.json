@@ -1,0 +1,61 @@
+{
+  "title": "El suport nomenat al costat del missatger",
+  "intro": "Trobeu una figura designada com a suport al costat d'un missatger, enviada amb un company a un tirà i deixada entre un poble que es gira cap a un vedell fet amb ornaments. Seguiu els signes d'advertència, contenció i súplica durant una absència i identifiqueu aquesta persona del relat alcorànic.",
+  "clues": [
+    "Vaig ser concedit com una misericòrdia al meu germà i vaig ser fet profeta per estar al seu costat.",
+    "El meu germà va demanar a Al·là que els obri el pit, els facilités la tasca, els afluixés el nus de la llengua i em nomenés ministre per compartir la missió.",
+    "Vaig ser enviat amb el meu germà al faraó amb senyals clars, demanant l'alliberament dels fills d'Israel.",
+    "Mentre el meu germà era absent durant l'hora assenyalada, jo vaig romandre entre la gent i els vaig advertir quan van prendre el vedell com un déu.",
+    "Quan el meu germà va tornar enfadat i em va agafar pel cap i la barba, vaig suplicar que la gent m'havia dominat i tenia por que gairebé em matessin.",
+    "Vaig dir al meu germà que no havia desobeït les seves instruccions, perquè temia la divisió entre els fills d'Israel, i jo era el ministre nomenat juntament amb aquell a qui se li va donar el Llibre."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui sóc jo?",
+      "options": [
+        "Profeta Yahya",
+        "Profeta Al-Yasa",
+        "Profeta Ilyas",
+        "Profeta Zacaries",
+        "Profeta Harun"
+      ],
+      "answer": "Profeta Harun"
+    },
+    "trial": {
+      "label": "Prova/Esdeveniment",
+      "options": [
+        "Mantenir-se ferm contra l'adoració del vedell durant l'absència d'un germà",
+        "Crida a la gent de Thamud a adorar només Al·là",
+        "Ser llançat a un foc encès per un tirà",
+        "Ser engolit per un gran peix després de sortir d'una ciutat",
+        "Ressuscitar els morts amb el permís d'Al·là"
+      ],
+      "answer": "Mantenir-se ferm contra l'adoració del vedell durant l'absència d'un germà"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "L'arbust ardent a la vall sagrada",
+        "El vedell fet amb ornaments",
+        "L'arca que porta el nen a través del riu",
+        "La camella enviada com a senyal",
+        "El ventre del gran peix"
+      ],
+      "answer": "El vedell fet amb ornaments"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Va conduir un poble fora d'Egipte i va rebre la Torà",
+        "Ofegat amb un exèrcit perseguint un poble que fugia",
+        "Es va convertir en un exemple d'advertència per a les generacions posteriors després de negar els missatgers",
+        "Engolit per la terra amb tresors enterrats",
+        "Atorgat el títol de profeta i nomenat ministre al costat d'un germà"
+      ],
+      "answer": "Atorgat el títol de profeta i nomenat ministre al costat d'un germà"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

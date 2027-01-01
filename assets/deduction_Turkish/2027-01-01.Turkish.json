@@ -1,0 +1,61 @@
+{
+  "title": "Habercinin Yanına Atanan Destekçi",
+  "intro": "Bir elçinin yanında destek olarak atanmış, bir zalime eşlik eden bir yoldaşla gönderilmiş ve süslerden yapılmış bir buzağıya yönelen bir halkın arasında bırakılmış bir kişiyle karşılaşırsınız. Yokluğunda uyarı, itidal ve yalvarma işaretlerini izleyin ve bu kişiyi Kur'an'daki anlatıdan belirleyin.",
+  "clues": [
+    "Kardeşime rahmet olsun diye bana bahşedildi ve onların yanında durmak üzere bir peygamber kılındım.",
+    "Kardeşim Allah'tan onların göğüslerini genişletmesini, işlerini kolaylaştırmasını, dillerindeki düğümü çözmesini ve beni de bu göreve ortak olmak üzere bir bakan olarak atamasını diledi.",
+    "Kardeşimle birlikte, İsrailoğullarının serbest bırakılması için açık delillerle Firavun'a gönderildim.",
+    "Kardeşim belirlenen süre boyunca yokken, ben halkın arasında kaldım ve buzağıyı tanrı olarak kabul ettiklerinde onları uyardım.",
+    "Kardeşim öfkeyle geri döndüğünde ve başımdan, sakalımdan tuttuğunda, halkın beni alt ettiğini ve neredeyse beni öldüreceklerinden korktuğumu söyledim.",
+    "Kardeşime, İsrailoğulları arasında bölünmeden korktuğum için onların talimatlarına karşı gelmediğimi ve Kitabın kendisine verildiği kişinin yanında görevlendirilen bakan olduğumu söyledim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ben kimim?",
+      "options": [
+        "Peygamber Yahya",
+        "Peygamber El-Yasa",
+        "Peygamber İlyas",
+        "Peygamber Zekeriya",
+        "Peygamber Harun"
+      ],
+      "answer": "Peygamber Harun"
+    },
+    "trial": {
+      "label": "Deneme/Etkinlik",
+      "options": [
+        "Kardeşin yokluğunda buzağıya tapınmaya karşı dimdik durmak",
+        "Semud halkını yalnızca Allah'a ibadet etmeye çağırıyor.",
+        "Bir tiranın tutuşturduğu ateşe atılmak",
+        "Şehirden ayrıldıktan sonra büyük bir balık tarafından yutulmak",
+        "Allah'ın izniyle ölüleri diriltmek"
+      ],
+      "answer": "Kardeşin yokluğunda buzağıya tapınmaya karşı dimdik durmak"
+    },
+    "location": {
+      "label": "Temel Unsur",
+      "options": [
+        "Kutsal vadideki yanan çalı",
+        "Süslerden yapılmış buzağı",
+        "Bebeği nehrin karşı kıyısına taşıyan gemi",
+        "Dişi deve bir işaret olarak gönderildi.",
+        "Büyük balığın karnı"
+      ],
+      "answer": "Süslerden yapılmış buzağı"
+    },
+    "outcome": {
+      "label": "Sonuç",
+      "options": [
+        "Bir halkı Mısır'dan çıkardı ve Tevrat'ı aldı.",
+        "Kaçan bir halkı kovalayan ordu tarafından boğuldular.",
+        "Habercileri reddettikten sonra, sonraki nesiller için bir uyarı örneğine dönüştü.",
+        "Gömülü hazinelerle birlikte toprak tarafından yutuldu.",
+        "Peygamberlik yetkisi verildi ve bir kardeşinin yanında bakan olarak atandı."
+      ],
+      "answer": "Peygamberlik yetkisi verildi ve bir kardeşinin yanında bakan olarak atandı."
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

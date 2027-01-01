@@ -1,0 +1,61 @@
+{
+  "title": "Səmadan Yerinə Yetirilmiş Host",
+  "intro": "Siz fillərlə yürüş edən və yuxarıdan qəfil geri dönüşlə üzləşən güclü bir ordu haqqında Quran ayələrini izləyirsiniz. Gücə inam təəccüblü bir dərsə yol verdi və nəticə düşünmək üçün bir əlamət oldu. Bu qrupun kim olduğunu aşkar edə bilərsinizmi?",
+  "clues": [
+    "Biz fillərin müşayiəti ilə qüdrətli bir dəstə kimi yola düşdük.",
+    "Biz bir hiylə qurduq və Allah da hiyləmizi boşa çıxartdı.",
+    "Yuxarıdan bizə quş sürüləri göndərildi.",
+    "Həmin quşların atdığı bişmiş gil daşlar bizi vurdu.",
+    "Hücumdan sonra yeyilmiş saman kimi qaldıq.",
+    "Böyük ordumuz tamamilə məhv olana qədər sürü-sürü quşlar bizə Siccil daşları yağdırdılar."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Xəndək Əshabı",
+        "Səmud xalqı",
+        "Ad xalqı",
+        "Filin Əshabı",
+        "Tubba xalqı"
+      ],
+      "answer": "Filin Əshabı"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Möminlər üçün xəndəkdə od yandırıldı",
+        "Daşqın iki bağı məhv etdi",
+        "Yeddi gecə davam edən şiddətli bir külək",
+        "Bir şəhəri məhv edən güclü bir qışqırıq",
+        "Fillərlə birlikdə ziyarətgaha doğru yürüş edən bir ordu"
+      ],
+      "answer": "Fillərlə birlikdə ziyarətgaha doğru yürüş edən bir ordu"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Göydən güclü bir partlayış",
+        "Yer bir məskən udur",
+        "Sürü halında quşlar bişmiş gildən daşlar atırlar",
+        "Bir vadiyə sel buraxıldı",
+        "Bir xalqa qarşı göndərilən şiddətli bir külək"
+      ],
+      "answer": "Sürü halında quşlar bişmiş gildən daşlar atırlar"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Daşqın sularının altında boğulub",
+        "Xəzinə ilə birlikdə yer tərəfindən udulmuş",
+        "Tək bir qüdrətli qışqırıqla məhv edildi",
+        "Bir baxışla daş sütunlara çevrildi",
+        "Yeyilmiş saman kimi qaldı"
+      ],
+      "answer": "Yeyilmiş saman kimi qaldı"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

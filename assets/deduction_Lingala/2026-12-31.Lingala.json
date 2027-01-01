@@ -1,0 +1,61 @@
+{
+  "title": "The Host Undone uta na Likolo",
+  "intro": "Ozali kolanda lisolo moko ya Coran oyo elobeli lisangá moko ya nguya oyo etambolaki elongo na bangando mpe ekutanaki na bozongi nsima ya mbalakaka uta likoló. Kotyela makasi motema epesaki esika na liteya moko ya kobenda likebi, mpe mbano ekomaki elembo mpo na komanyola. Okoki ko découvrir nani groupe oyo ezalaki?",
+  "clues": [
+    "Tobandaki mobembo lokola kompanyi moko ya nguya oyo ezalaki elongo na bangando.",
+    "Tosalaki mwango, mpe Allah asalaki mwango na biso ebunga nzela.",
+    "Bitonga ya bandɛkɛ etindamaki kobundisa biso longwa na likoló.",
+    "Tobɛtaki mabanga ya mabele ya lima oyo batumbaki oyo bandɛkɛ yango babwakaki.",
+    "Nsima ya kobundisa biso, totikalaki lokola matiti ya matiti oyo balyi.",
+    "Bandɛkɛ na bitonga ebɛtaki biso mabanga ya sijjil tii ntango moyambi na biso monene esilaki mpenza."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nazali Nani?",
+      "options": [
+        "Ba Compagnons ya Fosse",
+        "Bato ya Thamud",
+        "Bato ya 'Ad",
+        "Ba Compagnons ya Nkoyi",
+        "Bato ya Tubba"
+      ],
+      "answer": "Ba Compagnons ya Nkoyi"
+    },
+    "trial": {
+      "label": "Momekano/Evenement",
+      "options": [
+        "Mɔtɔ epelisaki na libulu moko mpo na bandimi",
+        "Mpela ebebisi bilanga mibale",
+        "Mopɛpɛ makasi oyo eumelaki butu nsambo",
+        "Koganga makasi oyo ezali kobebisa engumba moko",
+        "Limpinga moko oyo ezali kotambola elongo na bangando epai ya esika mosantu"
+      ],
+      "answer": "Limpinga moko oyo ezali kotambola elongo na bangando epai ya esika mosantu"
+    },
+    "location": {
+      "label": "Elemento ya ntina",
+      "options": [
+        "Mopɛpɛ makasi oyo eutaki na likoló",
+        "Mabele komela esika ya kofanda",
+        "Bandɛkɛ na bitonga bazali kobwaka mabanga ya mabele ya lima oyo batumbaki",
+        "Mpela oyo ebimisamaki likoló ya lobwaku moko",
+        "Mopɛpɛ makasi etindaki mpo na kobundisa bato moko"
+      ],
+      "answer": "Bandɛkɛ na bitonga bazali kobwaka mabanga ya mabele ya lima oyo batumbaki"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Bazindaki na nse ya mai ya mpela",
+        "Emelami na mabele na bomengo",
+        "Ebebisami na makelele moko ya nguya",
+        "Ebalukaki na makonzí ya mabanga na nzela ya kotala",
+        "Etikali lokola matiti ya matiti oyo balyaka"
+      ],
+      "answer": "Etikali lokola matiti ya matiti oyo balyaka"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

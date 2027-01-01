@@ -1,0 +1,61 @@
+{
+  "title": "Mezulariaren ondoan izendatutako laguntza",
+  "intro": "Mezulari baten ondoan laguntza gisa izendatutako figura bat aurkitzen duzu, tirano bati lagun batekin bidalia, eta apaingarriekin egindako txahal batengana jotzen duen jende baten artean utzia. Jarraitu abisu, neurritasun eta dei seinaleei absentzia batean, eta identifikatu pertsona hau Koraneko kontakizunetik.",
+  "clues": [
+    "Erruki gisa eman ninduten nire anaiari eta profeta egin ninduten haien ondoan egoteko.",
+    "Nire anaiak Alarik eskatu zion bularra zabaldu ziezaien, zeregina erraztu, mihiko korapiloa askatu eta misioan parte hartzeko ministro izendatzeko.",
+    "Nire anaiarekin batera bidali ninduten Faraoiarengana seinale argiekin, Israelgo seme-alabak askatzeko eskatuz.",
+    "Nire anaia ordu zehatzean kanpoan zegoen bitartean, ni jendearen artean geratu nintzen eta txahala jainkotzat hartu zutenean abisatu nien.",
+    "Anaia haserre itzuli eta burutik eta bizarretik heldu ninduenean, jendeak menderatu ninduela erregutu nion eta ia hilko ninduten beldur nintzen.",
+    "Anaiari esan nion ez nuela haien jarraibideak desobeditu, Israelgo seme-alaben arteko zatiketaren beldur bainintzen, eta Liburua eman zitzaionaren ondoan izendatutako ministroa nintzela."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Yahya profeta",
+        "Al-Yasa profeta",
+        "Ilyas profeta",
+        "Zakariya profeta",
+        "Harun profeta"
+      ],
+      "answer": "Harun profeta"
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Anaia baten absentzian zekorren gurtzaren aurka tinko egotea",
+        "Thamudeko jendeari Ala bakarrik gurtzera deitzea",
+        "Tirano batek piztutako sutara botata izatea",
+        "Hiri batetik irten ondoren arrain handi batek irentsi izana",
+        "Hildakoak piztea Allahren baimenarekin"
+      ],
+      "answer": "Anaia baten absentzian zekorren gurtzaren aurka tinko egotea"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Haran sakratuan erretzen ari den sasia",
+        "Apaingarriekin egindako txahala",
+        "Haurra ibaiaren bestaldean zeraman kutxa",
+        "Gamelu emea seinale gisa bidalia",
+        "Arrain handiaren sabela."
+      ],
+      "answer": "Apaingarriekin egindako txahala"
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Herri bat Egiptotik atera eta Tora jaso zuen",
+        "Iheslarien atzetik doan armada batekin itota",
+        "Mezulariak ukatu ondoren, belaunaldi berrientzako abisu-adibide bihurtu zen",
+        "Lurrak irentsi du lurperatutako altxorrekin",
+        "Profezia eman zioten eta anaia baten ondoan ministro izendatu zuten"
+      ],
+      "answer": "Profezia eman zioten eta anaia baten ondoan ministro izendatu zuten"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

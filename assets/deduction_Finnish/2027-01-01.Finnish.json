@@ -1,0 +1,61 @@
+{
+  "title": "Lähetin rinnalle määrätty tuki",
+  "intro": "Kohtaat hahmon, joka on määrätty tukemaan sanansaattajaa, lähetetty seuralaisen kanssa tyrannin luo ja jätetty kansan keskuuteen, joka kääntyy koristeista tehtyä vasikkaa kohti. Seuraa varoituksen, pidättelyn ja vetoomuksen merkkejä poissaolon aikana ja tunnista tämä henkilö Koraanin kertomuksesta.",
+  "clues": [
+    "Minut annettiin armonosoituksena veljelleni ja minusta tehtiin profeetta seisomaan heidän rinnallaan.",
+    "Veljeni pyysi Allahia laajentamaan rintaansa, helpottamaan heidän tehtäväänsä, avaamaan solmun heidän kielellään ja nimittämään minut palvelijaksi jakamaan tehtävää.",
+    "Minut lähetettiin veljeni kanssa faaraon luo selkeiden merkkien kanssa, joissa vaadittiin Israelin lasten vapauttamista.",
+    "Veljeni ollessa poissa määrätyn ajan minä jäin kansan keskuuteen ja varoitin heitä, kun he pitivät vasikkaa jumalanaan.",
+    "Kun veljeni palasi vihaisena ja tarttui minua päästä ja parrasta, vetosin siihen, että ihmiset olivat voittaneet minut ja pelkäsin heidän melkein tappavan minut.",
+    "Sanoin veljelleni, etten ollut rikkonut heidän ohjeitaan, sillä pelkäsin Israelin lasten keskuuteen syntyvää eripuraa, ja olin se palvelija, joka oli määrätty sen rinnalle, jolle oli annettu Kirja."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Profeetta Jahja",
+        "Profeetta Al-Yasa",
+        "Profeetta Ilja",
+        "Profeetta Zakariya",
+        "Profeetta Harun"
+      ],
+      "answer": "Profeetta Harun"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Pysyen lujana vasikanpalvontaa vastaan ​​veljen poissa ollessa",
+        "Thamudin kansan kutsuminen palvomaan yksin Allahia",
+        "Heitetään tyrannin sytyttämään tuleen",
+        "Joutua suuren kalan nielaisemaksi kaupungista lähdön jälkeen",
+        "Kuolleiden herättäminen Allahin luvalla"
+      ],
+      "answer": "Pysyen lujana vasikanpalvontaa vastaan ​​veljen poissa ollessa"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Palava pensas pyhässä laaksossa",
+        "Koruista tehty vasikka",
+        "Arkki kuljettaa lasta joen yli",
+        "Naaraskameli lähetettiin merkkinä",
+        "Suuren kalan vatsa"
+      ],
+      "answer": "Koruista tehty vasikka"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Johdatti kansan pois Egyptistä ja sai Tooran",
+        "Hukkui armeijan jahdatessa pakenevaa kansaa",
+        "Muuttui varoittavaksi esimerkiksi myöhemmille sukupolville kiellettyään sanansaattajat",
+        "Maan nielaisema aarreaitta",
+        "Myönnettiin profeetan virka ja nimitettiin pappina veljen rinnalle"
+      ],
+      "answer": "Myönnettiin profeetan virka ja nimitettiin pappina veljen rinnalle"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

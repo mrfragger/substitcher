@@ -1,0 +1,61 @@
+{
+  "title": "Exercitus e Caelo Resolutus",
+  "intro": "Narrationem Coranicam persequeris de exercitu potenti qui cum elephantis iter fecit et repentinam conversionem desuper expertus est. Fiducia in robore locum dedit lectioni insigni, et exitus signum meditationis factus est. Potesne detegere quisnam fuerit hic grex?",
+  "clues": [
+    "Profecti sumus ut ingens cohors, elephantis comitante.",
+    "Dolosum excogitavimus, et Deus consilium nostrum errare fecit.",
+    "Greges avium desuper contra nos missi sunt.",
+    "Lapidibus ex argilla cocta ab illis avibus iactis percussi sumus.",
+    "Post impetum, velut stipula comesta relicti sumus.",
+    "Aves gregatim nos lapidibus sijjil iactabant, donec magnus exercitus noster penitus deleta est."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Socii Fossae",
+        "Populus Thamud",
+        "Populus 'Ad",
+        "Socii Elephantis",
+        "Populus Tubbae"
+      ],
+      "answer": "Socii Elephantis"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "Ignis in fossa pro fidelibus accensus",
+        "Diluvium duos hortos vastat",
+        "Ventus vehemens septem noctes durans",
+        "Clamor ingens urbem destruens",
+        "Exercitus cum elephantis ad sanctuarium progrediens"
+      ],
+      "answer": "Exercitus cum elephantis ad sanctuarium progrediens"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Magnus flatus e caelo",
+        "Terra domicilium absorbens",
+        "Aves in gregibus lapides e luto cocto iacientes",
+        "Diluvium in vallem emissus",
+        "Ventus vehemens in populum immissus"
+      ],
+      "answer": "Aves in gregibus lapides e luto cocto iacientes"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "Sub aquis diluvii submersus",
+        "A terra cum thesauro absorptus",
+        "Uno clamore ingenti deleta",
+        "In columnas lapideas aspectu conversae",
+        "Relictus sicut stipula comesta"
+      ],
+      "answer": "Relictus sicut stipula comesta"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

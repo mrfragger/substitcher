@@ -1,0 +1,61 @@
+{
+  "title": "Muhaxi u Hluvukile ku suka eXibakabakeni",
+  "intro": "U landzelela rungula ra Quranic ra vuthu ra matimba leri macheke na tindlopfu naswona ri langutane na ku tlhelela endzhaku ka xitshuketa ku suka ehenhla. Ku titshemba hi matimba swi nyike ndhawu eka dyondzo leyi hlamarisaka, naswona vuyelo bya kona byi ve xikombiso xa ku anakanyisisa. Xana u nga paluxa leswaku ntlawa lowu a wu ri mani?",
+  "clues": [
+    "Hi suke tanihi ntlawa wa matimba lowu heleketiwaka hi tindlopfu.",
+    "Hi kunguhate rhengu, naswona Allah u endle leswaku rhengu ra hina ri hambuka.",
+    "Mintlhambi ya swinyenyana yi rhumeriwe ku lwa na hina yi huma ehenhla.",
+    "Hi biwe hi maribye ya vumba lebyi bakiweke lama hoxiweke hi swinyenyana sweswo.",
+    "Endzhaku ka nhlaselo, hi sale hi fana ni byanyi lebyi dyiweke.",
+    "Tinyenyana hi mintlhambi ti hi tlhave hi maribye ya sijjil kukondza vuthu ra hina lerikulu ri herisiwa hi ku helela."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Xana Ndzi mani?",
+      "options": [
+        "Vaseketeri va Mugodi",
+        "Vanhu va le Thamud",
+        "Vanhu va le 'Ad",
+        "Vaseketeri va Ndlopfu",
+        "Vanhu va le Tubba"
+      ],
+      "answer": "Vaseketeri va Ndlopfu"
+    },
+    "trial": {
+      "label": "Xikambelo/Xiendlakalo",
+      "options": [
+        "Ndzilo wu pfurhile emugodini wa vapfumeri",
+        "Ndhambi leyi onhaka swirhapa swimbirhi",
+        "Moya wa matimba lowu tekeke vusiku bya nkombo",
+        "Ku huwelela lokukulu loku lovisaka muti",
+        "Vuthu leri machaka ni tindlopfu ri kongoma endhawini yo kwetsima"
+      ],
+      "answer": "Vuthu leri machaka ni tindlopfu ri kongoma endhawini yo kwetsima"
+    },
+    "location": {
+      "label": "Xiphemu xa Nkoka",
+      "options": [
+        "Ku buluka lokukulu loku humaka exibakabakeni",
+        "Misava yi mita ndhawu yo tshama eka yona",
+        "Tinyenyana hi mintlhambi ti hoxa maribye ya vumba lebyi bakiweke",
+        "Ndhambi leyi humesiweke ehenhla ka nkova",
+        "Moya wa matimba wu rhumele vanhu vo karhi"
+      ],
+      "answer": "Tinyenyana hi mintlhambi ti ri karhi ti hoxa maribye ya vumba lebyi bakiweke"
+    },
+    "outcome": {
+      "label": "Mbuyelo",
+      "options": [
+        "Yi nwile ehansi ka mati ya ndhambi",
+        "Ku mitiwa hi misava hi xuma",
+        "Ku lovisiwa hi ku huwelela kun’we ka matimba",
+        "Ku hundzuke tiphuphu ta maribye hi ku languta",
+        "Yi tshikiwile ku fana na byanyi lebyi dyiweke"
+      ],
+      "answer": "Yi tshikiwile ku fana na byanyi lebyi dyiweke"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

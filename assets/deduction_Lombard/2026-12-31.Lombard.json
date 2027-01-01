@@ -1,0 +1,61 @@
+{
+  "title": "L'ospit desfà dal ciel",
+  "intro": "Stai tracciand una storia del Coran de un ospite putent che marciava cunt i elefant e che g’ha afruntà un impruvis inversiun de sora. La fiducia in de la forza g’ha lassà el post a una leziun sorprendent e el resultà l’è diventà un segn de riflesiun. Pœdet descüvrir chi l’era chestu grupp?",
+  "clues": [
+    "Sem partì cuma una compagnia putent acumpagnà di elefant.",
+    "G’hem inventad una trama, e Allah l’ha fait perder la nostra trama.",
+    "I gregg de usèi sun stà mandà cuntra de noi de sora.",
+    "A sem stà colpì di sass de argila cotta bütà di quei usèi.",
+    "Dopu l’assalt, sem restà cuma paglia magnà.",
+    "I usèi en gregg g’han slanzà cun di sass de sijjil fin quand la noster grand osta l’è stada completament desfà."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sun mi?",
+      "options": [
+        "I compagn de la fossa",
+        "El popul de Thamud",
+        "La gent de 'Ad",
+        "I compagn del elefant",
+        "La gent de Tubba"
+      ],
+      "answer": "I compagn del elefant"
+    },
+    "trial": {
+      "label": "Prova/Event",
+      "options": [
+        "Fœg pizzad ind una fossa per i credents",
+        "Un'inondaziun che destrugg dü giardin",
+        "Un vent viulent che l’è durà set nott",
+        "Un grid fort che destrugg una cità",
+        "Un esercit che marcia cun di elefant vers el santuari"
+      ],
+      "answer": "Un esercit che marcia cun di elefant vers el santuari"
+    },
+    "location": {
+      "label": "Element chiave",
+      "options": [
+        "Una forte esplusiun del ciel",
+        "La terra che inglutiss una abitaziun",
+        "Ucei in gregg che tiran di sass de argila cotta",
+        "Un'inondaziun liberada sü una vall",
+        "Un vent viulent mandà cuntra un popul"
+      ],
+      "answer": "Ucei in gregg che tiran di sass de argila cotta"
+    },
+    "outcome": {
+      "label": "Resultad",
+      "options": [
+        "Anegad sotta l’aqua de inondaziun",
+        "Inglutida da la terra con un tesoro",
+        "Distrutt de un singul grid putent",
+        "Voltà en pilaster de pedra da un sguard",
+        "Lassà cuma paglia magnà"
+      ],
+      "answer": "Lassà cuma paglia magnà"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

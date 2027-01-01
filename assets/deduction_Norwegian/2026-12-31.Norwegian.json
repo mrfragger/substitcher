@@ -1,0 +1,61 @@
+{
+  "title": "Verten forlatt fra himmelen",
+  "intro": "Du sporer en koransk beretning om en mektig hær som marsjerte med elefanter og møtte en plutselig vending ovenfra. Tillit til styrke måtte veie for en slående lærdom, og resultatet ble et tegn til refleksjon. Kan du avdekke hvem denne gruppen var?",
+  "clues": [
+    "Vi dro av sted som et mektig følge ledsaget av elefanter.",
+    "Vi la en plan, og Allah lot planen vår gå på villspor.",
+    "Fugleflokker ble sendt mot oss ovenfra.",
+    "Vi ble truffet av steiner av brent leire som ble kastet av disse fuglene.",
+    "Etter overfallet ble vi liggende igjen som spist halmstrå.",
+    "Fugler i flokk kastet sijjil-steiner over oss til vår store hær var fullstendig fortapt."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Grøftens følgesvenner",
+        "Folket i Thamud",
+        "Folket i 'Ad",
+        "Elefantens følgesvenner",
+        "Folket i Tubba"
+      ],
+      "answer": "Elefantens følgesvenner"
+    },
+    "trial": {
+      "label": "Prøve/arrangement",
+      "options": [
+        "Ild tent i en grøft for troende",
+        "En flom ødela to hager",
+        "En voldsom vind som varte i sju netter",
+        "Et mektig rop som ødelegger byen",
+        "En hær marsjerer med elefanter mot helligdommen"
+      ],
+      "answer": "En hær marsjerer med elefanter mot helligdommen"
+    },
+    "location": {
+      "label": "Nøkkelelement",
+      "options": [
+        "Et kraftig smell fra himmelen",
+        "Jorden sluker en bolig",
+        "Fugler i flokk kaster steiner av brent leire",
+        "En flom som ble sluppet ut over en dal",
+        "En voldsom vind sendt mot et folk"
+      ],
+      "answer": "Fugler i flokk kaster steiner av brent leire"
+    },
+    "outcome": {
+      "label": "Utfall",
+      "options": [
+        "Druknet under flomvannet",
+        "Svelget av jorden med en skatt",
+        "Ødelagt av et enkelt mektig rop",
+        "Vendte seg til steinsøyler av et blikk",
+        "Venstre som spist halm"
+      ],
+      "answer": "Venstre som spist halm"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

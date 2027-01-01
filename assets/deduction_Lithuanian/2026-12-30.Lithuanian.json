@@ -1,0 +1,61 @@
+{
+  "title": "Prieš gimimą duotas įžadas",
+  "intro": "Prieš gimimą duodamas iškilmingas pažadas, tikintis atsidavusios tarnystės. Meldžiamasi apsaugos, išrenkamas vardas ir pasitikima Alachu dėl to, kas bus toliau. Atsekite besiskleidžiančius ženklus nuo įžado iki patikėjimo ir atskleiskite šio pasakojimo tapatybę.",
+  "clues": [
+    "Aš daviau įžadą Alachui dėl to, kas buvo mano įsčiose, ir pašventinau tai atsidavusiam tarnavimui.",
+    "Aš pagimdžiau moterį, ir Alachas geriausiai žinojo, ką aš pagimdžiau.",
+    "Naujagimę pavadinau Maryam.",
+    "Ieškojau prieglobsčio Alache naujagimiui ir Šėtono, atstumtojo, palikuonims.",
+    "Alachas priėmė naujagimį su gerumu ir skatino augimą geru būdu.",
+    "Alachas patikėjo naujagimį Zakariyai, kuris rado aprūpinimą naujagimiu šventojoje patalpoje."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Maryam, Isos motina",
+        "Pranašo Luto žmona",
+        "Musos motina",
+        "Imrano žmona",
+        "Faraono žmona"
+      ],
+      "answer": "Imrano žmona"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Įmestas į ugnį, kuri tapo vėsi ir rami",
+        "Prisiekdami negimusiam vaikui atsiduoti tarnystei",
+        "Perėjus per padalytą jūrą į saugią vietą",
+        "Iškėlus lazdą, kuri virto gyvate",
+        "Praryti didelės žuvies"
+      ],
+      "answer": "Prisiekdami negimusiam vaikui atsiduoti tarnystei"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Personalas virto gyvate",
+        "Kupranugarė, siųsta kaip ženklas",
+        "Į upę įmestas krepšys",
+        "Vaikas įsčiose",
+        "Arka, pastatyta ant sausumos"
+      ],
+      "answer": "Vaikas įsčiose"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Nuskendo su tironu ir armija",
+        "Priimtas Alacho su geru priėmimu",
+        "Nuvedė per jūrą į saugią vietą",
+        "Sugriautas galingo sprogimo",
+        "Prarijo žuvis ir išmetė į krantą"
+      ],
+      "answer": "Priimtas Alacho su geru priėmimu"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Hostiteľ zvrhnutý z neba",
+  "intro": "Sledujete koránsky záznam o mocnom vojsku, ktoré pochodovalo so slonmi a čelilo náhlemu zvratu zhora. Dôvera v silu ustúpila pozoruhodnému ponaučeniu a výsledok sa stal znamením na zamyslenie. Dokážete odhaliť, kto bola táto skupina?",
+  "clues": [
+    "Vydali sme sa na cestu ako mohutná skupina sprevádzaná slonmi.",
+    "Vymysleli sme plán a Boh ho zmaril.",
+    "Zhora proti nám boli poslané kŕdle vtákov.",
+    "Zasiahli nás kamene z vypálenej hliny, ktoré tie vtáky vrhali.",
+    "Po útoku sme zostali ako zožraná slama.",
+    "Vtáky v kŕdľoch nás hádzali kameňmi sijjil, až kým naša veľká armáda nebola úplne zničená."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Spoločníci zo zákopu",
+        "Ľudia z Thamudu",
+        "Ľudia z Adu",
+        "Spoločníci slona",
+        "Ľudia z Tubby"
+      ],
+      "answer": "Spoločníci slona"
+    },
+    "trial": {
+      "label": "Skúšobná verzia/udalosť",
+      "options": [
+        "Oheň zapálený v zákope pre veriacich",
+        "Povodeň zničila dve záhrady",
+        "Silný vietor trvajúci sedem nocí",
+        "Mohutný výkrik ničí mesto",
+        "Armáda pochodujúca so slonmi smerom k svätyni"
+      ],
+      "answer": "Armáda pochodujúca so slonmi smerom k svätyni"
+    },
+    "location": {
+      "label": "Kľúčový prvok",
+      "options": [
+        "Hlasitý výbuch z neba",
+        "Zem pohlcujúca obydlie",
+        "Vtáky v kŕdľoch hádžu kamene z vypálenej hliny",
+        "Povodeň vypustená na údolie",
+        "Prudký vietor zoslaný proti ľudu"
+      ],
+      "answer": "Vtáky v kŕdľoch hádžu kamene z vypálenej hliny"
+    },
+    "outcome": {
+      "label": "Výsledok",
+      "options": [
+        "Utopený pod povodňovou vodou",
+        "Pohltený zemou s pokladom",
+        "Zničený jediným mocným výkrikom",
+        "Pohľad ich premenil na kamenné stĺpy",
+        "Zostal ako zjedená slama"
+      ],
+      "answer": "Zostal ako zjedená slama"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

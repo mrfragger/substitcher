@@ -1,0 +1,61 @@
+{
+  "title": "L'Ospite Sconvolto dal Cielo",
+  "intro": "Stai seguendo un racconto coranico di un potente esercito che marciò con gli elefanti e subì un'improvvisa sconfitta dall'alto. La fiducia nella propria forza lasciò il posto a una lezione fondamentale, e l'esito divenne un segno di riflessione. Riesci a scoprire chi era questo gruppo?",
+  "clues": [
+    "Partimmo come una possente compagnia accompagnata da elefanti.",
+    "Abbiamo ordito un complotto, ma Allah ha fatto sì che il nostro complotto fallisse.",
+    "Dall'alto ci furono scagliati contro stormi di uccelli.",
+    "Siamo stati colpiti da pietre di argilla cotta lanciate da quegli uccelli.",
+    "Dopo l'aggressione, eravamo ridotti come paglia mangiata.",
+    "Gli uccelli in stormi ci bersagliarono con pietre di sijjil finché il nostro grande esercito non fu completamente annientato."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "I compagni della trincea",
+        "Il popolo di Thamud",
+        "Il popolo di 'Ad",
+        "I compagni dell'elefante",
+        "Il popolo di Tubba"
+      ],
+      "answer": "I compagni dell'elefante"
+    },
+    "trial": {
+      "label": "Prova/Evento",
+      "options": [
+        "Un fuoco acceso in una trincea per i credenti",
+        "Un'alluvione distrugge due giardini",
+        "Un vento violento durato sette notti",
+        "Un grido potente che distrugge una città",
+        "Un esercito in marcia con gli elefanti verso il santuario"
+      ],
+      "answer": "Un esercito in marcia con gli elefanti verso il santuario"
+    },
+    "location": {
+      "label": "Elemento chiave",
+      "options": [
+        "Un forte boato dal cielo",
+        "La terra che inghiotte un'abitazione",
+        "Uccelli in stormi che lanciano pietre di argilla cotta",
+        "Un'inondazione si è riversata in una valle",
+        "Un vento violento inviato contro un popolo"
+      ],
+      "answer": "Uccelli in stormi che lanciano pietre di argilla cotta"
+    },
+    "outcome": {
+      "label": "Risultato",
+      "options": [
+        "Annegati sotto le acque dell'alluvione",
+        "Inghiottito dalla terra con un tesoro",
+        "Distrutto da un singolo, potente grido",
+        "Trasformati in pilastri di pietra da uno sguardo",
+        "Lasciato come paglia mangiata"
+      ],
+      "answer": "Lasciato come paglia mangiata"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

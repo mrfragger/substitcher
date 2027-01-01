@@ -1,0 +1,61 @@
+{
+  "title": "Keessummeessituu Samii irraa Undone",
+  "intro": "Seenaa Qur’aana kan keessummeessituu humna guddaa qabu kan saree waliin hiriiree fi gubbaadhaa akka tasaa duubatti deebi’uu isa mudate hordofaa jirta. Cimina irratti ofitti amanamuun barumsa nama dinqisiisu tokkoof bakka kan kenne siʼa taʼu, buʼaan isaas mallattoo yaada namaaf taʼe. Gareen kun eenyu akka ture saaxiluu dandeessaa?",
+  "clues": [
+    "Kubbaaniyyaa jabaa saree waliin ta'uun kaane.",
+    "Shira baasne, Rabbiin shira keenya karaa irraa maqse.",
+    "Tuutni simbirrootaa gubbaadhaa nutti ergame.",
+    "Dhagaa suphee bishaanitti makame simbirroonni sun darbatame nu rukute.",
+    "Haleellaa booda akka qoree nyaatameetti hafne.",
+    "Simbirroonni tuuta ta’anii hamma keessummeessitoonni keenya guddaan guutummaatti diigamutti dhagaa sijjil nutti rukutan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ani Eenyu?",
+      "options": [
+        "Sahaabonni Boollaa",
+        "Ummata Thamud",
+        "Ummanni 'Ad",
+        "Sahaabonni Qeerroo",
+        "Ummata Tubbaa"
+      ],
+      "answer": "Sahaabonni Qeerroo"
+    },
+    "trial": {
+      "label": "Yaali/Taatee",
+      "options": [
+        "Ibiddi amantootaaf boolla keessatti boba'e",
+        "Lolaan iddoo biqiltuu lama barbadeesse",
+        "Qilleensi hamaan halkan torba turu",
+        "Iyya cimaa magaalaa tokko balleessu",
+        "Waraanni saree waliin gara bakka qulqulluutti hiriira jiru"
+      ],
+      "answer": "Waraanni saree waliin gara bakka qulqulluutti hiriira jiru"
+    },
+    "location": {
+      "label": "Qaama Ijoo",
+      "options": [
+        "Dhohinsa guddaa samii irraa dhufe",
+        "Lafti mana jireenyaa liqimsuu",
+        "Simbirroonni tuuta taʼanii dhagaa suphee bishaanitti makame darbatan",
+        "Lolaan gammoojjii tokko irratti gadhiifame",
+        "Qilleensi hamaa ummata tokko irratti erge"
+      ],
+      "answer": "Simbirroonni tuuta taʼanii dhagaa suphee bishaanitti makame darbatan"
+    },
+    "outcome": {
+      "label": "Bu'aa",
+      "options": [
+        "Bishaan lolaa jalatti liqimfame",
+        "Qabeenyaan lafaan liqimfame",
+        "Iyya cimaa tokkoon barbadaa'e",
+        "Ilaalcha tokkoon gara utubaa dhagaatti jijjiirame",
+        "Akka qoree nyaatameetti hafe"
+      ],
+      "answer": "Akka qoree nyaatameetti hafe"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Il supporto designato accanto al messaggero",
+  "intro": "Incontri una figura designata come sostegno accanto a un messaggero, inviato con un compagno presso un tiranno e lasciato in mezzo a un popolo che si volge verso un vitello fatto di ornamenti. Osserva i segni di avvertimento, moderazione e appello durante un'assenza e identifica questa persona in base al racconto coranico.",
+  "clues": [
+    "Mi fu concessa la misericordia verso mio fratello e fui fatto profeta per stare al loro fianco.",
+    "Mio fratello ha chiesto ad Allah di allargare il loro petto, di facilitare il loro compito, di sciogliere il nodo dalla loro lingua e di nominarmi ministro per condividere la missione.",
+    "Fui mandato con mio fratello dal faraone con segni inequivocabili, chiedendo la liberazione dei figli d'Israele.",
+    "Mentre mio fratello era assente per il periodo stabilito, io rimasi tra la gente e li avvertii quando presero il vitello come un dio.",
+    "Quando mio fratello tornò infuriato e mi afferrò per la testa e la barba, lo supplicai dicendo che la gente mi aveva sopraffatto e che temevo mi avrebbero quasi ucciso.",
+    "Dissi a mio fratello che non avevo disobbedito alle loro istruzioni, perché temevo una divisione tra i figli d'Israele, ed ero il ministro incaricato insieme a colui al quale era stato dato il Libro."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sono io?",
+      "options": [
+        "Profeta Yahya",
+        "Profeta Al-Yasa",
+        "Il profeta Ilia",
+        "Profeta Zakariya",
+        "Profeta Harun"
+      ],
+      "answer": "Profeta Harun"
+    },
+    "trial": {
+      "label": "Prova/Evento",
+      "options": [
+        "Rimanere fermi contro il culto del vitello durante l'assenza di un fratello",
+        "Invitando il popolo di Thamud ad adorare solo Allah.",
+        "Essere gettati in un fuoco appiccato da un tiranno",
+        "Essere inghiottito da un grande pesce dopo aver lasciato una città",
+        "Risuscitare i morti con il permesso di Allah"
+      ],
+      "answer": "Rimanere fermi contro il culto del vitello durante l'assenza di un fratello"
+    },
+    "location": {
+      "label": "Elemento chiave",
+      "options": [
+        "Il roveto ardente nella valle sacra",
+        "Il vitello fatto di ornamenti",
+        "L'arca che trasporta il bambino attraverso il fiume",
+        "La cammella inviata come segno",
+        "Il ventre del grande pesce"
+      ],
+      "answer": "Il vitello fatto di ornamenti"
+    },
+    "outcome": {
+      "label": "Risultato",
+      "options": [
+        "Condusse un popolo fuori dall'Egitto e ricevette la Torah",
+        "Annegato con un esercito che insegue un popolo in fuga",
+        "Trasformato in un esempio ammonitore per le generazioni future dopo aver negato i messaggeri",
+        "Inghiottita dalla terra con tesori sepolti",
+        "Gli fu conferita la profezia e fu nominato ministro accanto a un fratello"
+      ],
+      "answer": "Gli fu conferita la profezia e fu nominato ministro accanto a un fratello"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

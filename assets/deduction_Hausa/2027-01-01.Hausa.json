@@ -1,0 +1,61 @@
+{
+  "title": "Tallafin da aka Naɗa Kusa da Manzo",
+  "intro": "Ka haɗu da wani mutum da aka naɗa a matsayin mai taimako kusa da wani manzo, an aika shi tare da abokinsa ga azzalumi, aka bar shi a cikin mutanen da suka juya zuwa ga ɗan maraƙi da aka ƙera daga kayan ado. Ka bi alamun gargaɗi, kamewa, da roƙo a lokacin da ba ka nan, kuma ka gano wannan mutumin daga labarin Alƙur'ani.",
+  "clues": [
+    "An ba ni rahama ga ɗan'uwana kuma an naɗa ni annabi ya tsaya kusa da su.",
+    "Ɗan'uwana ya roƙi Allah ya faɗaɗa ƙirjinsa, ya sassauta masa aikinsu, ya sassauta masa kullin harshensa, sannan ya naɗa ni minista don in shiga cikin wannan aikin.",
+    "An aiko ni da ɗan'uwana zuwa ga Fir'auna da hujjoji bayyanannu, suna kira da a saki Bani Isra'ila.",
+    "Duk da cewa ɗan'uwana bai zo ba a lokacin da aka ƙayyade, na ci gaba da zama a cikin mutanen kuma na yi musu gargaɗi lokacin da suka ɗauki ɗan maraƙin a matsayin allah.",
+    "Lokacin da ɗan'uwana ya dawo cikin fushi ya kama ni da kai da gemu, na roƙi mutanen sun rinjaye ni kuma na ji tsoron za su kusan kashe ni.",
+    "Na gaya wa ɗan'uwana cewa ban yi biyayya ga umarninsu ba, domin ina jin tsoron rabuwar kai tsakanin Bani Isra'ila, kuma ni ne minista da aka naɗa tare da wanda aka ba ni Littafi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wanene Ni?",
+      "options": [
+        "Annabi Yahaya",
+        "Annabi Al-Yasa",
+        "Annabi Ilyas",
+        "Annabi Zakariyya",
+        "Annabi Haruna"
+      ],
+      "answer": "Annabi Haruna"
+    },
+    "trial": {
+      "label": "Gwaji/Taron",
+      "options": [
+        "Tsayuwa da tsayin daka kan bautar maraƙi a lokacin da ɗan'uwa ba ya nan",
+        "Kiran mutanen Samudawa zuwa ga bauta wa Allah Shi kaɗai",
+        "A jefa shi cikin wuta da azzalumin da ya kunna",
+        "Babban kifi ya haɗiye shi bayan ya bar birni",
+        "Tayar da matattu da izinin Allah"
+      ],
+      "answer": "Tsayuwa da tsayin daka kan bautar maraƙi a lokacin da ɗan'uwa ba ya nan"
+    },
+    "location": {
+      "label": "Babban Sinadari",
+      "options": [
+        "Dajin da ke ƙonewa a cikin kwarin tsarki",
+        "Ɗan maraƙin da aka yi da kayan ado",
+        "Jirgin da ke ɗauke da jariri a ketaren kogi",
+        "Raƙumin da aka aika a matsayin alama",
+        "Cikin babban kifi"
+      ],
+      "answer": "Ɗan maraƙin da aka yi da kayan ado"
+    },
+    "outcome": {
+      "label": "Sakamako",
+      "options": [
+        "Ya jagoranci mutane daga Masar kuma ya karɓi Attaura",
+        "An nutsar da shi cikin ruwa tare da sojoji suna bin mutanen da ke guduwa",
+        "Ya zama misali na gargaɗi ga tsararraki masu zuwa bayan sun ƙaryata manzanni",
+        "Ƙasa ta haɗiye ta da taskokin da aka binne",
+        "An ba da annabci kuma an naɗa shi minista tare da ɗan'uwa"
+      ],
+      "answer": "An ba da annabci kuma an naɗa shi minista tare da ɗan'uwa"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

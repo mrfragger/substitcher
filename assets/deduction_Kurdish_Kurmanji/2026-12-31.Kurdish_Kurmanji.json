@@ -1,0 +1,61 @@
+{
+  "title": "Host ji Ezman Veqetandî",
+  "intro": "Hûn çîrokeke Quranî ya komeke bihêz dişopînin ku bi fîlan re meşiya û ji nişka ve ji jor ve bi paşveçûnekê re rû bi rû ma. Baweriya bi hêzê cihê xwe da dersek balkêş, û encam bû nîşanek ji bo hizirkirinê. Hûn dikarin eşkere bikin ka ev kom kî bû?",
+  "clues": [
+    "Em wek komeke mezin bi fîlan re derketin rê.",
+    "Me komployek çêkir, lê Xwedê komploya me şaş kir.",
+    "Refên çûkan ji jor ve li dijî me hatin şandin.",
+    "Kevirên ji heriya pijyayî yên ku ji hêla wan çûkan ve hatin avêtin, li me ketin.",
+    "Piştî êrîşê, em wekî kayê xwarî man.",
+    "Çûkan bi keriyên xwe kevirên sicjilê li me dixistin heta ku mêvandarê me yê mezin bi tevahî winda bû."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ez kî me?",
+      "options": [
+        "Hevalên Xendekê",
+        "Gelê Semûdê",
+        "Gelê Adê",
+        "Hevalên Fîl",
+        "Gelê Tubbayê"
+      ],
+      "answer": "Hevalên Fîl"
+    },
+    "trial": {
+      "label": "Ceribandin/Bûyer",
+      "options": [
+        "Agir di xendekekê de ji bo bawermendan hate vêxistin",
+        "Lehiyê du baxçeyan wêran kir",
+        "Bayekî tund ku heft şevan dom kir",
+        "Qîrînek bi hêz bajarekî wêran dike",
+        "Artêşek bi fîlan re ber bi perestgehê ve dimeşe"
+      ],
+      "answer": "Artêşek bi fîlan re ber bi perestgehê ve dimeşe"
+    },
+    "location": {
+      "label": "Hêmana Sereke",
+      "options": [
+        "Dengê teqînek bihêz ji asîman",
+        "Erd xanîyekî dadiqurtîne",
+        "Çûk di keriyan de kevirên ji axa pijyayî diavêjin",
+        "Lehiyek li ser geliyekî hat berdan",
+        "Bayekî tund li dijî xelkê tê şandin"
+      ],
+      "answer": "Çûk di keriyan de kevirên ji axa pijyayî diavêjin"
+    },
+    "outcome": {
+      "label": "Netîce",
+      "options": [
+        "Di bin avên lehiyê de xeniqîn",
+        "Bi gencîneyekê ji aliyê erdê ve hat daqurtandin",
+        "Bi qîrînek yekane ya bihêz hate wêrankirin",
+        "Bi nihêrînekê veguherî stûnên kevirî",
+        "Mîna kayê xwarî maye"
+      ],
+      "answer": "Mîna kayê xwarî maye"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

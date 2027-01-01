@@ -1,0 +1,61 @@
+{
+  "title": "Moamoheli o Hloekisitsoe ho tsoa Leholimong",
+  "intro": "U ntse u latela tlaleho ea Quran ea lebotho le matla le ileng la tsamaea le litlou 'me la tobana le ho fetoha ka tšohanyetso ho tsoa holimo. Tšepo ea matla e ile ea nkeloa sebaka ke thuto e makatsang, 'me sephetho ea e-ba pontšo ea ho nahana. Na u ka sibolla hore na sehlopha sena ke bo-mang?",
+  "clues": [
+    "Re ile ra tloha re le sehlopha se seholo se tsamaeang le litlou.",
+    "Re ile ra rera morero, 'me Allah a etsa hore morero oa rona o khelohe.",
+    "Mehlape ea linonyana e rometsoe khahlanong le rona e tsoa holimo.",
+    "Re ile ra otloa ke majoe a letsopa le besitsoeng a lahleloang ke linonyana tseo.",
+    "Kamora tlhaselo, re ile ra sala re le jwalo ka jwang bo jewang.",
+    "Linonyana ka mehlape li ile tsa re betsa ka majoe a sijjil ho fihlela lebotho la rona le leholo le timetsoa ka ho feletseng."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke mang?",
+      "options": [
+        "Metsoalle ea Foromo",
+        "Batho ba Thamud",
+        "Batho ba 'Ad",
+        "Metsoalle ea Tlou",
+        "Batho ba Tubba"
+      ],
+      "answer": "Metsoalle ea Tlou"
+    },
+    "trial": {
+      "label": "Nyeoe/Ketsahalo",
+      "options": [
+        "Mollo o ile oa tuka ka har'a foro bakeng sa balumeli",
+        "Moroallo o senya lirapa tse peli",
+        "Moea o matla o nkileng masiu a supileng",
+        "Mohoo o matla o timetsang motse",
+        "Lebotho le tsamaeang le litlou ho ea sebakeng se halalelang"
+      ],
+      "answer": "Lebotho le tsamaeang le litlou ho ea sebakeng se halalelang"
+    },
+    "location": {
+      "label": "Karolo ea Bohlokoa",
+      "options": [
+        "Ho phatloha ho hoholo ho tswang lehodimong",
+        "Lefatše le metsa ntlo",
+        "Linonyana ka har'a mehlape li lahlela majoe a letsopa le besitsoeng",
+        "Moroallo o lokollotsoeng phuleng",
+        "Moea o matla o rometsoeng khahlanong le sechaba"
+      ],
+      "answer": "Linonyana ka har'a mehlape li lahlela majoe a letsopa le besitsoeng"
+    },
+    "outcome": {
+      "label": "Sephetho",
+      "options": [
+        "Ho khangoa ke metsi a moroallo",
+        "E metsoa ke lefats'e ka letlotlo",
+        "E sentsoe ke mohoo o le mong o matla",
+        "A retelehela ho ba litšiea tsa majoe ka ho mo sheba",
+        "Se siiloe joalo ka joang bo jeoang"
+      ],
+      "answer": "Se siiloe joalo ka joang bo jeoang"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

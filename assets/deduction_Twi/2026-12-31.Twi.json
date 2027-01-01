@@ -1,0 +1,61 @@
+{
+  "title": "Host no Undone fi Wim",
+  "intro": "Worehwehwɛ Kur’aan kyerɛwtohɔ bi a ɛfa asraafo dɔm a wɔwɔ tumi a wɔne asono nantew na wohyiaa nsakrae mpofirim fi soro ho. Ahotoso a wɔwɔ wɔ ahoɔden mu no maa asuade a ɛyɛ nwonwa nyaa kwan, na nea efii mu bae no bɛyɛɛ sɛnkyerɛnne a ɛkyerɛ sɛ wosusuw nneɛma ho. So wubetumi ahu onii ko a na saa kuw yi yɛ?",
+  "clues": [
+    "Yesiim sɛ kuw a wɔyɛ den a asono ka wɔn ho.",
+    "Yɛbɔɔ pɔw, na Allah maa yɛn pɔw no yerae.",
+    "Wɔsomaa nnomaa akuwakuw fii soro ko tiaa yɛn.",
+    "Abo a wɔde dɔte a wɔato a saa nnomaa no tow no bɔɔ yɛn.",
+    "Wɔ ntua no akyi no, wogyaw yɛn te sɛ sare a wɔadi.",
+    "Nnomaa a wɔyɛ nguankuw de sijjil abo tow yɛn kosii sɛ yɛn dɔm kɛse no fii hɔ koraa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Meyɛ Henanom?",
+      "options": [
+        "Ahokafoɔ a Wɔwɔ Trench no mu",
+        "Nnipa a wɔwɔ Thamud",
+        "Nkurɔfo a wɔwɔ ‘Ad",
+        "Asono Ahokafoɔ",
+        "Nnipa a Wɔte Tubba"
+      ],
+      "answer": "Asono Ahokafoɔ"
+    },
+    "trial": {
+      "label": "Sɔhwɛ/Asɛm a esii",
+      "options": [
+        "Ogya sɔree wɔ amena bi mu maa agyidifo",
+        "Nsuyiri a ɛresɛe turo abien",
+        "Mframa a ano yɛ den a ɛbɔe anadwo ason",
+        "Nteɛteɛm a ano yɛ den a ɛresɛe kurow bi",
+        "Asraafo dɔm bi a wɔne asono retu kwan akɔ kronkronbea hɔ"
+      ],
+      "answer": "Asraafo dɔm bi a wɔne asono retu kwan akɔ kronkronbea hɔ"
+    },
+    "location": {
+      "label": "Ade Titiriw",
+      "options": [
+        "Ɔpae a ano yɛ den a efi soro",
+        "Asase a ɛremene atrae bi",
+        "Nnomaa a wɔyɛ nguankuw a wɔtow dɔte a wɔatow abo",
+        "Nsuyiri bi a wogyaee wɔ bon bi so",
+        "Mframa a ano yɛ den de baa nkurɔfo bi so"
+      ],
+      "answer": "Nnomaa a wɔyɛ nguankuw a wɔtow dɔte a wɔatow abo"
+    },
+    "outcome": {
+      "label": "Nsunsuansoɔ",
+      "options": [
+        "Wɔmenee wɔ nsuyiri nsu ase",
+        "Asase de ademude amene no",
+        "Wɔsɛee no denam nteɛm a ano yɛ den biako so",
+        "Wɔnam ani a wɔde hwɛɛ so danee abo adum",
+        "Wogyaw no te sɛ sare a wɔadi"
+      ],
+      "answer": "Wogyaw no te sɛ sare a wɔadi"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

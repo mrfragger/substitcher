@@ -1,0 +1,61 @@
+{
+  "title": "Sõnumitooja kõrvale määratud tugi",
+  "intro": "Sa kohtad inimest, kes on määratud sõnumitooja kõrvale toetajaks, saadetud koos kaaslasega türanni juurde ja jäetud rahva sekka, kes pöördub ehetest meisterdatud vasika poole. Jälgi hoiatus-, ohjeldamis- ja üleskutsesilte eemaloleku ajal ning tuvasta see isik Koraani jutustusest.",
+  "clues": [
+    "Mind kingiti halastuseks oma vennale ja mind tehti prohvetiks, kes seisab nende kõrval.",
+    "Mu vend palus Allahil oma rinda avardada, nende ülesannet kergendada, keelelt sõlme lahti teha ja mind teenijaks missioonis osalema määrata.",
+    "Mind saadeti koos vennaga vaarao juurde selgete märkidega, nõudes Iisraeli laste vabastamist.",
+    "Samal ajal kui mu vend oli määratud ajal ära, jäin mina rahva sekka ja hoiatasin neid, kui nad vasikat jumalaks pidasid.",
+    "Kui mu vend vihaselt tagasi tuli ja mult peast ja habemest haaras, palusin ma, et inimesed olid mu üle võimust võtnud ja kartsin, et nad peaaegu tapavad mu.",
+    "Ma ütlesin oma vennale, et ma ei olnud nende juhiseid eiranud, sest kartsin Iisraeli laste seas lõhenemist ja et mina olin see minister, kes oli määratud ametisse selle kõrval, kellele oli antud Raamat."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Prohvet Jahja",
+        "Prohvet Al-Yasa",
+        "Prohvet Ilja",
+        "Prohvet Zakariya",
+        "Prohvet Harun"
+      ],
+      "answer": "Prohvet Harun"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Venna äraolekul vasikakummardamise vastu kindlalt seismine",
+        "Thamudi rahva üleskutse kummardada ainult Allahi",
+        "Türanni süüdatud tulle visatud",
+        "Pärast linnast lahkumist suure kala alla neelamine",
+        "Surnute ülesäratamine Allahi loal"
+      ],
+      "answer": "Venna äraolekul vasikakummardamise vastu kindlalt seismine"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Põlev põõsas pühas orus",
+        "Ehted vasikas",
+        "Laev kannab imikut üle jõe",
+        "Märgina saadetud emane kaamel",
+        "Suure kala kõht"
+      ],
+      "answer": "Ehted vasikas"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Juhtis rahva Egiptusest välja ja sai Toora",
+        "Uppus koos põgenevat rahvast jälitava armeega",
+        "Muutus hoiatavaks eeskujuks hilisematele põlvkondadele pärast sõnumitoojate eitamist",
+        "Maa alla neelatud koos maetud aaretega",
+        "Saanud prohvetiameti ja määranud venna kõrvale vaimulikuks"
+      ],
+      "answer": "Saanud prohvetiameti ja määranud venna kõrvale vaimulikuks"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

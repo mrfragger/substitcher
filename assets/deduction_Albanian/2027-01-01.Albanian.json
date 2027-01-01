@@ -1,0 +1,61 @@
+{
+  "title": "Mbështetja e Caktuar Pranë të Dërguarit",
+  "intro": "Hasni një figurë të caktuar si mbështetëse pranë një të dërguari, të dërguar me një shoqërues te një tiran dhe të lënë midis një populli që i drejtohet një viçi të punuar me stoli. Ndiqni shenjat e paralajmërimit, përmbajtjes dhe apelit gjatë një mungese dhe identifikojeni këtë person nga rrëfimi kuranor.",
+  "clues": [
+    "Mua më është dhënë si mëshirë vëllait tim dhe kam bërë një profet që të qëndrojë pranë tyre.",
+    "Vëllai im i kërkoi Allahut t’ua zgjeronte gjoksin, t’ua lehtësonte detyrën, t’ua zgjidhte nyjën nga gjuha dhe të më caktonte mua si ndihmës për të marrë pjesë në mision.",
+    "Unë u dërgova me vëllain tim te Faraoni me shenja të qarta, duke kërkuar lirimin e Bijve të Izraelit.",
+    "Ndërsa vëllai im mungonte për kohën e caktuar, unë qëndrova midis njerëzve dhe i paralajmërova kur e morën viçin si zot.",
+    "Kur vëllai im u kthye i zemëruar dhe më kapi për koke dhe mjekër, u luta se njerëzit më kishin mposhtur dhe kisha frikë se gati do të më vrisnin.",
+    "I thashë vëllait tim se nuk e kisha shkelur urdhrin e tyre, sepse kisha frikë nga përçarja midis Bijve të Izraelit, dhe unë isha ndihmësi i emëruar përkrah atij që i ishte dhënë Libri."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kush jam unë?",
+      "options": [
+        "Profeti Jahja",
+        "Profeti Al-Jasa",
+        "Profeti Ilyas",
+        "Profeti Zekerija",
+        "Profeti Harun"
+      ],
+      "answer": "Profeti Harun"
+    },
+    "trial": {
+      "label": "Provë/Ngjarje",
+      "options": [
+        "Të qëndrosh i vendosur kundër adhurimit të viçit gjatë mungesës së një vëllai",
+        "Thirrja e popullit të Themudit për të adhuruar vetëm Allahun",
+        "Të hidhesh në një zjarr të ndezur nga një tiran",
+        "Të gëlltitet nga një peshk i madh pasi largohesh nga një qytet",
+        "Ringjallja e të vdekurve me lejen e Allahut"
+      ],
+      "answer": "Të qëndrosh i vendosur kundër adhurimit të viçit gjatë mungesës së një vëllai"
+    },
+    "location": {
+      "label": "Elementi kyç",
+      "options": [
+        "Shkurre që digjet në luginën e shenjtë",
+        "Viçi i bërë nga zbukurime",
+        "Arka që mbante foshnjën përtej lumit",
+        "Deveja e dërguar si shenjë",
+        "Barku i peshkut të madh"
+      ],
+      "answer": "Viçi i bërë nga zbukurime"
+    },
+    "outcome": {
+      "label": "Rezultati",
+      "options": [
+        "I nxori një popull nga Egjipti dhe mori Torën",
+        "U mbyta me një ushtri që ndiqte një popull që ikte",
+        "U shndërrua në një shembull paralajmërues për brezat e mëvonshëm pasi mohoi të dërguarit",
+        "I gëlltitur nga toka me thesare të varrosura",
+        "Iu dha profetësia dhe u emërua ministër pranë një vëllai"
+      ],
+      "answer": "Iu dha profetësia dhe u emërua ministër pranë një vëllai"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

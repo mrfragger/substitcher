@@ -1,0 +1,61 @@
+{
+  "title": "Jaio aurretik egindako zina",
+  "intro": "Jaiotza bat iritsi aurretik, zerbitzu dedikatuaren itxaropenarekin promesa solemne bat egiten da. Babeserako otoitz bat eskaintzen da, izen bat aukeratzen da eta ondorengoarentzat Alagan konfiantza jartzen da. Jarraitu bototik konfiantzarainoko seinaleak eta aurkitu kontakizun honen atzean dagoen identitatea.",
+  "clues": [
+    "Nire sabelean nuenari buruzko botoa egin nion Alahi, deboziozko zerbitzurako sagaratua.",
+    "Emakume bat erditu nuen, eta Allahk hobekien zekien zer erditu nuen.",
+    "Jaioberriari Maryam izena jarri nion.",
+    "Jaioberriarentzat eta Satanas baztertuaren ondorengoentzat babesa bilatu nuen Alagan.",
+    "Ala-k jaioberria ongi etorriz onartu zuen eta hazkundea modu onean eragin zuen.",
+    "Ala-k jaioberria Zakariyari eman zion, eta honek jaioberriarekin hornidura aurkitu zuen ganbera sakratuan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nor naiz ni?",
+      "options": [
+        "Mariam, Isaren ama",
+        "Lut profetaren emaztea",
+        "Musaren ama.",
+        "Imranen emaztea.",
+        "Faraoiaren emaztea."
+      ],
+      "answer": "Imranen emaztea."
+    },
+    "trial": {
+      "label": "Proba/Ekitaldia",
+      "options": [
+        "Su fresko eta baketsu bihurtu zen sutara botata",
+        "Jaio gabeko haurrari zerbitzu dedikatura zin eginez",
+        "Itsaso zatitu bat zeharkatuz segurtasunera",
+        "Suge bihurtu zen makila altxatuz",
+        "Arrain handi batek irentsi izana"
+      ],
+      "answer": "Jaio gabeko haurrari zerbitzu dedikatura zin eginez"
+    },
+    "location": {
+      "label": "Elementu nagusia",
+      "options": [
+        "Suge bihurtutako makila",
+        "Gamelu eme bat seinale gisa bidalia",
+        "Saski bat ibaira botata",
+        "Umetokian dagoen haurra.",
+        "Lur lehorrean eraikitako arka bat"
+      ],
+      "answer": "Umetokian dagoen haurra."
+    },
+    "outcome": {
+      "label": "Emaitza",
+      "options": [
+        "Tirano batekin eta armada batekin itota",
+        "Ala-k onarpen onez onartua",
+        "Itsasoaren zehar segurtasunera eraman zuten",
+        "Eztanda handi batek suntsitu zuen",
+        "Arrain batek irentsi eta gero kostaldera bota"
+      ],
+      "answer": "Ala-k onarpen onez onartua"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

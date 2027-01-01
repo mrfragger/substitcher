@@ -1,0 +1,61 @@
+{
+  "title": "The Support Appointed Beside the Messenger",
+  "intro": "You encounter a figure appointed as support beside a messenger, sent with a companion to a tyrant, and left among a people who turn toward a calf fashioned from ornaments. Follow the signs of warning, restraint, and appeal during an absence, and identify this person from the Quranic account.",
+  "clues": [
+    "I was granted as a mercy to my brother and made a prophet to stand beside them.",
+    "My brother asked Allah to expand their chest, ease their task, loosen the knot from their tongue, and appoint me as a minister to share in the mission.",
+    "I was sent with my brother to Pharaoh with clear signs, calling for release of the Children of Israel.",
+    "While my brother was absent for the appointed time, I remained among the people and warned them when they took the calf as a god.",
+    "When my brother returned angry and seized me by the head and beard, I pleaded that the people had overpowered me and I feared they would nearly kill me.",
+    "I told my brother that I had not disobeyed their instruction, for I feared division among the Children of Israel, and I was the minister appointed alongside the one given the Book."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Who Am I?",
+      "options": [
+        "Prophet Yahya",
+        "Prophet Al-Yasa",
+        "Prophet Ilyas",
+        "Prophet Zakariya",
+        "Prophet Harun"
+      ],
+      "answer": "Prophet Harun"
+    },
+    "trial": {
+      "label": "Trial/Event",
+      "options": [
+        "Standing firm against calf worship during a brother's absence",
+        "Calling the people of Thamud to worship Allah alone",
+        "Being thrown into a fire kindled by a tyrant",
+        "Being swallowed by a great fish after leaving a city",
+        "Raising the dead by Allah's leave"
+      ],
+      "answer": "Standing firm against calf worship during a brother's absence"
+    },
+    "location": {
+      "label": "Key Element",
+      "options": [
+        "The burning bush in the sacred valley",
+        "The calf made from ornaments",
+        "The ark carrying the infant across the river",
+        "The she-camel sent as a sign",
+        "The belly of the great fish"
+      ],
+      "answer": "The calf made from ornaments"
+    },
+    "outcome": {
+      "label": "Outcome",
+      "options": [
+        "Led a people out of Egypt and received the Torah",
+        "Drowned with an army pursuing a fleeing people",
+        "Turned into a warning example for later generations after denying messengers",
+        "Swallowed by the earth with buried treasures",
+        "Granted prophethood and appointed minister beside a brother"
+      ],
+      "answer": "Granted prophethood and appointed minister beside a brother"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

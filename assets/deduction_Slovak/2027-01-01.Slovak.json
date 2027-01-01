@@ -1,0 +1,61 @@
+{
+  "title": "Podpora ustanovená vedľa posla",
+  "intro": "Stretnete postavu určenú ako opora po boku posla, vyslanú so spoločníkom k tyranovi a ponechanú medzi ľuďmi, ktorí sa obracajú k teľaťu vyrobenému z ozdôb. Počas neprítomnosti sledujte varovné znamenia, zdržanlivosť a prosbu a identifikujte túto osobu z koránskeho záznamu.",
+  "clues": [
+    "Bol som preukázaný ako milosrdenstvo môjmu bratovi a ustanovený som za proroka, aby stál po ich boku.",
+    "Môj brat prosil Alaha, aby im rozšíril hruď, uľahčil im úlohu, uvoľnil uzol na jazyku a ustanovil ma za ministra, ktorý sa bude podieľať na misii.",
+    "Bol som poslaný s mojím bratom k faraónovi s jasnými znameniami, volajúcimi po prepustení detí Izraela.",
+    "Kým môj brat nebol v určenom čase prítomný, ja som zostal medzi ľuďmi a varoval som ich, keď si teľa prijali za boha.",
+    "Keď sa môj brat nahnevaný vrátil a chytil ma za hlavu a bradu, ja som sa vyhováral, že ma tí ľudia premohli a bál som sa, že ma takmer zabijú.",
+    "Povedal som bratovi, že som neposlúchol ich pokyny, pretože som sa obával rozdelenia medzi deťmi Izraela a bol som ministrom ustanoveným po boku toho, komu bola daná Kniha."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kto som?",
+      "options": [
+        "Prorok Jahja",
+        "Prorok Al-Yasa",
+        "Prorok Iljas",
+        "Prorok Zakariya",
+        "Prorok Harun"
+      ],
+      "answer": "Prorok Harun"
+    },
+    "trial": {
+      "label": "Skúšobná verzia/udalosť",
+      "options": [
+        "Pevný odpor k uctievaniu teľaťa počas neprítomnosti brata",
+        "Výzva obyvateľom Thamudu, aby uctievali iba Alaha",
+        "Byť hodený do ohňa zapáleného tyranom",
+        "Byť prehltnutý veľkou rybou po opustení mesta",
+        "Vzkriesenie mŕtvych s Alahovým dovolením"
+      ],
+      "answer": "Pevný odpor k uctievaniu teľaťa počas neprítomnosti brata"
+    },
+    "location": {
+      "label": "Kľúčový prvok",
+      "options": [
+        "Horiaci ker v posvätnom údolí",
+        "Teľa vyrobené z ozdôb",
+        "Archa nesúca dieťa cez rieku",
+        "Ťava poslaná ako znamenie",
+        "Brucho veľkej ryby"
+      ],
+      "answer": "Teľa vyrobené z ozdôb"
+    },
+    "outcome": {
+      "label": "Výsledok",
+      "options": [
+        "Vyviedol ľud z Egypta a prijal Tóru",
+        "Utopený s armádou prenasledujúcou utekajúcich ľudí",
+        "Po odmietnutí poslov sa stal varovným príkladom pre neskoršie generácie",
+        "Pohltený zemou s pochovanými pokladmi",
+        "Udelené proroctvo a ustanovený za duchovného po boku brata"
+      ],
+      "answer": "Udelené proroctvo a ustanovený za duchovného po boku brata"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

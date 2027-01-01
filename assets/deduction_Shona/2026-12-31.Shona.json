@@ -1,0 +1,61 @@
+{
+  "title": "Muiti weHondo Abviswa Kubva Kudenga",
+  "intro": "Uri kutevera nyaya yeQuran yehondo ine simba yakafamba nenzou ikasangana nekudzokera shure kamwe kamwe kubva kumusoro. Kuvimba nesimba kwakatsiva chidzidzo chinoshamisa, uye mhedzisiro yacho yakava chiratidzo chekufungisisa. Unogona here kuziva kuti boka iri raiva ani?",
+  "clues": [
+    "Takatanga rwendo rwedu sechikwata chine simba pamwe chete nenzou.",
+    "Takaronga zano, uye Allah akaita kuti zano redu rirasike.",
+    "Mapoka eshiri akatumirwa kuzotirwisa kubva kumusoro.",
+    "Takarohwa nematombo evhu rakabikwa akakandwa neshiri idzodzo.",
+    "Mushure mekurwiswa, takasiyiwa sehuswa hwakadyiwa.",
+    "Shiri dzaiva mumapoka dzakatipotsera nematombo eSijjil kusvika hondo yedu huru yaparadzwa zvachose."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndini ani?",
+      "options": [
+        "Shamwari dzeMugero",
+        "Vanhu veThamud",
+        "Vanhu ve'Ad",
+        "Shamwari dzeNzou",
+        "Vanhu veTubba"
+      ],
+      "answer": "Shamwari dzeNzou"
+    },
+    "trial": {
+      "label": "Kutongwa/Chiitiko",
+      "options": [
+        "Moto wakabatidzwa mugoronga revatendi",
+        "Mafashamo akaparadza minda miviri",
+        "Mhepo ine simba yakatora husiku hunomwe",
+        "Kudanidzira kukuru kuri kuparadza guta",
+        "Uto riri kufamba nenzou richienda kunzvimbo tsvene"
+      ],
+      "answer": "Uto riri kufamba nenzou richienda kunzvimbo tsvene"
+    },
+    "location": {
+      "label": "Chinhu Chinokosha",
+      "options": [
+        "Kurira kukuru kubva kudenga",
+        "Nyika ichimedza imba",
+        "Shiri dziri mumapoka dzichikanda matombo evhu rakabikwa",
+        "Mafashamo akaburitswa pamupata",
+        "Mhepo ine simba yakatumirwa kurudzi"
+      ],
+      "answer": "Shiri dziri mumapoka dzichikanda matombo evhu rakabikwa"
+    },
+    "outcome": {
+      "label": "Mhedzisiro",
+      "options": [
+        "Kunyura pasi pemvura yemafashamo",
+        "Yakamedzwa nenyika nepfuma",
+        "Akaparadzwa nekudanidzira kukuru kamwe chete",
+        "Akatendeukira kumbiru dzematombo nekutarisa",
+        "Kusiyiwa sehuswa hwakadyiwa"
+      ],
+      "answer": "Kusiyiwa sehuswa hwakadyiwa"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

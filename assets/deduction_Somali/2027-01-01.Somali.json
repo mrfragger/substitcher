@@ -1,0 +1,61 @@
+{
+  "title": "Taageerada loo magacaabay dhinaca Rasuulka",
+  "intro": "Waxaad la kulantaa qof loo magacaabay taageero dhinaciisa rasuul, oo lala diray saaxiib kaligiis ah, oo aad ka dhex tagto dad u jeesta dibi laga sameeyay qurxin. Raac calaamadaha digniinta, xakamaynta, iyo rafcaanka inta aad maqan tahay, oo qofkan ka soo saar sheekada Qur'aanka.",
+  "clues": [
+    "Waxaa la ii siiyay naxariis walaalkay, waxaana la ii dhigay nebi agtooda istaaga.",
+    "Walaalkay wuxuu Alle ka baryay inuu laabtooda ballaariyo, hawshooda fududeeyo, carrabkooda ka furo guntimaha, oo uu ii magacaabo wasiir aan ka qayb qaato hawsha.",
+    "Waxaa aniga iyo walaalkay lay soo diray Fircoon anigoo wata calaamado cadcad, oo ku baaqaya in la sii daayo reer binu Israa'iil.",
+    "Intii walaalkay uu maqnaa waqtigii loogu talagalay, waxaan ku sii jiray dadka dhexdooda oo waan uga digay markii ay dibigii u qaateen ilaah ahaan.",
+    "Markii walaalkay uu soo laabtay isagoo xanaaqsan oo madaxa iyo gadhka iga qabtay, waxaan ku adkaystay in dadku ay iga awood badnaayeen oo aan ka baqay inay i dilaan.",
+    "Waxaan walaalkay u sheegay inaanan ka hor imaan tilmaamahooda, waayo waxaan ka baqay kala qaybsanaanta reer binu Israa'iil, waxaana ahaa wasiirka la magacaabay iyadoo lala socdo kan la siiyay Kitaabka."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Nabi Yaxya",
+        "Nabi Al-Yasa",
+        "Nabi Ilyaas",
+        "Nabi Zakariya",
+        "Nabi Haaruun"
+      ],
+      "answer": "Nabi Haaruun"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "Ka soo horjeedka cibaadada weysha inta uu maqan yahay walaalkii",
+        "Baaq u diraya reer Thamuud inay caabudaan Alle kaligiis",
+        "In lagu tuuro dab uu shiday kaligii-taliye",
+        "Kalluun weyn oo liqay ka dib markii uu ka tagay magaalo",
+        "Soo nooleynta meydadka idanka Alle."
+      ],
+      "answer": "Ka soo horjeedka cibaadada weysha inta uu maqan yahay walaalkii"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Geedka gubanaya ee dooxada barakeysan",
+        "Kubka laga sameeyay qurxinta",
+        "Doontii ilmaha siday oo ka gudubtay webiga",
+        "Hashii ayaa calaamad ahaan loo diray",
+        "Caloosha kalluunka weyn"
+      ],
+      "answer": "Kubka laga sameeyay qurxinta"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Dad ayuu Masar ka soo saaray oo Tawreed ayuu qaatay",
+        "Iyadoo ciidan uu ku qarqiyay dad cararaya",
+        "Waxay isu beddeshay tusaale digniin ah jiilalka dambe ka dib markii ay beeniyeen rasuulladii",
+        "Dhulku wuxuu liqay khasnado aasnaa",
+        "Nabinnimo la siiyay iyo wasiir loo magacaabay oo ay weheliyaan walaal"
+      ],
+      "answer": "Nabinnimo la siiyay iyo wasiir loo magacaabay oo ay weheliyaan walaal"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

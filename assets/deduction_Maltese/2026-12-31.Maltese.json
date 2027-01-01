@@ -1,0 +1,61 @@
+{
+  "title": "L-Ospitanti Maħlula mis-Sema",
+  "intro": "Qed tittraċċa rakkont Koraniku ta’ armata qawwija li mxiet bl-iljunfanti u ffaċċjat treġġigħ lura f’daqqa minn fuq. Il-fiduċja fis-saħħa tat lok għal lezzjoni impressjonanti, u r-riżultat sar sinjal għal riflessjoni. Tista’ tiskopri min kien dan il-grupp?",
+  "clues": [
+    "Tlaqna bħala kumpanija qawwija akkumpanjati minn iljunfanti.",
+    "Ħloqna pjan, u Alla żvija l-pjan tagħna.",
+    "Merħliet ta’ għasafar intbagħtu kontrina minn fuq.",
+    "Laqtuna ġebel tat-tafal moħmi li tefgħu dawk l-għasafar.",
+    "Wara l-assalt, bqajna bħal tiben mitluf.",
+    "L-għasafar fi qtajjiet tefgħuna bil-ġebel tas-sijjil sakemm l-armata kbira tagħna ġiet meqruda għalkollox."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "Il-Kumpanji tat-Trinka",
+        "Il-Poplu ta’ Thamud",
+        "In-Nies ta' 'Ad",
+        "Il-Kumpanji tal-Iljunfant",
+        "In-Nies ta' Tubba"
+      ],
+      "answer": "Il-Kumpanji tal-Iljunfant"
+    },
+    "trial": {
+      "label": "Prova/Avveniment",
+      "options": [
+        "Nar imqanqal f’trinka għall-fidili",
+        "Għargħar qed jeqred żewġ ġonna",
+        "Riħ qawwi li dam sebat iljieli",
+        "Għajta qawwija teqred belt",
+        "Armata timmarċja bl-iljunfanti lejn is-santwarju"
+      ],
+      "answer": "Armata timmarċja bl-iljunfanti lejn is-santwarju"
+    },
+    "location": {
+      "label": "Element Ewlieni",
+      "options": [
+        "Ħoss qawwi mis-sema",
+        "L-art tibla’ dar",
+        "Għasafar fi qtajja’ jitfgħu ġebel tat-tafal moħmi",
+        "Għargħar rilaxxat fuq wied",
+        "Riħ qawwi mibgħut kontra poplu"
+      ],
+      "answer": "Għasafar fi qtajja’ jitfgħu ġebel tat-tafal moħmi"
+    },
+    "outcome": {
+      "label": "Riżultat",
+      "options": [
+        "Għerqet taħt l-ilmijiet tal-għargħar",
+        "Mibela’ mill-art b’teżor",
+        "Meqrud minn għajta waħda qawwija",
+        "Maqluba f'pilastri tal-ġebel minn ħarsa",
+        "Xellug bħal tiben mittiekel"
+      ],
+      "answer": "Xellug bħal tiben mittiekel"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "O apoio designado xunto ao mensaxeiro",
+  "intro": "Atópaste cunha figura designada como apoio xunto a un mensaxeiro, enviada cun compañeiro a un tirano e deixada entre un pobo que se volve cara a un becerro feito con adornos. Segue os sinais de advertencia, moderación e apelación durante unha ausencia e identifica a esta persoa no relato coránico.",
+  "clues": [
+    "Fun concedido como unha misericordia para o meu irmán e convertínme nun profeta para estar ao seu carón.",
+    "Meu irmán pediulle a Alá que lles abrise o peito, lles facilitase a tarefa, lles soltase o nó da lingua e me nomease ministro para compartir a misión.",
+    "Fun enviado co meu irmán ao Faraón con sinais claros, pedindo a liberación dos fillos de Israel.",
+    "Mentres o meu irmán estivo ausente durante o tempo sinalado, eu permanecín entre a xente e aviseinos cando tomaron o becerro por un deus.",
+    "Cando meu irmán volveu enfadado e me agarrou pola cabeza e pola barba, aleguei que a xente me dominara e temía que case me matasen.",
+    "Díxenlle ao meu irmán que non desobedecera as súas instrucións, porque temía a división entre os fillos de Israel, e eu era o ministro nomeado xunto con aquel ao que lle deron o Libro."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quen son eu?",
+      "options": [
+        "Profeta Yahya",
+        "Profeta Al-Yasa",
+        "Profeta Ilyas",
+        "Profeta Zacarias",
+        "Profeta Harún"
+      ],
+      "answer": "Profeta Harún"
+    },
+    "trial": {
+      "label": "Proba/Evento",
+      "options": [
+        "Manterse firme contra a adoración do becerro durante a ausencia dun irmán",
+        "Chamando á xente de Thamud a adorar só a Alá",
+        "Ser lanzado a un lume aceso por un tirano",
+        "Ser tragado por un gran peixe despois de saír dunha cidade",
+        "Resucitando os mortos coa licenza de Alá"
+      ],
+      "answer": "Manterse firme contra a adoración do becerro durante a ausencia dun irmán"
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "A sarza ardente no val sagrado",
+        "O becerro feito con adornos",
+        "A arca que leva o neno a través do río",
+        "A cameloa enviada como sinal",
+        "A barriga do gran peixe"
+      ],
+      "answer": "O becerro feito con adornos"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Guiou un pobo fóra de Exipto e recibiu a Torá",
+        "Afogado cun exército que persegue a un pobo que fuxe",
+        "Converteuse nun exemplo de advertencia para as xeracións posteriores despois de negar os mensaxeiros",
+        "Tragado pola terra con tesouros soterrados",
+        "Concedéuselle a profecía e nomeado ministro xunto a un irmán"
+      ],
+      "answer": "Concedéuselle a profecía e nomeado ministro xunto a un irmán"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

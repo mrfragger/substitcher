@@ -1,0 +1,61 @@
+{
+  "title": "An Tacaíocht atá Ceaptha in aice leis an Teachtaire",
+  "intro": "Casann tú ar dhuine atá ceaptha mar thacaíocht in aice le teachtaire, a sheoltar le compánach chuig tíoránach, agus a fhágtar i measc daoine a chasann i dtreo lao déanta as ornáidí. Lean comharthaí rabhaidh, srianta agus achomhairc le linn neamhláithreachta, agus aithin an duine seo ón gcuntas Coránach.",
+  "clues": [
+    "Deonaíodh mé mar thrócaire do mo dheartháir agus rinneadh fáidh díom le seasamh taobh leo.",
+    "D’iarr mo dheartháir ar Allah a gcliabhrach a leathnú, a dtasc a dhéanamh níos éasca, an snaidhm óna dteanga a scaoileadh, agus mé a cheapadh mar aire chun páirt a ghlacadh sa mhisean.",
+    "Cuireadh mé féin agus mo dheartháir chuig Faraó le comharthaí soiléire, ag iarraidh go scaoilfí saor Clann Iosrael.",
+    "Cé go raibh mo dheartháir as láthair don am ceaptha, d’fhan mé i measc na ndaoine agus thug mé rabhadh dóibh nuair a ghlac siad an lao mar dhia.",
+    "Nuair a d’fhill mo dheartháir go feargach agus a rug sé ar mo cheann agus ar mo fhéasóg, phléadáil mé gur sháraigh na daoine mé agus bhí eagla orm go mbánfaidís mé a mharú.",
+    "Dúirt mé le mo dheartháir nár sháraigh mé a dtreoracha, óir bhí eagla orm roimh dheighilt i measc Chlann Iosrael, agus gur mise an ministir a ceapadh in éineacht leis an té ar tugadh an Leabhar dó."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "An Fáidh Yahya",
+        "An Fáidh Al-Yasa",
+        "An Fáidh Ilyas",
+        "Fáidh Zakariya",
+        "Fáidh Harun"
+      ],
+      "answer": "Fáidh Harun"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Seasamh go daingean i gcoinne adhartha lao le linn neamhláithreacht dearthár",
+        "Ag glaoch ar mhuintir Thamud chun adhradh a dhéanamh d'Allah amháin",
+        "A bheith caite i dtine a lasadh ag tíoránach",
+        "A bheith á shlogadh ag iasc mór tar éis dó cathair a fhágáil",
+        "Ag ardú na marbh le cead Allah"
+      ],
+      "answer": "Seasamh go daingean i gcoinne adhartha lao le linn neamhláithreacht dearthár"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "An tor dóite sa ghleann naofa",
+        "An lao déanta as ornáidí",
+        "An áirc ag iompar an naíonáin trasna na habhann",
+        "An camall baineann a seoladh mar chomhartha",
+        "Bolg an éisc mhóir"
+      ],
+      "answer": "An lao déanta as ornáidí"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Threoraigh sé pobal amach as an Éigipt agus fuair sé an Torah",
+        "Báite le harm ag tóraíocht daoine a bhí ag teitheadh",
+        "Rinneadh sampla rabhaidh de do na glúnta ina dhiaidh sin tar éis teachtairí a dhiúltú",
+        "Slogtha ag an talamh le seoda adhlactha",
+        "Bronnadh fáidh air agus ceapadh ina aire in aice le deartháir"
+      ],
+      "answer": "Bronnadh fáidh air agus ceapadh ina aire in aice le deartháir"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

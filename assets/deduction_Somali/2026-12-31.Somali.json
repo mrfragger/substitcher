@@ -1,0 +1,61 @@
+{
+  "title": "Marti-geliyaha oo laga saaray cirka",
+  "intro": "Waxaad raadraacaysaa sheeko Qur'aan ah oo ku saabsan marti sharaf xoog leh oo la socotay maroodi oo si lama filaan ah uga soo horjeestay kor. Kalsoonida xoogga ayaa u gudubtay cashar cajiib ah, natiijaduna waxay noqotay calaamad muujinaysa fikirka. Ma ogaan kartaa cidda kooxdani ahayd?",
+  "clues": [
+    "Waxaan u baxnay sidii koox xooggan oo ay weheliyaan maroodiyaal.",
+    "Waxaan diyaarinay shirqool, Allena wuxuu naga dhigay mid marin habaabiya.",
+    "Xayawaanno shimbiro ah ayaa kor naloo soo diray.",
+    "Waxaa naga dhacay dhagaxyo dhoobo la dubay ah oo ay shimbirahaasi tuureen.",
+    "Ka dib weerarkii, waxaa nalooga tagay sidii caws la cunay.",
+    "Shimbiro ku jira adhi ayaa nagu tuuray dhagaxyo Sijjil ah ilaa ciidankeennii weynaa gebi ahaanba la baabi'iyay."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Asxaabta Godka",
+        "Reer Thamuud",
+        "Dadka 'Ad'",
+        "Asxaabta Maroodiga",
+        "Dadka Tubba"
+      ],
+      "answer": "Asxaabta Maroodiga"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "Dab ku shiday god loogu talagalay mu'miniinta",
+        "Daadad burburiyay laba beerood",
+        "Dabaylo xooggan oo socotay toddobo habeen",
+        "Qaylo xooggan oo burburisay magaalo",
+        "Ciidan wata maroodiyaal oo u socda meesha quduuska ah"
+      ],
+      "answer": "Ciidan wata maroodiyaal oo u socda meesha quduuska ah"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Qaylo dheer oo cirka ka timid",
+        "Dhulku wuxuu liqaa hoy",
+        "Shimbiro ku jira adhi oo tuuraya dhagaxyo dhoobo la dubay ah",
+        "Daad ayaa lagu sii daayay dooxo",
+        "Dabaylo xoog leh oo dad lagu soo diray"
+      ],
+      "answer": "Shimbiro ku jira adhi oo tuuraya dhagaxyo dhoobo la dubay ah"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Biyaha daadadka ayaa ku qarqmay",
+        "Dhulku wuxuu liqay khasnad",
+        "Waxaa burburiyay hal qaylo oo xoog leh",
+        "Daawasho awgeed, tiirar dhagax ah ayaa loo rogay",
+        "Sida caws la cunay oo kale ayaa looga tagay"
+      ],
+      "answer": "Sida caws la cunay oo kale ayaa looga tagay"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

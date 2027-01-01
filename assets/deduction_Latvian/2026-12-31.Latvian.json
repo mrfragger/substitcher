@@ -1,0 +1,61 @@
+{
+  "title": "Saimnieks atrauts no debesīm",
+  "intro": "Jūs sekojat līdzi Korāna stāstam par varenu karaspēku, kas soļoja kopā ar ziloņiem un saskārās ar pēkšņu pavērsienu no augšas. Pārliecība par spēku padevās pārsteidzošai mācībai, un iznākums kļuva par zīmi pārdomām. Vai varat atklāt, kas bija šī grupa?",
+  "clues": [
+    "Mēs devāmies ceļā kā varens pulks ziloņu pavadībā.",
+    "Mēs izdomājām plānu, un Allāhs lika mūsu plānam izkļūt.",
+    "No augšas pret mums tika sūtīti putnu bari.",
+    "Mūs trāpīja cepta māla akmeņi, ko meta šie putni.",
+    "Pēc uzbrukuma mēs bijām atstāti kā apēsti salmi.",
+    "Putni baros mūs apmētāja ar sidžila akmeņiem, līdz mūsu lielais pulks bija pilnībā iznīcināts."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas es esmu?",
+      "options": [
+        "Tranšejas biedri",
+        "Tamudas ļaudis",
+        "Reklāmas iedzīvotāji",
+        "Ziloņa pavadoņi",
+        "Tubbas iedzīvotāji"
+      ],
+      "answer": "Ziloņa pavadoņi"
+    },
+    "trial": {
+      "label": "Izmēģinājums/pasākums",
+      "options": [
+        "Ticīgajiem tranšejā iedegās uguns",
+        "Plūdi iznīcina divus dārzus",
+        "Septiņas naktis ilgs spēcīgs vējš",
+        "Varens kliedziens iznīcina pilsētu",
+        "Armija soļo kopā ar ziloņiem svētnīcas virzienā"
+      ],
+      "answer": "Armija soļo kopā ar ziloņiem svētnīcas virzienā"
+    },
+    "location": {
+      "label": "Galvenais elements",
+      "options": [
+        "Skaļš sprādziens no debesīm",
+        "Zeme aprij mājokli",
+        "Putni baros met cepta māla akmeņus",
+        "Plūdi, kas izlauzās pār ieleju",
+        "Spēcīgs vējš, kas sūtīts pret tautu"
+      ],
+      "answer": "Putni baros met cepta māla akmeņus"
+    },
+    "outcome": {
+      "label": "Rezultāts",
+      "options": [
+        "Noslīka zem plūdu ūdeņiem",
+        "Zeme aprijusi dārgumu",
+        "Iznīcināts ar vienu varenu kliedzienu",
+        "Ar skatienu pārvērtušies akmens pīlāros",
+        "Atstāts kā apēsts salms"
+      ],
+      "answer": "Atstāts kā apēsts salms"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

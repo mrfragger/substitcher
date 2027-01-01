@@ -1,0 +1,61 @@
+{
+  "title": "Msaidizi Aliyeteuliwa Kando ya Mjumbe",
+  "intro": "Unakutana na mtu aliyeteuliwa kuwa msaidizi kando ya mjumbe, aliyetumwa na mwenzake kwa dhalimu, na aliyeachwa miongoni mwa watu wanaogeukia ndama aliyetengenezwa kwa mapambo. Fuata ishara za onyo, kujizuia, na rufaa wakati wa kutokuwepo, na umtambue mtu huyu kutoka kwa simulizi ya Quran.",
+  "clues": [
+    "Nilipewa kama rehema kwa kaka yangu na nikafanywa nabii kusimama kando yao.",
+    "Ndugu yangu alimwomba Mwenyezi Mungu awape nafasi, awarahisishie kazi yao, awafungulie fundo kutoka kwenye ulimi wao, na aniteue mimi kama mhudumu wa kushiriki katika utume.",
+    "Nilitumwa pamoja na ndugu yangu kwa Firauni kwa ishara zilizo wazi, nikiitaka kuachiliwa huru kwa Wana wa Israeli.",
+    "Wakati kaka yangu hakuwepo kwa muda uliopangwa, nilibaki miongoni mwa watu na kuwaonya walipomchukua ndama kama mungu.",
+    "Ndugu yangu aliporudi akiwa na hasira na kunishika kichwa na ndevu, niliomba kwamba watu hao walikuwa wamenishinda nguvu na niliogopa wangeniua karibu.",
+    "Nilimwambia kaka yangu kwamba sikuwa nimeasi maagizo yao, kwani niliogopa mgawanyiko miongoni mwa Wana wa Israeli, na mimi nilikuwa waziri niliyeteuliwa pamoja na yule aliyepewa Kitabu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Nabii Yahya",
+        "Mtume Al-Yasa",
+        "Nabii Ilyas",
+        "Nabii Zakaria",
+        "Nabii Harun"
+      ],
+      "answer": "Nabii Harun"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Kusimama imara dhidi ya ibada ya ndama wakati ndugu hayupo",
+        "Kuwaita watu wa Thamud kumwabudu Mwenyezi Mungu pekee",
+        "Kutupwa kwenye moto unaowaka na mtawala wa kiimla",
+        "Kumezwa na samaki mkubwa baada ya kuondoka jijini",
+        "Kufufua wafu kwa idhini ya Mwenyezi Mungu"
+      ],
+      "answer": "Kusimama imara dhidi ya ibada ya ndama wakati ndugu hayupo"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Kichaka kinachowaka moto katika bonde takatifu",
+        "Ndama iliyotengenezwa kwa mapambo",
+        "Safina iliyombeba mtoto mchanga kuvuka mto",
+        "Ngamia jike aliyetumwa kama ishara",
+        "Tumbo la samaki mkubwa"
+      ],
+      "answer": "Ndama iliyotengenezwa kwa mapambo"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Aliwaongoza watu kutoka Misri na kupokea Torati",
+        "Kuzama na jeshi likiwafuatilia watu wanaokimbia",
+        "Iligeuka kuwa mfano wa onyo kwa vizazi vijavyo baada ya kuwakana wajumbe",
+        "Imemezwa na dunia kwa hazina zilizofichwa",
+        "Alipokea unabii na kuteuliwa kuwa mhudumu kando ya kaka"
+      ],
+      "answer": "Alipokea unabii na kuteuliwa kuwa mhudumu kando ya kaka"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

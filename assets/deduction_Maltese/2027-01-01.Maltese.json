@@ -1,0 +1,61 @@
+{
+  "title": "L-Appoġġ Maħtur Ħdejn il-Messaġġier",
+  "intro": "Tiltaqa' ma' figura maħtura bħala appoġġ ħdejn messaġġier, mibgħuta ma' sieħeb għand tirann, u mħollija fost nies li jduru lejn għoġol magħmul minn ornamenti. Segwi s-sinjali ta' twissija, trażżin, u appell waqt assenza, u identifika lil din il-persuna mir-rakkont Koraniku.",
+  "clues": [
+    "Ġejt mogħti bħala ħniena lil ħija u ġejt magħmul profeta biex joqgħod ħdejhom.",
+    "Ħija talab lil Alla biex jiftaħ sidirhom, jiffaċilitalhom xogħolhom, iħoll l-għoqda minn ilsienhom, u jaħtrini bħala ministru biex nieħu sehem fil-missjoni.",
+    "Intbgħatt ma' ħija għand il-Fargħun b'sinjali ċari, fejn sejħu għall-ħelsien ta' Wlied Iżrael.",
+    "Waqt li ħija kien assenti għall-ħin maħtur, jien bqajt fost in-nies u wissejthom meta ħadu l-għoġol bħala alla.",
+    "Meta ħija ġie lura rrabjat u qabadni minn rasi u minn daqna, jien tlabt li n-nies kienu għelbuni u bżajt li kważi joqtluni.",
+    "Għedt lil ħija li ma kontx obdejt l-istruzzjoni tagħhom, għax kont nibża’ minn firda fost Ulied Iżrael, u jien kont il-ministru maħtur flimkien ma’ dak li ngħata l-Ktieb."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Min Jien?",
+      "options": [
+        "Profeta Yahya",
+        "Il-Profeta Al-Yasa",
+        "Profeta Ilyas",
+        "Profeta Żakkarija",
+        "Il-Profeta Harun"
+      ],
+      "answer": "Il-Profeta Harun"
+    },
+    "trial": {
+      "label": "Prova/Avveniment",
+      "options": [
+        "Nibqgħu sodi kontra l-qima tal-għoġol waqt l-assenza ta’ ħu",
+        "Sejħa lin-nies ta’ Thamud biex iqimu lil Alla biss",
+        "Li tintefa’ f’nar imqabad minn tirann",
+        "Jinbela’ minn ħuta kbira wara li jitlaq minn belt",
+        "Nqajmu l-mejtin bil-permess ta’ Alla"
+      ],
+      "answer": "Nibqgħu sodi kontra l-qima tal-għoġol waqt l-assenza ta’ ħu"
+    },
+    "location": {
+      "label": "Element Ewlieni",
+      "options": [
+        "L-għollieq jaqbad fil-wied sagru",
+        "L-għoġol magħmul minn ornamenti",
+        "L-arka li ġġorr lit-tarbija minn naħa għall-oħra tax-xmara",
+        "Il-ġemela mibgħuta bħala sinjal",
+        "Iż-żaqq tal-ħuta l-kbira"
+      ],
+      "answer": "L-għoġol magħmul minn ornamenti"
+    },
+    "outcome": {
+      "label": "Riżultat",
+      "options": [
+        "Mexxa poplu 'l barra mill-Eġittu u rċieva t-Torah",
+        "Għerqet ma’ armata li qed issegwi nies li qed jaħarbu",
+        "Inbidel f'eżempju ta' twissija għall-ġenerazzjonijiet ta' wara wara li ċaħad lill-messaġġiera",
+        "Mibela’ mill-art bit-teżori midfuna",
+        "Ingħata l-profezija u nħatar ministru ħdejn ħuh"
+      ],
+      "answer": "Ingħata l-profezija u nħatar ministru ħdejn ħuh"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

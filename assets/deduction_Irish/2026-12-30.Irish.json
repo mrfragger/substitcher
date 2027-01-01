@@ -1,0 +1,61 @@
+{
+  "title": "An Mhóid a tugadh roimh bhreith",
+  "intro": "Sula dtagann breith, déantar gealltanas sollúnta le súil le seirbhís dhílis. Déantar paidir ar son cosanta, roghnaítear ainm, agus cuirtear muinín in Allah don mhéid a leanann. Rianaigh na comharthaí atá ag teacht chun cinn ón ngealltanas go dtí an muinín agus nocht cé hiad na daoine atá taobh thiar den scéal seo.",
+  "clues": [
+    "Thug mé móid do Allah maidir leis an méid a bhí i mo bhroinn, coisricthe do sheirbhís dhílis.",
+    "Rug mé bean, agus bhí a fhios ag Dia féin cad a bhreith mé.",
+    "Thug mé Máire mar ainm ar an nuabheirthe.",
+    "D'iarr mé tearmann in Allah don nuabheirthe agus do shliocht ó Shátan an díbeartha.",
+    "Ghlac Allah leis an nuabheirthe go maith agus chuir sé fás maith faoi deara.",
+    "Chuir Allah an nuabheirthe faoi chúram Zakariya, a fuair soláthar leis an nuabheirthe sa seomra naofa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Muiream, máthair Íosa",
+        "Bean chéile an Fháidh Lut",
+        "Máthair Mhúsa",
+        "Bean chéile Imran",
+        "Bean chéile an Fharó"
+      ],
+      "answer": "Bean chéile Imran"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Á chaitheamh isteach i dtine a d’éirigh fionnuar agus síochánta",
+        "Ag gealladh don leanbh gan bhreith seirbhís dhílis a thabhairt",
+        "Ag trasnú farraige roinnte chun sábháilteachta",
+        "Ag tógáil foirne a d’éirigh ina nathair",
+        "Á shlogadh ag iasc mór"
+      ],
+      "answer": "Ag gealladh don leanbh gan bhreith seirbhís dhílis a thabhairt"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "Bata a d’iompaigh ina nathair",
+        "Camall baineann a seoladh mar chomhartha",
+        "Ciseán a caitheadh ​​​​san abhainn",
+        "An leanbh sa bhroinn",
+        "Áirc tógtha ar thalamh tirim"
+      ],
+      "answer": "An leanbh sa bhroinn"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Báite le tíoránach agus arm",
+        "Glactha ag Allah le glacadh maith",
+        "Treoraithe trasna na farraige go sábháilte",
+        "Scriosta ag pléascadh mór",
+        "Slogtha ag iasc agus ansin caite i dtír é"
+      ],
+      "answer": "Glactha ag Allah le glacadh maith"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

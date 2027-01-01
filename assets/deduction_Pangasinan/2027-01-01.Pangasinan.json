@@ -1,0 +1,61 @@
+{
+  "title": "Say Suporta ya Inturo ed Abay na Mensahero",
+  "intro": "Nabet mo so sakey a pigura ya tinuro bilang suporta ed abay na sakey a mensahero, ya imbaki a kaiba so sakey a managpairap, tan tinaynan ed limog na totoon ontutupleg ed sakey a kilaw a baka a ginawa manlapud saray alahas. Tumboken iray tanda na pasakbay, panag-amper, tan panag-apela legan na kiwawala, tan bidbiren iyan too manlapud salaysay na Quran.",
+  "clues": [
+    "Niiter ak bilang panangasi ed agik tan ginawa ak a propeta ya onalagey ed abay da.",
+    "Kinerew nen kuyak ed si Allah ya palaknaben toy pagew da, palemewen toy kimey da, ekalen toy buek ed dila ra, tan turoen to ak ya ministro ya mibiang ed misyon.",
+    "Imbaki ak a kaiba so agik ed Faraon a walaan na malinew iran tanda, ya onkekerew na kibulos ed saray anak na Israel.",
+    "Legan ya anggapo so kuyak ed aturon panaon, nansiansia ak ed limog na totoo tan pinasakbayan ko ra nen inawat dan dios so kilaw a baka.",
+    "Nen pinmawil so kuyak ya mapasnok tan binembenan to ak ed ulo tan balbas, akikasi ak ya tinalo ak na totoo tan natatakot ak ya ngalngali da ak la pateyen.",
+    "Imbagak ed agik ya agko inunor so bangat da, ta natatakot ak ed inkaapag-apag na saray anak na Israel, tan siak so ministro ya aturo a kaiba na samay angiter na Libro."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Siopa ak?",
+      "options": [
+        "Propeta Yahya",
+        "Propeta Al-Yasa",
+        "Propeta Ilyas",
+        "Propeta Zakariya",
+        "Propeta Harun"
+      ],
+      "answer": "Propeta Harun"
+    },
+    "trial": {
+      "label": "Trial/Event",
+      "options": [
+        "Say italindeg a malet sumpad panagdayew ed kilaw a baka legan ya anggapo so sakey ya agi",
+        "Panawag ed saray totoo na Thamud ya mandayew ed si Allah labat",
+        "Say pangibantak ed apoy ya pinawala na sakey a managpairap",
+        "Say inakmon na baleg a sira kayari na impaway ed sakey a syudad",
+        "Say pamaoli ed inaatey diad panamegley na panangiyabuloy nen Allah"
+      ],
+      "answer": "Say italindeg a malet sumpad panagdayew ed kilaw a baka legan ya anggapo so sakey ya agi"
+    },
+    "location": {
+      "label": "Manunan Elemento",
+      "options": [
+        "Say mandarlang a kiew ed sagradon lawak",
+        "Say kilaw a baka ya gawad saray alahas",
+        "Say biong ya akalugan ed ugaw ya binmaliw ed ilog",
+        "Say kabatyan a kamelyo so imbaki bilang tanda",
+        "Say eges na baleg a sira"
+      ],
+      "answer": "Say kilaw a baka ya gawad saray alahas"
+    },
+    "outcome": {
+      "label": "Pansumpalan",
+      "options": [
+        "Indaulo to ray totoon ompaway ed Ehipto tan inawat da so Torah",
+        "Nalner ed sakey ya armada ya manguusil ed saray ombabatik a totoo",
+        "Nagmaliw ya alimbawa na pasakbay parad ontumbok iran kailalakan kayari na impangipulisay ed saray mensahero",
+        "Inakmon na dalin a kaiba iray niponpon a kayamanan",
+        "Niiter so inkapropeta tan aturo a ministro ed abay na sakey ya agi"
+      ],
+      "answer": "Niiter so inkapropeta tan aturo a ministro ed abay na sakey ya agi"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

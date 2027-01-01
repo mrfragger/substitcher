@@ -1,0 +1,61 @@
+{
+  "title": "Asmandan aýrylan Host",
+  "intro": "Siz piller bilen ýöriş edip, ýokardan birden tersine öwrülen güýçli goşunyň Gurhandaky beýanyny yzarlaýarsyňyz. Güýje bolan ynam täsirli sapak bilen ornuny tutdy we netije oýlanmak üçin alamat boldy. Bu toparyň kimdigini anyklap bilersiňizmi?",
+  "clues": [
+    "Biz piller bilen birlikde güýçli bir topar bolup ýola düşdük.",
+    "Biz bir mekirlik düzdik, Alla bolsa biziň mekirligimizi bozdy.",
+    "Ýokardan bize garşy guş sürüleri iberildi.",
+    "Şol guşlaryň zyňan bişirilen toýun daşlary bize degdi.",
+    "Hüjümden soň, biz iýilen saman ýaly galdyk.",
+    "Guşlar sürü-süre bize Sijjil daşlaryny atdylar, tä beýik goşunymyz düýbünden ýok edildi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kim?",
+      "options": [
+        "Handak ýoldaşlary",
+        "Semud halky",
+        "Ad halky",
+        "Pilleriň ýoldaşlary",
+        "Tubba halky"
+      ],
+      "answer": "Pilleriň ýoldaşlary"
+    },
+    "trial": {
+      "label": "Synag/Waka",
+      "options": [
+        "Dindarlar üçin okopda ot ýakyldy",
+        "Suw joşmasy iki bagy ýok etdi",
+        "Ýedi gije dowam eden güýçli ýel",
+        "Şäheri weýran edýän güýçli gykylyk",
+        "Piller bilen mukaddes ýere tarap ýöreýän goşun"
+      ],
+      "answer": "Piller bilen mukaddes ýere tarap ýöreýän goşun"
+    },
+    "location": {
+      "label": "Esasy element",
+      "options": [
+        "Asmandan güýçli bir partlama",
+        "Ýer öýi ýuwudýar",
+        "Guşlar sürü bolup, bişirilen toýundan daş zyňýarlar",
+        "Bir jülgä sil goýberildi",
+        "Bir halkyň üstüne iberilen güýçli ýel"
+      ],
+      "answer": "Guşlar sürü bolup, bişirilen toýundan daş zyňýarlar"
+    },
+    "outcome": {
+      "label": "Netije",
+      "options": [
+        "Sil suwlarynyň aşagynda gark boldy",
+        "Ýer hazyna bilen ýuwudyldy",
+        "Ýekeje güýçli gykylyk bilen ýok edildi",
+        "Bir bakyş bilen daş sütünlere öwrüldi",
+        "Ýeýilen saman ýaly galdy"
+      ],
+      "answer": "Ýeýilen saman ýaly galdy"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

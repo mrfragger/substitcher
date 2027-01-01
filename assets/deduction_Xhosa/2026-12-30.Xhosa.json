@@ -1,0 +1,61 @@
+{
+  "title": "Isifungo Esenziwa Ngaphambi Kokuzalwa",
+  "intro": "Ngaphambi kokuba umntwana azalwe, kwenziwa isithembiso esibalulekileyo ngethemba lenkonzo yokuzinikela. Kuthandazelwa ukukhuselwa, kukhethwe igama, kwaye kubekwe ithemba ku-Allah kwiziganeko ezilandelayo. Landela imiqondiso evulekayo ukusuka kwisifungo ukuya kwisifungo uze ufumane ubuwena obungasemva kwale ngxelo.",
+  "clues": [
+    "Ndenza isifungo kuAllah malunga noko kwakusesiswini sam, ndakungcwalisela inkonzo yokuzinikela.",
+    "Ndibeleke ibhinqa, kwaye uAllah wayesazi kakuhle into endiyibeleke ngayo.",
+    "Ndimnike igama elithi Maryam umntwana osandul’ ukuzalwa.",
+    "Ndafuna indawo yokusabela kuAllah ngenxa yosana olusandul’ ukuzalwa kunye nenzala yam kuSathana ogxothiweyo.",
+    "U-Allah wamkela umntwana osandul’ ukuzalwa ngolwamkelo oluhle waza wabangela ukukhula ngendlela elungileyo.",
+    "UAllah wanikela umntwana osandul’ ukuzalwa kuZakariya, owafumana inkxaso nomntwana osandul’ ukuzalwa kwigumbi elingcwele."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "UMaryam, unina ka-Isa",
+        "Umfazi woMprofeti uLut",
+        "Umama kaMusa",
+        "Umfazi ka-Imran",
+        "Umfazi kaFaro"
+      ],
+      "answer": "Umfazi ka-Imran"
+    },
+    "trial": {
+      "label": "Uvavanyo/Isiganeko",
+      "options": [
+        "Ukuphoswa emlilweni owaba noxolo nopholileyo",
+        "Ukufunga umntwana ongakazalwa kwinkonzo yokuzinikela",
+        "Ukuwela ulwandle olwahlulwe phakathi ukuya kwindawo ekhuselekileyo",
+        "Ukuphakamisa intonga eyaba yinyoka",
+        "Ukuginywa yintlanzi enkulu"
+      ],
+      "answer": "Ukufunga umntwana ongakazalwa kwinkonzo yokuzinikela"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "Intonga yajika yaba yinyoka",
+        "Inkamela eyimazi ithunyelwe njengomqondiso",
+        "Ingobozi ephoswe emlanjeni",
+        "Umntwana osesiswini",
+        "Umkhombe owakhiwe emhlabeni owomileyo"
+      ],
+      "answer": "Umntwana osesiswini"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "Nditshonile ngumtyholi nomkhosi",
+        "Yamkelwe nguAllah ngokwamkelwa okuhle",
+        "Bakhokelwa ngaphesheya kolwandle ukuya kwindawo ekhuselekileyo",
+        "Itshatyalaliswe kukuqhuma okukhulu",
+        "Iginywe yintlanzi ize iphoswe elunxwemeni"
+      ],
+      "answer": "Yamkelwe nguAllah ngokwamkelwa okuhle"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

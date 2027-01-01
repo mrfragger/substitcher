@@ -1,0 +1,61 @@
+{
+  "title": "Hostija, uničena z neba",
+  "intro": "Sledite koranskemu poročilu o mogočni vojski, ki je korakala s sloni in se soočila z nenadnim preobratom od zgoraj. Zaupanje v moč je dalo prostor presenetljivemu nauku, izid pa je postal znak za razmislek. Ali lahko odkrijete, kdo je bila ta skupina?",
+  "clues": [
+    "Odpravili smo se kot mogočna družba v spremstvu slonov.",
+    "Snovali smo zaroto, Allah pa je našo zaroto prekrižal.",
+    "Jate ptic so bile poslane proti nam od zgoraj.",
+    "Zadeli so nas kamni iz žgane gline, ki so jih metale ptice.",
+    "Po napadu smo ostali kot pojedena slama.",
+    "Ptice v jatah so nas obmetavale s kamenjem sidžjila, dokler naša velika vojska ni bila popolnoma uničena."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo sem jaz?",
+      "options": [
+        "Spremljevalci jarka",
+        "Ljudje iz Thamuda",
+        "Ljudje iz 'Ad",
+        "Spremljevalci slona",
+        "Ljudje iz Tubbe"
+      ],
+      "answer": "Spremljevalci slona"
+    },
+    "trial": {
+      "label": "Preizkus/dogodek",
+      "options": [
+        "Ogenj zagorel v jarku za vernike",
+        "Poplava je uničila dva vrta",
+        "Silovit veter, ki je trajal sedem noči",
+        "Močan krik, ki uničuje mesto",
+        "Vojska s sloni koraka proti svetišču"
+      ],
+      "answer": "Vojska s sloni koraka proti svetišču"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Glasen udarec z neba",
+        "Zemlja požira bivališče",
+        "Ptice v jatah mečejo kamenje iz žgane gline",
+        "Poplava, ki se je razlila po dolini",
+        "Silovit veter, poslan proti ljudstvu"
+      ],
+      "answer": "Ptice v jatah mečejo kamenje iz žgane gline"
+    },
+    "outcome": {
+      "label": "Izid",
+      "options": [
+        "Utopljen pod poplavnimi vodami",
+        "Požrta od zemlje z zakladom",
+        "Uničen z enim samim mogočnim krikom",
+        "Pogled jih je spremenil v kamnite stebre",
+        "Levo kot pojedena slama"
+      ],
+      "answer": "Levo kot pojedena slama"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

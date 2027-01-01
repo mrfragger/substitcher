@@ -1,0 +1,61 @@
+{
+  "title": "Mwenyeji Aondolewa Angani",
+  "intro": "Unafuatilia simulizi la Quran la jeshi lenye nguvu lililoandamana na tembo na kukabiliwa na mabadiliko ya ghafla kutoka juu. Kujiamini katika nguvu kulibadilisha na kuwa somo la kushangaza, na matokeo yakawa ishara ya kutafakari. Je, unaweza kugundua kundi hili lilikuwa nani?",
+  "clues": [
+    "Tulianza safari yetu tukiwa kundi kubwa tukiwa tumeambatana na tembo.",
+    "Tulipanga njama, na Mwenyezi Mungu akaipotosha njama yetu.",
+    "Makundi ya ndege yalitumwa dhidi yetu kutoka juu.",
+    "Tulipigwa na mawe ya udongo uliookwa yaliyotupwa na ndege hao.",
+    "Baada ya shambulio hilo, tuliachwa kama majani yaliyoliwa.",
+    "Ndege katika makundi walitupiga mawe ya sijjil hadi jeshi letu kubwa likaangamizwa kabisa."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Masahaba wa Handaki",
+        "Watu wa Thamud",
+        "Watu wa 'Ad",
+        "Masahaba wa Tembo",
+        "Watu wa Tubba"
+      ],
+      "answer": "Masahaba wa Tembo"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Moto uliwashwa kwenye handaki kwa ajili ya waumini",
+        "Mafuriko yakiharibu bustani mbili",
+        "Upepo mkali uliodumu kwa siku saba",
+        "Kelele kubwa inayoharibu mji",
+        "Jeshi likiandamana na tembo kuelekea mahali patakatifu"
+      ],
+      "answer": "Jeshi likiandamana na tembo kuelekea mahali patakatifu"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Mlipuko mkubwa kutoka angani",
+        "Ardhi inameza makao",
+        "Ndege wakiwa katika makundi wakirusha mawe ya udongo uliookwa",
+        "Mafuriko yaliyoachiliwa juu ya bonde",
+        "Upepo mkali uliotumwa dhidi ya watu"
+      ],
+      "answer": "Ndege wakiwa katika makundi wakirusha mawe ya udongo uliookwa"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Kuzama chini ya maji ya mafuriko",
+        "Imemezwa na dunia kwa hazina",
+        "Imeharibiwa na kelele moja kubwa",
+        "Imegeuzwa kuwa nguzo za mawe kwa kutazama",
+        "Kuachwa kama majani yaliyoliwa"
+      ],
+      "answer": "Kuachwa kama majani yaliyoliwa"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

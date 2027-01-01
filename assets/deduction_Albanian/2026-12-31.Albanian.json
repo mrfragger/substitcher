@@ -1,0 +1,61 @@
+{
+  "title": "Mikpritësi i Zhbërë nga Qielli",
+  "intro": "Po gjurmoni një rrëfim kuranor për një ushtri të fuqishme që marshoi me elefantë dhe u përball me një përmbysje të papritur nga lart. Besimi në forcë ia la vendin një mësimi të habitshëm dhe rezultati u bë një shenjë për reflektim. A mund ta zbuloni se kush ishte ky grup?",
+  "clues": [
+    "Ne u nisëm si një kompani e fuqishme e shoqëruar nga elefantë.",
+    "Ne kurdisëm një komplot, por Allahu na e humbi komplotin.",
+    "Tufa zogjsh u dërguan kundër nesh nga lart.",
+    "Na goditën gurët prej argjile të pjekur të hedhur nga ata zogj.",
+    "Pas sulmit, mbetëm si kashtë e ngrënë.",
+    "Zogjtë në tufa na qëllonin me gurë sixhxhili derisa ushtria jonë e madhe u shkatërrua plotësisht."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kush jam unë?",
+      "options": [
+        "Shokët e Hendekut",
+        "Populli i Themudit",
+        "Populli i Adit",
+        "Shokët e Elefantit",
+        "Njerëzit e Tubbas"
+      ],
+      "answer": "Shokët e Elefantit"
+    },
+    "trial": {
+      "label": "Provë/Ngjarje",
+      "options": [
+        "Zjarri u ndez në një hendek për besimtarët",
+        "Një përmbytje shkatërron dy kopshte",
+        "Një erë e fortë që zgjati shtatë netë",
+        "Një britmë e fuqishme që shkatërron një qytet",
+        "Një ushtri që marshon me elefantë drejt strehës"
+      ],
+      "answer": "Një ushtri që marshon me elefantë drejt strehës"
+    },
+    "location": {
+      "label": "Elementi kyç",
+      "options": [
+        "Një shpërthim i fuqishëm nga qielli",
+        "Toka që përpin një banesë",
+        "Zogj në tufa që hedhin gurë prej balte të pjekur",
+        "Një përmbytje e lëshuar mbi një luginë",
+        "Një erë e fortë e dërguar kundër një populli"
+      ],
+      "answer": "Zogj në tufa që hedhin gurë prej balte të pjekur"
+    },
+    "outcome": {
+      "label": "Rezultati",
+      "options": [
+        "U mbytën nën ujërat e përmbytjes",
+        "Gëlltitur nga toka me një thesar",
+        "Shkatërrohet nga një britmë e vetme e fuqishme",
+        "U shndërruan në shtylla guri nga një vështrim",
+        "E mbetur si kashtë e ngrënë"
+      ],
+      "answer": "E mbetur si kashtë e ngrënë"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

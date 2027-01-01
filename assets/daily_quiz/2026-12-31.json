@@ -1,0 +1,734 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "أَعْضَاءُ جِسْمِ الْإِنْسَانِ فِي الْقُرْآنِ",
+        "nameEn": "Human body parts mentioned in the Qur'an",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "يَدَكَ",
+            "en": "your hand",
+            "ref": "27:12",
+            "verse": "وَأَدْخِلْ يَدَكَ فِى جَيْبِكَ تَخْرُجْ بَيْضَآءَ مِنْ غَيْرِ سُوٓءٍۢ ۖ فِى تِسْعِ ءَايَـٰتٍ إِلَىٰ فِرْعَوْنَ وَقَوْمِهِۦٓ ۚ إِنَّهُمْ كَانُوا۟ قَوْمًۭا فَـٰسِقِينَ",
+            "verseEn": "And put your hand into the opening of your garment [at the breast]; it will come out white without disease. [These are] among the nine signs [you will take] to Pharaoh and his people. Indeed, they have been a people defiantly disobedient.\""
+          },
+          {
+            "ar": "وَأَرْجُلَكُم",
+            "en": "and your feet",
+            "ref": "7:124",
+            "verse": "لَأُقَطِّعَنَّ أَيْدِيَكُمْ وَأَرْجُلَكُم مِّنْ خِلَـٰفٍۢ ثُمَّ لَأُصَلِّبَنَّكُمْ أَجْمَعِينَ",
+            "verseEn": "I will surely cut off your hands and your feet on opposite sides; then I will surely crucify you all.\""
+          },
+          {
+            "ar": "بُطُونِهَا",
+            "en": "their bellies",
+            "ref": "23:21",
+            "verse": "وَإِنَّ لَكُمْ فِى ٱلْأَنْعَـٰمِ لَعِبْرَةًۭ ۖ نُّسْقِيكُم مِّمَّا فِى بُطُونِهَا وَلَكُمْ فِيهَا مَنَـٰفِعُ كَثِيرَةٌۭ وَمِنْهَا تَأْكُلُونَ",
+            "verseEn": "And indeed, for you in livestock is a lesson. We give you drink from that which is in their bellies, and for you in them are numerous benefits, and from them you eat."
+          },
+          {
+            "ar": "وُجُوهِهِمْ",
+            "en": "their faces",
+            "ref": "25:34",
+            "verse": "ٱلَّذِينَ يُحْشَرُونَ عَلَىٰ وُجُوهِهِمْ إِلَىٰ جَهَنَّمَ أُو۟لَـٰٓئِكَ شَرٌّۭ مَّكَانًۭا وَأَضَلُّ سَبِيلًۭا",
+            "verseEn": "The ones who are gathered on their faces to Hell - those are the worst in position and farthest astray in [their] way."
+          }
+        ]
+      },
+      {
+        "name": "كَلِمَاتُ الوَعْدِ وَالعَهْدِ وَالقَسَمِ",
+        "nameEn": "Words meaning a promise, covenant, or oath",
+        "color": "green",
+        "items": [
+          {
+            "ar": "مِيثَاقَ",
+            "en": "a Covenant",
+            "ref": "3:187",
+            "verse": "وَإِذْ أَخَذَ ٱللَّهُ مِيثَـٰقَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـٰبَ لَتُبَيِّنُنَّهُۥ لِلنَّاسِ وَلَا تَكْتُمُونَهُۥ فَنَبَذُوهُ وَرَآءَ ظُهُورِهِمْ وَٱشْتَرَوْا۟ بِهِۦ ثَمَنًۭا قَلِيلًۭا ۖ فَبِئْسَ مَا يَشْتَرُونَ",
+            "verseEn": "And [mention, O Muḥammad], when Allāh took a covenant from those who were given the Scripture, [saying], \"You must make it clear [i.e., explain it] to the people and not conceal it.\" But they threw it away behind their backs and exchanged it for a small price. And wretched is that which they purchased."
+          },
+          {
+            "ar": "وَعْدِهِ",
+            "en": "(to) keep His Promise",
+            "ref": "14:47",
+            "verse": "فَلَا تَحْسَبَنَّ ٱللَّهَ مُخْلِفَ وَعْدِهِۦ رُسُلَهُۥٓ ۗ إِنَّ ٱللَّهَ عَزِيزٌۭ ذُو ٱنتِقَامٍۢ",
+            "verseEn": "So never think that Allāh will fail in His promise to His messengers. Indeed, Allāh is Exalted in Might and Owner of Retribution."
+          },
+          {
+            "ar": "عَهِدْنَا",
+            "en": "We made a covenant",
+            "ref": "20:115",
+            "verse": "وَلَقَدْ عَهِدْنَآ إِلَىٰٓ ءَادَمَ مِن قَبْلُ فَنَسِىَ وَلَمْ نَجِدْ لَهُۥ عَزْمًۭا",
+            "verseEn": "And We had already taken a promise from Adam before, but he forgot; and We found not in him determination."
+          },
+          {
+            "ar": "أُقْسِمُ",
+            "en": "I swear",
+            "ref": "69:38",
+            "verse": "فَلَآ أُقْسِمُ بِمَا تُبْصِرُونَ",
+            "verseEn": "So I swear by what you see"
+          }
+        ]
+      },
+      {
+        "name": "الْمُحْتَاجُونَ الْمُسْتَحِقُّونَ لِلْمُسَاعَدَةِ",
+        "nameEn": "Needy people entitled to help and charity",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "الْفُقَرَاءِ",
+            "en": "poor",
+            "ref": "24:32",
+            "verse": "وَأَنكِحُوا۟ ٱلْأَيَـٰمَىٰ مِنكُمْ وَٱلصَّـٰلِحِينَ مِنْ عِبَادِكُمْ وَإِمَآئِكُمْ ۚ إِن يَكُونُوا۟ فُقَرَآءَ يُغْنِهِمُ ٱللَّهُ مِن فَضْلِهِۦ ۗ وَٱللَّهُ وَٰسِعٌ عَلِيمٌۭ",
+            "verseEn": "And marry the unmarried among you and the righteous among your male slaves and female slaves. If they should be poor, Allāh will enrich them from His bounty, and Allāh is all-Encompassing and Knowing."
+          },
+          {
+            "ar": "وَالْمَسَاكِينَ",
+            "en": "and the needy",
+            "ref": "2:177",
+            "verse": "۞ لَّيْسَ ٱلْبِرَّ أَن تُوَلُّوا۟ وُجُوهَكُمْ قِبَلَ ٱلْمَشْرِقِ وَٱلْمَغْرِبِ وَلَـٰكِنَّ ٱلْبِرَّ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ وَٱلْمَلَـٰٓئِكَةِ وَٱلْكِتَـٰبِ وَٱلنَّبِيِّـۧنَ وَءَاتَى ٱلْمَالَ عَلَىٰ حُبِّهِۦ ذَوِى ٱلْقُرْبَىٰ وَٱلْيَتَـٰمَىٰ وَٱلْمَسَـٰكِينَ وَٱبْنَ ٱلسَّبِيلِ وَٱلسَّآئِلِينَ وَفِى ٱلرِّقَابِ وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰةَ وَٱلْمُوفُونَ بِعَهْدِهِمْ إِذَا عَـٰهَدُوا۟ ۖ وَٱلصَّـٰبِرِينَ فِى ٱلْبَأْسَآءِ وَٱلضَّرَّآءِ وَحِينَ ٱلْبَأْسِ ۗ أُو۟لَـٰٓئِكَ ٱلَّذِينَ صَدَقُوا۟ ۖ وَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُتَّقُونَ",
+            "verseEn": "Righteousness is not that you turn your faces toward the east or the west, but [true] righteousness is [in] one who believes in Allāh, the Last Day, the angels, the Book, and the prophets and gives wealth, in spite of love for it, to relatives, orphans, the needy, the traveler, those who ask [for help], and for freeing slaves; [and who] establishes prayer and gives zakāh; [those who] fulfill their promise when they promise; and [those who] are patient in poverty and hardship and during battle. Those are the ones who have been true, and it is those who are the righteous."
+          },
+          {
+            "ar": "الْيَتَامَىٰ",
+            "en": "the orphans",
+            "ref": "2:220",
+            "verse": "فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ ۗ وَيَسْـَٔلُونَكَ عَنِ ٱلْيَتَـٰمَىٰ ۖ قُلْ إِصْلَاحٌۭ لَّهُمْ خَيْرٌۭ ۖ وَإِن تُخَالِطُوهُمْ فَإِخْوَٰنُكُمْ ۚ وَٱللَّهُ يَعْلَمُ ٱلْمُفْسِدَ مِنَ ٱلْمُصْلِحِ ۚ وَلَوْ شَآءَ ٱللَّهُ لَأَعْنَتَكُمْ ۚ إِنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌۭ",
+            "verseEn": "To this world and the Hereafter. And they ask you about orphans. Say, \"Improvement for them is best. And if you mix your affairs with theirs - they are your brothers. And Allāh knows the corrupter from the amender. And if Allāh had willed, He could have put you in difficulty. Indeed, Allāh is Exalted in Might and Wise.\""
+          },
+          {
+            "ar": "لِّلسَّائِلِ",
+            "en": "(of) those who asked",
+            "ref": "51:19",
+            "verse": "وَفِىٓ أَمْوَٰلِهِمْ حَقٌّۭ لِّلسَّآئِلِ وَٱلْمَحْرُومِ",
+            "verseEn": "And from their properties was [given] the right of the [needy] petitioner and the deprived."
+          }
+        ]
+      },
+      {
+        "name": "نَعِيمُ الْجَنَّةِ",
+        "nameEn": "Delights found in Paradise",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "كَأْسٍ",
+            "en": "a cup",
+            "ref": "37:45",
+            "verse": "يُطَافُ عَلَيْهِم بِكَأْسٍۢ مِّن مَّعِينٍۭ",
+            "verseEn": "There will be circulated among them a cup [of wine] from a flowing spring,"
+          },
+          {
+            "ar": "عُيُونٍ",
+            "en": "and springs",
+            "ref": "44:52",
+            "verse": "فِى جَنَّـٰتٍۢ وَعُيُونٍۢ",
+            "verseEn": "Within gardens and springs,"
+          },
+          {
+            "ar": "فَاكِهَةٍ",
+            "en": "(of) fruit",
+            "ref": "44:55",
+            "verse": "يَدْعُونَ فِيهَا بِكُلِّ فَـٰكِهَةٍ ءَامِنِينَ",
+            "verseEn": "They will call therein for every [kind of] fruit - safe and secure."
+          },
+          {
+            "ar": "سُرُرٍ",
+            "en": "thrones",
+            "ref": "56:15",
+            "verse": "عَلَىٰ سُرُرٍۢ مَّوْضُونَةٍۢ",
+            "verseEn": "On thrones woven [with ornament],"
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "برهان",
+    "display": "بُرْهَانٌ",
+    "hint": "A clear evidence from your Lord that removes doubt",
+    "verseRef": "4:174",
+    "arabicVerse": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُم بُرْهَـٰنٌۭ مِّن رَّبِّكُمْ وَأَنزَلْنَآ إِلَيْكُمْ نُورًۭا مُّبِينًۭا",
+    "verse": "4:174 - O mankind, there has come to you a conclusive proof from your Lord, and We have sent down to you a clear light.",
+    "translit": "burhānun",
+    "meaning": "clear proof",
+    "root": "برهن",
+    "wordPosition": 5
+  },
+  "scramble": {
+    "verseRef": "20:98",
+    "reference": "Surah Ta-Ha (20:98)",
+    "segments": [
+      "words 1-3",
+      "words 4-6",
+      "words 7-9",
+      "words 10-12"
+    ],
+    "translations": [
+      "Only your God (is) Allah",
+      "the One (there is) no god",
+      "but He He has encompassed",
+      "all things (in) knowledge"
+    ],
+    "hint": "This verse declares that Allah alone is your god, there is no god except He, and He encompasses everything in knowledge.",
+    "arabic": "إِنَّمَآ إِلَـٰهُكُمُ ٱللَّهُ ٱلَّذِى لَآ إِلَـٰهَ إِلَّا هُوَ ۚ وَسِعَ كُلَّ شَىْءٍ عِلْمًۭا",
+    "words": [
+      "إِنَّمَآ إِلَـٰهُكُمُ ٱللَّهُ",
+      "ٱلَّذِى لَآ إِلَـٰهَ",
+      "إِلَّا هُوَ ۚ وَسِعَ",
+      "كُلَّ شَىْءٍ عِلْمًۭا"
+    ],
+    "verseEn": "Your god is only Allāh, except for whom there is no deity. He has encompassed all things in knowledge.\""
+  },
+  "roothive": {
+    "center": "ن",
+    "outer": [
+      "ب",
+      "و",
+      "ا",
+      "ي",
+      "ت",
+      "ج"
+    ],
+    "root": {
+      "letters": "جنب",
+      "display": "ج ن ب",
+      "translit": "j-n-b",
+      "meaning": "This root centers on being to one side or turning aside from something. Its words therefore speak of sides and of moving away to avoid contact or impurity.",
+      "occurrences": 33,
+      "lemmaCount": 7
+    },
+    "words": [
+      {
+        "w": "ابن",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "ابْن",
+            "gloss": "son",
+            "type": "noun",
+            "root": "بني",
+            "count": 63,
+            "ref": "2:87",
+            "pos": 11,
+            "alt": [
+              "sons",
+              "children"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "بنت",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بِنْت",
+            "gloss": "daughters",
+            "type": "noun",
+            "root": "بني",
+            "count": 17,
+            "ref": "43:16",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "بني",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بُنَىّ",
+            "gloss": "children",
+            "type": "noun",
+            "root": "بني",
+            "count": 80,
+            "ref": "2:83",
+            "pos": 4,
+            "alt": [
+              "children of israel",
+              "sons"
+            ]
+          },
+          {
+            "lemma": "بَنَى",
+            "gloss": "construct",
+            "type": "verb",
+            "root": "بني",
+            "count": 11,
+            "ref": "40:36",
+            "pos": 4,
+            "alt": [
+              "build"
+            ],
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "بين",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "بَيْن",
+            "gloss": "between",
+            "type": "noun",
+            "root": "بين",
+            "count": 266,
+            "ref": "2:66",
+            "pos": 4,
+            "alt": [
+              "before",
+              "among"
+            ]
+          },
+          {
+            "lemma": "بَيَّنُ",
+            "gloss": "makes clear",
+            "type": "verb",
+            "root": "بين",
+            "count": 35,
+            "ref": "2:68",
+            "pos": 5,
+            "alt": [
+              "to make clear",
+              "allah makes clear"
+            ],
+            "form": 2
+          }
+        ]
+      },
+      {
+        "w": "جان",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "جانّ",
+            "gloss": "any jinn",
+            "type": "active participle",
+            "root": "جنن",
+            "count": 7,
+            "ref": "27:10",
+            "pos": 7,
+            "alt": [
+              "snake"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "جنب",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "جَنب",
+            "gloss": "regard",
+            "type": "noun",
+            "root": "جنب",
+            "count": 8,
+            "ref": "39:56",
+            "pos": 9
+          },
+          {
+            "lemma": "جُنُب",
+            "gloss": "impure",
+            "type": "adjective",
+            "root": "جنب",
+            "count": 4,
+            "ref": "4:43",
+            "pos": 14,
+            "alt": [
+              "state of ceremonial impurity",
+              "distance"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نبا",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نَبَأ",
+            "gloss": "news",
+            "type": "noun",
+            "root": "نبأ",
+            "count": 29,
+            "ref": "3:44",
+            "pos": 3,
+            "alt": [
+              "story"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نبي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نَبِيّ",
+            "gloss": "prophet",
+            "type": "noun",
+            "root": "نبأ",
+            "count": 75,
+            "ref": "2:91",
+            "pos": 24,
+            "alt": [
+              "prophets",
+              "any prophet"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نجي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "نَجِيّ",
+            "gloss": "private consultation",
+            "type": "noun",
+            "root": "نجو",
+            "count": 2,
+            "ref": "12:80",
+            "pos": 5,
+            "alt": [
+              "conversation"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ابنت",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "ابْنَت",
+            "gloss": "daughter",
+            "type": "noun",
+            "root": "بني",
+            "count": 2,
+            "ref": "66:12",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "اجنب",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "اجْنُبْ",
+            "gloss": "keep me away",
+            "type": "verb",
+            "root": "جنب",
+            "count": 1,
+            "ref": "14:35",
+            "pos": 9,
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "اناب",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنابَ",
+            "gloss": "turns",
+            "type": "verb",
+            "root": "نوب",
+            "count": 11,
+            "ref": "11:88",
+            "pos": 35,
+            "alt": [
+              "turn",
+              "turns back"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انبا",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنۢبَأَ",
+            "gloss": "inform",
+            "type": "verb",
+            "root": "نبأ",
+            "count": 4,
+            "ref": "2:31",
+            "pos": 10,
+            "alt": [
+              "had informed",
+              "informed"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انبت",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنۢبَتَ",
+            "gloss": "grows",
+            "type": "verb",
+            "root": "نبت",
+            "count": 16,
+            "ref": "2:61",
+            "pos": 15,
+            "alt": [
+              "causes to grow"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "انجي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَنجَى",
+            "gloss": "save",
+            "type": "verb",
+            "root": "نجو",
+            "count": 23,
+            "ref": "10:103",
+            "pos": 9,
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "بنان",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "بَنان",
+            "gloss": "fingertip",
+            "type": "noun",
+            "root": "بنن",
+            "count": 2,
+            "ref": "8:12",
+            "pos": 23
+          }
+        ]
+      },
+      {
+        "w": "بيان",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "بَيان",
+            "gloss": "declaration",
+            "type": "noun",
+            "root": "بين",
+            "count": 3,
+            "ref": "3:138",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "w": "تبين",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "تَبَيَّنَ",
+            "gloss": "became clear",
+            "type": "verb",
+            "root": "بين",
+            "count": 18,
+            "ref": "2:109",
+            "pos": 19,
+            "alt": [
+              "become clear",
+              "becomes distinct"
+            ],
+            "form": 5
+          }
+        ]
+      },
+      {
+        "w": "جانب",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "جانِب",
+            "gloss": "direction",
+            "type": "active participle",
+            "root": "جنب",
+            "count": 9,
+            "ref": "17:68",
+            "pos": 5,
+            "alt": [
+              "side",
+              "on side"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نبات",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "نَبات",
+            "gloss": "vegetation",
+            "type": "noun",
+            "root": "نبت",
+            "count": 9,
+            "ref": "3:37",
+            "pos": 6,
+            "alt": [
+              "plants",
+              "rearing"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "نجوي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "نَجْوَى",
+            "gloss": "private conversation",
+            "type": "noun",
+            "root": "نجو",
+            "count": 11,
+            "ref": "17:47",
+            "pos": 11,
+            "alt": [
+              "secret counsel"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "ابوان",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَبَوان",
+            "gloss": "parents",
+            "type": "noun",
+            "root": "أبو",
+            "count": 7,
+            "ref": "4:11",
+            "pos": 23,
+            "alt": [
+              "two forefathers",
+              "parents were"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "اجتنب",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "اجْتَنَبُ",
+            "gloss": "avoid",
+            "type": "verb",
+            "root": "جنب",
+            "count": 9,
+            "ref": "4:31",
+            "pos": 2,
+            "form": 8
+          }
+        ]
+      },
+      {
+        "w": "بنيان",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "بُنْيان",
+            "gloss": "structure",
+            "type": "noun",
+            "root": "بني",
+            "count": 7,
+            "ref": "18:21",
+            "pos": 21
+          }
+        ]
+      },
+      {
+        "w": "تناجي",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "تَناجَيْ",
+            "gloss": "hold secret counsel",
+            "type": "verb",
+            "root": "نجو",
+            "count": 4,
+            "ref": "58:8",
+            "pos": 13,
+            "alt": [
+              "hold secret counsels"
+            ],
+            "form": 6
+          }
+        ]
+      }
+    ],
+    "otherFamily": [
+      {
+        "lemma": "يَتَجَنَّبُ",
+        "gloss": "avoid",
+        "type": "verb",
+        "root": "جنب",
+        "count": 1,
+        "ref": "87:11",
+        "pos": 1,
+        "form": 5
+      },
+      {
+        "lemma": "يُجَنَّبُ",
+        "gloss": "be removed from",
+        "type": "verb",
+        "root": "جنب",
+        "count": 1,
+        "ref": "92:17",
+        "pos": 1,
+        "form": 2
+      }
+    ],
+    "maxScore": 53,
+    "featuredRoot": "جنب"
+  }
+}

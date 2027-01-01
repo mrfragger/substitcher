@@ -1,0 +1,61 @@
+{
+  "title": "Maikano a a Builweng Pele ga Botsalo",
+  "intro": "Pele ga botsalo bo goroga, go dirwa tsholofetso e e masisi ka tsholofelo ya tirelo e e ineetseng. Go rapelwa gore go sirelediwe, go tlhophiwa leina, mme go tshepiwa Allah ka se se tla latelang. Latedisa matshwao a a diragalang go tswa mo maikanong go ya kwa go neeleng mme o ribolole gore pego eno ke mang.",
+  "clues": [
+    "Ke dirile maikano mo go Allah mabapi le se se neng se le mo sebopelong sa me, se se itshepisitsweng tirelo e e ineetseng.",
+    "Ke belegile e namagadi, mme Allah o ne a itse sentle se ke neng ke se belega.",
+    "Ke ne ka raya lesea le le sa tswang go tsholwa le re ke re Maryam.",
+    "Ke ne ka batla botshabelo mo go Allah ka ga masea a a sa tswang go tsholwa le ka ditlogolwana tsa ga Satane yo o latlhetsweng kwa thoko.",
+    "Allah o ne a amogela lesea le le sa tswang go tsholwa ka kamogelo e e siameng mme a baka kgolo ka tsela e e siameng.",
+    "Allah o ne a neela Zakariya lesea le le sa tswang go tsholwa, yo o neng a bona tlamelo le lesea le le sa tswang go tsholwa mo phaposing e e boitshepo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Maryam, mmaagwe Isa",
+        "Mosadi wa ga Moporofeti Lute",
+        "Mmaagwe Musa",
+        "Mosadi wa ga Imran",
+        "Mosadi wa ga Faro"
+      ],
+      "answer": "Mosadi wa ga Imran"
+    },
+    "trial": {
+      "label": "Teko/Tiragalo",
+      "options": [
+        "Go latlhelwa mo molelong o o neng wa nna tsidifaditswe le kagiso",
+        "Go ikana ngwana yo o iseng a tsholwe gore o tla mo direla ka boineelo",
+        "Go kgabaganya lewatle le le kgaoganeng go ya kwa pabalesegong",
+        "Go tsholetsa thobane e e neng ya fetoga noga",
+        "Go mediwa ke tlhapi e kgolo"
+      ],
+      "answer": "Go ikana ngwana yo o iseng a tsholwe gore o tla mo direla ka boineelo"
+    },
+    "location": {
+      "label": "Elemente ya Botlhokwa",
+      "options": [
+        "Lore lo lo neng lwa fetoga noga",
+        "Kamela e namagadi e e rometsweng jaaka sesupo",
+        "Seroto se se latlhetsweng mo nokeng",
+        "Ngwana yo o mo popelong",
+        "Areka e e agilweng mo lefatsheng le le omileng"
+      ],
+      "answer": "Ngwana yo o mo popelong"
+    },
+    "outcome": {
+      "label": "Botso",
+      "options": [
+        "Go nwela le mmusaesi le mophato",
+        "E amogetswe ke Allah ka kamogelo e e molemo",
+        "Go kgabaganya lewatle go ya kwa pabalesegong",
+        "E sentswe ke go thunya go go maatla",
+        "E mediwa ke tlhapi e bo e latlhelwa kwa lotshitshing lwa lewatle"
+      ],
+      "answer": "E amogetswe ke Allah ka kamogelo e e molemo"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

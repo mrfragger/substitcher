@@ -1,0 +1,61 @@
+{
+  "title": "Dangaus atimtas šeimininkas",
+  "intro": "Jūs skaitote Korano pasakojimą apie galingą kariuomenę, žygiavusią su drambliais ir susidūrusią su staigiu pasikeitimu iš viršaus. Pasitikėjimas jėga užleido vietą įspūdingai pamokai, o rezultatas tapo apmąstymo ženklu. Ar galite atskleisti, kas buvo ši grupė?",
+  "clues": [
+    "Išvykome kaip galinga kompanija, lydima dramblių.",
+    "Mes sugalvojome sąmokslą, ir Alachas jį sužlugdė.",
+    "Iš viršaus prieš mus buvo pasiųsti paukščių pulkai.",
+    "Mus partrenkė tų paukščių mėtomi kepto molio akmenys.",
+    "Po šturmo likome kaip suėsti šiaudai.",
+    "Paukščiai būriais apmėtė mus sidžilo akmenimis, kol mūsų didžioji kariuomenė buvo visiškai sunaikinta."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Tranšėjos palydovai",
+        "Tamudo žmonės",
+        "„Ad“ žmonės",
+        "Dramblio draugai",
+        "Tubbos žmonės"
+      ],
+      "answer": "Dramblio draugai"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Tikintiesiems skirtame apkase užsidegė ugnis",
+        "Potvynis sunaikino du sodus",
+        "Septynias naktis trunkantis smarkus vėjas",
+        "Galingas šūksnis sunaikina miestą",
+        "Armija su drambliais žygiuoja link šventovės"
+      ],
+      "answer": "Armija su drambliais žygiuoja link šventovės"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Garsus sprogimas iš dangaus",
+        "Žemė praryja būstą",
+        "Paukščiai būriais mėto iškepto molio akmenis",
+        "Potvynis užliejo slėnį",
+        "Smarkus vėjas, pasiųstas prieš žmones"
+      ],
+      "answer": "Paukščiai būriais mėto iškepto molio akmenis"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Nuskendo potvynio vandenimis",
+        "Prarytas žemės su lobiu",
+        "Sunaikinta vieno galingo šūksnio",
+        "Žvilgsniu paverstas akmeniniais stulpais",
+        "Liko kaip suvalgytas šiaudas"
+      ],
+      "answer": "Liko kaip suvalgytas šiaudas"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

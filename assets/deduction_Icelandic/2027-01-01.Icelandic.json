@@ -1,0 +1,61 @@
+{
+  "title": "Stuðningurinn sem skipaður er við hlið sendiboðans",
+  "intro": "Þú rekst á persónu sem skipuð er til stuðnings við hlið sendiboða, send með félaga til harðstjóra og skilin eftir meðal fólks sem snýr sér að kálfi úr skrauti. Fylgdu viðvörunarmerkjum, aðhaldsmerkjum og ákalls í fjarveru og greindu þessa manneskju úr frásögn Kóransins.",
+  "clues": [
+    "Mér var veitt sem miskunn bróður mínum og gjörður að spámanni til að standa við hlið þeirra.",
+    "Bróðir minn bað Allah um að víkka út bringu þeirra, létta þeim verkefnið, losa um hnútinn af tungu þeirra og skipa mig sem þjónustufulltrúa til að taka þátt í verkefninu.",
+    "Ég var sendur ásamt bróður mínum til Faraós með skýrum merkjum og kallað eftir lausn Ísraelsmanna.",
+    "Meðan bróðir minn var fjarverandi um tilsettan tíma, dvaldi ég meðal fólksins og varaði það við þegar það tók kálfinn sem guð.",
+    "Þegar bróðir minn kom reiður aftur og greip mig í höfuðið og skeggið, bað ég þess áskynja að fólkið hefði yfirbugað mig og ég óttaðist að það myndi næstum drepa mig.",
+    "Ég sagði bróður mínum að ég hefði ekki óhlýðnast fyrirmælum þeirra, því ég óttaðist sundrungu meðal Ísraelsbarna og að ég væri sá þjónn sem skipaður var við hlið þess sem bókin var gefin."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hver er ég?",
+      "options": [
+        "Spámaðurinn Yahya",
+        "Spámaðurinn Al-Yasa",
+        "Spámaðurinn Ilyas",
+        "Spámaðurinn Zakariya",
+        "Spámaðurinn Harún"
+      ],
+      "answer": "Spámaðurinn Harún"
+    },
+    "trial": {
+      "label": "Tilraun/Viðburður",
+      "options": [
+        "Að standa fast á móti kálfadýrkun í fjarveru bróður",
+        "Að kalla fólkið í Thamud til að tilbiðja Allah einan",
+        "Að vera kastað í eld sem harðstjóri kveikti",
+        "Að vera gleyptur af stórum fiski eftir að hafa yfirgefið borg",
+        "Að vekja upp hina dánu með leyfi Allahs"
+      ],
+      "answer": "Að standa fast á móti kálfadýrkun í fjarveru bróður"
+    },
+    "location": {
+      "label": "Lykilatriði",
+      "options": [
+        "Brennandi runninn í hinum helga dal",
+        "Kálfurinn úr skrauti",
+        "Örk sem ber ungbarnið yfir ána",
+        "Úlfaldinn sendur sem tákn",
+        "Magi hins mikla fisks"
+      ],
+      "answer": "Kálfurinn úr skrauti"
+    },
+    "outcome": {
+      "label": "Niðurstaða",
+      "options": [
+        "Leiðdi fólkið út úr Egyptalandi og tók á móti Tórunni",
+        "Drukknaði með her sem elti flóttafólk",
+        "Varð að viðvörunardæmi fyrir síðari kynslóðir eftir að hafa afneitað boðberum",
+        "Gleypt af jörðinni með földum fjársjóðum",
+        "Veitt spádómsstöðu og skipaður ráðherra við hlið bróður"
+      ],
+      "answer": "Veitt spádómsstöðu og skipaður ráðherra við hlið bróður"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

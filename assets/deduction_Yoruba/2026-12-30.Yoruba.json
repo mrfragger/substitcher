@@ -1,0 +1,61 @@
+{
+  "title": "Ẹ̀jẹ́ tí a sọ kí a tó bí i",
+  "intro": "Kí ìbí tó dé, a máa ń ṣe ìlérí pàtàkì kan ní ìrètí iṣẹ́ ìsìn tí a fi tọkàntọkàn ṣe. A máa ń gbàdúrà fún ààbò, a máa ń yan orúkọ, a sì máa ń gbẹ́kẹ̀lé Allah fún ohun tó tẹ̀lé e. Tọ́pasẹ̀ àwọn àmì tó ń ṣí sílẹ̀ láti ìjẹ́jẹ́ títí dé ìgbẹ́kẹ̀lé, kí a sì ṣí ẹni tí ó wà lẹ́yìn ìtàn yìí payá.",
+  "clues": [
+    "Mo jẹ́jẹ̀ẹ́ fún Allah nípa ohun tí ó wà nínú ikùn mi, tí a yà sọ́tọ̀ fún iṣẹ́ ìsìn tí a yà sọ́tọ̀.",
+    "Mo bí obìnrin kan, Allāhu sì mọ ohun tí mo fi fún mi jùlọ.",
+    "Mo sọ ọmọ tuntun náà ní Mariam.",
+    "Mo wá ààbò lọ́dọ̀ Allah fún ọmọ tuntun àti fún àwọn ọmọ láti ọ̀dọ̀ Sátánì tí a lé kúrò.",
+    "Allah gba ọmọ tuntun naa pẹlu itẹwọgba rere o si fa idagbasoke ni ọna ti o dara.",
+    "Allah fi ọmọ tuntun lé Zakariya lọ́wọ́, ẹni tí ó rí ìpèsè fún ọmọ tuntun náà nínú yàrá mímọ́."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Màríà, ìyá Ísà",
+        "Iyawo Anabi Lutu",
+        "Ìyá Mósè",
+        "Iyawo Imran",
+        "Ìyàwó Fáráò"
+      ],
+      "answer": "Iyawo Imran"
+    },
+    "trial": {
+      "label": "Ìdánwò/Ìṣẹ̀lẹ̀",
+      "options": [
+        "Jíjẹ́ tí a jù sínú iná tí ó tutù tí ó sì ní àlàáfíà",
+        "Jíjẹ́ ọmọ tí a kò tíì bí fún iṣẹ́ ìsìn olùfọkànsìn",
+        "Líla òkun tí ó pín sí méjì kọjá sí ààbò",
+        "Gbígbé ọ̀pá kan tí ó di ejò sókè",
+        "Jíjẹ́ tí ẹja ńlá gbé mì"
+      ],
+      "answer": "Jíjẹ́ ọmọ tí a kò tíì bí fún iṣẹ́ ìsìn olùfọkànsìn"
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Ọ̀pá kan di ejò",
+        "Abo ràkúnmí kan tí a fi ránṣẹ́ gẹ́gẹ́ bí àmì",
+        "Agbọ̀n tí a jù sínú odò kan",
+        "Ọmọ inú oyún",
+        "Ọkọ̀ ayọ́kẹ́lẹ́ tí a kọ́ sórí ilẹ̀ gbígbẹ"
+      ],
+      "answer": "Ọmọ inú oyún"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "A rì mọ́lẹ̀ pẹ̀lú apànìyàn àti ẹgbẹ́ ọmọ ogun",
+        "Allah gba pẹlu itẹwọgba rere",
+        "A mu wa kọja okun si ailewu",
+        "A pa á run nípasẹ̀ ìbúgbàù ńlá kan",
+        "Ẹja gbé e mì, ó sì jù ú sí etíkun lẹ́yìn náà"
+      ],
+      "answer": "Allah gba pẹlu itẹwọgba rere"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

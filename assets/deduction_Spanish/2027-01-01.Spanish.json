@@ -1,0 +1,61 @@
+{
+  "title": "El apoyo designado junto al mensajero",
+  "intro": "Te encuentras con una figura designada como apoyo junto a un mensajero, enviada con un compañero a un tirano, y abandonada entre un pueblo que se vuelve hacia un becerro adornado con ornamentos. Observa las señales de advertencia, moderación y súplica durante su ausencia, e identifica a esta persona en el relato coránico.",
+  "clues": [
+    "Me fue concedido como una misericordia para mi hermano y me hice profeta para estar a su lado.",
+    "Mi hermano le pidió a Alá que les ensanchara el pecho, les facilitara la tarea, les desatara el nudo de la lengua y me designara ministro para participar en la misión.",
+    "Me enviaron con mi hermano ante el faraón con señales claras, pidiendo la liberación de los hijos de Israel.",
+    "Mientras mi hermano estuvo ausente durante el tiempo señalado, yo permanecí entre la gente y les advertí cuando tomaron al becerro como a un dios.",
+    "Cuando mi hermano regresó enfadado y me agarró de la cabeza y la barba, le supliqué que la gente me había vencido y que temía que casi me mataran.",
+    "Le dije a mi hermano que no había desobedecido sus instrucciones, pues temía la división entre los hijos de Israel, y yo era el ministro designado junto con aquel a quien se le había dado el Libro."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "Profeta Yahya",
+        "Profeta Al-Yasa",
+        "Profeta Ilyas",
+        "Profeta Zacarías",
+        "Profeta Harún"
+      ],
+      "answer": "Profeta Harún"
+    },
+    "trial": {
+      "label": "Prueba/Evento",
+      "options": [
+        "Manteniéndonos firmes contra la adoración de becerros durante la ausencia de un hermano.",
+        "Llamar a la gente de Thamud a adorar solo a Alá.",
+        "Ser arrojado a un fuego encendido por un tirano",
+        "Ser tragado por un gran pez después de abandonar una ciudad.",
+        "Resucitar a los muertos con el permiso de Alá"
+      ],
+      "answer": "Manteniéndonos firmes contra la adoración de becerros durante la ausencia de un hermano."
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "La zarza ardiente en el valle sagrado",
+        "El ternero hecho de adornos",
+        "El arca que transportaba al niño a través del río",
+        "La camella enviada como señal",
+        "El vientre del gran pez"
+      ],
+      "answer": "El ternero hecho de adornos"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Sacó a un pueblo de Egipto y recibió la Torá.",
+        "Ahogado con un ejército persiguiendo a un pueblo que huía",
+        "Se convirtió en un ejemplo de advertencia para las generaciones futuras después de negar a los mensajeros.",
+        "Engullidos por la tierra con tesoros enterrados",
+        "Se le concedió la profecía y fue nombrado ministro junto a un hermano."
+      ],
+      "answer": "Se le concedió la profecía y fue nombrado ministro junto a un hermano."
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

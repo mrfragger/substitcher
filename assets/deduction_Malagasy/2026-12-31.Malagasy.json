@@ -1,0 +1,61 @@
+{
+  "title": "Nesorina avy any an-danitra ny Mpampiantrano",
+  "intro": "Manaraka ny fitantaran'ny CORAN momba ny tafika mahery iray izay niara-dia tamin'ny elefanta ary niatrika fiovana tampoka avy any ambony ianao. Nosoloina lesona manaitra ny fahatokisana ny tanjaka, ary ny vokany dia lasa famantarana ho an'ny fisaintsainana. Azonao fantarina ve hoe iza io vondrona io?",
+  "clues": [
+    "Niainga toy ny orinasa goavana izahay, niaraka tamin'ny elefanta.",
+    "Nikasa tetika izahay, ary nataon'i Allah ho very maina ny teti-dratsinay.",
+    "Nisy andian-vorona nirahina avy any ambony hamely antsika.",
+    "Voadona tamin'ireo vato tanimanga natsipin'ireo vorona ireo izahay.",
+    "Taorian'ny fanafihana dia navela toy ny mololo lanin-kanina izahay.",
+    "Nitoraka vato sijjil taminay ny vorona nivory mandra-paharingan'ny miaramilanay maro be."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Iza moa aho?",
+      "options": [
+        "Ireo mpiara-dia amin'ny hady",
+        "Ny vahoakan'ny Thamoud",
+        "Ny Vahoakan'i 'Ad",
+        "Ireo mpiara-dia amin'ny elefanta",
+        "Ny vahoakan'i Tubba"
+      ],
+      "answer": "Ireo mpiara-dia amin'ny elefanta"
+    },
+    "trial": {
+      "label": "Fitsapana/Hetsika",
+      "options": [
+        "Afo nirehitra tao anaty hady ho an'ny mpino",
+        "Tondra-drano nandrava zaridaina roa",
+        "Rivotra mahery vaika naharitra fito alina",
+        "Antsoantso mahery vaika mandrava tanàna iray",
+        "Miaramila iray mandeha miaraka amin'ny elefanta mankany amin'ny toerana masina"
+      ],
+      "answer": "Miaramila iray mandeha miaraka amin'ny elefanta mankany amin'ny toerana masina"
+    },
+    "location": {
+      "label": "Singa fototra",
+      "options": [
+        "Fipoahana mafy avy any an-danitra",
+        "Ny tany mitelina trano fonenana",
+        "Vorona miangona manipy vato vita amin'ny tanimanga masaka",
+        "Tondra-drano nilatsaka teo amin'ny lohasaha iray",
+        "Rivo-doza mahery nalefa hamely ny firenena iray"
+      ],
+      "answer": "Vorona miangona manipy vato vita amin'ny tanimanga masaka"
+    },
+    "outcome": {
+      "label": "vokatra",
+      "options": [
+        "Nilentika teo ambanin'ny rano tondraka",
+        "Voatelina tamin'ny harena ny tany",
+        "Rava tamin'ny antsoantso mahery iray",
+        "Niova ho andry vato tamin'ny alalan'ny fijery iray",
+        "Navela toy ny mololo nohanina"
+      ],
+      "answer": "Navela toy ny mololo nohanina"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

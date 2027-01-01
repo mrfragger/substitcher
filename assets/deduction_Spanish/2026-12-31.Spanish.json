@@ -1,0 +1,61 @@
+{
+  "title": "El anfitrión deshecho del cielo",
+  "intro": "Estás siguiendo un relato coránico sobre un poderoso ejército que marchó con elefantes y sufrió un revés inesperado. La confianza en su fuerza dio paso a una lección impactante, y el resultado se convirtió en una señal para la reflexión. ¿Puedes descubrir quiénes eran estos soldados?",
+  "clues": [
+    "Partimos como una poderosa compañía acompañada de elefantes.",
+    "Tramamos un plan, y Alá hizo que nuestro plan se desviara.",
+    "Bandadas de pájaros fueron enviadas contra nosotros desde lo alto.",
+    "Nos sorprendieron las piedras de arcilla cocida que arrojaban esos pájaros.",
+    "Tras el asalto, quedamos como paja masticada.",
+    "Bandadas de pájaros nos apedrearon con piedras de sijjil hasta que nuestro gran ejército quedó completamente aniquilado."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Quién soy yo?",
+      "options": [
+        "Los Compañeros de la Trinchera",
+        "El pueblo de Thamud",
+        "La gente de 'Ad",
+        "Los compañeros del elefante",
+        "La gente de Tubba"
+      ],
+      "answer": "Los compañeros del elefante"
+    },
+    "trial": {
+      "label": "Prueba/Evento",
+      "options": [
+        "Fuego encendido en una trinchera para los creyentes",
+        "Una inundación destruyó dos jardines.",
+        "Un viento violento que duró siete noches.",
+        "Un poderoso grito destruyendo una ciudad.",
+        "Un ejército marchando con elefantes hacia el santuario."
+      ],
+      "answer": "Un ejército marchando con elefantes hacia el santuario."
+    },
+    "location": {
+      "label": "Elemento clave",
+      "options": [
+        "Una fuerte explosión del cielo",
+        "La tierra se traga una vivienda",
+        "Pájaros en bandadas lanzando piedras de arcilla cocida",
+        "Una inundación se desató sobre un valle.",
+        "Un viento violento enviado contra un pueblo"
+      ],
+      "answer": "Pájaros en bandadas lanzando piedras de arcilla cocida"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Ahogado bajo las aguas de la inundación",
+        "Engullido por la tierra con un tesoro",
+        "Destruido por un solo y poderoso grito",
+        "Convertidas en pilares de piedra por una mirada",
+        "Quedó como paja mordisqueada"
+      ],
+      "answer": "Quedó como paja mordisqueada"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

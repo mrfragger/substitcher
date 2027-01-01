@@ -1,0 +1,61 @@
+{
+  "title": "Omugenyi Akyusiddwa okuva mu Ggulu",
+  "intro": "Olondoola emboozi ya Quran ey’eggye ery’amaanyi eryatambula n’enjovu ne lyolekagana n’okukyuka okw’amangu okuva waggulu. Obwesige mu maanyi bwawa ekifo eky’okuyiga ekikwata, era ebyavaamu byafuuka akabonero ak’okufumiitiriza. Osobola okuzuula ekibinja kino kye kyali?",
+  "clues": [
+    "Twasitula nga ekibinja eky’amaanyi nga tuwerekerwako enjovu.",
+    "Twayiiya olukwe, era Allah yabuzaabuza olukwe lwaffe.",
+    "Ebisibo by’ebinyonyi byasindikibwa okuva waggulu okutulwanyisa.",
+    "Twakubwa amayinja ag’ebbumba eryafumbiddwa ebinyonyi ebyo bye byasuulibwa.",
+    "Oluvannyuma lw’okulumba, twasigala ng’obusaanyi obwaliibwa.",
+    "Ebinyonyi mu bibinja byatukuba amayinja ga sijjil okutuusa eggye lyaffe eddene lwe lyaggwaawo ddala."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nze Ani?",
+      "options": [
+        "Ba Swahaaba b’Omukutu",
+        "Abantu b’e Thamudi",
+        "Abantu ba 'Ad",
+        "Ba Swahaaba ba Njovu",
+        "Abantu b’e Tubba"
+      ],
+      "answer": "Ba Swahaaba ba Njovu"
+    },
+    "trial": {
+      "label": "Okugezesebwa/Ekibaddewo",
+      "options": [
+        "Omuliro gwakutte mu mudumu eri abakkiriza",
+        "Amataba nga gasaanyawo ensuku bbiri",
+        "Empewo ey’amaanyi emala ekiro musanvu",
+        "Enduulu ey’amaanyi ng’esaanyawo ekibuga",
+        "Eggye nga litambula n’enjovu nga lyolekera ekifo ekitukuvu"
+      ],
+      "answer": "Eggye nga litambula n’enjovu nga lyolekera ekifo ekitukuvu"
+    },
+    "location": {
+      "label": "Ekintu Ekikulu",
+      "options": [
+        "Okubwatuka okw’amaanyi okuva mu bbanga",
+        "Ensi ng’emira ekifo eky’okubeeramu",
+        "Ebinyonyi mu bisibo nga bisuula amayinja ag’ebbumba eryafumbibwa",
+        "Amataba agaasumuluddwa ku kiwonvu",
+        "Empewo ey’amaanyi eyasindikibwa ku bantu"
+      ],
+      "answer": "Ebinyonyi mu bisibo nga bisuula amayinja ag’ebbumba erifumbiddwa"
+    },
+    "outcome": {
+      "label": "Ebivudemu",
+      "options": [
+        "Yabbira wansi w’amazzi g’amataba",
+        "Emira ensi n’eky’obugagga",
+        "Yasaanawo olw’okuleekaana okumu okw’amaanyi",
+        "Yafuuka empagi z’amayinja olw’okutunula",
+        "Yalekebwa ng’obusaanyi obuliibwa"
+      ],
+      "answer": "Yalekebwa ng’obusaanyi obuliibwa"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

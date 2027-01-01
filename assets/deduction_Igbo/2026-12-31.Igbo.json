@@ -1,0 +1,61 @@
+{
+  "title": "E wepụrụ onye ọbịa ahụ n'eluigwe",
+  "intro": "Ị na-enyocha akụkọ Quran banyere otu onye agha dị ike nke na-eje ije na enyí wee chee ihu na mberede site n'elu. Obi ike n'ike gbanwere ụzọ maka ihe mmụta dị egwu, ihe si na ya pụta wee bụrụ ihe ịrịba ama maka ịtụgharị uche. Ị nwere ike ịchọpụta onye otu a bụ?",
+  "clues": [
+    "Anyị malitere dị ka ìgwè mmadụ dị ike nke enyí na-eso.",
+    "Anyị chepụtara atụmatụ, Allah wee mee ka atụmatụ anyị gbagọọ agbagọ.",
+    "E si n'elu ziga ìgwè nnụnụ megide anyị.",
+    "Nkume ụrọ e ji ụrọ kpụọ nke nnụnụ ndị ahụ tụbara kụrụ anyị.",
+    "Mgbe mwakpo ahụ gasịrị, a hapụrụ anyị dị ka ahịhịa e riri.",
+    "Nnụnụ ndị nọ n'ìgwè atụrụ tụbara anyị nkume Sijjil ruo mgbe nnukwu onye agha anyị lara kpamkpam."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ònye ka m bụ?",
+      "options": [
+        "Ndị Enyi nke Ọgbà Ili",
+        "Ndị Temọd",
+        "Ndị 'Ad",
+        "Ndị Enyi nke Enyí",
+        "Ndị Tubba"
+      ],
+      "answer": "Ndị Enyi nke Enyí"
+    },
+    "trial": {
+      "label": "Nnwale/Ihe Omume",
+      "options": [
+        "Ọkụ gbara n'ime olulu maka ndị kwere ekwe",
+        "Idei mmiri bibiri ubi abụọ",
+        "Ifufe dị ike nke na-ewe abalị asaa",
+        "Mkpu dị egwu na-ebibi obodo",
+        "Ndị agha na enyí na-aga ebe nsọ"
+      ],
+      "answer": "Ndị agha na enyí na-aga ebe nsọ"
+    },
+    "location": {
+      "label": "Isi Ihe",
+      "options": [
+        "Oké mkpọtụ sitere n'eluigwe",
+        "Ụwa na-elo ebe obibi",
+        "Nnụnụ n'ìgwè atụrụ na-atụba nkume e ji ụrọ kpụọ",
+        "Idei mmiri tọgbọrọ n'elu ndagwurugwu",
+        "Ifufe dị ike nke e zigara megide ndị mmadụ"
+      ],
+      "answer": "Nnụnụ n'ìgwè atụrụ na-atụba nkume e ji ụrọ kpụọ"
+    },
+    "outcome": {
+      "label": "Nsonaazụ",
+      "options": [
+        "Mmiri gbawara n'okpuru mmiri idei mmiri",
+        "Ala loro ya na akụ",
+        "E bibiri ya site n'otu mkpu dị ike",
+        "Elegharịrị m anya dị ka ogidi nkume",
+        "A hapụrụ ya dị ka ahịhịa a na-eri eri"
+      ],
+      "answer": "A hapụrụ ya dị ka ahịhịa a na-eri eri"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Ar gouestl lavaret a-raok ar ganedigezh",
+  "intro": "A-raok ma teufe ur ganedigezh e vez graet ur bromesa sioul en esperañs ur servij dedennet. Kinniget e vez ur bedenn evit bezañ gwarezet, dibabet e vez un anv, ha lakaet e vez fiziañs en Allah evit ar pezh a zeu da heul. Heuliañ ar sinoù a-vremañ eus ar gouestl d'ar fiziañs ha dizoleiñ an identelezh a-dreñv ar gont-mañ.",
+  "clues": [
+    "Graet em eus ur gouestl da Allah diwar-benn ar pezh a oa em c'hof, konsakret evit ur servij dedennet.",
+    "Ganet em eus ur vaouez, hag Allah a ouie gwelloc'h ar pezh am eus ganet.",
+    "Anvet em eus ar bugel nevez-c'hanet Maryam.",
+    "Klasket em eus repu en Allah evit ar bugel nevez-ganet hag evit diskennidi Satan ar skarzhet.",
+    "Allah a zegemeras ar bugel nevez-ganet gant degemer mat hag a lakaas da greskiñ en un doare mat.",
+    "Allah a fizias ar bugel nevez-ganet e Zakariya, hag a gavas boued gant ar bugel nevez-ganet er gambr sakr."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Piv on-me ?",
+      "options": [
+        "Maryam, mamm Isa",
+        "Gwreg ar profed Lut",
+        "Mamm Musa",
+        "Gwreg Imran",
+        "Gwreg Faraon"
+      ],
+      "answer": "Gwreg Imran"
+    },
+    "trial": {
+      "label": "Prouenn/Darvoud",
+      "options": [
+        "Bezañ taolet en un tan deuet da vezañ fresk ha peoc'hus",
+        "Touiñ ar bugel n'eo ket bet ganet d'ur servij dedennet",
+        "Treuziñ ur mor rannet evit bezañ sur",
+        "Sevel ur vazh deuet da vezañ un naer",
+        "Bezañ lonket gant ur pesk bras"
+      ],
+      "answer": "Touiñ ar bugel n'eo ket bet ganet d'ur servij dedennet"
+    },
+    "location": {
+      "label": "Elfenn bennañ",
+      "options": [
+        "Ur vazh troet en un naer",
+        "Ur c'hañvalez kaset evel sin",
+        "Ur paner taolet er stêr",
+        "Ar bugel er c'hof",
+        "Un arc'h savet war an douar sec'h"
+      ],
+      "answer": "Ar bugel er c'hof"
+    },
+    "outcome": {
+      "label": "Disoc'h",
+      "options": [
+        "Beuzet gant un tirant hag un arme",
+        "Degemeret gant Allah gant degemer mat",
+        "Kaset a-dreuz ar mor da lec'h sur",
+        "Distrujet gant un tarzh kreñv",
+        "Lonket gant ur pesk ha taolet war an aod goude-se"
+      ],
+      "answer": "Degemeret gant Allah gant degemer mat"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Die dem Boten zur Seite gestellte Unterstützung",
+  "intro": "Du begegnest einer Gestalt, die einem Boten als Stütze dient, mit einem Begleiter zu einem Tyrannen gesandt wurde und sich inmitten eines Volkes aufhält, das sich einem aus Schmuck gefertigten Kalb zuwendet. Achte während ihrer Abwesenheit auf die Zeichen der Warnung, der Zurückhaltung und der Bitte und identifiziere diese Person anhand der koranischen Überlieferung.",
+  "clues": [
+    "Mir wurde aus Barmherzigkeit gegenüber meinem Bruder das Recht gewährt, zum Propheten berufen zu werden, um an ihrer Seite zu stehen.",
+    "Mein Bruder bat Allah, ihren Brustkorb zu erweitern, ihre Aufgabe zu erleichtern, den Knoten von ihrer Zunge zu lösen und mich als Diener zu ernennen, um an der Mission teilzuhaben.",
+    "Ich wurde zusammen mit meinem Bruder mit deutlichen Zeichen zum Pharao geschickt, in denen zur Freilassung der Kinder Israels aufgerufen wurde.",
+    "Während mein Bruder zur vereinbarten Zeit abwesend war, blieb ich unter dem Volk und warnte sie, als sie das Kalb als Gott ansahen.",
+    "Als mein Bruder wütend zurückkam und mich am Kopf und Bart packte, flehte ich ihn an, dass die Leute mich überwältigt hätten und ich fürchtete, sie würden mich beinahe töten.",
+    "Ich sagte meinem Bruder, dass ich ihrer Anweisung nicht ungehorsam gewesen sei, denn ich fürchtete eine Spaltung unter den Kindern Israels, und ich war der Minister, der neben demjenigen eingesetzt wurde, dem das Buch gegeben wurde."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Prophet Yahya",
+        "Prophet Al-Yasa",
+        "Prophet Ilyas",
+        "Prophet Zakariya",
+        "Prophet Harun"
+      ],
+      "answer": "Prophet Harun"
+    },
+    "trial": {
+      "label": "Prozess/Veranstaltung",
+      "options": [
+        "Standhaftigkeit gegenüber der Kälberverehrung während der Abwesenheit des Bruders",
+        "Aufruf an das Volk der Thamud, allein Allah anzubeten",
+        "In ein von einem Tyrannen entzündetes Feuer geworfen werden",
+        "Nachdem man eine Stadt verlassen hatte, wurde man von einem großen Fisch verschluckt.",
+        "Die Toten mit Allahs Erlaubnis auferwecken"
+      ],
+      "answer": "Standhaftigkeit gegenüber der Kälberverehrung während der Abwesenheit des Bruders"
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Der brennende Dornbusch im heiligen Tal",
+        "Das Kalb aus Ornamenten",
+        "Die Arche, die das Kind über den Fluss trug",
+        "Die Kamelstute wurde als Zeichen geschickt",
+        "Der Bauch des großen Fisches"
+      ],
+      "answer": "Das Kalb aus Ornamenten"
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Er führte ein Volk aus Ägypten heraus und empfing die Tora.",
+        "Ertrunken, während eine Armee ein fliehendes Volk verfolgte",
+        "Wurde zu einem warnenden Beispiel für spätere Generationen, nachdem Boten verleugnet worden waren.",
+        "Von der Erde verschluckt, mit verborgenen Schätzen",
+        "Ihm wurde das Prophetentum verliehen und er wurde neben einem Bruder zum Diener ernannt."
+      ],
+      "answer": "Ihm wurde das Prophetentum verliehen und er wurde neben einem Bruder zum Diener ernannt."
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

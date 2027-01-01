@@ -1,0 +1,61 @@
+{
+  "title": "Az égből leválasztott sereg",
+  "intro": "Egy elefántokkal vonuló, majd hirtelen, felülről érkező fordulattal szembesülő hatalmas sereg Korán-beszámolóját követed nyomon. Az erőbe vetett bizalom utat engedett egy meglepő tanulságnak, és a kimenetel elgondolkodtató jellé vált. Ki tudja feltárni, hogy kik voltak ezek a csoportok?",
+  "clues": [
+    "Hatalmas társaságként indultunk útnak, elefántok kíséretében.",
+    "Cselszövést szőttünk, de Allah félrevezette a tervünket.",
+    "Madárrajokat küldtek ellenünk felülről.",
+    "A madarak által dobált égetett agyagkövek csapódtak ránk.",
+    "A támadás után úgy maradtunk ott, mint a megevett szalma.",
+    "A madarak csapatokba verődve szidzsil kövekkel dobáltak minket, míg hatalmas seregünk teljesen el nem pusztult."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Az árok társai",
+        "Thamud népe",
+        "Az 'Ad népe",
+        "Az elefánt társai",
+        "Tubba népe"
+      ],
+      "answer": "Az elefánt társai"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Tűz gyújtott egy árokban hívőkért",
+        "Két kertet pusztított el az árvíz",
+        "Heves szélvihar hevesen tart hét éjszakán át",
+        "Egy hatalmas kiáltás elpusztít egy várost",
+        "Egy elefántokkal vonuló sereg a szentély felé"
+      ],
+      "answer": "Egy elefántokkal vonuló sereg a szentély felé"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "Egy hangos robbanás az égből",
+        "A föld elnyel egy lakást",
+        "Madarak csapatokban égetett agyagból készült köveket dobálnak",
+        "Egy árvíz lecsapott egy völgyre",
+        "Egy heves szél küldött egy népre"
+      ],
+      "answer": "Madarak csapatokban égetett agyagból készült köveket dobálnak"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Az árvíz alá fulladt",
+        "Elnyelte a föld egy kinccsel",
+        "Egyetlen hatalmas kiáltás pusztította el",
+        "Egy pillantás kőoszlopokká változtatta",
+        "Elhagyva, mint a megevett szalmaszál"
+      ],
+      "answer": "Elhagyva, mint a megevett szalmaszál"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

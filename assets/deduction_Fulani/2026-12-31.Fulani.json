@@ -1,0 +1,61 @@
+{
+  "title": "Host Undone gila e Asamaan",
+  "intro": "Oɗon njiyloo daartol Quraana ko fayti e hoɗdiiɓe doole yahduɓe e kulle, jokkondirɓe e waylowaylo ɗoon e ɗoon ummoraade dow. Hoolaare e doole rokki laawol janngo teskinngo, ko ɗum waɗi ɗum wonti maande miijo. Mbele aɗa waawi udditaade hol ko ndee fedde wonnoo?",
+  "clues": [
+    "Min njalti ko e fedde dooleere wonnde e kulle.",
+    "Min ciwti feere, Alla majjini feere amen.",
+    "Koɗorɗe colli neldaa e amen gila dow.",
+    "Min piyi ko kaaƴe loope bakkaaɗe ɗe ɗeen colli mberli.",
+    "Caggal njillu nguu, min keddii no huɗo ñaametee nii.",
+    "Colli e nder laylayti pelli min kaaƴe sijjil haa koɗo amen mawɗo oo ɓuuɓtii haa laaɓi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hol ko ngonmi?",
+      "options": [
+        "Sahaabaaɓe Trench",
+        "Yimɓe Samuuda",
+        "Yimɓe 'Aad",
+        "Sahaabaaɓe Kuuɓal",
+        "Yimɓe Tubba"
+      ],
+      "answer": "Sahaabaaɓe Kuuɓal"
+    },
+    "trial": {
+      "label": "Ñaawoore/Kewu",
+      "options": [
+        "Yiite huɓɓi e nder ŋoral ngam goonɗinɓe",
+        "Ilam ina halka gesaaji ɗiɗi",
+        "Henndu mawndu duumiindu jammaaji jeeɗiɗi",
+        "Wullaango mawngo ina halka wuro",
+        "Konu ina yahra e kulle feewde nokku ceniɗo"
+      ],
+      "answer": "Konu ina yahra e kulle feewde nokku ceniɗo"
+    },
+    "location": {
+      "label": "Elemen keyɗo",
+      "options": [
+        "Puccu mawngu ummoraade e asamaan",
+        "Leydi ina muña hoɗorde",
+        "Colli e nder laylayti ina mberloo kaaƴe loopal ɓuuɓngal",
+        "Ilam yaltinaa e dow falnde",
+        "Henndu bonndu neldaandu e leñol"
+      ],
+      "answer": "Colli e nder laylayti ina mberloo kaaƴe loopal ɓuuɓngal"
+    },
+    "outcome": {
+      "label": "Keeɓal",
+      "options": [
+        "Njokki les ndiyam ilam",
+        "Muuɗi leydi e ngalu",
+        "Halkaama e wullaango wooto tiiɗngo",
+        "Turtii e pilli kaaƴe e gite",
+        "Heddii ko no huɗo ñaametee"
+      ],
+      "answer": "Heddii ko no huɗo ñaametee"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

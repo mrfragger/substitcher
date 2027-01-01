@@ -1,0 +1,61 @@
+{
+  "title": "Värden förkastad från himlen",
+  "intro": "Du spårar en koransk berättelse om en mäktig skara som marscherade med elefanter och mötte en plötslig omvändning uppifrån. Tilltron till styrka gav vika för en slående lärdom, och resultatet blev ett tecken för reflektion. Kan du avslöja vem denna grupp var?",
+  "clues": [
+    "Vi gav oss av som ett mäktigt sällskap åtföljda av elefanter.",
+    "Vi smidde en plan, och Allah lät vår plan gå vilse.",
+    "Fågelflockar skickades mot oss från ovan.",
+    "Vi träffades av stenar av bränd lera som kastades av de där fåglarna.",
+    "Efter överfallet var vi kvar som uppätna halmstrån.",
+    "Fåglar i flock kastade oss med sijjil-stenar tills vår stora här var fullständigt förintad."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Skyttegravens följeslagare",
+        "Folket i Thamud",
+        "Folket i 'Ad",
+        "Elefantens följeslagare",
+        "Tubbas folk"
+      ],
+      "answer": "Elefantens följeslagare"
+    },
+    "trial": {
+      "label": "Test/Evenemang",
+      "options": [
+        "Eld tändes i en dike för troende",
+        "En översvämning förstörde två trädgårdar",
+        "En våldsam vind som varade i sju nätter",
+        "Ett mäktigt rop som förgör staden",
+        "En armé marscherar med elefanter mot reservatet"
+      ],
+      "answer": "En armé marscherar med elefanter mot reservatet"
+    },
+    "location": {
+      "label": "Nyckelelement",
+      "options": [
+        "En hög smäll från himlen",
+        "Jorden som slukar en boning",
+        "Fåglar i flockar kastar stenar av bakad lera",
+        "En översvämning släpptes ut över en dal",
+        "En våldsam vind sänds mot ett folk"
+      ],
+      "answer": "Fåglar i flockar kastar stenar av bakad lera"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Drunknade under översvämningsvatten",
+        "Slukad av jorden med en skatt",
+        "Förstört av ett enda mäktigt rop",
+        "Vändde sig till stenpelare av en blick",
+        "Lämnad som uppätet halmstrå"
+      ],
+      "answer": "Lämnad som uppätet halmstrå"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

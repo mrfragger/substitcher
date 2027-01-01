@@ -1,0 +1,61 @@
+{
+  "title": "Hanaq pachamanta mana ruwasqa Anfitrión",
+  "intro": "Qamqa qatipachkankim Quranpa willakuyninta, huk kallpasapa anfitrionmanta, payqa elefantekunawanmi purirqa, hinaspam hanaqmanta qunqayllamanta kutichiywan tuparqa. Kallpapi hapipakuyqa admirakuypaq yachachikuymanmi tikrakurqa, chaymantam imapas lluqsisqanqa yuyaymanaypaq señalman tikrakurqa. ¿Atiwaqchu reparayta pikunachus kay t’aqa kasqanmanta?",
+  "clues": [
+    "Elefantekunawan kuska kallpasapa compañía hina purirqayku.",
+    "Huk tramatan yuyaykurqayku, Allahtaq tramaykuta pantachirqan.",
+    "Hanaq pachamantan t'aqa p'isqokuna contraykuman kachamuwarqanku.",
+    "Chay pisqukunapa wischusqan yanusqa t’uru rumikunam llachpaykuwarqaku.",
+    "Chay maqasqanku qhepamanmi mikhusqa paja hina qhepakurqayku.",
+    "Ovejakunapi p’isqokunan sijjil rumikunawan maqawaqku, hatun anfitrionkuta manaña imatapas ruwanankama."
+  ],
+  "categories": {
+    "identity": {
+      "label": "¿Pitaq kani?",
+      "options": [
+        "Trincherapa Compañeros nisqakuna",
+        "Thamud llaqta runakuna",
+        "Runakuna 'Ad",
+        "Elefantepa Compañeros nisqakuna",
+        "Tubba llaqta runakuna"
+      ],
+      "answer": "Elefantepa Compañeros nisqakuna"
+    },
+    "trial": {
+      "label": "Prueba/Evento nisqa",
+      "options": [
+        "Iñiqkunapaq huk zanjapi nina rawrarirqa",
+        "Iskay huertakunata tuñichispa unu hunt’aykusqan",
+        "Qanchis tutakama sinchi wayra",
+        "Huk llaqtata thuñichiq kallpasapa qapariy",
+        "Huk ejercito elefantekunawan santuarioman purishaq"
+      ],
+      "answer": "Huk ejercito elefantekunawan santuarioman purishaq"
+    },
+    "location": {
+      "label": "Elemento Clave nisqa",
+      "options": [
+        "Hanaq pachamanta sinchi kallpawan phatay",
+        "Huk tiyay wasi millp’uq pacha",
+        "T’uru t’aqa t’aqapi p’isqokuna t’uru t’urumanta rumikunata wikch’uq",
+        "Huk wayq’o pataman kacharisqa unu hunt’a",
+        "Huk llaqta contra kachasqa sinchi wayra"
+      ],
+      "answer": "T’uru t’aqa t’aqapi p’isqokuna t’uru t’urumanta rumikunata wikch’uq"
+    },
+    "outcome": {
+      "label": "Tukusqa",
+      "options": [
+        "Unu hunt’a unu ukhupi unupi chinkasqa",
+        "Kay pachawan millp’usqa qhapaq kaywan",
+        "Huklla kallpasapa qapariywan chinkachisqa",
+        "Huk qhawariywan rumi pilarkunaman tikrasqa",
+        "Mikhusqa paja hina saqisqa"
+      ],
+      "answer": "Mikhusqa paja hina saqisqa"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

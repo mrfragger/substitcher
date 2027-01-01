@@ -1,0 +1,61 @@
+{
+  "title": "Sipò ki te nonmen bò kote mesaje a",
+  "intro": "Ou rankontre yon figi yo nonmen kòm sipò bò kote yon mesaje, yo voye l ak yon konpayon bò kote yon tiran, epi yo kite l nan mitan yon pèp ki vire gade yon ti bèf ki fèt ak bijou. Swiv siy avètisman, kontrent, ak apèl pandan yon absans, epi idantifye moun sa a nan resi Koranik la.",
+  "clues": [
+    "Mwen te resevwa mizèrikòd pou frè mwen, epi mwen te fè yon pwofèt pou kanpe bò kote yo.",
+    "Frè m nan te mande Allah pou l louvri lestonmak yo, fasilite travay yo, demare ne ki nan lang yo, epi nonmen m kòm minis pou patisipe nan misyon an.",
+    "Yo te voye m' ansanm ak frè m' bò kot Farawon an avèk siy klè, pou mande liberasyon pitit Izrayèl yo.",
+    "Pandan frè m nan te absan pou lè a te fikse a, mwen te rete nan mitan pèp la epi mwen te avèti yo lè yo te pran ti bèf la pou yon dye.",
+    "Lè frè m nan te retounen fache epi li te kenbe m nan tèt ak nan bab, mwen te di ke pèp la te domine m epi mwen te pè yo ta prèske touye m.",
+    "Mwen te di frè m nan ke mwen pa t dezobeyi enstriksyon yo a, paske mwen te pè divizyon nan mitan Pitit Izrayèl yo, epi mwen te minis la nonmen ansanm ak moun ki te resevwa Liv la."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki moun mwen ye?",
+      "options": [
+        "Pwofèt Yahya",
+        "Pwofèt Al-Yasa",
+        "Pwofèt Ilyas",
+        "Pwofèt Zakariya",
+        "Pwofèt Aroun"
+      ],
+      "answer": "Pwofèt Aroun"
+    },
+    "trial": {
+      "label": "Pwosè/Evènman",
+      "options": [
+        "Kanpe fèm kont adorasyon ti bèf pandan absans yon frè",
+        "Apèl pèp Thamoud la pou adore Allah sèlman",
+        "Yo jete yo nan yon dife yon tiran limen",
+        "Yon gwo pwason vale l apre l fin kite yon vil.",
+        "Rezisite moun ki mouri yo avèk pèmisyon Allah"
+      ],
+      "answer": "Kanpe fèm kont adorasyon ti bèf pandan absans yon frè"
+    },
+    "location": {
+      "label": "Eleman kle",
+      "options": [
+        "Ti touf bwa ​​k ap boule nan vale sakre a",
+        "Ti bèf la te fèt ak bijou",
+        "Lach la ki t ap pote tibebe a lòt bò larivyè a",
+        "Chamo fi a voye kòm yon siy",
+        "Vant gwo pwason an"
+      ],
+      "answer": "Ti bèf la te fèt ak bijou"
+    },
+    "outcome": {
+      "label": "Rezilta",
+      "options": [
+        "Li te mennen yon pèp soti nan peyi Lejip epi li te resevwa Tora a",
+        "Nwaye ak yon lame k ap kouri dèyè yon pèp k ap sove",
+        "Li tounen yon egzanp avètisman pou jenerasyon ki vin apre yo apre yo fin nye mesaje yo",
+        "Latè vale l ak trezò antere yo",
+        "Yo te ba li pwofesi epi yo te nonmen l minis bò kote yon frè"
+      ],
+      "answer": "Yo te ba li pwofesi epi yo te nonmen l minis bò kote yon frè"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

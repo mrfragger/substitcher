@@ -1,0 +1,61 @@
+{
+  "title": "Osmondan tushirilgan mezbon",
+  "intro": "Siz fillar bilan yurish qilgan va yuqoridan to'satdan teskari yo'nalishga duch kelgan qudratli qo'shinning Qur'ondagi hikoyasini kuzatib bormoqdasiz. Kuchga bo'lgan ishonch ajoyib saboq bilan almashtirildi va natija mulohaza qilish uchun belgi bo'ldi. Bu guruh kim bo'lganini aniqlay olasizmi?",
+  "clues": [
+    "Biz fillar hamrohligida kuchli bir guruh bo'lib yo'lga chiqdik.",
+    "Biz hiyla-nayrang tuzdik, Alloh esa bizning hiyla-nayrangimizni barbod qildi.",
+    "Yuqoridan bizga qushlarning suruvlari yuborildi.",
+    "Bizni o'sha qushlar otgan pishgan loydan yasalgan toshlar urib yubordi.",
+    "Hujumdan keyin biz yeyilgan somon kabi qoldik.",
+    "Qushlar to'da-to'da bo'lib, buyuk qo'shinimiz butunlay yo'q qilinmaguncha bizga Sijjil toshlarini otdilar."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Xandaqdagi sahobalar",
+        "Samud qavmi",
+        "Od qavmi",
+        "Filning sheriklari",
+        "Tubba xalqi"
+      ],
+      "answer": "Filning sheriklari"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Mo'minlar uchun xandaqda olov yoqildi",
+        "Suv toshqini ikkita bog'ni vayron qildi",
+        "Yetti kecha davom etgan kuchli shamol",
+        "Shaharni vayron qiluvchi kuchli qichqiriq",
+        "Qo'shin fillar bilan ma'bad tomon yurish qilmoqda"
+      ],
+      "answer": "Qo'shin fillar bilan ma'bad tomon yurish qilmoqda"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Osmondan baland ovoz",
+        "Yer uyni yutib yubormoqda",
+        "Qushlar suruvda pishgan loydan toshlar otishmoqda",
+        "Vodiyga suv toshqini qo'zg'atildi",
+        "Bir xalqqa qarshi yuborilgan shiddatli shamol"
+      ],
+      "answer": "Qushlar suruvda pishgan loydan toshlar otishmoqda"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Toshqin suvlari ostida cho'kib ketdi",
+        "Yer xazina bilan yutib yubordi",
+        "Bitta kuchli qichqiriq bilan vayron qilingan",
+        "Bir nigoh bilan tosh ustunlarga aylandi",
+        "Yeyilgan somon kabi qoldi"
+      ],
+      "answer": "Yeyilgan somon kabi qoldi"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

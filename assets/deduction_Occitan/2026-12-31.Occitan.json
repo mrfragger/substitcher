@@ -1,0 +1,61 @@
+{
+  "title": "L'òste desfach del cèl",
+  "intro": "Traçatz un compte rendut alcoranic d'una òste poderosa que marchèt amb d'elefants e afrontèt un revirament subte de naut. La confiéncia dins la fòrça donèt luòc a una leiçon frapanta, e lo resultat venguèt un signe de reflexion. Podètz descobrir qual èra aquel grop?",
+  "clues": [
+    "Partiguèrem coma una companhiá poderosa acompanhada d'elefants.",
+    "Avèm concebut un complòt, e Allah faguèt que nòstre complòt s'enganèt.",
+    "De tropèls d'aucèls foguèron mandats contra nosautres de naut.",
+    "Foguèrem tustats per de pèiras d'argila hornada getadas per aqueles aucèls.",
+    "Après l’assaut, foguèrem daissats coma de palha manjada.",
+    "D'aucèls en tropèls nos lançavan de pèiras de sijjil fins que nòstre grand òste foguèt completament desfach."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui soi ieu?",
+      "options": [
+        "Los Companhs de la Trinchera",
+        "Lo pòble de Thamud",
+        "La Gente de 'Ad",
+        "Los Companhons de l'Elefant",
+        "Lo pòble de Tubba"
+      ],
+      "answer": "Los Companhons de l'Elefant"
+    },
+    "trial": {
+      "label": "Ensag/Eveniment",
+      "options": [
+        "Fuòc alucat dins una trincheta pels cresents",
+        "Una inondacion destruissent dos jardins",
+        "Un vent violent durant sèt nuèches",
+        "Un crit poderós que destrusís una vila",
+        "Una armada que marcha amb d'elefants cap al santuari"
+      ],
+      "answer": "Una armada que marcha amb d'elefants cap al santuari"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Un còp fòrt del cèl",
+        "La tèrra engolint un abitatge",
+        "D'aucèls en tropèls lançant de pèiras d'argila cuècha",
+        "Una inondacion liberada sus una val",
+        "Un vent violent mandat contra un pòble"
+      ],
+      "answer": "D'aucèls en tropèls lançant de pèiras d'argila cuècha"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Afogat jos las aigas d'inondacion",
+        "Engolit per la tèrra amb un tresaur",
+        "Destruch per un sol crit poderós",
+        "Virat en pilars de pèira per un agach",
+        "Daissat coma de palha manjada"
+      ],
+      "answer": "Daissat coma de palha manjada"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

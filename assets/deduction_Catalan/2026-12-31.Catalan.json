@@ -1,0 +1,61 @@
+{
+  "title": "L'hoste desfet del cel",
+  "intro": "Esteu traçant un relat alcorànic d'una poderosa multitud que va marxar amb elefants i es va enfrontar a un canvi sobtat des de dalt. La confiança en la força va donar pas a una lliçó sorprenent, i el resultat es va convertir en un signe per a la reflexió. Podeu descobrir qui era aquest grup?",
+  "clues": [
+    "Vam sortir com una poderosa companyia acompanyats d'elefants.",
+    "Vam idear un complot, i Al·là va fer que el nostre complot es desviés.",
+    "Esbarts d'ocells van ser enviats contra nosaltres des de dalt.",
+    "Ens van colpejar unes pedres d'argila cuita llançades per aquells ocells.",
+    "Després de l'assalt, ens van deixar com palla menjada.",
+    "Els ocells en estols ens van llançar pedres de sijjil fins que el nostre gran host va ser completament desfet."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui sóc jo?",
+      "options": [
+        "Els companys de la trinxera",
+        "La gent de Thamud",
+        "La gent d'Ad",
+        "Els companys de l'elefant",
+        "La gent de Tubba"
+      ],
+      "answer": "Els companys de l'elefant"
+    },
+    "trial": {
+      "label": "Prova/Esdeveniment",
+      "options": [
+        "Foc encès en una trinxera per als creients",
+        "Una inundació destrueix dos jardins",
+        "Un vent violent que va durar set nits",
+        "Un crit poderós destruint una ciutat",
+        "Un exèrcit marxant amb elefants cap al santuari"
+      ],
+      "answer": "Un exèrcit marxant amb elefants cap al santuari"
+    },
+    "location": {
+      "label": "Element clau",
+      "options": [
+        "Un fort esclat del cel",
+        "La terra engolint-se una casa",
+        "Ocells en ramats llançant pedres d'argila cuita",
+        "Una inundació alliberada sobre una vall",
+        "Un vent violent enviat contra un poble"
+      ],
+      "answer": "Ocells en ramats llançant pedres d'argila cuita"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Ofegat sota les aigües de la inundació",
+        "Engolit per la terra amb un tresor",
+        "Destruït per un sol crit poderós",
+        "Convertits en pilars de pedra per una mirada",
+        "Deixat com palla menjada"
+      ],
+      "answer": "Deixat com palla menjada"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Elçinin yanında təyin olunmuş dəstək",
+  "intro": "Siz elçinin yanında dəstək olmaq üçün təyin olunmuş, zalım bir şəxsə yoldaşla göndərilmiş və bəzəklərdən düzəldilmiş buzova tərəf dönən bir qövm arasında qoyulmuş bir şəxslə qarşılaşırsınız. Yoxluq zamanı xəbərdarlıq, çəkindirmə və çağırış əlamətlərinə əməl edin və bu şəxsi Quran ayələrindən tanıyın.",
+  "clues": [
+    "Məni qardaşıma rəhmət olaraq verdilər və onların yanında durmaq üçün bir peyğəmbər təyin etdilər.",
+    "Qardaşım Allahdan onların sinələrini genişləndirməsini, işlərini asanlaşdırmasını, dillərindəki düyünü açmasını və məni bu missiyanı bölüşmək üçün bir ruhani təyin etməsini dilədi.",
+    "Mən qardaşımla birlikdə açıq-aydın möcüzələrlə Fironun yanına göndərildim və İsrail oğullarının azad edilməsini istədim.",
+    "Qardaşım təyin olunmuş vaxtda orada olmadığı müddətdə mən xalqın arasında qaldım və buzovu tanrı kimi qəbul etdikləri zaman onları xəbərdar etdim.",
+    "Qardaşım qəzəblə qayıdıb başımdan və saqqalımdan tutduqda, camaatın məni üstələdiyini yalvardım və az qala məni öldürəcəklərindən qorxdum.",
+    "Qardaşıma dedim ki, onların göstərişinə itaət etməmişəm, çünki İsrail oğulları arasında bölünmədən qorxmuşam və mən Kitab verilənin yanında təyin olunmuş keşiş idim."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mən kiməm?",
+      "options": [
+        "Yəhya peyğəmbər",
+        "Peyğəmbər Əl-Yəsa",
+        "İlyas peyğəmbər",
+        "Zəkəriyyə peyğəmbər",
+        "Harun peyğəmbər"
+      ],
+      "answer": "Harun peyğəmbər"
+    },
+    "trial": {
+      "label": "Sınaq/Tədbir",
+      "options": [
+        "Qardaşının yoxluğunda buzova ibadət etməyə qarşı qətiyyətli olmaq",
+        "Səmud qövmünü tək Allaha ibadət etməyə çağırmaq",
+        "Bir zalım tərəfindən yandırılan oda atılmaq",
+        "Şəhərdən çıxdıqdan sonra böyük bir balığın udması",
+        "Allahın izni ilə ölüləri diriltmək"
+      ],
+      "answer": "Qardaşının yoxluğunda buzova ibadət etməyə qarşı qətiyyətli olmaq"
+    },
+    "location": {
+      "label": "Əsas element",
+      "options": [
+        "Müqəddəs vadidə yanan kol",
+        "Bəzək əşyalarından hazırlanmış buzov",
+        "Körpəni çayın o tayına aparan gəmi",
+        "Bir əlamət olaraq göndərilən dişi dəvə",
+        "Böyük balığın qarnı"
+      ],
+      "answer": "Bəzək əşyalarından hazırlanmış buzov"
+    },
+    "outcome": {
+      "label": "Nəticə",
+      "options": [
+        "Misirdən bir xalqı çıxardı və Tövratı qəbul etdi",
+        "Qaçan bir xalqı təqib edən bir ordu ilə boğuldu",
+        "Elçiləri inkar etdikdən sonra sonrakı nəsillər üçün xəbərdarlıq nümunəsinə çevrildi",
+        "Torpaq basdırılmış xəzinələr ilə udulmuş",
+        "Peyğəmbərlik verildi və qardaşının yanında vəzir təyin edildi"
+      ],
+      "answer": "Peyğəmbərlik verildi və qardaşının yanında vəzir təyin edildi"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Inkunga yashyizweho iruhande rw'Intumwa",
+  "intro": "Uhura n'umuntu washyizweho nk'inkunga iruhande rw'intumwa, woherejwe n'inshuti ku munyagitugu, kandi usigaye mu bantu bahindukirira inyana yakozwe mu mitako. Kurikiza ibimenyetso byo kuburira, kwifata no gutabaza mu gihe utari kumwe, kandi umenye uwo muntu mu nkuru ya Korowani.",
+  "clues": [
+    "Nahawe imbabazi kuri mwene data, maze mpabwa umuhanuzi wo kuba iruhande rwabo.",
+    "Mukuru wanjye yasabye Allah ko yagura igituza cyabo, akaborohereza akazi, agapfundura ipfundo ku rurimi rwabo, kandi akanshyiraho nk'umupasiteri wo kwifatanya mu butumwa.",
+    "Natumwe kwa Farawo ndi kumwe na murumuna wanjye, nsaba ko abana ba Isirayeli barekurwa.",
+    "Mu gihe umuvandimwe wanjye yari adahari mu gihe cyagenwe, nagumye mu bantu ndababurira igihe bafataga inyana nk'imana.",
+    "Ubwo mukuru wanjye yagarukaga arakaye akanfata ku mutwe no ku bwanwa, nasabye ko abantu bantsinze kandi nari mfite ubwoba ko bari hafi kunyica.",
+    "Nabwiye mwene data ko ntanze kumvira amabwiriza yabo, kuko natinyaga amacakubiri mu bana ba Isirayeli, kandi nari umukozi washyizweho hamwe n'uwahawe igitabo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndi nde?",
+      "options": [
+        "Intumwa Yahya",
+        "Intumwa Al-Yasa",
+        "Intumwa Ilyas",
+        "Intumwa Zakariya",
+        "Intumwa Harun"
+      ],
+      "answer": "Intumwa Harun"
+    },
+    "trial": {
+      "label": "Igeragezwa/Ikibazo",
+      "options": [
+        "Guhagarara ushikamye mu kurwanya gusenga inyana mu gihe umuvandimwe atari ahari",
+        "Guhamagarira abantu ba Thamud gusenga Allah wenyine",
+        "Gutabwa mu muriro watwitswe n'umunyagitugu",
+        "Kumirwa n'ifi nini nyuma yo kuva mu mujyi",
+        "Kuzura abapfuye ku ruhushya rwa Allah"
+      ],
+      "answer": "Guhagarara ushikamye mu kurwanya gusenga inyana mu gihe umuvandimwe atari ahari"
+    },
+    "location": {
+      "label": "Ikintu cy'ingenzi",
+      "options": [
+        "Igihuru cyakaga mu kibaya gitagatifu",
+        "Inyana ikozwe mu mitako",
+        "Ubwato butwaye umwana bwambutse uruzi",
+        "Ingamiya y'ingore yoherejwe nk'ikimenyetso",
+        "Inda y'ifi nini"
+      ],
+      "answer": "Inyana ikozwe mu mitako"
+    },
+    "outcome": {
+      "label": "Ibisubizo",
+      "options": [
+        "Yakuye abantu mu Misiri maze ahabwa Torah",
+        "Barohamye n'ingabo zikurikiranye abantu bahunze",
+        "Byahinduwe urugero rw'umuburo ku bisekuruza bizaza nyuma yo guhakana intumwa",
+        "Yamizwe n'isi n'ubutunzi buhishwe",
+        "Yahawe ubuhanuzi kandi agirwa umukozi w'Imana iruhande rw'umuvandimwe"
+      ],
+      "answer": "Yahawe ubuhanuzi kandi agirwa umukozi w'Imana iruhande rw'umuvandimwe"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

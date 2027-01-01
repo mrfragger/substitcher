@@ -1,0 +1,61 @@
+{
+  "title": "Zavjet izgovoren prije rođenja",
+  "intro": "Prije rođenja djeteta, daje se svečano obećanje u nadi predane službe. Upućuje se molitva za zaštitu, bira se ime i polaže se povjerenje u Allaha za ono što slijedi. Pratite znakove koji se razvijaju od zavjeta do povjeravanja i otkrijte identitet koji stoji iza ovog izvještaja.",
+  "clues": [
+    "Dao sam zavjet Allahu u vezi s onim što je bilo u mojoj utrobi, posvećeno za predanu službu.",
+    "Rodila sam ženku, a Allah je najbolje znao šta sam rodila.",
+    "Novorođenčetu sam dao ime Maryam.",
+    "Tražio sam utočište kod Allaha za novorođenče i za potomstvo od prognanika šejtana.",
+    "Allah je prihvatio novorođenče s lijepim prihvatanjem i učinio da raste na lijep način.",
+    "Allah je povjerio novorođenče Zakariji, koji je opskrbu novorođenčetom pronašao u svetoj odaji."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko sam ja?",
+      "options": [
+        "Merjem, majka Ise",
+        "Žena proroka Luta",
+        "Musina majka",
+        "Imranova supruga",
+        "Faraonova žena"
+      ],
+      "answer": "Imranova supruga"
+    },
+    "trial": {
+      "label": "Proba/Događaj",
+      "options": [
+        "Biti bačen u vatru koja je postala hladna i mirna",
+        "Zavjetovanje nerođenog djeteta na predanu službu",
+        "Prelazak podijeljenog mora do sigurnosti",
+        "Podizanje štapa koji se pretvorio u zmiju",
+        "Biti progutan od strane velike ribe"
+      ],
+      "answer": "Zavjetovanje nerođenog djeteta na predanu službu"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Štap se pretvorio u zmiju",
+        "Kamila poslana kao znak",
+        "Korpa bačena u rijeku",
+        "Dijete u maternici",
+        "Arka izgrađena na suhom"
+      ],
+      "answer": "Dijete u maternici"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Utopljen s tiraninom i vojskom",
+        "Prihvaćen od Allaha s lijepim prihvatanjem",
+        "Vođen preko mora na sigurno",
+        "Uništeno snažnom eksplozijom",
+        "Progutala ga je riba, a zatim izbacila na obalu"
+      ],
+      "answer": "Prihvaćen od Allaha s lijepim prihvatanjem"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

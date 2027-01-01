@@ -1,0 +1,61 @@
+{
+  "title": "O apoio designado ao lado do mensageiro",
+  "intro": "Você se depara com uma figura designada como apoio ao lado de um mensageiro, enviado com um companheiro a um tirano, e deixado entre um povo que se volta para um bezerro feito de ornamentos. Observe os sinais de advertência, contenção e apelo durante uma ausência e identifique essa pessoa a partir do relato do Alcorão.",
+  "clues": [
+    "Fui agraciado como uma misericórdia para meu irmão e feito profeta para estar ao lado deles.",
+    "Meu irmão pediu a Alá que expandisse seus corações, facilitasse sua tarefa, desatasse o nó em suas línguas e me nomeasse ministro para compartilhar da missão.",
+    "Fui enviado com meu irmão ao Faraó com sinais claros, pedindo a libertação dos Filhos de Israel.",
+    "Enquanto meu irmão estava ausente no tempo determinado, permaneci entre o povo e os adverti quando tomaram o bezerro como um deus.",
+    "Quando meu irmão voltou furioso e me agarrou pela cabeça e pela barba, implorei, dizendo que as pessoas me haviam dominado e que eu temia que quase me matassem.",
+    "Eu disse ao meu irmão que não havia desobedecido às suas instruções, pois temia a divisão entre os Filhos de Israel, e eu era o ministro designado ao lado daquele que recebeu o Livro."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "Profeta Yahya",
+        "Profeta Al-Yasa",
+        "Profeta Ilyas",
+        "Profeta Zacarias",
+        "Profeta Harun"
+      ],
+      "answer": "Profeta Harun"
+    },
+    "trial": {
+      "label": "Teste/Evento",
+      "options": [
+        "Mantendo-se firme contra a adoração de bezerros durante a ausência de um irmão.",
+        "Convocando o povo de Thamud a adorar somente a Alá.",
+        "Ser atirado em um fogo aceso por um tirano",
+        "Ser engolido por um grande peixe após sair de uma cidade",
+        "Ressuscitar os mortos com a permissão de Alá"
+      ],
+      "answer": "Mantendo-se firme contra a adoração de bezerros durante a ausência de um irmão."
+    },
+    "location": {
+      "label": "Elemento chave",
+      "options": [
+        "A sarça ardente no vale sagrado",
+        "O bezerro feito de ornamentos",
+        "A arca que transportava o bebê através do rio",
+        "A camela enviou um sinal.",
+        "A barriga do grande peixe"
+      ],
+      "answer": "O bezerro feito de ornamentos"
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Liderou um povo para fora do Egito e recebeu a Torá.",
+        "Afogado por um exército que perseguia um povo em fuga.",
+        "Tornou-se um exemplo de advertência para as gerações futuras após negar os mensageiros.",
+        "Engolidos pela terra com tesouros enterrados",
+        "Recebeu o dom da profecia e foi nomeado ministro ao lado de um irmão."
+      ],
+      "answer": "Recebeu o dom da profecia e foi nomeado ministro ao lado de um irmão."
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

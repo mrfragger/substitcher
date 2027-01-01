@@ -1,0 +1,61 @@
+{
+  "title": "Umushyitsi yakuwe mu kirere",
+  "intro": "Uri gukurikirana inkuru ya Korowani ivuga ku ngabo zikomeye zagiye hamwe n'inzovu maze zihura n'impinduka zitunguranye ziturutse hejuru. Kwiringira imbaraga byasimbuwe n'isomo rikomeye, maze ibyavuyemo biba ikimenyetso cyo gutekerezaho. Ese ushobora kumenya abo iri tsinda ryari?",
+  "clues": [
+    "Twatangiye urugendo turi itsinda rikomeye riherekejwe n'inzovu.",
+    "Twateguye umugambi, maze Allah ahindura umugambi wacu.",
+    "Inyoni nyinshi zoherejwe ziturutse hejuru kugira ngo ziturwanye.",
+    "Twakubiswe n'amabuye y'ibumba ryatetse yajugunywe n'izo nyoni.",
+    "Nyuma y'igitero, twasigaye turi nk'ibyatsi byariwe.",
+    "Inyoni zari mu mikumbi zaratuteye amabuye ya sijjil kugeza ubwo ingabo zacu nini zarimbukaga burundu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndi nde?",
+      "options": [
+        "Abagenzi bo mu muyoboro w'amazi",
+        "Abaturage ba Thamud",
+        "Abantu bo muri 'Ad",
+        "Abagenzi b'inzovu",
+        "Abaturage ba Tubba"
+      ],
+      "answer": "Abagenzi b'inzovu"
+    },
+    "trial": {
+      "label": "Igeragezwa/Ikibazo",
+      "options": [
+        "Umuriro wacanye mu mwobo ku bemera",
+        "Umwuzure wangije ubusitani bubiri",
+        "Umuyaga ukomeye wamaze amajoro arindwi",
+        "Induru ikomeye isenya umujyi",
+        "Ingabo zigenda n'inzovu zigana ahantu heza ho gusengera"
+      ],
+      "answer": "Ingabo zigenda n'inzovu zigana ahantu heza ho gusengera"
+    },
+    "location": {
+      "label": "Ikintu cy'ingenzi",
+      "options": [
+        "Urusaku rwinshi rwaturutse mu ijuru",
+        "Isi iramira ubuturo",
+        "Inyoni mu mikumbi zitera amabuye y'ibumba ryatetse",
+        "Umwuzure warekuwe mu kibaya",
+        "Umuyaga w'inkazi woherejwe ku bwoko"
+      ],
+      "answer": "Inyoni mu mikumbi zitera amabuye y'ibumba ryatetse"
+    },
+    "outcome": {
+      "label": "Ibisubizo",
+      "options": [
+        "Barohamye munsi y'amazi y'umwuzure",
+        "Yamizwe n'isi n'ubutunzi",
+        "Yasenyutse kubera induru imwe ikomeye",
+        "Yahindukiye inkingi z'amabuye n'amaso",
+        "Basigaye nk'ibyatsi biriwe"
+      ],
+      "answer": "Basigaye nk'ibyatsi biriwe"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

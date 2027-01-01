@@ -1,0 +1,61 @@
+{
+  "title": "Chủ nhân bị hủy diệt từ trên trời",
+  "intro": "Bạn đang lần theo một câu chuyện trong kinh Qur'an về một đạo quân hùng mạnh hành quân cùng voi và bất ngờ bị đánh bại. Sự tự tin vào sức mạnh đã nhường chỗ cho một bài học sâu sắc, và kết quả trở thành một dấu hiệu để suy ngẫm. Bạn có thể tìm ra nhóm người này là ai không?",
+  "clues": [
+    "Chúng tôi xuất phát với một đội quân hùng mạnh, được hộ tống bởi những con voi.",
+    "Chúng tôi đã bày mưu tính kế, nhưng Allah đã khiến mưu kế của chúng tôi thất bại.",
+    "Từng đàn chim từ trên cao giáng xuống tấn công chúng tôi.",
+    "Chúng tôi bị những viên đá đất nung do những con chim đó ném trúng.",
+    "Sau cuộc tấn công, chúng tôi nằm đó như những cọng rơm bị ăn mòn.",
+    "Từng đàn chim ném đá sijjil vào chúng tôi cho đến khi toàn bộ quân địch bị đánh bại hoàn toàn."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tôi là ai?",
+      "options": [
+        "Những người bạn đồng hành của chiến hào",
+        "Người dân Thamud",
+        "Người dân 'Ad",
+        "Những người bạn đồng hành của voi",
+        "Người dân Tubba"
+      ],
+      "answer": "Những người bạn đồng hành của voi"
+    },
+    "trial": {
+      "label": "Thử nghiệm/Sự kiện",
+      "options": [
+        "Ngọn lửa được nhóm lên trong chiến hào dành cho những người tin tưởng",
+        "Một trận lũ đã phá hủy hai khu vườn.",
+        "Một cơn gió dữ dội kéo dài bảy đêm.",
+        "Một tiếng hét vang dội phá hủy cả một thành phố",
+        "Một đội quân với đàn voi đang hành quân về phía khu bảo tồn."
+      ],
+      "answer": "Một đội quân với đàn voi đang hành quân về phía khu bảo tồn."
+    },
+    "location": {
+      "label": "Yếu tố chính",
+      "options": [
+        "Một tiếng nổ lớn từ trên trời vang lên.",
+        "Mặt đất nuốt chửng một ngôi nhà",
+        "Đàn chim ném những viên đá bằng đất nung.",
+        "Một trận lũ tràn xuống thung lũng",
+        "Một cơn gió dữ dội thổi vào dân chúng."
+      ],
+      "answer": "Đàn chim ném những viên đá bằng đất nung."
+    },
+    "outcome": {
+      "label": "Kết quả",
+      "options": [
+        "Chìm đắm dưới dòng nước lũ",
+        "Bị đất nuốt chửng cùng với một kho báu",
+        "Bị tiêu diệt chỉ bằng một tiếng hét mạnh mẽ.",
+        "Biến thành những cột đá bởi một ánh nhìn",
+        "Còn lại như cọng rơm đã bị ăn mòn."
+      ],
+      "answer": "Còn lại như cọng rơm đã bị ăn mòn."
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

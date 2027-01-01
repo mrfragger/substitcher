@@ -1,0 +1,61 @@
+{
+  "title": "Tuan Rumah Dibatalkan dari Langit",
+  "intro": "Anda sedang menjejaki kisah Al-Quran tentang tentera yang kuat yang berarak dengan gajah dan menghadapi pembalikan secara tiba-tiba dari atas. Keyakinan terhadap kekuatan memberi laluan kepada pengajaran yang menarik, dan hasilnya menjadi tanda untuk renungan. Bolehkah anda mendedahkan siapa kumpulan ini?",
+  "clues": [
+    "Kami berangkat sebagai sebuah rombongan yang perkasa diiringi oleh gajah.",
+    "Kami telah merancang satu rancangan jahat, lalu Allah menjadikan rancangan jahat kami sesat.",
+    "Kawanan burung dihantar untuk menyerang kita dari atas.",
+    "Kami ditimpa batu-batu tanah liat yang dibakar yang dilemparkan oleh burung-burung itu.",
+    "Selepas serangan itu, kami ditinggalkan seperti jerami yang dimakan.",
+    "Burung-burung berbondong-bondong melempari kami dengan batu-batu sijjil sehingga pasukan kami yang besar binasa sama sekali."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Siapakah Saya?",
+      "options": [
+        "Sahabat-sahabat Khandaq",
+        "Kaum Tsamud",
+        "Kaum 'Ad",
+        "Sahabat-sahabat Gajah",
+        "Kaum Tubba"
+      ],
+      "answer": "Sahabat-sahabat Gajah"
+    },
+    "trial": {
+      "label": "Percubaan/Acara",
+      "options": [
+        "Api dinyalakan di parit untuk orang yang beriman",
+        "Banjir memusnahkan dua taman",
+        "Angin kencang yang berlarutan selama tujuh malam",
+        "Jeritan kuat yang memusnahkan sebuah bandar",
+        "Sebuah tentera berarak dengan gajah menuju ke tempat perlindungan"
+      ],
+      "answer": "Sebuah tentera berarak dengan gajah menuju ke tempat perlindungan"
+    },
+    "location": {
+      "label": "Elemen Utama",
+      "options": [
+        "Letupan kuat dari langit",
+        "Bumi menelan sebuah kediaman",
+        "Burung-burung berkelompok melemparkan batu tanah liat yang dibakar",
+        "Banjir yang melanda sebuah lembah",
+        "Angin kencang yang dihantarkan ke atas suatu kaum"
+      ],
+      "answer": "Burung-burung berkelompok melemparkan batu tanah liat yang dibakar"
+    },
+    "outcome": {
+      "label": "Hasilnya",
+      "options": [
+        "Lemas di bawah air banjir",
+        "Ditelan bumi dengan harta karun",
+        "Dimusnahkan oleh satu jeritan yang kuat",
+        "Berubah menjadi tiang batu dengan pandangan",
+        "Dibiarkan seperti jerami yang dimakan"
+      ],
+      "answer": "Dibiarkan seperti jerami yang dimakan"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

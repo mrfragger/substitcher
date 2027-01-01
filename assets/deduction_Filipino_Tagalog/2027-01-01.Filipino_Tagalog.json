@@ -1,0 +1,61 @@
+{
+  "title": "Ang Suportang Itinalaga sa Tabi ng Mensahero",
+  "intro": "Makakatagpo ka ng isang pigura na itinalaga bilang suporta sa tabi ng isang mensahero, isinugo kasama ang isang kasama sa isang malupit na pinuno, at iniwan kasama ng mga taong bumaling sa isang guya na hinubog mula sa mga palamuti. Sundin ang mga palatandaan ng babala, pagpipigil, at panawagan habang wala, at tukuyin ang taong ito mula sa salaysay ng Quran.",
+  "clues": [
+    "Ako ay ipinagkaloob bilang awa sa aking kapatid at hinirang ang isang propeta upang tumayo sa tabi nila.",
+    "Hiniling ng kapatid ko sa Allah na palawakin ang kanilang dibdib, pagaanin ang kanilang gawain, kalagin ang buhol sa kanilang dila, at italaga ako bilang isang ministro upang makibahagi sa misyon.",
+    "Isinugo ako kasama ang aking kapatid kay Paraon na may dalang malinaw na mga tanda, na nananawagan para sa pagpapalaya sa mga Anak ni Israel.",
+    "Habang wala ang aking kapatid sa itinakdang oras, nanatili ako sa gitna ng mga tao at binalaan sila nang ituring nila ang guya bilang isang diyos.",
+    "Nang bumalik ang aking kapatid na galit at hinawakan ako sa ulo at balbas, nagmakaawa ako na natalo ako ng mga tao at natakot ako na muntik na nila akong patayin.",
+    "Sinabi ko sa aking kapatid na hindi ko sinuway ang kanilang tagubilin, dahil natatakot ako sa pagkakabaha-bahagi sa mga Anak ni Israel, at ako ang ministrong itinalaga kasama ng binigyan ng Aklat."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Sino Ako?",
+      "options": [
+        "Propeta Yahya",
+        "Propeta Al-Yasa",
+        "Propeta Ilyas",
+        "Propeta Zakaria",
+        "Propeta Harun"
+      ],
+      "answer": "Propeta Harun"
+    },
+    "trial": {
+      "label": "Pagsubok/Kaganapan",
+      "options": [
+        "Matatag na paninindigan laban sa pagsamba sa guya habang wala ang isang kapatid",
+        "Ang panawagan sa mga Thamud na sambahin lamang si Allah",
+        "Itinapon sa apoy na pinagningas ng isang malupit na pinuno",
+        "Nilunok ng isang malaking isda pagkatapos umalis sa isang lungsod",
+        "Ang pagbuhay muli ng mga patay sa pahintulot ng Allah"
+      ],
+      "answer": "Matatag na paninindigan laban sa pagsamba sa guya habang wala ang isang kapatid"
+    },
+    "location": {
+      "label": "Pangunahing Elemento",
+      "options": [
+        "Ang nagliliyab na palumpong sa sagradong lambak",
+        "Ang guya na gawa sa mga palamuti",
+        "Ang arka na nagdadala ng sanggol patawid ng ilog",
+        "Ang kamelyong babae ay nagpadala bilang tanda",
+        "Ang tiyan ng malaking isda"
+      ],
+      "answer": "Ang guya na gawa sa mga palamuti"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Pinangunahan ang isang bayan palabas ng Ehipto at tinanggap ang Torah",
+        "Nalunod kasama ang isang hukbong humahabol sa mga tumatakas na tao",
+        "Naging babala para sa mga susunod na henerasyon matapos tanggihan ang mga mensahero",
+        "Nilamon ng lupa ng mga nakabaong kayamanan",
+        "Pinagkalooban ng pagkapropeta at hinirang na ministro sa tabi ng isang kapatid"
+      ],
+      "answer": "Pinagkalooban ng pagkapropeta at hinirang na ministro sa tabi ng isang kapatid"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

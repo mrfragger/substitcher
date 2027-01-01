@@ -1,0 +1,61 @@
+{
+  "title": "L'hôte défait du ciel",
+  "intro": "Vous suivez le récit coranique d'une puissante armée marchant avec des éléphants et confrontée à un retournement de situation soudain. La confiance en sa force a cédé la place à une leçon marquante, et le dénouement est devenu un signe de réflexion. Saurez-vous découvrir de quel groupe il s'agissait ?",
+  "clues": [
+    "Nous sommes partis en grande compagnie, accompagnés d'éléphants.",
+    "Nous avions conçu un plan, et Allah l'a fait échouer.",
+    "Des volées d'oiseaux furent envoyées contre nous depuis le ciel.",
+    "Nous avons été touchés par des pierres d'argile cuite projetées par ces oiseaux.",
+    "Après l'agression, nous étions réduits à l'état de paille dévorée.",
+    "Des volées d'oiseaux nous ont bombardés de pierres de sijjil jusqu'à ce que notre grand hôte soit complètement anéanti."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Les Compagnons de la Tranchée",
+        "Le peuple de Thamud",
+        "Les habitants de 'Ad",
+        "Les Compagnons de l'Éléphant",
+        "Le peuple de Tubba"
+      ],
+      "answer": "Les Compagnons de l'Éléphant"
+    },
+    "trial": {
+      "label": "Essai/Événement",
+      "options": [
+        "Un feu allumé dans une tranchée pour les croyants",
+        "Une inondation détruit deux jardins",
+        "Un vent violent qui a duré sept nuits",
+        "Un cri puissant détruisant une ville",
+        "Une armée marchant avec des éléphants vers le sanctuaire"
+      ],
+      "answer": "Une armée marchant avec des éléphants vers le sanctuaire"
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "Une forte explosion venue du ciel",
+        "La terre engloutissant une habitation",
+        "Des oiseaux en volées lancent des pierres d'argile cuite",
+        "Un déluge s'est déversé dans une vallée",
+        "Un vent violent s'abat sur un peuple"
+      ],
+      "answer": "Des oiseaux en volées lancent des pierres d'argile cuite"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "Noyé sous les eaux de l'inondation",
+        "Englouti par la terre avec un trésor",
+        "Détruit par un seul cri puissant",
+        "Transformés en piliers de pierre par un regard",
+        "Laissé comme de la paille rongée"
+      ],
+      "answer": "Laissé comme de la paille rongée"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

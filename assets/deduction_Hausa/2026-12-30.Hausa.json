@@ -1,0 +1,61 @@
+{
+  "title": "Alƙawarin da aka Yi Kafin Haihuwa",
+  "intro": "Kafin haihuwa ta zo, ana yin alkawari mai girma da fatan samun hidima mai tsarki. Ana yin addu'a don kariya, ana zaɓar suna, kuma ana dogara ga Allah ga abin da zai biyo baya. Bi diddigin alamun da ke bayyana daga alƙawari zuwa amana sannan a gano asalin da ke bayan wannan labarin.",
+  "clues": [
+    "Na yi alƙawari ga Allah game da abin da ke cikin mahaifata, wanda aka keɓe don hidima ta musamman.",
+    "Na haifi mace, kuma Allah ne Mafi sanin abin da na haifa.",
+    "Na sanya wa sabuwar jariri suna Maryam.",
+    "Na nemi tsari daga Allah ga jariri da kuma zuri'a daga Shaidan wanda aka kore.",
+    "Allah ya karɓi jariri da kyakkyawar karɓuwa kuma ya haifar da girma ta hanya mai kyau.",
+    "Allah ya damƙa wa Zakariyya sabon jariri, wanda ya sami tanadi tare da sabon jariri a cikin ɗakin alfarma."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wanene Ni?",
+      "options": [
+        "Maryamu, mahaifiyar Annabi Isa",
+        "Matar Annabi Lutu",
+        "Uwar Musa",
+        "Matar Imran",
+        "Matar Fir'auna"
+      ],
+      "answer": "Matar Imran"
+    },
+    "trial": {
+      "label": "Gwaji/Taron",
+      "options": [
+        "A jefa shi cikin wuta wadda ta yi sanyi da kwanciyar hankali",
+        "Yin alƙawarin ɗaukar nauyin yaron da ba a haifa ba ga hidima ta musamman",
+        "Ketare teku mai rarrabuwa zuwa aminci",
+        "Ɗaga sandar da ta zama maciji",
+        "Babban kifi ya haɗiye shi"
+      ],
+      "answer": "Yin alƙawarin ɗaukar nauyin yaron da ba a haifa ba ga hidima ta musamman"
+    },
+    "location": {
+      "label": "Babban Sinadari",
+      "options": [
+        "Sanda ta rikide ta zama maciji",
+        "Raƙumi da aka aika a matsayin alama",
+        "Kwando da aka jefa a cikin kogin",
+        "Yaron da ke cikin mahaifa",
+        "Jirgin ruwa da aka gina a kan busasshiyar ƙasa"
+      ],
+      "answer": "Yaron da ke cikin mahaifa"
+    },
+    "outcome": {
+      "label": "Sakamako",
+      "options": [
+        "An nutsar da shi da azzalumi da runduna",
+        "Allah ya karɓe shi da kyakkyawar karɓuwa",
+        "An yi jagora zuwa ketare teku don aminci",
+        "An lalata shi da wata babbar fashewa",
+        "Kifi ya haɗiye shi sannan ya jefar da shi a bakin teku"
+      ],
+      "answer": "Allah ya karɓe shi da kyakkyawar karɓuwa"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

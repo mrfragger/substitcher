@@ -1,0 +1,61 @@
+{
+  "title": "La Gastiganto Malfarita de la Ĉielo",
+  "intro": "Vi spuras Koranan rakonton pri potenca armeo, kiu marŝis kun elefantoj kaj alfrontis subitan renverson de supre. Fido je forto cedis al frapa leciono, kaj la rezulto fariĝis signo por reflektado. Ĉu vi povas malkovri, kiu estis ĉi tiu grupo?",
+  "clues": [
+    "Ni ekvojaĝis kiel potenca kompanio akompanata de elefantoj.",
+    "Ni elpensis intrigon, kaj Alaho misvojigis nian intrigon.",
+    "Birdaroj estis senditaj kontraŭ nin de supre.",
+    "Nin frapis ŝtonoj el bakita argilo, ĵetitaj de tiuj birdoj.",
+    "Post la atako, ni restis kiel manĝita pajlo.",
+    "Birdoj en grupoj ĵetis al ni ŝtonojn el sijjil ĝis nia granda armeo estis tute detruita."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kiu Mi Estas?",
+      "options": [
+        "La Kunuloj de la Tranĉeo",
+        "La popolo de Thamud",
+        "La Homoj de 'Ad",
+        "La Kunuloj de la Elefanto",
+        "La popolo de Tubba"
+      ],
+      "answer": "La Kunuloj de la Elefanto"
+    },
+    "trial": {
+      "label": "Testo/Okazaĵo",
+      "options": [
+        "Fajro ekbruligita en tranĉeo por kredantoj",
+        "Inundo detruanta du ĝardenojn",
+        "Furioza vento daŭranta sep noktojn",
+        "Potenca kriego detruanta urbon",
+        "Armeo marŝanta kun elefantoj al la rifuĝejo"
+      ],
+      "answer": "Armeo marŝanta kun elefantoj al la rifuĝejo"
+    },
+    "location": {
+      "label": "Ŝlosila Elemento",
+      "options": [
+        "Laŭta eksplodo el la ĉielo",
+        "La tero englutanta loĝejon",
+        "Birdoj en grupoj ĵetante ŝtonojn el bakita argilo",
+        "Inundo liberigita sur valon",
+        "Furioza vento sendita kontraŭ popolon"
+      ],
+      "answer": "Birdoj en grupoj ĵetante ŝtonojn el bakita argilo"
+    },
+    "outcome": {
+      "label": "Rezulto",
+      "options": [
+        "Dronis sub inundakvoj",
+        "Englutita de la tero kun trezoro",
+        "Detruita per ununura potenca kriego",
+        "Ŝtonaj kolonoj transformiĝis per rigardo",
+        "Lasita kiel manĝita pajlo"
+      ],
+      "answer": "Lasita kiel manĝita pajlo"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

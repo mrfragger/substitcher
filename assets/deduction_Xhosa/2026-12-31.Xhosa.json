@@ -1,0 +1,61 @@
+{
+  "title": "Umphathi Wendlu Ususiwe Esibhakabhakeni",
+  "intro": "Ulandela ingxelo yeQuran yomkhosi onamandla owahamba neendlovu waza wajongana nokuguquka ngequbuliso okuvela phezulu. Ukuzithemba ngamandla kwanika indawo yesifundo esimangalisayo, kwaye isiphumo saba luphawu lokucamngca. Ungafumanisa ukuba ngubani eli qela?",
+  "clues": [
+    "Saphuma njengeqela elikhulu elihamba neendlovu.",
+    "Sicebe icebo, uAllah waliphambukisa icebo lethu.",
+    "Imihlambi yeentaka yathunyelwa kuthi ivela phezulu.",
+    "Sabethwa ngamatye odongwe olubhakiweyo aphoswa zezo ntaka.",
+    "Emva kohlaselo, sashiywa njengengca etyiweyo.",
+    "Iintaka ezikwimihlambi yazo zasijijela ngamatye e-sijjil de umkhosi wethu omkhulu watshatyalaliswa ngokupheleleyo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "Amaqabane eMfuleni",
+        "Abantu baseThamud",
+        "Abantu be-'Ad",
+        "Amaqabane eNdlovu",
+        "Abantu baseTubba"
+      ],
+      "answer": "Amaqabane eNdlovu"
+    },
+    "trial": {
+      "label": "Uvavanyo/Isiganeko",
+      "options": [
+        "Umlilo wavutha emseleni ngenxa yamakholwa",
+        "Izikhukula zitshabalalisa iigadi ezimbini",
+        "Umoya onamandla othathe ubusuku obusixhenxe",
+        "Isandi esikhulu sitshabalalisa isixeko",
+        "Umkhosi uhamba neendlovu usiya kwindawo engcwele"
+      ],
+      "answer": "Umkhosi uhamba neendlovu usiya kwindawo engcwele"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "Ukuqhuma okukhulu okuvela esibhakabhakeni",
+        "Umhlaba uginya indawo yokuhlala",
+        "Iintaka ezikwimihlambi ziphosa amatye odongwe olubhakiweyo",
+        "Umkhukula ukhululwe entlanjeni",
+        "Umoya onamandla uthunyelwa ebantwini"
+      ],
+      "answer": "Iintaka ezikwimihlambi ziphosa amatye odongwe olubhakiweyo"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "Ukuntywiliselwa phantsi kwamanzi ezikhukula",
+        "Uginywe ngumhlaba ngobutyebi",
+        "Itshatyalaliswe sisikhalo esinye esinamandla",
+        "Ijike yaba ziintsika zamatye ngokujonga",
+        "Ishiywe njengengca etyiweyo"
+      ],
+      "answer": "Ishiywe njengengca etyiweyo"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

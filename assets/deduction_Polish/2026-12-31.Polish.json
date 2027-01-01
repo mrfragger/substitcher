@@ -1,0 +1,61 @@
+{
+  "title": "Gospodarz zrzucony z nieba",
+  "intro": "Śledzisz koraniczny opis potężnej armii, która maszerowała ze słoniami i spotkała się z nagłym atakiem z góry. Wiara w siłę ustąpiła miejsca uderzającej lekcji, a wynik stał się sygnałem do refleksji. Czy potrafisz odkryć, kim była ta grupa?",
+  "clues": [
+    "Wyruszyliśmy jako potężna kompania w towarzystwie słoni.",
+    "Uknuliśmy podstęp, ale Allah udaremnił nasz podstęp.",
+    "Stada ptaków zostały wysłane przeciwko nam z góry.",
+    "Byliśmy zdumieni kamieniami z wypalonej gliny rzucanymi przez te ptaki.",
+    "Po ataku zostaliśmy porzuceni jak zjedzona słoma.",
+    "Stada ptaków obrzucały nas kamieniami sijjil, aż nasza wielka armia padła ofiarą totalnego ataku."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Towarzysze Okopu",
+        "Ludzie z Thamud",
+        "Ludzie z „Ad”",
+        "Towarzysze Słonia",
+        "Ludzie z Tubby"
+      ],
+      "answer": "Towarzysze Słonia"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Ogień rozpalony w okopie dla wierzących",
+        "Powódź niszczy dwa ogrody",
+        "Silny wiatr trwający siedem nocy",
+        "Potężny krzyk niszczący miasto",
+        "Armia maszerująca ze słoniami w kierunku sanktuarium"
+      ],
+      "answer": "Armia maszerująca ze słoniami w kierunku sanktuarium"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Głośny wybuch z nieba",
+        "Ziemia pochłaniająca mieszkanie",
+        "Ptaki w stadach rzucające kamieniami z wypalanej gliny",
+        "Powódź wylana na dolinę",
+        "Gwałtowny wiatr zesłany na ludzi"
+      ],
+      "answer": "Ptaki w stadach rzucające kamieniami z wypalanej gliny"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Utonął pod wodą powodziową",
+        "Pochłonięty przez ziemię ze skarbem",
+        "Zniszczony jednym potężnym krzykiem",
+        "Spojrzenie przemieniło go w kamienne filary",
+        "Pozostawiony jak zjedzona słoma"
+      ],
+      "answer": "Pozostawiony jak zjedzona słoma"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

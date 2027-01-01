@@ -1,0 +1,61 @@
+{
+  "title": "Taevast lahti võetud peremees",
+  "intro": "Sa jälgid Koraani jutustust võimsast väest, kes marssis elevantidega ja seisis silmitsi ootamatu tagasilöögiga ülalt. Usaldus oma jõusse andis teed rabavale õppetunnile ja tulemusest sai märk järelemõtlemiseks. Kas sa suudad avastada, kes see grupp oli?",
+  "clues": [
+    "Asusime teele võimsa seltskonnana, keda saatsid elevandid.",
+    "Me sepitsesime vandenõu, aga Allah pani meie plaani nurjuma.",
+    "Meie vastu saadeti ülalt linnuparved.",
+    "Meid tabasid küpsetatud savist kivid, mida need linnud loopisid.",
+    "Pärast rünnakut jäime maha nagu söödud õlekõrred.",
+    "Linnud parvedena loobisid meid sijjili kividega, kuni meie suur vägi oli täielikult hävinud."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Kaeviku kaaslased",
+        "Thamudi rahvas",
+        "'Ad'i inimesed",
+        "Elevandi kaaslased",
+        "Tubba rahvas"
+      ],
+      "answer": "Elevandi kaaslased"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Usklikele mõeldud kaevikus süttis tuli",
+        "Üleujutus hävitas kaks aeda",
+        "Seitse ööd kestev tugev tuul",
+        "Võimas hüüd linna hävitamas",
+        "Armee marsib elevantidega pühapaiga poole"
+      ],
+      "answer": "Armee marsib elevantidega pühapaiga poole"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Valju löök taevast",
+        "Maa neelab eluruumi",
+        "Linnud parvedena viskavad küpsetatud savist kive",
+        "Orgu vallandus üleujutus",
+        "Rahva vastu saadetud äge tuul"
+      ],
+      "answer": "Linnud parvedena viskavad küpsetatud savist kive"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Uppus üleujutusvee alla",
+        "Maa neelas alla aardega",
+        "Hävitatud ühe võimsa hüüdega",
+        "Pilgu läbi kivisammasteks muutunud",
+        "Vasakule nagu söödud õlekõrs"
+      ],
+      "answer": "Vasakule nagu söödud õlekõrs"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

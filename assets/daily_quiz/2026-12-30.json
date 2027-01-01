@@ -1,0 +1,722 @@
+{
+  "connections": {
+    "categories": [
+      {
+        "name": "مَعَالِمُ الطَّبِيعَةِ",
+        "nameEn": "Natural places: sea, mountains, earth and sky",
+        "color": "yellow",
+        "items": [
+          {
+            "ar": "الْبَحْرِ",
+            "en": "the sea",
+            "ref": "17:67",
+            "verse": "وَإِذَا مَسَّكُمُ ٱلضُّرُّ فِى ٱلْبَحْرِ ضَلَّ مَن تَدْعُونَ إِلَّآ إِيَّاهُ ۖ فَلَمَّا نَجَّىٰكُمْ إِلَى ٱلْبَرِّ أَعْرَضْتُمْ ۚ وَكَانَ ٱلْإِنسَـٰنُ كَفُورًا",
+            "verseEn": "And when adversity touches you at sea, lost are [all] those you invoke except for Him. But when He delivers you to the land, you turn away [from Him]. And ever is man ungrateful."
+          },
+          {
+            "ar": "الْجِبَالُ",
+            "en": "the mountains",
+            "ref": "15:82",
+            "verse": "وَكَانُوا۟ يَنْحِتُونَ مِنَ ٱلْجِبَالِ بُيُوتًا ءَامِنِينَ",
+            "verseEn": "And they used to carve from the mountains, houses, feeling secure."
+          },
+          {
+            "ar": "الْأَرْضُ",
+            "en": "the earth",
+            "ref": "4:126",
+            "verse": "وَلِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ بِكُلِّ شَىْءٍۢ مُّحِيطًۭا",
+            "verseEn": "And to Allāh belongs whatever is in the heavens and whatever is on the earth. And ever is Allāh, of all things, encompassing."
+          },
+          {
+            "ar": "السَّمَاوَاتِ",
+            "en": "(of) the heavens",
+            "ref": "3:180",
+            "verse": "وَلَا يَحْسَبَنَّ ٱلَّذِينَ يَبْخَلُونَ بِمَآ ءَاتَىٰهُمُ ٱللَّهُ مِن فَضْلِهِۦ هُوَ خَيْرًۭا لَّهُم ۖ بَلْ هُوَ شَرٌّۭ لَّهُمْ ۖ سَيُطَوَّقُونَ مَا بَخِلُوا۟ بِهِۦ يَوْمَ ٱلْقِيَـٰمَةِ ۗ وَلِلَّهِ مِيرَٰثُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۗ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌۭ",
+            "verseEn": "And let not those who [greedily] withhold what Allāh has given them of His bounty ever think that it is better for them. Rather, it is worse for them. Their necks will be encircled by what they withheld on the Day of Resurrection. And to Allāh belongs the heritage of the heavens and the earth. And Allāh, of what you do, is [fully] Aware."
+          }
+        ]
+      },
+      {
+        "name": "أَفْعَالُ الْعِبَادَةِ فِي الصَّلَاةِ",
+        "nameEn": "Acts of worship performed in prayer",
+        "color": "green",
+        "items": [
+          {
+            "ar": "سُجَّدًا",
+            "en": "prostrating",
+            "ref": "25:64",
+            "verse": "وَٱلَّذِينَ يَبِيتُونَ لِرَبِّهِمْ سُجَّدًۭا وَقِيَـٰمًۭا",
+            "verseEn": "And those who spend [part of] the night to their Lord prostrating and standing [in prayer]"
+          },
+          {
+            "ar": "تَقُومُ",
+            "en": "you stand up",
+            "ref": "26:218",
+            "verse": "ٱلَّذِى يَرَىٰكَ حِينَ تَقُومُ",
+            "verseEn": "Who sees you when you arise"
+          },
+          {
+            "ar": "الرُّكَّعِ",
+            "en": "and those who bow down",
+            "ref": "2:125",
+            "verse": "وَإِذْ جَعَلْنَا ٱلْبَيْتَ مَثَابَةًۭ لِّلنَّاسِ وَأَمْنًۭا وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِـۧمَ مُصَلًّۭى ۖ وَعَهِدْنَآ إِلَىٰٓ إِبْرَٰهِـۧمَ وَإِسْمَـٰعِيلَ أَن طَهِّرَا بَيْتِىَ لِلطَّآئِفِينَ وَٱلْعَـٰكِفِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ",
+            "verseEn": "And [mention] when We made the House [i.e., the Kaʿbah] a place of return for the people and [a place of] security. And take, [O believers], from the standing place of Abraham a place of prayer. And We charged Abraham and Ishmael, [saying], \"Purify My House for those who perform ṭawāf and those who are staying [there] for worship and those who bow and prostrate [in prayer].\""
+          },
+          {
+            "ar": "فَسَبِّحْ",
+            "en": "So glorify",
+            "ref": "56:96",
+            "verse": "فَسَبِّحْ بِٱسْمِ رَبِّكَ ٱلْعَظِيمِ",
+            "verseEn": "So exalt the name of your Lord, the Most Great."
+          }
+        ]
+      },
+      {
+        "name": "مَبَانٍ وَمَنشَآت مَذكُورَة",
+        "nameEn": "Buildings and constructed structures mentioned in the Qur'an",
+        "color": "blue",
+        "items": [
+          {
+            "ar": "الْبَيْتِ",
+            "en": "By the House",
+            "ref": "52:4",
+            "verse": "وَٱلْبَيْتِ ٱلْمَعْمُورِ",
+            "verseEn": "And [by] the frequented House"
+          },
+          {
+            "ar": "بِعَرْشِهَا",
+            "en": "her throne",
+            "ref": "27:38",
+            "verse": "قَالَ يَـٰٓأَيُّهَا ٱلْمَلَؤُا۟ أَيُّكُمْ يَأْتِينِى بِعَرْشِهَا قَبْلَ أَن يَأْتُونِى مُسْلِمِينَ",
+            "verseEn": "[Solomon] said, \"O assembly [of jinn], which of you will bring me her throne before they come to me in submission?\""
+          },
+          {
+            "ar": "بُنْيَانَهُم",
+            "en": "(at) their building",
+            "ref": "16:26",
+            "verse": "قَدْ مَكَرَ ٱلَّذِينَ مِن قَبْلِهِمْ فَأَتَى ٱللَّهُ بُنْيَـٰنَهُم مِّنَ ٱلْقَوَاعِدِ فَخَرَّ عَلَيْهِمُ ٱلسَّقْفُ مِن فَوْقِهِمْ وَأَتَىٰهُمُ ٱلْعَذَابُ مِنْ حَيْثُ لَا يَشْعُرُونَ",
+            "verseEn": "Those before them had already plotted, but Allāh came at [i.e., uprooted] their building from the foundations, so the roof fell upon them from above them, and the punishment came to them from where they did not perceive."
+          },
+          {
+            "ar": "الْكَعْبَةَ",
+            "en": "the Kabah",
+            "ref": "5:95",
+            "verse": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَقْتُلُوا۟ ٱلصَّيْدَ وَأَنتُمْ حُرُمٌۭ ۚ وَمَن قَتَلَهُۥ مِنكُم مُّتَعَمِّدًۭا فَجَزَآءٌۭ مِّثْلُ مَا قَتَلَ مِنَ ٱلنَّعَمِ يَحْكُمُ بِهِۦ ذَوَا عَدْلٍۢ مِّنكُمْ هَدْيًۢا بَـٰلِغَ ٱلْكَعْبَةِ أَوْ كَفَّـٰرَةٌۭ طَعَامُ مَسَـٰكِينَ أَوْ عَدْلُ ذَٰلِكَ صِيَامًۭا لِّيَذُوقَ وَبَالَ أَمْرِهِۦ ۗ عَفَا ٱللَّهُ عَمَّا سَلَفَ ۚ وَمَنْ عَادَ فَيَنتَقِمُ ٱللَّهُ مِنْهُ ۗ وَٱللَّهُ عَزِيزٌۭ ذُو ٱنتِقَامٍ",
+            "verseEn": "O you who have believed, do not kill game while you are in the state of iḥrām. And whoever of you kills it intentionally - the penalty is an equivalent from sacrificial animals to what he killed, as judged by two just men among you as an offering [to Allāh] delivered to the Kaʿbah, or an expiation: the feeding of needy people or the equivalent of that in fasting, that he may taste the consequence of his matter [i.e., deed]. Allāh has pardoned what is past; but whoever returns [to violation], then Allāh will take retribution from him. And Allāh is Exalted in Might and Owner of Retribution."
+          }
+        ]
+      },
+      {
+        "name": "كَلِمَاتٌ تَعْنِي الْبَاطِلَ وَالْكَذِبَ وَالضَّلَالَ",
+        "nameEn": "Words meaning falsehood, lying, or straying from truth",
+        "color": "purple",
+        "items": [
+          {
+            "ar": "الْبَاطِلَ",
+            "en": "(is) [the] falsehood",
+            "ref": "31:30",
+            "verse": "ذَٰلِكَ بِأَنَّ ٱللَّهَ هُوَ ٱلْحَقُّ وَأَنَّ مَا يَدْعُونَ مِن دُونِهِ ٱلْبَـٰطِلُ وَأَنَّ ٱللَّهَ هُوَ ٱلْعَلِىُّ ٱلْكَبِيرُ",
+            "verseEn": "That is because Allāh is the True Reality, and that what they call upon other than Him is falsehood, and because Allāh is the Most High, the Grand."
+          },
+          {
+            "ar": "الزُّورَ",
+            "en": "(to) the falsehood",
+            "ref": "25:72",
+            "verse": "وَٱلَّذِينَ لَا يَشْهَدُونَ ٱلزُّورَ وَإِذَا مَرُّوا۟ بِٱللَّغْوِ مَرُّوا۟ كِرَامًۭا",
+            "verseEn": "And [they are] those who do not testify to falsehood, and when they pass near ill speech, they pass by with dignity."
+          },
+          {
+            "ar": "الْكَاذِبِينَ",
+            "en": "liars",
+            "ref": "12:74",
+            "verse": "قَالُوا۟ فَمَا جَزَٰٓؤُهُۥٓ إِن كُنتُمْ كَـٰذِبِينَ",
+            "verseEn": "They [the accusers] said, \"Then what would be its recompense if you should be liars?\""
+          },
+          {
+            "ar": "ضَلَّ",
+            "en": "strayed, went astray",
+            "ref": "4:116",
+            "verse": "إِنَّ ٱللَّهَ لَا يَغْفِرُ أَن يُشْرَكَ بِهِۦ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَن يَشَآءُ ۚ وَمَن يُشْرِكْ بِٱللَّهِ فَقَدْ ضَلَّ ضَلَـٰلًۢا بَعِيدًا",
+            "verseEn": "Indeed, Allāh does not forgive association with Him, but He forgives what is less than that for whom He wills. And he who associates others with Allāh has certainly gone far astray."
+          }
+        ]
+      }
+    ]
+  },
+  "harf": {
+    "word": "بصير",
+    "display": "بَصِير",
+    "hint": "One of Allah's names describing perfect sight and awareness of all hidden things",
+    "verseRef": "31:28",
+    "arabicVerse": "مَّا خَلْقُكُمْ وَلَا بَعْثُكُمْ إِلَّا كَنَفْسٍۢ وَٰحِدَةٍ ۗ إِنَّ ٱللَّهَ سَمِيعٌۢ بَصِيرٌ",
+    "verse": "31:28 - Your creation and your resurrection will not be but as that of a single soul. Indeed, Allāh is Hearing and Seeing."
+  },
+  "scramble": {
+    "verseRef": "50:43",
+    "reference": "Surah Qaf (50:43)",
+    "segments": [
+      "words 1-2",
+      "word 3",
+      "word 4",
+      "words 5-6"
+    ],
+    "translations": [
+      "Indeed, We [We]",
+      "[We] give life and [We] cause death",
+      "and to Us",
+      "(is) the final return"
+    ],
+    "hint": "Allah declares that He alone gives life and causes death, and that the final return of all people is to Him.",
+    "arabic": "إِنَّا نَحْنُ نُحْىِۦ وَنُمِيتُ وَإِلَيْنَا ٱلْمَصِيرُ",
+    "words": [
+      "إِنَّا نَحْنُ",
+      "نُحْىِۦ وَنُمِيتُ",
+      "وَإِلَيْنَا",
+      "ٱلْمَصِيرُ"
+    ],
+    "verseEn": "Indeed, it is We who give life and cause death, and to Us is the destination"
+  },
+  "roothive": {
+    "center": "ع",
+    "outer": [
+      "م",
+      "ج",
+      "ز",
+      "ا",
+      "ي",
+      "و"
+    ],
+    "root": {
+      "letters": "عجز",
+      "display": "ع ج ز",
+      "translit": "ʿ-j-z",
+      "meaning": "This root centers on weakness and inability, being unable to act or keep up. From that sense come words for frustrating or escaping pursuers, failing, an aged woman weakened by years, and the lower trunks left behind.",
+      "occurrences": 26,
+      "lemmaCount": 6
+    },
+    "words": [
+      {
+        "w": "اعز",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "أَعَزّ",
+            "gloss": "mightier",
+            "type": "noun",
+            "root": "عزز",
+            "count": 3,
+            "ref": "11:92",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "جمع",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "جَمَعَ",
+            "gloss": "assemble",
+            "type": "verb",
+            "root": "جمع",
+            "count": 22,
+            "ref": "5:109",
+            "pos": 2,
+            "alt": [
+              "gathered",
+              "gather"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "جَمْع",
+            "gloss": "all together",
+            "type": "noun",
+            "root": "جمع",
+            "count": 13,
+            "ref": "18:99",
+            "pos": 11,
+            "alt": [
+              "accumulation",
+              "collectively"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "جوع",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "جُوع",
+            "gloss": "hunger",
+            "type": "noun",
+            "root": "جوع",
+            "count": 4,
+            "ref": "88:7",
+            "pos": 6
+          }
+        ]
+      },
+      {
+        "w": "زعم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "زَعَمَ",
+            "gloss": "claim",
+            "type": "verb",
+            "root": "زعم",
+            "count": 13,
+            "ref": "64:7",
+            "pos": 1,
+            "form": 1
+          },
+          {
+            "lemma": "زَعْم",
+            "gloss": "claim",
+            "type": "noun",
+            "root": "زعم",
+            "count": 2,
+            "ref": "6:136",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "عام",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "عام",
+            "gloss": "year",
+            "type": "noun",
+            "root": "عوم",
+            "count": 9,
+            "ref": "2:259",
+            "pos": 20,
+            "alt": [
+              "one year",
+              "two years"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "عجز",
+        "family": true,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "عَجَزْ",
+            "gloss": "am i unable",
+            "type": "verb",
+            "root": "عجز",
+            "count": 1,
+            "ref": "5:31",
+            "pos": 14,
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "عزم",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "عَزْم",
+            "gloss": "matters",
+            "type": "noun",
+            "root": "عزم",
+            "count": 5,
+            "ref": "3:186",
+            "pos": 23,
+            "alt": [
+              "determination",
+              "matters requiring determination"
+            ]
+          },
+          {
+            "lemma": "عَزَمَ",
+            "gloss": "determined",
+            "type": "verb",
+            "root": "عزم",
+            "count": 4,
+            "ref": "47:21",
+            "pos": 5,
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "عمي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "عَمِيَ",
+            "gloss": "blinded",
+            "type": "verb",
+            "root": "عمي",
+            "count": 7,
+            "ref": "6:104",
+            "pos": 10,
+            "alt": [
+              "blind"
+            ],
+            "form": 1
+          },
+          {
+            "lemma": "عَمي",
+            "gloss": "blind",
+            "type": "adjective",
+            "root": "عمي",
+            "count": 2,
+            "ref": "7:64",
+            "pos": 14
+          },
+          {
+            "lemma": "عَمًى",
+            "gloss": "blindness",
+            "type": "noun",
+            "root": "عمي",
+            "count": 2,
+            "ref": "41:44",
+            "pos": 25
+          }
+        ]
+      },
+      {
+        "w": "عوج",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "عِوَج",
+            "gloss": "crookedness",
+            "type": "noun",
+            "root": "عوج",
+            "count": 9,
+            "ref": "3:99",
+            "pos": 12,
+            "alt": [
+              "crooked",
+              "any crookedness"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "عيي",
+        "family": false,
+        "points": 1,
+        "senses": [
+          {
+            "lemma": "عَيِي",
+            "gloss": "tired",
+            "type": "verb",
+            "root": "عيي",
+            "count": 2,
+            "ref": "46:33",
+            "pos": 10,
+            "form": 1
+          }
+        ]
+      },
+      {
+        "w": "اجمع",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَجْمَع",
+            "gloss": "all",
+            "type": "noun",
+            "root": "جمع",
+            "count": 26,
+            "ref": "2:161",
+            "pos": 13,
+            "alt": [
+              "all together",
+              "together"
+            ]
+          },
+          {
+            "lemma": "أَجْمَعُ",
+            "gloss": "put together",
+            "type": "verb",
+            "root": "جمع",
+            "count": 4,
+            "ref": "10:71",
+            "pos": 20,
+            "alt": [
+              "all resolve",
+              "agreed"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اعمي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَعْمَى",
+            "gloss": "blind",
+            "type": "noun",
+            "root": "عمي",
+            "count": 21,
+            "ref": "2:18",
+            "pos": 3
+          }
+        ]
+      },
+      {
+        "w": "اوزع",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَوْزِعْ",
+            "gloss": "grant me power",
+            "type": "verb",
+            "root": "وزع",
+            "count": 2,
+            "ref": "27:19",
+            "pos": 7,
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "اوعي",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "أَوْعَى",
+            "gloss": "hoarded",
+            "type": "verb",
+            "root": "وعي",
+            "count": 2,
+            "ref": "70:18",
+            "pos": 2,
+            "alt": [
+              "keep within themselves"
+            ],
+            "form": 4
+          }
+        ]
+      },
+      {
+        "w": "جامع",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "جامِع",
+            "gloss": "collective action",
+            "type": "active participle",
+            "root": "جمع",
+            "count": 3,
+            "ref": "3:9",
+            "pos": 3,
+            "alt": [
+              "gather"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "جميع",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "جَمِيع",
+            "gloss": "together",
+            "type": "noun",
+            "root": "جمع",
+            "count": 53,
+            "ref": "2:29",
+            "pos": 8,
+            "alt": [
+              "all",
+              "all together"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "زعيم",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "زَعِيم",
+            "gloss": "responsible",
+            "type": "noun",
+            "root": "زعم",
+            "count": 2,
+            "ref": "12:72",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "عجوز",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "عَجُوز",
+            "gloss": "old woman",
+            "type": "noun",
+            "root": "عجز",
+            "count": 4,
+            "ref": "11:72",
+            "pos": 5
+          }
+        ]
+      },
+      {
+        "w": "عزيز",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "عَزِيز",
+            "gloss": "mighty",
+            "type": "noun",
+            "root": "عزز",
+            "count": 101,
+            "ref": "2:209",
+            "pos": 11,
+            "alt": [
+              "all-mighty",
+              "stern"
+            ]
+          }
+        ]
+      },
+      {
+        "w": "مجمع",
+        "family": false,
+        "points": 2,
+        "senses": [
+          {
+            "lemma": "مَجْمَع",
+            "gloss": "junction",
+            "type": "noun",
+            "root": "جمع",
+            "count": 2,
+            "ref": "18:60",
+            "pos": 9
+          }
+        ]
+      },
+      {
+        "w": "معجز",
+        "family": true,
+        "points": 4,
+        "senses": [
+          {
+            "lemma": "مُعْجِز",
+            "gloss": "escape",
+            "type": "active participle",
+            "root": "عجز",
+            "count": 12,
+            "ref": "9:2",
+            "pos": 9
+          }
+        ]
+      },
+      {
+        "w": "اعجاز",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "أَعْجاز",
+            "gloss": "trunks",
+            "type": "noun",
+            "root": "عجز",
+            "count": 2,
+            "ref": "54:20",
+            "pos": 4
+          }
+        ]
+      },
+      {
+        "w": "اعجمي",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "أَعْجَمِيّ",
+            "gloss": "foreign",
+            "type": "noun",
+            "root": "عجم",
+            "count": 3,
+            "ref": "16:103",
+            "pos": 12
+          }
+        ]
+      },
+      {
+        "w": "مجموع",
+        "family": false,
+        "points": 3,
+        "senses": [
+          {
+            "lemma": "مَجْمُوع",
+            "gloss": "be gathered",
+            "type": "passive participle",
+            "root": "جمع",
+            "count": 2,
+            "ref": "11:103",
+            "pos": 11
+          }
+        ]
+      },
+      {
+        "w": "معاجز",
+        "family": true,
+        "points": 5,
+        "senses": [
+          {
+            "lemma": "مُعاجِز",
+            "gloss": "cause failure",
+            "type": "active participle",
+            "root": "عجز",
+            "count": 3,
+            "ref": "22:51",
+            "pos": 5
+          }
+        ]
+      }
+    ],
+    "otherFamily": [
+      {
+        "lemma": "يُعْجِزَ",
+        "gloss": "cause failure",
+        "type": "verb",
+        "root": "عجز",
+        "count": 4,
+        "ref": "72:12",
+        "pos": 5,
+        "form": 4
+      }
+    ],
+    "maxScore": 54,
+    "featuredRoot": "عجز"
+  }
+}

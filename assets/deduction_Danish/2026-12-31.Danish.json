@@ -1,0 +1,61 @@
+{
+  "title": "Værten forladt fra himlen",
+  "intro": "Du sporer en koransk beretning om en magtfuld hær, der marcherede med elefanter og stod over for en pludselig vending ovenfra. Tillid til styrke måtte give efter for en slående lektie, og resultatet blev et tegn til refleksion. Kan du afdække, hvem denne gruppe var?",
+  "clues": [
+    "Vi drog afsted som et mægtigt selskab ledsaget af elefanter.",
+    "Vi udtænkte en plan, og Allah lod vores plan gå på afveje.",
+    "Flokke af fugle blev sendt imod os fra oven.",
+    "Vi blev ramt af sten af ​​brændt ler, som fuglene kastede.",
+    "Efter overfaldet stod vi tilbage som ædt halm.",
+    "Fugle i flokke bombarderede os med sijjil-sten, indtil vores store hær var fuldstændig udslettet."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Hvem er jeg?",
+      "options": [
+        "Ledsagerne af skyttegraven",
+        "Thamuds folk",
+        "Folket i 'Ad",
+        "Elefantens ledsagere",
+        "Tubbas folk"
+      ],
+      "answer": "Elefantens ledsagere"
+    },
+    "trial": {
+      "label": "Prøve/begivenhed",
+      "options": [
+        "Ild antændt i en skyttegrav for troende",
+        "En oversvømmelse ødelagde to haver",
+        "En voldsom vind, der varede syv nætter",
+        "Et mægtigt råb ødelægger byen",
+        "En hær marcherer med elefanter mod reservatet"
+      ],
+      "answer": "En hær marcherer med elefanter mod reservatet"
+    },
+    "location": {
+      "label": "Nøgleelement",
+      "options": [
+        "Et højt brag fra himlen",
+        "Jorden sluger en bolig",
+        "Fugle i flokke kaster sten af ​​brændt ler",
+        "En oversvømmelse, der blev sluppet ud over en dal",
+        "En voldsom vind sendt mod et folk"
+      ],
+      "answer": "Fugle i flokke kaster sten af ​​brændt ler"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Druknet under oversvømmelsesvandet",
+        "Opslugt af jorden med en skat",
+        "Ødelagt af et enkelt mægtigt råb",
+        "Vendte sig til stensøjler af et blik",
+        "Efterladt som spist halm"
+      ],
+      "answer": "Efterladt som spist halm"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

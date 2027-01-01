@@ -1,0 +1,61 @@
+{
+  "title": "Domaćin skinut s neba",
+  "intro": "Pratite kur'anski izvještaj o moćnoj vojsci koja je marširala sa slonovima i suočila se s iznenadnim preokretom odozgo. Pouzdanje u snagu ustupilo je mjesto upečatljivoj lekciji, a ishod je postao znak za razmišljanje. Možete li otkriti tko je bila ta skupina?",
+  "clues": [
+    "Krenuli smo kao moćna družina u pratnji slonova.",
+    "Smislili smo zavjeru, a Allah je osujetio našu zavjeru.",
+    "Jata ptica su poslana protiv nas odozgo.",
+    "Udaralo nas je kamenje od pečene gline koje su bacale te ptice.",
+    "Nakon napada, ostali smo kao pojedena slama.",
+    "Ptice u jatima su nas gađale kamenjem sidžjila sve dok naša velika vojska nije bila potpuno uništena."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Tko sam ja?",
+      "options": [
+        "Pratitelji rova",
+        "Narod Semuda",
+        "Ljudi iz 'Ad",
+        "Slonovi pratitelji",
+        "Ljudi iz Tubbe"
+      ],
+      "answer": "Slonovi pratitelji"
+    },
+    "trial": {
+      "label": "Suđenje/Događaj",
+      "options": [
+        "Vatra zapaljena u rovu za vjernike",
+        "Poplava uništila dva vrta",
+        "Snažan vjetar koji traje sedam noći",
+        "Moćan povik uništava grad",
+        "Vojska maršira sa slonovima prema svetištu"
+      ],
+      "answer": "Vojska maršira sa slonovima prema svetištu"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Glasan udar s neba",
+        "Zemlja guta prebivalište",
+        "Ptice u jatima bacaju kamenje od pečene gline",
+        "Poplava puštena u dolinu",
+        "Silovit vjetar poslan protiv naroda"
+      ],
+      "answer": "Ptice u jatima bacaju kamenje od pečene gline"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Utopljeni pod poplavnim vodama",
+        "Progutana zemljom s blagom",
+        "Uništen jednim moćnim krikom",
+        "Pretvoreni u kamene stupove pogledom",
+        "Ostavljeno kao pojedena slama"
+      ],
+      "answer": "Ostavljeno kao pojedena slama"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

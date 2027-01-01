@@ -1,0 +1,61 @@
+{
+  "title": "Sumpah sing Diucapake Sadurunge Lair",
+  "intro": "Sadurunge lair, janji suci digawe kanthi pangarep-arep bakal nglakoni pengabdian sing setya. Donga kanggo njaluk pangayoman diunjukake, jeneng dipilih, lan kepercayaan dipasrahake marang Allah kanggo apa sing bakal kedadeyan. Telusuri pratandha-pratandha sing bakal kedadeyan wiwit saka sumpah nganti amanah lan temokna identitas ing mburi crita iki.",
+  "clues": [
+    "Aku wis sumpah marang Allah bab apa sing ana ing guwa garbaku, sing wis disucekake kanggo ngabdi kanthi setya.",
+    "Aku nglairaké anak wadon, lan Allah luwih ngerti apa sing tak lairaké.",
+    "Aku menehi jeneng bayi sing nembe lair Maryam.",
+    "Aku nyuwun pangayoman marang Allah kanggo bayi sing nembe lair lan kanggo anak turunku saka setan sing diusir.",
+    "Allah nampi bayi ingkang nembe lair kanthi cara ingkang sae lan nuwuhaken tuwuh kanthi cara ingkang sae.",
+    "Allah masrahake bayi sing nembe lair mau marang Zakariya, sing banjur nemu rizki kanggo bayi kasebut ing kamar suci."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Sapa Aku?",
+      "options": [
+        "Maryam, ibune Isa",
+        "Garwane Nabi Luth as",
+        "Ibune Musa",
+        "Bojone Imran",
+        "Garwane Firaun"
+      ],
+      "answer": "Bojone Imran"
+    },
+    "trial": {
+      "label": "Uji Coba/Acara",
+      "options": [
+        "Dibuwang menyang geni sing dadi adhem lan tentrem",
+        "Nyumpahake bayi sing durung lair kanggo ngabdi kanthi setya",
+        "Nyebrang segara sing kapérang menyang papan sing aman",
+        "Ngunggahake tongkat sing dadi ula",
+        "Diuntal iwak gedhe"
+      ],
+      "answer": "Nyumpahake bayi sing durung lair kanggo ngabdi kanthi setya"
+    },
+    "location": {
+      "label": "Unsur Kunci",
+      "options": [
+        "Teken malih dadi ula",
+        "Unta wadon sing dikirim minangka pratandha",
+        "Kranjang sing dibuwang menyang kali",
+        "Bocah ing guwa garba",
+        "Bahtera sing dibangun ing lemah garing"
+      ],
+      "answer": "Bocah ing guwa garba"
+    },
+    "outcome": {
+      "label": "Asil",
+      "options": [
+        "Lemas karo tiran lan tentara",
+        "Ditampa dening Allah kanthi becik",
+        "Dipimpin nyabrang segara menyang papan sing aman",
+        "Dirusak dening ledakan sing kuat",
+        "Diuntal iwak banjur dibuwang menyang dharatan"
+      ],
+      "answer": "Ditampa dening Allah kanthi becik"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

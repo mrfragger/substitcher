@@ -1,0 +1,61 @@
+{
+  "title": "Ang Host Giwagtang gikan sa Langit",
+  "intro": "Nagsubay ka sa Quranikong asoy sa usa ka gamhanang panon nga nagmartsa uban sa mga elepante ug kalit nga miatubang sa usa ka pagbalit-ad gikan sa ibabaw. Ang pagsalig sa kusog napulihan sa usa ka talagsaong leksyon, ug ang resulta nahimong usa ka timaan alang sa pamalandong. Mahibal-an ba nimo kung kinsa kini nga grupo?",
+  "clues": [
+    "Migikan kami isip usa ka gamhanang grupo nga giubanan sa mga elepante.",
+    "Naghimo kami og laraw, ug gipahisalaag ni Allah ang among laraw.",
+    "Mga panon sa mga langgam ang gipadala batok kanato gikan sa itaas.",
+    "Naigo kami sa mga bato nga hinimo sa linuto nga lapok nga gilabay niadtong mga langgam.",
+    "Human sa pag-atake, gibiyaan kami nga daw gikaon nga dagami.",
+    "Ang mga langgam nga nanagpanon naglabay kanamo og mga bato nga sijjil hangtod nga ang among dakong panon hingpit nga nalaglag."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kinsa Ako?",
+      "options": [
+        "Ang mga Kauban sa Trench",
+        "Ang Katawhan sa Thamud",
+        "Ang mga Tawo sa 'Ad",
+        "Ang mga Kauban sa Elepante",
+        "Ang mga tawo sa Tubba"
+      ],
+      "answer": "Ang mga Kauban sa Elepante"
+    },
+    "trial": {
+      "label": "Pagsulay/Hingpit",
+      "options": [
+        "Gisunog ang kalayo sa usa ka kanal alang sa mga magtutuo",
+        "Usa ka baha ang nakaguba sa duha ka tanaman",
+        "Usa ka kusog nga hangin nga milungtad og pito ka gabii",
+        "Usa ka kusog nga singgit nga naglaglag sa usa ka siyudad",
+        "Usa ka kasundalohan nga nagmartsa uban sa mga elepante padulong sa santuwaryo"
+      ],
+      "answer": "Usa ka kasundalohan nga nagmartsa uban sa mga elepante padulong sa santuwaryo"
+    },
+    "location": {
+      "label": "Pangunang Elemento",
+      "options": [
+        "Usa ka kusog nga pagbuto gikan sa langit",
+        "Ang yuta naglamoy sa usa ka puloy-anan",
+        "Mga langgam nga nagpundok nga naglabay og mga bato nga hinimo sa linuto nga lapok",
+        "Usa ka baha nga gibubo sa usa ka walog",
+        "Usa ka kusog nga hangin nga gipadala batok sa usa ka katawhan"
+      ],
+      "answer": "Mga langgam nga nagpundok nga naglabay og mga bato nga hinimo sa linuto nga lapok"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Nalumos ubos sa tubig baha",
+        "Gilamoy sa yuta nga adunay bahandi",
+        "Nalaglag sa usa ka kusog nga singgit",
+        "Nahimong mga haligi nga bato pinaagi sa usa ka pagtan-aw",
+        "Gibiyaan sama sa gikaon nga dagami"
+      ],
+      "answer": "Gibiyaan sama sa gikaon nga dagami"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Den Ënnerstëtzer, deen nieft dem Messenger ernannt gouf",
+  "intro": "Dir begéint eng Figur, déi als Ënnerstëtzung nieft engem Messenger ernannt ass, mat engem Begleeder un en Tyrann geschéckt gëtt, a bei engem Vollek hannerlooss gëtt, dat sech zu engem Kallef aus Ornamenter dréit. Follegt d'Zeeche vun der Warnung, der Zréckhaltung an dem Appel während enger Absence, an identifizéiert dës Persoun aus dem Koranbericht.",
+  "clues": [
+    "Ech gouf mengem Brudder als Barmhäerzegkeet geschenkt a gouf zu engem Prophet nieft hinne gemaach.",
+    "Mäi Brudder huet Allah gefrot, hinnen d'Broscht opzemaachen, hinnen d'Aufgab ze erliichteren, de Knuet vun hirer Zong léisen an mech als Paschtouer ze ernennen, fir un der Missioun deelzehuelen.",
+    "Ech gouf mat mengem Brudder bei de Pharao geschéckt mat kloere Zeeche, an deenen d'Kanner vun Israel fräigelooss goufen.",
+    "Wärend mäi Brudder fir déi festgeluecht Zäit absent war, sinn ech ënnert de Leit bliwwen a si gewarnt, wéi si d'Kalf als Gott ugeholl hunn.",
+    "Wéi mäi Brudder rosen zréckkoum a mech um Kapp a beim Baart gegraff huet, hunn ech gepleit, datt d'Leit mech iwwerwältegt hätten, an ech hat Angscht, datt si mech bal ëmbrénge géifen.",
+    "Ech hunn mengem Brudder gesot, datt ech hiren Instruktiounen net net respektéiert hätt, well ech Angscht virun der Spaltung ënner de Kanner vun Israel hat, an ech war de Paschtouer, deen nieft deem ernannt gouf, deem d'Buch ginn ass."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wien sinn ech?",
+      "options": [
+        "De Prophet Yahya",
+        "De Prophet Al-Yasa",
+        "Prophet Ilyas",
+        "De Prophet Zakariya",
+        "Prophet Harun"
+      ],
+      "answer": "Prophet Harun"
+    },
+    "trial": {
+      "label": "Prozess/Evenement",
+      "options": [
+        "Fest géint d'Kälberverehrung wärend der Absenz vun engem Brudder stoen",
+        "D'Leit vun Thamud opruffen, Allah eleng ze veréieren",
+        "An e Feier gehäit ginn, dat vun engem Tyrann ugestach gouf",
+        "Nom Verloossen vun enger Stad vun engem grousse Fësch verschléckt ginn",
+        "D'Erweckung vun den Doudegen duerch d'Erlaabnes vun Allah"
+      ],
+      "answer": "Fest géint d'Kälberverehrung wärend der Absenz vun engem Brudder stoen"
+    },
+    "location": {
+      "label": "Schlësselelement",
+      "options": [
+        "De brennende Busch am hellege Dall",
+        "D'Kalf aus Ornamenter gemaach",
+        "D'Ark, déi d'Kand iwwer de Floss transportéiert",
+        "D'Kamel als Zeeche geschéckt",
+        "De Bauch vum grousse Fësch"
+      ],
+      "answer": "D'Kalf aus Ornamenter gemaach"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Huet e Vollek aus Ägypten erausgefouert an d'Tora kritt",
+        "Erdronk mat enger Arméi, déi e flüchtegt Vollek verfollegt",
+        "Huet sech zu engem Warnbeispill fir spéider Generatiounen ëmgewandelt, nodeems hien d'Botschafter ofgeleent huet",
+        "Vun der Äerd mat verstoppte Schätz verschléckt",
+        "Prophetschaft zougestanen a Ministère nieft engem Brudder ernannt"
+      ],
+      "answer": "Prophetschaft zougestanen a Ministère nieft engem Brudder ernannt"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

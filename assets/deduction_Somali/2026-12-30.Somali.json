@@ -1,0 +1,61 @@
+{
+  "title": "Nidarkii La Hadlay Dhalashada Kahor",
+  "intro": "Kahor inta uusan dhalan, ballan adag ayaa la sameeyaa iyadoo la rajaynayo adeeg daacad ah. Duco badbaado ah ayaa la bixiyaa, magac ayaa la doortaa, waxaana lagu kalsoonaadaa Alle wixii soo socda. Raadso calaamadaha soo baxaya laga bilaabo nidarka ilaa ammaanta oo soo bandhig aqoonsiga ka dambeeya sheekadan.",
+  "clues": [
+    "Waxaan Alle u ballan qaaday waxa ku jira ilmo-galeenkayga, oo loo huray adeeg daacad ah.",
+    "Waxaan dhalay gabadh, Alle ayaana ogaa waxa aan dhalay.",
+    "Waxaan u bixiyay Maryama ilmaha dhashay.",
+    "Waxaan Alle ka magangalay ilmaha dhashay iyo faracyada Shaydaanka la duufsaday.",
+    "Alle ayaa aqbalay ilmaha dhashay si wanaagsan oo uu u soo dhaweeyay, wuxuuna keenay koritaan wanaagsan.",
+    "Ilaahay wuxuu ilmaha dhashay u wakiishay Zakariya, kaasoo sahay u helay ilmaha dhashay qolka barakeysan."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kumaan ahay?",
+      "options": [
+        "Maryam, hooyadii Ciise",
+        "Xaaskii Nabi Luut",
+        "Hooyadii Muuse",
+        "Xaaska Cimraan",
+        "Xaaskii Fircoon"
+      ],
+      "answer": "Xaaska Cimraan"
+    },
+    "trial": {
+      "label": "Tijaabo/Dhacdo",
+      "options": [
+        "In lagu tuuro dab qabow oo nabad ah",
+        "Wacad ku marinta ilmaha aan dhalan ee u adeegaya si daacad ah",
+        "Bad kala qaybsan oo loo gudbo si loo helo badbaado",
+        "Kor u qaadis ul noqotay abeeso",
+        "Kalluun weyn oo liqaya"
+      ],
+      "answer": "Wacad ku marinta ilmaha aan dhalan ee u adeegaya si daacad ah"
+    },
+    "location": {
+      "label": "Qaybta Muhiimka ah",
+      "options": [
+        "Ul baa isu beddeshay abeeso",
+        "Hashii loo diray calaamad ahaan",
+        "Dambiil lagu tuuray webiga",
+        "Ilmaha uurka ku jira",
+        "Markab laga dhisay dhul qalalan"
+      ],
+      "answer": "Ilmaha uurka ku jira"
+    },
+    "outcome": {
+      "label": "Natiijo",
+      "options": [
+        "Waxaa qarqiyay kaligii taliye iyo ciidan",
+        "Alle ayaa aqbalay aqbalaad wanaagsan",
+        "Waxaa loo horseeday badda si ammaan ah.",
+        "Waxaa burburiyay qarax xooggan",
+        "Kalluun ayaa liqay ka dibna xeebta ayaa lagu tuuray"
+      ],
+      "answer": "Alle ayaa aqbalay aqbalaad wanaagsan"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "De gastheer werd uit de lucht gerukt.",
+  "intro": "Je volgt een koranverhaal over een machtig leger dat met olifanten optrok en plotseling van bovenaf werd aangevallen. Het vertrouwen in hun kracht maakte plaats voor een treffende les, en de uitkomst werd een teken tot bezinning. Kun je achterhalen wie deze groep was?",
+  "clues": [
+    "We trokken eropuit als een machtig gezelschap, vergezeld door olifanten.",
+    "Wij smeedden een plan, maar Allah liet ons plan mislukken.",
+    "Vanuit de lucht werden zwermen vogels op ons afgestuurd.",
+    "We werden geraakt door stenen van gebakken klei die door die vogels werden gegooid.",
+    "Na de aanval waren we als aangevreten stro achtergelaten.",
+    "Vogels in zwermen bekogelden ons met sijjilstenen totdat ons grote leger volledig ten onder ging."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wie ben ik?",
+      "options": [
+        "De metgezellen van de loopgraaf",
+        "Het volk van Thamud",
+        "De inwoners van 'Ad",
+        "De metgezellen van de olifant",
+        "De inwoners van Tubba"
+      ],
+      "answer": "De metgezellen van de olifant"
+    },
+    "trial": {
+      "label": "Proef/Evenement",
+      "options": [
+        "Vuur aangestoken in een gracht voor gelovigen",
+        "Een overstroming verwoestte twee tuinen.",
+        "Een hevige wind die zeven nachten aanhield",
+        "Een machtige schreeuw die een stad verwoest",
+        "Een leger dat met olifanten naar het heiligdom marcheert."
+      ],
+      "answer": "Een leger dat met olifanten naar het heiligdom marcheert."
+    },
+    "location": {
+      "label": "Sleutelelement",
+      "options": [
+        "Een luide knal uit de lucht.",
+        "De aarde die een woning opslokt",
+        "Vogels in groepen gooien stenen van gebakken klei.",
+        "Een vloedgolf overspoelde een vallei.",
+        "Een hevige wind werd tegen een volk gericht"
+      ],
+      "answer": "Vogels in groepen gooien stenen van gebakken klei."
+    },
+    "outcome": {
+      "label": "Resultaat",
+      "options": [
+        "Verdronken in het vloedwater.",
+        "Verzwolgen door de aarde, samen met een schat.",
+        "Vernietigd door één enkele machtige schreeuw",
+        "Veranderd in stenen pilaren door een blik",
+        "Het leek net alsof er stro was opgegeten."
+      ],
+      "answer": "Het leek net alsof er stro was opgegeten."
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

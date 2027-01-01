@@ -1,0 +1,61 @@
+{
+  "title": "Y Gwesteiwr Wedi'i Ddirymu o'r Nefoedd",
+  "intro": "Rydych chi'n olrhain hanes Coranaidd am lu pwerus a orymdeithiodd gydag eliffantod ac a wynebodd wrthdroad sydyn oddi uchod. Rhoddodd hyder mewn cryfder ffordd i wers drawiadol, a daeth y canlyniad yn arwydd i fyfyrio arno. Allwch chi ddatgelu pwy oedd y grŵp hwn?",
+  "clues": [
+    "Fe gychwynnon ni fel cwmni nerthol yng nghwmni eliffantod.",
+    "Fe wnaethon ni ddyfeisio cynllwyn, a gwnaeth Allah i'n cynllwyn fynd ar gyfeiliorn.",
+    "Anfonwyd heidiau o adar yn ein herbyn o'r uchod.",
+    "Cawsom ein taro gan gerrig o glai wedi'i bobi a daflwyd gan yr adar hynny.",
+    "Ar ôl yr ymosodiad, cawsom ein gadael fel gwellt wedi'i fwyta.",
+    "Roedd adar mewn heidiau yn ein pelu â cherrig sijjil nes i'n llu mawr gael ei ddinistrio'n llwyr."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Pwy ydw i?",
+      "options": [
+        "Cymdeithion y Ffos",
+        "Pobl Thamud",
+        "Pobl 'Ad",
+        "Cymdeithion yr Eliffant",
+        "Pobl Tubba"
+      ],
+      "answer": "Cymdeithion yr Eliffant"
+    },
+    "trial": {
+      "label": "Treial/Digwyddiad",
+      "options": [
+        "Tân wedi'i gynnau mewn ffos i gredinwyr",
+        "Llifogydd yn dinistrio dwy ardd",
+        "Gwynt treisgar yn para saith noson",
+        "Gweiddi mawr yn dinistrio dinas",
+        "Byddin yn gorymdeithio gydag eliffantod tuag at y cysegr"
+      ],
+      "answer": "Byddin yn gorymdeithio gydag eliffantod tuag at y cysegr"
+    },
+    "location": {
+      "label": "Elfen Allweddol",
+      "options": [
+        "Chwyth uchel o'r awyr",
+        "Y ddaear yn llyncu annedd",
+        "Adar mewn heidiau yn taflu cerrig o glai wedi'i bobi",
+        "Llif a ryddhawyd ar ddyffryn",
+        "Gwynt treisgar a anfonwyd yn erbyn pobl"
+      ],
+      "answer": "Adar mewn heidiau yn taflu cerrig o glai wedi'i bobi"
+    },
+    "outcome": {
+      "label": "Canlyniad",
+      "options": [
+        "Boddi o dan ddyfroedd llifogydd",
+        "Wedi'i lyncu gan y ddaear gyda thrysor",
+        "Wedi'i ddinistrio gan un sgrech nerthol",
+        "Trodd at bileri cerrig gan olwg",
+        "Wedi'i adael fel gwellt wedi'i fwyta"
+      ],
+      "answer": "Wedi'i adael fel gwellt wedi'i fwyta"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

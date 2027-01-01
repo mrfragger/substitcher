@@ -1,0 +1,61 @@
+{
+  "title": "Qibni abba qaraanak gacse",
+  "intro": "Atu Qur'aanak akkaawonti gorrissah tan caylale qibnaytiino dakanitte luk gexak sugteeh, dagaak garciik wadirih gacte. maqar kibal gita yeceeh assakat le qasiir kee xaloot abaabissoh asta yekke. Atu tama butta miyyak sugtem baxxaqissam duuddaa?",
+  "clues": [
+    "Nanu dakanitte luk caylale kampaani akkuk daffesne.",
+    "Nanu cogdah haxxisneeh, Yalli ni cogd hoxeh.",
+    "Kimbir butta dagaak nee fanah ruubeenih yenen.",
+    "Nanu too kimmir qiden alaysen kallayto xaat tootokeh sugne.",
+    "maysattakak lakal, nanu nakme qallay innal raqneh sugne.",
+    "kimmir buttaati nee qideenih sijjil xaat nek kaxxa qibnaytiino qigdu finqitteh."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Anu miyyaay?",
+      "options": [
+        "Boodoh agleelima",
+        "Samuud ummatta",
+        "Aysaxaaxag ummatta",
+        "Dakani Sacaaba.",
+        "Tubbah ummatta ."
+      ],
+      "answer": "Dakani Sacaaba."
+    },
+    "trial": {
+      "label": "Gibbatu/Tekkooka",
+      "options": [
+        "Gira urte boodoh addat diini marah",
+        "weeqi namma caxaaxuwi arac bayseh",
+        "Caylale caacay malcina bar sugele",
+        "Magaala finqissah tan kaxxa qiyto",
+        "Qande dakanitte lih dacayri arac fanah gexxa"
+      ],
+      "answer": "Qande dakanitte lih dacayri arac fanah gexxa"
+    },
+    "location": {
+      "label": "Lafa le liyyitte",
+      "options": [
+        "Qaranak kaxxa bakaq",
+        "Baaxo sigmah yanxuqeh yan",
+        "Kimbir buttaati alaysen kallak xaa qidaanah",
+        "weeqi golol caben",
+        "Ummattal ruube caylale silayti"
+      ],
+      "answer": "kimmir buttaati alaysen kallayto xaa qidaanam"
+    },
+    "outcome": {
+      "label": "Xalu",
+      "options": [
+        "weeqi leeh gubat cule",
+        "Baaxol gadda yanxuqeh",
+        "Inki caylale qiyto finqitteh",
+        "mabul xaahi qamiddu fan ufkune",
+        "Yokme qallay innah cabe"
+      ],
+      "answer": "Yokme qallay innah cabe"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Stödet som utsetts bredvid budbäraren",
+  "intro": "Du möter en gestalt som utsetts till stöd bredvid ett budbärare, sänd med en följeslagare till en tyrann, och lämnad bland ett folk som vänder sig mot en kalv gjord av ornament. Följ tecknen på varning, återhållsamhet och vädjan under en frånvaro, och identifiera denna person från den koraniska berättelsen.",
+  "clues": [
+    "Jag beviljades som en barmhärtighet till min bror och blev utnämnd till profet att stå vid deras sida.",
+    "Min bror bad Allah att vidga deras bröst, underlätta deras uppgift, lossa knuten från deras tunga och utse mig till en tjänare för att dela i uppdraget.",
+    "Jag sändes med min bror till Farao med tydliga tecken, där de krävde att Israels barn skulle friges.",
+    "Medan min bror var borta under den bestämda tiden, stannade jag kvar bland folket och varnade dem när de tog kalven till gud.",
+    "När min bror återvände arg och grep tag i mig i huvudet och skägget, vädjade jag att folket hade övermannat mig och jag fruktade att de nästan skulle döda mig.",
+    "Jag berättade för min bror att jag inte hade trotsat deras instruktioner, ty jag fruktade splittring bland Israels barn, och att jag var den tjänare som utsetts vid sidan av den som fått Boken."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Vem är jag?",
+      "options": [
+        "Profeten Yahya",
+        "Profeten Al-Yasa",
+        "Profeten Ilyas",
+        "Profeten Zakariyah",
+        "Profeten Harun"
+      ],
+      "answer": "Profeten Harun"
+    },
+    "trial": {
+      "label": "Test/Evenemang",
+      "options": [
+        "Att stå fast mot kalvdyrkan under en broders frånvaro",
+        "Uppmanar Thamuds folk att dyrka Allah allena",
+        "Att kastas i en eld tänd av en tyrann",
+        "Att bli uppslukad av en stor fisk efter att ha lämnat en stad",
+        "Att uppväcka de döda med Allahs tillåtelse"
+      ],
+      "answer": "Att stå fast mot kalvdyrkan under en broders frånvaro"
+    },
+    "location": {
+      "label": "Nyckelelement",
+      "options": [
+        "Den brinnande busken i den heliga dalen",
+        "Kalven gjord av ornament",
+        "Arken som bär spädbarnet över floden",
+        "Kamelhonan sändes som ett tecken",
+        "Den stora fiskens mage"
+      ],
+      "answer": "Kalven gjord av ornament"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Ledde ett folk ut ur Egypten och tog emot Toran",
+        "Drunknade med en armé som förföljer ett flyende folk",
+        "Förvandlades till ett varnande exempel för senare generationer efter att ha förnekat budbärare",
+        "Uppslukade av jorden med gömda skatter",
+        "Beviljad profetskap och utsedd till minister bredvid en bror"
+      ],
+      "answer": "Beviljad profetskap och utsedd till minister bredvid en bror"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

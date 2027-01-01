@@ -1,0 +1,61 @@
+{
+  "title": "Ukusekelwa Okubekwe Eceleni Kwesithunywa",
+  "intro": "Uhlangana nomuntu oqokwe njengomsizi eceleni kwesithunywa, othunyelwe nomngane kumuntu oyisitha, futhi oshiywe phakathi kwabantu abaphendukela etholeni elenziwe ngemihlobiso. Landela izimpawu zesixwayiso, ukuzibamba, kanye nokunxusa ngesikhathi sokungabikho, bese ukhomba lo muntu ekulandiseni kwe-Quran.",
+  "clues": [
+    "Nganikwa isihawu kumfowethu futhi ngenziwa umprofethi ukuba ame eceleni kwabo.",
+    "Umfowethu ucele u-Allah ukuba andise isifuba sabo, enze umsebenzi wabo ube lula, akhulule ifindo olimini lwabo, futhi angibeke njengomfundisi ukuze ngihlanganyele emsebenzini.",
+    "Ngathunywa nomfowethu kuFaro ngezibonakaliso ezicacile, ngibiza ukukhululwa kwabantwana bakwa-Israyeli.",
+    "Ngesikhathi umfowethu engekho isikhathi esibekiwe, ngahlala phakathi kwabantu futhi ngabaxwayisa lapho bethatha ithole njengonkulunkulu.",
+    "Lapho umfowethu ebuya ethukuthele engibamba ikhanda nesilevu, ngancenga ukuthi abantu banginqobe futhi ngesaba ukuthi bazocishe bangibulale.",
+    "Ngatshela umfowethu ukuthi angizange ngiwulalele umyalo wabo, ngoba ngangesaba ukwahlukana phakathi kwabantwana bakwa-Israyeli, futhi ngangingumfundisi oqokwe kanye nalowo onikezwe iNcwadi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ngingubani mina?",
+      "options": [
+        "Umprofethi uYahya",
+        "Umprofethi u-Al-Yasa",
+        "Umprofethi u-Ilyas",
+        "Umprofethi uZakariya",
+        "Umprofethi uHarun"
+      ],
+      "answer": "Umprofethi uHarun"
+    },
+    "trial": {
+      "label": "Isivivinyo/Umcimbi",
+      "options": [
+        "Ukuma ngokuqinile ngokumelene nokukhulekelwa kwethole ngesikhathi umfowabo engekho",
+        "Ukubiza abantu baseThamud ukuba bakhulekele u-Allah kuphela",
+        "Ukuphonswa emlilweni ovuthelwe yisiqhwaga",
+        "Ukugwinywa yinhlanzi enkulu ngemva kokushiya idolobha",
+        "Ukuvusa abafileyo ngemvume ka-Allah"
+      ],
+      "answer": "Ukuma ngokuqinile ngokumelene nokukhulekelwa kwethole ngesikhathi umfowabo engekho"
+    },
+    "location": {
+      "label": "Isici Esiyinhloko",
+      "options": [
+        "Isihlahla esivuthayo esigodini esingcwele",
+        "Ithole elenziwe ngemihlobiso",
+        "Umkhumbi othwele umntwana osanda kuzalwa ngaphesheya komfula",
+        "Ikamela lensikazi elithunyelwe njengesibonakaliso",
+        "Isisu senhlanzi enkulu"
+      ],
+      "answer": "Ithole elenziwe ngemihlobiso"
+    },
+    "outcome": {
+      "label": "Umphumela",
+      "options": [
+        "Wahola abantu baphuma eGibhithe futhi wathola iTorah",
+        "Ngicwile yibutho elixosha abantu ababalekayo",
+        "Kwaphenduka isibonelo esiyisixwayiso ezizukulwaneni ezizayo ngemva kokuphika izithunywa",
+        "Kugwinywe umhlaba ngengcebo efihliwe",
+        "Unikezwe ubuprofethi futhi wamiswa njengomfundisi eceleni komfowabo"
+      ],
+      "answer": "Unikezwe ubuprofethi futhi wamiswa njengomfundisi eceleni komfowabo"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

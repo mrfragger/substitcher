@@ -1,0 +1,61 @@
+{
+  "title": "Gazda desființată din cer",
+  "intro": "Urmărești o relatare coranică despre o oaste puternică care a mărșăluit cu elefanți și s-a confruntat cu o schimbare bruscă de situație de sus. Încrederea în putere a dat naștere unei lecții uimitoare, iar rezultatul a devenit un semn de reflecție. Poți descoperi cine era acest grup?",
+  "clues": [
+    "Am pornit la drum ca o companie puternică, însoțiți de elefanți.",
+    "Am urzit un complot, iar Allah a rătăcit planul nostru.",
+    "Stoluri de păsări au fost trimise împotriva noastră de sus.",
+    "Am fost loviți de pietre de lut ars aruncate de acele păsări.",
+    "După asalt, am rămas ca niște paie mâncate.",
+    "Păsările ne-au zdrobit în stoluri cu pietre de sijjil până când marea noastră oaste a fost complet distrusă."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cine sunt eu?",
+      "options": [
+        "Companionii tranșeei",
+        "Oamenii din Thamud",
+        "Oamenii din 'Ad",
+        "Companionii elefantului",
+        "Oamenii din Tubba"
+      ],
+      "answer": "Companionii elefantului"
+    },
+    "trial": {
+      "label": "Proces/Eveniment",
+      "options": [
+        "Foc aprins într-un șanț pentru credincioși",
+        "O inundație a distrus două grădini",
+        "Un vânt violent care a durat șapte nopți",
+        "Un strigăt puternic distrugând un oraș",
+        "O armată mărșăluind cu elefanți spre sanctuar"
+      ],
+      "answer": "O armată mărșăluind cu elefanți spre sanctuar"
+    },
+    "location": {
+      "label": "Element cheie",
+      "options": [
+        "O explozie puternică din cer",
+        "Pământul înghițind o locuință",
+        "Păsări în stoluri aruncând pietre din lut ars",
+        "O inundație dezlănțuită asupra unei văi",
+        "Un vânt puternic trimis împotriva unui popor"
+      ],
+      "answer": "Păsări în stoluri aruncând pietre din lut ars"
+    },
+    "outcome": {
+      "label": "Rezultat",
+      "options": [
+        "Înecat sub apele inundațiilor",
+        "Înghițit de pământ cu o comoară",
+        "Distrus de un singur strigăt puternic",
+        "Transformate în stâlpi de piatră de o privire",
+        "Rămas ca paiul mâncat"
+      ],
+      "answer": "Rămas ca paiul mâncat"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

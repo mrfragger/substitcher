@@ -1,0 +1,61 @@
+{
+  "title": "Tug'ilishdan oldin aytilgan qasam",
+  "intro": "Tug'ilishdan oldin, fidoyi xizmat umidida tantanali va'da beriladi. Himoya so'rab ibodat qilinadi, ism tanlanadi va undan keyingi voqealar uchun Allohga ishoniladi. Qasamdan tortib, ishonchnomagacha bo'lgan alomatlarni kuzatib boring va bu hikoyaning ortidagi shaxsni aniqlang.",
+  "clues": [
+    "Men bachadonimdagi narsalar haqida Allohga qasam ichdim, fidoyi xizmatga bag'ishladim.",
+    "Men qiz tug'dim va Alloh nima tug'ganimni yaxshiroq biladi.",
+    "Yangi tug'ilgan chaqaloqqa Maryam deb ism qo'ydim.",
+    "Men yangi tug'ilgan chaqaloq uchun va nasl uchun quvilgan shaytondan Allohdan panoh so'radim.",
+    "Alloh yangi tug'ilgan chaqaloqni go'zallik bilan qabul qildi va uni go'zal tarzda o'stirdi.",
+    "Alloh yangi tug'ilgan chaqaloqni Zakariyoga ishonib topshirdi, u esa muqaddas xonada yangi tug'ilgan chaqaloq uchun rizq topdi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Men kimman?",
+      "options": [
+        "Iso alayhissalomning onasi Maryam",
+        "Lut payg'ambarning xotini",
+        "Musoning onasi",
+        "Imronning xotini",
+        "Fir'avnning xotini"
+      ],
+      "answer": "Imronning xotini"
+    },
+    "trial": {
+      "label": "Sinov/Tadbir",
+      "options": [
+        "Salqin va osoyishta bo'lib qolgan olovga tashlanmoqda",
+        "Tug'ilmagan bolani fidoyi xizmatga qasamyod qilish",
+        "Xavfsizlikka ikkiga bo'lingan dengizdan o'tish",
+        "Ilonga aylangan tayoqni ko'tarish",
+        "Katta baliq tomonidan yutib yuborilmoqda"
+      ],
+      "answer": "Tug'ilmagan bolani fidoyi xizmatga qasamyod qilish"
+    },
+    "location": {
+      "label": "Asosiy element",
+      "options": [
+        "Tayoq ilonga aylandi",
+        "Belgi sifatida yuborilgan urg'ochi tuya",
+        "Daryoga tashlangan savat",
+        "Bachadondagi bola",
+        "Quruq yerda qurilgan kema"
+      ],
+      "answer": "Bachadondagi bola"
+    },
+    "outcome": {
+      "label": "Natija",
+      "options": [
+        "Zolim va qo'shin bilan cho'kib ketgan",
+        "Alloh tomonidan go'zal qabul bilan qabul qilindi",
+        "Dengiz orqali xavfsiz joyga olib borildi",
+        "Kuchli portlash bilan vayron qilingan",
+        "Baliq yutib yuborgan va keyin qirg'oqqa tashlangan"
+      ],
+      "answer": "Alloh tomonidan go'zal qabul bilan qabul qilindi"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

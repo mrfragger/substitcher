@@ -1,0 +1,61 @@
+{
+  "title": "Kiapo Kilichosemwa Kabla ya Kuzaliwa",
+  "intro": "Kabla ya kuzaliwa, ahadi nzito hutolewa kwa matumaini ya huduma ya kujitolea. Sala ya kulindwa hutolewa, jina huchaguliwa, na uaminifu huwekwa kwa Mwenyezi Mungu kwa yale yanayofuata. Fuatilia ishara zinazojitokeza kuanzia nadhiri hadi dhamana na ufunue utambulisho ulio nyuma ya simulizi hili.",
+  "clues": [
+    "Niliweka nadhiri kwa Mwenyezi Mungu kuhusu kile kilichokuwa tumboni mwangu, kilichowekwa wakfu kwa ajili ya huduma ya kujitolea.",
+    "Nilijifungua mtoto wa kike, na Mwenyezi Mungu alijua vyema nilichojifungua.",
+    "Nilimpa jina mtoto mchanga Maryam.",
+    "Nilitafuta kimbilio kwa Mwenyezi Mungu kwa ajili ya mtoto mchanga na kwa ajili ya wazao kutokana na Shetani aliyetengwa.",
+    "Mwenyezi Mungu alimpokea mtoto mchanga kwa wema na akasababisha ukuaji kwa njia nzuri.",
+    "Mwenyezi Mungu alimkabidhi mtoto mchanga kwa Zakaria, ambaye alipata riziki pamoja na mtoto mchanga katika chumba kitakatifu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Mimi ni Nani?",
+      "options": [
+        "Maryam, mama yake Isa",
+        "Mke wa Nabii Lut",
+        "Mama wa Musa",
+        "Mke wa Imran",
+        "Mke wa Farao"
+      ],
+      "answer": "Mke wa Imran"
+    },
+    "trial": {
+      "label": "Jaribio/Tukio",
+      "options": [
+        "Kutupwa kwenye moto uliokuwa baridi na utulivu",
+        "Kuapa mtoto ambaye hajazaliwa kwa huduma ya kujitolea",
+        "Kuvuka bahari iliyogawanyika hadi usalama",
+        "Kuinua fimbo ambayo ikawa nyoka",
+        "Kumezwa na samaki mkubwa"
+      ],
+      "answer": "Kuapa mtoto ambaye hajazaliwa kwa huduma ya kujitolea"
+    },
+    "location": {
+      "label": "Kipengele Muhimu",
+      "options": [
+        "Fimbo iliyogeuzwa kuwa nyoka",
+        "Ngamia jike aliyetumwa kama ishara",
+        "Kikapu kilichotupwa mtoni",
+        "Mtoto tumboni",
+        "Safina iliyojengwa juu ya nchi kavu"
+      ],
+      "answer": "Mtoto tumboni"
+    },
+    "outcome": {
+      "label": "Matokeo",
+      "options": [
+        "Kuzama na mtawala wa kiimla na jeshi",
+        "Imekubaliwa na Mwenyezi Mungu kwa kukubalika vizuri",
+        "Kuongozwa kuvuka bahari hadi salama",
+        "Imeharibiwa na mlipuko mkubwa",
+        "Kumezwa na samaki kisha kutupwa ufukweni"
+      ],
+      "answer": "Imekubaliwa na Mwenyezi Mungu kwa kukubalika vizuri"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

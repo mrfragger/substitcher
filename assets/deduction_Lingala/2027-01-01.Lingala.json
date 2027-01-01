@@ -1,0 +1,61 @@
+{
+  "title": "Lisungi oyo Eponami Pembeni ya Motindami",
+  "intro": "Okutani na elilingi moko oyo baponaki lokola mosungi pembeni ya momemi-nsango, batindi elongo na moninga na ye epai ya moto moko ya mobulu, mpe batiki yango na kati ya bato oyo babalukaka epai ya mwana ya ngɔmbɛ oyo basali na biloko ya kokembisa. Landa bilembo ya likebisi, ya bopekisa, mpe ya recours na tango ya absence, mpe yeba moto oyo na lisolo ya Coran.",
+  "clues": [
+    "Napesamaki lokola ngolu epai ya ndeko na ngai ya mobali mpe nasalaki profeta moko mpo na kotelema pembeni na bango.",
+    "Ndeko na ngai ya mobali asengaki Allah apanza ntolo na bango, akitisa mosala na bango, afungola nsinga na monoko na bango, mpe apona ngai lokola ministre mpo na kokabola na misio.",
+    "Natindamaki elongo na ndeko na ngai epai ya Falo na bilembo ya polele, kosenga kobimisa Bana ya Yisalaele.",
+    "Ntango ndeko na ngai ya mobali azalaki te mpo na ntango oyo etyamaki, natikalaki kati na bato mpe nakebisaki bango ntango bazalaki kozwa mwana ya ngɔmbɛ lokola nzambe.",
+    "Ntango ndeko na ngai ya mobali azongaki na nkanda mpe akangaki ngai na motó mpe na mandefu, nabondelaki ete bato balongaki ngai mpe nabangaki ete bakotika koboma ngai.",
+    "Nayebisaki ndeko wa ngai ete nazangaki kotosa mateya na bango te, mpo nazalaki kobanga bokabwani kati na Bana ya Yisalaele, mpe nazalaki mosali oyo aponamaki pembeni ya oyo apesamaki Buku."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Nazali Nani?",
+      "options": [
+        "Mosakoli Yahya",
+        "Mosakoli Al-Yasa",
+        "Mosakoli Ilyas",
+        "Mosakoli Zakariya",
+        "Mosakoli Harun"
+      ],
+      "answer": "Mosakoli Harun"
+    },
+    "trial": {
+      "label": "Momekano/Evenement",
+      "options": [
+        "Kotelema ngwi liboso ya losambo ya mwana ya ngɔmbɛ na ntango oyo ndeko moko azali te",
+        "Kobenga bato ya Thamud mpo na kosambela Allah se moko",
+        "Kobwakama na mɔ́tɔ oyo moto moko ya mobulu apelisaki",
+        "Komela mbisi monene nsima ya kolongwa na engumba moko",
+        "Kosekwisa bakufi na ndingisa ya Allah"
+      ],
+      "answer": "Kotelema ngwi liboso ya losambo ya mwana ya ngɔmbɛ na ntango oyo ndeko moko azali te"
+    },
+    "location": {
+      "label": "Elemento ya ntina",
+      "options": [
+        "Zamba oyo ezali kozika na lobwaku mosantu",
+        "Mwana ya ngɔmbɛ oyo basali na biloko ya kokembisa",
+        "Masuwa oyo ememaki bebe na ngambo mosusu ya ebale",
+        "Kamela ya mwasi etindaki lokola elembo",
+        "Libumu ya mbisi monene"
+      ],
+      "answer": "Mwana ya ngɔmbɛ oyo basali na biloko ya kokembisa"
+    },
+    "outcome": {
+      "label": "Resultat",
+      "options": [
+        "Akambaki bato moko na Ezipito mpe azwaki Torah",
+        "Azindaki na mai elongo na basoda oyo bazalaki kolanda bato oyo bazalaki kokima",
+        "Ebongwanaki ndakisa ya likebisi mpo na bankola ya nsima nsima ya koboya bamemi-nsango",
+        "Emelami na mabele na biloko ya motuya oyo ekundami",
+        "Apesaki bosakoli mpe aponamaki ministre pembeni ya ndeko mobali"
+      ],
+      "answer": "Apesaki bosakoli mpe aponamaki ministre pembeni ya ndeko mobali"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

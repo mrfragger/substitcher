@@ -1,0 +1,61 @@
+{
+  "title": "Umphathi Wenziwe Wasuswa Esibhakabhakeni",
+  "intro": "Ulandela indaba yeQuran yebutho elinamandla elahamba nezindlovu futhi labhekana nokuguquka okungazelelwe okuvela phezulu. Ukuthembela emandleni kwathatha indawo yesifundo esimangalisayo, futhi umphumela waba uphawu lokuzindla. Ungayithola yini ukuthi leli qembu lalingobani?",
+  "clues": [
+    "Saqala njengeqembu elikhulu elihamba nezindlovu.",
+    "Sakha icebo, futhi u-Allah wenza icebo lethu lalahleka.",
+    "Imihlambi yezinyoni yathunyelwa kithi ivela phezulu.",
+    "Sashaywa ngamatshe obumba olubhakiwe ajikijelwa yilezo zinyoni.",
+    "Ngemva kokuhlaselwa, sashiywa njengotshani obudliwe.",
+    "Izinyoni ezazisemihlanganweni zasijikijela ngamatshe e-sijjil kwaze kwaba yilapho ibutho lethu elikhulu libhujiswa ngokuphelele."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ngingubani mina?",
+      "options": [
+        "Abangane Bomsele",
+        "Abantu baseThamud",
+        "Abantu be-'Ad",
+        "Abangane Bendlovu",
+        "Abantu baseTubba"
+      ],
+      "answer": "Abangane Bendlovu"
+    },
+    "trial": {
+      "label": "Isivivinyo/Umcimbi",
+      "options": [
+        "Umlilo wavutha emseleni wamakholwa",
+        "Isikhukhula sibhubhisa izingadi ezimbili",
+        "Umoya onamandla ohlala ubusuku obuyisikhombisa",
+        "Ukumemeza okukhulu okubhubhisa umuzi",
+        "Ibutho elihamba nezindlovu liya endaweni engcwele"
+      ],
+      "answer": "Ibutho elihamba nezindlovu liya endaweni engcwele"
+    },
+    "location": {
+      "label": "Isici Esiyinhloko",
+      "options": [
+        "Ukuqhuma okukhulu okuvela esibhakabhakeni",
+        "Umhlaba ugwinya indawo yokuhlala",
+        "Izinyoni ezimibuthanweni ziphonsa amatshe obumba olubhakiwe",
+        "Isikhukhula sakhululwa esigodini",
+        "Umoya onamandla uthunyelwa kubantu"
+      ],
+      "answer": "Izinyoni ezimibuthanweni ziphonsa amatshe obumba olubhakiwe"
+    },
+    "outcome": {
+      "label": "Umphumela",
+      "options": [
+        "Ukuminza ngaphansi kwamanzi ezikhukhula",
+        "Kugwinywe umhlaba ngengcebo",
+        "Kubhujiswe ukumemeza okukodwa okukhulu",
+        "Ukubuka kuphenduke izinsika zamatshe",
+        "Kushiywe njengotshani obudliwe"
+      ],
+      "answer": "Kushiywe njengotshani obudliwe"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

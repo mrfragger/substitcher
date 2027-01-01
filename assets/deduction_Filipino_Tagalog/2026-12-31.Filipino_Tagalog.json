@@ -1,0 +1,61 @@
+{
+  "title": "Ang Host na Binawi mula sa Langit",
+  "intro": "Sinusubaybayan mo ang isang salaysay sa Quran tungkol sa isang makapangyarihang hukbo na nagmartsa kasama ang mga elepante at naharap sa biglaang pagbaligtad mula sa itaas. Ang tiwala sa lakas ay napalitan ng isang kapansin-pansing aral, at ang kinalabasan ay naging isang senyales para sa pagninilay-nilay. Matutuklasan mo ba kung sino ang grupong ito?",
+  "clues": [
+    "Naglakbay kami bilang isang makapangyarihang grupo, kasama ang mga elepante.",
+    "Gumawa kami ng isang pakana, at iniligaw ni Allah ang aming pakana.",
+    "Mga kawan ng ibon ang ipinadala laban sa amin mula sa itaas.",
+    "Tinamaan kami ng mga batong luwad na inihagis ng mga ibong iyon.",
+    "Pagkatapos ng pagsalakay, naiwan kaming parang kinaing dayami.",
+    "Binato kami ng mga ibong kawan-kawan ng mga batong sijjil hanggang sa tuluyan kaming nalipol ng aming malaking hukbo."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Sino Ako?",
+      "options": [
+        "Ang mga Kasama ng Trench",
+        "Ang mga Tao ng Thamud",
+        "Ang mga Tao ng 'Ad",
+        "Ang mga Kasama ng Elepante",
+        "Ang mga Tao ng Tubba"
+      ],
+      "answer": "Ang mga Kasama ng Elepante"
+    },
+    "trial": {
+      "label": "Pagsubok/Kaganapan",
+      "options": [
+        "Nagningas ang apoy sa isang hukay para sa mga mananampalataya",
+        "Isang baha ang sumira sa dalawang hardin",
+        "Isang malakas na hangin na tumagal ng pitong gabi",
+        "Isang malakas na sigaw na sumisira sa isang lungsod",
+        "Isang hukbong nagmamartsa kasama ang mga elepante patungo sa santuwaryo"
+      ],
+      "answer": "Isang hukbong nagmamartsa kasama ang mga elepante patungo sa santuwaryo"
+    },
+    "location": {
+      "label": "Pangunahing Elemento",
+      "options": [
+        "Isang malakas na pagsabog mula sa langit",
+        "Nilalamon ng lupa ang isang tirahan",
+        "Mga ibong naghahagis ng mga batong gawa sa luwad",
+        "Isang baha ang bumuhos sa isang lambak",
+        "Isang malakas na hangin na ipinadala laban sa isang bayan"
+      ],
+      "answer": "Mga ibong naghahagis ng mga batong gawa sa luwad"
+    },
+    "outcome": {
+      "label": "Resulta",
+      "options": [
+        "Nalunod sa ilalim ng tubig baha",
+        "Nilamon ng lupa gamit ang isang kayamanan",
+        "Nawasak ng isang malakas na sigaw",
+        "Naging mga haliging bato sa pamamagitan ng isang tingin",
+        "Iniwan na parang kinain na dayami"
+      ],
+      "answer": "Iniwan na parang kinain na dayami"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

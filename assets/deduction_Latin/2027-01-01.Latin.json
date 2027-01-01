@@ -1,0 +1,61 @@
+{
+  "title": "Adiutor iuxta Nuntium Constitutus",
+  "intro": "Invenis figuram adiutoris iuxta nuntium constitutam, cum socio ad tyrannum missam, et inter populum relictam qui ad vitulum ex ornamentis factum se convertit. Signa admonitionis, moderationis, et appellationis absente tempore sequere, et hanc personam ex narratione Coranica identifica.",
+  "clues": [
+    "Misericordia fratri meo concessus sum et propheta factus ut iuxta eos starem.",
+    "Frater meus Allah rogavit ut pectus eorum dilataret, laborem eorum faciliorem redderet, nodum e lingua eorum solveret, et me ministrum constitueret ad participandum in missione.",
+    "Missus sum cum fratre meo ad Pharaonem cum signis claris, liberationem filiorum Israel postulans.",
+    "Dum frater meus tempore constituto aberat, ego inter populum mansi et eos monui cum vitulum pro deo accepissent.",
+    "Cum frater meus iratus rediisset et me capite barbaque prehendisset, conquestus sum populum me superasse et veritus sum ne me paene interficerent.",
+    "Fratri meo dixi me praeceptum eorum non neglexisse, nam divisionem inter filios Israel timebam, et ego minister constitutus eram iuxta eum cui liber datus erat."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quis sum ego?",
+      "options": [
+        "Propheta Yahya",
+        "Propheta Al-Yasa",
+        "Propheta Ilyas",
+        "Propheta Zacharias",
+        "Propheta Harun"
+      ],
+      "answer": "Propheta Harun"
+    },
+    "trial": {
+      "label": "Iudicium/Eventum",
+      "options": [
+        "Firmiter stantes contra cultum vituli absente fratre",
+        "Vocatio populi Thamud ad solum Deum colendum",
+        "In ignem a tyranno accensum coniectus",
+        "Ab magno pisce deglutitus postquam urbem reliquit",
+        "Mortuos suscitare, permissu Dei"
+      ],
+      "answer": "Firmiter stantes contra cultum vituli absente fratre"
+    },
+    "location": {
+      "label": "Elementum Clave",
+      "options": [
+        "Rubus ardens in valle sacra",
+        "Vitulus ex ornamentis factus",
+        "Arca infantem trans flumen portans",
+        "Camella in signum missa",
+        "Venter piscis magni"
+      ],
+      "answer": "Vitulus ex ornamentis factus"
+    },
+    "outcome": {
+      "label": "Exitus",
+      "options": [
+        "Populum ex Aegypto eduxit et Torah accepit",
+        "Submersus exercitu fugientem populum persequente",
+        "In exemplum admonitionis pro posteris generationibus conversum est postquam nuntios negavit",
+        "A terra absorptus cum thesauris sepultis",
+        "Prophetia donatus et minister iuxta fratrem constitutus"
+      ],
+      "answer": "Prophetia donatus et minister iuxta fratrem constitutus"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

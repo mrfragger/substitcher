@@ -1,0 +1,61 @@
+{
+  "title": "Wsparcie wyznaczone obok posłańca",
+  "intro": "Spotykasz postać wyznaczoną jako wsparcie obok posłańca, wysłaną z towarzyszem do tyrana i pozostawioną wśród ludu, który zwraca się ku cielcowi wykonanemu z ozdób. Podążaj za znakami ostrzeżenia, powściągliwości i apelu podczas nieobecności i zidentyfikuj tę osobę na podstawie relacji Koranu.",
+  "clues": [
+    "Zostałem obdarzony łaską przez mojego brata i ustanowiony prorokiem, który stanął u ich boku.",
+    "Mój brat poprosił Allaha, aby rozszerzył ich pierś, ułatwił im zadanie, rozluźnił węzeł na ich języku i ustanowił mnie ministrem, który będzie dzielił z nimi misję.",
+    "Zostałem wysłany wraz z moim bratem do faraona z jasnymi znakami, wzywającymi do uwolnienia dzieci Izraela.",
+    "Podczas gdy mój brat był nieobecny w wyznaczonym czasie, ja pozostałem wśród ludu i ostrzegałem ich, gdy zaczęli uważać cielca za boga.",
+    "Kiedy mój brat wrócił rozgniewany i złapał mnie za głowę i brodę, zacząłem błagać, mówiąc, że ludzie mnie przemogli i że boję się, że mnie zabiją.",
+    "Powiedziałem bratu, że nie złamałem ich polecenia, gdyż obawiałem się podziałów wśród dzieci Izraela i że jestem wyznaczonym ministrem obok tego, który otrzymał Księgę."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kim jestem?",
+      "options": [
+        "Prorok Yahya",
+        "Prorok Al-Jasa",
+        "Prorok Ilyas",
+        "Prorok Zachariasz",
+        "Prorok Harun"
+      ],
+      "answer": "Prorok Harun"
+    },
+    "trial": {
+      "label": "Próba/Wydarzenie",
+      "options": [
+        "Stawanie w opozycji do kultu cielca podczas nieobecności brata",
+        "Apel do mieszkańców Thamud o oddawanie czci tylko Allahowi",
+        "Wrzucenie do ognia roznieconego przez tyrana",
+        "Połknięcie przez wielką rybę po opuszczeniu miasta",
+        "Wskrzeszanie zmarłych za pozwoleniem Allaha"
+      ],
+      "answer": "Stawanie w opozycji do kultu cielca podczas nieobecności brata"
+    },
+    "location": {
+      "label": "Kluczowy element",
+      "options": [
+        "Płonący krzew w świętej dolinie",
+        "Cielę z ozdób",
+        "Arka niosąca niemowlę przez rzekę",
+        "Wielbłądzica wysłana jako znak",
+        "Brzuch wielkiej ryby"
+      ],
+      "answer": "Cielę z ozdób"
+    },
+    "outcome": {
+      "label": "Wynik",
+      "options": [
+        "Wyprowadził lud z Egiptu i otrzymał Torę",
+        "Utonął wraz z armią ścigającą uciekający lud",
+        "Stał się przykładem ostrzegawczym dla późniejszych pokoleń po odrzuceniu posłańców",
+        "Pochłonięty przez ziemię z zakopanymi skarbami",
+        "Otrzymał dar proroctwa i został mianowany ministrem obok brata"
+      ],
+      "answer": "Otrzymał dar proroctwa i został mianowany ministrem obok brata"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

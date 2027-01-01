@@ -1,0 +1,61 @@
+{
+  "title": "Inkxaso Ebekwe Ecaleni Komthunywa",
+  "intro": "Udibana nomntu omiselwe ukuba abe ngumxhasi ecaleni komthunywa, othunyelwe kunye neqabane kumlawuli okhohlakeleyo, aze ashiywe phakathi kwabantu abajika bejonge ithole elenziwe ngezihombiso. Landela imiqondiso yesilumkiso, ukuzibamba, kunye nokubhenela xa ungekho, uze umchaze lo mntu kwingxelo yeQuran.",
+  "clues": [
+    "Ndanikwa inceba kumntakwethu, ndaza ndenziwa umprofeti ukuba ame ecaleni kwabo.",
+    "Umnakwethu ucele uAllah ukuba andise isifuba sabo, enze lula umsebenzi wabo, akhulule iqhina elulwimini lwabo, aze andimisele ukuba ndibe ngumfundisi ukuze ndibe nesabelo kumsebenzi wokushumayela.",
+    "Ndathunywa kunye nomnakwethu kuFaro ngemiqondiso ecacileyo, ndibiza ukukhululwa kwabantwana bakwaSirayeli.",
+    "Ngethuba umnakwethu engekho ngexesha elimiselweyo, ndahlala phakathi kwabantu ndibalumkisa xa bethatha ithole njengothixo.",
+    "Xa umnakwethu wabuya enomsindo waza wandibamba ngentloko nangeendevu, ndacela ukuba abantu bandinqobe kwaye ndandisoyika ukuba baza kundibulala.",
+    "Ndimxelele umntakwethu ukuba andizange ndiwuthobele umyalelo wabo, kuba ndandisoyika ukwahlukana phakathi kwabantwana bakwaSirayeli, kwaye ndandingumfundisi omiselwe kunye nalowo unikwe iNcwadi."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ndingubani?",
+      "options": [
+        "Umprofeti uYahya",
+        "Umprofeti u-Al-Yasa",
+        "Umprofeti uIlyas",
+        "Umprofeti uZakariya",
+        "Umprofeti uHarun"
+      ],
+      "answer": "Umprofeti uHarun"
+    },
+    "trial": {
+      "label": "Uvavanyo/Isiganeko",
+      "options": [
+        "Ukuma ngokuqinileyo nxamnye nokunqulwa kwethole ngexesha lokungabikho komzalwana",
+        "Ukubiza abantu baseThamud ukuba banqule uAllah kuphela",
+        "Ukuphoswa emlilweni ovuthelwe yingqwayingqwayi",
+        "Ukuginywa yintlanzi enkulu emva kokushiya isixeko",
+        "Ukuvusa abafileyo ngemvume ka-Allah"
+      ],
+      "answer": "Ukuma ngokuqinileyo nxamnye nokunqulwa kwethole ngexesha lokungabikho komzalwana"
+    },
+    "location": {
+      "label": "Into ephambili",
+      "options": [
+        "Isihlahla esivuthayo kwintlambo engcwele",
+        "Ithole elenziwe ngezinto zokuhombisa",
+        "Umkhombe othwele umntwana uwela umlambo",
+        "Inkamela eyimazi yathunyelwa njengomqondiso",
+        "Isisu sentlanzi enkulu"
+      ],
+      "answer": "Ithole elenziwe ngezinto zokuhombisa"
+    },
+    "outcome": {
+      "label": "Isiphumo",
+      "options": [
+        "Wakhokela abantu baphuma eYiputa waza wafumana iTorah",
+        "Nditshonile ngumkhosi usukela abantu ababalekileyo",
+        "Yaguquka yaba ngumzekelo wesilumkiso kwizizukulwana ezizayo emva kokukhanyela abathunywa",
+        "Uginywe ngumhlaba ngobutyebi obungcwatyiweyo",
+        "Unikwe ubuprofeti waza wamiselwa njengomfundisi ecaleni komzalwana"
+      ],
+      "answer": "Unikwe ubuprofeti waza wamiselwa njengomfundisi ecaleni komzalwana"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

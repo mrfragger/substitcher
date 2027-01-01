@@ -1,0 +1,61 @@
+{
+  "title": "Ar skoazell anvet e-kichen ar c'hannad",
+  "intro": "Kejañ a rit gant un den anvet da skoazell e-kichen ur c'hannad, kaset gant ur c'hompagnunez d'un tirant, ha lezet e-touez ur bobl a dremen war-du ur c'halv savet diwar kinkladurioù. Heuliit ar sinoù a-zivout ar c'hemenn, ar strishadur hag ar galv e-pad un ezvezañs, hag anavezout an den-se diouzh ar gont koran.",
+  "clues": [
+    "Graet e oan bet evel trugarez d'am breur ha lakaet e oan bet ur profed da sevel en o c'hichen.",
+    "Goulenn a reas ma breur digant Allah ledanaat o bruched, aesaat o c'harg, leuskel an neudenn diouzh o teod, ha lakaat ac'hanon da vezañ ministr evit kemer perzh er gefridi.",
+    "Kaset on bet gant va breur da Faraon gant sinoù sklaer, o c'houlenn dieubidigezh Mibien Israel.",
+    "E-pad ma oa absent va breur evit an amzer merket, me a chomas e-touez an dud hag a eveshais anezho pa gemerent al leue evel un doue.",
+    "Pa zistroas ma breur fuloret ha pa dapas ac'hanon dre ma fenn ha ma varv, em eus goulennet ma vije bet trec'h an dud warnon ha aon am boa e vijent tost da lazhañ ac'hanon.",
+    "Lavaret em eus da'm breur n'em boa ket disoñjet o c'helenn, rak aon am boa eus an disrann e-touez mibien Israel, ha me a oa ar ministr anvet e-kichen an hini a oa bet roet dezhañ al Levr."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Piv on-me ?",
+      "options": [
+        "Ar profed Yahya",
+        "Ar profed Al-Yasa",
+        "Ar profed Ilyas",
+        "Ar profed Zakariya",
+        "Ar profed Harun"
+      ],
+      "answer": "Ar profed Harun"
+    },
+    "trial": {
+      "label": "Prouenn/Darvoud",
+      "options": [
+        "Sevel start a-enep azeulerezh al leue e-pad ezvezañs ur breur",
+        "Galv pobl Thamud da azeuliñ Allah hepken",
+        "Bezañ taolet en un tan enaouet gant un tirant",
+        "Bezañ lonket gant ur pesk bras goude bezañ kuitaet ur gêr",
+        "Adsevel ar re varv dre aotre Allah"
+      ],
+      "answer": "Sevel start a-enep azeulerezh al leue e-pad ezvezañs ur breur"
+    },
+    "location": {
+      "label": "Elfenn bennañ",
+      "options": [
+        "Ar vodenn o teviñ en traoñienn sakr",
+        "Ar c'halc'h graet gant ornamantoù",
+        "An arc'h o tougen ar babig a-dreuz ar stêr",
+        "Ar c'hanvalez kaset evel sin",
+        "Kof ar pesk bras"
+      ],
+      "answer": "Ar c'halc'h graet gant ornamantoù"
+    },
+    "outcome": {
+      "label": "Disoc'h",
+      "options": [
+        "Kaset ur bobl er-maez eus Egipt ha resevet an Torah",
+        "Beuzet gant un arme o redek war-lerc'h ur bobl o tec'hout",
+        "Treiñ a reas da skouer diwall evit ar rummadoù diwezhatoc'h goude bezañ nac'het kannaded",
+        "Lonket gant an douar gant teñzorioù sebeliet",
+        "Roet dezhañ ar brofeded hag anvet da vinistr e-kichen ur breur"
+      ],
+      "answer": "Roet dezhañ ar brofeded hag anvet da vinistr e-kichen ur breur"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

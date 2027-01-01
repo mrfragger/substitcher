@@ -1,0 +1,61 @@
+{
+  "title": "Alejo ti ko kuro ni oju ọrun",
+  "intro": "O n tọpa ìtàn Al-Quran nípa ọmọ ogun alágbára kan tí ó rìn pẹ̀lú àwọn erin tí ó sì dojúkọ ìyípadà lójijì láti òkè. Ìgbẹ́kẹ̀lé nínú agbára yí padà sí ẹ̀kọ́ pàtàkì kan, àbájáde rẹ̀ sì di àmì fún àròjinlẹ̀. Ṣé o lè ṣàwárí ẹni tí ẹgbẹ́ yìí jẹ́?",
+  "clues": [
+    "A bẹ̀rẹ̀ gẹ́gẹ́ bí ẹgbẹ́ alágbára tí àwọn erin ń tẹ̀lé.",
+    "A ṣe àgbékalẹ̀ àgbékalẹ̀ kan, Allāhu sì mú kí àgbékalẹ̀ wa tàn jẹ.",
+    "Wọ́n rán àwọn ẹyẹ láti òkè wá sí wa.",
+    "Àwọn òkúta amọ̀ tí àwọn ẹyẹ wọ̀nyẹn ń sọ̀ ló kọlù wá.",
+    "Lẹ́yìn ìkọlù náà, a fi wá sílẹ̀ bí koríko tí a jẹ.",
+    "Àwọn ẹyẹ nínú agbo ẹran sọ wá ní òkúta Sijjil títí tí àwọn ọmọ ogun wa ńlá fi parun pátápátá."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Àwọn Alábàákẹ́gbẹ́ ní Ìgòkè",
+        "Àwọn ará Thamuud",
+        "Àwọn ènìyàn 'Ad",
+        "Àwọn alábàákẹ́gbẹ́ ti Erin",
+        "Àwọn ènìyàn Tubba"
+      ],
+      "answer": "Àwọn alábàákẹ́gbẹ́ ti Erin"
+    },
+    "trial": {
+      "label": "Ìdánwò/Ìṣẹ̀lẹ̀",
+      "options": [
+        "Iná jó nínú ihò fún àwọn onígbàgbọ́",
+        "Ìkún omi ba ọgbà méjì jẹ́",
+        "Afẹ́fẹ́ líle kan tí ó gbámúṣé fún òru méje",
+        "Ariwo ńlá kan tó ń pa ìlú run",
+        "Ẹgbẹ́ ọmọ ogun kan pẹ̀lú àwọn erin tí wọ́n ń rìn lọ sí ibi mímọ́"
+      ],
+      "answer": "Ẹgbẹ́ ọmọ ogun kan pẹ̀lú àwọn erin tí wọ́n ń rìn lọ sí ibi mímọ́"
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Ariwo ńlá kan láti ojú ọ̀run",
+        "Ilẹ̀ gbé ilé mì",
+        "Àwọn ẹyẹ nínú agbo ẹran ń ju òkúta amọ̀ tí a yan",
+        "Ìkún omi kan tú sílẹ̀ lórí àfonífojì kan",
+        "Afẹ́fẹ́ líle kan tí a rán sí àwọn ènìyàn kan"
+      ],
+      "answer": "Àwọn ẹyẹ nínú agbo ẹran ń ju òkúta amọ̀ tí a yan"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "Omi rì lábẹ́ omi ìkún omi",
+        "Ilẹ̀ gbé e mì pẹ̀lú ìṣúra kan",
+        "A pa á run nípasẹ̀ ariwo ńlá kan ṣoṣo",
+        "A yípadà sí àwọn òkúta pẹ̀lú ìwòran kan",
+        "A fi sílẹ̀ bí koríko tí a jẹ"
+      ],
+      "answer": "A fi sílẹ̀ bí koríko tí a jẹ"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

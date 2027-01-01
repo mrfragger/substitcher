@@ -1,0 +1,61 @@
+{
+  "title": "Podrška postavljena pored Glasnika",
+  "intro": "Susrećete lik postavljen za podršku pored glasnika, poslanog sa pratiocem tiraninu i ostavljenog među ljudima koji se okreću teletu napravljenom od ukrasa. Slijedite znakove upozorenja, suzdržanosti i apela tokom odsustva i identificirajte ovu osobu iz kur'anskog zapisa.",
+  "clues": [
+    "Kao milost sam bio dan svom bratu i postavljen sam za proroka da stojim pored njih.",
+    "Moj brat je zamolio Allaha da im proširi srca, olakša im zadatak, razriješi čvor s jezika i da me imenuje za ministra koji će sudjelovati u misiji.",
+    "Poslan sam sa svojim bratom faraonu sa jasnim znacima, pozivajući na oslobađanje djece Izraelove.",
+    "Dok je moj brat bio odsutan u određeno vrijeme, ja sam ostao među ljudima i upozorio ih kada su uzeli tele za boga.",
+    "Kad se moj brat ljutito vratio i uhvatio me za glavu i bradu, molio sam se da su me ljudi savladali i bojao sam se da će me skoro ubiti.",
+    "Rekao sam bratu da nisam poslušao njihovu naredbu, jer sam se bojao razdora među djecom Izraelovom, a ja sam bio ministar imenovan uz onoga kome je data Knjiga."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ko sam ja?",
+      "options": [
+        "Poslanik Jahja",
+        "Poslanik Al-Yasa",
+        "Poslanik Iljas",
+        "Poslanik Zakarija",
+        "Prorok Harun"
+      ],
+      "answer": "Prorok Harun"
+    },
+    "trial": {
+      "label": "Proba/Događaj",
+      "options": [
+        "Čvrsto se protiviti obožavanju teleta tokom odsustva brata",
+        "Poziv narodu Semuda da obožava samo Allaha",
+        "Biti bačen u vatru koju je zapalio tiranin",
+        "Biti progutan od strane velike ribe nakon što si napustio grad",
+        "Oživljavanje mrtvih Allahovom dozvolom"
+      ],
+      "answer": "Čvrsto se protiviti obožavanju teleta tokom odsustva brata"
+    },
+    "location": {
+      "label": "Ključni element",
+      "options": [
+        "Gorući grm u svetoj dolini",
+        "Tele napravljeno od ukrasa",
+        "Kovčeg koji nosi dijete preko rijeke",
+        "Kamila poslana kao znak",
+        "Utroba velike ribe"
+      ],
+      "answer": "Tele napravljeno od ukrasa"
+    },
+    "outcome": {
+      "label": "Ishod",
+      "options": [
+        "Izveo je narod iz Egipta i primio Toru",
+        "Udavljen s vojskom koja je progonila ljude u bijegu",
+        "Pretvorio se u opominjući primjer za kasnije generacije nakon što je poricao glasnike",
+        "Progutala ih je zemlja sa zakopanim blagom",
+        "Dobio prorokstvo i imenovan za svećenika pored brata"
+      ],
+      "answer": "Dobio prorokstvo i imenovan za svećenika pored brata"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

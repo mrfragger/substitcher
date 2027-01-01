@@ -1,0 +1,61 @@
+{
+  "title": "Ntam a Wɔka ansa na Wɔrewo",
+  "intro": "Ansa na awo bi bɛba no, wɔhyɛ bɔ a anibere wom de hwɛ kwan sɛ wɔbɛyɛ ɔsom adwuma a efi ahofama mu. Wɔbɔ mpaebɔ a wɔde hwehwɛ ahobammɔ, wɔpaw din, na wɔde wɔn ho to Allah so wɔ nea edi hɔ no ho. Hwehwɛ nsɛnkyerɛnne a ɛreda adi fi bɔhyɛ so kosi nea wɔde ahyɛ obi nsa so na da onii ko a ɛwɔ saa kyerɛwtohɔ yi akyi no adi.",
+  "clues": [
+    "Mekaa ntam maa Allah fa dee ewo me yafunu mu, a woahyira no ho ama som a ahofama.",
+    "Mewoo ɔbaa bi, na Allah nim dee mewoo no yie.",
+    "Metoo abofra a wɔawo no foforo no din Maryam.",
+    "Mehwehwɛɛ guankɔbea wɔ Allah mu maa abofra a wɔawo no foforo ne asefo a wofi Satan a wɔapam no mu.",
+    "Allah gyee abofra a wɔawo no foforo no toom wɔ agyedeɛ pa mu na ɔmaa onyin wɔ ɔkwan pa so.",
+    "Allah de abofra a wɔawo no foforɔ no hyɛɛ Zakariya nsa, ɔno na ɔnyaa aduane maa abofra a wɔawo no foforɔ wɔ dan kronkron no mu."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Meyɛ Henanom?",
+      "options": [
+        "Maryam, Yes",
+        "Ɔkɔmhyɛni Lut Yere",
+        "Musa Maame",
+        "Imran Yere no",
+        "Farao Yere"
+      ],
+      "answer": "Imran Yere no"
+    },
+    "trial": {
+      "label": "Sɔhwɛ/Asɛm a esii",
+      "options": [
+        "Wɔtow wɔn guu ogya a ɛbɛyɛɛ nwini na asomdwoe wom mu",
+        "Abofra a ɔhyɛ yafunu mu no bɔ sɛ ɔbɛsom no ahofama",
+        "Po a emu apaapae a wobetwa akɔ baabi a ahobammɔ wɔ",
+        "Poma a ɛdanee ɔwɔ a wɔma so",
+        "Mpataa kɛse bi a ɔbɛmene no"
+      ],
+      "answer": "Abofra a ɔhyɛ yafunu mu no bɔ sɛ ɔbɛsom no ahofama"
+    },
+    "location": {
+      "label": "Ade Titiriw",
+      "options": [
+        "Poma bi danee ɔwɔ",
+        "Yoma ababaa bi a wɔsomaa no sɛ sɛnkyerɛnne",
+        "Kɛntɛn bi a wɔtow guu asubɔnten no mu",
+        "Abofra a ɔwɔ awotwaa mu",
+        "Adaka bi a wɔasi wɔ asase kesee so"
+      ],
+      "answer": "Abofra a ɔwɔ awotwaa mu"
+    },
+    "outcome": {
+      "label": "Nsunsuansoɔ",
+      "options": [
+        "Wɔmenee no ne otirimɔdenfo ne asraafo dɔm",
+        "Allah gye tom a wogye tom yie",
+        "Wɔde twaa po no kɔɔ baabi a ahobammɔ wɔ",
+        "Wɔde ɔtopae a ano yɛ den sɛee no",
+        "Mpataa bi menee no na afei wɔtow gu mpoano"
+      ],
+      "answer": "Allah gye tom a wogye tom yie"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

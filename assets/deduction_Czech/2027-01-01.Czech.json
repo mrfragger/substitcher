@@ -1,0 +1,61 @@
+{
+  "title": "Podpora ustanovená vedle posla",
+  "intro": "Setkáte se s postavou určenou jako opora vedle posla, vyslanou s doprovodem k tyranovi a ponechanou mezi lidmi, kteří se obracejí k teleti vyrobenému z ozdob. Během nepřítomnosti sledujte varování, zdrženlivost a prosbu a identifikujte tuto osobu z koránského vyprávění.",
+  "clues": [
+    "Bylo mi dáno milosrdenství k mému bratrovi a byl jsem ustanoven za proroka, aby stál po jejich boku.",
+    "Můj bratr prosil Alláha, aby jim rozšířil hruď, ulehčil jim úkol, uvolnil uzel na jazyku a ustanovil mě ministrem, který se bude podílet na jejich misi.",
+    "Byl jsem s bratrem poslán k faraonovi s jasnými znameními a volal po propuštění dětí Izraele.",
+    "Zatímco můj bratr byl nepřítomen po stanovenou dobu, já jsem zůstal mezi lidmi a varoval je, když považovali tele za boha.",
+    "Když se můj bratr rozzlobený vrátil a chytil mě za hlavu a vousy, říkal jsem, že mě ti lidé přemohli, a bál jsem se, že mě málem zabijí.",
+    "Řekl jsem bratrovi, že jsem jejich pokyn neuposlechl, protože jsem se obával rozkolu mezi dětmi Izraele a byl jsem ustanoveným ministrem po boku toho, komu byla dána Kniha."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kdo jsem?",
+      "options": [
+        "Prorok Jahja",
+        "Prorok Al-Yása",
+        "Prorok Iljas",
+        "Prorok Zakariya",
+        "Prorok Harun"
+      ],
+      "answer": "Prorok Harun"
+    },
+    "trial": {
+      "label": "Zkušební verze/událost",
+      "options": [
+        "Pevný odpor k uctívání telete během nepřítomnosti bratra",
+        "Výzva lidu Thámudu k uctívání jedině Alláha",
+        "Být vhozen do ohně zapáleného tyranem",
+        "Být spolknut velkou rybou po opuštění města",
+        "Vzkříšení mrtvých s Alláhovým svolením"
+      ],
+      "answer": "Pevný odpor k uctívání telete během nepřítomnosti bratra"
+    },
+    "location": {
+      "label": "Klíčový prvek",
+      "options": [
+        "Hořící keř v posvátném údolí",
+        "Tele vyrobené z ozdob",
+        "Archa nesoucí dítě přes řeku",
+        "Velbloudice poslána jako znamení",
+        "Břicho velké ryby"
+      ],
+      "answer": "Tele vyrobené z ozdob"
+    },
+    "outcome": {
+      "label": "Výsledek",
+      "options": [
+        "Vyvedl lid z Egypta a přijal Tóru",
+        "Utopil se s armádou pronásledující prchající lid",
+        "Po odmítnutí poslů se stal varovným příkladem pro pozdější generace",
+        "Pohlceni zemí s pohřbenými poklady",
+        "Uděleno proroctví a jmenován ministrem po boku bratra"
+      ],
+      "answer": "Uděleno proroctví a jmenován ministrem po boku bratra"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

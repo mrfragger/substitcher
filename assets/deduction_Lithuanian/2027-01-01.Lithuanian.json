@@ -1,0 +1,61 @@
+{
+  "title": "Pasiuntinio šalia paskirta parama",
+  "intro": "Jūs sutinkate asmenį, paskirtą palaikyti šalia pasiuntinio, pasiųstą su palydovu pas tironą ir paliktą tarp žmonių, kurie linksta prie iš papuošalų nulipdyto veršio. Sekite įspėjamuosius, suvaržymo ir prašymo ženklus nebuvimo metu ir atpažinkite šį asmenį iš Korano pasakojimo.",
+  "clues": [
+    "Buvau suteiktas kaip malonė savo broliui ir paskirtas pranašu, kuris stovėtų šalia jų.",
+    "Mano brolis paprašė Alacho išplėsti jų krūtinę, palengvinti jų užduotį, atrišti mazgą nuo liežuvio ir paskirti mane tarnu, kuris dalyvautų misijoje.",
+    "Aš ir mano brolis buvau pasiųsti pas faraoną su aiškiais ženklais, raginančiais paleisti Izraelio vaikus.",
+    "Kol mano brolio nebuvo paskirtu laiku, aš likau tarp žmonių ir perspėjau juos, kai jie paims veršį kaip dievą.",
+    "Kai brolis grįžo supykęs ir čiupo mane už galvos bei barzdos, aš maldavau, kad žmonės mane įveikė, ir bijojau, kad jie vos nenužudys.",
+    "Pasakiau broliui, kad nepaklusau jų nurodymams, nes bijau susiskaldymo tarp Izraelio vaikų, ir kad esu paskirtas ministras kartu su tuo, kuriam buvo duota Knyga."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kas aš esu?",
+      "options": [
+        "Pranašas Jahja",
+        "Pranašas Al-Yasa",
+        "Pranašas Ilja",
+        "Pranašas Zakarija",
+        "Pranašas Harunas"
+      ],
+      "answer": "Pranašas Harunas"
+    },
+    "trial": {
+      "label": "Bandomasis/renginys",
+      "options": [
+        "Tvirtai priešinasi veršio garbinimui, kai brolio nėra",
+        "Kvietimas Tamudo žmonėms garbinti vien Alachą",
+        "Įmestas į tirono kurstomą ugnį",
+        "Išvykus iš miesto, būti prarytam didelės žuvies",
+        "Mirusiųjų prikėlimas Alacho leidimu"
+      ],
+      "answer": "Tvirtai priešinasi veršio garbinimui, kai brolio nėra"
+    },
+    "location": {
+      "label": "Pagrindinis elementas",
+      "options": [
+        "Degantis krūmas šventajame slėnyje",
+        "Veršelis pagamintas iš papuošalų",
+        "Arka, gabenanti kūdikį per upę",
+        "Kupranugarė siųsta kaip ženklas",
+        "Didžiosios žuvies pilvas"
+      ],
+      "answer": "Veršelis pagamintas iš papuošalų"
+    },
+    "outcome": {
+      "label": "Rezultatas",
+      "options": [
+        "Išvedė tautą iš Egipto ir gavo Torą",
+        "Nuskendo kartu su armija, persekiojančia bėgančius žmones",
+        "Tapo įspėjamuoju pavyzdžiu vėlesnėms kartoms, atsisakius pasiuntinių",
+        "Praryta žemės su užkastais lobiais",
+        "Suteiktas pranašystės titulas ir paskirtas tarnu šalia brolio"
+      ],
+      "answer": "Suteiktas pranašystės titulas ir paskirtas tarnu šalia brolio"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

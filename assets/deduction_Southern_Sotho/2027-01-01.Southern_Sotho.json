@@ -1,0 +1,61 @@
+{
+  "title": "Tšehetso e Behiloeng Haufi le Lenģosa",
+  "intro": "U kopana le motho ea khethiloeng e le motšehetsi pela lenģosa, ea rometsoeng le motsoalle ho mohatelli, 'me a siuoa har'a batho ba retelehelang ho namane e entsoeng ka mekhabiso. Latela matšoao a temoso, thibelo le boipiletso nakong ea ho ba sieo, 'me u khetholle motho enoa tlalehong ea Quran.",
+  "clues": [
+    "Ke ile ka fuoa mohau ho moena oa ka 'me ka etsoa moprofeta ho ema pela bona.",
+    "Moena oa ka o ile a kopa Allah hore a ba atolose sefuba, a ba nolofatse mosebetsi, a lokolle lefito lelemeng la bona, 'me a mphe mosebetsi oa ho ba moruti ea tla kopanela mosebetsing ona.",
+    "Ke ile ka romeloa ho Faro le moena oa ka ka lipontšo tse hlakileng, ke ipiletsa ho lokolloa ha Bana ba Iseraele.",
+    "Ha moena oa ka a ne a le sieo ka nako e behiloeng, ke ile ka lula har'a batho 'me ka ba lemosa ha ba nka namane e le molimo.",
+    "Ha abuti oa ka a khutla a halefile 'me a ntšoara ka hlooho le litelu, ke ile ka kōpa hore batho bao ba mpheheletse 'me ke ne ke tšaba hore ba tla batla ba mpolaea.",
+    "Ke ile ka bolella moena oa ka hore ha kea ka ka mamela taelo ea bona, hobane ke ne ke tšaba karohano har'a Bana ba Iseraele, 'me ke ne ke le moruti ea khethiloeng hammoho le ea filoeng Buka."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke mang?",
+      "options": [
+        "Moprofeta Yahya",
+        "Moprofeta Al-Yasa",
+        "Moprofeta Ilyas",
+        "Moprofeta Zakaria",
+        "Moprofeta Harun"
+      ],
+      "answer": "Moprofeta Harun"
+    },
+    "trial": {
+      "label": "Nyeoe/Ketsahalo",
+      "options": [
+        "Ho ema re tiile khahlanong le borapeli ba namane nakong ea ha mor'abo rōna a le sieo",
+        "Ho bitsa batho ba Thamud ho rapela Allah a le mong",
+        "Ho lahleloa mollong o tukang ke mohatelli",
+        "Ho metsoa ke tlhapi e kholo ka mor'a ho tloha motseng",
+        "Ho tsosa bafu ka tumello ea Allah"
+      ],
+      "answer": "Ho ema re tiile khahlanong le borapeli ba namane nakong ea ha mor'abo rōna a le sieo"
+    },
+    "location": {
+      "label": "Karolo ea Bohlokoa",
+      "options": [
+        "Sehlahla se tukang phuleng e halalelang",
+        "Namane e entsoeng ka mekhabiso",
+        "Areka e jereng lesea ka mose ho noka",
+        "Kamele e tšehali e rometsoe e le pontšo",
+        "Mpa ea tlhapi e kholo"
+      ],
+      "answer": "Namane e entsoeng ka mekhabiso"
+    },
+    "outcome": {
+      "label": "Sephetho",
+      "options": [
+        "O ile a etella pele batho ho tsoa Egepeta mme a amohela Torah",
+        "Ho khangoa ke lebotho le lelekisang batho ba balehang",
+        "E fetohile mohlala oa temoso bakeng sa meloko e tlang kamora ho latola manģosa",
+        "Ho metsoa ke lefats'e ka matlotlo a patiloeng",
+        "O filoe boporofeta mme a khethoa e le moruti pela moena"
+      ],
+      "answer": "O filoe boporofeta mme a khethoa e le moruti pela moena"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

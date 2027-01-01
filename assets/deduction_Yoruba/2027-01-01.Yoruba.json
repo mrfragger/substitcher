@@ -1,0 +1,61 @@
+{
+  "title": "Àtìlẹ́yìn tí a yàn lẹ́gbẹ̀ẹ́ Ońṣẹ́ náà",
+  "intro": "O rí ẹni tí a yàn gẹ́gẹ́ bí olùrànlọ́wọ́ lẹ́gbẹ̀ẹ́ ońṣẹ́ kan, tí a rán pẹ̀lú ọ̀rẹ́ sí apànìyàn kan, tí a sì fi sílẹ̀ láàrín àwọn ènìyàn kan tí wọ́n ń yípadà sí ọmọ màlúù tí a fi ohun ọ̀ṣọ́ ṣe. Tẹ̀lé àwọn àmì ìkìlọ̀, ìdènà, àti ìfẹ̀sùn nígbà tí kò sí níbẹ̀, kí o sì dá ẹni yìí mọ̀ láti inú àkọsílẹ̀ Al-Qur'an.",
+  "clues": [
+    "Wọ́n fún mi gẹ́gẹ́ bí àánú fún arákùnrin mi, mo sì fi wòlíì kan dúró lẹ́gbẹ̀ẹ́ wọn.",
+    "Ẹ̀gbọ́n mi bẹ Allah láti fẹ̀ àyà wọn sí i, kí ó mú kí iṣẹ́ wọn rọrùn, kí ó tú ìdè ahọ́n wọn, kí ó sì yàn mí gẹ́gẹ́ bí ìránṣẹ́ láti kópa nínú iṣẹ́ náà.",
+    "Wọ́n rán mi pẹ̀lú arákùnrin mi lọ sí ọ̀dọ̀ Fáráò pẹ̀lú àwọn àmì tó ṣe kedere, tí wọ́n ń pè fún ìtúsílẹ̀ àwọn ọmọ Ísírẹ́lì.",
+    "Nígbà tí àbúrò mi kò sí ní àkókò tí a yàn, mo dúró láàrín àwọn ènìyàn náà mo sì kìlọ̀ fún wọn nígbà tí wọ́n gba ère ọmọ màlúù náà gẹ́gẹ́ bí ọlọ́run.",
+    "Nígbà tí ẹ̀gbọ́n mi padà dé pẹ̀lú ìbínú, tí ó sì gbá mi ní orí àti irùngbọ̀n, mo bẹ̀bẹ̀ pé àwọn ènìyàn ti borí mi, mo sì bẹ̀rù pé wọ́n fẹ́rẹ̀ pa mí.",
+    "Mo sọ fún arákùnrin mi pé mi ò rú òfin wọn, nítorí mo bẹ̀rù ìpínyà láàárín àwọn ọmọ Ísírẹ́lì, mo sì ni ìránṣẹ́ tí a yàn pẹ̀lú ẹni tí a fún ní Ìwé náà."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ta ni mo jẹ́?",
+      "options": [
+        "Wòlíì Yahya",
+        "Wòlíì Al-Yasa",
+        "Wòlíì Ilyas",
+        "Wòlíì Sakariya",
+        "Wòlíì Hárún"
+      ],
+      "answer": "Wòlíì Hárún"
+    },
+    "trial": {
+      "label": "Ìdánwò/Ìṣẹ̀lẹ̀",
+      "options": [
+        "Dídúró ṣinṣin lòdì sí ìjọsìn ọmọ màlúù nígbà tí arákùnrin kan kò sí níbẹ̀",
+        "Pípè àwọn ará Thamuud láti jọ́sìn Allah nìkan ṣoṣo",
+        "Jíjẹ́ tí a jù sínú iná tí apànìyàn kan dá",
+        "Ẹja ńlá gbé mì lẹ́yìn tí ó fi ìlú sílẹ̀",
+        "Jíjí òkú dìde nípasẹ̀ àṣẹ Allāhu"
+      ],
+      "answer": "Dídúró ṣinṣin lòdì sí ìjọsìn ọmọ màlúù nígbà tí arákùnrin kan kò sí níbẹ̀"
+    },
+    "location": {
+      "label": "Ohun Pataki",
+      "options": [
+        "Igbó tí ń jó ní àfonífojì mímọ́ náà",
+        "Ọmọ màlúù tí a fi ohun ọ̀ṣọ́ ṣe",
+        "Ọkọ̀ tí ó gbé ọmọ náà kọjá odò náà",
+        "Rakunmi náà rán gẹ́gẹ́ bí àmì",
+        "Ikùn ẹja ńlá náà"
+      ],
+      "answer": "Ọmọ màlúù tí a fi ohun ọ̀ṣọ́ ṣe"
+    },
+    "outcome": {
+      "label": "Àbájáde",
+      "options": [
+        "Ó darí àwọn ènìyàn kan jáde kúrò ní Íjíbítì, ó sì gba Tórà",
+        "Mo rì sínú omi pẹ̀lú ẹgbẹ́ ọmọ ogun kan tí ń lépa àwọn ènìyàn tí ń sá lọ",
+        "Ó di àpẹẹrẹ ìkìlọ̀ fún àwọn ìran tó ń bọ̀ lẹ́yìn tí wọ́n sẹ́ àwọn ońṣẹ́",
+        "Ilẹ̀ gbé e mì pẹ̀lú àwọn ìṣúra tí a bò mọ́lẹ̀",
+        "A fun ni ni ise wolii ati pe a yan o si iranse lẹgbẹ arakunrin kan"
+      ],
+      "answer": "A fun ni ni ise wolii ati pe a yan o si iranse lẹgbẹ arakunrin kan"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

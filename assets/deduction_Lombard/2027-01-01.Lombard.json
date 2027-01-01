@@ -1,0 +1,61 @@
+{
+  "title": "El Suport Nominad Insema al Messagger",
+  "intro": "Te incuntrat una figüra nominada cuma suport insema a un messagger, mandada cunt un cumpagn a un tiranno, e lassada intra un popul che se gira vers un vitell creà de ornament. Segui i segn de avvertiment, freno e appell durant un’assenza e identifica chesta persòna dal cunt del Coran.",
+  "clues": [
+    "Me l’è stait concedud come misericordia a me fradel e l’è stait fait un profeta per star insema a lor.",
+    "El me fradel g’ha dumandà a Allah de slargà el sò pecc, de facilità el sò mesté, de sciolt el nœud de la sò lengua e de nominàm cuma ministr per cundivider la missiun.",
+    "Mi sun stà mandà cun me fradel al Faraon cun di segn ciar, che dumandavan la liberaziun di Fiœui de Israel.",
+    "Menter me fradel l’era assente per el temp stabilì, mi son restà intra el popul e g’ho avvertì quand che g’havevan prendü el vitell cuma di.",
+    "Quand el me fradel l’è turnà rabià e m’ha ciapà per el cò e la barba, g’ho pregà che la gent m’haveva superà e g’ho pagüra che g’havarian quasi copà.",
+    "Ho dit a me fradel che g’ho minga disubbidid a luur istruzziun, perché g’ho pagüra de la divisiun intra i Fiœui de Israel, e mi l’eri el ministro nominad insema a chel che g’haveva dà el Liber."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Chi sun mi?",
+      "options": [
+        "Profeta Yahya",
+        "Profeta Al Yasa",
+        "Profeta Ilyas",
+        "Profeta Zacaria",
+        "Profeta Arun"
+      ],
+      "answer": "Profeta Arun"
+    },
+    "trial": {
+      "label": "Prova/Event",
+      "options": [
+        "Restar ferm cuntra el cult del vitell durant l’assenza de un fradel",
+        "Ciamà el popul de Thamud a venerà sultant Allah",
+        "Vesser butad ind un fœg pizzad de un tirann",
+        "Vèss inglutì de un grand pess dopu avegh lassà una cità",
+        "Resuscità i mort cunt el permess de Allah"
+      ],
+      "answer": "Restar ferm cuntra el cult del vitell durant l’assenza de un fradel"
+    },
+    "location": {
+      "label": "Element chiave",
+      "options": [
+        "El busc ardent in de la vall sacra",
+        "El vitell fad de ornament",
+        "L'arca che purtava el neon travers del fiümm",
+        "La camel mandada cuma segn",
+        "La panza del pess grand"
+      ],
+      "answer": "El vitell fad de ornament"
+    },
+    "outcome": {
+      "label": "Resultad",
+      "options": [
+        "G’ha purtà un popul fœura del Egitt e g’ha ricevü la Torah",
+        "Anegad cunt un esercit che perseguiva un popul che scapava",
+        "Trasfurmà en un esempi de avvertiment per i generaziun sucesif dopu avegh negà i messagg",
+        "Inghiottida da la terra con tesori sepelliti",
+        "Concedü la profezia e nominad ministr insema a un fradel"
+      ],
+      "answer": "Concedü la profezia e nominad ministr insema a un fradel"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

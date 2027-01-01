@@ -1,0 +1,61 @@
+{
+  "title": "Kemonokeng e e Tlhomilweng fa thoko ga Morongwa",
+  "intro": "O kopana le setshwantsho se se tlhomilweng go nna tshegetso fa thoko ga morongwa, se rometswe le molekane kwa mmusaesi, mme se tlogelwa mo gare ga batho ba ba retologelang kwa namaneng e e dirilweng ka mekgabiso. Latela matshwao a tlhagiso, go ikgapa le go ikuela ka nako ya fa o seyo, mme o supe motho yono go tswa mo pegong ya Quran.",
+  "clues": [
+    "Ke ne ka newa jaaka kutlwelobotlhoko mo go morwarre mme ka dirwa moporofeti go ema fa thoko ga bone.",
+    "Morwarre o ne a kopa Allah gore a ba atolose sehuba, a ba nolofatse tiro, a bofolole lefito mo lolemeng lwa bone, mme a ntlhome go nna moruti gore ke nne le seabe mo thomong.",
+    "Ke ne ka romelwa le morwarre kwa go Faro ka ditshupo tse di bonalang sentle, ke bitsa gore Bana ba Iseraele ba gololwe.",
+    "Fa morwarre a ne a seyo ka nako e e beilweng, ke ne ka nna mo gare ga batho mme ka ba tlhagisa fa ba ne ba tsaya namane e le modimo.",
+    "Fa morwarre a boa a galefile mme a ntshwara ka tlhogo le ditedu, ke ne ka kopa gore batho ba ntlhotse mme ke ne ke tshaba gore ba tla batla ba mpolaya.",
+    "Ke ne ka bolelela morwarre gore ga ke a tlola taelo ya bone, ka gonne ke ne ke tshaba kgaogano mo gare ga Bana ba Iseraele, mme ke ne ke le moruti yo o tlhomilweng go bapa le yo o neilweng Buka."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ke Mang?",
+      "options": [
+        "Moporofeti Yahya",
+        "Moporofeti Al-Yasa",
+        "Moporofeti Ilyas",
+        "Moporofeti Zakariya",
+        "Moporofeti Harun"
+      ],
+      "answer": "Moporofeti Harun"
+    },
+    "trial": {
+      "label": "Teko/Tiragalo",
+      "options": [
+        "Go ema ka nitamo kgatlhanong le kobamelo ya namane ka nako ya fa mokaulengwe a seyo",
+        "Go bitsa batho ba Thamud go obamela Allah a le esi",
+        "Go latlhelwa mo molelong o o gotsitsweng ke mogateledi",
+        "Go mediwa ke tlhapi e kgolo morago ga go tswa mo motseng",
+        "Go tsosa baswi ka tetla ya ga Allah"
+      ],
+      "answer": "Go ema ka nitamo kgatlhanong le kobamelo ya namane ka nako ya fa mokaulengwe a seyo"
+    },
+    "location": {
+      "label": "Elemente ya Botlhokwa",
+      "options": [
+        "Setlhatshana se se tukang mo mokgatšheng o o boitshepo",
+        "Namane e e dirilweng ka mekgabiso",
+        "Areka e e rweleng lesea go kgabaganya noka",
+        "Kamela e namagadi e e rometsweng jaaka sesupo",
+        "Mpa ya tlhapi e kgolo"
+      ],
+      "answer": "Namane e e dirilweng ka mekgabiso"
+    },
+    "outcome": {
+      "label": "Botso",
+      "options": [
+        "O ne a etelela batho pele go tswa kwa Egepeto mme a amogela Tora",
+        "O nwetse le mophato o latelela batho ba ba neng ba tshaba",
+        "E fetotswe go nna sekao sa tlhagiso mo dikokomaneng tsa moragonyana morago ga go gana barongwa",
+        "A mediwa ke lefatshe ka matlotlo a a fitlhilweng",
+        "O ne a newa boporofeti mme a tlhomiwa go nna modiredi fa thoko ga mokaulengwe mongwe"
+      ],
+      "answer": "O ne a newa boporofeti mme a tlhomiwa go nna modiredi fa thoko ga mokaulengwe mongwe"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

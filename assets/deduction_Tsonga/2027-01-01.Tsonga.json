@@ -1,0 +1,61 @@
+{
+  "title": "Nseketelo Lowu Hlawuriweke Etlhelo Ka Murhumiwa",
+  "intro": "U hlangana ni xifaniso lexi vekiweke tanihi nseketelo etlhelo ka murhumiwa, lexi rhumeriweke ni munghana eka mufumi wa tihanyi, ivi xi tshikiwa exikarhi ka vanhu lava hundzukelaka eka rhole leri endliweke hi swikhaviso. Landzelela swikombiso swa xilemukiso, ku tikhoma, na ku endla xivilelo hi nkarhi wa ku pfumaleka, naswona u tiveka munhu loyi eka rungula ra Quranic.",
+  "clues": [
+    "Ndzi nyikiwile makwerhu tanihi tintswalo kutani ndzi endla muprofeta leswaku a yima etlhelo ka vona.",
+    "Makwerhu wa mina u kombele Allah leswaku a va andlala xifuva, a olovisa ntirho wa vona, a ntshunxa xikhomo eka ririmi ra vona, ivi a ndzi hlawula tanihi mutirheli leswaku ndzi hlanganyela eka vurhumiwa.",
+    "Ndzi rhumeriwe na makwerhu eka Faro hi swikombiso leswi nga erivaleni, ndzi kombela ku ntshunxiwa ka Vana va Israele.",
+    "Loko makwerhu a nga ri kona hi nkarhi lowu vekiweke, ndzi tshame ndzi ri exikarhi ka vanhu ndzi va lemukisa loko va teka rhole tanihi xikwembu.",
+    "Loko makwerhu a vuya a hlundzukile a ndzi khoma hi nhloko ni malebvu, ndzi kombele leswaku vanhu va ndzi hlule naswona a ndzi chava leswaku va ta lava ku ndzi dlaya.",
+    "Ndzi byele makwerhu wa mina leswaku a ndzi xi yingisanga swiletelo swa vona, hikuva a ndzi chava ku avana exikarhi ka Vana va Israele, naswona a ndzi ri mutirheli loyi a vekiweke etlhelo ka loyi a nyikiweke Buku."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Xana Ndzi mani?",
+      "options": [
+        "Muprofeta Yahya",
+        "Muprofeta Al-Yasa u vulavule",
+        "Muprofeta Ilyas",
+        "Muprofeta Zakariya",
+        "Muprofeta Haruni"
+      ],
+      "answer": "Muprofeta Haruni"
+    },
+    "trial": {
+      "label": "Xikambelo/Xiendlakalo",
+      "options": [
+        "Ku yima swi tiyile ku lwisana ni vugandzeri bya marhole hi nkarhi lowu makwerhu a nga riki kona",
+        "Ku vitana vanhu va Thamud ku gandzela Allah ntsena",
+        "Ku lahleriwa endzilweni lowu pfurhaka hi mufumi wa tihanyi",
+        "Ku mitiwa hi nhlampfi leyikulu endzhaku ko suka edorobeni",
+        "Ku pfuxa vafi hi mpfumelelo wa Allah"
+      ],
+      "answer": "Ku yima swi tiyile ku lwisana ni vugandzeri bya marhole hi nkarhi lowu makwerhu a nga riki kona"
+    },
+    "location": {
+      "label": "Xiphemu xa Nkoka",
+      "options": [
+        "Xihlahla lexi pfurhaka enkoveni wo kwetsima",
+        "Rhole leri endliweke hi swikhaviso",
+        "Areka leyi rhwaleke ricece ri tsemakanya nambu",
+        "Kamela ya xisati yi rhumeriwile tanihi xikombiso",
+        "Xitombo xa nhlampfi leyikulu"
+      ],
+      "answer": "Rhole leri endliweke hi swikhaviso"
+    },
+    "outcome": {
+      "label": "Mbuyelo",
+      "options": [
+        "U rhangele vanhu va huma aEgipta kutani a amukela Torah",
+        "U nwile ni vuthu leri hlongorisaka vanhu lava balekaka",
+        "Yi hundzuke xikombiso xa xilemukiso eka tinxaka ta le ndzhaku endzhaku ko landzula varhumiwa",
+        "Ku mitiwa hi misava hi xuma lexi lahliweke",
+        "U nyikiwe vuprofeta naswona u hlawuriwile ku va mutirheli etlhelo ka makwerhu"
+      ],
+      "answer": "U nyikiwe vuprofeta naswona u hlawuriwile ku va mutirheli etlhelo ka makwerhu"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

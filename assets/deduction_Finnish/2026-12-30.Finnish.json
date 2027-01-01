@@ -1,0 +1,61 @@
+{
+  "title": "Ennen syntymää lausuttu vala",
+  "intro": "Ennen syntymää annetaan juhlallinen lupaus omistautuneen palvelun toivossa. Rukoillaan suojelusta, valitaan nimi ja luotetaan Allahiin sen suhteen, mitä seuraa. Jäljitä merkkejä valasta uskoontuloon ja paljasta kertomuksen taustalla oleva henkilöllisyys.",
+  "clues": [
+    "Tein Allahille lupauksen siitä, mitä kohdussani oli, ja pyhitin sen omistautuneeseen palvelukseen.",
+    "Synnytin naisen, ja Allah tiesi parhaiten, minkä synnytin.",
+    "Annoin vastasyntyneelle nimeksi Maryam.",
+    "Etsin turvaa Allahilta vastasyntyneille ja jälkeläisille Saatanasta, hylkiöstä.",
+    "Allah hyväksyi vastasyntyneen hyvin ja sai hänet kasvamaan hyvällä tavalla.",
+    "Allah uskoi vastasyntyneen Zakariyalle, joka löysi huolenpidon vastasyntyneen kanssa pyhästä kammiosta."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kuka minä olen?",
+      "options": [
+        "Maryam, Isan äiti",
+        "Profeetta Lutin vaimo",
+        "Musan äiti",
+        "Imranin vaimo",
+        "Faaraon vaimo"
+      ],
+      "answer": "Imranin vaimo"
+    },
+    "trial": {
+      "label": "Koe/Tapahtuma",
+      "options": [
+        "Heitettynä tuleen, joka viilentyi ja rauhoittui",
+        "Vannoen syntymättömän lapsen omistautuneeseen palvelukseen",
+        "Jaetun meren ylitys turvaan",
+        "Sauvan nostaminen, josta tuli käärme",
+        "Suuren kalan nielaisemaksi joutuminen"
+      ],
+      "answer": "Vannoen syntymättömän lapsen omistautuneeseen palvelukseen"
+    },
+    "location": {
+      "label": "Keskeinen elementti",
+      "options": [
+        "Sauva muuttui käärmeeksi",
+        "Merkiksi lähetetty naaraskameli",
+        "Jokeen heitetty kori",
+        "Lapsi kohdussa",
+        "Kuivalle maalle rakennettu arkki"
+      ],
+      "answer": "Lapsi kohdussa"
+    },
+    "outcome": {
+      "label": "Tulokset",
+      "options": [
+        "Hukkui tyrannin ja armeijan kanssa",
+        "Allahin hyväksymä hyvällä hyväksynnällä",
+        "Johdettu meren yli turvaan",
+        "Tuhoutui voimakkaan räjähdyksen seurauksena",
+        "Kalan nielaisema ja sitten rantaan heitetty"
+      ],
+      "answer": "Allahin hyväksymä hyvällä hyväksynnällä"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

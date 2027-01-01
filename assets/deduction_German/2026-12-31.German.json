@@ -1,0 +1,61 @@
+{
+  "title": "Der Wirt, vom Himmel gestürzt",
+  "intro": "Sie verfolgen eine koranische Erzählung über ein mächtiges Heer, das mit Elefanten marschierte und plötzlich von oben zurückgeschlagen wurde. Das Vertrauen in die eigene Stärke wich einer eindringlichen Lektion, und das Ergebnis gab Anlass zum Nachdenken. Können Sie herausfinden, wer diese Gruppe war?",
+  "clues": [
+    "Wir brachen als mächtiges Heer auf, begleitet von Elefanten.",
+    "Wir schmiedeten einen Plan, und Allah ließ unseren Plan scheitern.",
+    "Vom Himmel wurden Schwärme von Vögeln gegen uns geschickt.",
+    "Wir wurden von Steinen aus gebranntem Lehm getroffen, die von diesen Vögeln geworfen wurden.",
+    "Nach dem Angriff waren wir wie aufgefressenes Stroh.",
+    "Vögel bewarfen uns in Scharen mit Sijjil-Steinen, bis unser großer Gastgeber völlig am Ende war."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wer bin ich?",
+      "options": [
+        "Die Gefährten des Schützengrabens",
+        "Das Volk von Thamud",
+        "Die Leute von 'Ad",
+        "Die Gefährten des Elefanten",
+        "Das Volk von Tubba"
+      ],
+      "answer": "Die Gefährten des Elefanten"
+    },
+    "trial": {
+      "label": "Prozess/Veranstaltung",
+      "options": [
+        "Ein Feuer wurde im Schützengraben für die Gläubigen entzündet",
+        "Eine Überschwemmung zerstört zwei Gärten",
+        "Ein heftiger Wind, der sieben Nächte anhielt.",
+        "Ein gewaltiger Schrei, der eine Stadt zerstört",
+        "Eine Armee, die mit Elefanten auf das Schutzgebiet zumarschiert"
+      ],
+      "answer": "Eine Armee, die mit Elefanten auf das Schutzgebiet zumarschiert"
+    },
+    "location": {
+      "label": "Schlüsselelement",
+      "options": [
+        "Ein lauter Knall vom Himmel",
+        "Die Erde verschlingt eine Behausung",
+        "Vögel in Schwärmen werfen Steine ​​aus gebranntem Lehm",
+        "Eine Flutwelle ergoss sich über ein Tal",
+        "Ein heftiger Wind wurde gegen ein Volk gerichtet"
+      ],
+      "answer": "Vögel in Schwärmen werfen Steine ​​aus gebranntem Lehm"
+    },
+    "outcome": {
+      "label": "Ergebnis",
+      "options": [
+        "Ertrunken unter den Fluten",
+        "Von der Erde verschlungen mit einem Schatz",
+        "Vernichtet durch einen einzigen gewaltigen Schrei",
+        "Von einem Blick in Steinsäulen verwandelt",
+        "Zurückgelassen wie angefressenes Stroh"
+      ],
+      "answer": "Zurückgelassen wie angefressenes Stroh"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

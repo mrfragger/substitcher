@@ -1,0 +1,61 @@
+{
+  "title": "O Anfitrião Desfeito do Céu",
+  "intro": "Você está analisando um relato corânico de um poderoso exército que marchava com elefantes e enfrentou um revés repentino vindo de cima. A confiança na força deu lugar a uma lição marcante, e o resultado se tornou um sinal para reflexão. Você consegue descobrir quem era esse grupo?",
+  "clues": [
+    "Partimos como uma poderosa companhia acompanhada por elefantes.",
+    "Nós arquitetamos um plano, e Alá fez com que nosso plano desse errado.",
+    "Enxames de pássaros foram enviados contra nós do céu.",
+    "Fomos atingidos por pedras de barro cozido atiradas por aquelas aves.",
+    "Após o ataque, ficamos como palha mastigada.",
+    "Bandos de pássaros nos bombardearam com pedras de sijjil até que nosso grande exército foi completamente derrotado."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Quem sou eu?",
+      "options": [
+        "Os Companheiros da Trincheira",
+        "O povo de Thamud",
+        "O povo de 'Ad",
+        "Os Companheiros do Elefante",
+        "O povo de Tumba"
+      ],
+      "answer": "Os Companheiros do Elefante"
+    },
+    "trial": {
+      "label": "Teste/Evento",
+      "options": [
+        "Fogo aceso em uma trincheira para os fiéis",
+        "Uma inundação destruiu dois jardins.",
+        "Um vento violento que durou sete noites.",
+        "Um grito poderoso destruindo uma cidade",
+        "Um exército marchando com elefantes em direção ao santuário."
+      ],
+      "answer": "Um exército marchando com elefantes em direção ao santuário."
+    },
+    "location": {
+      "label": "Elemento chave",
+      "options": [
+        "Uma forte explosão vinda do céu",
+        "A terra engolindo uma morada",
+        "Bandos de pássaros atirando pedras de barro cozido.",
+        "Uma inundação que desabou sobre um vale.",
+        "Um vento violento enviado contra um povo"
+      ],
+      "answer": "Bandos de pássaros atirando pedras de barro cozido."
+    },
+    "outcome": {
+      "label": "Resultado",
+      "options": [
+        "Afogado pelas águas da enchente",
+        "Engolido pela terra com um tesouro",
+        "Destruído por um único grito poderoso",
+        "Transformados em pilares de pedra por um olhar.",
+        "Ficou parecendo palha comida."
+      ],
+      "answer": "Ficou parecendo palha comida."
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

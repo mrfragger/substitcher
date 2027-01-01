@@ -1,0 +1,61 @@
+{
+  "title": "An Ostiz Dizoloet eus an Oabl",
+  "intro": "Emaoc'h o heuliañ un danevell c'horanek diwar-benn un arme galloudus a gerzhe gant olifanted hag a oa bet dirak un distro a-daol-trumm eus an nec'h. Ar fiziañs en nerzh a roas plas d'ur gentel fromus, hag an disoc'h a zeuas da vezañ ur sin da brederiañ. Ha gouzout a rit piv e oa ar strollad-se ?",
+  "clues": [
+    "Mont a reomp kuit evel ur gompagnunezh galloudus gant olifanted.",
+    "Ijinet hon eus un irienn, hag Allah en deus lakaet hon irienn da vont da get.",
+    "Tropadelloù evned a voe kaset a-enep deomp eus an nec'h.",
+    "Tapet omp bet gant mein pri poazhet taolet gant al laboused-se.",
+    "Goude an argadenn e oamp chomet evel plouz debret.",
+    "Evned a strolladoù a skoas warnom gant mein sijjil betek ma voe distrujet penn-da-benn hon ostiz bras."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Piv on-me ?",
+      "options": [
+        "Kompagnuned ar Foz",
+        "Pobl Thamud",
+        "Tud 'Ad",
+        "Kompagnuned an Olifant",
+        "Pobl Tubba"
+      ],
+      "answer": "Kompagnuned an Olifant"
+    },
+    "trial": {
+      "label": "Prouenn/Darvoud",
+      "options": [
+        "Tan entanet en ur foz evit ar feizidi",
+        "Un dour-beuz o tistrujañ daou liorzh",
+        "Un avel feuls a badas seizh nozvezh",
+        "Ur garm kreñv o tistrujañ ur gêr",
+        "Un arme o kerzhout gant olifanted war-zu ar santual"
+      ],
+      "answer": "Un arme o kerzhout gant olifanted war-zu ar santual"
+    },
+    "location": {
+      "label": "Elfenn bennañ",
+      "options": [
+        "Un taol kreñv eus an oabl",
+        "An douar o lonkañ un annez",
+        "Evned a vandennadoù o teurel mein pri poazhet",
+        "Un dour-beuz laosket war ur saonenn",
+        "Un avel feuls kaset a-enep ur bobl"
+      ],
+      "answer": "Evned a vandennadoù o teurel mein pri poazhet"
+    },
+    "outcome": {
+      "label": "Disoc'h",
+      "options": [
+        "Beuzet dindan an dour-beuz",
+        "Lonket gant an douar gant un teñzor",
+        "Distrujet gant ur griadenn c'halloudus hepken",
+        "Troet e pileroù mein gant ur sell",
+        "Lezet evel plouz debret"
+      ],
+      "answer": "Lezet evel plouz debret"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

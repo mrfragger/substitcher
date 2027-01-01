@@ -1,0 +1,61 @@
+{
+  "title": "Sprijinul numit lângă mesager",
+  "intro": "Întâlnești o figură numită ca sprijin lângă un mesager, trimisă cu un tovarăș la un tiran și lăsată printre un popor care se îndreaptă spre un vițel făcut din ornamente. Urmărește semnele de avertizare, reținere și apel în timpul unei absențe și identifică această persoană din relatarea coranică.",
+  "clues": [
+    "Am fost dăruit ca o milă fratelui meu și am fost făcut profet să stau alături de ei.",
+    "Fratele meu i-a cerut lui Allah să le deschidă pieptul, să le ușureze sarcina, să le dezlege nodul de pe limbă și să mă numească ministru pentru a participa la misiune.",
+    "Am fost trimis împreună cu fratele meu la Faraon cu semne clare, cerând eliberarea copiilor lui Israel.",
+    "Cât timp fratele meu a lipsit la timpul hotărât, eu am rămas printre oameni și i-am avertizat când au luat vițelul drept zeu.",
+    "Când fratele meu s-a întors furios și m-a apucat de cap și de barbă, m-am prefăcut că oamenii mă copleșiseră și m-am temut că aproape mă vor ucide.",
+    "I-am spus fratelui meu că nu am încălcat instrucțiunile lor, căci mă temeam de dezbinare între Copiii lui Israel și că eu eram ministrul numit alături de cel căruia i s-a dat Cartea."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cine sunt eu?",
+      "options": [
+        "Profetul Yahya",
+        "Profetul Al-Yasa",
+        "Profetul Ilia",
+        "Profetul Zakariya",
+        "Profetul Harun"
+      ],
+      "answer": "Profetul Harun"
+    },
+    "trial": {
+      "label": "Proces/Eveniment",
+      "options": [
+        "Rezistență față de închinarea la vițel în absența fratelui",
+        "Chemarea locuitorilor din Thamud să se închine numai lui Allah",
+        "A fi aruncat într-un foc aprins de un tiran",
+        "A fi înghițit de un pește mare după ce a părăsit un oraș",
+        "Învierea morților cu voia lui Allah"
+      ],
+      "answer": "Rezistență față de închinarea la vițel în absența fratelui"
+    },
+    "location": {
+      "label": "Element cheie",
+      "options": [
+        "Rugul aprins din Valea Sacră",
+        "Vițelul făcut din ornamente",
+        "Arca care ducea pruncul peste râu",
+        "Cămila trimisă ca semn",
+        "Burta marelui pește"
+      ],
+      "answer": "Vițelul făcut din ornamente"
+    },
+    "outcome": {
+      "label": "Rezultat",
+      "options": [
+        "A condus un popor din Egipt și a primit Tora",
+        "Înecat cu o armată care urmărea un popor care fugea",
+        "S-a transformat într-un exemplu de avertizare pentru generațiile ulterioare după ce a respins mesagerii",
+        "Înghițit de pământ cu comori îngropate",
+        "I s-a acordat profeția și a fost numit ministru alături de un frate"
+      ],
+      "answer": "I s-a acordat profeția și a fost numit ministru alături de un frate"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

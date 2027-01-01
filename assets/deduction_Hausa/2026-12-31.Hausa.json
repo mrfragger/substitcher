@@ -1,0 +1,61 @@
+{
+  "title": "An Cire Mai Bakin Daga Sama",
+  "intro": "Kana bin diddigin labarin Alqur'ani game da wani babban runduna mai ƙarfi da ya yi tafiya tare da giwaye kuma ya fuskanci koma-baya kwatsam daga sama. Amincewa da ƙarfi ya koma ga wani darasi mai ban mamaki, kuma sakamakon ya zama alama don tunani. Za ka iya gano ko su wanene wannan rukunin?",
+  "clues": [
+    "Mun tashi a matsayin babbar ƙungiya tare da giwaye.",
+    "Mun ƙirƙiro wani makirci, sai Allah Ya ɓatar da makircinmu.",
+    "An aiko mana da garken tsuntsaye daga sama.",
+    "Mun ji wa kanmu duwatsun da aka gasa da aka jefa da waɗannan tsuntsayen.",
+    "Bayan harin, an bar mu kamar ciyawa da aka cinye.",
+    "Tsuntsaye a cikin garken dabbobi sun jefe mu da duwatsu na sijjil har sai da babban rundunarmu ta lalace gaba ɗaya."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Wanene Ni?",
+      "options": [
+        "Sahabban Madatsar Ruwa",
+        "Mutanen Samudawa",
+        "Mutanen 'Ad",
+        "Sahabban Giwa",
+        "Mutanen Tubba"
+      ],
+      "answer": "Sahabban Giwa"
+    },
+    "trial": {
+      "label": "Gwaji/Taron",
+      "options": [
+        "Wuta ta kunna a cikin rami ga muminai",
+        "Ambaliyar ruwa ta lalata gonaki biyu",
+        "Iska mai ƙarfi da ta ɗauki dare bakwai",
+        "Babban ihu yana lalata birni",
+        "Rundunar sojoji suna tafiya tare da giwaye zuwa wurin ibada"
+      ],
+      "answer": "Rundunar sojoji suna tafiya tare da giwaye zuwa wurin ibada"
+    },
+    "location": {
+      "label": "Babban Sinadari",
+      "options": [
+        "Ƙarar ƙara daga sama",
+        "Ƙasa tana haɗiye gida",
+        "Tsuntsaye a cikin garken tumaki suna jifa da duwatsu na yumbu da aka gasa",
+        "An saki ambaliyar ruwa a kan kwari",
+        "Iska mai ƙarfi da aka aika a kan mutane"
+      ],
+      "answer": "Tsuntsaye a cikin garken tumaki suna jifa da duwatsu na yumbu da aka gasa"
+    },
+    "outcome": {
+      "label": "Sakamako",
+      "options": [
+        "An nutsar da shi a ƙarƙashin ruwan ambaliya",
+        "Ƙasa ta haɗiye ta da taska",
+        "An halaka ta da ihu ɗaya mai ƙarfi",
+        "An juya zuwa ginshiƙan dutse da kallo",
+        "An bar shi kamar bambaro da aka ci"
+      ],
+      "answer": "An bar shi kamar bambaro da aka ci"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

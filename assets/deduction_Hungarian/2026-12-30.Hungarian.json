@@ -1,0 +1,61 @@
+{
+  "title": "A születés előtt kimondott fogadalom",
+  "intro": "Mielőtt valaki megszületik, ünnepélyes fogadalmat tesznek az odaadó szolgálat reményében. Imát mondanak védelemért, nevet választanak, és bizalmat helyeznek Allahba a következők tekintetében. Kövesse nyomon a jeleket a fogadalomtól a megbízásig, és fedezze fel a történet mögött rejlő személyazonosságot.",
+  "clues": [
+    "Fogadalmat tettem Allahnak azzal kapcsolatban, ami a méhemben volt, és odaadó szolgálatra szenteltem.",
+    "Szültem egy nőt, és Allah tudta a legjobban, hogy mit hoztam világra.",
+    "Az újszülöttet Maryamnak neveztem el.",
+    "Allahnál kerestem menedéket az újszülöttnek és a Sátánból, a kitaszítottból származó leszármazottaknak.",
+    "Allah jóindulattal fogadta az újszülöttet, és jó módon növelte a gyermekét.",
+    "Allah Zakariyára bízta az újszülöttet, aki a szent kamrában gondoskodott az újszülöttről."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Ki vagyok én?",
+      "options": [
+        "Maryam, Isa anyja",
+        "Lut próféta felesége",
+        "Mózes anyja",
+        "Imrán felesége",
+        "A fáraó felesége"
+      ],
+      "answer": "Imrán felesége"
+    },
+    "trial": {
+      "label": "Próba/Esemény",
+      "options": [
+        "Egy hűvös és békés tűzbe vetve",
+        "A meg nem született gyermek odaadó szolgálatra való fogadalma",
+        "Átkelés egy kettéosztott tengeren a biztonságba",
+        "Egy kígyóvá változott bot felemelése",
+        "Egy nagy hal lenyelte"
+      ],
+      "answer": "A meg nem született gyermek odaadó szolgálatra való fogadalma"
+    },
+    "location": {
+      "label": "Kulcsfontosságú elem",
+      "options": [
+        "Egy személyzet kígyóvá változott",
+        "Egy jelként küldött nőstény teve",
+        "Egy kosár a folyóba dobva",
+        "A gyermek az anyaméhben",
+        "Egy szárazföldön épített bárka"
+      ],
+      "answer": "A gyermek az anyaméhben"
+    },
+    "outcome": {
+      "label": "Eredmény",
+      "options": [
+        "Egy zsarnokkal és egy sereggel fulladt meg",
+        "Allah jóindulattal fogadta el",
+        "Átvezetve a tengeren a biztonságba",
+        "Egy hatalmas robbanás pusztította el",
+        "Egy hal lenyelte, majd partra dobta"
+      ],
+      "answer": "Allah jóindulattal fogadta el"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}

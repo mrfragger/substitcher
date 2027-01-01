@@ -1,0 +1,61 @@
+{
+  "title": "Le soutien désigné aux côtés du messager",
+  "intro": "Vous rencontrez un personnage désigné comme soutien auprès d'un messager, envoyé avec un compagnon auprès d'un tyran et laissé au milieu d'un peuple qui se tourne vers un veau d'ornement. Observez les signes d'avertissement, de retenue et d'appel durant son absence, et identifiez ce personnage dans le récit coranique.",
+  "clues": [
+    "J'ai été accordé par miséricorde à mon frère et j'ai fait d'un prophète un pilier à leurs côtés.",
+    "Mon frère a prié Allah d'élargir leur poitrine, de faciliter leur tâche, de dénouer le nœud de leur langue et de me nommer ministre pour partager cette mission.",
+    "J'ai été envoyé avec mon frère auprès de Pharaon, porteur de signes clairs, demandant la libération des Enfants d'Israël.",
+    "Pendant l'absence de mon frère, durant la période convenue, je suis resté parmi le peuple et je les ai avertis lorsqu'ils ont pris le veau pour un dieu.",
+    "Lorsque mon frère est revenu furieux et m'a saisi par la tête et la barbe, j'ai plaidé que les gens m'avaient maîtrisé et que je craignais qu'ils ne me tuent.",
+    "J’ai dit à mon frère que je n’avais pas désobéi à leurs instructions, car je craignais la division parmi les Enfants d’Israël, et j’étais le ministre désigné aux côtés de celui qui avait reçu le Livre."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Qui suis-je ?",
+      "options": [
+        "Prophète Yahya",
+        "Prophète Al-Yasa",
+        "Le prophète Ilyas",
+        "Prophète Zakariya",
+        "Le prophète Harun"
+      ],
+      "answer": "Le prophète Harun"
+    },
+    "trial": {
+      "label": "Essai/Événement",
+      "options": [
+        "Rester ferme contre le culte du veau pendant l'absence d'un frère",
+        "Appeler les habitants de Thamud à adorer Allah seul",
+        "Être jeté dans un feu allumé par un tyran",
+        "Être avalé par un grand poisson après avoir quitté une ville",
+        "Ressusciter les morts par la permission d'Allah"
+      ],
+      "answer": "Rester ferme contre le culte du veau pendant l'absence d'un frère"
+    },
+    "location": {
+      "label": "Élément clé",
+      "options": [
+        "Le buisson ardent dans la vallée sacrée",
+        "Le veau fait d'ornements",
+        "L'arche transportant l'enfant à travers la rivière",
+        "La chamelle envoyée comme signe",
+        "Le ventre du grand poisson"
+      ],
+      "answer": "Le veau fait d'ornements"
+    },
+    "outcome": {
+      "label": "Résultat",
+      "options": [
+        "Il a fait sortir un peuple d'Égypte et a reçu la Torah.",
+        "Noyés par une armée poursuivant un peuple en fuite",
+        "Après avoir renié ses messagers, l'affaire est devenue un exemple à ne pas suivre pour les générations futures.",
+        "Englouti par la terre, avec ses trésors enfouis",
+        "Il reçut la prophétie et fut nommé ministre auprès d'un frère."
+      ],
+      "answer": "Il reçut la prophétie et fut nommé ministre auprès d'un frère."
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

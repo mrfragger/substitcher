@@ -1,0 +1,61 @@
+{
+  "title": "An tÓstach Gan Scriosadh ón Spéir",
+  "intro": "Tá tú ag rianú cuntas Coránach faoi shlua cumhachtach a mháirseáil le heilifintí agus a d’fhulaing aisiompú tobann ón spéir. Thug muinín as neart bealach do cheacht suntasach, agus ba chomhartha machnaimh an toradh. An féidir leat a fháil amach cé a bhí sa ghrúpa seo?",
+  "clues": [
+    "Chuaigh muid amach mar chuideachta chumhachtach in éineacht le heilifintí.",
+    "Cheapamar comhcheilg, agus chuir Allah ár gcomhcheilg ar strae.",
+    "Seoladh tréada éan inár n-aghaidh ó thuas.",
+    "Bhuail clocha cré bácáilte a chaith na héin sin sinn.",
+    "Tar éis an ionsaithe, fágadh sinn cosúil le tuí ite.",
+    "Chaith éin ina n-ealtaí clocha sijjil orainn go dtí gur scriosadh ár n-óstach mór go hiomlán."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Cé Mise?",
+      "options": [
+        "Compánaigh an Trinse",
+        "Muintir Thamud",
+        "Muintir 'Ad",
+        "Compánaigh an Eilifint",
+        "Muintir Tubba"
+      ],
+      "answer": "Compánaigh an Eilifint"
+    },
+    "trial": {
+      "label": "Triail/Imeacht",
+      "options": [
+        "Tine lasadh i dtrinse do chreidmhigh",
+        "Tuile ag scriosadh dhá ghairdín",
+        "Gaoth fhoréigneach a mhair seacht n-oíche",
+        "Glór mór ag scriosadh cathrach",
+        "Arm ag máirseáil le heilifintí i dtreo an tearmainn"
+      ],
+      "answer": "Arm ag máirseáil le heilifintí i dtreo an tearmainn"
+    },
+    "location": {
+      "label": "Príomhghné",
+      "options": [
+        "Pléasc mór ón spéir",
+        "An talamh ag slogadh áit chónaithe",
+        "Éin i dtréada ag caitheamh clocha cré bácáilte",
+        "Tuile a scaoileadh ar ghleann",
+        "Gaoth fhoréigneach seolta i gcoinne slua"
+      ],
+      "answer": "Éin i dtréada ag caitheamh clocha cré bácáilte"
+    },
+    "outcome": {
+      "label": "Toradh",
+      "options": [
+        "Báite faoi uiscí tuile",
+        "Slogtha ag an talamh le stór",
+        "Scriosta ag aon ghlaoch chumhachtach amháin",
+        "Casadh ina bpiléir chloiche le súil",
+        "Fágtha cosúil le tuí ite"
+      ],
+      "answer": "Fágtha cosúil le tuí ite"
+    }
+  },
+  "verseRef": "105:4",
+  "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+  "verse": "Striking them with stones of hard clay, (105:4)"
+}

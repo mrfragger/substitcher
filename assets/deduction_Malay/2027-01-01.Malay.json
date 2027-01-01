@@ -1,0 +1,61 @@
+{
+  "title": "Sokongan yang Dilantik di Sisi Utusan",
+  "intro": "Anda bertemu dengan seorang tokoh yang dilantik sebagai penyokong di sisi seorang utusan, dihantar bersama seorang teman kepada seorang zalim, dan ditinggalkan di kalangan kaum yang berpaling kepada anak lembu yang diperbuat daripada perhiasan. Ikuti tanda-tanda amaran, kawalan diri, dan rayuan semasa ketiadaan, dan kenal pasti orang ini daripada kisah Al-Quran.",
+  "clues": [
+    "Aku dikurniakan rahmat kepada saudaraku dan mengangkat seorang nabi untuk berdiri di sisi mereka.",
+    "Abang saya memohon kepada Allah agar melapangkan dada mereka, memudahkan tugas mereka, melonggarkan simpulan dari lidah mereka, dan melantik saya sebagai menteri untuk turut serta dalam dakwah.",
+    "Aku diutus bersama saudaraku kepada Firaun dengan membawa bukti-bukti yang jelas, yang menyeru pembebasan Bani Israel.",
+    "Semasa abangku tiada di sisiku untuk waktu yang ditetapkan, aku tetap berada di tengah-tengah orang ramai dan memberi amaran kepada mereka apabila mereka menjadikan anak lembu itu sebagai tuhan.",
+    "Apabila abangku kembali dengan marah dan memegang kepala dan janggutku, aku mengadu bahawa orang ramai telah mengalahkanku dan aku takut mereka hampir membunuhku.",
+    "Aku memberitahu abangku bahawa aku tidak melanggar arahan mereka, kerana aku takut akan perpecahan di kalangan Bani Israel, dan aku adalah menteri yang dilantik bersama orang yang diberi Kitab."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Siapakah Saya?",
+      "options": [
+        "Nabi Yahya",
+        "Nabi Al-Yasa",
+        "Nabi Ilyas",
+        "Nabi Zakaria",
+        "Nabi Harun"
+      ],
+      "answer": "Nabi Harun"
+    },
+    "trial": {
+      "label": "Percubaan/Acara",
+      "options": [
+        "Berdiri teguh menentang penyembahan anak lembu semasa ketiadaan saudara",
+        "Menyeru kaum Tsamud untuk menyembah Allah semata-mata",
+        "Dicampakkan ke dalam api yang dinyalakan oleh seorang zalim",
+        "Ditelan oleh ikan besar selepas meninggalkan sebuah bandar",
+        "Membangkitkan orang mati dengan izin Allah"
+      ],
+      "answer": "Berdiri teguh menentang penyembahan anak lembu semasa ketiadaan saudara"
+    },
+    "location": {
+      "label": "Elemen Utama",
+      "options": [
+        "Semak yang terbakar di lembah suci",
+        "Anak lembu yang diperbuat daripada perhiasan",
+        "Bahtera yang membawa bayi menyeberangi sungai",
+        "Unta betina itu dihantar sebagai tanda",
+        "Perut ikan besar itu"
+      ],
+      "answer": "Anak lembu yang diperbuat daripada perhiasan"
+    },
+    "outcome": {
+      "label": "Hasilnya",
+      "options": [
+        "Memimpin kaum keluar dari Mesir dan menerima Taurat",
+        "Tenggelam bersama tentera yang mengejar orang yang melarikan diri",
+        "Menjadi contoh amaran untuk generasi kemudian setelah mendustakan rasul",
+        "Ditelan bumi dengan harta karun yang terpendam",
+        "Diberikan kenabian dan dilantik sebagai menteri di sisi seorang saudara"
+      ],
+      "answer": "Diberikan kenabian dan dilantik sebagai menteri di sisi seorang saudara"
+    }
+  },
+  "verseRef": "25:35",
+  "arabic": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًۭا",
+  "verse": "And We had certainly given Moses the Scripture and appointed with him his brother Aaron as an assistant. (25:35)"
+}

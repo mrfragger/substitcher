@@ -1,0 +1,61 @@
+{
+  "title": "Enne sündi antud tõotus",
+  "intro": "Enne sündi antakse pühalik lubadus pühendunud teenimisele. Palvetatakse kaitse saamiseks, valitakse nimi ja usaldatakse Allahit järgnevas. Jälgige märke tõotusest usalduseni ja paljastage selle loo taga peituv identiteet.",
+  "clues": [
+    "Ma andsin Allahile tõotuse selle kohta, mis oli mu üsas, pühitsetud pühendunud teenimiseks.",
+    "Ma tõin ilmale naise ja Allah teadis kõige paremini, keda ma ilmale tõin.",
+    "Panin vastsündinule nimeks Maryam.",
+    "Ma otsisin vastsündinutele ja Saatana, väljatõugatud, järeltulijatele varjupaika Allahi juures.",
+    "Allah võttis vastsündinu hea meelega vastu ja soodustas tema kasvu.",
+    "Allah usaldas vastsündinu Zakariya hoolde, kes leidis vastsündinuga varustatuse pühast kambrist."
+  ],
+  "categories": {
+    "identity": {
+      "label": "Kes ma olen?",
+      "options": [
+        "Maryam, Isa ema",
+        "Prohvet Luti naine",
+        "Musa ema",
+        "Imrani naine",
+        "Vaarao naine"
+      ],
+      "answer": "Imrani naine"
+    },
+    "trial": {
+      "label": "Katse/üritus",
+      "options": [
+        "Tulle heidetuna, mis muutus jahedaks ja rahulikuks",
+        "Sündimata lapse pühendunud teenimise lubamine",
+        "Jagatud mere ületamine ohutusse kohta",
+        "Maoks muutunud kepi tõstmine",
+        "Suure kala poolt alla neelatud"
+      ],
+      "answer": "Sündimata lapse pühendunud teenimise lubamine"
+    },
+    "location": {
+      "label": "Põhielement",
+      "options": [
+        "Personali muutus maoks",
+        "Märgina saadetud emane kaamel",
+        "Jõkke visatud korv",
+        "Laps emakas",
+        "Kuivale maale ehitatud laev"
+      ],
+      "answer": "Laps emakas"
+    },
+    "outcome": {
+      "label": "Tulemus",
+      "options": [
+        "Uppus koos türanni ja armeega",
+        "Allahi poolt hea vastuvõtuga vastu võetud",
+        "Juhatatud üle mere ohutusse kohta",
+        "Hävitas võimas plahvatus",
+        "Kala neelas alla ja seejärel kaldale visati"
+      ],
+      "answer": "Allahi poolt hea vastuvõtuga vastu võetud"
+    }
+  },
+  "verseRef": "3:35",
+  "arabic": "إِذْ قَالَتِ ٱمْرَأَتُ عِمْرَٰنَ رَبِّ إِنِّى نَذَرْتُ لَكَ مَا فِى بَطْنِى مُحَرَّرًۭا فَتَقَبَّلْ مِنِّىٓ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "verse": "[Mention, O Muḥammad], when the wife of ʿImrān said, \"My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me. Indeed, You are the Hearing, the Knowing.\" (3:35)"
+}
