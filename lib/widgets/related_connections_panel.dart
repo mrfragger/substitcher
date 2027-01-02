@@ -9,6 +9,7 @@ import '../quiz/root_hive_data.dart';
 import '../quran/quran_index.dart';
 import '../services/allah_highlighter.dart';
 import 'package:scrollable_positioned_list/scrollable_positioned_list.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 class _PoolEntry {
   final int categoryIndex;
@@ -67,6 +68,11 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
   List<_PoolEntry> _pool = [];
   Set<String> _wrongFlashKeys = {};
 
+  /// Hides the English on unsolved matching and scramble bubbles. Saved
+  /// across app restarts.
+  bool _hideEnglish = false;
+  static const String _hideEnglishKey = 'related_hide_english';
+
   // --- scramble game state ---
   int _scrambleSolvedCount = 0;
   List<int> _scramblePool = [];
@@ -81,7 +87,21 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
   @override
   void initState() {
     super.initState();
+    _loadHideEnglish();
     _init();
+  }
+
+  Future<void> _loadHideEnglish() async {
+    final prefs = await SharedPreferences.getInstance();
+    if (!mounted) return;
+    setState(() => _hideEnglish = prefs.getBool(_hideEnglishKey) ?? false);
+  }
+
+  Future<void> _toggleHideEnglish() async {
+    setState(() => _hideEnglish = !_hideEnglish);
+    final value = _hideEnglish;
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setBool(_hideEnglishKey, value);
   }
 
   bool get _scrambleGameActive =>
@@ -566,6 +586,17 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
                   style: TextStyle(color: Colors.white, fontSize: 15, fontWeight: FontWeight.bold)),
             ),
             if (connectionsUnsolved || scrambleUnsolved)
+              IconButton(
+                onPressed: _toggleHideEnglish,
+                tooltip: _hideEnglish ? 'Show English' : 'Hide English',
+                visualDensity: VisualDensity.compact,
+                icon: Icon(
+                  _hideEnglish ? Icons.subtitles : Icons.subtitles_off,
+                  size: 18,
+                  color: _hideEnglish ? Colors.lightBlueAccent : Colors.white54,
+                ),
+              ),
+            if (connectionsUnsolved || scrambleUnsolved)
               TextButton.icon(
                 onPressed: _solveAll,
                 icon: const Icon(Icons.visibility, size: 16, color: Colors.white54),
@@ -720,9 +751,12 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
                 borderRadius: BorderRadius.circular(20),
                 border: Border.all(color: isWrong ? Colors.redAccent : Colors.white38),
               ),
+              // Transparent text keeps the bubble exactly the same size.
               child: Text(entry.item.en,
                   textAlign: TextAlign.center,
-                  style: TextStyle(color: color, fontSize: 13)),
+                  style: TextStyle(
+                      color: _hideEnglish ? Colors.transparent : color,
+                      fontSize: 13)),
             ),
           ),
         ],
@@ -1014,7 +1048,9 @@ class _RelatedConnectionsPanelState extends State<RelatedConnectionsPanel> {
               ),
               child: Text(scramble.translations[wordIndex],
                   textAlign: TextAlign.center,
-                  style: TextStyle(color: color, fontSize: 13)),
+                  style: TextStyle(
+                      color: _hideEnglish && !solved ? Colors.transparent : color,
+                      fontSize: 13)),
             ),
           ),
         ],
